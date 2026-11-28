@@ -159,6 +159,17 @@ def sync_version(target: str, base: str) -> None:
     log.info("[版本] %s: version=%s", os.path.basename(target), version)
 
 
+def base_mod_name(target: str, upstream_name: str | None) -> str | None:
+    """本体在 MO2 里的目录名：优先用 upstream 首段，否则去掉汉化后缀反推。"""
+    if upstream_name:
+        return upstream_name
+    name = os.path.basename(target.rstrip("/\\"))
+    for suffix in HAN_SUFFIXES:
+        if name.endswith(suffix):
+            return name[: -len(suffix)]
+    return None
+
+
 def deploy_to(stage: str, target: str) -> int:
     """把 dist 内容覆盖拷贝到汉化目录，只覆盖同名文件。"""
     copied = 0
@@ -428,9 +439,12 @@ def main() -> int:
             continue
         count = deploy_to(os.path.join(DIST, dist_name(mod_dir)), target)
         log.info(f"[部署] {mod_dir} -> {os.path.basename(target)}/（{count} 个文件）")
-        base = os.path.join(root, upstream[mod_dir]) if root and mod_dir in upstream else None
+        name = base_mod_name(target, upstream.get(mod_dir))
+        base = os.path.join(root, name) if root and name else None
         if base and os.path.isdir(base):
             sync_version(target, base)
+        else:
+            log.debug("[版本] %s: 找不到本体目录，跳过", os.path.basename(target))
 
     log.info(f"打包完成：{ok}/{len(grouped)}")
     if failed_deploy:
@@ -477,6 +491,10 @@ def _self_check() -> None:
             os.remove(os.path.join(base, "meta.ini"))
             sync_version(target, base)
             assert read_version(os.path.join(target, "meta.ini")) == "2.0", "本体无 version 时不碰"
+            assert base_mod_name("D:/mods/Foo 汉化", None) == "Foo"
+            assert base_mod_name("D:/mods/Foo 和光汉化", None) == "Foo"
+            assert base_mod_name("D:/mods/Foo 汉化", "Bar") == "Bar"
+            assert base_mod_name("D:/mods/Foo", None) is None
         finally:
             log.disabled = False
     print("self-check OK")
