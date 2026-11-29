@@ -441,5 +441,20 @@
   "Picker.PickYellow": "黄",
   "Settings.GoldOff": "关闭",
   "Settings.GoldValueFormat": "%d 金",
-  "Settings.ShareDestination": "自动旅行整合"
+  "Settings.ShareDestination": "自动旅行整合",
+  "Settings.HighlightColor": "高亮",
+  "Settings.LegendBackground": "背景",
+  "Settings.LegendBgGlobal": "全局样式",
+  "Settings.LegendBgImage": "自定义图片",
+  "Settings.LegendBgNone": "无",
+  "Settings.LegendBgOwn": "自定义颜色",
+  "Settings.LegendDiscColor": "图标背景颜色",
+  "Settings.LegendHeader": "图例",
+  "Settings.LegendIconDiscs": "图标背景",
+  "Settings.LegendIconSize": "图标大小",
+  "Settings.LegendRingColor": "图标边框颜色",
+  "Settings.LegendTextColor": "文字颜色",
+  "Settings.RimPngiiColors": "使用 PNG Icon Injector 的颜色",
+  "Settings.TabColor": "标签页颜色",
+  "StatCard.More": "+{} 个"
 }
