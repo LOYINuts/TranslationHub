@@ -34,7 +34,10 @@ URL 走 `UPSTREAM_PROXY`（默认 127.0.0.1:7890，空 = 直连）；`.bsa` 用 
 
 ## 提交前
 
-`uv run check_all.py`（全量：lint → 空目录 → 自检 → sync → build → verify → package --list）退出码 0 才提交。
+只改译文（单模组）：`sync_translation.py <name> --check` → `build_all.py <name>` →
+`verify_translation.py <name>` → `package.py <name>`，退出码 0 即可提交。
+改了工具（`*.py`）、`mods.toml` 或跨多个模组时，改跑全量 `uv run check_all.py`。
+只改文档（`*.md`）不用跑门禁。
 提交信息 `type(scope): 中文描述`：type 取 feat/fix/chore/docs/refactor，scope 用模组短名或工具名
 （package/upstream/agents），一句话讲清变更，带数量更好（如「跟进上游 17 条新词条」）。
 只暂存本次相关文件；禁止强推，远端正分叉先整合。
