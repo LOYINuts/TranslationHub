@@ -170,5 +170,10 @@
   "Slot Key Background Colour": "槽位按键背景颜色",
   "Slot Key Border Colour": "槽位按键边框颜色",
   "Turn off to disable": "关闭即可禁用",
-  "When the title is too wide to fit on a single line, the description moves down so they don't overlap.": "标题过宽而无法单行显示时，说明文字会下移，避免两者重叠。"
+  "When the title is too wide to fit on a single line, the description moves down so they don't overlap.": "标题过宽而无法单行显示时，说明文字会下移，避免两者重叠。",
+  "Key {}": "按键 {}",
+  "Not bound": "未绑定",
+  "Not in inventory": "不在物品栏中",
+  "Page 2 and beyond are not saved while Pages is off or decreased.": "关闭或调低分页时，第 2 页及之后的页面不会被保存。",
+  "Show Slot Name": "显示槽位名称"
 }
