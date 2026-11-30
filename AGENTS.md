@@ -53,6 +53,7 @@ URL 走 `UPSTREAM_PROXY`（默认 127.0.0.1:7890，空 = 直连）；`.bsa` 用 
 例外写 `deploy = "<目录名>"` / `deploy = false`，推不出且没写报错退出（`--list` 只警告）。
 部署后把汉化目录直接压成 `<archive_root>/<dir>.7z`（排除 `meta.ini`，`--no-archive` 可关），
 `archive_root` 只取 `[upstream] archive_root`，没配就不归档。
+部署内容有变化时，才把汉化目录 `meta.ini` 的 `version=` 跟本体对齐；内容未变则保留原版本号。
 
 ## 约定
 

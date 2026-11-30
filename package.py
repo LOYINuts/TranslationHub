@@ -5,7 +5,7 @@
 
 产物落到 dist/<mod>/；要 dist/<mod>.7z 就加 --archive。
 打包后还会同步一份到 MO2 里对应的汉化目录（`--no-deploy` 可关），
-并把汉化目录 meta.ini 的 `version=` 改成与本体一致；
+并把汉化目录 meta.ini 的 `version=` 改成与本体一致（仅当部署内容有变化时）；
 随后把汉化目录直接压成 7z（排除 meta.ini）放进 MO2 mods 旁的「汉化发布包」
 （`--no-archive` 可关，没装 7-Zip 时只警告）。
 汉化目录名默认从 upstream 的 MO2 目录名推导（`<目录> 汉化` / `<目录> 和光汉化`），
@@ -22,6 +22,7 @@
 from __future__ import annotations
 
 import argparse
+import filecmp
 import glob
 import logging
 import os
@@ -174,18 +175,20 @@ def base_mod_name(target: str, upstream_name: str | None) -> str | None:
     return None
 
 
-def deploy_to(stage: str, target: str) -> int:
-    """把 dist 内容覆盖拷贝到汉化目录，只覆盖同名文件。"""
-    copied = 0
+def deploy_to(stage: str, target: str) -> tuple[int, int]:
+    """把 dist 内容覆盖拷贝到汉化目录；返回 (拷贝数, 内容有变化的文件数)。"""
+    copied = changed = 0
     for folder, _, files in os.walk(stage):
         for name in files:
             source = os.path.join(folder, name)
             relative = os.path.relpath(source, stage)
             destination = os.path.join(target, relative)
             os.makedirs(os.path.dirname(destination), exist_ok=True)
+            if not os.path.isfile(destination) or not filecmp.cmp(source, destination, shallow=False):
+                changed += 1
             shutil.copy2(source, destination)
             copied += 1
-    return copied
+    return copied, changed
 
 
 def _resolve(cfg, built: str, targets: list[str]) -> list[PackItem]:
@@ -469,11 +472,14 @@ def main() -> int:
             for path in planned:
                 log.debug(f"    {'覆盖' if path in existing else '新增'} {path}")
             continue
-        count = deploy_to(os.path.join(DIST, dist_name(mod_dir)), target)
+        count, changed = deploy_to(os.path.join(DIST, dist_name(mod_dir)), target)
         log.info(f"[部署] {mod_dir} -> {os.path.basename(target)}/（{count} 个文件）")
+        # 译文没变就不动版本号：本体升级但汉化无需变动时 meta.ini 保持原样
         name = base_mod_name(target, upstream.get(mod_dir))
         base = os.path.join(root, name) if root and name else None
-        if base and os.path.isdir(base):
+        if not changed:
+            log.info(f"[版本] {os.path.basename(target)}: 内容未变，保留原版本号")
+        elif base and os.path.isdir(base):
             sync_version(target, base)
         else:
             log.debug("[版本] %s: 找不到本体目录，跳过", os.path.basename(target))
@@ -522,6 +528,9 @@ def _self_check() -> None:
                 raw = file.read()
             assert b"modid=0" in raw, "只改 version 行"
             assert raw.count(b"\n") == raw.count(b"\r\n"), "CRLF 不能变成 LF"
+            # 内容变才计 change；第二次部署相同内容必须归零，否则会误改版本号
+            assert deploy_to(base, target) == (1, 1)
+            assert deploy_to(base, target) == (1, 0)
             os.remove(os.path.join(base, "meta.ini"))
             sync_version(target, base)
             assert read_version(os.path.join(target, "meta.ini")) == "2.0", "本体无 version 时不碰"
