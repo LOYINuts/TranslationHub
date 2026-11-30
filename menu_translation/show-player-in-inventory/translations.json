@@ -31,7 +31,7 @@
   "$SPII_HideApparelPreviewItemsTT": "用“服装预览”在角色身上试穿时隐藏物品卡片与 3D 模型，以免挡住试穿效果。",
   "$SPII_SliderScale": "大小",
   "$SPII_ResetCamera": "重置镜头",
-  "$SPII_ResetCameraTT": "将镜头恢复到初始位置。显示角色的菜单打开时可用。",
+  "$SPII_ResetCameraTT": "将视野、偏移和俯仰恢复为默认值。",
   "$SPII_Advanced": "高级",
   "$SPII_Adjust": "调整",
   "$SPII_ShowControls": "显示控制说明",
@@ -51,8 +51,8 @@
   "$SPII_ResetDoubleClick": "重置镜头（双击）",
   "$SPII_MoreControls": "更多控制",
   "$SPII_Confirm": "确认",
-  "$SPII_StartFov": "初始视野",
-  "$SPII_StartFovTT": "菜单打开时的视野角度。用镜头控制所做的更改会持续到菜单关闭。",
+  "$SPII_StartFov": "视野",
+  "$SPII_StartFovTT": "镜头显示角色的远近程度。数值越低越近，透视更自然。用镜头控制所做的更改会持续到菜单关闭。",
   "$SPII_Menus": "菜单",
   "$SPII_Containers": "容器",
   "$SPII_HideItemCard": "隐藏物品卡片",
@@ -92,5 +92,9 @@
   "$SPII_TurnOnStop": "停止时转身",
   "$SPII_TurnOnStopTT": "在未暂停的菜单中停止移动后，转身面向镜头。",
   "$SPII_VerticalOffset": "垂直偏移",
-  "$SPII_VerticalOffsetTT": "上下移动角色，调整其在菜单中的取景位置。"
+  "$SPII_VerticalOffsetTT": "上下移动角色，调整其在菜单中的取景位置。",
+  "$SPII_ShowBooks": "书籍",
+  "$SPII_ShowBooksTT": "在世界中阅读书籍、笔记或信件时显示你的角色。",
+  "$SPII_TiltOffset": "俯仰偏移",
+  "$SPII_TiltOffsetTT": "倾斜镜头俯视角色，低于 0 时仰视角色，同时保持取景。"
 }
