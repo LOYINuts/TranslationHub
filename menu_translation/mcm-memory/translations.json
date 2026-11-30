@@ -32,7 +32,7 @@
   "Profile.Delete.Title": "删除配置文件",
   "Profile.Delete.Prompt": "删除 {0} 配置文件？",
   "Profile.Forget.Title": "遗忘已保存设置",
-  "Profile.Forget.Prompt": "将配置文件“{1}”中的 {0} 个 MCM 送入湮灭？",
+  "Profile.Forget.Prompt": "清除配置文件“{1}”中的 {0} 个 MCM？",
   "Profile.Forget.Failed": "无法更新活动配置文件。",
   "Profile.Automation.Backup": "自动备份",
   "Profile.Automation.Restore": "自动恢复",
@@ -198,5 +198,15 @@
   "Profile.Pages.Empty": "未找到页面。请打开或激活 MCM，再刷新。",
   "Profile.Pages.Apply": "应用",
   "Profile.Pages.SaveFailed": "无法保存页面排除设置。更改仍保留在此窗口中。点击“应用”重试。",
-  "HUD.Failure.RecordedMCMsSkipped": "手动备份会跳过已记录的 MCM；如需更新，请重新记录更改"
+  "HUD.Failure.RecordedMCMsSkipped": "手动备份会跳过已记录的 MCM；如需更新，请重新记录更改",
+  "Activity.Clear.Prompt": "清除 {0} 条活动消息？",
+  "Activity.Clear.PromptOne": "清除这 1 条活动消息？",
+  "Activity.Clear.Title": "清除消息",
+  "Activity.Delete.Failed": "无法保存更新后的活动历史，请重试。",
+  "Activity.Delete.Tooltip": "删除这条活动记录。",
+  "Profile.Automation.CaptureKey": "捕获键",
+  "Profile.Automation.OnlyWithKey": "仅按住捕获键时捕获",
+  "Profile.Automation.OnlyWithKey.Tooltip": "更改 MCM 选项或确认对话框时按住捕获键，才会捕获该更改。",
+  "Profile.Automation.SkipWithKey": "按住捕获键跳过捕获",
+  "Profile.Automation.SkipWithKey.Tooltip": "更改 MCM 选项或确认对话框时按住捕获键，即可跳过该更改。"
 }
