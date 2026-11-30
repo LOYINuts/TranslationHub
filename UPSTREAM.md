@@ -95,7 +95,6 @@
 | `other_translation/oblivion-interaction-icons` | `Vel'dun UI/SKSE/Plugins/DynamicStringDistributor/skymoji.esp/SKMJPerk_skymojifurniture.json` |
 | `other_translation/oblivion-interaction-icons` | `Vel'dun UI/SKSE/Plugins/DynamicStringDistributor/skyrim.esm/SKMJ_skyrimvampfeed.json` |
 | `other_translation/oblivion-interaction-icons` | `Vel'dun UI/SKSE/Plugins/DynamicStringDistributor/skyrim.esm/SKMJ_skyrimwolffeed.json` |
-| `other_translation/outfit-distributor` | `Outfit Distributor SKSE/SKSE/Plugins/OutfitDist/Localization/en.json` |
 | `other_translation/risas` | `Risas All In One Menu/SKSE/Plugins/RisaAllInOneMenu/Translations/en.json` |
 | `other_translation/risas` | `Risas All In One Menu/SKSE/Plugins/RisaUI/Translations/en.json` |
 | `other_translation/romantasy` | `Romantasy - An Elegant Romance System/Magelight/Romantasy/js/strings.js` |

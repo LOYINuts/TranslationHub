@@ -534,13 +534,6 @@ source = "Viny Mods/Quick Swap/Language.json"
 output = "Viny Mods/Quick Swap/Language_zh.json"
 
 [[json]]
-dir = "other_translation/outfit-distributor"
-source = "SKSE/Plugins/OutfitDist/Localization/en.json"
-upstream = "Outfit Distributor SKSE/SKSE/Plugins/OutfitDist/Localization/en.json"
-output = "SKSE/Plugins/OutfitDist/Localization/zh-cn.json"
-package = "SKSE/Plugins/OutfitDist/Localization/zh-cn.json"
-
-[[json]]
 dir = "menu_translation/dodge-for-all"
 source = "SKSE/Plugins/Stats Tracker/Localization/DodgeAll.json"
 upstream = "Dodge for all/SKSE/Plugins/Stats Tracker/Localization/DodgeAll.json"
