@@ -85,7 +85,7 @@
   "$RACE_PresetPick": "选择一个预设以载入。",
   "$RACE_PresetPlugins": "个插件",
   "$RACE_PresetPortraitCrashed": "生成此肖像时游戏崩溃，已跳过。右键可重试。",
-  "$RACE_PresetPortraitRetry": "重新生成肖像",
+  "$RACE_PresetPortraitRetry": "重新生成此肖像",
   "$RACE_PresetPortraitsInRaceMenu": "在 RaceMenu 的「预设」标签页中生成肖像。",
   "$RACE_PresetRaces": "种族",
   "$RACE_PresetRename": "重命名",

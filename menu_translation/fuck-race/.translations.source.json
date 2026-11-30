@@ -76,7 +76,7 @@
       "$RACE_PresetPick": "Pick a preset to load it.",
       "$RACE_PresetPlugins": "plugins",
       "$RACE_PresetPortraitCrashed": "The game crashed while making this portrait, so it's skipped. Right-click to try again.",
-      "$RACE_PresetPortraitRetry": "Try Portrait Again",
+      "$RACE_PresetPortraitRetry": "Remake Portrait",
       "$RACE_PresetPortraitsInRaceMenu": "Generate portraits in RaceMenu's Presets tab.",
       "$RACE_PresetRaces": "Races",
       "$RACE_PresetRename": "Rename",
