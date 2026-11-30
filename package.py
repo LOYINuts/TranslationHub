@@ -5,7 +5,9 @@
 
 产物落到 dist/<mod>/；要 dist/<mod>.7z 就加 --archive。
 打包后还会同步一份到 MO2 里对应的汉化目录（`--no-deploy` 可关），
-并把汉化目录 meta.ini 的 `version=` 改成与本体一致。
+并把汉化目录 meta.ini 的 `version=` 改成与本体一致；
+随后把汉化目录直接压成 7z（排除 meta.ini）放进 MO2 mods 旁的「汉化发布包」
+（`--no-archive` 可关，没装 7-Zip 时只警告）。
 汉化目录名默认从 upstream 的 MO2 目录名推导（`<目录> 汉化` / `<目录> 和光汉化`），
 推不出来或对上多个时在 `mods.toml` 条目里写 `deploy = "<目录名>"` 指定。
 
@@ -72,14 +74,16 @@ def dist_name(mod_dir: str) -> str:
 HAN_SUFFIXES = (" 和光汉化", " 汉化")
 
 
-def load_deploy_meta() -> tuple[str | None, dict[str, str | bool], dict[str, str]]:
-    """MO2 mods 根目录、deploy 覆盖表、各模组 upstream 的 MO2 目录名。
+def load_deploy_meta() -> tuple[str | None, dict[str, str | bool], dict[str, str], str | None]:
+    """MO2 mods 根目录、deploy 覆盖表、各模组 upstream 的 MO2 目录名、发布包目录。
 
     `deploy` 写目录名 = 指定落点，写 `false` = 不部署（如自己维护 FOMOD 的模组）。
+    发布包目录只取 `[upstream] archive_root`，没配就不归档。
     """
     with open(os.path.join(REPO, "mods.toml"), "rb") as file:
         data = tomllib.load(file)
-    roots = data.get("upstream", {}).get("local_roots", [])
+    meta = data.get("upstream", {})
+    roots = meta.get("local_roots", [])
     deploy: dict[str, str | bool] = {}
     upstream: dict[str, str] = {}
     for kind in ("line", "json", "qt"):
@@ -89,7 +93,7 @@ def load_deploy_meta() -> tuple[str | None, dict[str, str | bool], dict[str, str
             target = item.get("upstream")
             if target and not target.startswith(("http://", "https://")):
                 upstream.setdefault(item["dir"], target.split("/")[0])
-    return (roots[0] if roots else None), deploy, upstream
+    return (roots[0] if roots else None), deploy, upstream, meta.get("archive_root")
 
 
 def resolve_deploy(mod_dir: str, root: str | None, deploy: dict[str, str | bool],
@@ -285,6 +289,28 @@ def find_seven_zip() -> str | None:
     return None
 
 
+def archive_root(configured: str | None) -> str | None:
+    """发布包目录：只认 mods.toml 的 archive_root，没配就不归档。"""
+    return configured or None
+
+
+def pack_deployed(target: str, dest_dir: str, name: str, seven_zip: str) -> str | None:
+    """把部署好的汉化目录直接压成 7z（排除 meta.ini），不经过中转拷贝。"""
+    os.makedirs(dest_dir, exist_ok=True)
+    path = os.path.join(dest_dir, f"{name}.7z")
+    if os.path.exists(path):
+        os.remove(path)
+    result = subprocess.run(
+        [seven_zip, "a", "-t7z", "-mx=9", path, ".", "-xr!meta.ini"],
+        cwd=target, capture_output=True, check=False,
+    )
+    if result.returncode != 0:
+        log.error("[归档] %s: 7z 失败 %s", name, result.stderr.decode("utf-8", "replace").strip())
+        return None
+    log.info("[归档] %s (%d KB)", path, os.path.getsize(path) // 1024)
+    return path
+
+
 def pack_group(mod_dir: str, items: list[PackItem], archive: bool,
                seven_zip: str | None, dry_run: bool) -> bool:
     """把一个模组的所有产物打到同一个 dist 目录。"""
@@ -345,6 +371,7 @@ def main() -> int:
     parser.add_argument("mods", nargs="*", help="模组目录名或 basename")
     parser.add_argument("--all", action="store_true", help="打包全部已登记模组")
     parser.add_argument("--archive", action="store_true", help="额外压成 dist/<mod>.7z")
+    parser.add_argument("--no-archive", action="store_true", help="部署后不生成汉化发布包")
     parser.add_argument("--list", action="store_true", help="只列出打包计划，不执行")
     parser.add_argument("--skip-build", action="store_true", help="不重新构建，直接用现有产物")
     parser.add_argument("--no-deploy", action="store_true", help="不同步到 MO2 汉化目录")
@@ -368,10 +395,12 @@ def main() -> int:
         log.error("没有匹配的模组")
         return 1
 
-    seven_zip = None if (args.list or not args.archive) else find_seven_zip()
+    seven_zip = None if args.list else find_seven_zip()
     if args.archive and not args.list and not seven_zip:
         log.error("未找到 7z 命令，请安装 7-Zip 或去掉 --archive")
         return 1
+    if not args.list and not seven_zip and not args.no_archive:
+        log.warning("未找到 7z 命令，跳过部署包归档（装 7-Zip 或加 --no-archive）")
 
     if not args.skip_build and not args.list:
         log.info("先构建产物")
@@ -404,7 +433,10 @@ def main() -> int:
         return 1
 
     ok = 0
-    root, deploy, upstream = load_deploy_meta()
+    root, deploy, upstream, archive_dir = load_deploy_meta()
+    publish_dir = None if args.no_archive else archive_root(archive_dir)
+    if not args.list and not publish_dir and not args.no_archive:
+        log.warning("mods.toml 没配 [upstream] archive_root，跳过部署包归档")
     failed_deploy = []
     for mod_dir, items in grouped.items():
         if not pack_group(mod_dir, items, args.archive, seven_zip, args.list):
@@ -445,6 +477,8 @@ def main() -> int:
             sync_version(target, base)
         else:
             log.debug("[版本] %s: 找不到本体目录，跳过", os.path.basename(target))
+        if seven_zip and publish_dir:
+            pack_deployed(target, publish_dir, dist_name(mod_dir), seven_zip)
 
     log.info(f"打包完成：{ok}/{len(grouped)}")
     if failed_deploy:

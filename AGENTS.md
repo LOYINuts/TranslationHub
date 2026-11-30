@@ -51,6 +51,8 @@ URL 走 `UPSTREAM_PROXY`（默认 127.0.0.1:7890，空 = 直连）；`.bsa` 用 
 
 部署默认把 `dist/<name>/` 覆盖到由 `upstream` 推导的 `<目录> 汉化`（或 `和光汉化`），
 例外写 `deploy = "<目录名>"` / `deploy = false`，推不出且没写报错退出（`--list` 只警告）。
+部署后把汉化目录直接压成 `<archive_root>/<dir>.7z`（排除 `meta.ini`，`--no-archive` 可关），
+`archive_root` 只取 `[upstream] archive_root`，没配就不归档。
 
 ## 约定
 

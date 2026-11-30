@@ -841,3 +841,5 @@ package = "SKSE/Plugins/RisaUI/Translations/zh-cn.json"
 
 [upstream]
 local_roots = ["F:/games/MO2data/MYSSE/mods"]
+# 部署后的汉化发布包（7z，排除 meta.ini）放这里；不写则用 mods 旁的「汉化发布包」
+archive_root = "F:/汉化发布"
