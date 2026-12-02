@@ -17,6 +17,7 @@
   "Missing": "已缺失",
   "Not known": "未掌握",
   "None left": "已用完",
+  "Not in inventory": "不在物品栏中",
   "Page {} of {}": "第 {} 页，共 {} 页",
   "Select Page: {}": "选择页：{}",
   "Master": "大师",
@@ -95,6 +96,7 @@
   "0 to turn off animations.": "0 表示关闭动画。",
   "Show the Controls Hint": "显示操作提示",
   "Controls Hint Position": "操作提示位置",
+  "Show Slot Name": "显示槽位名称",
   "Show Slot Key": "显示槽位按键",
   "Show Slot Key if a controller is detected": "检测到手柄时显示槽位按键",
   "Show Hand": "显示手部",
@@ -143,6 +145,7 @@
   "Controls Hint": "操作提示",
   "Reset Display To Defaults": "重置显示为默认值",
   "Enable Pages": "启用分页",
+  "Page 2 and beyond are not saved while Pages is off or decreased.": "关闭或调低分页时，第 2 页及之后的页面不会被保存。",
   "Number of Pages": "页数",
   "Next Page:": "下一页：",
   "Previous Page:": "上一页：",
@@ -169,6 +172,8 @@
   "Controller: {}": "手柄：{}",
   "Click, then press the new controller button.": "先点击，再按下新的手柄按键。",
   "Click, then press the new keyboard or mouse button.": "先点击，再按下新的键盘或鼠标按键。",
+  "Not bound": "未绑定",
+  "Key {}": "按键 {}",
   "Unbind": "解除绑定",
   "Could not write the settings file - see OrbitMenu.log.": "无法写入设置文件——请查看 OrbitMenu.log。"
 }
