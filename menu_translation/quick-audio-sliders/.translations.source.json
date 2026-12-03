@@ -1,0 +1,34 @@
+{
+  "_comment": "由 sync_translation.py 维护，请勿手改。记录上次确认时每个已翻译键的英文原文。",
+  "sources": {
+    "line:menu_translation/quick-audio-sliders:interface/translations/QuickAudioSliders_ENGLISH.txt": {
+      "$QAS_ColAge": "Ago",
+      "$QAS_ColMod": "Mod",
+      "$QAS_ColSlider": "Slider",
+      "$QAS_ColSound": "Sound",
+      "$QAS_ExtraPageTag": "Extra Sliders",
+      "$QAS_Footer": "Changes apply immediately and are saved.",
+      "$QAS_Global": "All Sounds (global)",
+      "$QAS_GlobalHeading": "Global",
+      "$QAS_ModsPageEmpty": "No mod qualified (needs at least MinSounds eligible sound descriptors).",
+      "$QAS_ModsPageHint": "Extra sliders for mods that have no volume slider of their own.",
+      "$QAS_NoCategories": "No sound categories with a menu slider found in this load order.",
+      "$QAS_NoRoots": "No root sound categories found; the global slider has no effect.",
+      "$QAS_NoSlider": "none (global only)",
+      "$QAS_NowPlayingEmpty": "No sound was requested in the last two minutes.",
+      "$QAS_NowPlayingHint": "Sounds the game requested since you entered this place, each with the slider that controls it: loops first, then single sounds from the last two minutes.",
+      "$QAS_NowPlayingLimits": "A listed loop may have stopped since. Voice lines and music started by file name are not listed.",
+      "$QAS_OtherMods": "Other Mods",
+      "$QAS_Reset": "Reset",
+      "$QAS_ResetAll": "Reset All",
+      "$QAS_ResetAllConfirm": "Confirm?",
+      "$QAS_ResetAllTip": "Resets all sliders on both pages.",
+      "$QAS_ResetTip": "Reset to %.0f%% (plugin default)",
+      "$QAS_SectionLoops": "Loops",
+      "$QAS_SectionSingle": "Single sounds",
+      "$QAS_VanillaGame": "Vanilla Game",
+      "$QAS_Waiting": "Waiting for game data to load..."
+    }
+  },
+  "version": 1
+}

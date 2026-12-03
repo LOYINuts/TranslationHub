@@ -844,3 +844,11 @@ upstream = "Extended Tween Menu/interface/translations/ExtendedTweenMenu_english
 output = "interface/translations/ExtendedTweenMenu_chinese.txt"
 sep = "\t"
 encoding = "utf-8"
+
+[[line]]
+dir = "menu_translation/quick-audio-sliders"
+source = "interface/translations/QuickAudioSliders_ENGLISH.txt"
+upstream = "Quick Audio Sliders/Interface/Translations/QuickAudioSliders_ENGLISH.txt"
+output = "interface/translations/QuickAudioSliders_CHINESE.txt"
+sep = "\t"
+encoding = "utf16-le-bom"
