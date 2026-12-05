@@ -143,7 +143,6 @@
   "Slot Name Position": "槽位名称位置",
   "Spacing": "间距",
   "0 to turn off animations.": "0 表示关闭动画。",
-  "1 is off. I do not recommend 0.30 or lower, it can mess up physics and mods like HDT-SMP.": "1 表示关闭；不建议用 0.30 或更低的值，可能搞坏物理效果和 HDT-SMP 之类的模组。",
   "Advanced Highlight Colours": "高级高亮颜色",
   "Animation Speed": "动画速度",
   "EQ": "EQ",
@@ -175,5 +174,6 @@
   "Not bound": "未绑定",
   "Not in inventory": "不在物品栏中",
   "Page 2 and beyond are not saved while Pages is off or decreased.": "关闭或调低分页时，第 2 页及之后的页面不会被保存。",
-  "Show Slot Name": "显示槽位名称"
+  "Show Slot Name": "显示槽位名称",
+  "I do not recommend lower than 0.30, it can mess up physics and mods like HDT-SMP.": "不建议低于 0.30，可能搞坏物理效果和 HDT-SMP 之类的模组。"
 }

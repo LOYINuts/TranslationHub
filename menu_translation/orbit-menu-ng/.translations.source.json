@@ -62,6 +62,7 @@
       "Highlighted Slot Border Colour": "Highlighted Slot Border Colour",
       "Hold to open:": "Hold to open:",
       "Hover over an item in the Inventory menu or a spell in the Magic menu, then press a slot key to assign it.": "Hover over an item in the Inventory menu or a spell in the Magic menu, then press a slot key to assign it.",
+      "I do not recommend lower than 0.30, it can mess up physics and mods like HDT-SMP.": "I do not recommend lower than 0.30, it can mess up physics and mods like HDT-SMP.",
       "Icon": "Icon",
       "Inactive Colour": "Inactive Colour",
       "Inventory Interface Information Injector not installed!": "Inventory Interface Information Injector not installed!",

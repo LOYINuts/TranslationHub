@@ -162,7 +162,7 @@
   "Reset Pages To Defaults": "Reset Pages To Defaults",
   "Enable Slow Motion": "Enable Slow Motion",
   "Time Speed": "Time Speed",
-  "1 is off. I do not recommend 0.30 or lower, it can mess up physics and mods like HDT-SMP.": "1 is off. I do not recommend 0.30 or lower, it can mess up physics and mods like HDT-SMP.",
+  "I do not recommend lower than 0.30, it can mess up physics and mods like HDT-SMP.": "I do not recommend lower than 0.30, it can mess up physics and mods like HDT-SMP.",
   "Fade In": "Fade In",
   "0 is off": "0 is off",
   "Fade Out": "Fade Out",

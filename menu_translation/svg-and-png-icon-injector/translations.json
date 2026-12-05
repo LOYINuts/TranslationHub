@@ -139,5 +139,12 @@
   "Other.RecentLootIconScale": "最近战利品图标大小",
   "Presets.ItemColored": "彩色",
   "Presets.ItemVivid": "鲜艳",
-  "Presets.PaperMap": "纸质地图"
+  "Presets.PaperMap": "纸质地图",
+  "MapTints.sLocalCivic": "城区",
+  "MapTints.sLocalDungeons": "地下城",
+  "MapTints.sLocalHomes": "住宅",
+  "MapTints.sLocalLairs": "巢穴与营地",
+  "MapTints.sLocalOutside": "户外",
+  "MapTints.sLocalShops": "客栈与商店",
+  "MapTints.sLocalWork": "工作场所"
 }

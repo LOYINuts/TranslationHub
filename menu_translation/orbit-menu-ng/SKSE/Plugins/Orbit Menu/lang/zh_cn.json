@@ -162,7 +162,7 @@
   "Reset Pages To Defaults": "重置分页为默认值",
   "Enable Slow Motion": "启用慢动作",
   "Time Speed": "时间速度",
-  "1 is off. I do not recommend 0.30 or lower, it can mess up physics and mods like HDT-SMP.": "1 表示关闭；不建议用 0.30 或更低的值，可能搞坏物理效果和 HDT-SMP 之类的模组。",
+  "I do not recommend lower than 0.30, it can mess up physics and mods like HDT-SMP.": "不建议低于 0.30，可能搞坏物理效果和 HDT-SMP 之类的模组。",
   "Fade In": "淡入",
   "0 is off": "0 表示关闭",
   "Fade Out": "淡出",
