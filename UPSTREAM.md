@@ -75,6 +75,7 @@
 | `menu_translation/trick-death` | `Trick Death - A checkpoint and respawn system/Viny Mods/Trick Death/Localization/DeathMessages.json` |
 | `menu_translation/trick-death` | `Trick Death - A checkpoint and respawn system/Viny Mods/Trick Death/Localization/en.json` |
 | `other_translation/custom-markers` | `Custom Markers - Map - Mini Radar - Beacons/SKSE/Plugins/Translations/CustomMarkers_en.txt` |
+| `menu_translation/notification-tweaks` | `Notification Tweaks/interface/translations/NotificationTweaks_ENGLISH.txt` |
 | `other_translation/eslifer` | `https://raw.githubusercontent.com/MaskPlague/ESLifier/main/eslifier_translation.ts` |
 | `other_translation/modex` | `Modex - A Mod Explorer Menu (AddItemMenu)/Interface/Modex/language/english.json` |
 | `other_translation/music-conductor` | `Music Conductor/SKSE/Plugins/translations/MusicConductor_en.txt` |
