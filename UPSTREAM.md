@@ -46,7 +46,6 @@
 | `menu_translation/more-ragdoll` | `More Ragdoll Control/Viny Mods/More Ragdoll/Language.json` |
 | `menu_translation/my-precious` | `My Precious...es - Multiple Rings SKSE/interface/translations/MyPreciouses_ENGLISH.txt` |
 | `menu_translation/my-precious` | `MyPreciouses - MCM Addon/MCM/Config/MyPreciouses/config.json` |
-| `menu_translation/notification-tweaks` | `Notification Tweaks/interface/translations/NotificationTweaks_ENGLISH.txt` |
 | `menu_translation/npc-senses` | `NPC Senses/Viny Mods/NPC Senses/Language.json` |
 | `menu_translation/npc-stats-editor` | `NPC Stats Editor/Viny Mods/NPC Stats Editor/Language.json` |
 | `menu_translation/nve` | `NPC Visual Editor - NVE/Viny Mods/NPC Visual/Language.json` |
