@@ -676,6 +676,14 @@ encoding = "utf-8"
 package = "SKSE/Plugins/ReticleArcs/Translation.ini"
 
 [[line]]
+dir = "menu_translation/dynamic-wards-ng"
+source = "Interface/Translations/DynamicWards_ENGLISH.txt"
+upstream = "Dynamic Wards - Lighting and Mechanics NG/Interface/Translations/DynamicWards_ENGLISH.txt"
+output = "Interface/Translations/DynamicWards_CHINESE.txt"
+sep = "\t"
+encoding = "utf16-le-bom"
+
+[[line]]
 dir = "menu_translation/notification-tweaks"
 source = "interface/translations/NotificationTweaks_ENGLISH.txt"
 upstream = "Notification Tweaks/interface/translations/NotificationTweaks_ENGLISH.txt"
