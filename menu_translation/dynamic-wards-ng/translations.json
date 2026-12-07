@@ -4,7 +4,7 @@
   "$DynamicWards_0FBEE5CA": "（选择一个能力）",
   "$DynamicWards_0FEB3948": "{}: #{}",
   "$DynamicWards_13B27BE1": "冬堡学院",
-  "$DynamicWards_176B617F": "乌鸦鬼婆、女巫与老巫婆。",
+  "$DynamicWards_176B617F": "乌鸦鬼婆、女巫与鬼婆。",
   "$DynamicWards_188D02D2": "斯丹达尔警戒者",
   "$DynamicWards_19DC307E": "默认",
   "$DynamicWards_1B96267C": "其他施法者",
@@ -74,7 +74,7 @@
   "$DynamicWards_8B4EC44F": "为同时带穹顶的常驻结界显示结界强度条。",
   "$DynamicWards_8C0BF4AC": "结界保持原样，沿用游戏本体或其他模组的设定（等级结界这里指的是 Strange Wards）。",
   "$DynamicWards_8C23F4DB": "破法者",
-  "$DynamicWards_8CB9AD17": "透明度",
+  "$DynamicWards_8CB9AD17": "通透度",
   "$DynamicWards_8D4C89D4": "恢复系 100",
   "$DynamicWards_8E3698E7": "旧版圣战者盾牌举起圣战者结界",
   "$DynamicWards_8FD8FE1C": "勾选某个模组，其结界将为所有施法者保留自带外观；未勾选的则取对应等级的颜色。",
@@ -136,7 +136,7 @@
   "$DynamicWards_DA4DC134": "坚固结界术",
   "$DynamicWards_DAE04C65": "关：次级结界为白色，最强的取该颜色。开：反过来。",
   "$DynamicWards_DBF0ED89": "阶梯：",
-  "$DynamicWards_DE1F0406": "不透明度",
+  "$DynamicWards_DE1F0406": "透明度",
   "$DynamicWards_DEEC3F94": "没有找到其他模组的结界。",
   "$DynamicWards_E0125ACE": "病痛者",
   "$DynamicWards_E0473816": "无法读取本模组的一个设置文件（文件名见日志）。在此处的改动仅在本次游戏内有效、不会被保存，该文件保持原样。",
@@ -153,5 +153,5 @@
   "$DynamicWards_F77AD299": "盾牌",
   "$DynamicWards_F8476618": "整个群体共用一个选定的颜色。",
   "$DynamicWards_F99FFB0C": "默认：",
-  "$DynamicWards_FFDCE0A7": "学院的法师：科莱特、德雷维斯、阿内尔、布雷莉娜等。"
+  "$DynamicWards_FFDCE0A7": "学院的法师：柯莱特、德莱维斯、阿内尔、布莱丽娜等。"
 }
