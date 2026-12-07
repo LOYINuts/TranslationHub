@@ -24,6 +24,8 @@ uv run package.py <name>                        # dist/ + 部署到 MO2 汉化�
 `--changed` 不能与其他写命令同用。新模组在 `mods.toml` 加 `[[line]]` / `[[json]]` / `[[qt]]`，
 不要在模组目录放脚本，不要在 Python 里维护模组列表，字段白名单见 `translation-io`。
 专有名词查全局表 `bdd.tsv`（grup / original / traduit，只读）：`rg -N "\tX\t" bdd.tsv`。
+它管人名、地名、装备、技能、派系这类专名；通用 UI 词（Opacity、Ladder 之类）
+按语义自己定，不硬套 bdd 里的整串条目。
 
 ## 上游更新
 
