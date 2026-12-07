@@ -108,5 +108,7 @@
   "$RACE_PresetSortSex": "性别",
   "$RACE_PresetTopFolder": "预设",
   "$RACE_PresetsTitle": "预设",
-  "$RACE_ReplacePresets": "预设浏览器"
+  "$RACE_ReplacePresets": "预设浏览器",
+  "$RACE_PresetBrokenMorph": "此预设的头部所用的 morph 文件并不是面部变形文件，加载它会导致游戏崩溃。请确认这个文件由哪个模组提供：",
+  "$RACE_PresetBrokenMorphShort": "头部文件损坏"
 }

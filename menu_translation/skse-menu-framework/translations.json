@@ -1,12 +1,11 @@
 {
   "ModControlPanel": "模组控制面板",
-  "Options": "选项 \uf0d7",
+  "Options": "选项 ",
   "Options.ResumeGame": "继续游戏",
   "Options.OpenSettings": "打开设置",
   "Options.ManageCategories": "管理分类",
   "Options.RestoreArchivedMenus": "恢复已归档的菜单",
   "Options.NoArchivedMenus": "没有已归档的菜单",
-
   "Menu.Category": "选择分类",
   "Menu.Reorder": "拖到模组上可调整顺序，拖到分类上可移到该分类末尾。",
   "Menu.Reorder.Before": "之前：",
@@ -19,7 +18,6 @@
   "Menu.Archive.Confirm": "你确定要归档此菜单吗？",
   "Menu.Archive.Yes": "归档",
   "Menu.Archive.No": "取消",
-
   "Categories.Uncategorized": "未分类",
   "Categories.Create": "新建分类...",
   "Categories.Manage.Title": "分类",
@@ -34,7 +32,6 @@
   "Categories.Empty": "还没有任何分类。",
   "Categories.Error.Name": "请输入非空且未被占用的分类名称。",
   "Categories.Error.Save": "无法保存更改。请查看框架日志。",
-
   "Gamepad.Navigate": "导航",
   "Gamepad.Actions": "操作",
   "Gamepad.Adjust": "调整",
@@ -44,7 +41,6 @@
   "Gamepad.Scroll": "滚动",
   "Gamepad.Back": "返回",
   "Gamepad.ImGuiIconsMissing": "需要 ImGui Icons 才能显示手柄按键提示。",
-
   "Settings.Title": "设置",
   "Settings.MenuStyle": "菜单样式：",
   "Settings.ResetWindows": "重置窗口",
@@ -81,5 +77,7 @@
   "Settings.Binding.NoShortcut": "此设备将没有启用的快捷键。\n请确保你有其他方式重新打开此菜单。",
   "Settings.Binding.ConfirmConflict": "A 键同时也是手柄的确认按钮。\n启用此快捷键后，选择项目将关闭此菜单。",
   "Settings.Binding.BackConflict": "B 键同时也是手柄的返回按钮。\n启用此快捷键后，返回将关闭整个菜单\n而不是返回上一级。",
-  "Settings.Binding.Continue": "仍要更改"
+  "Settings.Binding.Continue": "仍要更改",
+  "Settings.EnableGamepadNavigation": "启用手柄导航",
+  "Settings.Font.LoadFailed": "无法加载所请求的字体。请尝试更小的字号或更少的字形范围。"
 }

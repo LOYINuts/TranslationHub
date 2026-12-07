@@ -40,6 +40,8 @@
       "$RACE_PortraitsRemake": "Remake Portraits",
       "$RACE_PortraitsStop": "Stop",
       "$RACE_PresetApply": "Apply",
+      "$RACE_PresetBrokenMorph": "This preset's head uses a morph file that isn't a face morph, so loading it would crash the game. Check which mod provides this file:",
+      "$RACE_PresetBrokenMorphShort": "Broken head file",
       "$RACE_PresetCardSize": "How many cards fit a row",
       "$RACE_PresetDamaged": "This preset can't be read. The file is empty or damaged.",
       "$RACE_PresetDamagedShort": "Can't be read",
