@@ -222,5 +222,8 @@
   "$obody_reload_config_tooltip": "已有体型的 NPC 会保持当前体型。",
   "$obody_reload_presets_done": "配置与预设已重新加载。已有体型的 NPC 会保持当前体型。",
   "$obody_reload_presets_failed": "无法读取 BodySlide 预设。先前读取的预设仍在使用。",
-  "$obody_reload_presets_unread": "以下 BodySlide 预设无法读取："
+  "$obody_reload_presets_unread": "以下 BodySlide 预设无法读取：",
+  "$obody_open_menu": "打开 OBody 菜单",
+  "$obody_open_while_running": "游戏菜单打开时无法打开 OBody 菜单。请先关闭它，再重新打开 OBody。",
+  "$obody_section_item": "预设"
 }
