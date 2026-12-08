@@ -42,6 +42,7 @@
 | `menu_translation/log-watcher` | `Log Watcher - Real-time Analysis of SKSE Logs/SKSE/Plugins/LogWatcher/Translation/LogWatcherTranslation.json` |
 | `menu_translation/map-menu-redesigned` | `Map Menu Redesigned/interface/translations/MapMenuRedesigned_english.txt` |
 | `menu_translation/mcm-memory` | `MCM Memory - Settings Backup and Restore/SKSE/Plugins/MCMMemory/Translation/Translation.json` |
+| `menu_translation/menu-studio` | `Menu Studio/Interface/Translations/Menu Studio_ENGLISH.txt` |
 | `menu_translation/more-hud` | `moreHUD SE/AHZmoreHUD.bsa` |
 | `menu_translation/more-ragdoll` | `More Ragdoll Control/Viny Mods/More Ragdoll/Language.json` |
 | `menu_translation/my-precious` | `My Precious...es - Multiple Rings SKSE/interface/translations/MyPreciouses_ENGLISH.txt` |

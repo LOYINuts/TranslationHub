@@ -124,6 +124,14 @@ sep = "\t"
 encoding = "utf16-le-bom"
 
 [[line]]
+dir = "menu_translation/menu-studio"
+source = "Interface/Translations/Menu Studio_ENGLISH.txt"
+upstream = "Menu Studio/Interface/Translations/Menu Studio_ENGLISH.txt"
+output = "Interface/Translations/Menu Studio_CHINESE.txt"
+sep = "\t"
+encoding = "utf16-le-bom"
+
+[[line]]
 dir = "menu_translation/more-hud"
 source = "interface/translations/ahzmorehud_english.txt"
 upstream = "moreHUD SE/AHZmoreHUD.bsa"
