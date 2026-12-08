@@ -78,9 +78,9 @@
   "$SPII_TabOther": "其他",
   "$SPII_TabSettings": "设置",
   "$SPII_AutoAdjustBook": "自动调整书籍模型",
-  "$SPII_AutoAdjustBookTT": "从物品菜单阅读时，把打开的 3D 书籍移开，避免挡住角色（16:9 靠左，更宽的屏幕靠右）。",
+  "$SPII_AutoAdjustBookTT": "把打开的 3D 书籍摆到角色旁边，并按屏幕比例调整位置与大小，从 16:9 到 32:9。",
   "$SPII_BookModel": "书籍模型",
-  "$SPII_BookModelTT": "调整从物品菜单阅读时打开的 3D 书籍的位置与大小。滑动时即可看到变化，下方保持书籍打开。",
+  "$SPII_BookModelTT": "从游戏放置的位置移动并调整打开的 3D 书籍的大小。滑动时即可看到变化，下方保持书籍打开。",
   "$SPII_Etc": "其他",
   "$SPII_HorizontalOffset": "水平偏移",
   "$SPII_HorizontalOffsetTT": "左右移动角色，调整其在菜单中的取景位置。",
@@ -96,5 +96,7 @@
   "$SPII_ShowBooks": "书籍",
   "$SPII_ShowBooksTT": "在世界中阅读书籍、笔记或信件时显示你的角色。",
   "$SPII_TiltOffset": "俯仰偏移",
-  "$SPII_TiltOffsetTT": "倾斜镜头俯视角色，低于 0 时仰视角色，同时保持取景。"
+  "$SPII_TiltOffsetTT": "倾斜镜头俯视角色，低于 0 时仰视角色，同时保持取景。",
+  "$SPII_SeparatePose": "菜单独立姿势",
+  "$SPII_SeparatePoseTT": "菜单中，你的角色会以独立的动画待机站立。他们在世界中正在做的动作——下落、奔跑或游泳——会在菜单关闭时继续。\\n\\n[实验性] - 仅适用于暂停菜单。"
 }
