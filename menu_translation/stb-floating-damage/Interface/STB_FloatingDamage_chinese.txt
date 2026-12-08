@@ -1,0 +1,224 @@
+# UTF-8. English source key, TAB, display text.
+Font	字体
+Enemy placement	敌人位置
+Player placement	玩家位置
+Whose numbers to show	显示谁的数字
+Damage and healing types	伤害与治疗类型
+Icons and outlines	图标与描边
+Critical hits	暴击
+Power attacks	重击
+Headshot integration	爆头集成
+Rise	上升
+Stay in place	原地停留
+Accelerate upward	加速上升
+Arc	弧形
+Fall	下落
+Same as other actors	与其他角色相同
+Hit position	命中位置
+Body	身体
+Head	头部
+Feet	脚部
+Use damage type	使用伤害类型
+Top	顶部
+Bottom	底部
+Center	居中
+Left	左
+Right	右
+Below	下方
+Enable floating numbers	启用浮动数字
+HUD font	HUD 字体
+Number size	数字大小
+Number opacity	数字不透明度
+Time on screen (seconds)	显示时长（秒）
+Motion	运动
+Motion on enemy	敌人数字运动
+Motion on player	玩家数字运动
+Travel distance	移动距离
+Horizontal spread	水平散布
+Starting size multiplier	初始大小倍率
+Shrink to normal size (seconds)	缩回正常大小（秒）
+Anchor override	锚点覆盖
+Horizontal offset (+ right)	水平偏移（+ 向右）
+Vertical offset (+ up)	垂直偏移（+ 向上）
+World height offset (game units)	世界高度偏移（游戏单位）
+Fallback body height (fraction of actor height)	备用身体高度（角色身高比例）
+Follow the moving target	跟随移动目标
+Tracking smoothing (0 = off)	跟踪平滑（0 = 关闭）
+Shrink distant numbers	缩小远处数字
+Full size within (game units)	全尺寸范围（游戏单位）
+Smallest distance multiplier	最小距离倍率
+Player size multiplier	玩家数字大小倍率
+Anchor point	锚点
+Use a fixed screen position in first person	第一人称使用固定屏幕位置
+Screen X	屏幕 X
+Screen Y	屏幕 Y
+Damage	伤害
+Damage dealt by the player	玩家造成的伤害
+Damage taken by the player	玩家受到的伤害
+Include self-inflicted damage	包含自伤
+Followers and player summons	随从与玩家召唤物
+Other NPCs fighting each other	其他 NPC 互相战斗
+Minimum damage to display	显示伤害最小值
+Use a distinct color for damage to player or allies	对玩家或盟友受到的伤害使用不同颜色
+Incoming damage color	受到的伤害颜色
+Healing	治疗
+Healing on player	玩家治疗
+Healing on followers	随从治疗
+Healing on other actors	其他角色治疗
+Minimum healing to display	显示治疗最小值
+Range and repeated effects	范围与持续效果
+Maximum range (game units, 0 = unlimited)	最大范围（游戏单位，0 = 无限）
+Numbers per second for ongoing effects	持续效果每秒显示次数
+Show the first ongoing tick after 0.2 seconds	0.2 秒后显示首次持续跳数
+An ongoing spell or poison adds its ticks together. Lower the rate to show fewer, larger numbers.	持续的法术或毒药会把各次跳数相加。降低频率可显示更少、更大的数字。
+Show this type	显示此类型
+Number color	数字颜色
+Size multiplier	大小倍率
+Type icon	类型图标
+Icon size relative to digits	图标相对数字大小
+Tint the icon	为图标着色
+Icon tint	图标色调
+Group hits from one source (seconds)	合并同一来源的命中（秒）
+Zero shows each hit immediately. Ongoing effects use the tick rate under Whose numbers to show.	设为 0 则每次命中立即显示。持续效果使用「显示谁的数字」下的跳数频率。
+Target anchor	目标锚点
+Show type icons on other actors	在其他角色上显示类型图标
+Show type icons on player	在玩家身上显示类型图标
+Type icon side	类型图标方位
+Type icon alignment	类型图标对齐
+Icon horizontal offset (+ right)	图标水平偏移（+ 向右）
+Icon vertical offset (+ up)	图标垂直偏移（+ 向上）
+Icon opacity	图标不透明度
+Tint type icons with the final number color	用最终数字颜色为类型图标着色
+Contrast	对比度
+Outline text	文字描边
+Text outline width	文字描边宽度
+Text outline strength	文字描边强度
+Outline icons	图标描边
+Icon outline width	图标描边宽度
+Icon outline strength	图标描边强度
+Show critical label	显示暴击标签
+Use number color for label	标签使用数字颜色
+Critical label color	暴击标签颜色
+Critical label size	暴击标签大小
+Critical label opacity	暴击标签不透明度
+Label horizontal offset (+ right)	标签水平偏移（+ 向右）
+Label vertical offset (+ up)	标签垂直偏移（+ 向上）
+Critical number size multiplier	暴击数字大小倍率
+Critical starting size	暴击初始大小
+Use a distinct number color for criticals	暴击使用不同数字颜色
+Critical number color	暴击数字颜色
+Power attack size multiplier	重击数字大小倍率
+Power attack starting size	重击初始大小
+Use a distinct number color for power attacks	重击使用不同数字颜色
+Power attack color	重击颜色
+Label position	标签位置
+Inline	行内
+Automatic	自动
+block	格挡
+Show block tag	显示格挡标签
+block tag icon (none = text)	格挡标签图标（无 = 文字）
+Tint block tag icon	为格挡标签图标着色
+block tag icon tint	格挡标签图标色调
+block tag text	格挡标签文字
+block text color	格挡文字颜色
+block tag size	格挡标签大小
+block number size	格挡数字大小
+Recolor block numbers	重新着色格挡数字
+block number color	格挡数字颜色
+Recolor the damage type icon on block	重新着色格挡时的伤害类型图标
+block damage icon color	格挡伤害图标颜色
+sneak	潜行
+Show sneak tag	显示潜行标签
+sneak tag icon (none = text)	潜行标签图标（无 = 文字）
+Tint sneak tag icon	为潜行标签图标着色
+sneak tag icon tint	潜行标签图标色调
+sneak tag text	潜行标签文字
+sneak text color	潜行文字颜色
+sneak tag size	潜行标签大小
+sneak number size	潜行数字大小
+Recolor sneak numbers	重新着色潜行数字
+sneak number color	潜行数字颜色
+Recolor the damage type icon on sneak	重新着色潜行时的伤害类型图标
+sneak damage icon color	潜行伤害图标颜色
+These controls style hit-location messages from Archery Locational Damage. They do not add headshot detection to vanilla Skyrim.	这些选项用于设置 Archery Locational Damage 的命中部位提示样式；不会为原版天际添加爆头判定。
+Show hit-location tags	显示命中部位标签
+Headshot icon (none = text)	爆头图标（无 = 文字）
+Tint the tag icon	为标签图标着色
+Tag icon tint	标签图标色调
+Tag icon size	标签图标大小
+Tag text (empty = supplied message)	标签文字（留空 = 使用提供的消息）
+Override supplied text color	覆盖提供的文字颜色
+Tag text color	标签文字颜色
+Tag text size	标签文字大小
+Headshot number size	爆头数字大小
+Recolor headshot numbers	重新着色爆头数字
+Headshot number color	爆头数字颜色
+Recolor the damage type icon	重新着色伤害类型图标
+Damage icon color	伤害图标颜色
+Number position	数字位置
+Headshot number anchor	爆头数字锚点
+Additional horizontal number offset	数字额外水平偏移
+Additional upward number offset	数字额外向上偏移
+Additional world height (game units)	额外世界高度（游戏单位）
+Tag position	标签位置
+Attach tag to number	标签跟随数字
+Tag side	标签方位
+Tag alignment	标签对齐
+Separate tag anchor	独立标签锚点
+Tag horizontal offset	标签水平偏移
+Tag upward offset	标签向上偏移
+Tag world height (game units)	标签世界高度（游戏单位）
+Physical	物理
+Fire	火焰
+Frost	冰霜
+Shock	闪电
+Magic	魔法
+Poison	毒素
+Spell absorption	法术吸收
+Bleeding	流血
+Reflection	反弹
+Drowning	溺水
+Game default	游戏默认
+None	无
+Save settings	保存设置
+Saved.	已保存。
+Defaults restored.	已恢复默认设置。
+Could not save settings. See the SKSE log.	无法保存设置。请查看 SKSE 日志。
+Restore defaults	恢复默认设置
+Rescan fonts and icons	重新扫描字体与图标
+Unsaved changes are active now. Save to keep them after exit.	未保存的更改现已生效。保存后退出游戏仍会保留。
+Type	类型
+Preview	预览
+Block	格挡
+Sneak	潜行
+Test on HUD	在 HUD 上测试
+No in-menu sample for this font.	此字体没有菜单内预览样本。
+On enemy	敌人
+On player	玩家
+Number	数字
+Critical label	暴击标签
+CRIT	暴击
+Presets	预设
+Preset	预设
+No presets found.	未找到预设。
+Apply preset	应用预设
+STB original	STB 原版
+Color without icons	彩色无图标
+White without icons	白色无图标
+Color with icons	彩色带图标
+White with icons	白色带图标
+Could not apply preset.	无法应用预设。
+Delete preset	删除预设
+Delete this preset?	删除此预设？
+Confirm deletion	确认删除
+Could not delete preset.	无法删除预设。
+Cancel	取消
+New preset name	新预设名称
+Create preset	创建预设
+Enter a valid preset name.	请输入有效的预设名称。
+Could not create preset. Use a unique name.	无法创建预设。请使用不重复的名称。
+Update selected preset	更新所选预设
+Could not update preset.	无法更新预设。
+Preset updated.	预设已更新。
+Disabled	已禁用
+Headshot	爆头

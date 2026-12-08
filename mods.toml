@@ -235,6 +235,14 @@ output_sep = "\t"
 encoding = "utf16-le-bom"
 
 [[line]]
+dir = "menu_translation/stb-floating-damage"
+source = "Interface/STB_FloatingDamage_english.txt"
+upstream = "STB Floating Damage/Interface/STB_FloatingDamage_english.txt"
+output = "Interface/STB_FloatingDamage_chinese.txt"
+sep = "\t"
+encoding = "utf-8"
+
+[[line]]
 dir = "menu_translation/svg-and-png-icon-injector"
 source = "SKSE/Plugins/Translations/PNGIconInjector_en.txt"
 upstream = "SVG and PNG Icon Injector/SKSE/Plugins/Translations/PNGIconInjector_en.txt"

@@ -66,6 +66,7 @@
 | `menu_translation/skyprompt` | `SkyPrompt/interface/translations/SkyPrompt_ENGLISH.txt` |
 | `menu_translation/start-menu-redesigned` | `Start Menu Redesigned/interface/translations/StartMenuRedesigned_english.txt` |
 | `menu_translation/stats-tracker` | `Stats Tracker Menu - STM/SKSE/Plugins/Stats Tracker/Localization/STM_Localization.json` |
+| `menu_translation/stb-floating-damage` | `STB Floating Damage/Interface/STB_FloatingDamage_english.txt` |
 | `menu_translation/svg-and-png-icon-injector` | `SVG and PNG Icon Injector/SKSE/Plugins/Translations/PNGIconInjector_en.txt` |
 | `menu_translation/tdm` | `True Directional Movement - Modernized Third Person Gameplay/interface/translations/TrueDirectionalMovement_english.txt` |
 | `menu_translation/time-control` | `Time Control/Viny Mods/Time Control/Language.json` |
