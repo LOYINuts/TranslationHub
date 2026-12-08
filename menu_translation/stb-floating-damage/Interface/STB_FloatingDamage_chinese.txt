@@ -170,10 +170,10 @@ Tag upward offset	标签向上偏移
 Tag world height (game units)	标签世界高度（游戏单位）
 Physical	物理
 Fire	火焰
-Frost	冰霜
+Frost	寒霜
 Shock	闪电
 Magic	魔法
-Poison	毒素
+Poison	毒药
 Spell absorption	法术吸收
 Bleeding	流血
 Reflection	反弹
