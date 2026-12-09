@@ -498,5 +498,8 @@
   "Settings.ShowOnWorldMap": "在世界地图显示",
   "Settings.TabBeamsBeacons": "光束与信标",
   "Settings.TabRouteTracking": "路线与追踪",
-  "VersionNotice.Installed": "Custom Markers 已安装 v{}"
+  "VersionNotice.Installed": "Custom Markers 已安装 v{}",
+  "Settings.NameNearbyIndoors": "室内标记附近物体",
+  "Settings.OtherContainers": "其他容器",
+  "Settings.ToggleHUD": "切换 HUD"
 }
