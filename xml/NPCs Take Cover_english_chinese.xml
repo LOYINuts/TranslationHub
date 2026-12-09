@@ -1,0 +1,233 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<SSTXMLRessources>
+  <Params>
+    <Addon>NPCs Take Cover.esp</Addon>
+    <Source>english</Source>
+    <Dest>chinese</Dest>
+    <Version>2</Version>
+  </Params>
+  <Content>
+    <String List="0" Partial="2">
+      <EDID>[00000000]</EDID>
+      <REC>TES4:CNAM</REC>
+      <Source>JaySerpaUnderCover</Source>
+      <Dest>JaySerpaUnderCover</Dest>
+    </String>
+    <String List="0" Partial="2">
+      <EDID>[00000000]</EDID>
+      <REC>TES4:SNAM</REC>
+      <Source>Say no to cheese!</Source>
+      <Dest>向赖皮打法说不！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[05000D6D]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>You afraid to fight me?!</Source>
+      <Dest>不敢跟我打？！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[05000D6E]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Stop that!</Source>
+      <Dest>住手！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[05000D6F]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>You call yourself a warrior?!</Source>
+      <Dest>你也配叫战士？！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[05000D70]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>You call yourself a Nord?!</Source>
+      <Dest>你也配叫诺德人？！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[05000D71]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Ysgramor would be ashamed of you!</Source>
+      <Dest>伊斯格拉默都以你为耻！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[05000D72]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>You are pathetic!</Source>
+      <Dest>真是可悲！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[05000D73]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Come down here and fight, you coward!</Source>
+      <Dest>有种就下来打，你这胆小鬼！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[05000D74]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Come back here!</Source>
+      <Dest>给我回来！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[05000D75]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Coward! Come out and fight me.</Source>
+      <Dest>懦夫！出来跟我打。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[05000801]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Coward! You&apos;re nothing... Nothing!</Source>
+      <Dest>胆小鬼！你什么都不是……什么都不是！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[05000D76]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Magic... Great.</Source>
+      <Dest>魔法……真行。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[05000D78]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Magic is for the weak. You&apos;re weak!</Source>
+      <Dest>魔法是弱者的玩意。你就是个弱者！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[05000D79]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>You can&apos;t hide from me!</Source>
+      <Dest>你躲不掉的！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[05000D7A]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Take cover!</Source>
+      <Dest>快找掩护！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[05000D7B]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Stay under cover!</Source>
+      <Dest>待在掩体后面！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[05000D7C]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Now that&apos;s just sad. Come on, let&apos;s see you put up a fight!</Source>
+      <Dest>这也太惨了。来啊，让我看看你还敢不敢打！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[05000D7D]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Find cover!</Source>
+      <Dest>找掩体！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[05000D7E]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>What a coward...</Source>
+      <Dest>真是个懦夫……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[05000D7F]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Now, that&apos;s just sad...</Source>
+      <Dest>唉，这也太惨了……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[05000D80]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Don&apos;t you dare!</Source>
+      <Dest>你敢！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[05000D81]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Coward!</Source>
+      <Dest>懦夫！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[05000D83]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Come on! Face me as a man!</Source>
+      <Dest>来啊！像个男人一样跟我打！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[05000D82]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Pfff... Milkdrinker!</Source>
+      <Dest>嘁……奶娃子！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[05000D77]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Urgh... I hate archers...</Source>
+      <Dest>呃……我恨弓箭手……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[05000D84]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I hate archers!</Source>
+      <Dest>我恨死弓箭手了！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[05000D85]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Get down here! Come on!</Source>
+      <Dest>给我下来！来啊！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[05000D86]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Urgh...</Source>
+      <Dest>呃……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[05000D88]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I can smell your shame!</Source>
+      <Dest>我都能闻到你的耻辱！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[05000D89]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Milk drinker!</Source>
+      <Dest>奶娃子！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[05000D8A]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Someone take out that mage!</Source>
+      <Dest>谁去把那个法师干掉！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[05000D8B]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>A coward hides. A true warrior does not!</Source>
+      <Dest>懦夫才会躲，真正的战士不会！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[05000800]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Scatter and get behind cover!</Source>
+      <Dest>散开，躲到掩体后面！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[05000D8D]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Come out and face me like a man!</Source>
+      <Dest>出来！像个男人一样面对我！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[05000802]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>You dirty, filching lizard!</Source>
+      <Dest>你这肮脏的贼蜥蜴！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[05000803]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Dirty filching N&apos;wah...</Source>
+      <Dest>肮脏的外乡贼……</Dest>
+    </String>
+  </Content>
+</SSTXMLRessources>
