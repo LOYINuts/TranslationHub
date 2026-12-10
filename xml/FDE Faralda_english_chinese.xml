@@ -1619,7 +1619,7 @@
       <EDID>[05000896]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>I once studied Forsworn and Hagraven magic out of curiosity. It is actually quite intriguing - disgusting and savage, but intriguing.</Source>
-      <Dest>出于好奇，我曾研究过弃誓者和哈格拉文的魔法。它确实相当有意思——虽然恶心又野蛮，但就是有意思。</Dest>
+      <Dest>出于好奇，我曾研究过弃誓者和乌鸦鬼婆的魔法。它确实相当有意思——虽然恶心又野蛮，但就是有意思。</Dest>
     </String>
     <String List="2">
       <EDID>[05000897]</EDID>
@@ -3804,7 +3804,7 @@
       <EDID>aaasfaras</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Is that so?</Source>
-      <Dest>是吗？</Dest>
+      <Dest>这样吗？</Dest>
     </String>
     <String List="2">
       <EDID>[05000C04]</EDID>
