@@ -2207,13 +2207,13 @@
       <EDID>[050008A9]</EDID>
       <REC id="2" idMax="3">INFO:NAM1</REC>
       <Source>I can't shake the feeling that it could be a creation of the Aldmer - the Elder Elves, ancestors of all elven kinds.</Source>
-      <Dest>我总觉得，它或许是先祖精灵——所有精灵族的祖先——的造物。</Dest>
+      <Dest>我总觉得，它或许是奥德莫的造物——也就是先祖精灵，所有精灵族的祖先。</Dest>
     </String>
     <String List="2">
       <EDID>[050008A9]</EDID>
       <REC id="3" idMax="3">INFO:NAM1</REC>
       <Source>Ancient folklore mentions that a disaster destroyed the Aldmer and broke them into warring tribes, eventually forming different races.</Source>
-      <Dest>古老传说中，一场灾难毁灭了先祖精灵，将他们分裂成互相对立的部族，最终演化成不同种族。</Dest>
+      <Dest>古老传说中，一场灾难毁灭了奥德莫，将他们分裂成互相对立的部族，最终演化成不同种族。</Dest>
     </String>
     <String List="2">
       <EDID>[050008AC]</EDID>
@@ -3582,7 +3582,7 @@
       <EDID>[05000A55]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>My Bosmeri legs are faster than theirs, so they sent me ahead for you. Please, hurry - they need us now!</Source>
-      <Dest>我们木精灵的腿脚比他们快，所以他们让我先来找你。请快点——他们现在就需要我们！</Dest>
+      <Dest>我们波斯莫的腿脚比他们快，所以他们让我先来找你。请快点——他们现在就需要我们！</Dest>
     </String>
     <String List="2">
       <EDID>[05000A60]</EDID>
