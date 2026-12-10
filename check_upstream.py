@@ -12,7 +12,7 @@
     uv run check_upstream.py --all                  # 所有配了 upstream 的模组
 
 退出码沿用 sync 的语义：0 无差异、1 有差异、2 网络 / 路径 / 写入失败。
-URL 默认走本地代理 http://127.0.0.1:7890，用 UPSTREAM_PROXY 覆盖（空字符串 = 直连）。
+URL 默认走本地代理 http://127.0.0.1:7897，用 UPSTREAM_PROXY 覆盖（空字符串 = 直连）。
 """
 
 import argparse
@@ -27,7 +27,7 @@ import urllib.request
 from config import matches_filter, repo_root, setup_cli_logging
 
 log = logging.getLogger("check_upstream")
-DEFAULT_PROXY = "http://127.0.0.1:7890"
+DEFAULT_PROXY = "http://127.0.0.1:7897"
 DEFAULT_BSARCH = "F:/games/MO2TOOLS/BSArch/BSArch.exe"
 TIMEOUT = 30
 
