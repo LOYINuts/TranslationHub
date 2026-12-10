@@ -876,3 +876,12 @@ upstream = "Quick Audio Sliders/Interface/Translations/QuickAudioSliders_ENGLISH
 output = "interface/translations/QuickAudioSliders_CHINESE.txt"
 sep = "\t"
 encoding = "utf16-le-bom"
+
+[[line]]
+dir = "menu_translation/price-of-defeat"
+source = "SKSE/Plugins/PriceOfDefeat/Translations/english.ini"
+upstream = "Price of Defeat - Alternative Death System SKSE/SKSE/Plugins/PriceOfDefeat/Translations/english.ini"
+output = "SKSE/Plugins/PriceOfDefeat/Translations/chinese.ini"
+sep = " = "
+encoding = "utf-8"
+package = "SKSE/Plugins/PriceOfDefeat/Translations/chinese.ini"
