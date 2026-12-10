@@ -68,3 +68,6 @@ URL 走 `UPSTREAM_PROXY`（默认 127.0.0.1:7890，空 = 直连）；`.bsa` 用 
 
 `xml/` 是 xTranslator 导出的 SST XML，同样不接构建流程：只改 `<String>` 里的 `<Dest>`，
 保留 BOM、缩进与 `&apos;` 等原格式；不建 mods.toml 条目，不用门禁，翻完照常提交推送。
+
+`dialogue_mod_translation/` 只放对话模组的角色理解与专有名词对照（每个模组一个目录），
+同样不接构建流程：不建 mods.toml 条目、不用门禁；术语先查 `bdd.tsv`，模组特有名词写进对照表。

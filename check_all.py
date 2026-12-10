@@ -25,7 +25,6 @@ SELF_CHECKS = (
     ("locale_utils.py", "--self-check"),
     ("build_all.py", "--self-check"),
     ("verify_translation.py", "--self-check"),
-    ("dialogue_mod_translation/translate.py", "--self-check"),
     ("package.py", "--self-check"),
 )
 
