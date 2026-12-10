@@ -1733,7 +1733,7 @@
       <EDID>[05000964]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Oh, look... more snow. You'd think I had grown accustomed to it by now, but an Altmer can never get used to it.</Source>
-      <Dest>哦，看啊……又下雪了。你或许会觉得，到现在我早该习惯了，但一个高等精灵永远都无法适应这样的天气。</Dest>
+      <Dest>哦，看啊……又下雪了。你或许会觉得，到现在我早该习惯了，但一个傲特莫永远都无法适应这样的天气。</Dest>
     </String>
     <String List="2">
       <EDID>[05000965]</EDID>
@@ -2255,7 +2255,7 @@
       <EDID>[050008B8]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>They exemplify everything Tamriel already dislike about the Altmer.</Source>
-      <Dest>泰姆瑞尔对高精灵的所有反感之处，都在他们身上体现得淋漓尽致。</Dest>
+      <Dest>泰姆瑞尔对傲特莫的所有反感之处，都在他们身上体现得淋漓尽致。</Dest>
     </String>
     <String List="2">
       <EDID>[050008B9]</EDID>
@@ -2297,13 +2297,13 @@
       <EDID>[050008C8]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>I suppose she thought she was the last Altmeri princess or something? She surely sounded like that when she ordered the others around.</Source>
-      <Dest>大概以为自己是最后一位高精灵公主什么的吧？她指挥别人时，口气确实像那么回事。</Dest>
+      <Dest>大概以为自己是最后一位傲特莫公主什么的吧？她指挥别人时，口气确实像那么回事。</Dest>
     </String>
     <String List="2">
       <EDID>[050008CA]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Now that's quite the understatement. Even for an Altmer, she spoke as if she couldn't breathe in anything but enchanted air.</Source>
-      <Dest>这还是轻描淡写了。就算在高精灵里，她也像离了附魔空气就活不了似的。</Dest>
+      <Dest>这还是轻描淡写了。就算在傲特莫里，她也像离了附魔空气就活不了似的。</Dest>
     </String>
     <String List="2">
       <EDID>[050008CC]</EDID>
@@ -2861,7 +2861,7 @@
       <EDID>aayesunfortunatelysome</EDID>
       <REC id="2" idMax="2">INFO:NAM1</REC>
       <Source>Now, that was long before I was born... but many Altmer from Alinor do believe the Thalmor to have saved the world from Mehrunes Dagon.</Source>
-      <Dest>当然，那是我出生前很久的事了……但许多来自艾琳诺的高精灵确实相信，梭默曾把整个世界从梅鲁涅斯·大衮的魔爪下拯救出来。</Dest>
+      <Dest>当然，那是我出生前很久的事了……但许多来自艾琳诺的傲特莫确实相信，梭默曾把整个世界从梅鲁涅斯·大衮的魔爪下拯救出来。</Dest>
     </String>
     <String List="2">
       <EDID>aayouveprovenyourself</EDID>
@@ -2975,7 +2975,7 @@
       <EDID>[0500098B]</EDID>
       <REC id="1" idMax="2">INFO:NAM1</REC>
       <Source>Got you there, didn't I? You must be with our Altmer friend. Don't think I've forgotten what she did to my nephew, boy has scars from his burns now.</Source>
-      <Dest>哈哈，逮到你了吧？你一定是和我们那位高精灵朋友在一起的。我可没忘记她对我侄子做的好事，那小子现在身上还有烧伤的疤痕呢。</Dest>
+      <Dest>哈哈，逮到你了吧？你一定是和我们那位傲特莫朋友在一起的。我可没忘记她对我侄子做的好事，那小子现在身上还有烧伤的疤痕呢。</Dest>
     </String>
     <String List="2">
       <EDID>[0500098B]</EDID>
@@ -3234,7 +3234,7 @@
       <EDID>[050009F7]</EDID>
       <REC id="2" idMax="3">INFO:NAM1</REC>
       <Source>Accused of "dangerous thoughts" by the Altmer supremacists, they were sent to the labor camps in Elsweyr after quick trials.</Source>
-      <Dest>他们被高精灵至上主义者指控犯有“危险思想”，经过草率的审判后，被送往艾斯维尔的劳改营。</Dest>
+      <Dest>他们被傲特莫至上主义者指控犯有“危险思想”，经过草率的审判后，被送往艾斯维尔的劳改营。</Dest>
     </String>
     <String List="2">
       <EDID>[050009F7]</EDID>
@@ -3366,7 +3366,7 @@
       <EDID>[05000A0D]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Good riddance then, I suppose. All the Altmer she's betrayed, all the lives she's ruined... They'll have some small justice.</Source>
-      <Dest>那我想，真是大快人心。所有被她背叛的高精灵，所有被她毁掉的人生……现在总算能讨回一点公道了。</Dest>
+      <Dest>那我想，真是大快人心。所有被她背叛的傲特莫，所有被她毁掉的人生……现在总算能讨回一点公道了。</Dest>
     </String>
     <String List="2">
       <EDID>[05000A0F]</EDID>
@@ -3444,7 +3444,7 @@
       <EDID>[05000A26]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>An Altmer does not give the vow of matrimony lightly, especially for one of her age. This man must be truly special.</Source>
-      <Dest>高精灵不会轻易许下婚誓，尤其到了她这个年纪。这个男人一定非同寻常。</Dest>
+      <Dest>傲特莫不会轻易许下婚誓，尤其到了她这个年纪。这个男人一定非同寻常。</Dest>
     </String>
     <String List="2">
       <EDID>[05000A28]</EDID>
@@ -3528,7 +3528,7 @@
       <EDID>[05000A43]</EDID>
       <REC id="1" idMax="3">INFO:NAM1</REC>
       <Source>My birth name was Arannelya. Named after an Altmer Kinlady from the past - an attempt by my grandfather to cling to ancient glories.</Source>
-      <Dest>我的本名是艾兰娜莉亚——取自古代一位高精灵女领主，那是祖父妄图抓住昔日荣光的徒劳之举。</Dest>
+      <Dest>我的本名是艾兰娜莉亚——取自古代一位傲特莫女领主，那是祖父妄图抓住昔日荣光的徒劳之举。</Dest>
     </String>
     <String List="2">
       <EDID>[05000A43]</EDID>
@@ -3702,7 +3702,7 @@
       <EDID>[05000A92]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>But Comrade Elenwen remained true to the Eagle all along. She sheltered me, taught me true Altmeri honor. I am better because of her.</Source>
-      <Dest>爱琳温同志始终忠于梭默。她庇护了我，教导我何为真正的高精灵荣耀。我因她而变得更好。</Dest>
+      <Dest>爱琳温同志始终忠于梭默。她庇护了我，教导我何为真正的傲特莫荣耀。我因她而变得更好。</Dest>
     </String>
     <String List="2">
       <EDID>[05000A94]</EDID>
