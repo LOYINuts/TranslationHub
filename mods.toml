@@ -884,4 +884,7 @@ upstream = "Price of Defeat - Alternative Death System SKSE/SKSE/Plugins/PriceOf
 output = "SKSE/Plugins/PriceOfDefeat/Translations/chinese.ini"
 sep = " = "
 encoding = "utf-8"
-package = "SKSE/Plugins/PriceOfDefeat/Translations/chinese.ini"
+package = [
+    "SKSE/Plugins/PriceOfDefeat/Translations/english.ini",
+    "SKSE/Plugins/PriceOfDefeat/Translations/chinese.ini",
+]
