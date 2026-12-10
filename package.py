@@ -75,7 +75,9 @@ def dist_name(mod_dir: str) -> str:
 HAN_SUFFIXES = (" 和光汉化", " 汉化")
 
 
-def load_deploy_meta() -> tuple[str | None, dict[str, str | bool], dict[str, str], str | None]:
+def load_deploy_meta() -> tuple[
+    str | None, dict[str, str | bool], dict[str, str], str | None
+]:
     """MO2 mods 根目录、deploy 覆盖表、各模组 upstream 的 MO2 目录名、发布包目录。
 
     `deploy` 写目录名 = 指定落点，写 `false` = 不部署（如自己维护 FOMOD 的模组）。
@@ -97,8 +99,12 @@ def load_deploy_meta() -> tuple[str | None, dict[str, str | bool], dict[str, str
     return (roots[0] if roots else None), deploy, upstream, meta.get("archive_root")
 
 
-def resolve_deploy(mod_dir: str, root: str | None, deploy: dict[str, str | bool],
-                   upstream: dict[str, str]) -> str | None:
+def resolve_deploy(
+    mod_dir: str,
+    root: str | None,
+    deploy: dict[str, str | bool],
+    upstream: dict[str, str],
+) -> str | None:
     """找到该模组在 MO2 里的汉化目录；找不到或对上多个就返回 None。"""
     if not root or not os.path.isdir(root):
         return None
@@ -131,7 +137,9 @@ def read_version(meta_path: str) -> str | None:
     """meta.ini 里的 version=；文件或字段缺失就返回 None。"""
     try:
         # newline="" 保住原有的 CRLF，不能依赖默认的通用换行（会把 \r 吃掉）
-        with open(meta_path, encoding="utf-8", errors="surrogateescape", newline="") as file:
+        with open(
+            meta_path, encoding="utf-8", errors="surrogateescape", newline=""
+        ) as file:
             text = file.read()
     except OSError:
         return None
@@ -154,12 +162,20 @@ def sync_version(target: str, base: str) -> None:
     except OSError:
         text = ""
     if re.search(r"^version=", text, re.MULTILINE):
-        text = re.sub(r"^version=[^\r\n]*", f"version={version}", text, count=1, flags=re.MULTILINE)
+        text = re.sub(
+            r"^version=[^\r\n]*",
+            f"version={version}",
+            text,
+            count=1,
+            flags=re.MULTILINE,
+        )
     elif "[General]" in text:
         text = text.replace("[General]", f"[General]\r\nversion={version}", 1)
     else:
         text = f"[General]\r\nversion={version}\r\n" + text
-    with open(path, "w", encoding="utf-8", errors="surrogateescape", newline="") as file:
+    with open(
+        path, "w", encoding="utf-8", errors="surrogateescape", newline=""
+    ) as file:
         file.write(text)
     log.info("[版本] %s: version=%s", os.path.basename(target), version)
 
@@ -184,7 +200,9 @@ def deploy_to(stage: str, target: str) -> tuple[int, int]:
             relative = os.path.relpath(source, stage)
             destination = os.path.join(target, relative)
             os.makedirs(os.path.dirname(destination), exist_ok=True)
-            if not os.path.isfile(destination) or not filecmp.cmp(source, destination, shallow=False):
+            if not os.path.isfile(destination) or not filecmp.cmp(
+                source, destination, shallow=False
+            ):
                 changed += 1
             shutil.copy2(source, destination)
             copied += 1
@@ -206,7 +224,6 @@ def _resolve(cfg, built: str, targets: list[str]) -> list[PackItem]:
     return items
 
 
-
 # 插件按固定文件名读取，不认语言后缀，只放源文件名那一份
 PLUGIN_PREFIXES = ("skse/", "viny mods/", "nemesis_engine/")
 
@@ -215,7 +232,9 @@ def _is_plugin_path(path: str) -> bool:
     return path.replace("\\", "/").lower().startswith(PLUGIN_PREFIXES)
 
 
-def _default_items(built: str, source: str, output: str, mod_dir: str) -> list[PackItem]:
+def _default_items(
+    built: str, source: str, output: str, mod_dir: str
+) -> list[PackItem]:
     """未配 package 时的落点。
 
     落点文件名用**源文件名**，也就是游戏本来就认的那个名字（如 Language.json、
@@ -305,17 +324,28 @@ def pack_deployed(target: str, dest_dir: str, name: str, seven_zip: str) -> str 
         os.remove(path)
     result = subprocess.run(
         [seven_zip, "a", "-t7z", "-mx=9", path, ".", "-xr!meta.ini"],
-        cwd=target, capture_output=True, check=False,
+        cwd=target,
+        capture_output=True,
+        check=False,
     )
     if result.returncode != 0:
-        log.error("[归档] %s: 7z 失败 %s", name, result.stderr.decode("utf-8", "replace").strip())
+        log.error(
+            "[归档] %s: 7z 失败 %s",
+            name,
+            result.stderr.decode("utf-8", "replace").strip(),
+        )
         return None
     log.info("[归档] %s (%d KB)", path, os.path.getsize(path) // 1024)
     return path
 
 
-def pack_group(mod_dir: str, items: list[PackItem], archive: bool,
-               seven_zip: str | None, dry_run: bool) -> bool:
+def pack_group(
+    mod_dir: str,
+    items: list[PackItem],
+    archive: bool,
+    seven_zip: str | None,
+    dry_run: bool,
+) -> bool:
     """把一个模组的所有产物打到同一个 dist 目录。"""
     mod_name = dist_name(mod_dir)
     stage = os.path.join(DIST, mod_name)
@@ -330,11 +360,14 @@ def pack_group(mod_dir: str, items: list[PackItem], archive: bool,
         log.error(f"[失败] {mod_dir}: 没有可打包的产物")
         return False
     missing = [
-        item.built for item in items
+        item.built
+        for item in items
         if not os.path.isfile(os.path.join(REPO, mod_dir, item.built))
     ]
     if missing:
-        log.error(f"[失败] {mod_dir}: 产物缺失 {', '.join(missing)}，先运行 build_all.py")
+        log.error(
+            f"[失败] {mod_dir}: 产物缺失 {', '.join(missing)}，先运行 build_all.py"
+        )
         return False
 
     if os.path.isdir(stage):
@@ -355,12 +388,17 @@ def pack_group(mod_dir: str, items: list[PackItem], archive: bool,
             os.remove(archive_path)
         result = subprocess.run(
             [seven_zip, "a", "-t7z", "-mx=9", archive_path, "."],
-            cwd=stage, capture_output=True, text=True, check=False,
+            cwd=stage,
+            capture_output=True,
+            text=True,
+            check=False,
         )
         if result.returncode != 0:
             log.error(f"[失败] 压缩 {mod_name}: {result.stderr.strip()[:200]}")
             return False
-        log.info(f"[OK] dist/{mod_name}.7z ({os.path.getsize(archive_path) // 1024} KB)")
+        log.info(
+            f"[OK] dist/{mod_name}.7z ({os.path.getsize(archive_path) // 1024} KB)"
+        )
 
     return True
 
@@ -374,10 +412,16 @@ def main() -> int:
     parser.add_argument("mods", nargs="*", help="模组目录名或 basename")
     parser.add_argument("--all", action="store_true", help="打包全部已登记模组")
     parser.add_argument("--archive", action="store_true", help="额外压成 dist/<mod>.7z")
-    parser.add_argument("--no-archive", action="store_true", help="部署后不生成汉化发布包")
+    parser.add_argument(
+        "--no-archive", action="store_true", help="部署后不生成汉化发布包"
+    )
     parser.add_argument("--list", action="store_true", help="只列出打包计划，不执行")
-    parser.add_argument("--skip-build", action="store_true", help="不重新构建，直接用现有产物")
-    parser.add_argument("--no-deploy", action="store_true", help="不同步到 MO2 汉化目录")
+    parser.add_argument(
+        "--skip-build", action="store_true", help="不重新构建，直接用现有产物"
+    )
+    parser.add_argument(
+        "--no-deploy", action="store_true", help="不同步到 MO2 汉化目录"
+    )
     parser.add_argument("--verbose", action="store_true", help="输出 DEBUG 日志")
     parser.add_argument("--self-check", action="store_true", help="运行打包逻辑自检")
     args = parser.parse_args()
@@ -407,7 +451,9 @@ def main() -> int:
 
     if not args.skip_build and not args.list:
         log.info("先构建产物")
-        command = [sys.executable, os.path.join(REPO, "build_all.py")] + [c.dir for c in targets]
+        command = [sys.executable, os.path.join(REPO, "build_all.py")] + [
+            c.dir for c in targets
+        ]
         result = subprocess.run(command, cwd=REPO, check=False)
         if result.returncode != 0:
             log.error("构建失败，终止打包")
@@ -448,13 +494,15 @@ def main() -> int:
         if args.no_deploy:
             continue
         if deploy.get(mod_dir) is False:
-            log.info(f"[{'部署计划' if args.list else '部署'}] {mod_dir}: 跳过（mods.toml 里 deploy = false）")
+            log.info(
+                f"[{'部署计划' if args.list else '部署'}] {mod_dir}: 跳过（mods.toml 里 deploy = false）"
+            )
             continue
         target = resolve_deploy(mod_dir, root, deploy, upstream)
         if not target:
             message = (
                 f"[{'部署计划' if args.list else '部署'}] {mod_dir}: 找不到对应汉化目录，"
-                "请在 mods.toml 里加 deploy = \"<目录名>\""
+                '请在 mods.toml 里加 deploy = "<目录名>"'
             )
             if args.list:
                 log.warning(message)
@@ -502,11 +550,16 @@ def _self_check() -> None:
         DIST = tmp
         log.disabled = True
         try:
-            assert pack_group(
-                "__self_check__",
-                [PackItem("missing.txt", "x/missing.txt")],
-                False, None, False,
-            ) is False
+            assert (
+                pack_group(
+                    "__self_check__",
+                    [PackItem("missing.txt", "x/missing.txt")],
+                    False,
+                    None,
+                    False,
+                )
+                is False
+            )
         finally:
             log.disabled = False
             DIST = saved
@@ -518,9 +571,13 @@ def _self_check() -> None:
             target = os.path.join(tmp, "target")
             os.makedirs(base)
             os.makedirs(target)
-            with open(os.path.join(base, "meta.ini"), "w", encoding="utf-8", newline="") as file:
+            with open(
+                os.path.join(base, "meta.ini"), "w", encoding="utf-8", newline=""
+            ) as file:
                 file.write("[General]\r\nversion=2.0\r\n")
-            with open(os.path.join(target, "meta.ini"), "w", encoding="utf-8", newline="") as file:
+            with open(
+                os.path.join(target, "meta.ini"), "w", encoding="utf-8", newline=""
+            ) as file:
                 file.write("[General]\r\nmodid=0\r\nversion=1.0\r\n")
             sync_version(target, base)
             assert read_version(os.path.join(target, "meta.ini")) == "2.0"
@@ -533,7 +590,9 @@ def _self_check() -> None:
             assert deploy_to(base, target) == (1, 0)
             os.remove(os.path.join(base, "meta.ini"))
             sync_version(target, base)
-            assert read_version(os.path.join(target, "meta.ini")) == "2.0", "本体无 version 时不碰"
+            assert read_version(os.path.join(target, "meta.ini")) == "2.0", (
+                "本体无 version 时不碰"
+            )
             assert base_mod_name("D:/mods/Foo 汉化", None) == "Foo"
             assert base_mod_name("D:/mods/Foo 和光汉化", None) == "Foo"
             assert base_mod_name("D:/mods/Foo 汉化", "Bar") == "Bar"

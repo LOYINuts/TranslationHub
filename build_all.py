@@ -60,6 +60,7 @@ WRITERS = {
     "utf-8": write_utf8,
 }
 
+
 def count_leaves(value):
     """统计嵌套字典和列表中的翻译值。"""
     if isinstance(value, dict):
@@ -70,7 +71,6 @@ def count_leaves(value):
 
 
 # ── 构建函数 ──────────────────────────────────────────────────────────────────
-
 
 
 def render_line_one(cfg: ModConfig, root_dir: str) -> tuple[str, int, set[str]]:
@@ -101,11 +101,15 @@ def render_line_one(cfg: ModConfig, root_dir: str) -> tuple[str, int, set[str]]:
         key, value = split_line(line, cfg.sep)
         if key is not None:
             lookup_key = key.strip()
-            resolved = resolve_key_with_section(lookup_key, current_section, translations)
+            resolved = resolve_key_with_section(
+                lookup_key, current_section, translations
+            )
             if resolved is None:
                 raise ValueError(f"{cfg.dir}: 缺少译文 {lookup_key}")
             translated = translations[resolved]
-            format_issues = translation_format_issues(value, translated, line_based=True)
+            format_issues = translation_format_issues(
+                value, translated, line_based=True
+            )
             if format_issues:
                 raise ValueError(f"{cfg.dir} {lookup_key}: {'; '.join(format_issues)}")
             out_lines.append(f"{key}{cfg.output_sep}{translated}")
@@ -114,7 +118,10 @@ def render_line_one(cfg: ModConfig, root_dir: str) -> tuple[str, int, set[str]]:
         out_lines.append(line)
     return "\r\n".join(out_lines) + "\r\n", len(translations), used
 
-def render_line_group(cfg: ModConfig, root_dir: str) -> tuple[list[tuple[str, str]], int, set[str]]:
+
+def render_line_group(
+    cfg: ModConfig, root_dir: str
+) -> tuple[list[tuple[str, str]], int, set[str]]:
     """Render a configured line-file glob with file-scoped translation keys."""
     mod_path = os.path.join(root_dir, cfg.dir)
     trans_path = os.path.join(mod_path, "translations.json")
@@ -134,20 +141,26 @@ def render_line_group(cfg: ModConfig, root_dir: str) -> tuple[list[tuple[str, st
             if lookup not in translations:
                 raise ValueError(f"Missing translation: {lookup}")
             translated = translations[lookup]
-            issues = translation_format_issues(fields[cfg.value_field], translated, line_based=True)
+            issues = translation_format_issues(
+                fields[cfg.value_field], translated, line_based=True
+            )
             if issues:
                 raise ValueError(f"{lookup}: {'; '.join(issues)}")
             fields[cfg.value_field] = translated
             if cfg.trim_trailing_fields:
-                fields[cfg.value_field + 1:] = [field.rstrip() for field in fields[cfg.value_field + 1:]]
+                fields[cfg.value_field + 1 :] = [
+                    field.rstrip() for field in fields[cfg.value_field + 1 :]
+                ]
             output_lines.append(cfg.sep.join(fields))
             used.add(lookup)
             count += 1
         # glob 模式下产物平铺到 output_root，文件名加 _zh 后缀避免覆盖源文件
         stem, ext = os.path.splitext(os.path.basename(source_path))
         artifacts.append(
-            (os.path.join(output_root, f"{stem}_zh{ext}"),
-             "\r\n".join(output_lines) + "\r\n")
+            (
+                os.path.join(output_root, f"{stem}_zh{ext}"),
+                "\r\n".join(output_lines) + "\r\n",
+            )
         )
     return artifacts, count, used
 
@@ -169,6 +182,8 @@ def build_one(cfg: ModConfig, root_dir: str) -> tuple[int, set[str]]:
     writer(out_path, content)
     log.info(f"[OK] {cfg.dir}: {count} 条 -> {cfg.output}")
     return count, used
+
+
 def flatten_json_values(value, prefix: str = "", out: dict | None = None) -> dict:
     """Flatten nested translation JSON to source paths."""
     out = {} if out is None else out
@@ -187,7 +202,9 @@ def apply_translations_to_json(obj, translations: dict, path: str = ""):
     """Apply a flat path-to-value translation map to nested JSON."""
     if isinstance(obj, dict):
         return {
-            key: apply_translations_to_json(value, translations, f"{path}.{key}" if path else key)
+            key: apply_translations_to_json(
+                value, translations, f"{path}.{key}" if path else key
+            )
             for key, value in obj.items()
         }
     if isinstance(obj, list):
@@ -204,8 +221,12 @@ def iter_json_string_pairs(source, translated, path=""):
             child_path = f"{path}.{key}" if path else key
             yield from iter_json_string_pairs(source[key], translated[key], child_path)
     elif isinstance(source, list) and isinstance(translated, list):
-        for index, (source_item, translated_item) in enumerate(zip(source, translated, strict=False)):
-            yield from iter_json_string_pairs(source_item, translated_item, f"{path}[{index}]")
+        for index, (source_item, translated_item) in enumerate(
+            zip(source, translated, strict=False)
+        ):
+            yield from iter_json_string_pairs(
+                source_item, translated_item, f"{path}[{index}]"
+            )
     elif isinstance(source, str) and isinstance(translated, str):
         yield path, source, translated
 
@@ -218,7 +239,9 @@ def translation_data(jcfg: ModJson, root_dir: str):
         try:
             data = data[jcfg.translation_section]
         except (KeyError, TypeError):
-            raise ValueError(f"Missing translation section: {jcfg.translation_section}") from None
+            raise ValueError(
+                f"Missing translation section: {jcfg.translation_section}"
+            ) from None
     return data
 
 
@@ -236,12 +259,16 @@ def render_json_one(jcfg: ModJson, root_dir: str) -> tuple[object, int, set[str]
     source_data = load_json(src_path)
     flat_translations = flatten_json_values(translations)
     source_flat = flatten_json_values(source_data)
-    expected_keys = {key for key, value in source_flat.items() if isinstance(value, str)}
+    expected_keys = {
+        key for key, value in source_flat.items() if isinstance(value, str)
+    }
     missing = expected_keys - flat_translations.keys()
     if missing:
         raise ValueError(f"Missing translation keys: {sorted(missing)[:10]}")
     translated_data = apply_translations_to_json(source_data, flat_translations)
-    for path, source_value, translated_value in iter_json_string_pairs(source_data, translated_data):
+    for path, source_value, translated_value in iter_json_string_pairs(
+        source_data, translated_data
+    ):
         format_issues = translation_format_issues(source_value, translated_value)
         if format_issues:
             raise ValueError(f"{jcfg.dir} {path}: {'; '.join(format_issues)}")
@@ -258,11 +285,15 @@ def build_json_one(jcfg: ModJson, root_dir: str) -> tuple[int, set[str]]:
     """Build one JSON mod. Returns (translation count, consumed keys)."""
     translated_data, count, used = render_json_one(jcfg, root_dir)
     out_path = os.path.join(root_dir, jcfg.dir, jcfg.output)
-    text = _escape_private_use(json.dumps(translated_data, ensure_ascii=False, indent=2))
+    text = _escape_private_use(
+        json.dumps(translated_data, ensure_ascii=False, indent=2)
+    )
     with open(out_path, "w", encoding="utf-8", newline="\n") as file:
         file.write(text + "\n")
     log.info(f"[OK] {jcfg.dir}: {count} 条 -> {jcfg.output}")
     return count, used
+
+
 def render_qt_one(config: ModQt, root_dir: str) -> tuple[str, int, set[str]]:
     mod_path = os.path.join(root_dir, config.dir)
     source_path = os.path.join(mod_path, config.source)
@@ -302,14 +333,27 @@ def render_qt_one(config: ModQt, root_dir: str) -> tuple[str, int, set[str]]:
 
 def release_qt_qm(ts_path: str, qm_path: str) -> None:
     """ts -> qm 交给 Qt 的 lrelease；找不到就报错，不静默跳过。"""
-    exe = os.environ.get("LRELEASE") or shutil.which("pyside6-lrelease") or shutil.which("lrelease")
+    exe = (
+        os.environ.get("LRELEASE")
+        or shutil.which("pyside6-lrelease")
+        or shutil.which("lrelease")
+    )
     if not exe:
-        raise RuntimeError("未找到 lrelease：uv sync 装 PySide6-Essentials，或设置 LRELEASE")
+        raise RuntimeError(
+            "未找到 lrelease：uv sync 装 PySide6-Essentials，或设置 LRELEASE"
+        )
     result = subprocess.run(
-        [exe, "-silent", ts_path, "-qm", qm_path], capture_output=True, text=True, encoding="utf-8", errors="replace", check=False
+        [exe, "-silent", ts_path, "-qm", qm_path],
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+        errors="replace",
+        check=False,
     )
     if result.returncode != 0:
-        raise RuntimeError(f"lrelease 失败：{result.stderr.strip() or result.stdout.strip()}")
+        raise RuntimeError(
+            f"lrelease 失败：{result.stderr.strip() or result.stdout.strip()}"
+        )
 
 
 def build_qt_one(config: ModQt, root_dir: str) -> tuple[int, set[str]]:
@@ -374,8 +418,12 @@ def unconsumed_keys(declared: set[str], used: set[str]) -> list[str]:
     return sorted(declared - used - containers)
 
 
-def dir_extra_keys(root_dir: str, configs, filters=None,
-                  usage: dict[str, tuple[set[str], set[str]]] | None = None) -> dict[str, list[str]]:
+def dir_extra_keys(
+    root_dir: str,
+    configs,
+    filters=None,
+    usage: dict[str, tuple[set[str], set[str]]] | None = None,
+) -> dict[str, list[str]]:
     """Map each mod directory to declared keys that none of its configs consume.
 
     ponytail: union per directory, so several configs may share one translations.json.
@@ -390,8 +438,15 @@ def dir_extra_keys(root_dir: str, configs, filters=None,
             try:
                 declared = declared_keys(cfg, root_dir)
                 used = used_keys(cfg, root_dir)
-            except (OSError, ValueError, KeyError, TypeError,
-                    json.JSONDecodeError, UnicodeDecodeError, ET.ParseError) as exc:
+            except (
+                OSError,
+                ValueError,
+                KeyError,
+                TypeError,
+                json.JSONDecodeError,
+                UnicodeDecodeError,
+                ET.ParseError,
+            ) as exc:
                 log.debug(f"{cfg.dir} 多余键检查跳过: {exc}")
                 continue
             acc_declared, acc_used = collected.setdefault(cfg.dir, (set(), set()))
@@ -400,7 +455,8 @@ def dir_extra_keys(root_dir: str, configs, filters=None,
     return {
         mod_dir: extra
         for mod_dir, (declared, used) in sorted(usage.items())
-        if matches_filter(mod_dir, filters or ()) and (extra := unconsumed_keys(declared, used))
+        if matches_filter(mod_dir, filters or ())
+        and (extra := unconsumed_keys(declared, used))
     }
 
 
@@ -410,7 +466,9 @@ def build_all(root_dir: str, filters: set[str] | None = None) -> dict:
     all_mods = list(iter_build_tasks())
 
     if filters:
-        all_mods = [(cfg, typ) for cfg, typ in all_mods if matches_filter(cfg.dir, filters)]
+        all_mods = [
+            (cfg, typ) for cfg, typ in all_mods if matches_filter(cfg.dir, filters)
+        ]
 
     total_count = len(all_mods)
     succeeded = []
@@ -432,19 +490,32 @@ def build_all(root_dir: str, filters: set[str] | None = None) -> dict:
                 raise TypeError(f"未知模组类型: {mod_type}")
 
             acc_declared, acc_used = usage.setdefault(cfg.dir, (set(), set()))
-            usage[cfg.dir] = (acc_declared | declared_keys(cfg, root_dir), acc_used | used)
+            usage[cfg.dir] = (
+                acc_declared | declared_keys(cfg, root_dir),
+                acc_used | used,
+            )
 
             if count > 0:
                 succeeded.append(cfg.dir)
                 total_entries += count
             else:
                 skipped.append(cfg.dir)
-        except (OSError, ValueError, KeyError, TypeError, json.JSONDecodeError, UnicodeDecodeError, ET.ParseError) as e:
+        except (
+            OSError,
+            ValueError,
+            KeyError,
+            TypeError,
+            json.JSONDecodeError,
+            UnicodeDecodeError,
+            ET.ParseError,
+        ) as e:
             log.error(f"构建失败 {cfg.dir}: {e}")
             failed.append((cfg.dir, str(e)))
 
     failed_dirs = {mod_dir for mod_dir, _ in failed}
-    for mod_dir, extra in dir_extra_keys(root_dir, [cfg for cfg, _ in all_mods], usage=usage).items():
+    for mod_dir, extra in dir_extra_keys(
+        root_dir, [cfg for cfg, _ in all_mods], usage=usage
+    ).items():
         if mod_dir in failed_dirs:
             continue
         message = f"未使用键 {len(extra)} 个：{', '.join(extra[:5])}"
@@ -489,7 +560,9 @@ def show_stats(root_dir: str):
         if cfg.dir in seen:
             continue
         seen.add(cfg.dir)
-        count = _load_translation_count(os.path.join(root_dir, cfg.dir, "translations.json"))
+        count = _load_translation_count(
+            os.path.join(root_dir, cfg.dir, "translations.json")
+        )
         if count is not None:
             total += count
             print(f"{pad_cjk(cfg.dir, name_w)}{count:<8} {mod_type}")
@@ -497,6 +570,7 @@ def show_stats(root_dir: str):
             print(f"{pad_cjk(cfg.dir, name_w)}{'-':<8} MISS")
     print("-" * 80)
     print(f"{pad_cjk('总计', name_w)}{total:<8}")
+
 
 def _self_check() -> None:
     assert set(WRITERS) == set(WRITE_ENCODINGS), "WRITERS 与 WRITE_ENCODINGS 不同步"
@@ -522,7 +596,10 @@ def _self_check() -> None:
         "label": "根",
     }
     assert count_leaves({"records": ["first", "second"], "one": "third"}) == 3
-    assert apply_translations_to_json(source, {"label": "根"})["section"]["label"] == "nested"
+    assert (
+        apply_translations_to_json(source, {"label": "根"})["section"]["label"]
+        == "nested"
+    )
 
     # dir_extra_keys 复用构建期 usage 时必须与重新渲染得到同一结果
     import tempfile
@@ -531,12 +608,15 @@ def _self_check() -> None:
         os.makedirs(os.path.join(root, "m"))
         with open(os.path.join(root, "m", "en.json"), "w", encoding="utf-8") as file:
             json.dump({"a": "A"}, file)
-        with open(os.path.join(root, "m", "translations.json"), "w", encoding="utf-8") as file:
+        with open(
+            os.path.join(root, "m", "translations.json"), "w", encoding="utf-8"
+        ) as file:
             json.dump({"a": "甲", "extra": "多余"}, file, ensure_ascii=False)
         cfg = ModJson("m", "en.json", "zh.json")
         auto = dir_extra_keys(root, [cfg])
         reused = dir_extra_keys(
-            root, [cfg],
+            root,
+            [cfg],
             usage={cfg.dir: (declared_keys(cfg, root), used_keys(cfg, root))},
         )
         assert auto == reused, (auto, reused)
@@ -550,7 +630,9 @@ def _self_check() -> None:
         with open(os.path.join(lc, "translations.json"), "w", encoding="utf-8") as file:
             json.dump({"a": "甲"}, file, ensure_ascii=False)
         try:
-            render_line_one(ModConfig("lc", "en.txt", "zh.txt", sep="\t", encoding="utf-8"), root)
+            render_line_one(
+                ModConfig("lc", "en.txt", "zh.txt", sep="\t", encoding="utf-8"), root
+            )
         except ValueError:
             pass
         else:
@@ -563,19 +645,27 @@ def _self_check() -> None:
 
 def main():
     parser = argparse.ArgumentParser(
-        description='批量生成模组的中文翻译文件',
+        description="批量生成模组的中文翻译文件",
         formatter_class=argparse.RawDescriptionHelpFormatter,
-        epilog='''
+        epilog="""
 本地门禁 (sync→build→verify, 非零即失败):
   uv run sync_translation.py <mod> --check
   uv run build_all.py --dry-run <mod> && uv run build_all.py <mod> && uv run verify_translation.py <mod>
-'''
+""",
     )
-    parser.add_argument('mods', nargs='*', help='要构建的模组（完整路径或 basename），留空则构建所有')
-    parser.add_argument('--stats', action='store_true', help='统计模组翻译数据，不执行构建')
-    parser.add_argument('--dry-run', action='store_true', help='预检：渲染全部任务但不写文件，失败返回非零')
-    parser.add_argument('--verbose', '-v', action='store_true', help='显示详细日志')
-    parser.add_argument('--self-check', action='store_true', help='运行构建逻辑自检')
+    parser.add_argument(
+        "mods", nargs="*", help="要构建的模组（完整路径或 basename），留空则构建所有"
+    )
+    parser.add_argument(
+        "--stats", action="store_true", help="统计模组翻译数据，不执行构建"
+    )
+    parser.add_argument(
+        "--dry-run",
+        action="store_true",
+        help="预检：渲染全部任务但不写文件，失败返回非零",
+    )
+    parser.add_argument("--verbose", "-v", action="store_true", help="显示详细日志")
+    parser.add_argument("--self-check", action="store_true", help="运行构建逻辑自检")
 
     args = parser.parse_args()
 
@@ -591,7 +681,9 @@ def main():
     global MOD_CONFIGS, JSON_MODS, QT_MODS
     try:
         MOD_CONFIGS, JSON_MODS, QT_MODS = load_repo_configs(root)
-        log.info(f"从 mods.toml 加载配置：{len(MOD_CONFIGS)} line + {len(JSON_MODS)} json + {len(QT_MODS)} qt")
+        log.info(
+            f"从 mods.toml 加载配置：{len(MOD_CONFIGS)} line + {len(JSON_MODS)} json + {len(QT_MODS)} qt"
+        )
     except (OSError, ValueError, tomllib.TOMLDecodeError) as e:
         log.error(f"无法加载 mods.toml: {e}")
         return 1
@@ -603,7 +695,9 @@ def main():
     # 过滤器
     filters = set(args.mods) if args.mods else None
 
-    if filters and not any(matches_filter(cfg.dir, filters) for cfg, _ in iter_build_tasks()):
+    if filters and not any(
+        matches_filter(cfg.dir, filters) for cfg, _ in iter_build_tasks()
+    ):
         log.error(f"未找到模组: {', '.join(sorted(filters))}")
         return 2
 
@@ -612,15 +706,24 @@ def main():
         all_mods = list(iter_build_tasks())
 
         if filters:
-            all_mods = [(cfg, typ) for cfg, typ in all_mods if matches_filter(cfg.dir, filters)]
+            all_mods = [
+                (cfg, typ) for cfg, typ in all_mods if matches_filter(cfg.dir, filters)
+            ]
 
         print(f"预检 {len(all_mods)} 个任务（不写文件）:")
         failed = []
         for cfg, mod_type in all_mods:
             try:
                 used_keys(cfg, root)
-            except (OSError, ValueError, KeyError, TypeError,
-                    json.JSONDecodeError, UnicodeDecodeError, ET.ParseError) as e:
+            except (
+                OSError,
+                ValueError,
+                KeyError,
+                TypeError,
+                json.JSONDecodeError,
+                UnicodeDecodeError,
+                ET.ParseError,
+            ) as e:
                 log.error(f"[预检失败] {cfg.dir}: {e}")
                 failed.append(cfg.dir)
             else:
@@ -640,16 +743,16 @@ def main():
     print(f"跳过: {len(result['skipped'])}")
     print(f"总翻译条目: {result['total_entries']}")
 
-    if result['failed']:
+    if result["failed"]:
         print("\n失败模组:")
-        for mod_dir, error in result['failed']:
+        for mod_dir, error in result["failed"]:
             print(f"  - {mod_dir}: {error}")
 
-    if result['skipped']:
+    if result["skipped"]:
         print("\n跳过模组 (无翻译或文件缺失):")
-        for mod_dir in result['skipped'][:5]:
+        for mod_dir in result["skipped"][:5]:
             print(f"  - {mod_dir}")
-        if len(result['skipped']) > 5:
+        if len(result["skipped"]) > 5:
             print(f"  ... 及其他 {len(result['skipped']) - 5} 个")
 
     print("=" * 60)

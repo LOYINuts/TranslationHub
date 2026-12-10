@@ -37,6 +37,8 @@ def setup_cli_logging(verbose: bool = False) -> None:
         handlers=[logging.StreamHandler(sys.stdout)],
         force=True,
     )
+
+
 def _reject_source_overwrite(mod_dir: str, source: str, output: str) -> None:
     """构建先读源再写产物，两者同路径会静默覆盖英文源。"""
     if os.path.normcase(source) == os.path.normcase(output):
@@ -48,6 +50,7 @@ def _reject_source_overwrite(mod_dir: str, source: str, output: str) -> None:
 @dataclass
 class ModConfig:
     """行分隔文件模组配置（TXT/INI）。"""
+
     dir: str
     source: str
     output: str
@@ -64,9 +67,11 @@ class ModConfig:
             self.output_sep = self.sep if self.sep is not None else "\t"
         _reject_source_overwrite(self.dir, self.source, self.output)
 
+
 @dataclass
 class ModJson:
     """JSON 文件模组配置。"""
+
     dir: str
     source: str
     output: str = ""
@@ -83,6 +88,7 @@ class ModJson:
 @dataclass
 class ModQt:
     """Qt Linguist TS translation configuration."""
+
     dir: str
     source: str
     output: str
@@ -91,6 +97,7 @@ class ModQt:
 
     def __post_init__(self):
         _reject_source_overwrite(self.dir, self.source, self.output)
+
 
 def matches_filter(mod_dir: str, filters) -> bool:
     """No filter = all. Accept full path or basename."""
@@ -112,7 +119,11 @@ def repo_root() -> str:
 def load_repo_configs(root: str | None = None):
     root = root or repo_root()
     return load_configs_from_toml(os.path.join(root, "mods.toml"))
-def load_configs_from_toml(toml_path: str) -> tuple[list[ModConfig], list[ModJson], list[ModQt]]:
+
+
+def load_configs_from_toml(
+    toml_path: str,
+) -> tuple[list[ModConfig], list[ModJson], list[ModQt]]:
     """从 TOML 文件加载模组配置。"""
     with open(toml_path, "rb") as f:
         data = tomllib.load(f)

@@ -12,7 +12,9 @@ from locale_utils import load_json
 
 BASELINE_NAME = ".translations.source.json"
 BASELINE_VERSION = 1
-_COMMENT = "由 sync_translation.py 维护，请勿手改。记录上次确认时每个已翻译键的英文原文。"
+_COMMENT = (
+    "由 sync_translation.py 维护，请勿手改。记录上次确认时每个已翻译键的英文原文。"
+)
 
 
 def baseline_path(mod_path: str) -> str:
@@ -135,7 +137,9 @@ def describe_baseline(
 ) -> list[str]:
     """Human-readable issue lines; no translation values are printed."""
     if not initialized:
-        return ["[未基线] 缺少英文基线；先运行 sync_translation.py <mod> --accept-source 初始化"]
+        return [
+            "[未基线] 缺少英文基线；先运行 sync_translation.py <mod> --accept-source 初始化"
+        ]
     lines = []
     if changed:
         lines.append(f"[变更] {len(changed)} 个已翻译键的英文原文已变化：")
@@ -145,13 +149,17 @@ def describe_baseline(
             lines.append(f"  …还有 {len(changed) - limit} 个")
     if unbaselined:
         names = sorted(unbaselined)
-        lines.append(f"[未基线] {len(names)} 个已翻译键没有基线：{', '.join(names[:limit])}")
+        lines.append(
+            f"[未基线] {len(names)} 个已翻译键没有基线：{', '.join(names[:limit])}"
+        )
         if len(names) > limit:
             lines.append(f"  …还有 {len(names) - limit} 个")
     return lines
 
 
-def baseline_issues(kind: str, cfg, mod_path: str, current: dict[str, str]) -> list[str]:
+def baseline_issues(
+    kind: str, cfg, mod_path: str, current: dict[str, str]
+) -> list[str]:
     """Compare one configured source and return issue lines."""
     if not current:
         return []

@@ -27,6 +27,7 @@ from config import (
     setup_cli_logging,
 )
 from locale_utils import (
+    format_tokens,
     glob_line_sources,
     iter_glob_line_entries,
     load_json,
@@ -35,6 +36,7 @@ from locale_utils import (
     split_line,
 )
 from source_baseline import (
+    baseline_path,
     compare_baseline,
     describe_baseline,
     source_key,
@@ -94,7 +96,11 @@ def find_missing_keys(
         source_keys = {}
         for source_path in glob_line_sources(mod_path, mod_config.source):
             for _line, glob_key, fields in iter_glob_line_entries(
-                source_path, mod_path, mod_config.sep, mod_config.value_field, strict=False
+                source_path,
+                mod_path,
+                mod_config.sep,
+                mod_config.value_field,
+                strict=False,
             ):
                 if glob_key is not None:
                     source_keys[glob_key] = fields[mod_config.value_field].strip()
@@ -128,6 +134,7 @@ def find_missing_keys(
         current[lookup] = en_value
     return missing, trans_keys, current
 
+
 def find_missing_json(
     jcfg: ModJson, mod_path: str
 ) -> tuple[dict[str, str], set[str], dict[str, str]]:
@@ -144,46 +151,107 @@ def find_missing_json(
     return missing, set(trans), current
 
 
+def _qt_messages(cfg: ModQt, mod_path: str) -> list[str]:
+    """列出 Qt TS 里的全部源文，保持文件顺序。"""
+    root = ET.fromstring(read_text(os.path.join(mod_path, cfg.source)))
+    return [
+        "".join(message.find("source").itertext())
+        for message in root.findall(".//message")
+        if message.find("source") is not None
+    ]
+
+
 def find_missing_qt(qcfg: ModQt, mod_path: str):
-    root = ET.fromstring(read_text(os.path.join(mod_path, qcfg.source)))
-    msgs = ["".join(m.find("source").itertext()) for m in root.findall(".//message") if m.find("source") is not None]
+    msgs = _qt_messages(qcfg, mod_path)
     trans_path = os.path.join(mod_path, "translations.json")
     trans = load_json(trans_path) if os.path.exists(trans_path) else {}
     missing = {m: m for m in msgs if m not in trans}
     return missing, set(trans)
 
-def _set_flat_path(root, flat_key: str, value) -> None:
-    """Set dotted/list flat key into nested dict+list."""
+
+def _source_leaf_paths(source, targets: set[str]) -> dict[str, tuple]:
+    """把扁平键映射回源 JSON 的真实结构路径。
+
+    `flatten_json_values` 用点号拼接字典键，源键本身带点时无法再反向
+    split。这里直接遍历源结构，路径由遍历过程产生，键里的点保持原样。
+    同一个扁平键对应多条结构路径时视为歧义，拒绝写入。
+    """
+    found: dict[str, list[tuple]] = {}
+
+    def walk(value, path: tuple, flat: str) -> None:
+        if isinstance(value, dict):
+            for key, child in value.items():
+                child_flat = f"{flat}.{key}" if flat else key
+                child_path = (*path, key)
+                if isinstance(child, str):
+                    if child_flat in targets:
+                        found.setdefault(child_flat, []).append(child_path)
+                else:
+                    walk(child, child_path, child_flat)
+        elif isinstance(value, list):
+            for index, child in enumerate(value):
+                child_flat = f"{flat}[{index}]"
+                child_path = (*path, index)
+                if isinstance(child, str):
+                    if child_flat in targets:
+                        found.setdefault(child_flat, []).append(child_path)
+                else:
+                    walk(child, child_path, child_flat)
+
+    if isinstance(source, str):
+        raise TypeError("源 JSON 根节点是字符串，无法写入嵌套翻译")
+    walk(source, (), "")
+    paths: dict[str, tuple] = {}
+    for key in targets:
+        matches = found.get(key, [])
+        if not matches:
+            raise ValueError(f"无法在源 JSON 中定位键: {key}")
+        if len(matches) > 1:
+            raise ValueError(f"源 JSON 中键路径不唯一: {key}")
+        paths[key] = matches[0]
+    return paths
+
+
+def _set_structured_path(root, path: tuple, value) -> None:
+    """按结构路径写入；类型不匹配时报错，不猜测用户原本想写什么。"""
+    if not path:
+        raise ValueError("空路径无法写入嵌套翻译")
     node = root
-    parts = flat_key.split(".")
-    for i, part in enumerate(parts):
-        tokens: list = [int(c[1:-1]) if c.startswith("[") else c for c in re.findall(r"[^\[\]]+|\[\d+\]", part)]
-        last = i == len(parts) - 1
-        for j, tok in enumerate(tokens):
-            end = last and j == len(tokens) - 1
-            if isinstance(tok, int):
-                while len(node) <= tok:
-                    node.append({} if not end else value)
-                if end:
-                    node[tok] = value
-                else:
-                    if not isinstance(node[tok], (dict, list)):
-                        node[tok] = {}
-                    node = node[tok]
-            else:
-                if end:
-                    node[tok] = value
-                else:
-                    nxt = tokens[j + 1] if j + 1 < len(tokens) else parts[i + 1] if i + 1 < len(parts) else None
-                    want = [] if isinstance(nxt, int) else {}
-                    cur = node.get(tok)
-                    if not isinstance(cur, type(want)):
-                        node[tok] = want
-                    node = node[tok]
+    for depth, part in enumerate(path):
+        last = depth == len(path) - 1
+        next_part = path[depth + 1] if not last else None
+        if isinstance(part, int):
+            if not isinstance(node, list):
+                raise TypeError(f"翻译源结构不匹配（应为列表）: {path}")
+            while len(node) <= part:
+                node.append(None)
+            if last:
+                node[part] = value
+                continue
+            want = [] if isinstance(next_part, int) else {}
+            if node[part] is None:
+                node[part] = want
+            elif not isinstance(node[part], type(want)):
+                raise TypeError(f"翻译源结构不匹配: {path}")
+            node = node[part]
+        else:
+            if not isinstance(node, dict):
+                raise TypeError(f"翻译源结构不匹配（应为对象）: {path}")
+            if last:
+                node[part] = value
+                continue
+            want = [] if isinstance(next_part, int) else {}
+            if part not in node:
+                node[part] = want
+            elif not isinstance(node[part], type(want)):
+                raise TypeError(f"翻译源结构不匹配: {path}")
+            node = node[part]
 
 
 def _nested_shape(translations) -> bool:
-    return isinstance(translations, dict) and any(isinstance(v, (dict, list)) for v in translations.values())
+    return isinstance(translations, dict) and any(
+        isinstance(v, (dict, list)) for v in translations.values()
+    )
 
 
 def sync_translations(
@@ -191,8 +259,13 @@ def sync_translations(
     missing: dict,
     interactive: bool = False,
     section: str | None = None,
+    source_path: str | None = None,
 ) -> set[str]:
-    """Append missing keys with EN placeholder while preserving shared sections."""
+    """Append missing keys with EN placeholder while preserving shared sections.
+
+    嵌套 translations.json 用源 JSON 的结构路径写入，不能把扁平键按点号
+    split，否则源键本身带点时会丢值。
+    """
     trans_path = os.path.join(mod_path, "translations.json")
     translations = load_json(trans_path) if os.path.exists(trans_path) else {}
     target = translations
@@ -200,6 +273,12 @@ def sync_translations(
         if not isinstance(translations, dict):
             raise ValueError(f"翻译源必须是 JSON 对象: {trans_path}")
         target = translations.setdefault(section, {})
+    nested = _nested_shape(target)
+    paths: dict[str, tuple] = {}
+    if nested:
+        if not source_path:
+            raise ValueError("嵌套 translations.json 缺少源 JSON，无法安全写入新键")
+        paths = _source_leaf_paths(load_json(source_path), set(missing))
     added = set()
     for key in sorted(missing):
         if interactive:
@@ -208,8 +287,8 @@ def sync_translations(
             target_value = input("  中文: ").strip() or missing[key]
         else:
             target_value = missing[key]
-        if _nested_shape(target):
-            _set_flat_path(target, key, target_value)
+        if nested:
+            _set_structured_path(target, paths[key], target_value)
         else:
             target[key] = target_value
         added.add(key)
@@ -249,33 +328,73 @@ def translation_values(kind: str, cfg, mod_path: str) -> dict[str, str]:
 
 
 def english_sentence_like(text: str) -> bool:
-    """像普通英文句子；模组名、ID、URL、格式串不算。"""
+    """像需要翻译的普通英文句子；模组名、ID、URL、格式串不算。
+
+    标点不能作为排除条件：绝大多数英文句子都以句号结尾。这里先去掉
+    占位符和标记，再按词数、大小写和 URL/路径/标识符特征判断。
+    """
     if not isinstance(text, str) or len(text) < 15:
         return False
-    words = re.findall(r"[A-Za-z]+", text)
-    if len(words) < 3 or any(char in text for char in ":/|%{}[]=_\\.$"):
+    if re.search(r"[一-鿿]", text):
+        return False
+    if re.search(r"https?://|www\.|[/\\@]", text):
+        return False
+    cleaned = text
+    for token in format_tokens(text):
+        cleaned = cleaned.replace(token, " ")
+    if not re.search(r"\s", cleaned.strip()):
+        return False
+    words = re.findall(r"[A-Za-z]+", cleaned)
+    if len(words) < 3:
+        return False
+    if any(char in cleaned for char in "{}%=_$[]|"):
         return False
     return sum(1 for word in words if word.islower() and len(word) > 2) >= 2
 
 
+def _untranslated_from_values(current: dict[str, str], zh: dict[str, str]) -> list[str]:
+    """译文仍等于英文原文的普通句子键。"""
+    return sorted(
+        key
+        for key, en in current.items()
+        if zh.get(key) == en and english_sentence_like(en)
+    )
+
+
 def untranslated_keys(kind: str, cfg, mod_path: str) -> list[str]:
     """译文仍等于英文原文的普通句子键。"""
-    # shortcut: Qt TS 键即源文且术语多为英文，只有 eslifer 一个配置；需要时再补
-    if kind == "qt":
-        return []
     try:
+        if kind == "qt":
+            trans_path = os.path.join(mod_path, "translations.json")
+            if not os.path.exists(trans_path):
+                return []
+            translations = load_json(trans_path)
+            if not isinstance(translations, dict):
+                return []
+            return sorted(
+                {
+                    message
+                    for message in _qt_messages(cfg, mod_path)
+                    if translations.get(message) == message
+                    and english_sentence_like(message)
+                }
+            )
         current = (
             find_missing_keys(cfg, mod_path)[2]
             if kind == "line"
             else find_missing_json(cfg, mod_path)[2]
         )
         zh = translation_values(kind, cfg, mod_path)
-    except (OSError, ValueError, TypeError, json.JSONDecodeError, UnicodeDecodeError):
+    except (
+        OSError,
+        ValueError,
+        TypeError,
+        json.JSONDecodeError,
+        UnicodeDecodeError,
+        ET.ParseError,
+    ):
         return []
-    return sorted(
-        key for key, en in current.items()
-        if zh.get(key) == en and english_sentence_like(en)
-    )
+    return _untranslated_from_values(current, zh)
 
 
 def print_changed(changed: dict[str, tuple[str, str]], zh: dict[str, str]) -> None:
@@ -317,7 +436,14 @@ def process_task(
             changed, unbaselined, initialized = compare_baseline(
                 mod_path, source_key(kind, cfg), current
             )
-    except (OSError, ValueError, TypeError, json.JSONDecodeError, UnicodeDecodeError, ET.ParseError) as exc:
+    except (
+        OSError,
+        ValueError,
+        TypeError,
+        json.JSONDecodeError,
+        UnicodeDecodeError,
+        ET.ParseError,
+    ) as exc:
         log.error(f"检查失败: {exc}")
         return True
 
@@ -333,7 +459,7 @@ def process_task(
     if missing:
         print(f"\n发现 {len(missing)} 个新词条需要翻译：")
         for key, en_value in sorted(missing.items()):
-            print(f"  {key} = \"{en_value}\"")
+            print(f'  {key} = "{en_value}"')
 
     if show_changed:
         # 只读：列完就走，不写基线、不判失败
@@ -344,7 +470,9 @@ def process_task(
 
     added: set[str] = set()
     if missing and allow_write:
-        prompt = "交互式添加翻译？[y/N] " if interactive else "自动添加（英文占位）？[y/N] "
+        prompt = (
+            "交互式添加翻译？[y/N] " if interactive else "自动添加（英文占位）？[y/N] "
+        )
         answer = "y" if assume_yes else input(f"\n{prompt}").strip().lower()
         if answer == "y":
             try:
@@ -352,40 +480,190 @@ def process_task(
                     mod_path,
                     missing,
                     interactive,
-                    getattr(cfg, "translation_section", None) if kind == "json" else None,
+                    getattr(cfg, "translation_section", None)
+                    if kind == "json"
+                    else None,
+                    source_path=os.path.join(mod_path, cfg.source)
+                    if kind == "json"
+                    else None,
                 )
-            except (OSError, ValueError, json.JSONDecodeError, UnicodeDecodeError) as exc:
+            except (
+                OSError,
+                ValueError,
+                json.JSONDecodeError,
+                UnicodeDecodeError,
+            ) as exc:
                 log.error(f"同步失败: {exc}")
                 return True
             current.update({key: missing[key] for key in added})
 
     remaining = set(missing) - added
+    untranslated: set[str] = set()
+    zh: dict[str, str] = {}
+    if kind in ("line", "json") and current:
+        try:
+            zh = translation_values(kind, cfg, mod_path)
+        except (OSError, ValueError, json.JSONDecodeError, UnicodeDecodeError) as exc:
+            log.error(f"读取译文失败: {exc}")
+            return True
+        untranslated = set(_untranslated_from_values(current, zh))
+        if untranslated:
+            log.warning(
+                "%d 条译文仍与英文原文相同（疑似未译），基线不收录；补齐后重跑 --accept-source",
+                len(untranslated),
+            )
+
     if kind in ("line", "json") and current and not remaining:
         try:
             if accept_source:
-                update_baseline(mod_path, source_key(kind, cfg), current, replace=True)
-                changed, unbaselined, initialized = {}, [], True
+                accepted = {
+                    key: value
+                    for key, value in current.items()
+                    if key not in untranslated
+                }
+                update_baseline(mod_path, source_key(kind, cfg), accepted, replace=True)
             else:
-                seed = {}
-                if not initialized:
-                    seed.update(current)
-                else:
-                    seed.update({key: current[key] for key in unbaselined if key in current})
-                seed.update({key: current[key] for key in added if key in current})
-                if seed:
-                    update_baseline(mod_path, source_key(kind, cfg), seed, replace=False)
-                unbaselined, initialized = [], True
+                # 只把真正翻译过的键写进基线：英文占位符、以及译文仍等于
+                # 原文的句子都不算确认。新加的键即使本轮已翻译，也可以直接收录。
+                candidates = {
+                    key: value
+                    for key, value in current.items()
+                    if (not initialized or key in unbaselined or key in added)
+                    and key in zh
+                    and zh[key] != value
+                    and key not in untranslated
+                }
+                if candidates:
+                    update_baseline(
+                        mod_path, source_key(kind, cfg), candidates, replace=False
+                    )
+            changed, unbaselined, initialized = compare_baseline(
+                mod_path, source_key(kind, cfg), current
+            )
         except (OSError, ValueError) as exc:
             log.error(f"英文基线处理失败: {exc}")
             return True
     elif remaining:
-        log.warning(f"{len(remaining)} 条缺键未译，基线未写入；补齐后重跑 --accept-source")
+        log.warning(
+            f"{len(remaining)} 条缺键未译，基线未写入；补齐后重跑 --accept-source"
+        )
 
     if not missing and not changed and not unbaselined and (initialized or not current):
         log.info(f"[OK] 无缺失词条（已有 {len(existing)} 条翻译）")
     if missing and not added:
         return True
     return bool(changed or unbaselined or (current and not initialized))
+
+
+def _self_check() -> None:
+    import contextlib
+    import io
+    import tempfile
+
+    assert english_sentence_like("A simple hood worn by mages.")
+    assert english_sentence_like("Press E to open the chest.")
+    assert english_sentence_like("%1 files were hashed")
+    assert not english_sentence_like("True Directional Movement")
+    assert not english_sentence_like("C:/Path/To/Data")
+    assert not english_sentence_like("some.long.identifier")
+    assert not english_sentence_like("condition[%zu]: kind=%d function=%u")
+
+    try:
+        _source_leaf_paths({"a.b": "x", "a": {"b": "y"}}, {"a.b"})
+    except ValueError:
+        pass
+    else:
+        raise AssertionError("歧义路径未被拒绝")
+
+    with tempfile.TemporaryDirectory() as root:
+        mod_path = os.path.join(root, "mod")
+        os.mkdir(mod_path)
+        with open(os.path.join(mod_path, "a.ts"), "w", encoding="utf-8") as file:
+            file.write(
+                '<?xml version="1.0" encoding="utf-8"?>\n'
+                '<TS version="2.1"><context><name>C</name><message>'
+                "<source>A simple hood worn by mages.</source>"
+                '<translation type="unfinished"></translation>'
+                "</message></context></TS>\n"
+            )
+        with open(
+            os.path.join(mod_path, "translations.json"), "w", encoding="utf-8"
+        ) as file:
+            json.dump(
+                {"A simple hood worn by mages.": "A simple hood worn by mages."},
+                file,
+                ensure_ascii=False,
+            )
+        qt_cfg = ModQt("mod", "a.ts", "a_zh.ts")
+        assert untranslated_keys("qt", qt_cfg, mod_path) == [
+            "A simple hood worn by mages."
+        ]
+
+    sentence = "This item's preview is still loading."
+    key = f"strings.{sentence}"
+    with tempfile.TemporaryDirectory() as root:
+        mod_path = os.path.join(root, "mod")
+        os.mkdir(mod_path)
+        with open(os.path.join(mod_path, "en.json"), "w", encoding="utf-8") as file:
+            json.dump({"strings": {sentence: sentence}}, file, ensure_ascii=False)
+        with open(
+            os.path.join(mod_path, "translations.json"), "w", encoding="utf-8"
+        ) as file:
+            json.dump({"strings": {"Existing.": "已有译文"}}, file, ensure_ascii=False)
+        sync_translations(
+            mod_path,
+            {key: sentence},
+            source_path=os.path.join(mod_path, "en.json"),
+        )
+        data = load_json(os.path.join(mod_path, "translations.json"))
+        assert data["strings"][sentence] == sentence, data
+        assert not any(isinstance(value, dict) for value in data["strings"].values()), (
+            data
+        )
+
+    with tempfile.TemporaryDirectory() as root:
+        mod_path = os.path.join(root, "mod")
+        os.mkdir(mod_path)
+        with open(os.path.join(mod_path, "en.json"), "w", encoding="utf-8") as file:
+            json.dump({"a": "A simple hood worn by mages."}, file, ensure_ascii=False)
+        cfg = ModJson("mod", "en.json", "zh.json")
+        log.disabled = True
+        try:
+            with contextlib.redirect_stdout(io.StringIO()):
+                failed = process_task(
+                    "json",
+                    cfg,
+                    mod_path,
+                    False,
+                    False,
+                    allow_write=True,
+                    assume_yes=True,
+                )
+        finally:
+            log.disabled = False
+        assert failed is True
+        assert not os.path.exists(baseline_path(mod_path)), "英文占位不应写基线"
+        assert untranslated_keys("json", cfg, mod_path) == ["a"]
+
+    with tempfile.TemporaryDirectory() as root:
+        mod_path = os.path.join(root, "mod")
+        os.mkdir(mod_path)
+        with open(os.path.join(mod_path, "en.json"), "w", encoding="utf-8") as file:
+            json.dump({"a": "A simple hood worn by mages."}, file, ensure_ascii=False)
+        with open(
+            os.path.join(mod_path, "translations.json"), "w", encoding="utf-8"
+        ) as file:
+            json.dump({"a": "法师常戴的一种简单兜帽。"}, file, ensure_ascii=False)
+        cfg = ModJson("mod", "en.json", "zh.json")
+        log.disabled = True
+        try:
+            with contextlib.redirect_stdout(io.StringIO()):
+                failed = process_task("json", cfg, mod_path, False, False)
+        finally:
+            log.disabled = False
+        assert failed is False
+        assert os.path.exists(baseline_path(mod_path)), "已翻译键应写入基线"
+    print("self-check OK")
 
 
 def main():
@@ -407,21 +685,39 @@ def main():
         action="store_true",
         help="列出英文原文已变更的键及其现译文，便于人工核对修改",
     )
-    parser.add_argument("--yes", action="store_true", help="配合 --sync/--interactive 跳过同步确认")
+    parser.add_argument(
+        "--yes", action="store_true", help="配合 --sync/--interactive 跳过同步确认"
+    )
+    parser.add_argument("--self-check", action="store_true", help="运行同步逻辑自检")
     parser.add_argument("--verbose", "-v", action="store_true", help="显示详细日志")
 
     args = parser.parse_args()
-    setup_cli_logging(verbose=args.verbose)  # ponytail: logging set up in main, not at import
-    if args.check and (args.sync or args.interactive or args.accept_source or args.changed):
-        parser.error("--check 不能与 --sync/--interactive/--accept-source/--changed 同时使用")
+    if args.self_check:
+        _self_check()
+        return 0
+    setup_cli_logging(
+        verbose=args.verbose
+    )  # ponytail: logging set up in main, not at import
+    if args.check and (
+        args.sync or args.interactive or args.accept_source or args.changed
+    ):
+        parser.error(
+            "--check 不能与 --sync/--interactive/--accept-source/--changed 同时使用"
+        )
     if args.changed and (args.sync or args.interactive or args.accept_source):
-        parser.error("--changed 只读，不能与 --sync/--interactive/--accept-source 同时使用")
+        parser.error(
+            "--changed 只读，不能与 --sync/--interactive/--accept-source 同时使用"
+        )
     if args.yes and not (args.sync or args.interactive):
         parser.error("--yes 只能配合 --sync 或 --interactive")
 
     root_dir = os.path.dirname(os.path.abspath(__file__))
     line_configs, json_configs, qt_configs = load_repo_configs(root_dir)
-    tasks = [("line", c) for c in line_configs] + [("json", c) for c in json_configs] + [("qt", c) for c in qt_configs]
+    tasks = (
+        [("line", c) for c in line_configs]
+        + [("json", c) for c in json_configs]
+        + [("qt", c) for c in qt_configs]
+    )
     selection_failed = False
     if args.all:
         picked = tasks
@@ -432,7 +728,11 @@ def main():
             if not any(matches_filter(d, {name}) for d in known):
                 log.error(f"未找到模组: {name}")
                 selection_failed = True
-        picked = [(k, c) for k, c in tasks if any(matches_filter(c.dir, {m}) for m in args.mods)]
+        picked = [
+            (k, c)
+            for k, c in tasks
+            if any(matches_filter(c.dir, {m}) for m in args.mods)
+        ]
     else:
         parser.print_help()
         return 0
@@ -441,17 +741,20 @@ def main():
     check_only = not (allow_write or args.accept_source or args.changed)
     failed = False
     for kind, cfg in picked:
-        failed = process_task(
-            kind,
-            cfg,
-            os.path.join(root_dir, cfg.dir),
-            check_only,
-            args.interactive,
-            accept_source=args.accept_source,
-            allow_write=allow_write,
-            show_changed=args.changed,
-            assume_yes=args.yes,
-        ) or failed
+        failed = (
+            process_task(
+                kind,
+                cfg,
+                os.path.join(root_dir, cfg.dir),
+                check_only,
+                args.interactive,
+                accept_source=args.accept_source,
+                allow_write=allow_write,
+                show_changed=args.changed,
+                assume_yes=args.yes,
+            )
+            or failed
+        )
     return 1 if failed or selection_failed else 0
 
 

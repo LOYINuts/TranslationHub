@@ -28,10 +28,13 @@ WRITE_ENCODINGS = ("utf-8", "utf-8-bom", "utf16-le-bom")
 def force_utf8_stdout() -> None:
     """Force stdout/stderr to UTF-8. ponytail: one helper, all CLIs use it."""
     import io
+
     for name in ("stdout", "stderr"):
         stream = getattr(sys, name)
         if hasattr(stream, "buffer") and (stream.encoding or "").lower() != "utf-8":
             setattr(sys, name, io.TextIOWrapper(stream.buffer, encoding="utf-8"))
+
+
 # ── 读取 ──────────────────────────────────────────────────────────────────────
 
 
@@ -82,9 +85,9 @@ def glob_line_sources(mod_path: str, pattern: str) -> list[str]:
     """匹配 glob 型 line 源文件，按路径排序并排除 _zh 产物。"""
     paths = sorted(glob.glob(os.path.join(mod_path, pattern), recursive=True))
     sources = [
-        path for path in paths
-        if os.path.isfile(path)
-        and not os.path.splitext(path)[0].endswith("_zh")
+        path
+        for path in paths
+        if os.path.isfile(path) and not os.path.splitext(path)[0].endswith("_zh")
     ]
     if not sources:
         raise FileNotFoundError(f"没有文件匹配: {pattern}")
@@ -137,7 +140,9 @@ def split_line(line: str, sep: str | None = "\t") -> tuple[str | None, str]:
         return stripped.split(sep, 1)
 
 
-def resolve_key_with_section(key: str, current_section: str, translations: dict[str, str]) -> str | None:
+def resolve_key_with_section(
+    key: str, current_section: str, translations: dict[str, str]
+) -> str | None:
     """尝试在翻译字典中解析键（支持节前缀 fallback）。
 
     优先级：
@@ -193,7 +198,9 @@ def format_tokens(text: str) -> list[str]:
     return tokens
 
 
-def translation_format_issues(source: str, translated: str, line_based: bool = False) -> list[str]:
+def translation_format_issues(
+    source: str, translated: str, line_based: bool = False
+) -> list[str]:
     """Return format-preservation errors for one translated value."""
     issues: list[str] = []
     if line_based:
@@ -272,7 +279,6 @@ def detect_encoding(path: str) -> str:
     return "utf-8"
 
 
-
 def _self_check() -> None:
     import tempfile
 
@@ -284,18 +290,33 @@ def _self_check() -> None:
         assert read_text(path) == "k\tv\r\n"
         assert read_lines(path) == ["k\tv"]
         assert translation_format_issues(r"a\n", r"中\n", line_based=True) == []
-        assert translation_format_issues(r"a\n", "中\n", line_based=True) == ["real newline", "missing \\n escape"]
-        assert translation_format_issues("%llu %zu %1 {name}", "%llu %zu %1 {name}") == []
+        assert translation_format_issues(r"a\n", "中\n", line_based=True) == [
+            "real newline",
+            "missing \\n escape",
+        ]
+        assert (
+            translation_format_issues("%llu %zu %1 {name}", "%llu %zu %1 {name}") == []
+        )
         assert translation_format_issues("<Select Type>", "<选择类型>") == []
-        assert translation_format_issues("<font color='red'>x</font>", "<font color='red'>中</font>") == []
+        assert (
+            translation_format_issues(
+                "<font color='red'>x</font>", "<font color='red'>中</font>"
+            )
+            == []
+        )
         assert translation_format_issues("a[br]b", "甲[br]乙") == []
-        assert translation_format_issues("a[br]b", "甲乙") == ["placeholder or tag mismatch"]
+        assert translation_format_issues("a[br]b", "甲乙") == [
+            "placeholder or tag mismatch"
+        ]
         write_utf8(os.path.join(dir_.name, "a.ini"), "k|v1\nk|v2\n")
         write_utf8(os.path.join(dir_.name, "a_zh.ini"), "k|忽略\n")
         sources = glob_line_sources(dir_.name, "*.ini")
         assert [os.path.basename(p) for p in sources] == ["a.ini"]
         entries = list(iter_glob_line_entries(sources[0], dir_.name, "|", 1))
-        assert [(k, f) for _, k, f in entries] == [("a.ini::k#0", ["k", "v1"]), ("a.ini::k#1", ["k", "v2"])]
+        assert [(k, f) for _, k, f in entries] == [
+            ("a.ini::k#0", ["k", "v1"]),
+            ("a.ini::k#1", ["k", "v2"]),
+        ]
     finally:
         dir_.cleanup()
     print("ok")

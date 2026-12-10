@@ -59,7 +59,9 @@ def resolve_source(upstream: str, roots: list[str]) -> tuple[str, str]:
         candidate = os.path.join(root, upstream)
         if os.path.exists(candidate):
             return "file", candidate
-    raise FileNotFoundError(f"本机找不到上游: {upstream}（已试 {len(roots)} 个 local_roots）")
+    raise FileNotFoundError(
+        f"本机找不到上游: {upstream}（已试 {len(roots)} 个 local_roots）"
+    )
 
 
 def fetch(kind: str, target: str) -> bytes:
@@ -71,7 +73,9 @@ def fetch(kind: str, target: str) -> bytes:
     opener = urllib.request.build_opener(
         urllib.request.ProxyHandler({"http": proxy, "https": proxy} if proxy else {})
     )
-    request = urllib.request.Request(target, headers={"User-Agent": "TranslationHub-upstream-check"})
+    request = urllib.request.Request(
+        target, headers={"User-Agent": "TranslationHub-upstream-check"}
+    )
     with opener.open(request, timeout=TIMEOUT) as response:
         return response.read()
 
@@ -83,10 +87,15 @@ def read_bsa_member(archive: str, member: str) -> bytes:
         raise FileNotFoundError(f"找不到 BSArch: {bsarch}（用 BSARCH_EXE 覆盖）")
     with tempfile.TemporaryDirectory() as tmp:
         result = subprocess.run(
-            [bsarch, "unpack", archive, tmp], capture_output=True, text=True, check=False
+            [bsarch, "unpack", archive, tmp],
+            capture_output=True,
+            text=True,
+            check=False,
         )
         if result.returncode != 0:
-            raise RuntimeError(f"BSArch 解包失败: {result.stderr.strip() or result.stdout.strip()}")
+            raise RuntimeError(
+                f"BSArch 解包失败: {result.stderr.strip() or result.stdout.strip()}"
+            )
         path = os.path.join(tmp, member)
         if not os.path.exists(path):
             raise FileNotFoundError(f"包内没有 {member}: {os.path.basename(archive)}")
@@ -97,7 +106,9 @@ def read_bsa_member(archive: str, member: str) -> bytes:
 def run_check(mod_dir: str) -> int:
     """写完后用 sync_translation 判断差异，返回它的退出码。"""
     result = subprocess.run(
-        [sys.executable, "sync_translation.py", mod_dir, "--check"], cwd=repo_root(), check=False
+        [sys.executable, "sync_translation.py", mod_dir, "--check"],
+        cwd=repo_root(),
+        check=False,
     )
     return result.returncode
 
@@ -118,9 +129,7 @@ def process(entry: dict, roots: list[str], dry: bool) -> int:
     if local == raw:
         log.info("[OK] 与 upstream 一致")
         return 0
-    log.warning(
-        "[变化] upstream %d 字节 / 本地 %d 字节", len(raw), len(local)
-    )
+    log.warning("[变化] upstream %d 字节 / 本地 %d 字节", len(raw), len(local))
     if dry:
         log.warning("--dry：没有写入，去掉 --dry 才覆盖")
         return 1
@@ -134,7 +143,9 @@ def process(entry: dict, roots: list[str], dry: bool) -> int:
 def main() -> int:
     parser = argparse.ArgumentParser(description="拉取 upstream 源文件并检查译文差异")
     parser.add_argument("names", nargs="*", help="模组目录或 basename，留空等于 --all")
-    parser.add_argument("--all", action="store_true", help="检查所有配了 upstream 的模组")
+    parser.add_argument(
+        "--all", action="store_true", help="检查所有配了 upstream 的模组"
+    )
     parser.add_argument("--dry", action="store_true", help="只比字节，不覆盖本地源")
     parser.add_argument("--verbose", action="store_true", help="输出 DEBUG 日志")
     args = parser.parse_args()
@@ -142,7 +153,9 @@ def main() -> int:
 
     entries, roots = load_upstream_entries()
     if not args.all and args.names:
-        entries = [entry for entry in entries if matches_filter(entry["dir"], args.names)]
+        entries = [
+            entry for entry in entries if matches_filter(entry["dir"], args.names)
+        ]
     if not entries:
         log.warning("没有配 upstream 的模组")
         return 0

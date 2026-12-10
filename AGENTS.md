@@ -33,13 +33,14 @@ uv run package.py <name>                        # dist/ + 部署到 MO2 汉化�
 `uv run check_upstream.py <name> [--dry]` 拉上游覆盖本地英文源，再自动跑 `--check`。
 退出码：0 无差异、1 有差异、2 网络/路径/失败；`--dry` 只比字节不写。
 URL 走 `UPSTREAM_PROXY`（默认 127.0.0.1:7897，空 = 直连）；`.bsa` 用 `BSARCH_EXE` 解包。
-变化落地后按上面「上游改文案」流程核对，并同步更新 `UPSTREAM.md` 台账对应行。
+变化落地后按上面「上游改文案」流程核对。
 
 ## 提交前
 
 只改译文（单模组）：`sync_translation.py <name> --check` → `build_all.py <name>` →
 `verify_translation.py <name>` → `package.py <name>`，退出码 0 即可提交。
 改了工具（`*.py`）、`mods.toml` 或跨多个模组时，改跑全量 `uv run check_all.py`。
+Python 代码统一用 `uv run ruff format .` 格式化，门禁会检查格式。
 只改文档或名词表（`*.md`、`terms.tsv`）不用跑门禁。
 提交信息 `type(scope): 中文描述`：type 取 feat/fix/chore/docs/refactor，scope 用模组短名或工具名
 （package/upstream/agents），一句话讲清变更，带数量更好（如「跟进上游 17 条新词条」）。

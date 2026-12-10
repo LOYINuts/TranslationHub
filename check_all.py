@@ -1,8 +1,8 @@
-"""一次性本地门禁：lint + 自检 + 词典检查 + 同步检查 + 构建 + 校验。
+"""一次性本地门禁：lint + 格式 + 自检 + 词典检查 + 同步检查 + 构建 + 校验。
 
 用法：
   uv run check_all.py              # 全部门禁
-  uv run check_all.py --self-check # 只跑四个脚本的自检
+  uv run check_all.py --self-check # 只跑各脚本的自检
   uv run check_all.py --verbose    # DEBUG 日志
 
 每一步都按 AGENTS.md 的 gate 顺序执行，任一非零退出码即失败。
@@ -23,6 +23,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 
 SELF_CHECKS = (
     ("locale_utils.py", "--self-check"),
+    ("sync_translation.py", "--self-check"),
     ("build_all.py", "--self-check"),
     ("verify_translation.py", "--self-check"),
     ("package.py", "--self-check"),
@@ -75,6 +76,13 @@ def empty_dirs() -> list[str]:
     return sorted(found)
 
 
+def run_ruff(*args: str) -> int:
+    """Run ruff with the current interpreter; command line checks stay in one place."""
+    return subprocess.run(
+        [sys.executable, "-m", "ruff", *args], cwd=ROOT, check=False
+    ).returncode
+
+
 def check_structure() -> int:
     """探测无用空目录，退出码非零即失败。"""
     found = empty_dirs()
@@ -92,7 +100,9 @@ def run(script: str, *args: str, verbose: bool = False) -> int:
     command = [sys.executable, os.path.join(ROOT, script), *args]
     if verbose:
         command.append("--verbose")
-    log.info("uv run %s", " ".join((script, *args, *(["--verbose"] if verbose else []))))
+    log.info(
+        "uv run %s", " ".join((script, *args, *(["--verbose"] if verbose else [])))
+    )
     result = subprocess.run(command, cwd=ROOT, check=False)
     if result.returncode != 0:
         log.error("%s %s -> exit %d", script, " ".join(args), result.returncode)
@@ -100,13 +110,15 @@ def run(script: str, *args: str, verbose: bool = False) -> int:
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="运行全部本地门禁：自检 → sync → build → verify")
+    parser = argparse.ArgumentParser(
+        description="运行全部本地门禁：自检 → sync → build → verify"
+    )
     parser.add_argument("--self-check", action="store_true", help="只运行脚本自检")
     parser.add_argument("--verbose", "-v", action="store_true", help="显示详细日志")
     args = parser.parse_args(argv)
     setup_cli_logging(verbose=args.verbose)
 
-    steps = [("__lint__",), ("__structure__",)]
+    steps = [("__lint__",), ("__format__",), ("__structure__",)]
     steps += list(SELF_CHECKS)
     if not args.self_check:
         steps += list(GATE)
@@ -114,9 +126,9 @@ def main(argv: list[str] | None = None) -> int:
     for step in steps:
         if step == ("__lint__",):
             # ruff 是 dev 依赖，版本锁在 uv.lock，规则集随版本变化需重跑 --fix
-            code = subprocess.run(
-                [sys.executable, "-m", "ruff", "check", "."], cwd=ROOT, check=False
-            ).returncode
+            code = run_ruff("check", ".")
+        elif step == ("__format__",):
+            code = run_ruff("format", "--check", ".")
         elif step == ("__structure__",):
             code = check_structure()
         else:

@@ -74,7 +74,13 @@ def verify_line_single(config, root: str) -> list[str]:
         missing, _, current = find_missing_keys(config, mod_path)
         expected, _, _ = render_line_one(config, root)
         baseline = baseline_issues("line", config, mod_path, current)
-    except (OSError, ValueError, TypeError, json.JSONDecodeError, UnicodeDecodeError) as exc:
+    except (
+        OSError,
+        ValueError,
+        TypeError,
+        json.JSONDecodeError,
+        UnicodeDecodeError,
+    ) as exc:
         return [f"[错误] 无法重建行文件: {exc}"]
     issues = list(baseline)
     if missing:
@@ -83,7 +89,9 @@ def verify_line_single(config, root: str) -> list[str]:
     if not os.path.exists(out_path):
         issues.append(f"[缺失] 未找到中文输出文件: {out_path}")
     elif detect_encoding(out_path) != config.encoding:
-        issues.append(f"[过期] 中文文件编码不是 {config.encoding}（实际 {detect_encoding(out_path)}）")
+        issues.append(
+            f"[过期] 中文文件编码不是 {config.encoding}（实际 {detect_encoding(out_path)}）"
+        )
     elif read_text(out_path) != expected:
         issues.append("[过期] 中文文件与 translations.json 构建结果不一致")
     return issues or ["[OK] 全部检查通过"]
@@ -94,8 +102,16 @@ def verify_line_group(config, root: str) -> list[str]:
     try:
         _, _, current = find_missing_keys(config, os.path.join(root, config.dir))
         artifacts, _, _ = render_line_group(config, root)
-        baseline = baseline_issues("line", config, os.path.join(root, config.dir), current)
-    except (OSError, ValueError, TypeError, json.JSONDecodeError, UnicodeDecodeError) as exc:
+        baseline = baseline_issues(
+            "line", config, os.path.join(root, config.dir), current
+        )
+    except (
+        OSError,
+        ValueError,
+        TypeError,
+        json.JSONDecodeError,
+        UnicodeDecodeError,
+    ) as exc:
         return [f"[错误] 无法重建行文件: {exc}"]
     expected = {os.path.normcase(path): content for path, content in artifacts}
     issues = list(baseline)
@@ -103,14 +119,18 @@ def verify_line_group(config, root: str) -> list[str]:
         if not os.path.exists(path):
             issues.append(f"[缺失] {path}")
         elif detect_encoding(path) != config.encoding:
-            issues.append(f"[过期] 编码不是 {config.encoding}（实际 {detect_encoding(path)}）: {path}")
+            issues.append(
+                f"[过期] 编码不是 {config.encoding}（实际 {detect_encoding(path)}）: {path}"
+            )
         elif read_text(path) != content:
             issues.append(f"[过期] {path}")
     output_root = os.path.join(root, config.dir, config.output)
     expected_suffixes = {os.path.splitext(path)[1].lower() for path in expected}
     source_names = {
         os.path.normcase(os.path.basename(path))
-        for path in glob.glob(os.path.join(root, config.dir, config.source), recursive=True)
+        for path in glob.glob(
+            os.path.join(root, config.dir, config.source), recursive=True
+        )
     }
     for dirpath, _, filenames in os.walk(output_root):
         for name in filenames:
@@ -131,6 +151,7 @@ def verify_line_config(config, root: str) -> list[str]:
         return verify_line_group(config, root)
     return verify_line_single(config, root)
 
+
 def verify_json_mod(mod_config, root: str) -> list[str]:
     """Coverage via sync diff, freshness via render rebuild. ponytail: extra keys ride along per dir."""
     mod_path = os.path.join(root, mod_config.dir)
@@ -139,11 +160,19 @@ def verify_json_mod(mod_config, root: str) -> list[str]:
         expected, _, _ = render_json_one(mod_config, root)
         actual = load_json(os.path.join(mod_path, mod_config.output))
         baseline = baseline_issues("json", mod_config, mod_path, current)
-    except (OSError, ValueError, TypeError, json.JSONDecodeError, UnicodeDecodeError) as exc:
+    except (
+        OSError,
+        ValueError,
+        TypeError,
+        json.JSONDecodeError,
+        UnicodeDecodeError,
+    ) as exc:
         return [f"[错误] JSON 无法验证: {exc}"]
     issues = list(baseline)
     if missing:
-        issues.append(f"[缺失] {len(missing)} 个翻译键：{', '.join(sorted(missing)[:10])}")
+        issues.append(
+            f"[缺失] {len(missing)} 个翻译键：{', '.join(sorted(missing)[:10])}"
+        )
     if actual != expected:
         issues.append("[过期] 中文 JSON 与 translations.json 构建结果不一致")
     return issues or ["[OK] 全部检查通过"]
@@ -157,8 +186,6 @@ def verify_dir_extra_keys(configs, root: str, filters) -> list[str]:
     ]
 
 
-
-
 def verify_qt_ts(config: ModQt, root: str) -> list[str]:
     """Coverage via sync diff, freshness via render rebuild."""
     mod_path = os.path.join(root, config.dir)
@@ -166,7 +193,13 @@ def verify_qt_ts(config: ModQt, root: str) -> list[str]:
         missing, _ = find_missing_qt(config, mod_path)
         expected, _, _ = render_qt_one(config, root)
         actual = read_text(os.path.join(mod_path, config.output))
-    except (OSError, ET.ParseError, ValueError, json.JSONDecodeError, UnicodeDecodeError) as exc:
+    except (
+        OSError,
+        ET.ParseError,
+        ValueError,
+        json.JSONDecodeError,
+        UnicodeDecodeError,
+    ) as exc:
         return [f"[错误] Qt TS 无法验证: {exc}"]
     issues = []
     if missing:
@@ -174,8 +207,13 @@ def verify_qt_ts(config: ModQt, root: str) -> list[str]:
     if actual != expected:
         issues.append("[过期] Qt TS 与 translations.json 构建结果不一致")
     return issues or ["[OK] 全部检查通过"]
-def find_unregistered_translation_dirs(root: str, registered_dirs: set[str]) -> list[str]:
+
+
+def find_unregistered_translation_dirs(
+    root: str, registered_dirs: set[str]
+) -> list[str]:
     """Find translation sources without a mods.toml entry."""
+
     def normalize(path: str) -> str:
         return os.path.normcase(os.path.normpath(path))
 
@@ -192,11 +230,10 @@ def find_unregistered_translation_dirs(root: str, registered_dirs: set[str]) -> 
 
 def verify_translation_registry(root: str, registered_dirs: set[str]) -> list[str]:
     unregistered = find_unregistered_translation_dirs(root, registered_dirs)
-    return (
-        [f"[未登记] {path} 包含 translations.json，但未在 mods.toml 注册" for path in unregistered]
-        or ["[OK] 所有 translations.json 均已登记"]
-    )
-
+    return [
+        f"[未登记] {path} 包含 translations.json，但未在 mods.toml 注册"
+        for path in unregistered
+    ] or ["[OK] 所有 translations.json 均已登记"]
 
 
 def _self_check() -> None:
@@ -222,9 +259,9 @@ def _self_check() -> None:
         update_baseline(mod_path, key, {"key": "Value %1"}, replace=True)
         issues = verify_json_mod(cfg, root)
         assert any(issue.startswith("[过期]") for issue in issues), issues
-        assert not any(
-            issue.startswith(("[变更]", "[未基线]")) for issue in issues
-        ), issues
+        assert not any(issue.startswith(("[变更]", "[未基线]")) for issue in issues), (
+            issues
+        )
 
         changed, unbaselined, initialized = compare_baseline(
             mod_path, key, {"key": "Changed"}
@@ -249,23 +286,37 @@ def _self_check() -> None:
         )
         assert not initialized and sorted(unbaselined) == ["key"]
 
-        extra = verify_dir_extra_keys([ModJson("mod", "en.json", "zh.json")], root, None)
+        extra = verify_dir_extra_keys(
+            [ModJson("mod", "en.json", "zh.json")], root, None
+        )
         assert extra and "stale" in extra[0], extra
 
         # 编码必须按 mods.toml 声明校验：文本相同但编码错也算过期。
         line_mod = os.path.join(root, "linemod")
         os.mkdir(line_mod)
-        with open(os.path.join(line_mod, "en.txt"), "w", encoding="utf-8", newline="") as file:
+        with open(
+            os.path.join(line_mod, "en.txt"), "w", encoding="utf-8", newline=""
+        ) as file:
             file.write("k\tv\n")
-        with open(os.path.join(line_mod, "translations.json"), "w", encoding="utf-8") as file:
+        with open(
+            os.path.join(line_mod, "translations.json"), "w", encoding="utf-8"
+        ) as file:
             json.dump({"k": "值"}, file, ensure_ascii=False)
-        line_cfg = ModConfig("linemod", "en.txt", "zh.txt", sep="\t", encoding="utf16-le-bom")
+        line_cfg = ModConfig(
+            "linemod", "en.txt", "zh.txt", sep="\t", encoding="utf16-le-bom"
+        )
         write_utf16le_bom(os.path.join(line_mod, "zh.txt"), "k\t值\r\n")
-        update_baseline(line_mod, source_key("line", line_cfg), {"k": "v"}, replace=True)
-        assert verify_line_config(line_cfg, root) == ["[OK] 全部检查通过"], verify_line_config(line_cfg, root)
+        update_baseline(
+            line_mod, source_key("line", line_cfg), {"k": "v"}, replace=True
+        )
+        assert verify_line_config(line_cfg, root) == ["[OK] 全部检查通过"], (
+            verify_line_config(line_cfg, root)
+        )
         write_utf8(os.path.join(line_mod, "zh.txt"), "k\t值\r\n")  # 同文本、错编码
         encoding_issues = verify_line_config(line_cfg, root)
-        assert any(issue.startswith("[过期] 中文文件编码") for issue in encoding_issues), encoding_issues
+        assert any(
+            issue.startswith("[过期] 中文文件编码") for issue in encoding_issues
+        ), encoding_issues
 
         assert find_unregistered_translation_dirs(root, set()) == ["linemod", "mod"]
         assert find_unregistered_translation_dirs(root, {"mod", "linemod"}) == []
@@ -282,10 +333,18 @@ def _self_check() -> None:
         json_cfg = ModJson("shared", "en.json", "zh.json")
         share_path = os.path.join(shared, "translations.json")
         with open(share_path, "w", encoding="utf-8") as file:
-            json.dump({"src/a.ini::k#0": "值", "greeting": "你好"}, file, ensure_ascii=False)
-        assert verify_dir_extra_keys([line_cfg, json_cfg], root, None) == [], "共享目录不应误报"
+            json.dump(
+                {"src/a.ini::k#0": "值", "greeting": "你好"}, file, ensure_ascii=False
+            )
+        assert verify_dir_extra_keys([line_cfg, json_cfg], root, None) == [], (
+            "共享目录不应误报"
+        )
         with open(share_path, "w", encoding="utf-8") as file:
-            json.dump({"src/a.ini::k#0": "值", "greeting": "你好", "orphan": "孤儿"}, file, ensure_ascii=False)
+            json.dump(
+                {"src/a.ini::k#0": "值", "greeting": "你好", "orphan": "孤儿"},
+                file,
+                ensure_ascii=False,
+            )
         shared_extra = verify_dir_extra_keys([line_cfg, json_cfg], root, None)
         assert shared_extra and "orphan" in shared_extra[0], shared_extra
     print("self-check OK")
@@ -293,27 +352,36 @@ def _self_check() -> None:
 
 def main(argv=None):
     import argparse
-    parser = argparse.ArgumentParser(description="校验翻译完整性：sync 缺键 + render 新鲜度")
-    parser.add_argument("mods", nargs="*", help="模组名（完整路径或 basename），留空校验全部")
+
+    parser = argparse.ArgumentParser(
+        description="校验翻译完整性：sync 缺键 + render 新鲜度"
+    )
+    parser.add_argument(
+        "mods", nargs="*", help="模组名（完整路径或 basename），留空校验全部"
+    )
     parser.add_argument("--self-check", action="store_true", help="运行自检")
     parser.add_argument("--verbose", "-v", action="store_true", help="显示详细日志")
     args = parser.parse_args(argv)
     if args.self_check:
         _self_check()
         return 0
-    setup_cli_logging(verbose=args.verbose)  # ponytail: logging set up in main, not at import
+    setup_cli_logging(
+        verbose=args.verbose
+    )  # ponytail: logging set up in main, not at import
     root = os.path.dirname(os.path.abspath(__file__))
     filters = set(args.mods) if args.mods else None
     configs, json_mods, qt_mods = load_repo_configs(root)
-    tasks = ([(config.dir, "line", config) for config in configs]
-             + [(config.dir, "json", config) for config in json_mods]
-             + [(config.dir, "qt", config) for config in qt_mods])
+    tasks = (
+        [(config.dir, "line", config) for config in configs]
+        + [(config.dir, "json", config) for config in json_mods]
+        + [(config.dir, "qt", config) for config in qt_mods]
+    )
     if filters and not any(matches_filter(mod_dir, filters) for mod_dir, _, _ in tasks):
         log.error(f"未找到模组: {', '.join(sorted(filters))}")
         return 2
     exit_code = 0
     if filters is None:
-        print(f"\n{'='*60}")
+        print(f"\n{'=' * 60}")
         log.info("translations.json registration")
         registered_dirs = {config.dir for config in configs + json_mods + qt_mods}
         for issue in verify_translation_registry(root, registered_dirs):
@@ -327,9 +395,9 @@ def main(argv=None):
         if not matches_filter(mod_dir, filters):
             continue
 
-        print(f"\n{'='*60}")
+        print(f"\n{'=' * 60}")
         log.info(f"{mod_dir} ({mod_type})")
-        print(f"{'='*60}")
+        print(f"{'=' * 60}")
 
         if mod_type == "line":
             issues = verify_line_config(config, root)
@@ -359,12 +427,12 @@ def main(argv=None):
         log.error(f"[未译] {mod_dir}: {key}")
         exit_code = 1
 
-    print(f"\n{'='*60}")
+    print(f"\n{'=' * 60}")
     if exit_code:
         log.error("存在未通过项，请修复。")
     else:
         log.info("全部通过 [OK]")
-    print(f"{'='*60}")
+    print(f"{'=' * 60}")
 
     return exit_code
 
