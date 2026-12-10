@@ -17,10 +17,10 @@ only to chat.
   literary text. Use natural Chinese grammar, not literal English syntax or
   redundant pronouns and articles.
 - Terminology: reuse wording already in the same `translations.json` first.
-  For a proper noun (person, place, item, faction) look it up once:
-  `rg -N "\tAloe Vera\t" bdd.tsv` (`-i` for case-insensitive). If absent, decide
-  from context. Plain words, UI strings and descriptions need no lookup.
-- `perk` stays English unless the surrounding game context localizes the term.
+  Proper nouns follow the `bdd.tsv` rule in `AGENTS.md`; if absent, decide from
+  context. Plain words, UI strings and descriptions need no lookup.
+- Perk names: use the `PERK` entry in `bdd.tsv` when present; otherwise translate
+  from context.
 - Mod names, framework names, and tool names stay English (SimpleIME, Frostfall,
   AddItemMenu); translate their descriptions instead.
 
@@ -34,6 +34,5 @@ and literal `\n`.
 ## Before finishing
 
 Re-read the Chinese for naturalness and register consistency, confirm every
-placeholder and tag survived, resolve ambiguity from context, then run the
-AGENTS.md gate, package the mod, and require exit code 0. Report only ambiguity that context
-cannot resolve.
+placeholder and tag survived, resolve ambiguity from context, then finish with
+the `AGENTS.md` gate. Report only ambiguity that context cannot resolve.

@@ -23,14 +23,11 @@ Edit only `translations.json`, then build. `descriptionmods` uses
   after the TS; `package` must then point at the qm (packing the TS under a `.qm` name
   produces a file QTranslator rejects silently).
 - `upstream` (any type): source of truth for the mod's English file, used by
-  `uv run check_upstream.py <mod>`. Either a URL or a local path: an absolute path is used as
-  is, a relative one is joined against `[upstream] local_roots` in `mods.toml` (MO2 mods
-  folder) and the first hit wins. It overwrites the local source byte-for-byte, then runs
-  `sync_translation.py <mod> --check` and returns that exit code, so missing keys / changed
-  English are reported by the existing pipeline — no format parsing here. `--dry` only
-  compares bytes. URLs go through the proxy `127.0.0.1:7890` unless `UPSTREAM_PROXY` says
-  otherwise. A `.bsa` target is unpacked with `BSARCH_EXE` and the member at the entry's
-  own `source` path is compared.
+  `uv run check_upstream.py <mod>` (workflow and proxy in `AGENTS.md`). Either a URL or a
+  local path: an absolute path is used as is, a relative one is joined against
+  `[upstream] local_roots` in `mods.toml` (MO2 mods folder) and the first hit wins.
+  A `.bsa` target is unpacked with `BSARCH_EXE` and the member at the entry's own
+  `source` path is compared.
 - `deploy` (any type): where `package.py` copies the built files inside MO2. A directory
   name pins the 汉化 folder; `false` skips deploying (self-maintained FOMOD, mod not
   installed). Omitted, the folder is derived from the `upstream` MO2 directory name.
@@ -62,11 +59,9 @@ Edit only `translations.json`, then build. `descriptionmods` uses
    to make parsing succeed.
 6. Register the mod in `mods.toml` (fields above). Run
    `uv run sync_translation.py <mod> --sync --yes` to create `translations.json`
-   with English placeholders, translate every value, then build. A run
+   with English placeholders and translate every value. A run
    with untranslated keys leaves the baseline unwritten on purpose: finish the
-   keys and rerun. Then `uv run build_all.py --dry-run <mod>`, build and verify.
-   Finally `uv run package.py <mod>`: an updated translation is not finished
-   until `dist/<mod>/` is regenerated. `dist/` stays out of git.
+   keys and rerun, then build, verify, and package per the `AGENTS.md` gate.
 
 ## Format
 

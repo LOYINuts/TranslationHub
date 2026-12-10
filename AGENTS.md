@@ -25,13 +25,14 @@ uv run package.py <name>                        # dist/ + 部署到 MO2 汉化�
 不要在模组目录放脚本，不要在 Python 里维护模组列表，字段白名单见 `translation-io`。
 专有名词查全局表 `bdd.tsv`（grup / original / traduit，只读）：`rg -N "\tX\t" bdd.tsv`。
 它管人名、地名、装备、技能、派系这类专名；通用 UI 词（Opacity、Ladder 之类）
-按语义自己定，不硬套 bdd 里的整串条目。
+按语义自己定，不硬套 bdd 里的整串条目。键名含 `_Title` / `_ConfigTitle`
+且原文就是模组名的，保留英文不译（如 `$QTY_ConfigTitle`）。
 
 ## 上游更新
 
 `uv run check_upstream.py <name> [--dry]` 拉上游覆盖本地英文源，再自动跑 `--check`。
 退出码：0 无差异、1 有差异、2 网络/路径/失败；`--dry` 只比字节不写。
-URL 走 `UPSTREAM_PROXY`（默认 127.0.0.1:7890，空 = 直连）；`.bsa` 用 `BSARCH_EXE` 解包。
+URL 走 `UPSTREAM_PROXY`（默认 127.0.0.1:7897，空 = 直连）；`.bsa` 用 `BSARCH_EXE` 解包。
 变化落地后按上面「上游改文案」流程核对，并同步更新 `UPSTREAM.md` 台账对应行。
 
 ## 提交前
@@ -63,11 +64,13 @@ URL 走 `UPSTREAM_PROXY`（默认 127.0.0.1:7890，空 = 直连）；`.bsa` 用 
 换框架只改路径与字段，目录不动。CLI 走 `config.setup_cli_logging`，`print` 只用于表格，
 不打印译文值（`--changed` 除外）。
 
-`dsd/` 是随手翻的小东西（DSD 导出的 ESP 字符串），没接构建流程：直接改 JSON 里的 `string`
-字段即可，不建 mods.toml 条目，不用门禁；但翻完照样要提交推送，不能只留工作区。
+三类不接构建流程的目录：
 
-`xml/` 是 xTranslator 导出的 SST XML，同样不接构建流程：只改 `<String>` 里的 `<Dest>`，
-保留 BOM、缩进与 `&apos;` 等原格式；不建 mods.toml 条目，不用门禁，翻完照常提交推送。
+| 目录 | 内容 | 规则 |
+|---|---|---|
+| `dsd/` | DSD 导出的 ESP 字符串 JSON | 只改 `string` 字段 |
+| `xml/` | xTranslator 导出的 SST XML | 只改 `<Dest>`，保留 BOM、缩进与 `&apos;` |
+| `dialogue_mod_translation/` | 角色理解文档 + `terms.tsv` | 每模组一个目录；四列 `原文<TAB>译文<TAB>类别<TAB>备注`，别名/全名单独成行 |
 
-`dialogue_mod_translation/` 只放对话模组的角色理解与专有名词对照（每个模组一个目录），
-同样不接构建流程：不建 mods.toml 条目、不用门禁；术语先查 `bdd.tsv`，模组特有名词写进对照表。
+三者都不建 `mods.toml` 条目、不跑门禁，但翻完必须提交推送，不能只留工作区；
+`terms.tsv` 与 `bdd.tsv` 重叠时以 bdd 为准。
