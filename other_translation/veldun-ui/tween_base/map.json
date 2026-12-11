@@ -1,0 +1,7 @@
+{
+	"skseName":"MapMenu",
+	"menuName":"MAP",
+	"icon":"map",
+	"priority": 40,
+	"category": "bottom"
+}

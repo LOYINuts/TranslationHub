@@ -1049,6 +1049,19 @@
     "dsd_text_oii26::SKSE/Plugins/DynamicStringDistributor/Take A Peek - New Stealth Mechanic.esp/takeapeekdsd.json#0": "Keyhole",
     "dsd_text_oii26::SKSE/Plugins/DynamicStringDistributor/Take A Peek - New Stealth Mechanic.esp/takeapeekdsd.json#1": "Keyhole",
     "dsd_text_oii26::SKSE/Plugins/DynamicStringDistributor/VampireFeedingTweaks.esp/vft.json#0": "Unaware Prey",
-    "dsd_text_oii26::SKSE/Plugins/DynamicStringDistributor/VampireFeedingTweaks.esp/vft.json#1": "Fresh Corpse"
+    "dsd_text_oii26::SKSE/Plugins/DynamicStringDistributor/VampireFeedingTweaks.esp/vft.json#1": "Fresh Corpse",
+    "tween_achievements::menuName": "Achievements",
+    "tween_character::menuName": "CHARACTER",
+    "tween_dialogue_history::menuName": "HISTORY",
+    "tween_photo_gallery::menuName": "PHOTO GALLERY",
+    "tween_photo::menuName": "PHOTO",
+    "tween_stats::menuName": "STATS",
+    "tween_order_squad::menuName": "ORDER SQUAD",
+    "tween_calendar::menuName": "CALENDAR",
+    "tween_inventory::menuName": "INVENTORY",
+    "tween_magic::menuName": "MAGIC",
+    "tween_map::menuName": "MAP",
+    "tween_quests::menuName": "QUESTS",
+    "tween_skills::menuName": "SKILLS"
   }
 }

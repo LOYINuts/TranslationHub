@@ -1048,5 +1048,18 @@
   "quick_follower::$qfc_Startwaitinghotkey": "开始等待：",
   "quick_follower::$qfc_Stopwaitinghotkey": "停止等待：",
   "quick_follower::$qfc_Teleporthotkey": "传送：",
-  "quick_follower::$qfc_followerHideInfo": "在 SOS 菜单中隐藏此随从。这不会遣散他们，只是让 SOS 忽略他们。"
+  "quick_follower::$qfc_followerHideInfo": "在 SOS 菜单中隐藏此随从。这不会遣散他们，只是让 SOS 忽略他们。",
+  "tween_achievements::menuName": "成就",
+  "tween_calendar::menuName": "日历",
+  "tween_character::menuName": "角色面板",
+  "tween_dialogue_history::menuName": "对话历史",
+  "tween_inventory::menuName": "物品",
+  "tween_magic::menuName": "魔法",
+  "tween_map::menuName": "地图",
+  "tween_order_squad::menuName": "小队命令",
+  "tween_photo::menuName": "照相模式",
+  "tween_photo_gallery::menuName": "相册",
+  "tween_quests::menuName": "任务",
+  "tween_skills::menuName": "技能",
+  "tween_stats::menuName": "数据面板"
 }

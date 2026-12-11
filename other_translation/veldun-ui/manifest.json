@@ -13,6 +13,10 @@
       "name": "Oblivion Interaction Icons",
       "type": "SelectAtMostOne",
       "recommend": false
+    },
+    "tween": {
+      "name": "Tween Menu Overhaul",
+      "type": "SelectAny"
     }
   },
   "components": [
@@ -132,6 +136,136 @@
       "group": "oii",
       "variant": "Vel'dun Oblivion Icons patch 1.1",
       "detect": "SKSE/Plugins/DynamicStringDistributor/skymoji.esp/skymojifurniture.json"
+    },
+    {
+      "id": "tween_achievements",
+      "name": "Achievements",
+      "desc": "仅在检测到对应 JSON 时默认勾选；未安装对应模组请勿勾选，否则 Tween Menu 会显示该选项但点击无反应。",
+      "archive": "Overhauls",
+      "kind": "tween",
+      "group": "tween",
+      "source": "Patches/Vel'dun Tween Menu Overhaul 1.0 options/Interface/tweenoptions/achievements.json",
+      "detect": "Interface/tweenoptions/achievements.json"
+    },
+    {
+      "id": "tween_character",
+      "name": "Character",
+      "desc": "仅在检测到对应 JSON 时默认勾选；未安装对应模组请勿勾选，否则 Tween Menu 会显示该选项但点击无反应。",
+      "archive": "Overhauls",
+      "kind": "tween",
+      "group": "tween",
+      "source": "Patches/Vel'dun Tween Menu Overhaul 1.0 options/Interface/tweenoptions/charactermenu.json",
+      "detect": "Interface/tweenoptions/charactermenu.json"
+    },
+    {
+      "id": "tween_dialogue_history",
+      "name": "Dialogue History",
+      "desc": "仅在检测到对应 JSON 时默认勾选；未安装对应模组请勿勾选，否则 Tween Menu 会显示该选项但点击无反应。",
+      "archive": "Overhauls",
+      "kind": "tween",
+      "group": "tween",
+      "source": "Patches/Vel'dun Tween Menu Overhaul 1.0 options/Interface/tweenoptions/po3_dialoguehistory.json",
+      "detect": "Interface/tweenoptions/po3_dialoguehistory.json"
+    },
+    {
+      "id": "tween_photo_gallery",
+      "name": "Photo Gallery",
+      "desc": "仅在检测到对应 JSON 时默认勾选；未安装对应模组请勿勾选，否则 Tween Menu 会显示该选项但点击无反应。",
+      "archive": "Overhauls",
+      "kind": "tween",
+      "group": "tween",
+      "source": "Patches/Vel'dun Tween Menu Overhaul 1.0 options/Interface/tweenoptions/po3_photogallery.json",
+      "detect": "Interface/tweenoptions/po3_photogallery.json"
+    },
+    {
+      "id": "tween_photo",
+      "name": "Photo",
+      "desc": "仅在检测到对应 JSON 时默认勾选；未安装对应模组请勿勾选，否则 Tween Menu 会显示该选项但点击无反应。",
+      "archive": "Overhauls",
+      "kind": "tween",
+      "group": "tween",
+      "source": "Patches/Vel'dun Tween Menu Overhaul 1.0 options/Interface/tweenoptions/po3_photomode.json",
+      "detect": "Interface/tweenoptions/po3_photomode.json"
+    },
+    {
+      "id": "tween_stats",
+      "name": "Stats",
+      "desc": "仅在检测到对应 JSON 时默认勾选；未安装对应模组请勿勾选，否则 Tween Menu 会显示该选项但点击无反应。",
+      "archive": "Overhauls",
+      "kind": "tween",
+      "group": "tween",
+      "source": "Patches/Vel'dun Tween Menu Overhaul 1.0 options/Interface/tweenoptions/stats.json",
+      "detect": "Interface/tweenoptions/stats.json"
+    },
+    {
+      "id": "tween_order_squad",
+      "name": "Order Squad",
+      "desc": "仅在检测到对应 JSON 时默认勾选；未安装对应模组请勿勾选，否则 Tween Menu 会显示该选项但点击无反应。",
+      "archive": "Overhauls",
+      "kind": "tween",
+      "group": "tween",
+      "source": "Patches/Vel'dun Tween Menu Overhaul 1.0 options/Interface/tweenoptions/swiftlyordersquad.json",
+      "detect": "Interface/tweenoptions/swiftlyordersquad.json"
+    },
+    {
+      "id": "tween_calendar",
+      "name": "Calendar",
+      "desc": "仅在检测到对应 JSON 时默认勾选；未安装对应模组请勿勾选，否则 Tween Menu 会显示该选项但点击无反应。",
+      "archive": "Patches",
+      "kind": "tween",
+      "group": "tween",
+      "source": "Patches/Vel'dun CalendarUI/Interface/tweenoptions/calendarui.json",
+      "detect": "Interface/tweenoptions/calendarui.json"
+    },
+    {
+      "id": "tween_inventory",
+      "name": "Inventory",
+      "desc": "仅在检测到对应 JSON 时默认勾选；未安装对应模组请勿勾选，否则 Tween Menu 会显示该选项但点击无反应。",
+      "local": "tween_base",
+      "kind": "tween",
+      "group": "tween",
+      "source": "inventory.json",
+      "detect": "Interface/tweenoptions/inventory.json"
+    },
+    {
+      "id": "tween_magic",
+      "name": "Magic",
+      "desc": "仅在检测到对应 JSON 时默认勾选；未安装对应模组请勿勾选，否则 Tween Menu 会显示该选项但点击无反应。",
+      "local": "tween_base",
+      "kind": "tween",
+      "group": "tween",
+      "source": "magic.json",
+      "detect": "Interface/tweenoptions/magic.json"
+    },
+    {
+      "id": "tween_map",
+      "name": "Map",
+      "desc": "仅在检测到对应 JSON 时默认勾选；未安装对应模组请勿勾选，否则 Tween Menu 会显示该选项但点击无反应。",
+      "local": "tween_base",
+      "kind": "tween",
+      "group": "tween",
+      "source": "map.json",
+      "detect": "Interface/tweenoptions/map.json"
+    },
+    {
+      "id": "tween_quests",
+      "name": "Quests",
+      "desc": "仅在检测到对应 JSON 时默认勾选；未安装对应模组请勿勾选，否则 Tween Menu 会显示该选项但点击无反应。",
+      "local": "tween_base",
+      "kind": "tween",
+      "group": "tween",
+      "source": "quests.json",
+      "detect": "Interface/tweenoptions/quests.json"
+    },
+    {
+      "id": "tween_skills",
+      "name": "Skills",
+      "desc": "仅在检测到对应 JSON 时默认勾选；未安装对应模组请勿勾选，否则 Tween Menu 会显示该选项但点击无反应。",
+      "local": "tween_base",
+      "kind": "tween",
+      "group": "tween",
+      "source": "skills.json",
+      "detect": "Interface/tweenoptions/skills.json"
     }
   ]
 }

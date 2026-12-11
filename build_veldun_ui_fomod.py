@@ -122,6 +122,12 @@ def all_files(root: Path) -> list[Path]:
     return [p for p in root.rglob("*") if p.is_file()]
 
 
+def component_files(comp: dict, extracted: dict[str, Path]) -> list[Path]:
+    if comp.get("local"):
+        return all_files(PROJECT / comp["local"])
+    return all_files(extracted[comp["archive"]])
+
+
 def prepare_extracted(manifest: dict) -> dict[str, Path]:
     seven = find_seven_zip()
     archives = discover_archives(manifest)
@@ -228,6 +234,19 @@ def collect_variants(files: list[Path], basename: str, encoding: str, kind: str)
 
 
 def collect_component(comp: dict, files: list[Path]):
+    if comp["kind"] == "tween":
+        source = comp["source"].replace("\\", "/").casefold()
+        hits = [p for p in files if p.as_posix().casefold().endswith(source)]
+        if len(hits) != 1:
+            raise SystemExit(
+                f"{comp['id']}: 找不到唯一源文件 {comp['source']}（命中 {len(hits)}）"
+            )
+        path = hits[0]
+        data = json.loads(path.read_text(encoding="utf-8-sig"))
+        menu_name = data.get("menuName")
+        if not isinstance(menu_name, str) or not menu_name.strip():
+            raise SystemExit(f"{comp['id']}: {path.name} 缺少 menuName")
+        return {"data": data, "filename": path.name, "menu_name": menu_name}
     if comp["kind"] == "dsd":
         variant = comp["variant"].casefold()
         dsd_files = [
@@ -249,6 +268,8 @@ def collect_component(comp: dict, files: list[Path]):
 
 def unit_english(comp: dict, collected) -> dict[str, str]:
     out: dict[str, str] = {}
+    if comp["kind"] == "tween":
+        return {"menuName": collected["menu_name"]}
     if comp["kind"] == "dsd":
         for _p, rel, _data, units in collected["files"]:
             for idx, english in units.items():
@@ -261,7 +282,7 @@ def unit_english(comp: dict, collected) -> dict[str, str]:
 def build_units(manifest: dict, extracted: dict[str, Path]):
     units: dict[str, str] = {}
     for comp in manifest["components"]:
-        files = all_files(extracted[comp["archive"]])
+        files = component_files(comp, extracted)
         collected = collect_component(comp, files)
         for key, english in unit_english(comp, collected).items():
             units[f"{comp['id']}::{key}"] = english
@@ -278,9 +299,9 @@ def cmd_inventory(manifest: dict) -> int:
         # per-component conflict report
         conflicts_by_comp = {}
         for comp in manifest["components"]:
-            if comp["kind"] == "dsd":
+            if comp["kind"] in ("dsd", "tween"):
                 continue
-            files = all_files(extracted[comp["archive"]])
+            files = component_files(comp, extracted)
             c = collect_component(comp, files)
             if c["conflicts"]:
                 conflicts_by_comp[comp["id"]] = c["conflicts"]
@@ -553,11 +574,24 @@ def cmd_build(manifest: dict) -> int:
     try:
         for comp in manifest["components"]:
             cid = comp["id"]
-            files = all_files(extracted[comp["archive"]])
+            files = component_files(comp, extracted)
             collected = collect_component(comp, files)
             outdir = root / cid
             outdir.mkdir(parents=True, exist_ok=True)
-            if comp["kind"] == "dsd":
+            if comp["kind"] == "tween":
+                unit = f"{cid}::menuName"
+                if unit not in trans:
+                    raise SystemExit(f"缺少译文 {unit}")
+                data = collected["data"]
+                data["menuName"] = trans[unit]
+                dst = outdir / "Interface" / "tweenoptions" / collected["filename"]
+                dst.parent.mkdir(parents=True, exist_ok=True)
+                dst.write_text(
+                    json.dumps(data, ensure_ascii=False, indent="\t") + "\n",
+                    encoding="utf-8",
+                )
+                print(f"  {cid}: {collected['filename']}")
+            elif comp["kind"] == "dsd":
                 for p, rel, data, u in collected["files"]:
                     rendered = render_dsd_file(data, rel, u, trans, cid)
                     dst = outdir / rel

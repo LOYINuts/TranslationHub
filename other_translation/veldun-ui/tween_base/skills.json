@@ -1,0 +1,7 @@
+{
+	"skseName":"StatsMenu",
+	"menuName":"SKILLS",
+	"icon":"skills",
+	"priority":50,
+	"category": "top"
+}
