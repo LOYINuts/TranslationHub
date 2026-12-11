@@ -1295,7 +1295,7 @@
       <EDID>[03000932]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>N&apos;wah... and that&apos;s the polite word...</Source>
-      <Dest>外乡佬……这还算客气的说法……</Dest>
+      <Dest>恩'瓦……这还算客气的说法……</Dest>
     </String>
     <String List="2">
       <EDID>[03000933]</EDID>
@@ -2675,7 +2675,7 @@
       <EDID>[030009A5]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>I can smell juniper... like back home...</Source>
-      <Dest>我闻到杜松的味道……像家里一样……</Dest>
+      <Dest>我闻到刺柏的味道……像家里一样……</Dest>
     </String>
     <String List="2">
       <EDID>[030009A6]</EDID>
@@ -4883,7 +4883,7 @@
       <EDID>[03000A5D]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Almsivi... why did you leave us...</Source>
-      <Dest>三神……你们为什么抛下我们……</Dest>
+      <Dest>阿玛希维……你们为什么抛下我们……</Dest>
     </String>
     <String List="2">
       <EDID>[03000A5E]</EDID>
@@ -4919,7 +4919,7 @@
       <EDID>[03000A60]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Filthy n&apos;wah...</Source>
-      <Dest>肮脏的外乡佬……</Dest>
+      <Dest>肮脏的恩'瓦……</Dest>
     </String>
     <String List="2">
       <EDID>[03000A61]</EDID>
@@ -5063,7 +5063,7 @@
       <EDID>[03000A6C]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>The Isles... I&apos;ll never see them again...</Source>
-      <Dest>夏暮群岛……我再也见不到了……</Dest>
+      <Dest>夏暮岛……我再也见不到了……</Dest>
     </String>
     <String List="2">
       <EDID>[03000A6D]</EDID>
@@ -7211,7 +7211,7 @@
       <EDID>[03000B1F]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Elden Root... the branches were so green...</Source>
-      <Dest>埃尔登根……那时的枝条多绿……</Dest>
+      <Dest>埃尔登之根……那时的枝条多绿……</Dest>
     </String>
     <String List="2">
       <EDID>[03000B20]</EDID>
@@ -7319,7 +7319,7 @@
       <EDID>[03000B28]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>I never saw Falinesti walk...</Source>
-      <Dest>我没见过法利内斯蒂行走……</Dest>
+      <Dest>我没见过法林纳斯提西行走……</Dest>
     </String>
     <String List="2">
       <EDID>[03000B29]</EDID>
@@ -7559,7 +7559,7 @@
       <EDID>[03000B3C]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Falinesti... I never went back...</Source>
-      <Dest>法利内斯蒂……我再也没回去……</Dest>
+      <Dest>法林纳斯提西……我再也没回去……</Dest>
     </String>
     <String List="2">
       <EDID>[03000B3D]</EDID>
@@ -7595,7 +7595,7 @@
       <EDID>[03000B3F]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Elden Root... I can still see it from here...</Source>
-      <Dest>埃尔登根……从这儿我还看得见……</Dest>
+      <Dest>埃尔登之根……从这儿我还看得见……</Dest>
     </String>
     <String List="2">
       <EDID>[03000B40]</EDID>
@@ -7763,7 +7763,7 @@
       <EDID>[03000B4D]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Elden Root... I never even saw it...</Source>
-      <Dest>埃尔登根……我连见都没见过……</Dest>
+      <Dest>埃尔登之根……我连见都没见过……</Dest>
     </String>
     <String List="2">
       <EDID>[03000B4E]</EDID>
