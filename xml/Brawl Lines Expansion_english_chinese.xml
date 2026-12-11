@@ -113,13 +113,13 @@
       <EDID>[00042721]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>I&apos;ll live to drink another day!</Source>
-      <Dest>我还想活着再喝一天酒呢！</Dest>
+      <Dest>我还想留着命再喝几杯呢！</Dest>
     </String>
     <String List="2">
       <EDID>[0009170C]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Death is highly overrated!</Source>
-      <Dest>死亡被吹得太过了！</Dest>
+      <Dest>死亡哪有那么了不起！</Dest>
     </String>
     <String List="2">
       <EDID>[0009170D]</EDID>
@@ -269,13 +269,13 @@
       <EDID>[0002C5B0]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Come on, he&apos;s not so tough.</Source>
-      <Dest>快啊，他没那么强。</Dest>
+      <Dest>上啊，他没那么能打。</Dest>
     </String>
     <String List="2">
       <EDID>[000AA758]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Come on, she&apos;s not so tough.</Source>
-      <Dest>快啊，她没那么强。</Dest>
+      <Dest>上啊，她没那么能打。</Dest>
     </String>
     <String List="2">
       <EDID>[01000804]</EDID>
@@ -425,13 +425,13 @@
       <EDID>[000A9B4F]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>I&apos;m getting out of here!</Source>
-      <Dest>我得离开这儿！</Dest>
+      <Dest>我得赶紧走！</Dest>
     </String>
     <String List="2">
       <EDID>[000A7B00]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Don&apos;t hurt me!</Source>
-      <Dest>别伤害我！</Dest>
+      <Dest>别打我！</Dest>
     </String>
     <String List="2">
       <EDID>[000CE29D]</EDID>
@@ -467,7 +467,7 @@
       <EDID>BrawlingShared02</EDID>
       <REC>INFO:NAM1</REC>
       <Source>I didn&apos;t mean nothing by it! Just... leave me alone! What do you want?</Source>
-      <Dest>我没别的意思！只是……离我远点！你有什么事？</Dest>
+      <Dest>我没别的意思！只是……离我远点！你想干什么？</Dest>
     </String>
     <String List="2">
       <EDID>[0004949E]</EDID>
@@ -557,7 +557,7 @@
       <EDID>[00049BA4]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Your death brings me honor!</Source>
-      <Dest>你的死亡就是我的荣耀！</Dest>
+      <Dest>杀了你，是我的荣耀！</Dest>
     </String>
     <String List="2">
       <EDID>[00049BA5]</EDID>
@@ -599,7 +599,7 @@
       <EDID>[00049BAA]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Enjoy your last breath!</Source>
-      <Dest>享受你最后的呼吸吧！</Dest>
+      <Dest>好好享受最后一口气吧！</Dest>
     </String>
     <String List="2">
       <EDID>[00042714]</EDID>
@@ -623,7 +623,7 @@
       <EDID>[000494E6]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Death awaits you!</Source>
-      <Dest>死亡正等着你！</Dest>
+      <Dest>死神在等着你！</Dest>
     </String>
     <String List="2">
       <EDID>[00042718]</EDID>
@@ -737,13 +737,13 @@
       <EDID>[01000D6C]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Damn. Another fight.</Source>
-      <Dest>该死的。又打架了。</Dest>
+      <Dest>该死的。又打起来了。</Dest>
     </String>
     <String List="2">
       <EDID>[01000D6A]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Look at the young ones scrap!</Source>
-      <Dest>看看这群年轻人怎么打架！</Dest>
+      <Dest>瞧瞧这帮小年轻打得多起劲！</Dest>
     </String>
     <String List="2">
       <EDID>[01000D6B]</EDID>
@@ -833,7 +833,7 @@
       <EDID>[0100080D]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>This will be fun. Come on!</Source>
-      <Dest>这会有意思。来啊！</Dest>
+      <Dest>这下有意思了。来啊！</Dest>
     </String>
     <String List="2">
       <EDID>[0100080E]</EDID>
@@ -881,7 +881,7 @@
       <EDID>[0100081B]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Come on! Keep your scales on!</Source>
-      <Dest>来啊！护好你的鳞片！</Dest>
+      <Dest>来啊！沉住气！</Dest>
     </String>
     <String List="2">
       <EDID>[0100081C]</EDID>

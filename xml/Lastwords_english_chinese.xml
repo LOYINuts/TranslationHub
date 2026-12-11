@@ -17,7 +17,7 @@
       <EDID>[00000000]</EDID>
       <REC>TES4:SNAM</REC>
       <Source>Sad, varied death lines for common NPCs. Based on More Painful NPC Death Sounds by ChapCanai.</Source>
-      <Dest>为普通 NPC 准备的悲伤而多样的死亡台词。基于 ChapCanai 的 More Painful NPC Death Sounds 制作。</Dest>
+      <Dest>为普通 NPC 准备的伤感而多样的临死台词。基于 ChapCanai 的 More Painful NPC Death Sounds 制作。</Dest>
     </String>
     <String List="0" Partial="2">
       <EDID>LW_StressPotion</EDID>
@@ -1007,7 +1007,7 @@
       <EDID>[0300091A]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>I promised her a house with real glass...</Source>
-      <Dest>我答应过她，要给她一栋装真玻璃的屋子……</Dest>
+      <Dest>我答应过她，要给她一栋有真玻璃窗的房子……</Dest>
     </String>
     <String List="2">
       <EDID>[0300091B]</EDID>
@@ -1199,7 +1199,7 @@
       <EDID>[0300092A]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Redoran honor never paid a single debt...</Source>
-      <Dest>瑞多然的荣誉从没还清过一笔债……</Dest>
+      <Dest>瑞多然的荣誉，连一笔债都抵不了……</Dest>
     </String>
     <String List="2">
       <EDID>[0300092B]</EDID>
@@ -1259,7 +1259,7 @@
       <EDID>[0300092F]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>I&apos;d pray to the Tribunal... if there were any left...</Source>
-      <Dest>我真想向审判席祈祷……如果还有人剩下来……</Dest>
+      <Dest>我真想向审判席祈祷……要是还有人在就好了……</Dest>
     </String>
     <String List="2">
       <EDID>[03000930]</EDID>
@@ -1295,7 +1295,7 @@
       <EDID>[03000932]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>N&apos;wah... and that&apos;s the polite word...</Source>
-      <Dest>恩瓦……这还算客气的说法……</Dest>
+      <Dest>外乡佬……这还算客气的说法……</Dest>
     </String>
     <String List="2">
       <EDID>[03000933]</EDID>
@@ -1427,7 +1427,7 @@
       <EDID>[0300093D]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>So warm... the first warm thing in Skyrim...</Source>
-      <Dest>好暖……在天际遇上的第一件暖东西……</Dest>
+      <Dest>好暖……来天际之后，头一件让我觉得暖的东西……</Dest>
     </String>
     <String List="2">
       <EDID>[0300093E]</EDID>
@@ -1499,7 +1499,7 @@
       <EDID>[03000943]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Not... how I planned...</Source>
-      <Dest>不是……我计划中的样子……</Dest>
+      <Dest>不是……我想的那样……</Dest>
     </String>
     <String List="2">
       <EDID>[03000944]</EDID>
@@ -1511,7 +1511,7 @@
       <EDID>[03000944]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Someone... take command...</Source>
-      <Dest>谁……接管指挥……</Dest>
+      <Dest>来个人……接管指挥……</Dest>
     </String>
     <String List="2">
       <EDID>[03000945]</EDID>
@@ -1895,7 +1895,7 @@
       <EDID>[03000964]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>All my gold... and it can&apos;t buy one more breath...</Source>
-      <Dest>我所有的金子……也买不来再多一口气……</Dest>
+      <Dest>我所有的金子……也换不来多喘一口气……</Dest>
     </String>
     <String List="2">
       <EDID>[03000965]</EDID>
@@ -2123,7 +2123,7 @@
       <EDID>[03000977]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Of course... it ends in Skyrim...</Source>
-      <Dest>果然……还是在天际了结……</Dest>
+      <Dest>到头来……还是死在天际……</Dest>
     </String>
     <String List="2">
       <EDID>[03000978]</EDID>
@@ -2387,7 +2387,7 @@
       <EDID>[0300098D]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Eleven centuries of my family... ended by an axe...</Source>
-      <Dest>我家族一千一百年……断送在一把斧子上……</Dest>
+      <Dest>我家族一千一百年……断送在一把斧头下……</Dest>
     </String>
     <String List="2">
       <EDID>[0300098E]</EDID>
@@ -2411,7 +2411,7 @@
       <EDID>[0300098F]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Syrabane... I almost had the answer...</Source>
-      <Dest>希拉班……答案就快出来了……</Dest>
+      <Dest>希拉班……我差一点就找到答案了……</Dest>
     </String>
     <String List="2">
       <EDID>[03000990]</EDID>
@@ -3095,7 +3095,7 @@
       <EDID>[030009C8]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>My shield... where&apos;s my shield...</Source>
-      <Dest>我的盾……我的盾在哪儿……</Dest>
+      <Dest>我的盾牌……我的盾牌在哪儿……</Dest>
     </String>
     <String List="2">
       <EDID>[030009C9]</EDID>
@@ -3179,7 +3179,7 @@
       <EDID>[030009CF]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Be good... to each other...</Source>
-      <Dest>要好好……待彼此……</Dest>
+      <Dest>要好好……相处……</Dest>
     </String>
     <String List="2">
       <EDID>[030009D0]</EDID>
@@ -3287,7 +3287,7 @@
       <EDID>[030009D8]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Mauloch... see me stand...</Source>
-      <Dest>玛洛克……看我站着……</Dest>
+      <Dest>玛洛克……看我站着死……</Dest>
     </String>
     <String List="2">
       <EDID>[030009D9]</EDID>
@@ -3671,7 +3671,7 @@
       <EDID>[030009F8]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Not how I wanted...</Source>
-      <Dest>不是我想要的走法……</Dest>
+      <Dest>不是我想要的结局……</Dest>
     </String>
     <String List="2">
       <EDID>[030009F9]</EDID>
@@ -3791,7 +3791,7 @@
       <EDID>[03000A02]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>I go... to the roots...</Source>
-      <Dest>我要……回到根里去了……</Dest>
+      <Dest>我要……回到树根里去了……</Dest>
     </String>
     <String List="2">
       <EDID>[03000A03]</EDID>
@@ -4175,7 +4175,7 @@
       <EDID>[03000A22]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>I only ever robbed the ones who had too much...</Source>
-      <Dest>我只抢那些拿得太多的人……</Dest>
+      <Dest>我只抢那些钱多得没处花的人……</Dest>
     </String>
     <String List="2">
       <EDID>[03000A23]</EDID>
@@ -4247,7 +4247,7 @@
       <EDID>[03000A28]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Tough... wasn&apos;t enough...</Source>
-      <Dest>皮实……也不够用……</Dest>
+      <Dest>光皮实……还不够……</Dest>
     </String>
     <String List="2">
       <EDID>[03000A29]</EDID>
@@ -4919,7 +4919,7 @@
       <EDID>[03000A60]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Filthy n&apos;wah...</Source>
-      <Dest>肮脏的恩瓦……</Dest>
+      <Dest>肮脏的外乡佬……</Dest>
     </String>
     <String List="2">
       <EDID>[03000A61]</EDID>
@@ -5399,7 +5399,7 @@
       <EDID>[03000A88]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>All those years at war... and I die on a road...</Source>
-      <Dest>打了那么多年仗……却死在一条路上……</Dest>
+      <Dest>打了那么多年仗……却死在路边……</Dest>
     </String>
     <String List="2">
       <EDID>[03000A89]</EDID>
@@ -5531,7 +5531,7 @@
       <EDID>[03000A93]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>My heart... goes back to the land...</Source>
-      <Dest>我的心……回到这片土地……</Dest>
+      <Dest>我的心……会回到这片土地……</Dest>
     </String>
     <String List="2">
       <EDID>[03000A94]</EDID>
@@ -5639,7 +5639,7 @@
       <EDID>[03000A9C]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>This land was ours before your kings had names...</Source>
-      <Dest>你们的国王还没名字的时候，这地就是我们的……</Dest>
+      <Dest>你们的国王还没名字的时候，这片土地就是我们的……</Dest>
     </String>
     <String List="2">
       <EDID>[03000A9D]</EDID>
@@ -5675,7 +5675,7 @@
       <EDID>[03000A9F]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>No peace with the Silver-Bloods... not even now...</Source>
-      <Dest>跟银血家没有和解……到现在也没有……</Dest>
+      <Dest>跟银血家没完……到现在也没完……</Dest>
     </String>
     <String List="2">
       <EDID>[03000AA0]</EDID>
@@ -5711,7 +5711,7 @@
       <EDID>[03000AA2]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Twenty years in these hills... and they never took them...</Source>
-      <Dest>在这些山里待了二十年……他们始终没拿下……</Dest>
+      <Dest>在这些山里待了二十年……他们始终没能夺走……</Dest>
     </String>
     <String List="2">
       <EDID>[03000AA3]</EDID>
@@ -5903,7 +5903,7 @@
       <EDID>[03000AB2]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>The sand... this one can feel the warm sand...</Source>
-      <Dest>沙子……这一个能感觉到温暖的沙……</Dest>
+      <Dest>沙子……这一个能感觉到暖暖的沙子……</Dest>
     </String>
     <String List="2">
       <EDID>[03000AB3]</EDID>
@@ -5915,7 +5915,7 @@
       <EDID>[03000AB3]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>One last taste of moon sugar... this one would like that...</Source>
-      <Dest>最后再尝一口月亮糖……这一个就想要这个……</Dest>
+      <Dest>最后再尝一口月亮糖……这一个就心满意足了……</Dest>
     </String>
     <String List="2">
       <EDID>[03000AB4]</EDID>
@@ -5963,7 +5963,7 @@
       <EDID>[03000AB7]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Jone and Jode... so bright tonight...</Source>
-      <Dest>琼恩与乔德……今晚好亮……</Dest>
+      <Dest>琼恩与琼德……今晚好亮……</Dest>
     </String>
     <String List="2">
       <EDID>[03000AB8]</EDID>
@@ -5975,7 +5975,7 @@
       <EDID>[03000AB8]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Clan Mother... this one has failed you...</Source>
-      <Dest>氏族母亲……这一个让你失望了……</Dest>
+      <Dest>氏母……这一个让你失望了……</Dest>
     </String>
     <String List="2">
       <EDID>[03000AB9]</EDID>
@@ -5987,7 +5987,7 @@
       <EDID>[03000AB9]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Now the Nords will let Khajiit inside their walls...</Source>
-      <Dest>现在诺德人总算肯让卡吉特进城墙里了……</Dest>
+      <Dest>现在诺德人总算肯让卡吉特进城了……</Dest>
     </String>
     <String List="2">
       <EDID>[03000ABA]</EDID>
@@ -6467,7 +6467,7 @@
       <EDID>[03000AE1]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Chief... I was strong to the end...</Source>
-      <Dest>酋长……我到最后都很强……</Dest>
+      <Dest>酋长……我至死都是个强者……</Dest>
     </String>
     <String List="2">
       <EDID>[03000AE2]</EDID>
@@ -6563,7 +6563,7 @@
       <EDID>[03000AE9]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Good blow... for a soft-skin...</Source>
-      <Dest>打得不错……对一个软皮来说……</Dest>
+      <Dest>打得不错……对一个软皮佬来说……</Dest>
     </String>
     <String List="2">
       <EDID>[03000AEA]</EDID>
@@ -6923,7 +6923,7 @@
       <EDID>[03000B07]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>I raised so many dead... who will raise me...</Source>
-      <Dest>我唤起了那么多死者……谁来唤起我……</Dest>
+      <Dest>我复活了那么多死者……谁来复活我……</Dest>
     </String>
     <String List="2">
       <EDID>[03000B08]</EDID>
@@ -6983,7 +6983,7 @@
       <EDID>[03000B0C]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Oblivion... it&apos;s so close...</Source>
-      <Dest>湮灭……好近……</Dest>
+      <Dest>湮灭……离我好近……</Dest>
     </String>
     <String List="2">
       <EDID>[03000B0D]</EDID>
@@ -7139,7 +7139,7 @@
       <EDID>[03000B19]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Two centuries here... and I never got used to the cold...</Source>
-      <Dest>在这儿两百年……我始终没习惯这冷……</Dest>
+      <Dest>在这儿两百年……我始终没习惯这里的寒冷……</Dest>
     </String>
     <String List="2">
       <EDID>[03000B1A]</EDID>
@@ -7163,7 +7163,7 @@
       <EDID>[03000B1B]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Y&apos;ffre... take my story back...</Source>
-      <Dest>伊弗雷……把我的故事收回去……</Dest>
+      <Dest>伊’符瑞……把我的故事收回去……</Dest>
     </String>
     <String List="2">
       <EDID>[03000B1C]</EDID>
@@ -7235,7 +7235,7 @@
       <EDID>[03000B21]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Green Lady... I&apos;m sorry I left...</Source>
-      <Dest>绿女士……对不起我离开了……</Dest>
+      <Dest>绿女士……对不起，我不该离开……</Dest>
     </String>
     <String List="2">
       <EDID>[03000B22]</EDID>
@@ -7331,7 +7331,7 @@
       <EDID>[03000B29]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Y&apos;ffre... I wasn&apos;t done yet...</Source>
-      <Dest>伊弗雷……我还没做完……</Dest>
+      <Dest>伊’符瑞……我还没做完……</Dest>
     </String>
     <String List="2">
       <EDID>[03000B2A]</EDID>
@@ -7487,7 +7487,7 @@
       <EDID>[03000B36]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Four hundred years... and it ends in the snow...</Source>
-      <Dest>四百年……最后断在雪地里……</Dest>
+      <Dest>四百年……最后却死在雪地里……</Dest>
     </String>
     <String List="2">
       <EDID>[03000B37]</EDID>
@@ -7499,7 +7499,7 @@
       <EDID>[03000B37]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>The Dominion won&apos;t even notice...</Source>
-      <Dest>自治领根本不会注意到……</Dest>
+      <Dest>先祖神洲根本不会注意到……</Dest>
     </String>
     <String List="2">
       <EDID>[03000B38]</EDID>
@@ -7535,7 +7535,7 @@
       <EDID>[03000B3A]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Y&apos;ffre... I kept the Green Pact...</Source>
-      <Dest>伊弗雷……我守住了绿色公约……</Dest>
+      <Dest>伊’符瑞……我守住了绿色公约……</Dest>
     </String>
     <String List="2">
       <EDID>[03000B3B]</EDID>
@@ -7703,7 +7703,7 @@
       <EDID>[03000B48]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Y&apos;ffre... my story was so short...</Source>
-      <Dest>伊弗雷……我的故事太短了……</Dest>
+      <Dest>伊’符瑞……我的故事太短了……</Dest>
     </String>
     <String List="2">
       <EDID>[03000B49]</EDID>
