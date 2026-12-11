@@ -35,7 +35,7 @@
       <EDID>[01000804]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>...this one smells something unfamiliar. Or perhaps someone? Then again, perhaps it is nothing...</Source>
-      <Dest>……这个人闻到了陌生的东西。也或许是陌生人？又或许什么都没有也说不定……</Dest>
+      <Dest>……这一个闻到了陌生的东西。也或许是某个人？又或许什么都没有……</Dest>
     </String>
     <String List="2">
       <EDID>[01000805]</EDID>
@@ -137,19 +137,19 @@
       <EDID>[01000815]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>...like I&apos;d spend another minute rotting in that damned jail...</Source>
-      <Dest>……就好像我愿意在那该死的监狱里腐烂哪怕一分钟……</Dest>
+      <Dest>……谁还要在那该死的牢里多烂一分钟……</Dest>
     </String>
     <String List="2">
       <EDID>[01000816]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>...got the shakes again. Need to find me some more skooma...</Source>
-      <Dest>……又开始发抖了。我还得再找更多斯库玛……</Dest>
+      <Dest>……又开始发抖了。还得再弄点斯库玛……</Dest>
     </String>
     <String List="2">
       <EDID>[01000817]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>...need to find more moon sugar. Perhaps this one can sneak into town undetected...</Source>
-      <Dest>……需要找到更多的月亮糖。也许这个人可以不被察觉地潜入城镇……</Dest>
+      <Dest>……还得再弄点月亮糖。也许这一个能悄悄溜进城里……</Dest>
     </String>
     <String List="2">
       <EDID>[01000818]</EDID>
@@ -161,7 +161,7 @@
       <EDID>[01000819]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>...calm down, this place is secure. It&apos;s not like some mercenary is just going to walk in here and cut all of us down...</Source>
-      <Dest>……要冷静，这个地方很安全。不会进来个佣兵把我们全砍倒……</Dest>
+      <Dest>……要冷静，这个地方很安全。总不会有个佣兵就这么走进来把我们全砍了吧……</Dest>
     </String>
     <String List="2">
       <EDID>[0100081A]</EDID>
@@ -245,7 +245,7 @@
       <EDID>[01000827]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>...maybe I&apos;ll start a farm once all this is done. Move the family in, live like honest folk...</Source>
-      <Dest>……也许这一切完事后我会开个农场。把家人搬进去，像个良民一样生活……</Dest>
+      <Dest>……也许这一切完事后我会开个农场。把家人都接过来，像个良民一样生活……</Dest>
     </String>
     <String List="2">
       <EDID>[01000828]</EDID>
@@ -323,13 +323,13 @@
       <EDID>[01000835]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Well now. Looks like we&apos;ve got company...</Source>
-      <Dest>哟。看来有伴了……</Dest>
+      <Dest>哟。看来来客人了……</Dest>
     </String>
     <String List="2">
       <EDID>[01000836]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Damn it! Eyes open, someone&apos;s hiding in the shadows!</Source>
-      <Dest>该死的！睁大眼睛，有人躲在阴影里！</Dest>
+      <Dest>该死的！都给我看仔细点，有人躲在暗处！</Dest>
     </String>
     <String List="2">
       <EDID>[01000837]</EDID>
@@ -407,7 +407,7 @@
       <EDID>[01000843]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>About damn time we saw some action. Where are you? Show yourself!</Source>
-      <Dest>总算有点动静了。你在哪里？出来！</Dest>
+      <Dest>总算有点动静了。你在哪儿？给我出来！</Dest>
     </String>
     <String List="2">
       <EDID>[01000844]</EDID>
@@ -461,7 +461,7 @@
       <EDID>[0100084C]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Killed? How? I thought we had this place secure!</Source>
-      <Dest>被杀了？怎么做到的？我以为我们已经控制这地方了！</Dest>
+      <Dest>被杀了？怎么会？我以为这地方已经安全了！</Dest>
     </String>
     <String List="2">
       <EDID>[0100084D]</EDID>
@@ -515,7 +515,7 @@
       <EDID>[01000856]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>You look like you&apos;ve got a fat coin purse!</Source>
-      <Dest>你的钱包看起来很肥啊！</Dest>
+      <Dest>看来你钱袋里装了不少啊！</Dest>
     </String>
     <String List="2">
       <EDID>[01000857]</EDID>
@@ -557,7 +557,7 @@
       <EDID>[0100085D]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>You&apos;re that famous war hero, aren&apos;t you? What in Oblivion are you doing here?!</Source>
-      <Dest>你是那个著名的战争英雄，是吗？你究竟在这里做什么？！</Dest>
+      <Dest>你是那个著名的战争英雄，是吗？你到底在这儿干什么？！</Dest>
     </String>
     <String List="2">
       <EDID>[0100085E]</EDID>
@@ -575,7 +575,7 @@
       <EDID>[01000860]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>You&apos;re that hero that destroyed the Dark Brotherhood, aren&apos;t you? Don&apos;t suppose you could just turn around and spare our lives?</Source>
-      <Dest>你就是那个摧毁了黑暗兄弟会的英雄，对吧？可否转身离开，饶我们一命？</Dest>
+      <Dest>你就是那个摧毁了黑暗兄弟会的英雄，对吧？能不能行行好，转身走开，饶我们一命？</Dest>
     </String>
     <String List="2">
       <EDID>[01000861]</EDID>
@@ -587,7 +587,7 @@
       <EDID>[01000862]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>You look familiar... aren&apos;t you the new Arch Mage of the College of Winterhold? Why don&apos;t you go back to your tower!</Source>
-      <Dest>你很眼熟……你不是冬堡学院的新任大法师吗？你为什么不回你的塔去！</Dest>
+      <Dest>你很眼熟……你不是冬堡学院的新任大法师吗？你还是回你的塔里去吧！</Dest>
     </String>
     <String List="2">
       <EDID>[01000863]</EDID>
@@ -629,7 +629,7 @@
       <EDID>[01000869]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>If it&apos;s a fight you want, it&apos;s a fight you&apos;re going to get!</Source>
-      <Dest>如果你要打架，那就来吧！</Dest>
+      <Dest>想打架？那就打一场！</Dest>
     </String>
     <String List="2">
       <EDID>[0100086A]</EDID>

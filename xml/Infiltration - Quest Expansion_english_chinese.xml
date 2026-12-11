@@ -149,7 +149,7 @@
       <EDID>dunTrevasWatchQSTStalleo02Topic</EDID>
       <REC>DIAL:FULL</REC>
       <Source>The fort is Brurid&apos;s. Leave or I&apos;ll kill you where you stand. (Intimidate)</Source>
-      <Dest>这座要塞属于布瑞德。滚出去，否则我就让你就地毙命。（恐吓）</Dest>
+      <Dest>这座要塞属于布瑞德。滚出去，否则我就地宰了你。（恐吓）</Dest>
     </String>
     <String List="0">
       <EDID>dunTrevasWatchQSTStalleo03</EDID>
@@ -603,7 +603,7 @@ Stalleo</Source>
       <EDID>[0100084C]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Keep your eyes open for ambushes. These forts have too many blind corners.</Source>
-      <Dest>睁大眼睛，小心埋伏。这些堡垒死角太多。</Dest>
+      <Dest>多留神埋伏。这些堡垒死角太多。</Dest>
     </String>
     <String List="2">
       <EDID>[0100084D]</EDID>

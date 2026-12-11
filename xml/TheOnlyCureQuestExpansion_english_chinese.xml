@@ -143,7 +143,7 @@
       <EDID>DA13_Final</EDID>
       <REC>DIAL:FULL</REC>
       <Source>What are you really doing here?</Source>
-      <Dest>你到这里到底是为了做什么？</Dest>
+      <Dest>你到底来这儿干什么？</Dest>
     </String>
     <String List="0">
       <EDID>DA13IhaveMadeMyDecisionTopic</EDID>
@@ -357,7 +357,7 @@ But for that to happen this one needs the ingredients for the brew. Not easy to 
       <EDID>[000C1921]</EDID>
       <REC id="0" idMax="2">INFO:NAM1</REC>
       <Source>The pettiness of mortals. I had almost forgotten.</Source>
-      <Dest>凡人就是这么渺小。我差点忘了。</Dest>
+      <Dest>凡人的狭隘，我差点忘了。</Dest>
     </String>
     <String List="2">
       <EDID>[000C1921]</EDID>
@@ -453,7 +453,7 @@ But for that to happen this one needs the ingredients for the brew. Not easy to 
       <EDID>[0100080B]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>You dare challenge me? Ha, ha, ha. Last mistake!</Source>
-      <Dest>你竟敢挑战我？哈哈哈，这是你犯的最后一个错误！</Dest>
+      <Dest>你竟敢挑战我？哈哈哈，这是你最后的错误！</Dest>
     </String>
     <String List="2">
       <EDID>[0100080D]</EDID>
@@ -537,7 +537,7 @@ But for that to happen this one needs the ingredients for the brew. Not easy to 
       <EDID>[01000834]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>You dare challenge me? Ha, ha, ha. Last mistake!</Source>
-      <Dest>你竟敢挑战我？哈哈哈，这是你犯的最后一个错误！</Dest>
+      <Dest>你竟敢挑战我？哈哈哈，这是你最后的错误！</Dest>
     </String>
     <String List="2">
       <EDID>[01000839]</EDID>
