@@ -540,6 +540,19 @@ def cmd_build(manifest: dict) -> int:
     write_info(root, manifest["module_name"], manifest["version"])
     write_module_config(root, manifest)
     print(f"\nFOMOD 已生成: {root}")
+
+    # 分发用压缩包：7z 打包目录内容，fomod/ 位于压缩包根。
+    seven = find_seven_zip()
+    archive = Path(f"{root}.7z")
+    archive.unlink(missing_ok=True)
+    subprocess.run(
+        [seven, "a", "-t7z", str(archive), "*"],
+        cwd=root,
+        check=True,
+        stdout=subprocess.DEVNULL,
+        stderr=subprocess.DEVNULL,
+    )
+    print(f"已打包: {archive}")
     return 0
 
 
