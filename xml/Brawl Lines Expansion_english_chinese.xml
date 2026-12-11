@@ -1,0 +1,893 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<SSTXMLRessources>
+  <Params>
+    <Addon>Brawl Lines Expansion.esp</Addon>
+    <Source>english</Source>
+    <Dest>chinese</Dest>
+    <Version>2</Version>
+  </Params>
+  <Content>
+    <String List="0" Partial="2">
+      <EDID>[00000000]</EDID>
+      <REC>TES4:CNAM</REC>
+      <Source>JayBrawlerpa</Source>
+      <Dest>JayBrawlerpa</Dest>
+    </String>
+    <String List="0" Partial="2">
+      <EDID>[00000000]</EDID>
+      <REC>TES4:SNAM</REC>
+      <Source>Twelve endorsements on the big one!</Source>
+      <Dest>十二个人都看好那个大块头！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000494FA]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Die, you son of a...</Source>
+      <Dest>去死吧，你这狗娘养的……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000B8A28]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Die, n&apos;wah!</Source>
+      <Dest>去死吧，外乡佬！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000C4DDC]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Die, vampire!</Source>
+      <Dest>去死吧，吸血鬼！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[00096814]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I&apos;ll have your head!</Source>
+      <Dest>我要砍下你的脑袋！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[00096838]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Die, damn you!</Source>
+      <Dest>去死吧，混蛋！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[00096846]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I&apos;ll... kill you!</Source>
+      <Dest>我要……杀了你！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[00096849]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Just... die!</Source>
+      <Dest>去……死吧！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[00017702]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Agghh! </Source>
+      <Dest>啊啊！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[00017703]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Aaaiiee!</Source>
+      <Dest>啊！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[00017708]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Mercy!</Source>
+      <Dest>饶命！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0001770B]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>No more! I yield! I yield!</Source>
+      <Dest>不要！我投降！我投降！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0001770D]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Enough!</Source>
+      <Dest>够了！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0004271E]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I&apos;ll be back, and you&apos;ll be dead!</Source>
+      <Dest>我会回来的，到时候你就死定了！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0004271F]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>You win! I submit!</Source>
+      <Dest>你赢了！我投降！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[00042720]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>You&apos;ve bested me!</Source>
+      <Dest>我输了！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[00042721]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I&apos;ll live to drink another day!</Source>
+      <Dest>我还想活着再喝一天酒呢！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0009170C]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Death is highly overrated!</Source>
+      <Dest>死亡被吹得太过了！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0009170D]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Please, don&apos;t kill me!</Source>
+      <Dest>拜托，不要杀我！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[00042722]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Spare me, please!</Source>
+      <Dest>请饶了我吧！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[00017709]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>We are routed! Fall back!</Source>
+      <Dest>我们败了！快撤！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0001770A]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I cannot best you!</Source>
+      <Dest>我赢不了你！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0001770C]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Victory is yours! I submit!</Source>
+      <Dest>你赢了！我投降！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000411F9]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>There you are.</Source>
+      <Dest>原来你在这儿。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0006CB31]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>There you are!</Source>
+      <Dest>原来你在这儿！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0001C1DD]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I knew I&apos;d find you!</Source>
+      <Dest>我就知道能找到你！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000411FA]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Nobody here anymore.</Source>
+      <Dest>这里没人。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0006D93D]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Must&apos;ve scared &apos;em off.</Source>
+      <Dest>准是被我吓跑了。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0001C1E4]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Cleared out, I guess.</Source>
+      <Dest>应该是没人了。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0006CB35]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Guess it&apos;s all clear now.</Source>
+      <Dest>现在应该没人了。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0001C1E5]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Oh well. Must have run off.</Source>
+      <Dest>算了。肯定是跑了。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0001C1E6]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>No sign of &apos;em.</Source>
+      <Dest>连个人影都没有。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0006CB36]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Nobody here now.</Source>
+      <Dest>这里没人了。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000801]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Hmph.</Source>
+      <Dest>哼。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000854BD]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>By Ysmir, you won&apos;t leave here alive!</Source>
+      <Dest>伊斯米尔在上，你休想活着离开！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000854C2]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Never should have come here...</Source>
+      <Dest>你就不该来这儿……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0001C1DA]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Thought I heard something.</Source>
+      <Dest>好像听见了什么动静。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0006CB19]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I knew it!</Source>
+      <Dest>我就知道！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0002C5AE]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Don&apos;t let him get away with this!</Source>
+      <Dest>别让他得逞！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000AA752]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Don&apos;t let her get away with this!</Source>
+      <Dest>别让她得逞！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0002C5AF]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Get him!</Source>
+      <Dest>拿下他！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000AA754]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Get her!</Source>
+      <Dest>拿下她！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0002C5B0]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Come on, he&apos;s not so tough.</Source>
+      <Dest>快啊，他没那么强。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000AA758]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Come on, she&apos;s not so tough.</Source>
+      <Dest>快啊，她没那么强。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000804]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Come on! Keep Fighting!</Source>
+      <Dest>来啊！继续打！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000807]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Keep it together! Come on!</Source>
+      <Dest>稳住！来啊！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000805]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Well, not too shabby!</Source>
+      <Dest>不错嘛，还真不赖！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000812]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Ooh now. Keep your guard up!</Source>
+      <Dest>哦哟，守住你的架势！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100080B]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Ha! There&apos;s nothing like a few cuts and bruises to drive home a point, huh?</Source>
+      <Dest>哈！没什么比割伤和擦伤更能说明问题了，对吧？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100081D]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Keep it together! Don&apos;t let them gain further ground!</Source>
+      <Dest>稳住！别让他们再推进！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100081E]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Yeah! Come on!</Source>
+      <Dest>对！来啊！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100081F]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Who taught you to fight, huh? A skeever?!</Source>
+      <Dest>谁教你打架的？恶鼠吗？！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0002C59F]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Twelve septims on the big one!</Source>
+      <Dest>十二塞普汀押那个大块头！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0002C5A1]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Fight! Fight!</Source>
+      <Dest>打啊！打啊！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0002C5A0]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Drive that snowback to the ground. Come on!</Source>
+      <Dest>把那雪背佬打趴下。来啊！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000AA73A]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>You just going to stand there and take it? Fight back.</Source>
+      <Dest>你打算就这么站着挨揍吗？打回去啊。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000800]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Come on! Come on!</Source>
+      <Dest>来啊！来啊！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000806]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Come on! Keep your guard up.</Source>
+      <Dest>来啊！守住架势。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000813]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Come on! Keep your guard up and wait for an opening!</Source>
+      <Dest>来啊！守住架势，等个破绽！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000817]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Just keep swinging!</Source>
+      <Dest>继续挥拳！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100080C]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Ha! Why don&apos;t you put up a proper fight?</Source>
+      <Dest>哈！你怎么不好好打一场？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000825]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Ooh, that one must have hurt!</Source>
+      <Dest>哦，那一下肯定很疼！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000824]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I love a good fight!</Source>
+      <Dest>我就喜欢痛快的架！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000814]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>That&apos;s how a true Nord fights!</Source>
+      <Dest>真正的诺德人就是这么打的！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000820]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>That the best you can do? Come on!</Source>
+      <Dest>你就这点本事？来啊！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000AA743]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Who taught you to fight? Keep those hands up!</Source>
+      <Dest>是谁教你这么打的？把手架起来！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0002C5A4]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Get him!</Source>
+      <Dest>拿下他！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0002C5A5]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Get her!</Source>
+      <Dest>拿下她！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000A9B4F]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I&apos;m getting out of here!</Source>
+      <Dest>我得离开这儿！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000A7B00]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Don&apos;t hurt me!</Source>
+      <Dest>别伤害我！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000CE29D]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Please, someone do something!</Source>
+      <Dest>拜托，来人管管啊！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000A7B01]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Someone do something!</Source>
+      <Dest>快来人管管！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000A7B02]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Somebody help!</Source>
+      <Dest>来人帮忙！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000A7B03]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Help!</Source>
+      <Dest>救命！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000CE2A2]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Get &apos;em! Kill &apos;em!</Source>
+      <Dest>拿下他们！杀了他们！</Dest>
+    </String>
+    <String List="2">
+      <EDID>BrawlingShared02</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I didn&apos;t mean nothing by it! Just... leave me alone! What do you want?</Source>
+      <Dest>我没别的意思！只是……离我远点！你有什么事？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0004949E]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I&apos;ll rip your heart out!</Source>
+      <Dest>我要把你的心挖出来！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000494A1]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I&apos;ll mount your head on my wall!</Source>
+      <Dest>我要把你的头挂在我的墙上！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000494A3]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>You won&apos;t leave Skyrim alive!</Source>
+      <Dest>你休想活着离开天际！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000494A8]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>You won&apos;t leave here alive!</Source>
+      <Dest>你别想活着离开！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000494A6]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I&apos;ll bury you!</Source>
+      <Dest>我要把你埋了！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000494A9]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>You&apos;re dead! Dead!</Source>
+      <Dest>你死定了！死定了！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000494AA]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>You ready to die today? Huh?</Source>
+      <Dest>准备好去死了吗？啊？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000494AE]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Prepare to die!</Source>
+      <Dest>准备好去死吧！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0004949D]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Victory or Sovngarde!</Source>
+      <Dest>要么胜利，要么松加德见！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0006D955]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>You&apos;re a dead man!</Source>
+      <Dest>你已经是死人了！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0006D956]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>You&apos;re a dead woman!</Source>
+      <Dest>你已经是死人了！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[00049B9D]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I&apos;ll kill you if I have to!</Source>
+      <Dest>别以为我不敢杀你！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[00049BA0]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Are you prepared to die?</Source>
+      <Dest>准备好去死了吗？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000494C1]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I&apos;ll skin you alive!</Source>
+      <Dest>我要活剥了你的皮！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[00049BA4]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Your death brings me honor!</Source>
+      <Dest>你的死亡就是我的荣耀！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[00049BA5]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Beg for your miserable life!</Source>
+      <Dest>为了你的狗命求饶吧！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000494C7]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>You&apos;re good as dead!</Source>
+      <Dest>你死定了！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000494C8]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I&apos;m gonna kill you!</Source>
+      <Dest>我要杀了你！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000494CC]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Why won&apos;t you die!</Source>
+      <Dest>你怎么就是不死！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000494D1]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I&apos;ll see you dead and buried!</Source>
+      <Dest>我会亲眼看着你死去并被埋葬！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000494D2]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I&apos;ll gladly kill you myself!</Source>
+      <Dest>我很乐意亲手杀了你！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[00049BAA]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Enjoy your last breath!</Source>
+      <Dest>享受你最后的呼吸吧！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[00042714]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>You&apos;re as good as dead!</Source>
+      <Dest>你死定了！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000494E4]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Your end draws near!</Source>
+      <Dest>你的末日到了！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[00017701]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Sovngarde awaits you!</Source>
+      <Dest>松加德正等着你去呢！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000494E6]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Death awaits you!</Source>
+      <Dest>死亡正等着你！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[00042718]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I&apos;ll see you burn!</Source>
+      <Dest>我会看着你被烧死！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[00049BAC]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I&apos;ll end your miserable life!</Source>
+      <Dest>我要结束你这悲惨的一生！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0004271D]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>You&apos;re already dead.</Source>
+      <Dest>你已经死了。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000494F6]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I&apos;ll kill you where you stand!</Source>
+      <Dest>我要就地杀了你！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000494F9]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I&apos;ll raise a cup to your grave!</Source>
+      <Dest>我要在你的坟前举杯畅饮！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[00049501]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Time for you to die!</Source>
+      <Dest>是时候去死了！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[00049BB6]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Going to enjoy killing you!</Source>
+      <Dest>我会好好享受杀你的过程！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000C4DDD]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Foul blood drinker!</Source>
+      <Dest>肮脏的饮血鬼！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000803]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Come on!</Source>
+      <Dest>来啊！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D63]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Come on! Come on!</Source>
+      <Dest>来啊！来啊！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D65]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I&apos;ll try and make this quick!</Source>
+      <Dest>我会尽量给你个痛快！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D67]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Hey, be careful!</Source>
+      <Dest>嘿，小心！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D71]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I love a good fight!</Source>
+      <Dest>我就喜欢痛快的架！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D72]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Come on! Fight back!</Source>
+      <Dest>来啊！还手啊！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D73]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Good fight going here.</Source>
+      <Dest>这场架打得不错。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D74]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Just keep swinging!</Source>
+      <Dest>继续挥拳！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D68]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Someone&apos;s going to get hurt!</Source>
+      <Dest>有人要受伤了！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D69]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Ooh, now that one must have hurt!</Source>
+      <Dest>哦，这一下肯定很疼！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D6C]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Damn. Another fight.</Source>
+      <Dest>该死的。又打架了。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D6A]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Look at the young ones scrap!</Source>
+      <Dest>看看这群年轻人怎么打架！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D6B]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Twelve septims on the girl! Look at that speed.</Source>
+      <Dest>十二塞普汀押那姑娘！看看这速度。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D6D]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>So... Who&apos;s winning now?</Source>
+      <Dest>那么……现在谁占上风？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000826]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Remember... hit the one in the middle!</Source>
+      <Dest>记住……打中间那个！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D6E]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Hey, a fight!</Source>
+      <Dest>嘿，打起来了！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D6F]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Nice!</Source>
+      <Dest>漂亮！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D70]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Come on!</Source>
+      <Dest>来啊！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000808]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Come on! Keep your guard up and wait for an opening!</Source>
+      <Dest>来啊！守住架势，等个破绽！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000821]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Not bad! Keep your guard up and wait for an opening!</Source>
+      <Dest>不错！守住架势，等个破绽！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000822]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Just keep your guard up!</Source>
+      <Dest>守住架势就行！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000816]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Heh. Why don&apos;t you put up a proper fight?</Source>
+      <Dest>嘿。你怎么不好好打一场？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000815]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Come on! Keep fighting!</Source>
+      <Dest>来啊！继续打！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000809]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Keep it together! Come on!</Source>
+      <Dest>稳住！来啊！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100080A]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>You call yourself a Nord?!</Source>
+      <Dest>你也配叫诺德人？！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000823]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Come on! You call yourself a Nord?!</Source>
+      <Dest>来啊！你也配叫诺德人？！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100080D]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>This will be fun. Come on!</Source>
+      <Dest>这会有意思。来啊！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100080E]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Gods, you&apos;re boring!</Source>
+      <Dest>诸神啊，你真没劲！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100080F]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Well, not too shabby!</Source>
+      <Dest>不错嘛，还真不赖！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000810]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Sheathe those claws, khajiit!</Source>
+      <Dest>收起你的爪子，卡吉特！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000811]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Come on! Steady now!</Source>
+      <Dest>来啊！稳住！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000818]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Come on! Keep your guard up!</Source>
+      <Dest>来啊！守住架势！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000819]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Keep at &apos;em!</Source>
+      <Dest>缠住他们！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100081A]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Keep moving! You&apos;ll wear him out!</Source>
+      <Dest>别停下！拖垮他！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100081B]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Come on! Keep your scales on!</Source>
+      <Dest>来啊！护好你的鳞片！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100081C]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Come on! Finish it!</Source>
+      <Dest>来啊！了结他！</Dest>
+    </String>
+  </Content>
+</SSTXMLRessources>
