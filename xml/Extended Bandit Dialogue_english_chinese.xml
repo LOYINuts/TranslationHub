@@ -1,0 +1,695 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<SSTXMLRessources>
+  <Params>
+    <Addon>Extended Bandit Dialogue.esp</Addon>
+    <Source>english</Source>
+    <Dest>chinese</Dest>
+    <Version>2</Version>
+  </Params>
+  <Content>
+    <String List="0" Partial="2">
+      <EDID>[00000000]</EDID>
+      <REC>TES4:CNAM</REC>
+      <Source>Jonx0r</Source>
+      <Dest>Jonx0r</Dest>
+    </String>
+    <String List="0" Partial="2">
+      <EDID>[00000000]</EDID>
+      <REC>TES4:SNAM</REC>
+      <Source>Version: 1.0.2</Source>
+      <Dest>Version: 1.0.2</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000802]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...damn thief, robbing me for all I was worth. I&apos;ll get my revenge, one day...</Source>
+      <Dest>……该死的贼，抢走了我全部家当。总有一天要报仇……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000803]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...there better not be any more draugr down here. This place is giving me the creeps...</Source>
+      <Dest>……最好别再有尸鬼了。这地方让我毛骨悚然……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000804]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...this one smells something unfamiliar. Or perhaps someone? Then again, perhaps it is nothing...</Source>
+      <Dest>……这个人闻到了陌生的东西。也或许是陌生人？又或许什么都没有也说不定……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000805]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...might try my hand in the gambling den at Cragslane once we&apos;re done here. Gotta make some quick septims...</Source>
+      <Dest>……这里完事后要不去崖道洞窟的赌场试试手气。得赚点快钱……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000806]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...if that damn bounty hunter comes back, I&apos;m going to run him through and let the skeevers finish him off...</Source>
+      <Dest>……如果那个该死的赏金猎人回来，我要把他捅个对穿再丢给恶鼠……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000807]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...hmm? What was that? Sounded like footsteps or something...</Source>
+      <Dest>……唔？什么东西？听着像脚步声还是啥……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000808]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...Greenmote, now that&apos;s some dangerous stuff. But where in Oblivion does it even come from...</Source>
+      <Dest>……绿尘，那玩意儿可危险得很。可它到底是从哪儿来的……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000809]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...damn scar still itches. Need to see a healer once I&apos;ve paid off my bounty...</Source>
+      <Dest>……该死的伤疤还在痒。等付清了赏金得找个治疗师看看……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100080A]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...do this, do that... who does he think he is, ordering me around...</Source>
+      <Dest>……做这个，做那个……他以为他是谁，对我发号施令……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100080B]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...those damned Thalmor can&apos;t tell me who I can and can&apos;t worship. Ulfric had the right of it...</Source>
+      <Dest>……那些该死的梭默无权告诉我该崇拜谁、不该崇拜谁。乌弗瑞克说得没错……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100080C]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...that&apos;s the last time I&apos;m eating mudcrab for dinner. Damn thing tasted worse than a fish out of a latrine...</Source>
+      <Dest>……我再也不吃泥沼蟹当晚餐了。那玩意儿吃起来比茅坑里的鱼还恶心……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100080D]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...why&apos;s my back got to itch so much? Can&apos;t even reach it with this armor on...</Source>
+      <Dest>……后背怎么这么痒？穿着护甲挠不着……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100080E]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...supplies are running low, might need to do some hunting...</Source>
+      <Dest>……物资快用完了，该去打猎了……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100080F]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...wonder when I&apos;ll get to see the family again. I miss them so much...</Source>
+      <Dest>……不知道什么时候才能再见到家人。我好想他们……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000810]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...should join up with the marauders on Wyrmstooth. Heard they&apos;re earning some good coin looting the ruins there...</Source>
+      <Dest>……或许该加入龙牙岛的掠夺者。听说他们在那里抢劫废墟赚了笔钱……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000811]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...can&apos;t wait to get out of this damn tomb and breathe some fresh air again...</Source>
+      <Dest>……等不及离开这个该死的墓穴，呼吸点新鲜空气了……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000812]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...why&apos;d those damn machines have to be so loud. Couldn&apos;t even hear myself think...</Source>
+      <Dest>……那些该死的机器为什么非得这么吵。连自己思考的声音都听不见……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000813]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...think I got a stone stuck in my boots again...</Source>
+      <Dest>……我觉得靴子里又卡了块石头……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000814]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...need to get some rest. Been on watch duty for what feels like forever...</Source>
+      <Dest>……得休息一会。感觉像值了不知多久的班……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000815]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...like I&apos;d spend another minute rotting in that damned jail...</Source>
+      <Dest>……就好像我愿意在那该死的监狱里腐烂哪怕一分钟……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000816]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...got the shakes again. Need to find me some more skooma...</Source>
+      <Dest>……又开始发抖了。我还得再找更多斯库玛……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000817]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...need to find more moon sugar. Perhaps this one can sneak into town undetected...</Source>
+      <Dest>……需要找到更多的月亮糖。也许这个人可以不被察觉地潜入城镇……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000818]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...can&apos;t believe that guy bled so much. Who does he think he is, having that much blood? It&apos;s disgusting...</Source>
+      <Dest>……不敢相信那家伙流了那么多血。他以为他是谁啊，有那么多血？恶心……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000819]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...calm down, this place is secure. It&apos;s not like some mercenary is just going to walk in here and cut all of us down...</Source>
+      <Dest>……要冷静，这个地方很安全。不会进来个佣兵把我们全砍倒……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100081A]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...how am I supposed to pay off my bounty if I can&apos;t get near the damn city...</Source>
+      <Dest>……如果我都不能接近该死的城市，还怎么还清赏金……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100081B]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...should&apos;ve joined the Thieves Guild. Living as a vagabond is going to get me killed one of these days...</Source>
+      <Dest>……该加入盗贼公会的。流浪的生活总有一天会害死我……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100081C]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...good thing I didn&apos;t join the Thieves Guild. Sounds like they&apos;re having a rough time at the moment...</Source>
+      <Dest>……还好没加入盗贼公会。听起来他们现在过得很艰难……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100081D]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...heard the Dark Brotherhood is back. If I perform the black sacrament, they&apos;ll kill whoever I want them to, huh...</Source>
+      <Dest>……听说黑暗兄弟会回来了。如果我执行黑色圣礼，他们就会杀掉我想杀的人，对吧……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100081E]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...we&apos;ve been in this cave for far too long. Can&apos;t wait to get out there and hit the road again...</Source>
+      <Dest>……我们在这山洞里待得太久了。真想重新上路……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100081F]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...just need to wait for the right buyer and we can pawn that junk off at a premium...</Source>
+      <Dest>……只需等到有合适的买家，我们就可以把那些破烂高价脱手……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000820]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...nobody told me they&apos;d have a necromancer in their party, now half our crew are zombies. Need to find new recruits again...</Source>
+      <Dest>……没人告诉我他们中间有个死灵法师，现在我们一半的伙计都成了僵尸。又得招人了……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000821]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...don&apos;t know why anyone would bother to find honest work when you can just loot the dead and sell their gear...</Source>
+      <Dest>……既然可以搜刮死人变卖他们的装备，搞不懂为什么有人会费劲去找诚实的工作……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000822]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...why&apos;d it have to be raining. It&apos;s miserable enough here as it is...</Source>
+      <Dest>……为什么一定要下雨呢？这儿已经够难受的了……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000823]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...damn snow. Can&apos;t wait for the sun to come out again...</Source>
+      <Dest>……该死的雪。真希望快点出太阳……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000824]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...that new recruit&apos;s gonna get himself killed...</Source>
+      <Dest>……那个新来的会把自己害死的……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000825]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...need a better cut next time. I need that gold more than they do and they know it...</Source>
+      <Dest>……下次得要更多分成。我比他们更需要那笔金币，他们知道的……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000826]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...might hit that mill next. If they can afford that fancy equipment they must be making a lot of coin...</Source>
+      <Dest>……下次要不去打劫那个磨坊吧。既然他们买得起那些花哨的设备，肯定赚了很多钱……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000827]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...maybe I&apos;ll start a farm once all this is done. Move the family in, live like honest folk...</Source>
+      <Dest>……也许这一切完事后我会开个农场。把家人搬进去，像个良民一样生活……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000828]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...what was a soul gem doing inside that dwemer spider? Wonder whose soul was trapped inside it...</Source>
+      <Dest>……锻莫蜘蛛体内怎么会有块灵魂石？不知道里面困着谁的灵魂……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000829]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...how was I supposed to know those farmers just lost their homes to a dragon. Shouldn&apos;t have been traveling alone without hired muscle...</Source>
+      <Dest>……我怎么知道那些农民刚刚因为龙失去了家园。身边没个护卫，就不该独自赶路……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100082A]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...damn sabre tooth tiger took a good bite out of me. Need to take it easy for awhile, no heavy lifting...</Source>
+      <Dest>……被那该死的剑齿虎咬掉了一大块肉。得休养一阵子，别搬重物……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100082B]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...wonder if I could grow my own spriggan. Won&apos;t need that book about the argonian maid anymore...</Source>
+      <Dest>……是不是可以养个自己的木灵。就不再需要那本关于阿尔贡女仆的书了……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100082C]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...call me a damn bandit, huh? I&apos;m just trying to make a living, like everyone else...</Source>
+      <Dest>……居然骂我是该死的强盗？我跟别人一样，不过是想讨口饭吃……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100082D]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...if I could figure out the technique for distilling skooma, I&apos;d be rich...</Source>
+      <Dest>……如果能弄清提纯斯库玛的技术，我就发财了……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100082E]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...ought to jump ship and find a new crew. Our last haul was barely worth a damn thing...</Source>
+      <Dest>……该跳槽去找个新团队。上次的收获简直一文不值……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100082F]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...barely any merchants on the road these days. Dragons are probably scaring them off...</Source>
+      <Dest>……这些日子路上几乎见不到商人了。估计是都被龙吓跑了……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000830]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...so boring. Need someone to swing at...</Source>
+      <Dest>……好无聊。得找个人揍……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000831]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...need to find me some more lockpicks before our next raid...</Source>
+      <Dest>……下次出动前要多准备点开锁工具……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000832]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...why do they need to scream so much? If they would just give us their gold we wouldn&apos;t need to run them through...</Source>
+      <Dest>……他们非要叫得那么惨吗？要是他们能直接把金币交出来，我们也就不用动手了……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000833]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>...gods, I think that horker loaf is coming back up...</Source>
+      <Dest>……诸神啊，刚吃的海象排好像又涌上喉咙了……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000835]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Well now. Looks like we&apos;ve got company...</Source>
+      <Dest>哟。看来有伴了……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000836]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Damn it! Eyes open, someone&apos;s hiding in the shadows!</Source>
+      <Dest>该死的！睁大眼睛，有人躲在阴影里！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000837]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Damn. Guess your cut is mine now.</Source>
+      <Dest>该死。看来你那份归我了。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000838]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>And here I thought you would die of old age. Rest in peace, old friend.</Source>
+      <Dest>我原以为你能寿终正寝……安息吧，老朋友。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000839]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>That&apos;s what you get for not keeping an eye out for trouble-makers.</Source>
+      <Dest>这就是你不提防着点惹事鬼的下场。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100083A]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Ysmir&apos;s beard, some wannabe hero is out there! Gotta stay focused.</Source>
+      <Dest>伊斯米尔的胡子啊，某个想逞英雄的家伙就在那！集中注意力。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100083B]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Hold on, are you drunk or are you dead? I can&apos;t tell.</Source>
+      <Dest>等等，你是醉了还是死了？我说不清。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100083C]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Dead? You only joined our crew a tenday ago... Damn shame...</Source>
+      <Dest>死了？你入伙才十天……真可惜……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100083D]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>A clean kill... Looks like we&apos;re dealing with someone that knows what they&apos;re doing.</Source>
+      <Dest>下手干净利落……看来我们在和某个狠角色打交道。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100083E]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Dead! Khajiit shall keep a nose out for trespassers...</Source>
+      <Dest>死了！卡吉特会留意入侵者的气味……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100083F]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Hey, you dead? You don&apos;t look so good... All your blood is leaking out!</Source>
+      <Dest>嘿，你死了吗？你看起来不太好……血都流光了！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000840]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Blood... By the gods, you&apos;re dead! I&apos;m going to find the coward that did this!</Source>
+      <Dest>血……诸神在上，你已经死了！我得找出是哪个懦夫干的！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000841]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Well, looks like things are about to get interesting after-all...</Source>
+      <Dest>很好，看来事情终究是变得有趣了……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000842]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Dead? Good. You were an insufferable fool to begin with...</Source>
+      <Dest>死了？挺好。你从一开始就是个让人受不了的蠢货……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000843]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>About damn time we saw some action. Where are you? Show yourself!</Source>
+      <Dest>总算有点动静了。你在哪里？出来！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000844]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Hey! Don&apos;t die on me yet! What about that gold you still owe me! Damn it... I&apos;m never getting that back now, am I?</Source>
+      <Dest>嘿！别就这么死了！你还欠着我的金币呢！可恶……现在我再也要不回来了，是吧？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000845]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Oh! What do we have here? A dead body. Looks like we&apos;ve got ourselves a sneak...</Source>
+      <Dest>哦！这是什么？一具尸体。看来这儿有个鬼鬼祟祟的家伙……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000846]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Dead? I knew we never should&apos;ve entered this damn tomb.</Source>
+      <Dest>死了？我就知道我们根本不该进这个该死的墓穴。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000847]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>What&apos;s this? Dead already? Well, at least you died in a tomb. Saves us the work of burying you.</Source>
+      <Dest>怎么？已经死了？好吧，至少你死在墓穴里了。省得我们费劲埋你了。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000848]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Damn this place and damn the dwemer. Should&apos;ve known better and just stayed far away from this cursed place!</Source>
+      <Dest>该死的这地方，该死的锻莫。早该识相点，离这个被诅咒的地方远远的！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000849]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>If I find whoever did this, I&apos;m going to crush their skull and drink their blood.</Source>
+      <Dest>如果让我找到干这事的家伙，我要砸烂他们的脑壳，喝他们的血。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100084A]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>This one is dead! That doesn&apos;t bode well...</Source>
+      <Dest>这个人死了！这可不是什么好兆头……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100084B]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Dead, huh? Thought you said you couldn&apos;t be killed? Guess that answers that.</Source>
+      <Dest>死了，哈？你不是说自己杀不死吗？看来这就说明问题了。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100084C]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Killed? How? I thought we had this place secure!</Source>
+      <Dest>被杀了？怎么做到的？我以为我们已经控制这地方了！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100084D]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Hey, wake up! We&apos;ve got a tomb that needs robbing.</Source>
+      <Dest>嘿，醒醒！我们还有个墓穴要抢呢。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100084E]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Sleeping again, huh? You&apos;re going to get yourself killed one of these days...</Source>
+      <Dest>又睡着了，哈？总有一天你会把自己的小命送掉……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100084F]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Damn, another one&apos;s dead. At least the skeevers haven&apos;t gotten to you yet. Not that I&apos;d ever... consider...</Source>
+      <Dest>可恶，又死一个。至少恶鼠还没碰你。倒不是说我会……打那种主意……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000850]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Dead? Gods damn it! I need to find a different profession.</Source>
+      <Dest>死了？什么鬼！我真得换一行了。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000851]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Damn it, you weren&apos;t supposed to die! What am I supposed to tell your family?</Source>
+      <Dest>可恶啊，你不应该死在这里！我该怎么告诉你的家人？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000852]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Dead? Dead...</Source>
+      <Dest>死了？死了啊……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000853]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I&apos;m going to die alone and in terrible agony, aren&apos;t I?</Source>
+      <Dest>我会在可怕的痛苦中孤独地死去，对吧？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000855]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Come on, come on! I&apos;ve been waiting too long for this!</Source>
+      <Dest>来啊，来啊！我等这个很久了！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000856]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>You look like you&apos;ve got a fat coin purse!</Source>
+      <Dest>你的钱包看起来很肥啊！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000857]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Nothing personal, I just need that gold you&apos;re carrying!</Source>
+      <Dest>别往心里去，我只需要你的金币！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000858]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I&apos;m going to rip your arms off and beat you to death with them!</Source>
+      <Dest>我会撕掉你的两条胳膊，然后用它们把你打死！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000859]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Nice armor you&apos;ve got there. It&apos;ll be mine when I&apos;m done with you!</Source>
+      <Dest>你的护甲不错。等我把你搞定，它就归我了！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100085A]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Think you&apos;re tough? You don&apos;t stand a chance against me!</Source>
+      <Dest>觉得自己很强？对上我你一点机会都没有！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100085B]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>A little pipsqueak like you thinks they can take me on?</Source>
+      <Dest>你这种小不点也觉得自己能对付我？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100085C]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Just my luck... You&apos;re the one that everyone is calling Dragonborn, aren&apos;t you?</Source>
+      <Dest>倒霉……你就是那个被称为龙裔的家伙，是吧？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100085D]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>You&apos;re that famous war hero, aren&apos;t you? What in Oblivion are you doing here?!</Source>
+      <Dest>你是那个著名的战争英雄，是吗？你究竟在这里做什么？！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100085E]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I recognize you... you&apos;re the new leader of the Companions, aren&apos;t you!</Source>
+      <Dest>我认得你……你不是战友团的新领袖吗！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100085F]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Wait... aren&apos;t you the leader of the Thieves Guild? What the heck are you doing picking a fight with us?</Source>
+      <Dest>等等……你不是盗贼公会的领袖吗？你干嘛要来找我们打架？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000860]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>You&apos;re that hero that destroyed the Dark Brotherhood, aren&apos;t you? Don&apos;t suppose you could just turn around and spare our lives?</Source>
+      <Dest>你就是那个摧毁了黑暗兄弟会的英雄，对吧？可否转身离开，饶我们一命？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000861]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>You&apos;re.... you&apos;re in the Dark Brotherhood aren&apos;t you! God&apos;s blood... why couldn&apos;t it be somebody else...</Source>
+      <Dest>你是……你是黑暗兄弟会的是吧！神之血啊……就不能换个别的谁……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000862]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>You look familiar... aren&apos;t you the new Arch Mage of the College of Winterhold? Why don&apos;t you go back to your tower!</Source>
+      <Dest>你很眼熟……你不是冬堡学院的新任大法师吗？你为什么不回你的塔去！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000863]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>A bard, huh? Bet you&apos;re carrying some expensive instruments then!</Source>
+      <Dest>一个吟游诗人，哈？我猜你身上带着些值钱的乐器！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000864]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>When I&apos;m done with you I&apos;m going to shove that flute of yours up your ass!</Source>
+      <Dest>等我把你搞定，我要把你的长笛塞进你的屁股！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000865]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Gods, look at all that gold you&apos;re carrying! I&apos;m going to be rich!</Source>
+      <Dest>诸神啊，看看你身上带的那些金币！我要发财了！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000866]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Khajiit will have all of your coins!</Source>
+      <Dest>卡吉特会得到你的所有金币！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000867]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>You ain&apos;t the first person I&apos;ve killed, and you won&apos;t be the last!</Source>
+      <Dest>你不是我杀的第一个人，也不会是最后一个！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000868]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Couldn&apos;t just give us your gold, could you? Guess we&apos;ll do this the hard way!</Source>
+      <Dest>你就不能主动把金币交出来吗？恐怕我们只能来硬的了！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000869]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>If it&apos;s a fight you want, it&apos;s a fight you&apos;re going to get!</Source>
+      <Dest>如果你要打架，那就来吧！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100086A]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>This one&apos;s loot is mine, so back off!</Source>
+      <Dest>这家伙的战利品归我，滚远点！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100086B]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Give it your best shot, runt!</Source>
+      <Dest>放马过来吧，小矮子！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100086C]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I&apos;m going to twist that pretty little neck of yours clean off!</Source>
+      <Dest>我要把你那漂亮的小脖子拧下来！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100086D]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>So you think you can fight, huh? Let&apos;s see what you can do then!</Source>
+      <Dest>所以你觉得你能打，是吧？那就来看看你行不行！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100086E]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I&apos;m going to add your skull to my collection!</Source>
+      <Dest>我要把你的头骨加入收藏！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100086F]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Hurry up and come at me! I ain&apos;t got all day!</Source>
+      <Dest>来啊，快点！我可没有一整天时间跟你耗！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000870]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Yeah, you should be scared!</Source>
+      <Dest>没错，你应该害怕！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000871]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I&apos;m going to mount your head on a pike when I&apos;m done, and string up your entrails for the crows to feed on!</Source>
+      <Dest>等我干掉你，我要把你的脑袋插在长矛上，内脏串起来喂乌鸦！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000872]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Too late to run away now!</Source>
+      <Dest>现在想逃已经晚了！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000873]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I&apos;m surprised you&apos;ve lasted this long! Now hurry up and die!</Source>
+      <Dest>我很惊讶你撑了这么久！现在赶紧去死吧！</Dest>
+    </String>
+  </Content>
+</SSTXMLRessources>
