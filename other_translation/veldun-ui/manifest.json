@@ -10,7 +10,7 @@
   "output_fomod": "F:/archive/FOMOD/Vel'dun UI - LOYI CHS",
   "groups": {
     "oii": {
-      "name": "Oblivion Interaction Icons 版本（二选一）",
+      "name": "Oblivion Interaction Icons",
       "type": "SelectAtMostOne",
       "recommend": false
     }
@@ -18,7 +18,7 @@
   "components": [
     {
       "id": "core_skyui",
-      "name": "核心界面（SkyUI）",
+      "name": "SkyUI",
       "desc": "SkyUI 主界面与 MCM 文本汉化。",
       "archive": "UI",
       "kind": "tab",
@@ -32,7 +32,7 @@
     },
     {
       "id": "kit",
-      "name": "Kome's Inventory Tweaks 物品分类",
+      "name": "Kome's Inventory Tweaks (KIT)",
       "desc": "Kome's Inventory Tweaks（KIT）物品分类标签汉化。",
       "archive": "UI",
       "kind": "tab",
@@ -46,7 +46,7 @@
     },
     {
       "id": "character_menu_se",
-      "name": "Character Menu SE 角色菜单扩展",
+      "name": "Character Menu SE",
       "desc": "Character Menu SE 角色菜单文本汉化。",
       "archive": "Overhauls",
       "kind": "tab",
@@ -60,7 +60,7 @@
     },
     {
       "id": "extended_tween_menu",
-      "name": "Extended Tween Menu 轮盘菜单",
+      "name": "Extended Tween Menu",
       "desc": "Extended Tween Menu 轮盘菜单文本汉化。",
       "archive": "Overhauls",
       "kind": "tab",
@@ -74,7 +74,7 @@
     },
     {
       "id": "quick_follower",
-      "name": "Swiftly Order Squad 随从命令",
+      "name": "Swiftly Order Squad",
       "desc": "Swiftly Order Squad / Quick Follower Commands 命令与 MCM 文本汉化。",
       "archive": "Patches",
       "kind": "tab",
@@ -102,7 +102,7 @@
     },
     {
       "id": "compare_equipment",
-      "name": "装备对比 NG",
+      "name": "Compare Equipment NG",
       "desc": "Compare Equipment NG 快捷拾取/对比提示文本汉化（仅翻译 [Translations] 段）。",
       "archive": "UI",
       "kind": "ini",
@@ -115,8 +115,8 @@
     },
     {
       "id": "dsd_text",
-      "name": "图标提示文字（OII 3 beta）",
-      "desc": "Oblivion Interaction Icons 3 beta 中带文字的 perk 提示汉化（SKMJ 文件名）。与 OII 2.6 二选一。",
+      "name": "Oblivion Interaction Icons 3 beta",
+      "desc": "",
       "archive": "UI",
       "kind": "dsd",
       "group": "oii",
@@ -125,8 +125,8 @@
     },
     {
       "id": "dsd_text_oii26",
-      "name": "图标提示文字（OII 2.6）",
-      "desc": "Oblivion Interaction Icons 2.6 中带文字的 perk 提示汉化（原名文件名）。与 OII 3 beta 二选一。",
+      "name": "Oblivion Interaction Icons 2.6",
+      "desc": "",
       "archive": "UI",
       "kind": "dsd",
       "group": "oii",

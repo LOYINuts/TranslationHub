@@ -454,9 +454,13 @@ def render_plugin(comp: dict, recommend: bool = True) -> str:
         descriptor = (
             '\t\t\t\t\t\t<typeDescriptor><type name="Optional"/></typeDescriptor>'
         )
+    desc_line = (
+        f"\t\t\t\t\t\t<description>{comp['desc']}</description>\n"
+        if comp.get("desc")
+        else ""
+    )
     return f"""\t\t\t\t\t<plugin name="{comp["name"]}">
-\t\t\t\t\t\t<description>{comp["desc"]}</description>
-\t\t\t\t\t\t<files>
+{desc_line}\t\t\t\t\t\t<files>
 \t\t\t\t\t\t\t<folder source="{comp["id"]}" destination="" priority="0"/>
 \t\t\t\t\t\t</files>
 {descriptor}
