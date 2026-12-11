@@ -200,15 +200,6 @@ encoding = "utf-8"
 package = "SKSE/Plugins/Translations/CustomMarkers_zh.txt"
 
 [[line]]
-dir = "other_translation/veldunui"
-deploy = false
-source = "interface/translations/skyui_se_english.txt"
-upstream = "Vel'dun UI/Interface/translations/skyui_se_english.txt"
-output = "interface/translations/skyui_se_chinese.txt"
-sep = "\t"
-encoding = "utf16-le-bom"
-
-[[line]]
 dir = "other_translation/romantasy"
 source = "Magelight/Romantasy/js/strings.js"
 upstream = "Romantasy - An Elegant Romance System/Magelight/Romantasy/js/strings.js"
