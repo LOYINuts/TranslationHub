@@ -1,0 +1,1233 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<SSTXMLRessources>
+  <Params>
+    <Addon>Infiltration - Quest Expansion.esp</Addon>
+    <Source>english</Source>
+    <Dest>chinese</Dest>
+    <Version>2</Version>
+  </Params>
+  <Content>
+    <String List="0" Partial="2">
+      <EDID>[00000000]</EDID>
+      <REC>TES4:CNAM</REC>
+      <Source>TheOscar &amp; TheJay</Source>
+      <Dest>TheOscar &amp; TheJay</Dest>
+    </String>
+    <String List="0" Partial="2">
+      <EDID>[00000000]</EDID>
+      <REC>TES4:SNAM</REC>
+      <Source>Epic Rap Battles of Skyrim! BRURID veeersus... STALLEO! Who will win? Who is next? You decide!</Source>
+      <Dest>Epic Rap Battles of Skyrim! BRURID veeersus... STALLEO! Who will win? Who is next? You decide!</Dest>
+    </String>
+    <String List="0">
+      <EDID>StalleoWifeLetter</EDID>
+      <REC>BOOK:FULL</REC>
+      <Source>To My Wife</Source>
+      <Dest>致我的妻子</Dest>
+    </String>
+    <String List="0">
+      <EDID>stalleo</EDID>
+      <REC>NPC_:FULL</REC>
+      <Source>Stalleo</Source>
+      <Dest>斯塔莱奥</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchStalleosVanguardMale</EDID>
+      <REC>NPC_:FULL</REC>
+      <Source>Stalleo&apos;s Bodyguard</Source>
+      <Dest>斯塔莱奥的侍卫</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchStalleosVanguardFemale</EDID>
+      <REC>NPC_:FULL</REC>
+      <Source>Stalleo&apos;s Bodyguard</Source>
+      <Dest>斯塔莱奥的侍卫</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchBrurid</EDID>
+      <REC>NPC_:FULL</REC>
+      <Source>Brurid</Source>
+      <Dest>布瑞德</Dest>
+    </String>
+    <String List="0">
+      <EDID>DunTrevasWatchExtKey</EDID>
+      <REC>KEYM:FULL</REC>
+      <Source>Key to Trevas Watch Gate</Source>
+      <Dest>翠瓦警戒堡大门钥匙</Dest>
+    </String>
+    <String List="0">
+      <EDID>TrevasWatch01</EDID>
+      <REC>CELL:FULL</REC>
+      <Source>Treva&apos;s Watch</Source>
+      <Dest>翠瓦警戒堡</Dest>
+    </String>
+    <String List="0">
+      <EDID>TrevasWatch02</EDID>
+      <REC>CELL:FULL</REC>
+      <Source>Treva&apos;s Watch Escape Tunnel</Source>
+      <Dest>翠瓦警戒堡逃生通道</Dest>
+    </String>
+    <String List="0">
+      <EDID>Tamriel</EDID>
+      <REC>WRLD:FULL</REC>
+      <Source>Skyrim</Source>
+      <Dest>天际</Dest>
+    </String>
+    <String List="0">
+      <EDID>stalleoGiveQuestTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>What&apos;s going on here?</Source>
+      <Dest>这里出什么事了？</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchStalleoAccept</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>I&apos;ll do it.</Source>
+      <Dest>交给我。</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQSTGoodbye</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>I don&apos;t have time for this.</Source>
+      <Dest>我没时间管这些。</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchCompleteTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>The fort is yours.</Source>
+      <Dest>要塞是你的了。</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQuestRunningTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Who is Brurid?</Source>
+      <Dest>谁是布瑞德？</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQSTRewardHelp</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>What can I expect in return for my help?</Source>
+      <Dest>我出手能得到什么？</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQSTHaveAPlan</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Do you have a plan?</Source>
+      <Dest>你有什么计划吗？</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQSTBadBlood</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Sounds like more than just &quot;bad blood.&quot;</Source>
+      <Dest>听起来可不只是“积怨”那么简单。</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQSTAllClear</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>I&apos;ve already killed Brurid.</Source>
+      <Dest>我已经杀了布瑞德。</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQSTBrurid11</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Leave this fort or I&apos;ll kill you. You don&apos;t stand a chance. (Intimidate)</Source>
+      <Dest>离开这座要塞，否则我就杀了你。你毫无胜算。（恐吓）</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQSTBruridEnd01Topic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Stalleo won&apos;t be a problem anymore.</Source>
+      <Dest>斯塔莱奥被我解决了。</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQSTStalleo01Topic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>You don&apos;t stand a chance against Brurid. You need to get out of here. (Persuade)</Source>
+      <Dest>你根本无法对抗布瑞德，你得离开这里。（劝说）</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQSTStalleo02Topic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>The fort is Brurid&apos;s. Leave or I&apos;ll kill you where you stand. (Intimidate)</Source>
+      <Dest>这座要塞属于布瑞德。滚出去，否则我就让你就地毙命。（恐吓）</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQSTStalleo03</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Actually, I&apos;m here to kill you.</Source>
+      <Dest>事实上，我是来杀你的。</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQSTStalleoFollow01Topic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>This will be easier if we go together. (Persuade)</Source>
+      <Dest>我们一起去的话，事情会好办些。（说服）</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQSTBrurid12</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>You don&apos;t need to know.</Source>
+      <Dest>你没必要知道。</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQSTBrurid13</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Not yet.</Source>
+      <Dest>还没有。</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQSTFamilySeen01</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>I&apos;m sorry, they&apos;re dead.</Source>
+      <Dest>对不起，他们都死了。</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQSTMiscStalleo01Topic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>What will you do now?</Source>
+      <Dest>你现在要做什么？</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQSTMiscStalleo02Topic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>I&apos;m sorry about your family.</Source>
+      <Dest>对你家人的遭遇，我很遗憾。</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQSTMiscBrurid01Topic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Did you kill the family downstairs?</Source>
+      <Dest>楼下的一家人都是你杀的吗？</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQSTMiscBrurid02Topic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>What will you do now?</Source>
+      <Dest>你现在要做什么？</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQSTMiscBrurid03Topic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Why were you sent to prison?</Source>
+      <Dest>你为什么被送进监狱？</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQSTBruridChoice02</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>I&apos;m with Stalleo. Prepare to die.</Source>
+      <Dest>我站在斯塔莱奥这边，准备受死吧。</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQSTBruridChoice03</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>A reward you say? Fine. I&apos;m with you, Brurid.</Source>
+      <Dest>你说有报酬？好，我跟你干，布瑞德。</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQSTStalleoDead</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Stalleo is already dead.</Source>
+      <Dest>斯塔莱奥已经死了。</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQSTBruridChoice04</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Why is Stalleo a traitor?</Source>
+      <Dest>为什么斯塔莱奥是叛徒？</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQSTBrurid02</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>I was just having a look around.</Source>
+      <Dest>我只是随处看看。</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQSTBrurid03</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Complication?</Source>
+      <Dest>什么样的麻烦？</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQSTBrurid04</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>I&apos;m not interested in helping you.</Source>
+      <Dest>我没兴趣帮你。</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQSTBrurid05</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>I&apos;m here to kill you.</Source>
+      <Dest>我是来杀你的。</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQSTBrurid06</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Stalleo.</Source>
+      <Dest>斯塔莱奥</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQSTBrurid07</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>My own.</Source>
+      <Dest>我自己的命令。</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQSTBrurid08</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>I&apos;ll get rid of him for you.</Source>
+      <Dest>我会替你除掉他。</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQSTBrurid09</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>I&apos;m working for Stalleo now.</Source>
+      <Dest>我现在为斯塔莱奥工作了。</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQSTBrurid10</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Stalleo wants your blood. You need to get out of here. (Persuade)</Source>
+      <Dest>斯塔莱奥要你血债血偿。你得离开这里。（劝说）</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQST</EDID>
+      <REC>QUST:FULL</REC>
+      <Source>Infiltration</Source>
+      <Dest>渗透</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQST</EDID>
+      <REC id="0" idMax="8">QUST:NNAM</REC>
+      <Source>Join with Stalleo or deal with him</Source>
+      <Dest>与斯塔莱奥联手，或者对付他</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQST</EDID>
+      <REC id="1" idMax="8">QUST:NNAM</REC>
+      <Source>Return to Brurid</Source>
+      <Dest>回到布瑞德处</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQST</EDID>
+      <REC id="2" idMax="8">QUST:NNAM</REC>
+      <Source>Use the backdoor to gain access to Treva&apos;s Watch</Source>
+      <Dest>从后门进入翠瓦警戒堡</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQST</EDID>
+      <REC id="3" idMax="8">QUST:NNAM</REC>
+      <Source>Kill Brurid or convince him to leave</Source>
+      <Dest>杀死布瑞德，或说服他离开</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQST</EDID>
+      <REC id="4" idMax="8">QUST:NNAM</REC>
+      <Source>Deal with Stalleo or deal with Brurid</Source>
+      <Dest>选择对付斯塔莱奥，或是对付布瑞德</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQST</EDID>
+      <REC id="5" idMax="8">QUST:NNAM</REC>
+      <Source>Speak to Brurid</Source>
+      <Dest>与布瑞德交谈</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQST</EDID>
+      <REC id="6" idMax="8">QUST:NNAM</REC>
+      <Source>Speak to Brurid</Source>
+      <Dest>与布瑞德交谈</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQST</EDID>
+      <REC id="7" idMax="8">QUST:NNAM</REC>
+      <Source>Use the lever to open the gate to Treva&apos;s Watch</Source>
+      <Dest>使用拉杆打开翠瓦警戒堡的大门</Dest>
+    </String>
+    <String List="0">
+      <EDID>dunTrevasWatchQST</EDID>
+      <REC id="8" idMax="8">QUST:NNAM</REC>
+      <Source>Speak to Stalleo</Source>
+      <Dest>与斯塔莱奥交谈</Dest>
+    </String>
+    <String List="1">
+      <EDID>StalleoWifeLetter</EDID>
+      <REC>BOOK:DESC</REC>
+      <Source>&lt;font face=&quot;$HandwrittenFont&quot;&gt;
+
+Dear Ulla,
+
+It&apos;s been weeks since your last letter and my heart is heavy with worry. 
+
+The news you heard about Brurid is true. He managed to escape prison and I fear he might seek vengeance by attacking you or Erik. The man is a sick bastard. I know your brother is staying at the fort, but he&apos;s no warrior and I cannot stand not knowing if you&apos;re okay. I will come back home.
+
+Stalleo</Source>
+      <Dest>&lt;font face=&quot;$HandwrittenFont&quot;&gt;
+
+亲爱的乌拉，
+
+距离你上次来信已经好几个星期了，我的心情非常沉重。
+
+你听到的关于布瑞德的传言是真的——他已经成功越狱了。我担心他会找你或艾瑞克报仇。他是个变态、残忍的混蛋。我知道你兄弟守在要塞里，可他不是战士，我实在受不了这种不知道你是否平安的煎熬。我会回家的。
+
+斯塔莱奥</Dest>
+    </String>
+    <String List="1">
+      <EDID>dunTrevasWatchQST</EDID>
+      <REC id="0" idMax="12">QUST:CNAM</REC>
+      <Source>Speak with Stalleo or Brurid.</Source>
+      <Dest>和斯塔莱奥或布瑞德交谈。</Dest>
+    </String>
+    <String List="1">
+      <EDID>dunTrevasWatchQST</EDID>
+      <REC id="1" idMax="12">QUST:CNAM</REC>
+      <Source>I have entered Treva&apos;s Watch and spoken to a wizard called Brurid. He has asked me to take care of his old friend Stalleo who is outside of the fort. I can kill Stalleo, convince him to leave, or get his side of the story.</Source>
+      <Dest>我潜入了翠瓦警戒堡，与一位名叫布瑞德的巫师交谈。他让我“照顾”他在要塞外的老朋友斯塔莱奥。我可以杀死斯塔莱奥，说服他离开，或者听听他的说法。</Dest>
+    </String>
+    <String List="1">
+      <EDID>dunTrevasWatchQST</EDID>
+      <REC id="2" idMax="12">QUST:CNAM</REC>
+      <Source>I entered Treva&apos;s Watch and spoke to a wizard called Brurid. He asked me to take care of his old friend Stalleo who was outside of the fort. Stalleo is no longer a problem. I should report this to Brurid.</Source>
+      <Dest>我进入翠瓦警戒堡，与一位名叫布瑞德的巫师交谈。他让我“照顾”他在要塞外面的老朋友斯塔莱奥。斯塔莱奥不会再碍事了，我该向布瑞德报告。</Dest>
+    </String>
+    <String List="1">
+      <EDID>dunTrevasWatchQST</EDID>
+      <REC id="3" idMax="12">QUST:CNAM</REC>
+      <Source>I have spoken to a man called Stalleo who has been camped outside of his old family home. Stalleo says a man called Brurid has taken over the fort and has kidnapped his family. Stalleo has asked me to take care of Brurid and secure the fort. I can infiltrate the fort through the tunnel next to Stalleo&apos;s camp.</Source>
+      <Dest>我和一个名叫斯塔莱奥的人谈过，他一直在他家族的老宅外扎营。他说一个名叫布瑞德的人占领了他的要塞，还绑架了他的家人。斯塔莱奥让我解决布瑞德并夺回要塞。我可以从斯塔莱奥营地旁的隧道潜入要塞。</Dest>
+    </String>
+    <String List="1">
+      <EDID>dunTrevasWatchQST</EDID>
+      <REC id="4" idMax="12">QUST:CNAM</REC>
+      <Source>I have spoken to a man called Stalleo who has been camped outside of his old family home. Stalleo says a man called Brurid has taken over the fort and has kidnapped his family. Stalleo has asked me to take care of Brurid and secure the fort. I can either kill Brurid, convince him to leave, or get his side of the story.</Source>
+      <Dest>我和一个名叫斯塔莱奥的人谈过，他一直在他家族的老宅外扎营。他说一个名叫布瑞德的人占领了他的要塞，还绑架了他的家人。斯塔莱奥让我解决布瑞德并夺回要塞。我可以杀了布瑞德，说服他离开，或者听听他的说法。</Dest>
+    </String>
+    <String List="1">
+      <EDID>dunTrevasWatchQST</EDID>
+      <REC id="5" idMax="12">QUST:CNAM</REC>
+      <Source>After Stalleo confronted Brurid, Brurid asked me for my help in killing Stalleo. I can side with either of them.</Source>
+      <Dest>在斯塔莱奥与布瑞德对峙后，布瑞德请求我帮助杀死斯塔莱奥。我可以选择站在他们任何一方。</Dest>
+    </String>
+    <String List="1">
+      <EDID>dunTrevasWatchQST</EDID>
+      <REC id="6" idMax="12">QUST:CNAM</REC>
+      <Source>Stalleo is no longer a problem. I should report this to Brurid.</Source>
+      <Dest>斯塔莱奥不会再碍事了，我该向布瑞德报告。</Dest>
+    </String>
+    <String List="1">
+      <EDID>dunTrevasWatchQST</EDID>
+      <REC id="7" idMax="12">QUST:CNAM</REC>
+      <Source>Stalleo is no longer a problem. I should report this to Brurid.</Source>
+      <Dest>斯塔莱奥不会再碍事了，我该向布瑞德报告。</Dest>
+    </String>
+    <String List="1">
+      <EDID>dunTrevasWatchQST</EDID>
+      <REC id="8" idMax="12">QUST:CNAM</REC>
+      <Source>After dealing with Brurid, I must now find a way to reach the gate lever on the inside of Treva&apos;s Watch.</Source>
+      <Dest>解决了布瑞德之后，我现在必须想办法够到翠瓦警戒堡内侧的大门拉杆。</Dest>
+    </String>
+    <String List="1">
+      <EDID>dunTrevasWatchQST</EDID>
+      <REC id="9" idMax="12">QUST:CNAM</REC>
+      <Source>I&apos;ve opened the front gate. I should return to Stalleo for my reward.</Source>
+      <Dest>我已经打开了大门，该回去找斯塔莱奥领报酬了。</Dest>
+    </String>
+    <String List="1">
+      <EDID>dunTrevasWatchQST</EDID>
+      <REC id="10" idMax="12">QUST:CNAM</REC>
+      <Source>Stalleo is no longer a problem and the fort now belongs to Brurid.</Source>
+      <Dest>斯塔莱奥不会再碍事了，要塞现在归布瑞德所有。</Dest>
+    </String>
+    <String List="1">
+      <EDID>dunTrevasWatchQST</EDID>
+      <REC id="11" idMax="12">QUST:CNAM</REC>
+      <Source>Both Brurid and Stalleo are dead. I am unable to collect a reward for my efforts.</Source>
+      <Dest>布瑞德和斯塔莱奥都死了。我付出了这么多，却无法领取任何报酬。</Dest>
+    </String>
+    <String List="1">
+      <EDID>dunTrevasWatchQST</EDID>
+      <REC id="12" idMax="12">QUST:CNAM</REC>
+      <Source>I have secured Treva&apos;s Watch by taking care of Brurid. Stalleo is now able to return to his family home.</Source>
+      <Dest>我已经解决了布瑞德，夺回了翠瓦警戒堡。斯塔莱奥现在可以重返家族宅邸了。</Dest>
+    </String>
+    <String List="1">
+      <EDID>dunTrevasWatchStalleoTracker</EDID>
+      <REC id="0" idMax="1">QUST:CNAM</REC>
+      <Source>Follow</Source>
+      <Dest>跟随</Dest>
+    </String>
+    <String List="1">
+      <EDID>dunTrevasWatchStalleoTracker</EDID>
+      <REC id="1" idMax="1">QUST:CNAM</REC>
+      <Source>End</Source>
+      <Dest>结束</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0004BD98]</EDID>
+      <REC id="0" idMax="1">INFO:NAM1</REC>
+      <Source>Finally, reinforcements have arrived.</Source>
+      <Dest>援军终于到了。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0004BD98]</EDID>
+      <REC id="1" idMax="1">INFO:NAM1</REC>
+      <Source>I was expecting more, though. You&apos;d better be good.</Source>
+      <Dest>不过我原本指望来更多人。你最好有点本事。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0004BD97]</EDID>
+      <REC id="0" idMax="1">INFO:NAM1</REC>
+      <Source>I wish we could offer more help, but our last attack went sour and we are all that is left.</Source>
+      <Dest>我希望我们能提供更多帮助，但上次我们进攻要塞失败，现在只剩下我们这点人了。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0004BD97]</EDID>
+      <REC id="1" idMax="1">INFO:NAM1</REC>
+      <Source>Good luck.</Source>
+      <Dest>祝你好运。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0004BD99]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Fine, then. The blood of my family is on your hands, as well as Brurid&apos;s.</Source>
+      <Dest>很好。你和布瑞德的手上都沾满我家族的血。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000835]</EDID>
+      <REC id="0" idMax="1">INFO:NAM1</REC>
+      <Source>This is a great service you&apos;ve done for me. I will not soon forget.</Source>
+      <Dest>你帮了我一件大忙，我不会忘记这份恩情的。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000835]</EDID>
+      <REC id="1" idMax="1">INFO:NAM1</REC>
+      <Source>My family... I... I need time to honor the fallen, and reflect on my own life.</Source>
+      <Dest>我的家人……我……我需要时间缅怀逝者，反思自己的人生。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0004CDB2]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Thank you for your help. Did you see my family inside?</Source>
+      <Dest>谢谢你的帮助。你在里面看到我的家人了吗？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[00093A72]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>My family is everything to me. Clear the fort and on top of the posted reward, you can have whatever items you&apos;d like.</Source>
+      <Dest>家人就是我的一切。清剿要塞吧，除了悬赏的报酬之外，里面的物品你想要什么就拿什么。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[00093A6A]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>The front gate is locked, so you&apos;ll need to use the mine entrance behind us. Open the front gate and we&apos;ll try and give you some support.</Source>
+      <Dest>要塞前门锁着，你得从我们身后的矿坑入口进去。打开前门，我们会设法支援你。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[00093A6B]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>You ask a lot of questions for a mercenary. Just get in there and open the gate. We&apos;ll try and provide help once that&apos;s done.</Source>
+      <Dest>作为佣兵，你问的问题也太多了。进去把门打开，门一开我们就设法支援你。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[00093A6C]</EDID>
+      <REC id="0" idMax="1">INFO:NAM1</REC>
+      <Source>I suspect Brurid planned this. There&apos;s been bad blood between us since the king&apos;s death.</Source>
+      <Dest>我怀疑是布瑞德策划的。自从至高王死后，我们之间就一直不和。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[00093A6C]</EDID>
+      <REC id="1" idMax="1">INFO:NAM1</REC>
+      <Source>But to invade my home, kidnap my family...</Source>
+      <Dest>但侵入我家绑架我的家人……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[00093A6E]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Are you here to help?</Source>
+      <Dest>你是来帮忙的吗？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000877]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I&apos;m sick of waiting. When are we going to see some action?</Source>
+      <Dest>我实在等腻了。什么时候才有行动？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000878]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Move along. Nothing to see here.</Source>
+      <Dest>走开吧。没什么可看的。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[00093A6F]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I will take back my family&apos;s castle.</Source>
+      <Dest>我要夺回我家族的城堡。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000843]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Stay sharp.</Source>
+      <Dest>保持警惕。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000851]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Let&apos;s teach these bastards a lesson.</Source>
+      <Dest>教训教训这群混蛋。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000844]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Lead the way.</Source>
+      <Dest>带路吧。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100086F]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>No time to talk. Let&apos;s keep moving!</Source>
+      <Dest>没时间聊天了，我们继续前进吧！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000853]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>We did it!</Source>
+      <Dest>我们成功了！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000852]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Great, let&apos;s go!</Source>
+      <Dest>太好了，我们走！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100084C]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Keep your eyes open for ambushes. These forts have too many blind corners.</Source>
+      <Dest>睁大眼睛，小心埋伏。这些堡垒死角太多。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100084D]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I&apos;ve got your back, don&apos;t worry.</Source>
+      <Dest>我会掩护你，别担心。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000845]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>If you bring mead, you&apos;re welcome here! Even if you don&apos;t, you&apos;re still welcome!</Source>
+      <Dest>带了蜜酒，我们欢迎！没带蜜酒，照样欢迎！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100084F]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>We sure showed them, eh? Thanks for your part in all that.</Source>
+      <Dest>我们可好好教训了他们一顿，对吧？也谢谢你出了力。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000850]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Thank you for your role in all of this. </Source>
+      <Dest>谢谢你所做的一切。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000846]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>The hero returns. I suppose you&apos;re welcome to stay as long as you&apos;d like. It&apos;s only fair.</Source>
+      <Dest>英雄回来了啊。你想待多久就待多久吧，这是你应得的。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000864]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I hope that you bring me good news. Otherwise please, hold your tongue.</Source>
+      <Dest>我希望你能给我带来好消息。否则，请你不要多话。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000876]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Things are finally looking up, aren&apos;t they?</Source>
+      <Dest>情况终于好转了，不是吗？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000848]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>What is it that you need?</Source>
+      <Dest>你需要什么？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000847]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Surely you have other matters to attend to?</Source>
+      <Dest>你肯定还有其他事情要做吧？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000B3161]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Anyway, here is your reward. Thanks again.</Source>
+      <Dest>不管怎样，这是你的报酬。再次谢谢你。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000E36BA]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>You&apos;ve already taken care of it? Thank you, friend.</Source>
+      <Dest>你已经处理好了？谢谢你，朋友。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000802]</EDID>
+      <REC id="0" idMax="1">INFO:NAM1</REC>
+      <Source>I see Stalleo has coerced you into doing his bidding... This venture is no longer viable.</Source>
+      <Dest>看来是斯塔莱奥胁迫你为他卖命……这笔买卖没法再做下去了。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000802]</EDID>
+      <REC id="1" idMax="1">INFO:NAM1</REC>
+      <Source>Run back to your master and tell him the fort is his again. Oh, and perhaps you should tell him to stay out of the basement.</Source>
+      <Dest>滚回去告诉你的主人，要塞又归他了。哦，对了，也许你该告诉他别去地下室。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000803]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Prove your theory!</Source>
+      <Dest>证明你的说法啊！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000806]</EDID>
+      <REC id="0" idMax="1">INFO:NAM1</REC>
+      <Source>Finally. One less traitor in the world. It&apos;s a pleasure to see the work of someone so competent.</Source>
+      <Dest>终于，世界上又少了一个可耻的叛徒，我很高兴看到做事如此利索的人。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000806]</EDID>
+      <REC id="1" idMax="1">INFO:NAM1</REC>
+      <Source>Here is a reward befitting of the deed. Now, leave me in peace.</Source>
+      <Dest>这是与你功劳相称的报酬。现在，让我清静一会儿吧。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000808]</EDID>
+      <REC id="0" idMax="1">INFO:NAM1</REC>
+      <Source>You made the right decision. Stalleo has finally gotten what he deserves.</Source>
+      <Dest>你做出了正确的决定，斯塔莱奥终于得到了他应得的下场。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000808]</EDID>
+      <REC id="1" idMax="1">INFO:NAM1</REC>
+      <Source>Here is your reward. Now, leave me to my fort.</Source>
+      <Dest>这是你的报酬。现在，让我独自待在我的要塞里吧。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100080B]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Alright, yes, I see your point... But my family... Hopefully they made it to safety before the attack.</Source>
+      <Dest>好吧……行，我明白你的意思。但我的家人……真希望他们在袭击前就安全撤离了。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100080C]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>No. The answer is no, I tell you. You understand me?!</Source>
+      <Dest>不，我告诉你，这绝不可能。听懂了吗？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100080E]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Bandit filth...</Source>
+      <Dest>肮脏的强盗……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000E03]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>We have to keep moving!</Source>
+      <Dest>我们必须继续前行！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000834]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Die, you dog!</Source>
+      <Dest>死吧，狗东西！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000811]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Fine then. The blood of my family is on your hands as well as Brurid&apos;s.</Source>
+      <Dest>很好。你和布瑞德的手上都沾满我家族的血。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000812]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>What?! My family is everything to me... I&apos;ll kill you!</Source>
+      <Dest>什么？我的家人就是我的一切……我要杀了你！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000814]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>What?! Fine, have it your way. A fight it is!</Source>
+      <Dest>什么？好吧，随你的便……来吧！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000817]</EDID>
+      <REC id="0" idMax="1">INFO:NAM1</REC>
+      <Source>Well... Alright, yes. I see your point. Come on.</Source>
+      <Dest>嗯……好吧，是的。我明白你的意思，我们走吧。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000817]</EDID>
+      <REC id="1" idMax="1">INFO:NAM1</REC>
+      <Source>Lead the way.</Source>
+      <Dest>带路吧。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000818]</EDID>
+      <REC id="0" idMax="1">INFO:NAM1</REC>
+      <Source>Can&apos;t do that and keep an eye on things here at the same time.</Source>
+      <Dest>我没法一边跟你去，一边盯着这里的情况。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000818]</EDID>
+      <REC id="1" idMax="1">INFO:NAM1</REC>
+      <Source>Go on ahead. I&apos;ll stand guard.</Source>
+      <Dest>去吧。我会保持警戒的。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D77]</EDID>
+      <REC id="0" idMax="3">INFO:NAM1</REC>
+      <Source>One of those hero types, are you? Well, let me tell you, I&apos;m not some sort of low-spirited marauder. Killing me will do no good.</Source>
+      <Dest>你也是那种英雄人物？好吧，我告诉你，我可不是什么下作的劫匪。杀了我对你没有好处。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D77]</EDID>
+      <REC id="1" idMax="3">INFO:NAM1</REC>
+      <Source>You wish to carry out an honourable deed? I can point you in the right direction... Stalleo.</Source>
+      <Dest>你想做一件光荣的事？我可以给你指条明路……斯塔莱奥。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D77]</EDID>
+      <REC id="2" idMax="3">INFO:NAM1</REC>
+      <Source>He is a gutless traitor. We were good friends back in the day, until he turned on me and had me thrown in prison.</Source>
+      <Dest>他是个没种的叛徒。当年我们是好朋友，直到他背叛我，把我送进监狱。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D77]</EDID>
+      <REC id="3" idMax="3">INFO:NAM1</REC>
+      <Source>He needs to pay for his treachery. Do this for me and you shall be richly rewarded.</Source>
+      <Dest>他得为他的背叛付出代价。替我办成这事，我保证你会得到丰厚的回报。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000820]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Then please, get to it.</Source>
+      <Dest>那就请动手吧。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000823]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>You brought this on us! You!</Source>
+      <Dest>这都是你害的！你！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000825]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Now you know how it feels to experience such treachery! You have gotten exactly what you deserve!</Source>
+      <Dest>现在你知道经历这种背叛是什么感觉了吧，你罪有应得！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000828]</EDID>
+      <REC id="0" idMax="3">INFO:NAM1</REC>
+      <Source>Gods, no! My wife... She&apos;s dead!</Source>
+      <Dest>天啊，不！我的妻子……她死了！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000828]</EDID>
+      <REC id="1" idMax="3">INFO:NAM1</REC>
+      <Source>My son is dead. Damn them all to Oblivion!</Source>
+      <Dest>我儿子也死了……这些混蛋统统都下湮灭去吧！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000828]</EDID>
+      <REC id="2" idMax="3">INFO:NAM1</REC>
+      <Source>I want vengeance!</Source>
+      <Dest>报仇……我要报仇！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000828]</EDID>
+      <REC id="3" idMax="3">INFO:NAM1</REC>
+      <Source>I&apos;m going to track down that monster... and murder him!</Source>
+      <Dest>我要找到那个禽兽……亲手宰了他！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100082A]</EDID>
+      <REC id="0" idMax="1">INFO:NAM1</REC>
+      <Source>You there! This man does not deserve your allegiance. He&apos;ll stab you in the back just as he did to me.</Source>
+      <Dest>喂，你！这个人不值得你效忠。他会在背后捅你一刀，就像他对我做的那样。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100082A]</EDID>
+      <REC id="1" idMax="1">INFO:NAM1</REC>
+      <Source>Kill him, and I will reward you greatly!</Source>
+      <Dest>杀了他，我会给你丰厚的奖赏！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100082C]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I&apos;ll kill you!</Source>
+      <Dest>我要杀了你！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100082F]</EDID>
+      <REC id="0" idMax="1">INFO:NAM1</REC>
+      <Source>Good...</Source>
+      <Dest>很好……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100082F]</EDID>
+      <REC id="1" idMax="1">INFO:NAM1</REC>
+      <Source>Now... Let&apos;s go on ahead, see if the way is clear.</Source>
+      <Dest>现在……我们继续前行吧，看看前面通不通。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000833]</EDID>
+      <REC id="0" idMax="1">INFO:NAM1</REC>
+      <Source>Oh gods... My family... I...</Source>
+      <Dest>天哪……我的家人……我……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000833]</EDID>
+      <REC id="1" idMax="1">INFO:NAM1</REC>
+      <Source>I need time to honor the fallen... and reflect on my own life.</Source>
+      <Dest>我需要时间来纪念逝去的人……并反思我自己的生活。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000839]</EDID>
+      <REC id="0" idMax="2">INFO:NAM1</REC>
+      <Source>All we can do now is rebuild.</Source>
+      <Dest>我们现在能做的也只有重建了。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000839]</EDID>
+      <REC id="1" idMax="2">INFO:NAM1</REC>
+      <Source>What is that stench? Rotting wood, perhaps? That can&apos;t be good.</Source>
+      <Dest>这股臭味是什么？烂木头？这可不妙。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000839]</EDID>
+      <REC id="2" idMax="2">INFO:NAM1</REC>
+      <Source>It&apos;ll take time to rebuild, but the Nords are no strangers to hard work.</Source>
+      <Dest>重建需要时间，但诺德人早已习惯了艰苦的工作。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100083C]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Thank you. Ysmir&apos;s blessing on you.</Source>
+      <Dest>谢谢……伊斯米尔祝福你。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100083F]</EDID>
+      <REC id="0" idMax="1">INFO:NAM1</REC>
+      <Source>Hmm, an unfortunate bit of business, that. These bandits pushed them to their breaking point, I&apos;m afraid.</Source>
+      <Dest>嗯，真是不幸的事情，恐怕是这些强盗把他们逼到了这种绝境。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100083F]</EDID>
+      <REC id="1" idMax="1">INFO:NAM1</REC>
+      <Source>Played a little too rough, if you catch my meaning. I never intended for them to die.</Source>
+      <Dest>玩得有点过火了，你懂我的意思。我可没打算让他们死。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000842]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Live comfortably in this unnecessarily large castle. Plenty of room for experiments and such.</Source>
+      <Dest>在这座大得离谱的城堡里舒舒服服地住下。有充足的空间做实验什么的。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100084B]</EDID>
+      <REC id="0" idMax="1">INFO:NAM1</REC>
+      <Source>Oh, come now... What an impertinent question. Surely you know better than to ask such things?</Source>
+      <Dest>哦，得了吧……真是个无礼的问题。你肯定知道不该随便问这种事情吧？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100084B]</EDID>
+      <REC id="1" idMax="1">INFO:NAM1</REC>
+      <Source>I&apos;m a wizard. They&apos;ll find any excuse to lock us up. It&apos;s jealousy. I&apos;m sure of it.</Source>
+      <Dest>我是个巫师，他们会找任何借口把我们关起来。这是出于对我的嫉妒，我对此很确定。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000857]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>So, what will it be? Together we can teach this traitor a lesson!</Source>
+      <Dest>那么，你选哪边？我们可以一起教训这个叛徒！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000859]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>So be it.</Source>
+      <Dest>就这样吧。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100085B]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>A wise choice, indeed.</Source>
+      <Dest>确实是明智的选择。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100085E]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Now you will get a taste of your own foul medicine, Stalleo!</Source>
+      <Dest>现在你要自食其果了，斯塔莱奥！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000860]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I&apos;d thought better of you. Have it your way. A fight it is!</Source>
+      <Dest>我还以为你是个明白人。随你的便，那就打吧！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000863]</EDID>
+      <REC id="0" idMax="2">INFO:NAM1</REC>
+      <Source>Really?... Now, that is interesting.</Source>
+      <Dest>真的吗？这下子就有趣了……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000863]</EDID>
+      <REC id="1" idMax="2">INFO:NAM1</REC>
+      <Source>Well, I can only assume you had something to do with it. Obviously he had wronged you too.</Source>
+      <Dest>好吧，我只能假设你也和这事有关系，显然他也做了对不起你的事情。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000863]</EDID>
+      <REC id="2" idMax="2">INFO:NAM1</REC>
+      <Source>Take this as a reward befitting of your good deed.</Source>
+      <Dest>拿着这些吧，作为对你善举的奖励。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000866]</EDID>
+      <REC id="0" idMax="1">INFO:NAM1</REC>
+      <Source>We were good friends before the war. But after the fighting broke out, we didn&apos;t exactly see eye to eye.</Source>
+      <Dest>在战争前我们是好朋友，但战争爆发后，我们的看法并不一致。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000866]</EDID>
+      <REC id="1" idMax="1">INFO:NAM1</REC>
+      <Source>He had me thrown in prison! Now he deserves a traitor&apos;s end. Will you assist me?</Source>
+      <Dest>他居然把我送进了监狱！现在该让他落得叛徒的下场了……怎样，你会帮我吗？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000872]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>What are you doing that for?! Come on, there&apos;s no time to lose!</Source>
+      <Dest>你为什么要这么做？！快点，没时间了！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000875]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>That&apos;s the storeroom. Grab anything you can, but let&apos;s keep moving.</Source>
+      <Dest>那里是储藏室，能拿什么就拿什么，然后继续前进吧。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000882]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Come on, you monster!</Source>
+      <Dest>来吧，怪物！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000884]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I&apos;ll have your head!</Source>
+      <Dest>我要砍下你的脑袋！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000886]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Come on, you monster!</Source>
+      <Dest>来吧，怪物！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D67]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Who are you? What are you doing here?</Source>
+      <Dest>你是谁，在这儿做什么？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D68]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Who are you? What are you doing here?</Source>
+      <Dest>你是谁，在这儿做什么？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D7C]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Is it done?</Source>
+      <Dest>办成了吗？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D6A]</EDID>
+      <REC id="0" idMax="1">INFO:NAM1</REC>
+      <Source>What are you doing here?</Source>
+      <Dest>你在这里做什么？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D6A]</EDID>
+      <REC id="1" idMax="1">INFO:NAM1</REC>
+      <Source>Stalleo... You miserable wretch.</Source>
+      <Dest>斯塔莱奥，你这个可怜虫……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D6C]</EDID>
+      <REC id="0" idMax="1">INFO:NAM1</REC>
+      <Source>Is that so? You&apos;ve made it awfully far for someone who is just &quot;looking around&quot;. I sense an element of... tenacity about you.</Source>
+      <Dest>是吗？对一个只是“四处看看”的人来说，你走得可够远的。我感觉到你身上有种……执着的劲头。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D6C]</EDID>
+      <REC id="1" idMax="1">INFO:NAM1</REC>
+      <Source>Perhaps you can solve a slight... complication for me.</Source>
+      <Dest>也许你可以帮我解决一点点……麻烦。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D6E]</EDID>
+      <REC id="0" idMax="3">INFO:NAM1</REC>
+      <Source>Yes. You see, this fort initially belonged to a man named Stalleo. A wicked wretch of an individual. But he wasn&apos;t always such a miserable creature.</Source>
+      <Dest>是的。你看，这座要塞最初属于一个叫斯塔莱奥的人，一个邪恶的卑鄙小人。但他并非一直如此不堪。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D6E]</EDID>
+      <REC id="1" idMax="3">INFO:NAM1</REC>
+      <Source>We were good friends, in fact. That was until he betrayed me and had me sentenced to an extended stay in prison.</Source>
+      <Dest>事实上，我们曾是好朋友。直到他背叛了我，让我被判长期监禁。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D6E]</EDID>
+      <REC id="2" idMax="3">INFO:NAM1</REC>
+      <Source>I digress. Stalleo has returned. He wants his fort back. I want him dead.</Source>
+      <Dest>扯远了。斯塔莱奥回来了，他想要回他的要塞。我要他死。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D6E]</EDID>
+      <REC id="3" idMax="3">INFO:NAM1</REC>
+      <Source>Do me this service, and I shall reward you.</Source>
+      <Dest>帮我这个忙，我会给你报酬的。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D70]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Then you are of no use to me.</Source>
+      <Dest>那你对我就没啥用了……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D72]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Are you, indeed? By order of whom, may I ask?</Source>
+      <Dest>是吗？那么请问，是奉谁之命呢？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D74]</EDID>
+      <REC id="0" idMax="3">INFO:NAM1</REC>
+      <Source>Oh, the miserable wretch Stalleo has finally found someone competent enough to stick the final dagger in my back.</Source>
+      <Dest>哦，斯塔莱奥那个脓包软蛋终于找到了一个有能力的人，可以在我的背后狠狠地再捅上一刀。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D74]</EDID>
+      <REC id="1" idMax="3">INFO:NAM1</REC>
+      <Source>The man is a traitor, as far as I am concerned. What kind of person has their friend sent to an extended stay in prison?</Source>
+      <Dest>在我看来，他就是个叛徒。什么样的混蛋会把亲朋挚友亲手送进监狱服刑？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D74]</EDID>
+      <REC id="2" idMax="3">INFO:NAM1</REC>
+      <Source>Perhaps you could do me a service... You seem honourable enough. Stalleo is a double-crossing bastard. He must pay the ultimate price.</Source>
+      <Dest>不过……也许你可以帮我个忙。你看起来是个有荣誉感的人。斯塔莱奥是个两面三刀的混蛋，他必须拿命来偿。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D74]</EDID>
+      <REC id="3" idMax="3">INFO:NAM1</REC>
+      <Source>Kill him for me. I assure you, you will be richly rewarded.</Source>
+      <Dest>替我杀了他，我向你保证你将得到丰厚的回报。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D76]</EDID>
+      <REC id="0" idMax="3">INFO:NAM1</REC>
+      <Source>One of those hero types, are you? Well, let me tell you, I&apos;m not some sort of low-spirited marauder. Killing me will do no good.</Source>
+      <Dest>你也是那种英雄人物？好吧，我告诉你，我可不是什么下作的劫匪。杀了我对你没有好处。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D76]</EDID>
+      <REC id="1" idMax="3">INFO:NAM1</REC>
+      <Source>You wish to carry out an honourable deed? I can point you in the right direction... Stalleo.</Source>
+      <Dest>你想做一件光荣的事？我可以给你指条明路……斯塔莱奥。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D76]</EDID>
+      <REC id="2" idMax="3">INFO:NAM1</REC>
+      <Source>He is a gutless traitor. We were good friends back in the day, until he turned on me and had me thrown in prison.</Source>
+      <Dest>他是个没种的叛徒。当年我们是好朋友，直到他背叛我，把我送进监狱。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D76]</EDID>
+      <REC id="3" idMax="3">INFO:NAM1</REC>
+      <Source>He needs to pay for his treachery. Do this for me and you shall be richly rewarded.</Source>
+      <Dest>他得为他的背叛付出代价。替我办成这事，我保证你会得到丰厚的回报。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D79]</EDID>
+      <REC id="0" idMax="1">INFO:NAM1</REC>
+      <Source>Excellent. Return to me once it is done and I shall reward you.</Source>
+      <Dest>很好。办成之后回来找我，我会给你报酬。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D79]</EDID>
+      <REC id="1" idMax="1">INFO:NAM1</REC>
+      <Source>He should be just outside of the main gate. My men have been keeping an eye on him. He still thinks he has some sort of claim to this fort... Fool.</Source>
+      <Dest>他这会儿应该就驻扎在大门外面，我的手下一直在监视着他。他似乎仍然认为自己对这座要塞拥有某种所有权，真是个蠢货……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D7A]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I am glad that you have seen the right way forward. Return to me once the task is completed.</Source>
+      <Dest>我很高兴你在这件事上看到了正确的方向，完成这件事后再来找我吧。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D7E]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Impossible to find good help these days. The world is full of treachery.</Source>
+      <Dest>如今想找个靠谱的帮手可真难。这世道充满了背叛。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D80]</EDID>
+      <REC id="0" idMax="1">INFO:NAM1</REC>
+      <Source>He is persistent, I&apos;ll give him that. But this fort... So much planning wasted.</Source>
+      <Dest>他确实有毅力，这点我承认。但这座要塞……浪费了我那么多筹划。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D80]</EDID>
+      <REC id="1" idMax="1">INFO:NAM1</REC>
+      <Source>Fine, perhaps this is more trouble than it&apos;s worth. But I&apos;ll get Stalleo back one day, you can promise him that!</Source>
+      <Dest>好吧，也许这一切都不值得这么麻烦。但我总有一天会让斯塔莱奥付出代价，你可以向他保证！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000800]</EDID>
+      <REC id="0" idMax="1">INFO:NAM1</REC>
+      <Source>I do not fear Stalleo! Nor do I fear you! This situation obviously requires my intervention. I will put Stalleo down myself.</Source>
+      <Dest>我不怕斯塔莱奥，更不怕你！这种情况显然需要我的介入，我会亲自去取斯塔莱奥的狗命！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000800]</EDID>
+      <REC id="1" idMax="1">INFO:NAM1</REC>
+      <Source>But before I do, perhaps I can practice turning you outside out first!</Source>
+      <Dest>不过在此之前，我要先把你活剥了来练练手！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000DF0]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Careful with the trap!</Source>
+      <Dest>小心陷阱！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000DF3]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Hey, that&apos;s mine! Hmm... Fine. Take whatever you want... So long as you help me get rid of Brurid.</Source>
+      <Dest>喂，那是我的东西！嗯……算了，随你拿什么吧，只要你帮我解决布瑞德就好。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000DF6]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Careful, there&apos;s a pressure plate around here.</Source>
+      <Dest>小心，这附近有一块压力板。</Dest>
+    </String>
+  </Content>
+</SSTXMLRessources>

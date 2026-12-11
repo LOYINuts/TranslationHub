@@ -1,0 +1,101 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<SSTXMLRessources>
+  <Params>
+    <Addon>Farming - Voiced.esp</Addon>
+    <Source>english</Source>
+    <Dest>chinese</Dest>
+    <Version>2</Version>
+  </Params>
+  <Content>
+    <String List="0" Partial="2">
+      <EDID>[00000000]</EDID>
+      <REC>TES4:CNAM</REC>
+      <Source>GTheGenerous</Source>
+      <Dest>GTheGenerous</Dest>
+    </String>
+    <String List="0" Partial="2">
+      <EDID>[00000000]</EDID>
+      <REC>TES4:SNAM</REC>
+      <Source>Improved the narrative of Farming (Creation Club) with new dialogue voiced with ElevenLabs.</Source>
+      <Dest>Improved the narrative of Farming (Creation Club) with new dialogue voiced with ElevenLabs.</Dest>
+    </String>
+    <String List="0">
+      <EDID>VSMainQuest_FoundYourSonTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Your family can rest in peace now.</Source>
+      <Dest>你的家人可以安息了。</Dest>
+    </String>
+    <String List="0">
+      <EDID>[05000D04]</EDID>
+      <REC>INFO:RNAM</REC>
+      <Source>Your family can rest in peace now.</Source>
+      <Dest>你的家人可以安息了。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[05000D04]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Thank you, kind stranger. You&apos;ve brought us back together... the farm&apos;s yours to look after now. Please, take good care of it.</Source>
+      <Dest>谢谢你，善良的陌生人。你让我们重新团聚了……这农场现在就交给你照看了。请一定要好好打理它。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[06000003]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Mom! Dad! This is the one who helped us!</Source>
+      <Dest>妈妈！爸爸！就是这个人帮了我们！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[06000004]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>All&apos;s well here, boss.</Source>
+      <Dest>老板，这里一切都好。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[06000005]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Another fine day on the fields, eh?</Source>
+      <Dest>田里今天又是个好天气，对吧？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[06000006]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>It is good land. It shall grow strong under our care.</Source>
+      <Dest>这是块好地。在我们的照料下，它一定会茁壮成长。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[06000007]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Didn&apos;t think we&apos;d see you in the fields today!</Source>
+      <Dest>真没想到今天能在田里见到你！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[06000008]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Back from your adventures? Did you bring new crops?</Source>
+      <Dest>从冒险回来了吗？有没有带新的作物回来呀？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[06000009]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Could really use an ale or two after today.</Source>
+      <Dest>今天这一天下来，真想喝个一两杯麦芽酒。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0600000B]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Ah, there you are! Thought you&apos;d come by to see how the fields are faring.</Source>
+      <Dest>啊，你可算来了！我就想着你会过来看看田里的长势怎么样呢。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0600000C]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Crops are looking good, let&apos;s hope the weather stays kind in the days ahead.</Source>
+      <Dest>庄稼长势不错，希望接下来几天天气能一直这么好。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0600000D]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I&apos;ve kept the workers steady, one tried slacking off but nothing I couldn&apos;t handle.</Source>
+      <Dest>我一直督促农夫们好好干活。有个人想偷懒，不过这点小事我还应付得来。</Dest>
+    </String>
+  </Content>
+</SSTXMLRessources>

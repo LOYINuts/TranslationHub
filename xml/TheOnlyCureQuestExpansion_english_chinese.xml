@@ -1,0 +1,633 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<SSTXMLRessources>
+  <Params>
+    <Addon>TheOnlyCureQuestExpansion.esp</Addon>
+    <Source>english</Source>
+    <Dest>chinese</Dest>
+    <Version>2</Version>
+  </Params>
+  <Content>
+    <String List="0" Partial="2">
+      <EDID>[00000000]</EDID>
+      <REC>TES4:CNAM</REC>
+      <Source>JayOrchenderpa</Source>
+      <Dest>JayOrchenderpa</Dest>
+    </String>
+    <String List="0" Partial="2">
+      <EDID>[00000000]</EDID>
+      <REC>TES4:SNAM</REC>
+      <Source>ORRRR-CHEEEEEN-DOOOOOR</Source>
+      <Dest>ORRRR-CHEEEEEN-DOOOOOR</Dest>
+    </String>
+    <String List="0">
+      <EDID>DA13_PoisonConstant</EDID>
+      <REC>MGEF:FULL</REC>
+      <Source>Spellbreaker Curse</Source>
+      <Dest>破法者诅咒</Dest>
+    </String>
+    <String List="0">
+      <EDID>DA13_PoisonConstant</EDID>
+      <REC>MGEF:DNAM</REC>
+      <Source>Peryite was not happy you destroyed his altar after accepting his reward, and has thus cursed the shield with permanent poison damage.</Source>
+      <Dest>魄伊特对你领完奖赏后又摧毁他的祭坛的行为十分不满，因此诅咒这面盾牌，使其附带永久的毒素伤害。</Dest>
+    </String>
+    <String List="0">
+      <EDID>DA13_PerkWorkAroundEffect</EDID>
+      <REC>MGEF:FULL</REC>
+      <Source>Spellbreaker Workaround Curse</Source>
+      <Dest>破法者诅咒（替代）</Dest>
+    </String>
+    <String List="0">
+      <EDID>DA13_PerkWorkAroundEffect</EDID>
+      <REC>MGEF:DNAM</REC>
+      <Source>Peryite was not happy you destroyed his altar after accepting his reward, and has thus cursed the shield with permanent poison damage.</Source>
+      <Dest>魄伊特对你领完奖赏后又摧毁他的祭坛的行为十分不满，因此诅咒这面盾牌，使其附带永久的毒素伤害。</Dest>
+    </String>
+    <String List="0">
+      <EDID>DA13_Curse</EDID>
+      <REC>SPEL:FULL</REC>
+      <Source>Cursed Spellbreaker</Source>
+      <Dest>受诅咒的破法者</Dest>
+    </String>
+    <String List="0">
+      <EDID>DA13_Curse_Workaround</EDID>
+      <REC>SPEL:FULL</REC>
+      <Source>Peryite&apos;s Curse</Source>
+      <Dest>魄伊特的诅咒</Dest>
+    </String>
+    <String List="0">
+      <EDID>OnlyCure_Journal</EDID>
+      <REC>BOOK:FULL</REC>
+      <Source>Kesh&apos;s Journal</Source>
+      <Dest>凯石的日记</Dest>
+    </String>
+    <String List="0">
+      <EDID>DA13Orchendor</EDID>
+      <REC>NPC_:FULL</REC>
+      <Source>Orchendor</Source>
+      <Dest>奥尘多</Dest>
+    </String>
+    <String List="0">
+      <EDID>Bthardamz03</EDID>
+      <REC>CELL:FULL</REC>
+      <Source>Bthardamz Arcanex</Source>
+      <Dest>巴塔丹兹奥术室</Dest>
+    </String>
+    <String List="0">
+      <EDID>Tamriel</EDID>
+      <REC>WRLD:FULL</REC>
+      <Source>Skyrim</Source>
+      <Dest>天际</Dest>
+    </String>
+    <String List="0">
+      <EDID>DA13KeshPeryiteTopic01</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Tell me about Peryite.</Source>
+      <Dest>跟我说说魄伊特。</Dest>
+    </String>
+    <String List="0">
+      <EDID>DA13PeryiteTopLevel02Topic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>What is this? Have I been poisoned?</Source>
+      <Dest>这是什么？我中毒了？</Dest>
+    </String>
+    <String List="0">
+      <EDID>DA13PeryiteDismissedBranchTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>I have decided to help you. I will kill him in your name.</Source>
+      <Dest>我已经决定帮你了。我将以你的名义取他首级。</Dest>
+    </String>
+    <String List="0">
+      <EDID>DA13SpellbreakerBranchTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>What would I gain from this?</Source>
+      <Dest>我能得到什么？</Dest>
+    </String>
+    <String List="0">
+      <EDID>DA13PeryiteGoodByeBranchTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Very well. Goodbye.</Source>
+      <Dest>好吧。再见。</Dest>
+    </String>
+    <String List="0">
+      <EDID>DA13ReluctantChampionTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>I accept your reward, yet know I am not your puppet.</Source>
+      <Dest>既然是奖赏，那我就收下了。但记住，我可不是你的傀儡。</Dest>
+    </String>
+    <String List="0">
+      <EDID>DA13WhatNowTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>What happens now?</Source>
+      <Dest>接下来会怎样？</Dest>
+    </String>
+    <String List="0">
+      <EDID>DA13_Peryite</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Yes, Peryite wants you dead. He didn&apos;t say why.</Source>
+      <Dest>是啊，魄伊特想要你死，但并没有说为什么。</Dest>
+    </String>
+    <String List="0">
+      <EDID>DA13_NoOne</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>No one sends me. It was my decision to come here.</Source>
+      <Dest>没人派我来。来这里是我自己的决定。</Dest>
+    </String>
+    <String List="0">
+      <EDID>DA13_ItMattersNot</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>It matters not, this ends now. (Attack)</Source>
+      <Dest>无所谓了，现在就做个了断。（攻击）</Dest>
+    </String>
+    <String List="0">
+      <EDID>DA13_Final</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>What are you really doing here?</Source>
+      <Dest>你到这里到底是为了做什么？</Dest>
+    </String>
+    <String List="0">
+      <EDID>DA13IhaveMadeMyDecisionTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>I&apos;ve made my decision...</Source>
+      <Dest>我已经决定了……</Dest>
+    </String>
+    <String List="0">
+      <EDID>DA13_Peryite_GoodTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>I accept your reward. I will wield it in your honor.</Source>
+      <Dest>我接受你的恩赐，我会以你的名义使用它。</Dest>
+    </String>
+    <String List="0">
+      <EDID>DA13_DontWantItTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>I&apos;ve had enough of you. Keep your tainted trinket.</Source>
+      <Dest>我已经受够你了，留着你的破玩意儿吧。</Dest>
+    </String>
+    <String List="0">
+      <EDID>DA13_Reward_MidTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>About that reward...</Source>
+      <Dest>我想谈谈之前说的那笔奖赏……</Dest>
+    </String>
+    <String List="0">
+      <EDID>DA13_Peryaltariskaputt</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Peryite? I destroyed his shrine. You&apos;re next. (Attack)</Source>
+      <Dest>魄伊特？他的祭坛已经被我毁了。你就是下一个。（攻击）</Dest>
+    </String>
+    <String List="0">
+      <EDID>DA13_Poison2Topic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>What is this? Have I been poisoned?</Source>
+      <Dest>这是什么？我中毒了？</Dest>
+    </String>
+    <String List="0">
+      <EDID>DA13_Kesh_AttackTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>I&apos;ve heard enough, this is your end. (Attack)</Source>
+      <Dest>我受够了，今天就是你的死期。（攻击）</Dest>
+    </String>
+    <String List="0">
+      <EDID>DA13_NoMeansNoTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>I want nothing to do with any of this. I won&apos;t help you. (Fail Quest)</Source>
+      <Dest>我可不想掺和这些破事，我不会帮你的。（放弃任务）</Dest>
+    </String>
+    <String List="0">
+      <EDID>DA13_YesButNoTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>I will put an end to Orchendor, but only because it&apos;s the right thing to do.</Source>
+      <Dest>我会亲手了结奥尘多，但我这么做只是因为这是正确的事。</Dest>
+    </String>
+    <String List="0">
+      <EDID>DA13</EDID>
+      <REC>QUST:FULL</REC>
+      <Source>The Only Cure</Source>
+      <Dest>唯一疗法</Dest>
+    </String>
+    <String List="0">
+      <EDID>DA13</EDID>
+      <REC id="0" idMax="8">QUST:NNAM</REC>
+      <Source>Obtain some Vampire Dust</Source>
+      <Dest>获取一些吸血鬼灰烬</Dest>
+    </String>
+    <String List="0">
+      <EDID>DA13</EDID>
+      <REC id="1" idMax="8">QUST:NNAM</REC>
+      <Source>Obtain a Deathbell Flower</Source>
+      <Dest>获取一朵丧钟花</Dest>
+    </String>
+    <String List="0">
+      <EDID>DA13</EDID>
+      <REC id="2" idMax="8">QUST:NNAM</REC>
+      <Source>Obtain a Silver Ingot</Source>
+      <Dest>获取一块银锭</Dest>
+    </String>
+    <String List="0">
+      <EDID>DA13</EDID>
+      <REC id="3" idMax="8">QUST:NNAM</REC>
+      <Source>Obtain a Flawless Ruby</Source>
+      <Dest>获取一块无瑕红宝石</Dest>
+    </String>
+    <String List="0">
+      <EDID>DA13</EDID>
+      <REC id="4" idMax="8">QUST:NNAM</REC>
+      <Source>Deliver the Ingredients</Source>
+      <Dest>交付材料</Dest>
+    </String>
+    <String List="0">
+      <EDID>DA13</EDID>
+      <REC id="5" idMax="8">QUST:NNAM</REC>
+      <Source>Inhale the Fumes</Source>
+      <Dest>吸入熏香</Dest>
+    </String>
+    <String List="0">
+      <EDID>DA13</EDID>
+      <REC id="6" idMax="8">QUST:NNAM</REC>
+      <Source>Kill or Talk to Orchendor</Source>
+      <Dest>杀了奥尘多或与他交谈</Dest>
+    </String>
+    <String List="0">
+      <EDID>DA13</EDID>
+      <REC id="7" idMax="8">QUST:NNAM</REC>
+      <Source>Speak with Peryite or Destroy his Altar</Source>
+      <Dest>与魄伊特交谈或摧毁他的祭坛</Dest>
+    </String>
+    <String List="0">
+      <EDID>DA13</EDID>
+      <REC id="8" idMax="8">QUST:NNAM</REC>
+      <Source>Destroy Peryite&apos;s Altar</Source>
+      <Dest>摧毁魄伊特的祭坛</Dest>
+    </String>
+    <String List="0">
+      <EDID>DA13_PerkForCurse</EDID>
+      <REC>PERK:FULL</REC>
+      <Source>Perk Curse</Source>
+      <Dest>技能诅咒</Dest>
+    </String>
+    <String List="1">
+      <EDID>OnlyCure_Journal</EDID>
+      <REC>BOOK:DESC</REC>
+      <Source>&lt;font face=&apos;$HandwrittenFont&apos;&gt;Kesh was right to come here. This one is smart to always trust his Lord Peryite. The new Blessing brewing at Bthardamz will bring natural order as it spreads through this frozen land, and Kesh will witness the plague first hand from here!
+
+Yet this one wonders... Why in the two moons would Orchendor take so long to release the Afflicted? This one will need to commune with Peryite and ask. It&apos;s been too long since Kesh last heard the Lord of Blight.
+
+[pagebreak]
+But for that to happen this one needs the ingredients for the brew. Not easy to come by, Kesh knows too well. And naturally... This one must remember what he must use, yes. Thoughts may fade, yet ink remains. Too much moon sugar and fumes can make Khajiit forget.
+
+- Deathbell flower
+- Flawless ruby
+- Silver Ingot
+- Vampire Dust
+&lt;/font&gt;</Source>
+      <Dest>&lt;font face=&apos;$HandwrittenFont&apos;&gt;凯石来这里是对的。凯石总是很聪明，一直相信他的主人魄伊特。巴塔丹兹正在酝酿的新“祝福”会随着它蔓延过这片冰封之地带来自然的秩序，而凯石将在这里亲眼见证这场瘟疫！
+
+但凯石不禁疑惑……奥尘多为什么拖了这么久才释放病痛者？凯石得与魄伊特交流，问个明白。凯石已经很久没有听到枯萎之主的声音了。
+
+[pagebreak]
+但要做到这一点，凯石需要酿造的原料。它们来之不易，凯石再清楚不过。当然……凯石必须记住该用哪些东西，没错。思绪会消退，但墨迹会留下。太多的月亮糖和熏香会让卡吉特忘事。
+
+- 丧钟花
+- 无瑕红宝石
+- 银锭
+- 吸血鬼灰烬
+&lt;/font&gt;</Dest>
+    </String>
+    <String List="1">
+      <EDID>DA13</EDID>
+      <REC id="0" idMax="6">QUST:CNAM</REC>
+      <Source>A Khajiit named Kesh has offered to help me commune with Peryite. He asked me to acquire a deathbell flower, flawless ruby, silver ingot and some vampire dust.</Source>
+      <Dest>一个名叫凯石的卡吉特提出帮我和魄伊特交流。他让我去收集丧钟花、无瑕红宝石、银锭和吸血鬼灰烬。</Dest>
+    </String>
+    <String List="1">
+      <EDID>DA13</EDID>
+      <REC id="1" idMax="6">QUST:CNAM</REC>
+      <Source>I&apos;ve found out about Orchendor, a worshipper of Peryite who is preparing to release a plague in Skyrim. I should visit Bthardamz and put a stop to his plans.</Source>
+      <Dest>我打听到了奥尘多的消息。这个魄伊特信徒正准备在天际释放一场瘟疫。我应该尽快赶到巴塔丹兹，阻止他的计划。</Dest>
+    </String>
+    <String List="1">
+      <EDID>DA13</EDID>
+      <REC id="2" idMax="6">QUST:CNAM</REC>
+      <Source>There is a fuming incense at the wilderness shrine to Peryite. Inhaling this is supposed to help me commune with the Daedric Prince.</Source>
+      <Dest>魄伊特的野外祭坛上燃着熏香。吸入烟雾应该能让我与这位迪德拉君王交流。</Dest>
+    </String>
+    <String List="1">
+      <EDID>DA13</EDID>
+      <REC id="3" idMax="6">QUST:CNAM</REC>
+      <Source>The Daedric Prince Peryite has solicited me to kill an elf named Orchendor. I should be able to find him at Bthardamz.</Source>
+      <Dest>迪德拉君王魄伊特要我去杀一个叫奥尘多的精灵。我能在巴塔丹兹找到他。</Dest>
+    </String>
+    <String List="1">
+      <EDID>DA13</EDID>
+      <REC id="4" idMax="6">QUST:CNAM</REC>
+      <Source>I have killed Orchendor and put a stop to his plans.</Source>
+      <Dest>我已经杀死奥尘多，并成功阻止了他的计划。</Dest>
+    </String>
+    <String List="1">
+      <EDID>DA13</EDID>
+      <REC id="5" idMax="6">QUST:CNAM</REC>
+      <Source>I met Peryite, the daedric prince of Pestilence. I simply refused to help him. Good riddance, I say.</Source>
+      <Dest>我见到了掌管瘟疫的迪德拉君王魄伊特。我直接拒绝了他的要求。要我说，总算摆脱他了。</Dest>
+    </String>
+    <String List="1">
+      <EDID>DA13</EDID>
+      <REC id="6" idMax="6">QUST:CNAM</REC>
+      <Source>I killed Orchendor, stopped the plague from spreading and destroyed Peryite&apos;s altar.</Source>
+      <Dest>我杀掉了奥尘多，并阻止了瘟疫蔓延。最后我还摧毁了魄伊特的祭坛。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[00089984]</EDID>
+      <REC id="0" idMax="1">INFO:NAM1</REC>
+      <Source>He is the pus in the wound. Oh, proper ones curl their noses, but it&apos;s pus that drinks foul humors and restores the blood.</Source>
+      <Dest>他就是伤口里的脓。哦，体面人自然对此嗤之以鼻，但正是脓液吸走污秽的体液，让血液重归纯净。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[00089984]</EDID>
+      <REC id="1" idMax="1">INFO:NAM1</REC>
+      <Source>I worship Peryite, yes, because sometimes the world can only be cleansed by disease.</Source>
+      <Dest>对，我信仰魄伊特。因为世界有时只能通过疾病来净化。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000A8059]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>In a sense, but no more poisoned than a fool after too much wine.</Source>
+      <Dest>算是吧，不过不会比喝多了酒的傻瓜中毒更深。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000C1921]</EDID>
+      <REC id="0" idMax="2">INFO:NAM1</REC>
+      <Source>The pettiness of mortals. I had almost forgotten.</Source>
+      <Dest>凡人就是这么渺小。我差点忘了。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000C1921]</EDID>
+      <REC id="1" idMax="2">INFO:NAM1</REC>
+      <Source>I can grant you a powerful token for this task. An escutcheon of Dwemer make, capable of shielding you from both the spell and sword.</Source>
+      <Dest>我会授予你一个强大的象征。一件锻莫制造的纹章盾，可以保护你免受魔法与刀剑的伤害。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000C1921]</EDID>
+      <REC id="2" idMax="2">INFO:NAM1</REC>
+      <Source>Return when the elf lies dead and it will be yours.</Source>
+      <Dest>等精灵死了，回来交差，它就归你了。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000C2D07]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Embrace order and hard truth, mortal. Goodbye.</Source>
+      <Dest>拥抱秩序与残酷的真理吧，凡人。再见。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000C2D03]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>And yet you have done my bidding. Why, I wonder?</Source>
+      <Dest>可你还是照我的吩咐做了。我倒想知道，为什么？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000C2D06]</EDID>
+      <REC id="0" idMax="1">INFO:NAM1</REC>
+      <Source>Go, seek your fate. I will be watching, and perhaps we will meet again - afterwards.</Source>
+      <Dest>去吧，追寻你的命运。我会注视着你，也许我们还会再见——在那之后。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000C2D06]</EDID>
+      <REC id="1" idMax="1">INFO:NAM1</REC>
+      <Source>Embrace order and hard truth, mortal. Good bye.</Source>
+      <Dest>凡人，拥抱秩序与残酷的真理吧。再会。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000C2D01]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Well done, mortal. All things are in their order, and Orchendor roams the Pits. His betrayal will be punished, and your obedience is rewarded.</Source>
+      <Dest>干得好，凡人。一切回归秩序，奥尘多也已在秽坑游荡。他会因背叛而受到惩罚，而你也会因顺从得到回报。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000800]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Breathe deep, mortal. All things are in their order and Orchendor roams the Pits. Well done. You will be rewarded.</Source>
+      <Dest>深吸一口气吧，凡人。一切都已经归位，奥尘多也已在秽坑中游荡。干得好，你会得到奖赏。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100082B]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Ha! I think you&apos;re bleeding!</Source>
+      <Dest>哈！我看你流血了！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000805]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>What are you doing? You&apos;re not supposed to be here! Ah yes, I see it now. The Daedric Lord sent you, didn&apos;t he?</Source>
+      <Dest>你在干什么？你不该来这的。啊哈，我知道了，那个迪德拉君王送你来的，是不是？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000807]</EDID>
+      <REC id="0" idMax="3">INFO:NAM1</REC>
+      <Source>You want to know why? Fine, if you insist...</Source>
+      <Dest>你就这么想知道原因？好吧，既然你非要问……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000807]</EDID>
+      <REC id="1" idMax="3">INFO:NAM1</REC>
+      <Source>I hated dealing with him, I hated having to answer to him. Oh, it took years... But I earned my way to the top.</Source>
+      <Dest>我讨厌与他打交道，更讨厌凡事都得听他的。哦，花了好多年……但我一步步爬到了顶端。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000807]</EDID>
+      <REC id="2" idMax="3">INFO:NAM1</REC>
+      <Source>And finally, I&apos;m in charge now. Ah yes, so much power! And you know what? It&apos;s all mine.</Source>
+      <Dest>终于，现在由我说了算。哈哈，多么强大的力量！你知道吗？这一切都归我了。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000807]</EDID>
+      <REC id="3" idMax="3">INFO:NAM1</REC>
+      <Source>What&apos;s done is done, I don&apos;t regret it one bit.</Source>
+      <Dest>事已至此，我一点也不后悔。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000809]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Sure it is, you don&apos;t fool me.</Source>
+      <Dest>当然，当然，你骗不了我。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100080B]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>You dare challenge me? Ha, ha, ha. Last mistake!</Source>
+      <Dest>你竟敢挑战我？哈哈哈，这是你犯的最后一个错误！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100080D]</EDID>
+      <REC id="0" idMax="2">INFO:NAM1</REC>
+      <Source>That&apos;s none of your business.</Source>
+      <Dest>不关你事。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100080D]</EDID>
+      <REC id="1" idMax="2">INFO:NAM1</REC>
+      <Source>I&apos;m a busy man and I don&apos;t have time for this sort of frivolity.</Source>
+      <Dest>我很忙，没空陪你在这打打闹闹。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100080D]</EDID>
+      <REC id="2" idMax="2">INFO:NAM1</REC>
+      <Source>Now, time to die.</Source>
+      <Dest>该送你上路了。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000810]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>What? No! You will suffer for your insolence!</Source>
+      <Dest>什么？不！你会为你的放肆付出代价！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000816]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Good mortal...</Source>
+      <Dest>听话的凡人……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000819]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Good mortal. It will be yours.</Source>
+      <Dest>真是个听话的凡人，那么它是你的了。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100081C]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>The pettiness of mortals. I had almost forgotten. Go now.</Source>
+      <Dest>凡人的狭隘，我几乎都忘了。去吧。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000829]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I grant you a powerful token. An escutcheon of Dwemer make, capable of shielding you from both the spell and sword.</Source>
+      <Dest>我赐予你一件强大的信物：一面锻莫打造的纹章盾，能保护你免受魔法与刀剑的伤害。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100082D]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>You&apos;ve already lost!</Source>
+      <Dest>你已经输了！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100082E]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>You dare challenge me?!</Source>
+      <Dest>你竟敢挑战我？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000830]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Don&apos;t you see? Your end draws near!</Source>
+      <Dest>你还没反应过来吗？你的死期马上就要到了！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000831]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Come find me, stupid dog!</Source>
+      <Dest>来找我啊，傻狗！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000832]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>You can&apos;t win this!</Source>
+      <Dest>你赢不了的！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000834]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>You dare challenge me? Ha, ha, ha. Last mistake!</Source>
+      <Dest>你竟敢挑战我？哈哈哈，这是你犯的最后一个错误！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000839]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Oh, not so fast!</Source>
+      <Dest>噢，你往哪跑！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100083A]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>You can&apos;t win this!</Source>
+      <Dest>你赢不了的！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000837]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Come find me, stupid dog!</Source>
+      <Dest>来找我啊，傻狗！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100083C]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Don&apos;t you see? Your end draws near!</Source>
+      <Dest>你还没反应过来吗？你的死期马上就要到了！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000838]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Don&apos;t you see? Your end draws near!</Source>
+      <Dest>你还没反应过来吗？你的死期马上就要到了！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100083B]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Come find me, stupid dog!</Source>
+      <Dest>来找我啊，傻狗！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0100083F]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>In a sense, but no more poisoned than a fool after too much wine.</Source>
+      <Dest>算是吧，不过不会比喝多了酒的傻瓜中毒更深。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D64]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>What? No! You will suffer for your insolence!</Source>
+      <Dest>什么？不！你会为你的放肆付出代价！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D6A]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Impertinent mortal, another will do my bidding. You are not the only mortal agent I could choose. Go now.</Source>
+      <Dest>无礼的凡人。好吧，会有别人来替我办事，你又不是我唯一能选的凡人代理。去吧。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D6B]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Impertinent mortal, either carry out my will or do not. The elf must die. Go now.</Source>
+      <Dest>无礼的凡人，我的意志，你执行也好，不执行也罢。那个精灵必须死。去吧。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D98]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Don&apos;t you see? Your end draws near!</Source>
+      <Dest>你还没反应过来吗？你的死期马上就要到了！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D99]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Oh, not so fast!</Source>
+      <Dest>噢，你往哪跑！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D9A]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Last mistake!</Source>
+      <Dest>这是你最后的错误！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D9B]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Come find me, stupid dog!</Source>
+      <Dest>来找我啊，傻狗！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01000D9C]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>You can&apos;t win this!</Source>
+      <Dest>你赢不了的！</Dest>
+    </String>
+  </Content>
+</SSTXMLRessources>
