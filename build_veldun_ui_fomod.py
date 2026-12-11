@@ -421,13 +421,14 @@ def fomod_path(dest: str) -> str:
 
 
 def write_info(root: Path, module_name: str, version: str) -> None:
+    version_line = f"\t<Version>{version}</Version>\n" if version else ""
     info = (
         '<fomod xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" '
         'xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/'
         'Cutleast/FOMOD-Creation-Kit/master/res/schemas/info.xsd">\n'
         f"\t<Name>{module_name}</Name>\n"
         "\t<Author>LOYINuts</Author>\n"
-        f"\t<Version>{version}</Version>\n"
+        f"{version_line}"
         "</fomod>\n"
     )
     (root / "fomod").mkdir(parents=True, exist_ok=True)
