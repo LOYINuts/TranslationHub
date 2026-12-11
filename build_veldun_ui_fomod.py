@@ -434,14 +434,10 @@ def write_info(root: Path, module_name: str, version: str) -> None:
     (root / "fomod" / "info.xml").write_text(info, encoding="utf-8")
 
 
-def render_plugin(comp: dict) -> str:
-    detect = fomod_path(comp["detect"])
-    return f"""\t\t\t\t\t<plugin name="{comp["name"]}">
-\t\t\t\t\t\t<description>{comp["desc"]}</description>
-\t\t\t\t\t\t<files>
-\t\t\t\t\t\t\t<folder source="{comp["id"]}" destination="" priority="0"/>
-\t\t\t\t\t\t</files>
-\t\t\t\t\t\t<typeDescriptor>
+def render_plugin(comp: dict, recommend: bool = True) -> str:
+    if recommend:
+        detect = fomod_path(comp["detect"])
+        descriptor = f"""\t\t\t\t\t\t<typeDescriptor>
 \t\t\t\t\t\t\t<dependencyType>
 \t\t\t\t\t\t\t\t<defaultType name="Optional"/>
 \t\t\t\t\t\t\t\t<patterns>
@@ -453,7 +449,17 @@ def render_plugin(comp: dict) -> str:
 \t\t\t\t\t\t\t\t\t</pattern>
 \t\t\t\t\t\t\t\t</patterns>
 \t\t\t\t\t\t\t</dependencyType>
-\t\t\t\t\t\t</typeDescriptor>
+\t\t\t\t\t\t</typeDescriptor>"""
+    else:
+        descriptor = (
+            '\t\t\t\t\t\t<typeDescriptor><type name="Optional"/></typeDescriptor>'
+        )
+    return f"""\t\t\t\t\t<plugin name="{comp["name"]}">
+\t\t\t\t\t\t<description>{comp["desc"]}</description>
+\t\t\t\t\t\t<files>
+\t\t\t\t\t\t\t<folder source="{comp["id"]}" destination="" priority="0"/>
+\t\t\t\t\t\t</files>
+{descriptor}
 \t\t\t\t\t</plugin>"""
 
 
@@ -468,27 +474,33 @@ def render_group(name: str, gtype: str, plugins: list[str]) -> str:
 
 
 def write_module_config(root: Path, manifest: dict) -> None:
-    groups: dict[str, list[str]] = {}
-    loose: list[str] = []
+    groups: dict[str, list[dict]] = {}
+    loose: list[dict] = []
     for comp in manifest["components"]:
-        plugin = render_plugin(comp)
         group_id = comp.get("group")
         if group_id:
-            groups.setdefault(group_id, []).append(plugin)
+            groups.setdefault(group_id, []).append(comp)
         else:
-            loose.append(plugin)
+            loose.append(comp)
 
     group_defs = manifest.get("groups", {})
     rendered_groups = []
     if loose:
-        rendered_groups.append(render_group("Vel'dun UI 汉化组件", "SelectAny", loose))
-    for group_id, plugins in groups.items():
+        rendered_groups.append(
+            render_group(
+                "Vel'dun UI 汉化组件",
+                "SelectAny",
+                [render_plugin(comp) for comp in loose],
+            )
+        )
+    for group_id, comps in groups.items():
         gdef = group_defs.get(group_id, {})
+        recommend = gdef.get("recommend", True)
         rendered_groups.append(
             render_group(
                 gdef.get("name", group_id),
                 gdef.get("type", "SelectAtMostOne"),
-                plugins,
+                [render_plugin(comp, recommend) for comp in comps],
             )
         )
 

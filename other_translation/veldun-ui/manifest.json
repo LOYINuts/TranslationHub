@@ -1,6 +1,6 @@
 {
   "module_name": "Vel'dun UI - LOYI CHS",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "archives_dir": "F:/games/MO2data/MYSSE/downloads",
   "archive_patterns": {
     "UI": "^Vel'dun UI (?!(Overhauls|Patches|Wheeler|Racemenu|- CHS)).*\\.7z$",
@@ -11,7 +11,8 @@
   "groups": {
     "oii": {
       "name": "Oblivion Interaction Icons 版本（二选一）",
-      "type": "SelectAtMostOne"
+      "type": "SelectAtMostOne",
+      "recommend": false
     }
   },
   "components": [
