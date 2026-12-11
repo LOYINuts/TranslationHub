@@ -531,7 +531,7 @@
   "kSpellList_TOOLTIP": "法术列表：此表单已知的法术列表。不代表游戏内引用的实时数据。",
   "kDefaultOutfit_TOOLTIP": "默认服装：分配给此角色的默认服装。游戏中的某些脚本用于管理角色服装。",
   "kSleepOutfit_TOOLTIP": "睡眠服装：角色睡觉时使用的指定服装。在游戏中可能并不总是正确显示。",
-  "kLeveledAllLevelsFlag_TOOLTIP": "如果设置，列表将不会忽略物品等级低于列表中不超过玩家等级的最高物品等级的物品。",
+  "kLeveledAllLevelsFlag_TOOLTIP": "启用后，列表不会忽略等级低于「不超过玩家等级的最高等级」的物品。",
   "kLeveledEachFlag_TOOLTIP": "启用后，列表可根据评估结果返回多个物品。",
   "kLeveledUseAllFlag_TOOLTIP": "如果设置，列表始终返回其所有内容，每个选择返回1个。",
   "kLeveledSpecialFlag_TOOLTIP": "如果设置，将使用额外方法计算选择的分布。",
