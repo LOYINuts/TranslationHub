@@ -1,0 +1,10 @@
+{
+  "_comment": "由 sync_translation.py 维护，请勿手改。记录上次确认时每个已翻译键的英文原文。",
+  "sources": {
+    "line:menu_translation/mcm-helper:interface/translations/mcmhelper_english.txt": {
+      "$MCM_KeyAlreadyMappedByMod{}{}": "This key is already mapped to:\\n{}\\n({})\\n\\nAre you sure you want to continue?",
+      "$MCM_KeyAlreadyMapped{}": "This key is already mapped to:\\n{}\\n\\nAre you sure you want to continue?"
+    }
+  },
+  "version": 1
+}

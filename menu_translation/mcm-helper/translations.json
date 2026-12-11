@@ -1,0 +1,4 @@
+{
+  "$MCM_KeyAlreadyMapped{}": "此按键已映射至：\\n{}\\n\\n确定要继续吗？",
+  "$MCM_KeyAlreadyMappedByMod{}{}": "此按键已映射至：\\n{}\\n（{}）\\n\\n确定要继续吗？"
+}

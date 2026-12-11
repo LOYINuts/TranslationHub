@@ -879,3 +879,11 @@ upstream = "TrueHUD - HUD Additions/Interface/Translations/TrueHUD_english.txt"
 output = "interface/translations/TrueHUD_chinese.txt"
 sep = "\t"
 encoding = "utf16-le-bom"
+
+[[line]]
+dir = "menu_translation/mcm-helper"
+source = "interface/translations/mcmhelper_english.txt"
+upstream = "MCM Helper/MCMHelper.bsa"
+output = "interface/translations/mcmhelper_chinese.txt"
+sep = "\t"
+encoding = "utf16-le-bom"
