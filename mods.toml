@@ -879,3 +879,11 @@ package = [
     "SKSE/Plugins/PriceOfDefeat/Translations/english.ini",
     "SKSE/Plugins/PriceOfDefeat/Translations/chinese.ini",
 ]
+
+[[line]]
+dir = "menu_translation/truehud"
+source = "interface/translations/TrueHUD_english.txt"
+upstream = "TrueHUD - HUD Additions/Interface/Translations/TrueHUD_english.txt"
+output = "interface/translations/TrueHUD_chinese.txt"
+sep = "\t"
+encoding = "utf16-le-bom"
