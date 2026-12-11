@@ -434,12 +434,9 @@ def write_info(root: Path, module_name: str, version: str) -> None:
     (root / "fomod" / "info.xml").write_text(info, encoding="utf-8")
 
 
-def write_module_config(root: Path, manifest: dict) -> None:
-    plugins = []
-    for comp in manifest["components"]:
-        detect = fomod_path(comp["detect"])
-        plugins.append(
-            f"""\t\t\t\t\t<plugin name="{comp["name"]}">
+def render_plugin(comp: dict) -> str:
+    detect = fomod_path(comp["detect"])
+    return f"""\t\t\t\t\t<plugin name="{comp["name"]}">
 \t\t\t\t\t\t<description>{comp["desc"]}</description>
 \t\t\t\t\t\t<files>
 \t\t\t\t\t\t\t<folder source="{comp["id"]}" destination="" priority="0"/>
@@ -458,7 +455,43 @@ def write_module_config(root: Path, manifest: dict) -> None:
 \t\t\t\t\t\t\t</dependencyType>
 \t\t\t\t\t\t</typeDescriptor>
 \t\t\t\t\t</plugin>"""
+
+
+def render_group(name: str, gtype: str, plugins: list[str]) -> str:
+    return (
+        f'\t\t\t\t<group name="{name}" type="{gtype}">\n'
+        '\t\t\t\t\t<plugins order="Explicit">\n'
+        + "\n".join(plugins)
+        + "\n\t\t\t\t\t</plugins>\n"
+        "\t\t\t\t</group>"
+    )
+
+
+def write_module_config(root: Path, manifest: dict) -> None:
+    groups: dict[str, list[str]] = {}
+    loose: list[str] = []
+    for comp in manifest["components"]:
+        plugin = render_plugin(comp)
+        group_id = comp.get("group")
+        if group_id:
+            groups.setdefault(group_id, []).append(plugin)
+        else:
+            loose.append(plugin)
+
+    group_defs = manifest.get("groups", {})
+    rendered_groups = []
+    if loose:
+        rendered_groups.append(render_group("Vel'dun UI 汉化组件", "SelectAny", loose))
+    for group_id, plugins in groups.items():
+        gdef = group_defs.get(group_id, {})
+        rendered_groups.append(
+            render_group(
+                gdef.get("name", group_id),
+                gdef.get("type", "SelectAtMostOne"),
+                plugins,
+            )
         )
+
     config = (
         '<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" '
         'xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">\n'
@@ -466,12 +499,8 @@ def write_module_config(root: Path, manifest: dict) -> None:
         '\t<installSteps order="Explicit">\n'
         '\t\t<installStep name="选择汉化组件">\n'
         '\t\t\t<optionalFileGroups order="Explicit">\n'
-        '\t\t\t\t<group name="Vel\'dun UI 汉化组件" type="SelectAny">\n'
-        '\t\t\t\t\t<plugins order="Explicit">\n'
-        + "\n".join(plugins)
-        + "\n\t\t\t\t\t</plugins>\n"
-        "\t\t\t\t</group>\n"
-        "\t\t\t</optionalFileGroups>\n"
+        + "\n".join(rendered_groups)
+        + "\n\t\t\t</optionalFileGroups>\n"
         "\t\t</installStep>\n"
         "\t</installSteps>\n"
         "</config>\n"

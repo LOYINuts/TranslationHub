@@ -1,6 +1,6 @@
 {
   "module_name": "Vel'dun UI - LOYI CHS",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "archives_dir": "F:/games/MO2data/MYSSE/downloads",
   "archive_patterns": {
     "UI": "^Vel'dun UI (?!(Overhauls|Patches|Wheeler|Racemenu|- CHS)).*\\.7z$",
@@ -8,6 +8,12 @@
     "Patches": "^Vel'dun UI Patches .*\\.7z$"
   },
   "output_fomod": "F:/archive/FOMOD/Vel'dun UI - LOYI CHS",
+  "groups": {
+    "oii": {
+      "name": "Oblivion Interaction Icons 版本（二选一）",
+      "type": "SelectAtMostOne"
+    }
+  },
   "components": [
     {
       "id": "core_skyui",
@@ -108,12 +114,23 @@
     },
     {
       "id": "dsd_text",
-      "name": "图标提示文字（Oblivion Icons DSD）",
-      "desc": "Oblivion Interaction Icons 中带文字的 perk 提示（图标+名称）汉化，纯图标项保持不变。",
+      "name": "图标提示文字（OII 3 beta）",
+      "desc": "Oblivion Interaction Icons 3 beta 中带文字的 perk 提示汉化（SKMJ 文件名）。与 OII 2.6 二选一。",
       "archive": "UI",
       "kind": "dsd",
+      "group": "oii",
       "variant": "Vel'dun Oblivion Icons patch 3 beta",
       "detect": "SKSE/Plugins/DynamicStringDistributor/skymoji.esp/SKMJPerk_skymojifurniture.json"
+    },
+    {
+      "id": "dsd_text_oii26",
+      "name": "图标提示文字（OII 2.6）",
+      "desc": "Oblivion Interaction Icons 2.6 中带文字的 perk 提示汉化（原名文件名）。与 OII 3 beta 二选一。",
+      "archive": "UI",
+      "kind": "dsd",
+      "group": "oii",
+      "variant": "Vel'dun Oblivion Icons patch 1.1",
+      "detect": "SKSE/Plugins/DynamicStringDistributor/skymoji.esp/skymojifurniture.json"
     }
   ]
 }
