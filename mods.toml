@@ -853,14 +853,6 @@ local_roots = ["F:/games/MO2data/MYSSE/mods"]
 archive_root = "F:/汉化发布"
 
 [[line]]
-dir = "menu_translation/extended-tween-menu"
-source = "interface/translations/ExtendedTweenMenu_english.txt"
-upstream = "Extended Tween Menu/interface/translations/ExtendedTweenMenu_english.txt"
-output = "interface/translations/ExtendedTweenMenu_chinese.txt"
-sep = "\t"
-encoding = "utf-8"
-
-[[line]]
 dir = "menu_translation/quick-audio-sliders"
 source = "interface/translations/QuickAudioSliders_ENGLISH.txt"
 upstream = "Quick Audio Sliders/Interface/Translations/QuickAudioSliders_ENGLISH.txt"
