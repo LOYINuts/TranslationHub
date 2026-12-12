@@ -1061,5 +1061,11 @@
   "tween_photo_gallery::menuName": "相册",
   "tween_quests::menuName": "任务",
   "tween_skills::menuName": "技能",
-  "tween_stats::menuName": "数据面板"
+  "tween_stats::menuName": "数据面板",
+  "core_skyui::$ALTERATION": "变化系",
+  "core_skyui::$CONJURATION": "召唤系",
+  "core_skyui::$DESTRUCTION": "毁灭系",
+  "core_skyui::$ILLUSION": "幻术系",
+  "core_skyui::$POWERS": "特殊能力",
+  "core_skyui::$RESTORATION": "恢复系"
 }
