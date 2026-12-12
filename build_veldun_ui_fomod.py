@@ -476,11 +476,9 @@ def render_plugin(comp: dict, recommend: bool = True) -> str:
         descriptor = (
             '\t\t\t\t\t\t<typeDescriptor><type name="Optional"/></typeDescriptor>'
         )
-    desc_line = (
-        f"\t\t\t\t\t\t<description>{comp['desc']}</description>\n"
-        if comp.get("desc")
-        else ""
-    )
+    # ModConfig5.0.xsd requires <description> on every <plugin>.
+    desc = comp.get("desc") or f"{comp['name']} 汉化。"
+    desc_line = f"\t\t\t\t\t\t<description>{desc}</description>\n"
     return f"""\t\t\t\t\t<plugin name="{comp["name"]}">
 {desc_line}\t\t\t\t\t\t<files>
 \t\t\t\t\t\t\t<folder source="{comp["id"]}" destination="" priority="0"/>
