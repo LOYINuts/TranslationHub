@@ -501,6 +501,15 @@ source = "Interface/Modex/language/english.json"
 upstream = "Modex - A Mod Explorer Menu (AddItemMenu)/Interface/Modex/language/english.json"
 output = "Interface/Modex/language/chinese.json"
 package = "Interface/Modex/language/chinese.json"
+translation_section = "zh"
+
+[[json]]
+dir = "other_translation/modex"
+source = "Interface/Modex/language/english.json"
+upstream = "Modex - A Mod Explorer Menu (AddItemMenu)/Interface/Modex/language/english.json"
+output = "Interface/Modex/language/chinese_tc.json"
+package = "Interface/Modex/language/chinese_tc.json"
+translation_section = "zh_tw"
 
 
 [[json]]
