@@ -1,0 +1,2183 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<SSTXMLRessources>
+  <Params>
+    <Addon>Belethor&apos;s Sister.esp</Addon>
+    <Source>english</Source>
+    <Dest>chinese</Dest>
+    <Version>2</Version>
+  </Params>
+  <Content>
+    <String List="0" Partial="2">
+      <EDID>[00000000]</EDID>
+      <REC>TES4:CNAM</REC>
+      <Source>DEFAULT</Source>
+      <Dest>DEFAULT</Dest>
+    </String>
+    <String List="0" Partial="2">
+      <EDID>belethorSisterHair03</EDID>
+      <REC>HDPT:FULL</REC>
+      <Source>belethorSisterHair03</Source>
+      <Dest>belethorSisterHair03</Dest>
+    </String>
+    <String List="0" Partial="2">
+      <EDID>belethorSisterHair02</EDID>
+      <REC>HDPT:FULL</REC>
+      <Source>belethorSisterHair02</Source>
+      <Dest>belethorSisterHair02</Dest>
+    </String>
+    <String List="0" Partial="2">
+      <EDID>belethorSisterHair01</EDID>
+      <REC>HDPT:FULL</REC>
+      <Source>belethorSisterHair01</Source>
+      <Dest>belethorSisterHair01</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterNote01</EDID>
+      <REC>BOOK:FULL</REC>
+      <Source>Ma&apos;dran&apos;s Sales Contract</Source>
+      <Dest>玛&apos;德兰的销售契约</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterNote03</EDID>
+      <REC>BOOK:FULL</REC>
+      <Source>&lt;alias=necromancerLocation&gt; &lt;alias=necromancerBoss&gt;&apos;s Journal</Source>
+      <Dest>&lt;alias=necromancerLocation&gt; &lt;alias=necromancerBoss&gt;的日记</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterNote02</EDID>
+      <REC>BOOK:FULL</REC>
+      <Source>&lt;alias=banditLocation&gt; &lt;alias=banditBoss&gt;&apos;s Journal</Source>
+      <Dest>&lt;alias=banditLocation&gt; &lt;alias=banditBoss&gt;的日记</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterStock01</EDID>
+      <REC>BOOK:FULL</REC>
+      <Source>Belethor&apos;s General Goods Stock Certificate 3</Source>
+      <Dest>贝莱托尔杂货店股票凭证 3</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterStock02</EDID>
+      <REC>BOOK:FULL</REC>
+      <Source>Belethor&apos;s General Goods Stock Certificate 4</Source>
+      <Dest>贝莱托尔杂货店股票凭证 4</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterStock03</EDID>
+      <REC>BOOK:FULL</REC>
+      <Source>Belethor&apos;s General Goods Stock Certificate 5</Source>
+      <Dest>贝莱托尔杂货店股票凭证 5</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterNote04</EDID>
+      <REC>BOOK:FULL</REC>
+      <Source>Letter from &lt;alias=waifu&gt;</Source>
+      <Dest>来自 &lt;alias=waifu&gt; 的信</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterCrate01</EDID>
+      <REC>MISC:FULL</REC>
+      <Source>Shipment</Source>
+      <Dest>货物</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterCrate02</EDID>
+      <REC>MISC:FULL</REC>
+      <Source>Shipment</Source>
+      <Dest>货物</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterCrate03</EDID>
+      <REC>MISC:FULL</REC>
+      <Source>Shipment</Source>
+      <Dest>货物</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterCrate04</EDID>
+      <REC>MISC:FULL</REC>
+      <Source>Shipment</Source>
+      <Dest>货物</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterAlembic</EDID>
+      <REC>MISC:FULL</REC>
+      <Source>Alembic</Source>
+      <Dest>蒸馏器</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterWaifu</EDID>
+      <REC>NPC_:FULL</REC>
+      <Source>Lelaegh</Source>
+      <Dest>莱拉格</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01StartTopic01</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>What is it Belethor?</Source>
+      <Dest>什么事，贝莱托尔？</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01StartTopic02A</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>It&apos;s nice to see you too, Belethor.</Source>
+      <Dest>我也很高兴见到你，贝莱托尔。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01StartTopic02B</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>What do you want, Belethor?</Source>
+      <Dest>你想要什么，贝莱托尔？</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01StartTopic03</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>...</Source>
+      <Dest>……</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01StartTopic04</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Don&apos;t tell me...</Source>
+      <Dest>别告诉我……</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01StartTopic05Yes</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>How can I say &quot;no&quot; to you, Belethor?</Source>
+      <Dest>我怎么能对你说“不”呢，贝莱托尔？</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01StartTopic05No</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>No.</Source>
+      <Dest>不。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01RestartTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>I have decided to help you find your sister.</Source>
+      <Dest>我决定帮你找回你的姐妹。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01YsoldaTopic01</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Belethor told me he sold you his sister.</Source>
+      <Dest>贝莱托尔告诉我，他把自己的姐妹卖给了你。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01YsoldaTopic02</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Where is she now?</Source>
+      <Dest>她现在在哪？</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01YsoldaTopic03</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>So you sold her...</Source>
+      <Dest>所以你就把她卖了……</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01MadranTopic01</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Ysolda told me she sold you Belethor&apos;s sister.</Source>
+      <Dest>伊索尔达告诉我，她把贝莱托尔的姐妹卖给了你。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01MadranTopic02Bribe</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Perhaps some coin will help you remember. (&lt;BribeCost&gt; gold)</Source>
+      <Dest>也许几枚金币能帮你回想起来。（&lt;BribeCost&gt; 金币）</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01MadranTopic02Persuade</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Belethor really misses his sister. Can you show some compassion? (Persuade)</Source>
+      <Dest>贝莱托尔真的很想念他的姐妹。你就不能发发善心吗？（说服）</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01MadranTopic02Intimidate</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Tell me where she is... Now! (Intimidate)</Source>
+      <Dest>告诉我她在哪……马上！（威吓）</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01WaifuFoundTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>&lt;alias=waifu&gt;! I found you! Your brother wants me to bring you back home.</Source>
+      <Dest>&lt;alias=waifu&gt;！找到你了！你哥哥想让我带你回家。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01MorvenStartTopic01</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>&lt;alias=waifu&gt; told me to speak to you about her freedom.</Source>
+      <Dest>&lt;alias=waifu&gt; 让我来跟你谈她的自由。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01MorvenStartTopic02</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>You&apos;re a ghost! What do you need her to help you with anyways?</Source>
+      <Dest>你是鬼魂！你到底要她帮你做什么？</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01MorvenStartTopic03</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Let me guess... More Soul Husks.</Source>
+      <Dest>让我猜猜……又是灵魂荚吧。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01MorvenStartTopic04</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>30!? You only paid the necromancers 20!</Source>
+      <Dest>30 个！？你之前只付给那些死灵法师 20 个！</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01MorvenEndTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Here are your 30 Soul Husks.</Source>
+      <Dest>这是你要的 30 个灵魂荚。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01WaifuLeaveTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>&lt;alias=waifu&gt;, are you ready to go home?</Source>
+      <Dest>&lt;alias=waifu&gt;，你准备好回家了吗？</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01BelethorEndTopic01</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Belethor, I&apos;ve brought your sister back.</Source>
+      <Dest>贝莱托尔，我把你姐妹带回来了。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01BelethorNegotiateTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>This is all you&apos;re paying me? 100 gold?</Source>
+      <Dest>你就给我这么点？100 金币？</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01BelethorNegotiateTopicP</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>You&apos;re paying me less than what I spent on this quest. (Persuade)</Source>
+      <Dest>你付给我的还比不上我为这趟任务花掉的钱。（说服）</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01BelethorNegotiateTopicI</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>I just went to Oblivion and back. Is it wise to skimp on me? (Intimidate)</Source>
+      <Dest>我可是刚从湮灭界走了一遭回来。你确定要在我的报酬上省钱？（威吓）</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01BelethorNegotiateTopicN</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Alright fine. Whatever.</Source>
+      <Dest>好吧，算了。随便你。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01EndTopic01</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>So, you&apos;re home now.</Source>
+      <Dest>那么，你现在回家了。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest02Scene01Topic02</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>That&apos;s right.</Source>
+      <Dest>没错。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest02StartTopic01</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Hi &lt;alias=waifu&gt;, I got your note.</Source>
+      <Dest>嗨，&lt;alias=waifu&gt;，我收到你的字条了。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest02StartTopic02</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>What&apos;s this about Belethor?</Source>
+      <Dest>贝莱托尔那边是怎么回事？</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest02StartTopic03</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>What did you find in the ledger?</Source>
+      <Dest>你在账簿里发现了什么？</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest02StartTopic04Smart</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>So, you want me to buy the remaining stakes from Ysolda, Hulda, and Nazeem?</Source>
+      <Dest>所以，你是想让我从伊索尔达、胡尔达和纳奇姆手里买下剩余的股份？</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest02StartTopic04Dumb</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>So what do you need me to do?</Source>
+      <Dest>所以你要我去做什么？</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest02StartTopic05Yes</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>I&apos;ll help you.</Source>
+      <Dest>我来帮你。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest02StartTopic05No</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>I&apos;m sorry, &lt;alias=waifu&gt;, but I don&apos;t think I can help with this.</Source>
+      <Dest>抱歉，&lt;alias=waifu&gt;，我觉得这件事我帮不上忙。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest02ReStartTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>&lt;alias=waifu&gt;, I&apos;ve been thinking about your plan. Count me in.</Source>
+      <Dest>&lt;alias=waifu&gt;，我一直在考虑你的计划。算我一个。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest02YsoldaTopic01</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Do you own shares in Belethor&apos;s General Goods?</Source>
+      <Dest>你持有贝莱托尔杂货店的股份吗？</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest02YsoldaTopic02</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>I would like to purchase your stake.</Source>
+      <Dest>我想买下你手里的股份。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest02YsoldaTopic03N</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Fair market value. 1000 gold.</Source>
+      <Dest>公道价，1000 金币。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest02YsoldaTopic03P</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Belethor barely pays dividends. these shares are worthless. 500 gold. (Persuade)</Source>
+      <Dest>贝莱托尔几乎从不分红，这些股份根本不值钱。500 金币。（说服）</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest02YsoldaTopic03I</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Want me to keep quiet about your human trafficking? 500 gold. (Intimidate)</Source>
+      <Dest>你想让我对你贩卖人口的事守口如瓶吗？500 金币。（威吓）</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest02OthersTopic01</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Do you own shares in Belethor&apos;s General Goods?</Source>
+      <Dest>你持有贝莱托尔杂货店的股份吗？</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest02OthersTopic02</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>I would like to purchase your stake.</Source>
+      <Dest>我想买下你手里的股份。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest02OthersTopic03N</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Fair market value. 1000 gold.</Source>
+      <Dest>公道价，1000 金币。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest02OthersTopic03I</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Sell me your share for 500 gold or else. (Intimidate)</Source>
+      <Dest>500 金币把你的股份卖给我，不然有你好看。（威吓）</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest02OthersTopic03P</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Belethor barely pays dividends. these shares are worthless. 500 gold. (Persuade)</Source>
+      <Dest>贝莱托尔几乎从不分红，这些股份根本不值钱。500 金币。（说服）</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest02MiddleTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Alright. I now own 30% stake in Belethor&apos;s General Goods.</Source>
+      <Dest>很好。我现在持有贝莱托尔杂货店 30% 的股份了。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest02Scene01Topic01</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Yo</Source>
+      <Dest>哟</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest02Scene02Topic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Yo</Source>
+      <Dest>哟</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest02Scene02TopicWaifu</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>I vote for you, &lt;alias=waifu&gt;.</Source>
+      <Dest>我投你一票，&lt;alias=waifu&gt;。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest02Scene02TopicBelethor</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>I vote for Belethor.</Source>
+      <Dest>我投贝莱托尔一票。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest02EndTopic01</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Yo.</Source>
+      <Dest>哟。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterStoreQuestDividendTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Any new earnings from the store?</Source>
+      <Dest>店里有什么新的进账吗？</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterStoreQuestStoreTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Can you hold on to my stock certificates for me for safekeeping?</Source>
+      <Dest>你能帮我保管我的股票凭证吗？</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01EndTopic02</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Of course.</Source>
+      <Dest>当然。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest02EndTopic02</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source> </Source>
+      <Dest> </Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterStoreQuestBusinessTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>How&apos;s the business doing?</Source>
+      <Dest>生意怎么样了？</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterStoreQuestVendorTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>What do you have for sale?</Source>
+      <Dest>你卖些什么？</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuestFetchStartTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Tell me about the shipment job.</Source>
+      <Dest>跟我说说取货的活儿吧。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuestFetchStartTopicNo</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>No.</Source>
+      <Dest>不。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuestFetchStartTopicYes</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Of course.</Source>
+      <Dest>当然。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuestFetchMiddleTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>I&apos;m here to pick up a shipment for Belethor&apos;s General Goods.</Source>
+      <Dest>我来为贝莱托尔杂货店提取一批货物。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuestFetchEndTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Here is the &lt;alias=item&gt;.</Source>
+      <Dest>这是 &lt;alias=item&gt;。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuestFetchCantTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>I was unable to get the &lt;alias=item&gt;.</Source>
+      <Dest>我没能拿到 &lt;alias=item&gt;。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuestDeliveryCantTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>I was unable to make the delivery to &lt;alias=npc&gt;.</Source>
+      <Dest>我没能把这批货送到 &lt;alias=npc&gt; 那里。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuestDeliveryStartTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Tell me about the delivery job.</Source>
+      <Dest>跟我说说送货的活儿吧。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuestDeliveryStartTopicNo</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>No.</Source>
+      <Dest>不。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuestDeliveryStartTopicYes</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Of course.</Source>
+      <Dest>当然。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuestDeliveryStartTopicYsolda</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Tusks? Why does Ysolda need tusks?</Source>
+      <Dest>獠牙？伊索尔达要獠牙做什么？</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuestDeliveryMiddleTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>I am here with a delivery from Belethor&apos;s General Goods.</Source>
+      <Dest>我来送贝莱托尔杂货店的一批货。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuestDeliveryEndTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>I made the delivery to &lt;alias=npc&gt;.</Source>
+      <Dest>我已经把货送到 &lt;alias=npc&gt; 那里了。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterStoreQuestHelpTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Do you need any help around the store?</Source>
+      <Dest>店里需要帮忙吗？</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterStoreQuestHelpTopicDescription</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>...</Source>
+      <Dest>……</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuestBanditStartTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Tell me about the bandit problem.</Source>
+      <Dest>跟我说说强盗的问题吧。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuestBanditStartTopicNo</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>No.</Source>
+      <Dest>不。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuestBanditStartTopicYes</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Of course.</Source>
+      <Dest>当然。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuestBanditCantTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>I was unable to retrieve the &lt;alias=item&gt;.</Source>
+      <Dest>我没能取回 &lt;alias=item&gt;。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuestBanditEndTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Here is the &lt;alias=item&gt;.</Source>
+      <Dest>这是 &lt;alias=item&gt;。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01SoulCairnTopic02</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>How you were able to enter the Soul Cairn while still alive?</Source>
+      <Dest>你是怎么活着进入灵魂石冢的？</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01SoulCairnTopic01</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>I thought only the dead or partially soul trapped can enter the Soul Cairn.</Source>
+      <Dest>我以为只有死人或灵魂被部分困住的人才能进入灵魂石冢。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterStoreQuestUnstoreTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Can you return my stock certificates to me?</Source>
+      <Dest>你能把我的股票凭证还给我吗？</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01</EDID>
+      <REC>QUST:FULL</REC>
+      <Source>Belethor&apos;s Sister</Source>
+      <Dest>贝莱托尔的姐妹</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01</EDID>
+      <REC id="0" idMax="11">QUST:NNAM</REC>
+      <Source>Ask Ysolda about &lt;alias=waifu&gt;.</Source>
+      <Dest>向伊索尔达打听 &lt;alias=waifu&gt;。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01</EDID>
+      <REC id="1" idMax="11">QUST:NNAM</REC>
+      <Source>Ask Ma&apos;dran about &lt;alias=waifu&gt;.</Source>
+      <Dest>向玛&apos;德兰打听 &lt;alias=waifu&gt;。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01</EDID>
+      <REC id="2" idMax="11">QUST:NNAM</REC>
+      <Source>Read &lt;alias=note01&gt;.</Source>
+      <Dest>阅读 &lt;alias=note01&gt;。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01</EDID>
+      <REC id="3" idMax="11">QUST:NNAM</REC>
+      <Source>Search for &lt;alias=waifu&gt; at &lt;alias=banditLocation&gt;.</Source>
+      <Dest>到 &lt;alias=banditLocation&gt; 寻找 &lt;alias=waifu&gt;。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01</EDID>
+      <REC id="4" idMax="11">QUST:NNAM</REC>
+      <Source>Search for &lt;alias=waifu&gt; at &lt;alias=necromancerLocation&gt;.</Source>
+      <Dest>到 &lt;alias=necromancerLocation&gt; 寻找 &lt;alias=waifu&gt;。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01</EDID>
+      <REC id="5" idMax="11">QUST:NNAM</REC>
+      <Source>Search for &lt;alias=waifu&gt; in the Soul Cairn.</Source>
+      <Dest>到灵魂石冢寻找 &lt;alias=waifu&gt;。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01</EDID>
+      <REC id="6" idMax="11">QUST:NNAM</REC>
+      <Source>Ask Morven Stroud about &lt;alias=waifu&gt;.</Source>
+      <Dest>向莫尔文·斯特劳德打听 &lt;alias=waifu&gt;。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01</EDID>
+      <REC id="7" idMax="11">QUST:NNAM</REC>
+      <Source>Collect Soul Husks for Morven Stroud (&lt;global=belethorSisterSoulHuskCount&gt;/&lt;global=belethorSisterSoulHuskTotal&gt;)</Source>
+      <Dest>为莫尔文·斯特劳德收集灵魂荚（&lt;global=belethorSisterSoulHuskCount&gt;/&lt;global=belethorSisterSoulHuskTotal&gt;）</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01</EDID>
+      <REC id="8" idMax="11">QUST:NNAM</REC>
+      <Source>Return to Morven Stroud.</Source>
+      <Dest>回去找莫尔文·斯特劳德。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01</EDID>
+      <REC id="9" idMax="11">QUST:NNAM</REC>
+      <Source>Speak to &lt;alias=waifu&gt;.</Source>
+      <Dest>和 &lt;alias=waifu&gt; 谈谈。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01</EDID>
+      <REC id="10" idMax="11">QUST:NNAM</REC>
+      <Source>Return to Belethor.</Source>
+      <Dest>回去找贝莱托尔。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest01</EDID>
+      <REC id="11" idMax="11">QUST:NNAM</REC>
+      <Source>Speak to &lt;alias=waifu&gt;.</Source>
+      <Dest>和 &lt;alias=waifu&gt; 谈谈。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest02</EDID>
+      <REC>QUST:FULL</REC>
+      <Source>Hostile Takeover</Source>
+      <Dest>敌意收购</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest02</EDID>
+      <REC id="0" idMax="6">QUST:NNAM</REC>
+      <Source>Meet with &lt;alias=waifu&gt; at the Bannered Mare.</Source>
+      <Dest>到悬旗母马与 &lt;alias=waifu&gt; 碰面。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest02</EDID>
+      <REC id="1" idMax="6">QUST:NNAM</REC>
+      <Source>Acquire Ysolda&apos;s share of Belethor&apos;s General Store.</Source>
+      <Dest>取得伊索尔达持有的贝莱托尔杂货店股份。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest02</EDID>
+      <REC id="2" idMax="6">QUST:NNAM</REC>
+      <Source>Acquire Nazeem&apos;s share of Belethor&apos;s General Store.</Source>
+      <Dest>取得纳奇姆持有的贝莱托尔杂货店股份。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest02</EDID>
+      <REC id="3" idMax="6">QUST:NNAM</REC>
+      <Source>Acquire Hulda&apos;s share of Belethor&apos;s General Store.</Source>
+      <Dest>取得胡尔达持有的贝莱托尔杂货店股份。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest02</EDID>
+      <REC id="4" idMax="6">QUST:NNAM</REC>
+      <Source>Return to &lt;alias=waifu&gt; at the Bannered Mare.</Source>
+      <Dest>回到悬旗母马找 &lt;alias=waifu&gt;。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest02</EDID>
+      <REC id="5" idMax="6">QUST:NNAM</REC>
+      <Source>Follow &lt;alias=waifu&gt;.</Source>
+      <Dest>跟上 &lt;alias=waifu&gt;。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuest02</EDID>
+      <REC id="6" idMax="6">QUST:NNAM</REC>
+      <Source>Speak to &lt;alias=waifu&gt;.</Source>
+      <Dest>和 &lt;alias=waifu&gt; 谈谈。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuestFetch</EDID>
+      <REC>QUST:FULL</REC>
+      <Source>&lt;alias=item&gt;</Source>
+      <Dest>&lt;alias=item&gt;</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuestFetch</EDID>
+      <REC id="0" idMax="1">QUST:NNAM</REC>
+      <Source>Retrieve the shipment from &lt;alias=npc&gt;.</Source>
+      <Dest>从 &lt;alias=npc&gt; 那里取回货物。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuestFetch</EDID>
+      <REC id="1" idMax="1">QUST:NNAM</REC>
+      <Source>Return &lt;alias=waifu&gt;.</Source>
+      <Dest>回到 &lt;alias=waifu&gt; 身边。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuestDelivery</EDID>
+      <REC>QUST:FULL</REC>
+      <Source>Delivery for &lt;alias=npc&gt;</Source>
+      <Dest>送往 &lt;alias=npc&gt; 的货物</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuestDelivery</EDID>
+      <REC id="0" idMax="3">QUST:NNAM</REC>
+      <Source>Deliver &lt;alias=item1&gt;.</Source>
+      <Dest>送达 &lt;alias=item1&gt;。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuestDelivery</EDID>
+      <REC id="1" idMax="3">QUST:NNAM</REC>
+      <Source>Deliver &lt;alias=item2&gt;.</Source>
+      <Dest>送达 &lt;alias=item2&gt;。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuestDelivery</EDID>
+      <REC id="2" idMax="3">QUST:NNAM</REC>
+      <Source>Deliver &lt;alias=item3&gt;.</Source>
+      <Dest>送达 &lt;alias=item3&gt;。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuestDelivery</EDID>
+      <REC id="3" idMax="3">QUST:NNAM</REC>
+      <Source>Return to &lt;alias=waifu&gt;.</Source>
+      <Dest>回去找 &lt;alias=waifu&gt;。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuestBandit</EDID>
+      <REC>QUST:FULL</REC>
+      <Source>&lt;alias=item&gt;</Source>
+      <Dest>&lt;alias=item&gt;</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuestBandit</EDID>
+      <REC id="0" idMax="1">QUST:NNAM</REC>
+      <Source>Retrieve the &lt;alias=item&gt;.</Source>
+      <Dest>取回 &lt;alias=item&gt;。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuestBandit</EDID>
+      <REC id="1" idMax="1">QUST:NNAM</REC>
+      <Source>Return the &lt;alias=item&gt; to &lt;alias=waifu&gt;.</Source>
+      <Dest>把 &lt;alias=item&gt; 还给 &lt;alias=waifu&gt;。</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuestDeliveryItemName</EDID>
+      <REC>MESG:FULL</REC>
+      <Source>&lt;baseName&gt; for &lt;alias=npc&gt;</Source>
+      <Dest>给 &lt;alias=npc&gt; 的 &lt;baseName&gt;</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuestFetchItemName</EDID>
+      <REC>MESG:FULL</REC>
+      <Source>&lt;baseName&gt; from &lt;alias=npc&gt;</Source>
+      <Dest>来自 &lt;alias=npc&gt; 的 &lt;baseName&gt;</Dest>
+    </String>
+    <String List="0">
+      <EDID>belethorSisterQuestBanditItemName</EDID>
+      <REC>MESG:FULL</REC>
+      <Source>Stolen &lt;baseName&gt; from &lt;alias=banditLocation&gt;</Source>
+      <Dest>从 &lt;alias=banditLocation&gt; 偷来的 &lt;baseName&gt;</Dest>
+    </String>
+    <String List="1">
+      <EDID>belethorSisterNote01</EDID>
+      <REC>BOOK:DESC</REC>
+      <Source>
+
+
+&lt;font size=&quot;15&quot;&gt;Date: 17th of Last Seed, 4E 201
+
+This Sales Contract (hereinafter referred to as the &quot;Agreement&quot;) is entered into between:
+
+The Bandits of &lt;alias=banditLocation&gt;
+
+AND
+
+Ma&apos;dran&apos;s Khajiit Caravan
+
+Collectively referred to as the &quot;Parties.&quot;
+[pagebreak]
+Property Details:
+Ma&apos;dran&apos;s Khajiit Caravan agrees to sell their housekeeper, &lt;alias=waifu&gt;, to The Bandits of &lt;alias=banditLocation&gt;, in exchange for the freedom of Ma&apos;dran&apos;s Khajiit caravan, as previously agreed upon by both Parties.
+
+Consideration:
+The Bandits of &lt;alias=banditLocation&gt;, in consideration for the sale of &lt;alias=waifu&gt;, hereby release Ma&apos;dran&apos;s Khajiit Caravan and grant them their freedom from any claims, liabilities, or obligations.
+
+Purchase Price:
+The agreed purchase price for &lt;alias=waifu&gt; is the freedom of Ma&apos;dran&apos;s Khajiit caravan, as previously discussed and agreed upon by the Parties.
+
+Delivery:
+&lt;alias=waifu&gt;, the housekeeper, shall be transferred to The Bandits of &lt;alias=banditLocation&gt; upon the execution of this Agreement. The Bandits of &lt;alias=banditLocation&gt; assume full responsibility for &lt;alias=waifu&gt;&apos;s well-being and employment.
+
+Representations and Warranties:
+Ma&apos;dran&apos;s Khajiit Caravan represents and warrants that they have the lawful authority to sell &lt;alias=waifu&gt; and that she is fit for employment as a housekeeper, as per the terms discussed and agreed upon by the Parties.
+
+Entire Agreement:
+This Agreement constitutes the entire understanding between the Parties and supersedes any prior discussions or agreements, whether written or oral.
+[pagebreak]
+
+
+
+
+IN WITNESS WHEREOF, the Parties have executed this Sales Contract or Receipt as of the date first written above.
+
+The Bandits of &lt;alias=banditLocation&gt;:
+&lt;font face=&quot;$HandwrittenFont&quot; size=&quot;20&quot;&gt;Ragnar&lt;/font&gt;
+
+Ma&apos;dran&apos;s Khajiit Caravan:
+&lt;font face=&quot;$HandwrittenFont&quot; size=&quot;20&quot;&gt;Ma&apos;dran&lt;/font&gt;</Source>
+      <Dest>
+
+
+&lt;font size=&quot;15&quot;&gt;日期：第四纪元 201 年，末种月 17 日
+
+本销售契约（下称“本协议”）由以下双方订立：
+
+&lt;alias=banditLocation&gt; 的强盗
+
+与
+
+玛&apos;德兰的卡吉特商队
+
+以下合称“双方”。
+[pagebreak]
+财产详情：
+玛&apos;德兰的卡吉特商队同意将其管家 &lt;alias=waifu&gt; 卖给 &lt;alias=banditLocation&gt; 的强盗，以换取玛&apos;德兰卡吉特商队的自由，此安排已为双方事先商定。
+
+对价：
+&lt;alias=banditLocation&gt; 的强盗作为购买 &lt;alias=waifu&gt; 的对价，特此释放玛&apos;德兰的卡吉特商队，并免除其一切索赔、责任与义务，给予其自由。
+
+购买价格：
+&lt;alias=waifu&gt; 的约定购买价格为玛&apos;德兰卡吉特商队的自由，具体已由双方事先讨论并商定。
+
+交付：
+本协议生效后，管家 &lt;alias=waifu&gt; 即移交给 &lt;alias=banditLocation&gt; 的强盗。&lt;alias=banditLocation&gt; 的强盗对 &lt;alias=waifu&gt; 的安危与雇佣承担全部责任。
+
+陈述与保证：
+玛&apos;德兰的卡吉特商队陈述并保证，其拥有出售 &lt;alias=waifu&gt; 的合法权力，且她适合受雇担任管家，符合双方讨论并商定的条款。
+
+完整协议：
+本协议构成双方之间的完整谅解，并取代此前一切书面或口头的讨论或协议。
+[pagebreak]
+
+
+
+
+兹证明，双方已于文首所载日期签署本销售契约或收据。
+
+&lt;alias=banditLocation&gt; 的强盗：
+&lt;font face=&quot;$HandwrittenFont&quot; size=&quot;20&quot;&gt;拉格纳&lt;/font&gt;
+
+玛&apos;德兰的卡吉特商队：
+&lt;font face=&quot;$HandwrittenFont&quot; size=&quot;20&quot;&gt;玛&apos;德兰&lt;/font&gt;</Dest>
+    </String>
+    <String List="1">
+      <EDID>belethorSisterNote03</EDID>
+      <REC>BOOK:DESC</REC>
+      <Source>&lt;font face=&quot;$HandwrittenFont&quot; size=&quot;16&quot;&gt;Loredas
+That blasted gossip Morteva is talking behind my back again. She is always trying to undermine my leadership, calling me a third rate conjurer who can only raise zombies. I&apos;ll teach her a lesson about that: I happen to have spent a few years with some necromancers and picked up a few tricks about the Soul Cairn. Just wait and see Morteva. I&apos;ll make you eat your words; just you wait.
+[pagebreak]
+Morndas
+I reached out into the Soul Cairn, and a voice whispered back. This must be the Ideal Masters I&apos;ve researched about. I asked the voice if we are able to bargain, and it replied &apos;yes&apos;. I offered to sacrifice our newly acquired &apos;housekeeper&apos;, and in exchange, the voice promised me &quot;a great reward: priceless harvests from the Soul Cairn&quot;. The Ideal Masters must mean souls, for what else other than souls can they be harvesting in the Soul Cairn? After some back and forth, we settled on a final contract: I will deliver the housekeeper in exchange for 20 such &apos;harvests&apos;. I can&apos;t believe what a great deal I&apos;ve struck.
+[pagebreak]
+Tirdas
+I delivered the &lt;alias=waifu&gt; through the portal as the promised sacrifice, but all I got in return was a bunch of spongey plant-like &apos;Soul Husks&apos;. What use do I have for these? Before I could object, the exchange was completed and the housekeeper was whisked away into the Soul Cairn. Have I been duped? I must keep this a secret from Morteva. If she finds out about this, I&apos;ll never hear the end of it.
+&lt;/font&gt;</Source>
+      <Dest>&lt;font face=&quot;$HandwrittenFont&quot; size=&quot;16&quot;&gt;洛达斯
+那个该死的长舌妇莫尔特瓦又在背后说我坏话。她总是想方设法贬低我这个首领，说我是只会复活僵尸的三流咒术师。我要给她点教训：我恰好跟一些死灵法师混过几年，学了几手关于灵魂石冢的把戏。走着瞧吧，莫尔特瓦。我要让你收回那些话，你等着。
+[pagebreak]
+莫恩达斯
+我向灵魂石冢伸出意识，一个声音低语着回应了我。这一定是我研究过的理想之主。我问那声音，我们能否做交易，它回答“可以”。我提出献上我们新得的“管家”，作为交换，那声音许诺给我“一份厚礼：灵魂石冢中无价的收获”。理想之主指的想必是灵魂，毕竟在灵魂石冢里，除了灵魂它们还能收获什么？一番讨价还价之后，我们定下了最终契约：我交出管家，换取 20 份这样的“收获”。真不敢相信我谈成了这么划算的买卖。
+[pagebreak]
+提尔达斯
+我按约定把 &lt;alias=waifu&gt; 当作祭品从传送门送了过去，可换回来的却只有一堆海绵似的、植物般的“灵魂荚”。这些东西对我有什么用？还没等我提出异议，交易就已完成，管家也被卷入了灵魂石冢。我是不是被骗了？这件事绝不能对莫尔特瓦走漏半点风声。要是让她知道了，我这辈子都别想安生。
+&lt;/font&gt;</Dest>
+    </String>
+    <String List="1">
+      <EDID>belethorSisterNote02</EDID>
+      <REC>BOOK:DESC</REC>
+      <Source>&lt;font face=&quot;$HandwrittenFont&quot;  size=&quot;19&quot;&gt;Day 0
+Today, our bandit gang intercepted a Khajiit caravan led by a sly cat named Ma&apos;dran. We demanded their valuables, but Ma&apos;dran proposed a bizarre deal: freedom in exchange for a housekeeper. Why not? Our lair is starting to smell putrid.
+[pagebreak]
+Day 12
+The housekeeper, &lt;alias=waifu&gt;, has proven to be a nightmare. Her cleanliness demands are relentless. We&apos;re forced to scrub every nook and cranny, and she scolds us for the slightest speck of dirt. It&apos;s becoming unbearable.
+[pagebreak]
+Day 23
+We&apos;ve had enough of &lt;alias=waifu&gt; and her obsessive cleanliness. The bandits unanimously voted for a &quot;clean break&quot;. We are selling her to passing warlocks from &lt;alias=NecromancerLocation&gt; for gold. We long for the freedom from her constant scrutiny.
+[pagebreak]
+Day 24
+We bid farewell to &lt;alias=waifu&gt;, our housekeeper-turned-nightmare. The warlocks now have her, and we hope to never cross paths with her again. Our lair will return to its beloved dishevelled state.&lt;/font&gt;</Source>
+      <Dest>&lt;font face=&quot;$HandwrittenFont&quot;  size=&quot;19&quot;&gt;第 0 天
+今天我们这群强盗截住了一支卡吉特商队，领头的是一头名叫玛&apos;德兰的狡猾猫咪。我们索要他们的财物，玛&apos;德兰却提出了一桩古怪的交易：用一名管家换取他们的自由。有何不可？我们的巢穴已经开始臭气熏天了。
+[pagebreak]
+第 12 天
+那位管家 &lt;alias=waifu&gt; 简直是个噩梦。她对干净的要求没完没了。我们被迫把每个犄角旮旯都擦洗干净，哪怕沾上一点灰尘她也要训斥我们。这日子越来越让人受不了。
+[pagebreak]
+第 23 天
+我们受够了 &lt;alias=waifu&gt; 和她那强迫症般的洁癖。强盗们一致投票决定来一次“干净利落的分手”。我们要把她卖给路过的、来自 &lt;alias=NecromancerLocation&gt; 的术士，换些金币。我们渴望摆脱她无休止的挑剔，重获自由。
+[pagebreak]
+第 24 天
+我们告别了 &lt;alias=waifu&gt;，这个从管家变成噩梦的女人。术士们现在带走了她，但愿我们再也别碰上她。我们的巢穴终于能恢复它那心爱的邋遢模样了。&lt;/font&gt;</Dest>
+    </String>
+    <String List="1">
+      <EDID>belethorSisterStock01</EDID>
+      <REC>BOOK:DESC</REC>
+      <Source>
+&lt;font size=&quot;20&quot;&gt;&lt;p align=&apos;center&apos;&gt;&lt;img src=&apos;img://Textures/belethorSister/logo.png&apos; height=&apos;200&apos; width=&apos;200&apos;&gt;
+STOCK CERTIFICATE&lt;/p&gt;&lt;font size=&quot;17&quot;&gt;&lt;p align=&apos;left&apos;&gt;
+This certifies that the bearer of this document is the rightful owner of a ten percent (10%) stake in Belethor&apos;s General Goods.
+
+Certificate Number: 0003
+Issue Date: 13th of Last Seed, 4E 201
+[pagebreak]
+&lt;font size=&quot;13&quot;&gt;
+Terms and Conditions:
+
+1. Ownership: The holder of this stock certificate is entitled to a ten percent (10%) ownership stake in Belethor&apos;s General Goods. This ownership stake grants the holder rights to ten percent (10%) of the company&apos;s profits and assets.
+2. Voting Rights: The holder is entitled to exercise voting rights commensurate with their ownership stake during shareholders&apos; meetings and decision-making processes pertaining to the company&apos;s operations.
+3. Dividends: The holder shall receive ten percent (10%) of any dividends declared by Belethor&apos;s General Goods, to be distributed in accordance with the company&apos;s dividend policy.
+4. Transferability: This stock certificate is transferable upon proper endorsement and surrender of the physical certificate. The transfer of ownership should be duly recorded by the company&apos;s registrar.
+5. Redemption: The company reserves the right to redeem this stock certificate at its discretion, subject to applicable laws and regulations.
+
+By accepting this stock certificate, the holder acknowledges and agrees to abide by the terms and conditions outlined herein.&lt;/font&gt;
+[pagebreak]
+
+
+
+
+
+
+Signature of Authorized Officer
+Belethor&apos;s General Goods
+&lt;font face=&quot;$HandwrittenFont&quot; size=&quot;20&quot;&gt;Belethor&lt;/font&gt;
+13th of Last Seed, 4E 201&lt;/font&gt;&lt;/font&gt;&lt;/p&gt;</Source>
+      <Dest>
+&lt;font size=&quot;20&quot;&gt;&lt;p align=&apos;center&apos;&gt;&lt;img src=&apos;img://Textures/belethorSister/logo.png&apos; height=&apos;200&apos; width=&apos;200&apos;&gt;
+股票凭证&lt;/p&gt;&lt;font size=&quot;17&quot;&gt;&lt;p align=&apos;left&apos;&gt;
+兹证明本文件持有人为贝莱托尔杂货店百分之十（10%）股份的合法所有者。
+
+凭证编号：0003
+签发日期：第四纪元 201 年，末种月 13 日
+[pagebreak]
+&lt;font size=&quot;13&quot;&gt;
+条款与条件：
+
+1. 所有权：本股票凭证持有人有权享有贝莱托尔杂货店百分之十（10%）的所有权股份。该股份赋予持有人获得公司百分之十（10%）利润与资产的权利。
+2. 表决权：持有人有权在股东大会及涉及公司经营决策的过程中，按其持股比例行使表决权。
+3. 分红：持有人有权获得贝莱托尔杂货店宣布的任何分红的百分之十（10%），依照公司的分红政策发放。
+4. 可转让性：本股票凭证经适当背书并交出实体凭证后即可转让。所有权转让应由公司登记处正式记录。
+5. 赎回：公司保留依其自行决定赎回本股票凭证的权利，但须遵守适用的法律法规。
+
+持有人接受本股票凭证，即表示其知悉并同意遵守本文件所列的条款与条件。&lt;/font&gt;
+[pagebreak]
+
+
+
+
+
+
+授权人员签名
+贝莱托尔杂货店
+&lt;font face=&quot;$HandwrittenFont&quot; size=&quot;20&quot;&gt;贝莱托尔&lt;/font&gt;
+第四纪元 201 年，末种月 13 日&lt;/font&gt;&lt;/font&gt;&lt;/p&gt;</Dest>
+    </String>
+    <String List="1">
+      <EDID>belethorSisterStock02</EDID>
+      <REC>BOOK:DESC</REC>
+      <Source>
+&lt;font size=&quot;20&quot;&gt;&lt;p align=&apos;center&apos;&gt;&lt;img src=&apos;img://Textures/belethorSister/logo.png&apos; height=&apos;200&apos; width=&apos;200&apos;&gt;
+STOCK CERTIFICATE&lt;/p&gt;&lt;font size=&quot;17&quot;&gt;&lt;p align=&apos;left&apos;&gt;
+This certifies that the bearer of this document is the rightful owner of a ten percent (10%) stake in Belethor&apos;s General Goods.
+
+Certificate Number: 0004
+Issue Date: 15th of Last Seed, 4E 201
+[pagebreak]
+&lt;font size=&quot;13&quot;&gt;
+Terms and Conditions:
+
+1. Ownership: The holder of this stock certificate is entitled to a ten percent (10%) ownership stake in Belethor&apos;s General Goods. This ownership stake grants the holder rights to ten percent (10%) of the company&apos;s profits and assets.
+2. Voting Rights: The holder is entitled to exercise voting rights commensurate with their ownership stake during shareholders&apos; meetings and decision-making processes pertaining to the company&apos;s operations.
+3. Dividends: The holder shall receive ten percent (10%) of any dividends declared by Belethor&apos;s General Goods, to be distributed in accordance with the company&apos;s dividend policy.
+4. Transferability: This stock certificate is transferable upon proper endorsement and surrender of the physical certificate. The transfer of ownership should be duly recorded by the company&apos;s registrar.
+5. Redemption: The company reserves the right to redeem this stock certificate at its discretion, subject to applicable laws and regulations.
+
+By accepting this stock certificate, the holder acknowledges and agrees to abide by the terms and conditions outlined herein.&lt;/font&gt;
+[pagebreak]
+
+
+
+
+
+
+Signature of Authorized Officer
+Belethor&apos;s General Goods
+&lt;font face=&quot;$HandwrittenFont&quot; size=&quot;20&quot;&gt;Belethor&lt;/font&gt;
+13th of Last Seed, 4E 201&lt;/font&gt;&lt;/font&gt;&lt;/p&gt;</Source>
+      <Dest>
+&lt;font size=&quot;20&quot;&gt;&lt;p align=&apos;center&apos;&gt;&lt;img src=&apos;img://Textures/belethorSister/logo.png&apos; height=&apos;200&apos; width=&apos;200&apos;&gt;
+股票凭证&lt;/p&gt;&lt;font size=&quot;17&quot;&gt;&lt;p align=&apos;left&apos;&gt;
+兹证明本文件持有人为贝莱托尔杂货店百分之十（10%）股份的合法所有者。
+
+凭证编号：0004
+签发日期：第四纪元 201 年，末种月 15 日
+[pagebreak]
+&lt;font size=&quot;13&quot;&gt;
+条款与条件：
+
+1. 所有权：本股票凭证持有人有权享有贝莱托尔杂货店百分之十（10%）的所有权股份。该股份赋予持有人获得公司百分之十（10%）利润与资产的权利。
+2. 表决权：持有人有权在股东大会及涉及公司经营决策的过程中，按其持股比例行使表决权。
+3. 分红：持有人有权获得贝莱托尔杂货店宣布的任何分红的百分之十（10%），依照公司的分红政策发放。
+4. 可转让性：本股票凭证经适当背书并交出实体凭证后即可转让。所有权转让应由公司登记处正式记录。
+5. 赎回：公司保留依其自行决定赎回本股票凭证的权利，但须遵守适用的法律法规。
+
+持有人接受本股票凭证，即表示其知悉并同意遵守本文件所列的条款与条件。&lt;/font&gt;
+[pagebreak]
+
+
+
+
+
+
+授权人员签名
+贝莱托尔杂货店
+&lt;font face=&quot;$HandwrittenFont&quot; size=&quot;20&quot;&gt;贝莱托尔&lt;/font&gt;
+第四纪元 201 年，末种月 15 日&lt;/font&gt;&lt;/font&gt;&lt;/p&gt;</Dest>
+    </String>
+    <String List="1">
+      <EDID>belethorSisterStock03</EDID>
+      <REC>BOOK:DESC</REC>
+      <Source>
+&lt;font size=&quot;20&quot;&gt;&lt;p align=&apos;center&apos;&gt;&lt;img src=&apos;img://Textures/belethorSister/logo.png&apos; height=&apos;200&apos; width=&apos;200&apos;&gt;
+STOCK CERTIFICATE&lt;/p&gt;&lt;font size=&quot;17&quot;&gt;&lt;p align=&apos;left&apos;&gt;
+This certifies that the bearer of this document is the rightful owner of a ten percent (10%) stake in Belethor&apos;s General Goods.
+
+Certificate Number: 0005
+Issue Date: 17th of Last Seed, 4E 201
+[pagebreak]
+&lt;font size=&quot;13&quot;&gt;
+Terms and Conditions:
+
+1. Ownership: The holder of this stock certificate is entitled to a ten percent (10%) ownership stake in Belethor&apos;s General Goods. This ownership stake grants the holder rights to ten percent (10%) of the company&apos;s profits and assets.
+2. Voting Rights: The holder is entitled to exercise voting rights commensurate with their ownership stake during shareholders&apos; meetings and decision-making processes pertaining to the company&apos;s operations.
+3. Dividends: The holder shall receive ten percent (10%) of any dividends declared by Belethor&apos;s General Goods, to be distributed in accordance with the company&apos;s dividend policy.
+4. Transferability: This stock certificate is transferable upon proper endorsement and surrender of the physical certificate. The transfer of ownership should be duly recorded by the company&apos;s registrar.
+5. Redemption: The company reserves the right to redeem this stock certificate at its discretion, subject to applicable laws and regulations.
+
+By accepting this stock certificate, the holder acknowledges and agrees to abide by the terms and conditions outlined herein.&lt;/font&gt;
+[pagebreak]
+
+
+
+
+
+
+Signature of Authorized Officer
+Belethor&apos;s General Goods
+&lt;font face=&quot;$HandwrittenFont&quot; size=&quot;20&quot;&gt;Belethor&lt;/font&gt;
+13th of Last Seed, 4E 201&lt;/font&gt;&lt;/font&gt;&lt;/p&gt;</Source>
+      <Dest>
+&lt;font size=&quot;20&quot;&gt;&lt;p align=&apos;center&apos;&gt;&lt;img src=&apos;img://Textures/belethorSister/logo.png&apos; height=&apos;200&apos; width=&apos;200&apos;&gt;
+股票凭证&lt;/p&gt;&lt;font size=&quot;17&quot;&gt;&lt;p align=&apos;left&apos;&gt;
+兹证明本文件持有人为贝莱托尔杂货店百分之十（10%）股份的合法所有者。
+
+凭证编号：0005
+签发日期：第四纪元 201 年，末种月 17 日
+[pagebreak]
+&lt;font size=&quot;13&quot;&gt;
+条款与条件：
+
+1. 所有权：本股票凭证持有人有权享有贝莱托尔杂货店百分之十（10%）的所有权股份。该股份赋予持有人获得公司百分之十（10%）利润与资产的权利。
+2. 表决权：持有人有权在股东大会及涉及公司经营决策的过程中，按其持股比例行使表决权。
+3. 分红：持有人有权获得贝莱托尔杂货店宣布的任何分红的百分之十（10%），依照公司的分红政策发放。
+4. 可转让性：本股票凭证经适当背书并交出实体凭证后即可转让。所有权转让应由公司登记处正式记录。
+5. 赎回：公司保留依其自行决定赎回本股票凭证的权利，但须遵守适用的法律法规。
+
+持有人接受本股票凭证，即表示其知悉并同意遵守本文件所列的条款与条件。&lt;/font&gt;
+[pagebreak]
+
+
+
+
+
+
+授权人员签名
+贝莱托尔杂货店
+&lt;font face=&quot;$HandwrittenFont&quot; size=&quot;20&quot;&gt;贝莱托尔&lt;/font&gt;
+第四纪元 201 年，末种月 17 日&lt;/font&gt;&lt;/font&gt;&lt;/p&gt;</Dest>
+    </String>
+    <String List="1">
+      <EDID>belethorSisterNote04</EDID>
+      <REC>BOOK:DESC</REC>
+      <Source>&lt;font face=&quot;$HandwrittenFont&quot; size=&quot;16&quot;&gt;Dear &lt;alias=player&gt;,
+
+Thank you again for the rescue. I got a plan brewing to put Belethor in his place, but I need a partner. Meet me at the Bannered Mare in Whiterun, we&apos;ll discuss further in person.
+
+Love,
+&lt;alias=waifu&gt;&lt;/font&gt;</Source>
+      <Dest>&lt;font face=&quot;$HandwrittenFont&quot; size=&quot;16&quot;&gt;亲爱的 &lt;alias=player&gt;：
+
+再次感谢你的营救。我正在盘算一个让贝莱托尔认清自己位置的办法，但我需要一个搭档。到白漫城的悬旗母马来见我，我们当面详谈。
+
+爱你的，
+&lt;alias=waifu&gt;&lt;/font&gt;</Dest>
+    </String>
+    <String List="1">
+      <EDID>belethorSisterQuest01</EDID>
+      <REC id="0" idMax="10">QUST:CNAM</REC>
+      <Source>Belethor told me he sold his sister &lt;alias=waifu&gt; for money and has asked me to get her back. Belethor told me he sold &lt;alias=waifu&gt; to Ysolda.</Source>
+      <Dest>贝莱托尔告诉我，他为了钱把自己的姐妹 &lt;alias=waifu&gt; 卖了，并请我把她找回来。贝莱托尔告诉我，他把 &lt;alias=waifu&gt; 卖给了伊索尔达。</Dest>
+    </String>
+    <String List="1">
+      <EDID>belethorSisterQuest01</EDID>
+      <REC id="1" idMax="10">QUST:CNAM</REC>
+      <Source>Belethor told me he sold his sister &lt;alias=waifu&gt; for money and has asked me to get her back. Belethor told me he sold &lt;alias=waifu&gt; to Ysolda. Ysolda told me she sold &lt;alias=waifu&gt; to Ma&apos;dran.</Source>
+      <Dest>贝莱托尔告诉我，他为了钱把自己的姐妹 &lt;alias=waifu&gt; 卖了，并请我把她找回来。贝莱托尔告诉我，他把 &lt;alias=waifu&gt; 卖给了伊索尔达。伊索尔达告诉我，她把 &lt;alias=waifu&gt; 卖给了玛&apos;德兰。</Dest>
+    </String>
+    <String List="1">
+      <EDID>belethorSisterQuest01</EDID>
+      <REC id="2" idMax="10">QUST:CNAM</REC>
+      <Source>Belethor told me he sold his sister &lt;alias=waifu&gt; for money and has asked me to get her back. Belethor told me he sold &lt;alias=waifu&gt; to Ysolda. Ysolda told me she sold &lt;alias=waifu&gt; to Ma&apos;dran. Ma&apos;dran gave me a contract, I should read it.</Source>
+      <Dest>贝莱托尔告诉我，他为了钱把自己的姐妹 &lt;alias=waifu&gt; 卖了，并请我把她找回来。贝莱托尔告诉我，他把 &lt;alias=waifu&gt; 卖给了伊索尔达。伊索尔达告诉我，她把 &lt;alias=waifu&gt; 卖给了玛&apos;德兰。玛&apos;德兰给了我一份契约，我应该读一读。</Dest>
+    </String>
+    <String List="1">
+      <EDID>belethorSisterQuest01</EDID>
+      <REC id="3" idMax="10">QUST:CNAM</REC>
+      <Source>Belethor told me he sold his sister &lt;alias=waifu&gt; for money and has asked me to get her back. Belethor told me he sold &lt;alias=waifu&gt; to Ysolda. Ysolda told me she sold &lt;alias=waifu&gt; to Ma&apos;dran. Ma&apos;dran told me he sold &lt;alias=waifu&gt; to the bandits of &lt;alias=BanditLocation&gt;.</Source>
+      <Dest>贝莱托尔告诉我，他为了钱把自己的姐妹 &lt;alias=waifu&gt; 卖了，并请我把她找回来。贝莱托尔告诉我，他把 &lt;alias=waifu&gt; 卖给了伊索尔达。伊索尔达告诉我，她把 &lt;alias=waifu&gt; 卖给了玛&apos;德兰。玛&apos;德兰给了我一份契约，我应该读一读。玛&apos;德兰告诉我，他把 &lt;alias=waifu&gt; 卖给了 &lt;alias=BanditLocation&gt; 的强盗。</Dest>
+    </String>
+    <String List="1">
+      <EDID>belethorSisterQuest01</EDID>
+      <REC id="4" idMax="10">QUST:CNAM</REC>
+      <Source>Belethor told me he sold his sister &lt;alias=waifu&gt; for money and has asked me to get her back. Belethor told me he sold &lt;alias=waifu&gt; to Ysolda. Ysolda told me she sold &lt;alias=waifu&gt; to Ma&apos;dran. Ma&apos;dran told me he sold &lt;alias=waifu&gt; to the bandits of &lt;alias=BanditLocation&gt;. I learned the bandits&apos; journal that they sold &lt;alias=waifu&gt; to the necromancers of &lt;alias=NecromancerLocation&gt;.</Source>
+      <Dest>贝莱托尔告诉我，他为了钱把自己的姐妹 &lt;alias=waifu&gt; 卖了，并请我把她找回来。贝莱托尔告诉我，他把 &lt;alias=waifu&gt; 卖给了伊索尔达。伊索尔达告诉我，她把 &lt;alias=waifu&gt; 卖给了玛&apos;德兰。玛&apos;德兰给了我一份契约，我应该读一读。玛&apos;德兰告诉我，他把 &lt;alias=waifu&gt; 卖给了 &lt;alias=BanditLocation&gt; 的强盗。我从强盗的日记中得知，他们把 &lt;alias=waifu&gt; 卖给了 &lt;alias=NecromancerLocation&gt; 的死灵法师。</Dest>
+    </String>
+    <String List="1">
+      <EDID>belethorSisterQuest01</EDID>
+      <REC id="5" idMax="10">QUST:CNAM</REC>
+      <Source>Belethor told me he sold his sister &lt;alias=waifu&gt; for money and has asked me to get her back. Belethor told me he sold &lt;alias=waifu&gt; to Ysolda. Ysolda told me she sold &lt;alias=waifu&gt; to Ma&apos;dran. Ma&apos;dran told me he sold &lt;alias=waifu&gt; to the bandits of &lt;alias=BanditLocation&gt;. I learned the bandits&apos; journal that they sold &lt;alias=waifu&gt; to the necromancers of &lt;alias=NecromancerLocation&gt;. I learned the necromancers&apos; journal that they sacrificed &lt;alias=waifu&gt; to the Ideal Masters.</Source>
+      <Dest>贝莱托尔告诉我，他为了钱把自己的姐妹 &lt;alias=waifu&gt; 卖了，并请我把她找回来。贝莱托尔告诉我，他把 &lt;alias=waifu&gt; 卖给了伊索尔达。伊索尔达告诉我，她把 &lt;alias=waifu&gt; 卖给了玛&apos;德兰。玛&apos;德兰给了我一份契约，我应该读一读。玛&apos;德兰告诉我，他把 &lt;alias=waifu&gt; 卖给了 &lt;alias=BanditLocation&gt; 的强盗。我从强盗的日记中得知，他们把 &lt;alias=waifu&gt; 卖给了 &lt;alias=NecromancerLocation&gt; 的死灵法师。我从死灵法师的日记中得知，他们已把 &lt;alias=waifu&gt; 献祭给了理想之主。</Dest>
+    </String>
+    <String List="1">
+      <EDID>belethorSisterQuest01</EDID>
+      <REC id="6" idMax="10">QUST:CNAM</REC>
+      <Source>Belethor told me he sold his sister &lt;alias=waifu&gt; for money and has asked me to get her back. Belethor told me he sold &lt;alias=waifu&gt; to Ysolda. Ysolda told me she sold &lt;alias=waifu&gt; to Ma&apos;dran. Ma&apos;dran told me he sold &lt;alias=waifu&gt; to the bandits of &lt;alias=BanditLocation&gt;. I learned the bandits&apos; journal that they sold &lt;alias=waifu&gt; to the necromancers of &lt;alias=NecromancerLocation&gt;. I learned the necromancers&apos; journal that they sacrificed &lt;alias=waifu&gt; to the Ideal Masters. I found &lt;alias=waifu&gt; in the Soul Cairn; she told me to speak to Morven Stroud.</Source>
+      <Dest>贝莱托尔告诉我，他为了钱把自己的姐妹 &lt;alias=waifu&gt; 卖了，并请我把她找回来。贝莱托尔告诉我，他把 &lt;alias=waifu&gt; 卖给了伊索尔达。伊索尔达告诉我，她把 &lt;alias=waifu&gt; 卖给了玛&apos;德兰。玛&apos;德兰给了我一份契约，我应该读一读。玛&apos;德兰告诉我，他把 &lt;alias=waifu&gt; 卖给了 &lt;alias=BanditLocation&gt; 的强盗。我从强盗的日记中得知，他们把 &lt;alias=waifu&gt; 卖给了 &lt;alias=NecromancerLocation&gt; 的死灵法师。我从死灵法师的日记中得知，他们已把 &lt;alias=waifu&gt; 献祭给了理想之主。我在灵魂石冢找到了 &lt;alias=waifu&gt;；她让我去和莫尔文·斯特劳德谈谈。</Dest>
+    </String>
+    <String List="1">
+      <EDID>belethorSisterQuest01</EDID>
+      <REC id="7" idMax="10">QUST:CNAM</REC>
+      <Source>Belethor told me he sold his sister &lt;alias=waifu&gt; for money and has asked me to get her back. Belethor told me he sold &lt;alias=waifu&gt; to Ysolda. Ysolda told me she sold &lt;alias=waifu&gt; to Ma&apos;dran. Ma&apos;dran told me he sold &lt;alias=waifu&gt; to the bandits of &lt;alias=BanditLocation&gt;. I learned the bandits&apos; journal that they sold &lt;alias=waifu&gt; to the necromancers of &lt;alias=NecromancerLocation&gt;. I learned the necromancers&apos; journal that they accidentally sacrificed &lt;alias=waifu&gt; to Morven Stroud, who asked me for 30 Soul Husks for her freedom.</Source>
+      <Dest>贝莱托尔告诉我，他为了钱把自己的姐妹 &lt;alias=waifu&gt; 卖了，并请我把她找回来。贝莱托尔告诉我，他把 &lt;alias=waifu&gt; 卖给了伊索尔达。伊索尔达告诉我，她把 &lt;alias=waifu&gt; 卖给了玛&apos;德兰。玛&apos;德兰给了我一份契约，我应该读一读。玛&apos;德兰告诉我，他把 &lt;alias=waifu&gt; 卖给了 &lt;alias=BanditLocation&gt; 的强盗。我从强盗的日记中得知，他们把 &lt;alias=waifu&gt; 卖给了 &lt;alias=NecromancerLocation&gt; 的死灵法师。我从死灵法师的日记中得知，他们意外地把 &lt;alias=waifu&gt; 献祭到了莫尔文·斯特劳德那里，他向我索要 30 个灵魂荚才肯放她自由。</Dest>
+    </String>
+    <String List="1">
+      <EDID>belethorSisterQuest01</EDID>
+      <REC id="8" idMax="10">QUST:CNAM</REC>
+      <Source>Belethor told me he sold his sister &lt;alias=waifu&gt; for money and has asked me to get her back. Belethor told me he sold &lt;alias=waifu&gt; to Ysolda. Ysolda told me she sold &lt;alias=waifu&gt; to Ma&apos;dran. Ma&apos;dran told me he sold &lt;alias=waifu&gt; to the bandits of &lt;alias=BanditLocation&gt;. I learned the bandits&apos; journal that they sold &lt;alias=waifu&gt; to the necromancers of &lt;alias=NecromancerLocation&gt;. I learned the necromancers&apos; journal that they accidentally sacrificed &lt;alias=waifu&gt; to Morven Stroud, from whom I bought &lt;alias=waifu&gt;&apos;s freedom with 30 Soul Husks.</Source>
+      <Dest>贝莱托尔告诉我，他为了钱把自己的姐妹 &lt;alias=waifu&gt; 卖了，并请我把她找回来。贝莱托尔告诉我，他把 &lt;alias=waifu&gt; 卖给了伊索尔达。伊索尔达告诉我，她把 &lt;alias=waifu&gt; 卖给了玛&apos;德兰。玛&apos;德兰给了我一份契约，我应该读一读。玛&apos;德兰告诉我，他把 &lt;alias=waifu&gt; 卖给了 &lt;alias=BanditLocation&gt; 的强盗。我从强盗的日记中得知，他们把 &lt;alias=waifu&gt; 卖给了 &lt;alias=NecromancerLocation&gt; 的死灵法师。我从死灵法师的日记中得知，他们意外地把 &lt;alias=waifu&gt; 献祭到了莫尔文·斯特劳德那里，我从他那里用 30 个灵魂荚买回了 &lt;alias=waifu&gt; 的自由。</Dest>
+    </String>
+    <String List="1">
+      <EDID>belethorSisterQuest01</EDID>
+      <REC id="9" idMax="10">QUST:CNAM</REC>
+      <Source>Belethor told me he sold his sister &lt;alias=waifu&gt; for money and has asked me to get her back. Belethor told me he sold &lt;alias=waifu&gt; to Ysolda. Ysolda told me she sold &lt;alias=waifu&gt; to Ma&apos;dran. Ma&apos;dran told me he sold &lt;alias=waifu&gt; to the bandits of &lt;alias=BanditLocation&gt;. I learned the bandits&apos; journal that they sold &lt;alias=waifu&gt; to the necromancers of &lt;alias=NecromancerLocation&gt;. I learned the necromancers&apos; journal that they accidentally sacrificed &lt;alias=waifu&gt; to Morven Stroud, from whom I bought &lt;alias=waifu&gt;&apos;s freedom with 30 Soul Husks.</Source>
+      <Dest>贝莱托尔告诉我，他为了钱把自己的姐妹 &lt;alias=waifu&gt; 卖了，并请我把她找回来。贝莱托尔告诉我，他把 &lt;alias=waifu&gt; 卖给了伊索尔达。伊索尔达告诉我，她把 &lt;alias=waifu&gt; 卖给了玛&apos;德兰。玛&apos;德兰给了我一份契约，我应该读一读。玛&apos;德兰告诉我，他把 &lt;alias=waifu&gt; 卖给了 &lt;alias=BanditLocation&gt; 的强盗。我从强盗的日记中得知，他们把 &lt;alias=waifu&gt; 卖给了 &lt;alias=NecromancerLocation&gt; 的死灵法师。我从死灵法师的日记中得知，他们意外地把 &lt;alias=waifu&gt; 献祭到了莫尔文·斯特劳德那里，我从他那里用 30 个灵魂荚买回了 &lt;alias=waifu&gt; 的自由。</Dest>
+    </String>
+    <String List="1">
+      <EDID>belethorSisterQuest01</EDID>
+      <REC id="10" idMax="10">QUST:CNAM</REC>
+      <Source>Belethor told me he sold his sister &lt;alias=waifu&gt; for money and has asked me to get her back. Belethor told me he sold &lt;alias=waifu&gt; to Ysolda. Ysolda told me she sold &lt;alias=waifu&gt; to Ma&apos;dran. Ma&apos;dran told me he sold &lt;alias=waifu&gt; to the bandits of &lt;alias=BanditLocation&gt;. I learned the bandits&apos; journal that they sold &lt;alias=waifu&gt; to the necromancers of &lt;alias=NecromancerLocation&gt;. I learned the necromancers&apos; journal that they accidentally sacrificed &lt;alias=waifu&gt; to Morven Stroud, from whom I bought &lt;alias=waifu&gt;&apos;s freedom with 30 Soul Husks. I returned &lt;alias=waifu&gt; to Belethor.</Source>
+      <Dest>贝莱托尔告诉我，他为了钱把自己的姐妹 &lt;alias=waifu&gt; 卖了，并请我把她找回来。贝莱托尔告诉我，他把 &lt;alias=waifu&gt; 卖给了伊索尔达。伊索尔达告诉我，她把 &lt;alias=waifu&gt; 卖给了玛&apos;德兰。玛&apos;德兰给了我一份契约，我应该读一读。玛&apos;德兰告诉我，他把 &lt;alias=waifu&gt; 卖给了 &lt;alias=BanditLocation&gt; 的强盗。我从强盗的日记中得知，他们把 &lt;alias=waifu&gt; 卖给了 &lt;alias=NecromancerLocation&gt; 的死灵法师。我从死灵法师的日记中得知，他们意外地把 &lt;alias=waifu&gt; 献祭到了莫尔文·斯特劳德那里，我从他那里用 30 个灵魂荚买回了 &lt;alias=waifu&gt; 的自由。我把 &lt;alias=waifu&gt; 送回了贝莱托尔身边。</Dest>
+    </String>
+    <String List="1">
+      <EDID>belethorSisterQuest02</EDID>
+      <REC id="0" idMax="5">QUST:CNAM</REC>
+      <Source>I got a note from &lt;alias=waifu&gt; asking me to meet at the Bannered Mare.</Source>
+      <Dest>我收到 &lt;alias=waifu&gt; 的字条，让我去悬旗母马见她。</Dest>
+    </String>
+    <String List="1">
+      <EDID>belethorSisterQuest02</EDID>
+      <REC id="1" idMax="5">QUST:CNAM</REC>
+      <Source>&lt;alias=waifu&gt; has a plan to gain majority ownership of Belethor&apos;s General Goods. She asked me to buy shares from Ysolda, Hulda, and Nazeem.</Source>
+      <Dest>&lt;alias=waifu&gt; 有一个计划，想取得贝莱托尔杂货店的多数股权。她让我从伊索尔达、胡尔达和纳奇姆手中买下股份。</Dest>
+    </String>
+    <String List="1">
+      <EDID>belethorSisterQuest02</EDID>
+      <REC id="2" idMax="5">QUST:CNAM</REC>
+      <Source>&lt;alias=waifu&gt; has a plan to gain majority ownership of Belethor&apos;s General Goods. I bought shares from Ysolda, Hulda, and Nazeem like &lt;alias=waifu&gt; requested. I should returning to &lt;alias=waifu&gt; at the Bannered Mare.</Source>
+      <Dest>&lt;alias=waifu&gt; 有一个计划，想取得贝莱托尔杂货店的多数股权。我已按 &lt;alias=waifu&gt; 的要求，从伊索尔达、胡尔达和纳奇姆手中买下了股份。我应该回悬旗母马找 &lt;alias=waifu&gt;。</Dest>
+    </String>
+    <String List="1">
+      <EDID>belethorSisterQuest02</EDID>
+      <REC id="3" idMax="5">QUST:CNAM</REC>
+      <Source>&lt;alias=waifu&gt; has a plan to gain majority ownership of Belethor&apos;s General Goods. I bought shares from Ysolda, Hulda, and Nazeem like &lt;alias=waifu&gt; requested. I informed &lt;alias=waifu&gt; of these purchases.</Source>
+      <Dest>&lt;alias=waifu&gt; 有一个计划，想取得贝莱托尔杂货店的多数股权。我已按 &lt;alias=waifu&gt; 的要求，从伊索尔达、胡尔达和纳奇姆手中买下了股份。我已把这些收购告知了 &lt;alias=waifu&gt;。</Dest>
+    </String>
+    <String List="1">
+      <EDID>belethorSisterQuest02</EDID>
+      <REC id="4" idMax="5">QUST:CNAM</REC>
+      <Source>&lt;alias=waifu&gt; has a plan to gain majority ownership of Belethor&apos;s General Goods. I bought shares from Ysolda, Hulda, and Nazeem like &lt;alias=waifu&gt; requested. After holding a shareholders&apos; meeting between Belethor, &lt;alias=waifu&gt;, and me, we elected &lt;alias=waifu&gt; as the new store manager of Belethor&apos;s General Goods.</Source>
+      <Dest>&lt;alias=waifu&gt; 有一个计划，想取得贝莱托尔杂货店的多数股权。我已按 &lt;alias=waifu&gt; 的要求，从伊索尔达、胡尔达和纳奇姆手中买下了股份。在贝莱托尔、&lt;alias=waifu&gt; 和我之间召开股东大会后，我们推选 &lt;alias=waifu&gt; 成为贝莱托尔杂货店的新任店主。</Dest>
+    </String>
+    <String List="1">
+      <EDID>belethorSisterQuest02</EDID>
+      <REC id="5" idMax="5">QUST:CNAM</REC>
+      <Source>&lt;alias=waifu&gt; has a plan to gain majority ownership of Belethor&apos;s General Goods. I bought shares from Ysolda, Hulda, and Nazeem like &lt;alias=waifu&gt; requested. After holding a shareholders&apos; meeting between Belethor, &lt;alias=waifu&gt;, and me, we elected for Belethor to remain as the store manager of Belethor&apos;s General Goods.</Source>
+      <Dest>&lt;alias=waifu&gt; 有一个计划，想取得贝莱托尔杂货店的多数股权。我已按 &lt;alias=waifu&gt; 的要求，从伊索尔达、胡尔达和纳奇姆手中买下了股份。在贝莱托尔、&lt;alias=waifu&gt; 和我之间召开股东大会后，我们推选贝莱托尔继续担任贝莱托尔杂货店的店主。</Dest>
+    </String>
+    <String List="1">
+      <EDID>belethorSisterQuestFetch</EDID>
+      <REC id="0" idMax="3">QUST:CNAM</REC>
+      <Source>&lt;alias=waifu&gt; asked me to retrieve a shipment from &lt;alias=npc&gt;.</Source>
+      <Dest>&lt;alias=waifu&gt; 让我去 &lt;alias=npc&gt; 那里取一批货。</Dest>
+    </String>
+    <String List="1">
+      <EDID>belethorSisterQuestFetch</EDID>
+      <REC id="1" idMax="3">QUST:CNAM</REC>
+      <Source>&lt;alias=waifu&gt; asked me to retrieve a shipment from &lt;alias=npc&gt;, but I was unable to do it.</Source>
+      <Dest>&lt;alias=waifu&gt; 让我去 &lt;alias=npc&gt; 那里取一批货，但我没能办到。</Dest>
+    </String>
+    <String List="1">
+      <EDID>belethorSisterQuestFetch</EDID>
+      <REC id="2" idMax="3">QUST:CNAM</REC>
+      <Source>&lt;alias=waifu&gt; asked me to retrieve a shipment from &lt;alias=npc&gt;. I have retrieved the shipment. I should return to &lt;alias=waifu&gt;.</Source>
+      <Dest>&lt;alias=waifu&gt; 让我去 &lt;alias=npc&gt; 那里取一批货。我已经取回了货物。我应该回去找 &lt;alias=waifu&gt;。</Dest>
+    </String>
+    <String List="1">
+      <EDID>belethorSisterQuestFetch</EDID>
+      <REC id="3" idMax="3">QUST:CNAM</REC>
+      <Source>&lt;alias=waifu&gt; asked me to retrieve a shipment from &lt;alias=npc&gt;. I have retrieved the shipment and delivered it to &lt;alias=waifu&gt;.</Source>
+      <Dest>&lt;alias=waifu&gt; 让我去 &lt;alias=npc&gt; 那里取一批货。我已取回货物并交给了 &lt;alias=waifu&gt;。</Dest>
+    </String>
+    <String List="1">
+      <EDID>belethorSisterQuestDelivery</EDID>
+      <REC id="0" idMax="3">QUST:CNAM</REC>
+      <Source>&lt;alias=waifu&gt; asked me to make a delivery to &lt;alias=npc&gt;.</Source>
+      <Dest>&lt;alias=waifu&gt; 让我送一批货给 &lt;alias=npc&gt;。</Dest>
+    </String>
+    <String List="1">
+      <EDID>belethorSisterQuestDelivery</EDID>
+      <REC id="1" idMax="3">QUST:CNAM</REC>
+      <Source>&lt;alias=waifu&gt; asked me to make a delivery to &lt;alias=npc&gt;, but I was unable to do it.</Source>
+      <Dest>&lt;alias=waifu&gt; 让我送一批货给 &lt;alias=npc&gt;，但我没能办到。</Dest>
+    </String>
+    <String List="1">
+      <EDID>belethorSisterQuestDelivery</EDID>
+      <REC id="2" idMax="3">QUST:CNAM</REC>
+      <Source>&lt;alias=waifu&gt; asked me to make a delivery to &lt;alias=npc&gt;. I completed the delivery. I should return to &lt;alias=waifu&gt;.</Source>
+      <Dest>&lt;alias=waifu&gt; 让我送一批货给 &lt;alias=npc&gt;。我已经完成了送货。我应该回去找 &lt;alias=waifu&gt;。</Dest>
+    </String>
+    <String List="1">
+      <EDID>belethorSisterQuestDelivery</EDID>
+      <REC id="3" idMax="3">QUST:CNAM</REC>
+      <Source>&lt;alias=waifu&gt; asked me to make a delivery to &lt;alias=npc&gt;. I completed the delivery and reported back to &lt;alias=waifu&gt;.</Source>
+      <Dest>&lt;alias=waifu&gt; 让我送一批货给 &lt;alias=npc&gt;。我完成了送货并向 &lt;alias=waifu&gt; 复命。</Dest>
+    </String>
+    <String List="1">
+      <EDID>belethorSisterQuestBandit</EDID>
+      <REC id="0" idMax="3">QUST:CNAM</REC>
+      <Source>&lt;alias=waifu&gt; asked me to retrieve a &lt;alias=item&gt;.</Source>
+      <Dest>&lt;alias=waifu&gt; 让我去取回 &lt;alias=item&gt;。</Dest>
+    </String>
+    <String List="1">
+      <EDID>belethorSisterQuestBandit</EDID>
+      <REC id="1" idMax="3">QUST:CNAM</REC>
+      <Source>&lt;alias=waifu&gt; asked me to retrieve a &lt;alias=item&gt;, but I was unable to do it.</Source>
+      <Dest>&lt;alias=waifu&gt; 让我去取回 &lt;alias=item&gt;，但我没能办到。</Dest>
+    </String>
+    <String List="1">
+      <EDID>belethorSisterQuestBandit</EDID>
+      <REC id="2" idMax="3">QUST:CNAM</REC>
+      <Source>&lt;alias=waifu&gt; asked me to retrieve a &lt;alias=item&gt;. I retrieved the shipment. I should return to &lt;alias=waifu&gt;.</Source>
+      <Dest>&lt;alias=waifu&gt; 让我去取回 &lt;alias=item&gt;。我已取回货物。我应该回去找 &lt;alias=waifu&gt;。</Dest>
+    </String>
+    <String List="1">
+      <EDID>belethorSisterQuestBandit</EDID>
+      <REC id="3" idMax="3">QUST:CNAM</REC>
+      <Source>&lt;alias=waifu&gt; asked me to retrieve a &lt;alias=item&gt;. I retrieved the shipment and reported back to &lt;alias=waifu&gt;.</Source>
+      <Dest>&lt;alias=waifu&gt; 让我去取回 &lt;alias=item&gt;。我已取回货物并向 &lt;alias=waifu&gt; 复命。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[000E14E1]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Everything&apos;s for sale, my friend. Everything. If I had a sister, I&apos;d sell her in a second.</Source>
+      <Dest>什么东西都卖，朋友。都卖。如果我要是有个姐妹，我立马就能把她卖了。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[030008D1]</EDID>
+      <REC id="0" idMax="1">INFO:NAM1</REC>
+      <Source>Everything&apos;s for sale, my friend. Everything. If I had a sister, I&apos;d sell her in a second.</Source>
+      <Dest>什么东西都卖，朋友。都卖。如果我要是有个姐妹，我立马就能把她卖了。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[030008D1]</EDID>
+      <REC id="1" idMax="1">INFO:NAM1</REC>
+      <Source>No... Wait... She&apos;s my boss now.</Source>
+      <Dest>不……等等……她现在是我的老板了。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000811]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Ah! My favorite customer! It is great to see you again!</Source>
+      <Dest>啊！我最喜欢的顾客！很高兴再次见到你！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000814]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source> </Source>
+      <Dest> </Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000815]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source> </Source>
+      <Dest> </Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000817]</EDID>
+      <REC id="0" idMax="1">INFO:NAM1</REC>
+      <Source>Friend, I am in need of your assistance.</Source>
+      <Dest>朋友，我需要你的帮助。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000817]</EDID>
+      <REC id="1" idMax="1">INFO:NAM1</REC>
+      <Source>Remember when I said &quot;if I had a sister, I&apos;d sell her in a second&quot;?</Source>
+      <Dest>还记得我说过“要是我有个姐妹，我立马就把她卖了”吗？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000819]</EDID>
+      <REC id="0" idMax="2">INFO:NAM1</REC>
+      <Source>Well, I did have a sister... And, I am ashamed to say it, I did sell her.</Source>
+      <Dest>唉，我确实有过一个姐妹……而且，说来惭愧，我真的把她卖了。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000819]</EDID>
+      <REC id="1" idMax="2">INFO:NAM1</REC>
+      <Source>It was a mistake! And it was only suppose to be temporary! And now I am starting to miss her...</Source>
+      <Dest>那是个错误！本来只是暂时的！可现在我开始想她了……</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000819]</EDID>
+      <REC id="2" idMax="2">INFO:NAM1</REC>
+      <Source>I know you are very capable and heroic, so will you find it in your heart to help a desperate brother reunite with his beloved sister?</Source>
+      <Dest>我知道你很有本事，又有一副侠义心肠，能不能发发善心，帮一个走投无路的哥哥和他心爱的姐妹团聚？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0300081D]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Great! You should talk to Ysolda first; that&apos;s whom I sold my sister to.</Source>
+      <Dest>太好了！你先去和伊索尔达谈谈，我就是把姐妹卖给了她。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0300081C]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Ah, well. It was worth a try. If you ever change your mind, I&apos;ll be here.</Source>
+      <Dest>唉，好吧。总得试一试。你要是改变主意，我就在这儿。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000820]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source> </Source>
+      <Dest> </Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000823]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Ah yes! But that was quite a while ago. She is no longer working for me.</Source>
+      <Dest>啊，没错！不过那是很久以前的事了。她早就不在我这儿干活了。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000825]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I told her she should go see the world, try new things, explore new avenues of career growth, step outside of her comfort zone.</Source>
+      <Dest>我跟她说，她该去见见世面、尝试新事物、开拓新的职业道路、走出自己的舒适圈。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000827]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Yes... To Ma&apos;dran, one of the Khajiit caravaneers, for valuable business insight regarding the Sleeping Tree Sap.</Source>
+      <Dest>对……卖给了一个叫玛&apos;德兰的卡吉特商队商人，换来了关于沉睡之树汁液的宝贵生意门路。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000836]</EDID>
+      <REC id="0" idMax="1">INFO:NAM1</REC>
+      <Source>Belethor? Ugh! He just wants me back, so I can help him run the store.</Source>
+      <Dest>贝莱托尔？唉！他不过是想让我回去帮他打理店铺罢了。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000836]</EDID>
+      <REC id="1" idMax="1">INFO:NAM1</REC>
+      <Source>Either way, I work for Morven now. If you want me to come with you, you&apos;ll need to work something out with him.</Source>
+      <Dest>不管是为什么，我现在替莫尔文做事。你要想让我跟你走，就得和他谈妥。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000839]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>She is a good worker, and I am happy with her performance here. Why should I let her go?</Source>
+      <Dest>她是个好帮手，我对她在这里的表现很满意。我凭什么放她走？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0300083B]</EDID>
+      <REC id="0" idMax="1">INFO:NAM1</REC>
+      <Source>I see your point. However, I paid a good deal to the necromancers to get her.</Source>
+      <Dest>我明白你的意思。不过，我为了得到她，付给那些死灵法师一大笔钱。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0300083B]</EDID>
+      <REC id="1" idMax="1">INFO:NAM1</REC>
+      <Source>I am willing make a deal if you can help me recoup my investment.</Source>
+      <Dest>只要你能帮我收回这笔投资，我愿意做笔交易。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0300083D]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>That&apos;s a great idea. Yes! Get me 30 Soul Husks.</Source>
+      <Dest>这主意不错。好！给我弄 30 个灵魂荚来。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0300083F]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Inflation, my friend.</Source>
+      <Dest>通货膨胀嘛，朋友。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000842]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Very well. True to my word, she&apos;s now free to go.</Source>
+      <Dest>很好。我说到做到，她现在可以自由离开了。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000849]</EDID>
+      <REC id="0" idMax="3">INFO:NAM1</REC>
+      <Source>Despite what Belethor did, I can see that you are here with good intentions.</Source>
+      <Dest>不管贝莱托尔做过什么，我看得出你是怀着好意来的。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000849]</EDID>
+      <REC id="1" idMax="3">INFO:NAM1</REC>
+      <Source>And I suppose I&apos;ve had quite enough adventure for the time being.</Source>
+      <Dest>而且我想，我暂时也经历够多冒险了。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000849]</EDID>
+      <REC id="2" idMax="3">INFO:NAM1</REC>
+      <Source>Sure, I&apos;ll come with you. If anything, I need to go home and teach Belethor a lesson.</Source>
+      <Dest>当然，我跟你走。说到底，我正需要回家好好教训一下贝莱托尔。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000849]</EDID>
+      <REC id="3" idMax="3">INFO:NAM1</REC>
+      <Source>The name is Lelaegh, by the way. Nice to meet you.</Source>
+      <Dest>顺便说一句，我叫莱拉格。很高兴认识你。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0300084D]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Thank you friend. I owe you a debt that can never be repaid! Here is your reward.</Source>
+      <Dest>谢谢你，朋友。我欠你一份永远还不清的恩情！这是给你的报酬。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000850]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Yes... A most generous reward!</Source>
+      <Dest>对……一份极其丰厚的报酬！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000858]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Once again, thank you so much for your help reuniting me with my sister.</Source>
+      <Dest>再次感谢你帮我和姐妹团聚。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0300085B]</EDID>
+      <REC id="0" idMax="1">INFO:NAM1</REC>
+      <Source>I am back home again. Thanks to you, of course.</Source>
+      <Dest>我又回家了。当然，多亏了你。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0300085B]</EDID>
+      <REC id="1" idMax="1">INFO:NAM1</REC>
+      <Source>Listen, you&apos;re a pretty good person. It was nice meeting you. Maybe we can be friends in the future.</Source>
+      <Dest>听我说，你是个很不错的人。很高兴认识你。也许将来我们能成为朋友。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[030008BF]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source> </Source>
+      <Dest> </Dest>
+    </String>
+    <String List="2">
+      <EDID>[0300086A]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Hello again! It&apos;s good to see you!</Source>
+      <Dest>又见面了！很高兴见到你！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0300086C]</EDID>
+      <REC id="0" idMax="1">INFO:NAM1</REC>
+      <Source>Remember how Belethor sold me like some worthless trinket?</Source>
+      <Dest>还记得贝莱托尔把我像件不值钱的玩意儿一样卖了吗？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0300086C]</EDID>
+      <REC id="1" idMax="1">INFO:NAM1</REC>
+      <Source>Well, I found a way to turn the tables on him. You see, while going over Belethor&apos;s ledger, I discovered something interesting.</Source>
+      <Dest>嗯，我找到了反将他一军的办法。你知道吗，我在翻看贝莱托尔的账簿时，发现了一件有趣的事。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0300086E]</EDID>
+      <REC id="0" idMax="2">INFO:NAM1</REC>
+      <Source>Belethor has been selling stakes in the store to a few key individuals in Whiterun.</Source>
+      <Dest>贝莱托尔一直在把店里的股份卖给白漫城几个关键人物。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0300086E]</EDID>
+      <REC id="1" idMax="2">INFO:NAM1</REC>
+      <Source>Here&apos;s the breakdown: I already have a 30% stake in Belethor&apos;s General Goods, and Ysolda, Hulda, and Nazeem each hold 10%.</Source>
+      <Dest>情况是这样：我已经持有贝莱托尔杂货店 30% 的股份，而伊索尔达、胡尔达和纳奇姆各持有 10%。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0300086E]</EDID>
+      <REC id="2" idMax="2">INFO:NAM1</REC>
+      <Source>If we can acquire their stakes, we&apos;ll gain the majority control we need to vote Belethor out.</Source>
+      <Dest>只要我们能买下他们的股份，就能取得多数控制权，把贝莱托尔投票赶下台。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000870]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Precisely.</Source>
+      <Dest>正是如此。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000872]</EDID>
+      <REC id="0" idMax="2">INFO:NAM1</REC>
+      <Source>Here&apos;s the catch: I don&apos;t have all the necessary funds, and if I attempt to purchase the stakes myself, it might raise Belethor&apos;s suspicions.</Source>
+      <Dest>问题是：我没有足够的资金，而且如果我亲自去买这些股份，可能会引起贝莱托尔的怀疑。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000872]</EDID>
+      <REC id="1" idMax="2">INFO:NAM1</REC>
+      <Source>That&apos;s where you come in. I need you as a partner and trust you to handle these acquisitions discreetly.</Source>
+      <Dest>这就需要你出面了。我需要你做我的搭档，也相信你能悄悄地办妥这些收购。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000872]</EDID>
+      <REC id="2" idMax="2">INFO:NAM1</REC>
+      <Source>I can provide you with some funds to get started. But be prepared, you may have to spend some of your own gold to secure the remaining stakes.</Source>
+      <Dest>我可以给你一些启动资金。但要有准备，为了拿下剩下的股份，你可能得自掏一些金币。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000874]</EDID>
+      <REC id="0" idMax="1">INFO:NAM1</REC>
+      <Source>I knew I could rely on you. Here&apos;s the gold I can spare, to get you started.</Source>
+      <Dest>我就知道能指望你。这是我拿得出的一些金币，给你做启动资金。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000874]</EDID>
+      <REC id="1" idMax="1">INFO:NAM1</REC>
+      <Source>Once we have the majority control, we&apos;ll show Belethor that his reign is over, and he can no longer treat family as commodity.</Source>
+      <Dest>一旦我们掌握多数控制权，就要让贝莱托尔明白他的统治结束了，他再也不能把家人当成货物来买卖。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000876]</EDID>
+      <REC id="0" idMax="2">INFO:NAM1</REC>
+      <Source>No problem. I understand if it&apos;s not something you&apos;re interested in.</Source>
+      <Dest>没问题。如果你对这事没兴趣，我理解。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000876]</EDID>
+      <REC id="1" idMax="2">INFO:NAM1</REC>
+      <Source>Just know that if you change your mind or see an opportunity to shake things up a bit, I&apos;d be happy to have you as a partner.</Source>
+      <Dest>只是你要知道，如果你改变主意，或者看到能搅动局面的机会，我很乐意与你合作。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000876]</EDID>
+      <REC id="2" idMax="2">INFO:NAM1</REC>
+      <Source>I&apos;ll be around if you ever want to give it a shot.</Source>
+      <Dest>你要是想试一试，我一直都在。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000879]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Great! I knew you&apos;d come around.</Source>
+      <Dest>太好了！我就知道你会回心转意。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0300087C]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I happen to hold some stake in Belethor&apos;s store, yes. Why do you ask?</Source>
+      <Dest>我确实持有贝莱托尔店铺的一些股份。你问这个做什么？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0300087E]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Okay. What is your offer?</Source>
+      <Dest>好吧。你出什么价？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000897]</EDID>
+      <REC id="0" idMax="2">INFO:NAM1</REC>
+      <Source>Great! I knew you could do it. You&apos;ve surpassed my expectations, partner.</Source>
+      <Dest>太好了！我就知道你能办到。你超出了我的预期，搭档。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000897]</EDID>
+      <REC id="1" idMax="2">INFO:NAM1</REC>
+      <Source>With these stakes in our hands, we now hold the majority control of Belethor&apos;s General Goods.</Source>
+      <Dest>有了这些股份，我们现在掌握了贝莱托尔杂货店的多数控制权。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000897]</EDID>
+      <REC id="2" idMax="2">INFO:NAM1</REC>
+      <Source>It&apos;s time to move on to the next stage of our plans. Follow me.</Source>
+      <Dest>该进行我们计划的下一步了。跟我来。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0300089C]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Belethor, we need to talk.</Source>
+      <Dest>贝莱托尔，我们得谈谈。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0300089E]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>What&apos;s going on here?</Source>
+      <Dest>这里出什么事了？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[030008A0]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>We are having a shareholders&apos; meeting. We&apos;re electing a new manager for the store.</Source>
+      <Dest>我们正在召开股东大会。我们要为店铺选出一位新店主。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[030008A2]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>That&apos;s ridiculous! You don&apos;t have enough shares to make this decision.</Source>
+      <Dest>荒唐！你们的股份根本不足以做这个决定。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[030008A4]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I don&apos;t, but with my friend here, we do. I have 30%. They have 30%. Together, we have majority.</Source>
+      <Dest>我是不够，但加上我这位朋友就够了。我有 30%，他们有 30%，合起来我们就占多数。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[030008A8]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Isn&apos;t that right, partner?</Source>
+      <Dest>对吧，搭档？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[030008AB]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>If that&apos;s the case, I vote for myself. I should retain my position as store manager.</Source>
+      <Dest>既然如此，我投我自己一票。我应该保住我店主的位子。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[030008AD]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>And I think the store manager should be me.</Source>
+      <Dest>而我认为店主应该由我来当。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[030008B0]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>So... It&apos;s up to you. What will you decide? Who are you going to vote for?</Source>
+      <Dest>那么……就看你的了。你打算怎么决定？你要把票投给谁？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[030008B4]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I knew I could count on you!</Source>
+      <Dest>我就知道能靠得住你！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[030008B3]</EDID>
+      <REC id="0" idMax="2">INFO:NAM1</REC>
+      <Source>What!? How could you do this to me?</Source>
+      <Dest>什么！？你怎么能这样对我？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[030008B3]</EDID>
+      <REC id="1" idMax="2">INFO:NAM1</REC>
+      <Source>I trusted you, yet you betrayed me!</Source>
+      <Dest>我那么信任你，你却背叛了我！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[030008B3]</EDID>
+      <REC id="2" idMax="2">INFO:NAM1</REC>
+      <Source>I don&apos;t want to speak to you ever again.</Source>
+      <Dest>我再也不想和你说话了。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[030008B8]</EDID>
+      <REC id="0" idMax="1">INFO:NAM1</REC>
+      <Source>It&apos;s done, Belethor. We own the store now.</Source>
+      <Dest>结束了，贝莱托尔。现在店铺归我们了。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[030008B8]</EDID>
+      <REC id="1" idMax="1">INFO:NAM1</REC>
+      <Source>But since I am not completely heartless to my family like you, you can still work here, at the store, as my employee.</Source>
+      <Dest>但我不像你那样对家人毫无心肝，你还是可以留在店里，做我的雇员。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[030008BA]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Ugh. You win this time.</Source>
+      <Dest>唉。这次算你赢了。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[030008BD]</EDID>
+      <REC id="0" idMax="1">INFO:NAM1</REC>
+      <Source>I don&apos;t know what madness has gotten into my sister&apos;s head, but thank you for stopping it.</Source>
+      <Dest>我不知道我姐妹脑子里进了什么邪，但谢谢你阻止了她。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[030008BD]</EDID>
+      <REC id="1" idMax="1">INFO:NAM1</REC>
+      <Source>I can&apos;t ever repay you for your kindness, so here is something for your troubles.</Source>
+      <Dest>你的好意我永远报答不完，这点东西聊表谢意。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000801]</EDID>
+      <REC id="0" idMax="4">INFO:NAM1</REC>
+      <Source>I knew my trust in you wasn&apos;t misplaced. Thank you for seeing this through with me, partner.</Source>
+      <Dest>我就知道没有信错你。谢谢你陪我走完这一切，搭档。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000801]</EDID>
+      <REC id="1" idMax="4">INFO:NAM1</REC>
+      <Source>The store is mine now, but it is also yours. As shareholder, you&apos;re entitled to a portion of its earnings.</Source>
+      <Dest>店铺现在是我的，也是你的。作为股东，你有权分得一部分收益。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000801]</EDID>
+      <REC id="2" idMax="4">INFO:NAM1</REC>
+      <Source>Check in at the store from time to time, and I&apos;ll make sure you get your fair share.</Source>
+      <Dest>有空常来店里看看，我会确保你拿到应得的那一份。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000801]</EDID>
+      <REC id="3" idMax="4">INFO:NAM1</REC>
+      <Source>And as my first official act as store manager of Belethor&apos;s General Goods, I&apos;m giving you your first dividend payment, from this week&apos;s earnings.</Source>
+      <Dest>作为我担任贝莱托尔杂货店店主后的第一个正式举动，我把本周收益里的第一笔分红发给你。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000801]</EDID>
+      <REC id="4" idMax="4">INFO:NAM1</REC>
+      <Source>You have more than earned it.</Source>
+      <Dest>这是你应得的，而且远不止这些。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[030008C3]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Yes. Here is your share of the profits for the week.</Source>
+      <Dest>好的。这是你本周应得的那份利润。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[030008C4]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>No. Not yet. you&apos;ll have to wait a few more days for your weekly dividend payment.</Source>
+      <Dest>还不行。你还得再等几天，才能领到每周的分红。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0300096F]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Sure. Just let me know when you want them back again.</Source>
+      <Dest>没问题。你想取回去的时候，告诉我一声就行。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[030008CD]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Sorry about my brother. I don&apos;t have much to reward you with, but here are a few things I picked up as a merchant.</Source>
+      <Dest>我哥哥的事，真是抱歉。我没什么能好好报答你的，这些是我做商人时收罗的一些东西，请收下。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[030008CF]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source> </Source>
+      <Dest> </Dest>
+    </String>
+    <String List="2">
+      <EDID>[030008DB]</EDID>
+      <REC id="0" idMax="1">INFO:NAM1</REC>
+      <Source>We&apos;re just getting started, but we&apos;ve laid a solid foundation. I&apos;m working on attracting more customers and improving our services.</Source>
+      <Dest>我们才刚起步，但已经打下了扎实的基础。我正在招揽更多顾客、改进我们的服务。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[030008DB]</EDID>
+      <REC id="1" idMax="1">INFO:NAM1</REC>
+      <Source>It&apos;s a modest beginning, but I&apos;m determined to make a mark in Whiterun.</Source>
+      <Dest>起步虽小，但我下定决心要在白漫城闯出一片天地。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[030008DC]</EDID>
+      <REC id="0" idMax="1">INFO:NAM1</REC>
+      <Source>Thanks to your assistance, we&apos;re seeing positive changes. Locals are noticing our store, and we&apos;re gaining a steady flow of customers.</Source>
+      <Dest>多亏你的帮助，我们看到了好的变化。本地人开始注意到我们的店，客流也稳定增长。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[030008DC]</EDID>
+      <REC id="1" idMax="1">INFO:NAM1</REC>
+      <Source>We&apos;ve established connections with suppliers in Solitude and Windhelm, expanding our product range.</Source>
+      <Dest>我们和独孤城、风舵城的供货商建立了联系，扩充了商品种类。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[030008DD]</EDID>
+      <REC id="0" idMax="1">INFO:NAM1</REC>
+      <Source>Business is on the rise, thanks to your support. Our store is becoming a trusted name in Whiterun.</Source>
+      <Dest>有你的支持，生意蒸蒸日上。我们的店正成为白漫城信得过的招牌。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[030008DD]</EDID>
+      <REC id="1" idMax="1">INFO:NAM1</REC>
+      <Source>Better supplier deals ensure a consistent product supply. We&apos;re attracting more customers and experiencing a noticeable increase in sales.</Source>
+      <Dest>更优的供货条件保证了货源稳定。我们吸引了更多顾客，销量也明显上升。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[030008DE]</EDID>
+      <REC id="0" idMax="1">INFO:NAM1</REC>
+      <Source>Our store is thriving, thanks to your dedication. Customers trust us in Whiterun, and our supplier connections have grown stronger.</Source>
+      <Dest>多亏你的付出，我们的店欣欣向荣。白漫城的顾客信任我们，供货渠道也越来越稳固。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[030008DE]</EDID>
+      <REC id="1" idMax="1">INFO:NAM1</REC>
+      <Source>We offer a diverse range of quality products. Word of mouth spreads, attracting customers from neighboring towns.</Source>
+      <Dest>我们提供种类丰富的优质商品。口碑传开后，邻近城镇的顾客也慕名而来。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[030008DF]</EDID>
+      <REC id="0" idMax="2">INFO:NAM1</REC>
+      <Source>Together, we&apos;ve achieved remarkable success! Our store is a cornerstone of Whiterun&apos;s commerce. Customers flock to us for quality and service.</Source>
+      <Dest>我们一起取得了不起的成功！我们的店已成为白漫城商业的支柱，顾客为了品质与服务纷至沓来。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[030008DF]</EDID>
+      <REC id="1" idMax="2">INFO:NAM1</REC>
+      <Source>Our reputation extends beyond Whiterun, reaching other Skyrim cities.</Source>
+      <Dest>我们的名声已传出白漫城，传遍天际的其他城市。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[030008DF]</EDID>
+      <REC id="2" idMax="2">INFO:NAM1</REC>
+      <Source>Suppliers are eager to work with us, ensuring a consistent supply of high-demand goods.</Source>
+      <Dest>供货商争相与我们合作，保证了紧俏商品的稳定供应。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[030008D7]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Why don&apos;t you take a look at some of my merchandise, and we&apos;ll see what kind of a deal we can make.</Source>
+      <Dest>不如看看我这儿的货，咱们再谈笔买卖。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[030008D8]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I&apos;ve got coin, and I&apos;ve got merchandise. Let&apos;s see what we can do.</Source>
+      <Dest>我有钱，也有货。看看咱们能做点什么生意。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[030008D9]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Take a look at the goods I&apos;ve gathered for you, and if there&apos;s something specific you&apos;re after, I&apos;ll do my best to assist you.</Source>
+      <Dest>看看我为你备下的货，要是你有特别想要的东西，我会尽力帮你。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[030008DA]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>This and that, knicks and knacks, odds and ends, bits and bobs. All for you. Take a look.</Source>
+      <Dest>杂七杂八、零零碎碎、大大小小，应有尽有。全是为了你备的，看看吧。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000973]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Why don&apos;t you ask your friend Belethor instead? I don&apos;t want to speak to you.</Source>
+      <Dest>你去问你那位朋友贝莱托尔吧？我不想跟你说话。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000974]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Honestly, I hope you die in a ditch!</Source>
+      <Dest>老实说，我希望你死在臭水沟里！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000975]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Seeing your face makes me want to throw up!</Source>
+      <Dest>一看到你的脸我就想吐！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000976]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I’m busy right now, can I ignore you another time?</Source>
+      <Dest>我现在很忙，改天再无视你行吗？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[030008EC]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I purchased a shipment of goods from the East Empire Company. Can you retrieve it for me from Vittoria Vici in Solitude?</Source>
+      <Dest>我从东帝国公司订购了一批货物。你能帮我去独孤城找维托利亚·维齐取回来吗？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0300090C]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I ordered some supplies from the East Empire Company. They are currently with Orthus Endario in Windhelm, can you retrieve them for me?</Source>
+      <Dest>我从东帝国公司订了一些补给，目前存放在风舵城的奥苏斯·恩达里奥那里。你能帮我去取吗？</Dest>
+    </String>
+    <String List="2">
+      <EDID>belethorSisterStoreQuestSharedInfoYes01</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Great! Talk to me when you&apos;re back.</Source>
+      <Dest>太好了！回来后再跟我说。</Dest>
+    </String>
+    <String List="2">
+      <EDID>belethorSisterStoreQuestSharedInfoYes02</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Thanks! I&apos;ll keep an eye on the store while you&apos;re gone.</Source>
+      <Dest>谢谢！你不在的时候我会照看好店铺。</Dest>
+    </String>
+    <String List="2">
+      <EDID>belethorSisterStoreQuestSharedInfoYes03</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Good luck! I&apos;ll be here when you return.</Source>
+      <Dest>祝你好运！你回来时我会在这儿。</Dest>
+    </String>
+    <String List="2">
+      <EDID>belethorSisterStoreQuestSharedInfoNo01</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I understand. We&apos;re all busy from time to time. I&apos;ll hire someone else to take care of it.</Source>
+      <Dest>我理解。谁都有忙的时候。我另找个人来处理吧。</Dest>
+    </String>
+    <String List="2">
+      <EDID>belethorSisterStoreQuestSharedInfoNo02</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>No problem. I&apos;ll hire someone else. Let me know if you still want to help out with another task.</Source>
+      <Dest>没问题，我另找个人。如果你还想帮忙做别的活儿，再告诉我。</Dest>
+    </String>
+    <String List="2">
+      <EDID>belethorSisterStoreQuestSharedInfoNo03</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Ah well. Thanks for asking anyways. I&apos;ll hire someone else for this one.</Source>
+      <Dest>唉，好吧。还是谢谢你开口。这件事我另找人做。</Dest>
+    </String>
+    <String List="2">
+      <EDID>belethorSisterStoreQuestSharedInfoDone01</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Great job, I can always count on you. Here, this is for you.</Source>
+      <Dest>干得漂亮，你总是靠得住。来，这是给你的。</Dest>
+    </String>
+    <String List="2">
+      <EDID>belethorSisterStoreQuestSharedInfoDone02</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>You&apos;re the best partner I can ask for. Here is your reward.</Source>
+      <Dest>你是我能指望的最好的搭档。这是你的报酬。</Dest>
+    </String>
+    <String List="2">
+      <EDID>belethorSisterStoreQuestSharedInfoDone03</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>You never disappoint. Take this for all your hard work.</Source>
+      <Dest>你从不让我失望。这份辛苦费请收下。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000923]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Hulda has asked us to deliver some kitchen supplies to the Bannered Mare. Can you help me take care of it?</Source>
+      <Dest>胡尔达让我们送一批厨房用品到悬旗母马。你能帮我去办吗？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000926]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Ysolda has requested yet another assortment of Horker and Mammoth Tusks. Can you deliver them to her?</Source>
+      <Dest>伊索尔达又订了一批海象牙和猛犸牙。你能给她送过去吗？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000929]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Can you help me deliver this iron ore shipment to Adrianne Avenicci at the Warmaiden&apos;s? Thank you!</Source>
+      <Dest>你能帮我把这批铁矿石送到战争少女的阿德里安·阿文尼奇那儿吗？谢谢！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0300092A]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Arcadia, the alchemist, recently ordered an alembic from us. Can you deliver it to her at Arcadia&apos;s Cauldron?</Source>
+      <Dest>炼金术师阿尔凯迪雅最近从我们这儿订了一台蒸馏器。你能送到她的阿尔凯迪雅之釜吗？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0300092B]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Carlotta, the vegetable merchant, wants us to deliver her some baskets. Can you take these to her?</Source>
+      <Dest>蔬菜商卡萝塔让我们送几个篮子给她。你能把这些送过去吗？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0300092C]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Mikael, the bard, has ordered a new lute from us. Can you make sure he gets it? Thank you!</Source>
+      <Dest>吟游诗人米凯尔从我们这儿订了一把新鲁特琴。你能确保送到他手上吗？谢谢！</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0300092D]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Dragonreach has ordered a shipment of inkwells and quills from us. Can you deliver them to the Steward?</Source>
+      <Dest>龙临宫从我们这儿订了一批墨水瓶和羽毛笔。你能送到总管那儿吗？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0300092E]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Jarl Elisif, from all the way in Solitude, has ordered a piece of jewellery from us. Can you make sure it gets there safely?</Source>
+      <Dest>独孤城的艾利西弗领主远道向我们订了一件首饰。你能确保它安全送到吗？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000928]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Your guess is as good as mine, but business is business. Just make sure she gets these.</Source>
+      <Dest>我也猜不透，但生意就是生意。只要确保她能收到这些就好。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000945]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I&apos;m glad you asked. There are a few things you can help me with.</Source>
+      <Dest>很高兴你开口。有几件事你能帮我。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000964]</EDID>
+      <REC id="0" idMax="1">INFO:NAM1</REC>
+      <Source>No. Thank you, but I don&apos;t need anymore help for now. Wait... Aren&apos;t you already working on something for me?</Source>
+      <Dest>不用了，谢谢。暂时不需要帮忙了。等等……你不是已经在帮我做一件事了吗？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000964]</EDID>
+      <REC id="1" idMax="1">INFO:NAM1</REC>
+      <Source>You&apos;ve been a great help to me already. You don&apos;t always have to work so hard.</Source>
+      <Dest>你已经帮了我大忙了。不用总是这么拼命。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000946]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>No. I don&apos;t have any tasks for you right now. Why don&apos;t you take the rest of the day off? You deserve the break.</Source>
+      <Dest>没有。我现在没有任务交给你。不如你今天剩下的时间就休息吧？你该歇歇了。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000949]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source> </Source>
+      <Dest> </Dest>
+    </String>
+    <String List="2">
+      <EDID>[0300094A]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source> </Source>
+      <Dest> </Dest>
+    </String>
+    <String List="2">
+      <EDID>[0300094B]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source> </Source>
+      <Dest> </Dest>
+    </String>
+    <String List="2">
+      <EDID>[0300094C]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>We&apos;re having a bit of a bandit problem, and there are always deliveries to make. Which one would you like to help me with?</Source>
+      <Dest>我们遇上了一点强盗的麻烦，而且总有货要送。你想帮我做哪一件？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0300094F]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>We need to deal with some bandits, and I need some help procuring shipment. What interests you more?</Source>
+      <Dest>我们得处理一批强盗，还需要人帮忙去取货。你对哪个更感兴趣？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000950]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>We have a shipment ready for pickup, and there are customers waiting for deliveries. What do you want to work on today?</Source>
+      <Dest>我们有一批货等着去取，还有顾客在等送货。你今天想干哪样？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000951]</EDID>
+      <REC id="0" idMax="1">INFO:NAM1</REC>
+      <Source>Busy day today: bandits are causing problems, we need to pickup shipments, and, as always, there are deliveries to make.</Source>
+      <Dest>今天很忙：强盗在惹麻烦，我们得去取货，而且照例还有货要送。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000951]</EDID>
+      <REC id="1" idMax="1">INFO:NAM1</REC>
+      <Source>Which one of these would you rather tackle first?</Source>
+      <Dest>你想先处理哪一件？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000953]</EDID>
+      <REC id="0" idMax="3">INFO:NAM1</REC>
+      <Source>Our business is doing well, and the store is attracting a lot of attention. However, not all of that attention is good I&apos;m afraid.</Source>
+      <Dest>我们的生意不错，店铺也引来了不少关注。不过，恐怕不是所有的关注都是好事。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000953]</EDID>
+      <REC id="1" idMax="3">INFO:NAM1</REC>
+      <Source>Local bandits learned of our supply routes, ambushed one of our convoys, and stole our last shipment.</Source>
+      <Dest>当地的强盗摸清了我们的供货路线，伏击了我们的一支运输队，抢走了上一批货。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000953]</EDID>
+      <REC id="2" idMax="3">INFO:NAM1</REC>
+      <Source>Can you retrieve that stolen shipment for us and teach those bandits a lesson?</Source>
+      <Dest>你能帮我们把被抢的货取回来，顺便教训一下那些强盗吗？</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000953]</EDID>
+      <REC id="3" idMax="3">INFO:NAM1</REC>
+      <Source>If you&apos;re interested, I&apos;ll mark the location on your map.</Source>
+      <Dest>如果你有兴趣，我会在地图上标出位置。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000968]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I guess I am already dead on the inside from having to deal with Belethor all these years.</Source>
+      <Dest>大概是因为这些年应付贝莱托尔，我内心早就已经死了吧。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0300096A]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>That&apos;s a lot of magic mumble jumbo I don&apos;t understand. Only half of those words meant anything to me.</Source>
+      <Dest>你说的那一大堆魔法术语我根本听不懂。那些话里也就一半我能明白。</Dest>
+    </String>
+    <String List="2">
+      <EDID>[03000970]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Of course. Here you are.</Source>
+      <Dest>当然。给你。</Dest>
+    </String>
+  </Content>
+</SSTXMLRessources>
