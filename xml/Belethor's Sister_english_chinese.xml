@@ -191,7 +191,7 @@
       <EDID>belethorSisterQuest01MadranTopic02Persuade</EDID>
       <REC>DIAL:FULL</REC>
       <Source>Belethor really misses his sister. Can you show some compassion? (Persuade)</Source>
-      <Dest>贝莱托尔真的很想念他的妹妹。你就不能发发善心吗？（说服）</Dest>
+      <Dest>贝莱托尔真的很想念他的妹妹。能不能发发善心？（说服）</Dest>
     </String>
     <String List="0">
       <EDID>belethorSisterQuest01MadranTopic02Intimidate</EDID>
@@ -209,7 +209,7 @@
       <EDID>belethorSisterQuest01MorvenStartTopic01</EDID>
       <REC>DIAL:FULL</REC>
       <Source>&lt;alias=waifu&gt; told me to speak to you about her freedom.</Source>
-      <Dest>&lt;alias=waifu&gt; 让我来跟你谈她的自由。</Dest>
+      <Dest>&lt;alias=waifu&gt; 让我来跟你谈谈放她自由的事。</Dest>
     </String>
     <String List="0">
       <EDID>belethorSisterQuest01MorvenStartTopic02</EDID>
@@ -227,7 +227,7 @@
       <EDID>belethorSisterQuest01MorvenStartTopic04</EDID>
       <REC>DIAL:FULL</REC>
       <Source>30!? You only paid the necromancers 20!</Source>
-      <Dest>30 个！？你之前只付给那些死灵法师 20 个！</Dest>
+      <Dest>30 个？！你之前只付给那些死灵法师 20 个！</Dest>
     </String>
     <String List="0">
       <EDID>belethorSisterQuest01MorvenEndTopic</EDID>
@@ -263,7 +263,7 @@
       <EDID>belethorSisterQuest01BelethorNegotiateTopicI</EDID>
       <REC>DIAL:FULL</REC>
       <Source>I just went to Oblivion and back. Is it wise to skimp on me? (Intimidate)</Source>
-      <Dest>我可是刚从湮灭走了一遭回来。你确定要在我身上抠这点钱？（威吓）</Dest>
+      <Dest>我可是刚从湮灭走了一遭回来。你确定要克扣我这点报酬？（威吓）</Dest>
     </String>
     <String List="0">
       <EDID>belethorSisterQuest01BelethorNegotiateTopicN</EDID>
@@ -874,13 +874,13 @@ Ma&apos;dran&apos;s Khajiit Caravan:
 以下合称“双方”。
 [pagebreak]
 财产详情：
-玛&apos;德兰的卡吉特商队同意将其管家 &lt;alias=waifu&gt; 卖给 &lt;alias=banditLocation&gt; 的强盗团，以换取玛&apos;德兰卡吉特商队的自由，此安排已为双方事先商定。
+玛&apos;德兰的卡吉特商队同意将其管家 &lt;alias=waifu&gt; 卖给 &lt;alias=banditLocation&gt; 的强盗团，以换取玛&apos;德兰的卡吉特商队的自由，此安排已为双方事先商定。
 
 对价：
 &lt;alias=banditLocation&gt; 的强盗团作为购买 &lt;alias=waifu&gt; 的对价，特此释放玛&apos;德兰的卡吉特商队，并免除其一切索赔、责任与义务，给予其自由。
 
 购买价格：
-&lt;alias=waifu&gt; 的约定购买价格为玛&apos;德兰卡吉特商队的自由，具体已由双方事先讨论并商定。
+&lt;alias=waifu&gt; 的约定购买价格为玛&apos;德兰的卡吉特商队的自由，具体已由双方事先讨论并商定。
 
 交付：
 本协议生效后，管家 &lt;alias=waifu&gt; 即移交给 &lt;alias=banditLocation&gt; 的强盗团。&lt;alias=banditLocation&gt; 的强盗团对 &lt;alias=waifu&gt; 的安危与雇佣承担全部责任。
@@ -889,7 +889,7 @@ Ma&apos;dran&apos;s Khajiit Caravan:
 玛&apos;德兰的卡吉特商队陈述并保证，其拥有出售 &lt;alias=waifu&gt; 的合法权力，且她适合受雇担任管家，符合双方讨论并商定的条款。
 
 完整协议：
-本协议构成双方之间的完整谅解，并取代此前一切书面或口头的讨论或协议。
+本协议构成双方之间的完整合意，并取代此前一切书面或口头的讨论或协议。
 [pagebreak]
 
 
@@ -916,7 +916,7 @@ Tirdas
 I delivered the &lt;alias=waifu&gt; through the portal as the promised sacrifice, but all I got in return was a bunch of spongey plant-like &apos;Soul Husks&apos;. What use do I have for these? Before I could object, the exchange was completed and the housekeeper was whisked away into the Soul Cairn. Have I been duped? I must keep this a secret from Morteva. If she finds out about this, I&apos;ll never hear the end of it.
 &lt;/font&gt;</Source>
       <Dest>&lt;font face=&quot;$HandwrittenFont&quot; size=&quot;16&quot;&gt;周六
-那个该死的长舌妇莫尔特瓦又在背后说我坏话。她总是想方设法贬低我这个首领，说我是只会复活僵尸的三流召唤法师。我要给她点教训：我恰好跟一些死灵法师混过几年，学了几手关于灵魂石冢的把戏。走着瞧吧，莫尔特瓦。我要让你把说过的话吞回去，你等着。
+那个该死的长舌妇莫尔特瓦又在背后说我坏话。她总是想方设法贬低我这个首领，说我是只会复活僵尸的三流召唤法师。我要给她点教训：我恰好跟一些死灵法师混过几年，学了几手关于灵魂石冢的把戏。走着瞧吧，莫尔特瓦。我要让你把说过的话咽回去，你等着。
 [pagebreak]
 周一
 我将意识探入灵魂石冢，一个声音低语着回应了我。这一定是我研究过的理想之主。我问那声音，我们能否做交易，它回答“可以”。我提出献上我们新得的“管家”，作为交换，那声音许诺给我“一份厚礼：灵魂石冢中无价的收获”。理想之主指的想必是灵魂，毕竟在灵魂石冢里，除了灵魂它们还能收获什么？一番讨价还价之后，我们定下了最终契约：我交出管家，换取 20 份这样的“收获”。真不敢相信我谈成了这么划算的买卖。
@@ -940,13 +940,13 @@ We&apos;ve had enough of &lt;alias=waifu&gt; and her obsessive cleanliness. The 
 Day 24
 We bid farewell to &lt;alias=waifu&gt;, our housekeeper-turned-nightmare. The warlocks now have her, and we hope to never cross paths with her again. Our lair will return to its beloved dishevelled state.&lt;/font&gt;</Source>
       <Dest>&lt;font face=&quot;$HandwrittenFont&quot;  size=&quot;19&quot;&gt;第 0 天
-今天我们这群强盗截住了一支卡吉特商队，领头的是一只名叫玛&apos;德兰的狡猾猫咪。我们索要他们的财物，玛&apos;德兰却提出了一桩古怪的交易：用一名管家换取他们的自由。有何不可？我们的巢穴已经开始臭气熏天了。
+今天我们这群强盗截住了一支卡吉特商队，领头的是一只名叫玛&apos;德兰的狡猾猫。我们索要他们的财物，玛&apos;德兰却提出了一桩古怪的交易：用一名管家换取他们的自由。有何不可？我们的巢穴已经开始臭气熏天了。
 [pagebreak]
 第 12 天
 那位管家 &lt;alias=waifu&gt; 简直是个噩梦。她对干净的要求没完没了。我们被迫把每个犄角旮旯都擦洗干净，哪怕沾上一点灰尘她也要训斥我们。这日子越来越让人受不了。
 [pagebreak]
 第 23 天
-我们受够了 &lt;alias=waifu&gt; 和她那强迫症般的洁癖。强盗们一致投票决定来一次“干净利落的分手”。我们要把她卖给路过的、来自 &lt;alias=NecromancerLocation&gt; 的术士，换些金币。我们渴望摆脱她无休止的挑剔，重获自由。
+我们受够了 &lt;alias=waifu&gt; 和她那强迫症般的洁癖。强盗们一致投票，决定“干净利落地一刀两断”。我们要把她卖给路过的、来自 &lt;alias=NecromancerLocation&gt; 的术士，换些金币。我们渴望摆脱她无休止的挑剔，重获自由。
 [pagebreak]
 第 24 天
 我们告别了 &lt;alias=waifu&gt;，这个从管家变成噩梦的女人。术士们现在带走了她，但愿我们再也别碰上她。我们的巢穴终于能恢复它那心爱的邋遢模样了。&lt;/font&gt;</Dest>
@@ -998,7 +998,7 @@ Belethor&apos;s General Goods
 2. 表决权：持有人有权在股东大会及涉及公司经营决策的过程中，按其持股比例行使表决权。
 3. 分红：持有人有权获得贝莱托尔杂货店宣布的任何分红的百分之十（10%），依照公司的分红政策发放。
 4. 可转让性：本股票凭证经适当背书并交出实体凭证后即可转让。所有权转让应由公司登记处正式记录。
-5. 赎回：公司保留依其自行决定赎回本股票凭证的权利，但须遵守适用的法律法规。
+5. 赎回：公司保留自行决定赎回本股票凭证的权利，但须遵守适用的法律法规。
 
 持有人接受本股票凭证，即表示其知悉并同意遵守本文件所列的条款与条件。&lt;/font&gt;
 [pagebreak]
@@ -1060,7 +1060,7 @@ Belethor&apos;s General Goods
 2. 表决权：持有人有权在股东大会及涉及公司经营决策的过程中，按其持股比例行使表决权。
 3. 分红：持有人有权获得贝莱托尔杂货店宣布的任何分红的百分之十（10%），依照公司的分红政策发放。
 4. 可转让性：本股票凭证经适当背书并交出实体凭证后即可转让。所有权转让应由公司登记处正式记录。
-5. 赎回：公司保留依其自行决定赎回本股票凭证的权利，但须遵守适用的法律法规。
+5. 赎回：公司保留自行决定赎回本股票凭证的权利，但须遵守适用的法律法规。
 
 持有人接受本股票凭证，即表示其知悉并同意遵守本文件所列的条款与条件。&lt;/font&gt;
 [pagebreak]
@@ -1122,7 +1122,7 @@ Belethor&apos;s General Goods
 2. 表决权：持有人有权在股东大会及涉及公司经营决策的过程中，按其持股比例行使表决权。
 3. 分红：持有人有权获得贝莱托尔杂货店宣布的任何分红的百分之十（10%），依照公司的分红政策发放。
 4. 可转让性：本股票凭证经适当背书并交出实体凭证后即可转让。所有权转让应由公司登记处正式记录。
-5. 赎回：公司保留依其自行决定赎回本股票凭证的权利，但须遵守适用的法律法规。
+5. 赎回：公司保留自行决定赎回本股票凭证的权利，但须遵守适用的法律法规。
 
 持有人接受本股票凭证，即表示其知悉并同意遵守本文件所列的条款与条件。&lt;/font&gt;
 [pagebreak]
@@ -1199,25 +1199,25 @@ Love,
       <EDID>belethorSisterQuest01</EDID>
       <REC id="7" idMax="10">QUST:CNAM</REC>
       <Source>Belethor told me he sold his sister &lt;alias=waifu&gt; for money and has asked me to get her back. Belethor told me he sold &lt;alias=waifu&gt; to Ysolda. Ysolda told me she sold &lt;alias=waifu&gt; to Ma&apos;dran. Ma&apos;dran told me he sold &lt;alias=waifu&gt; to the bandits of &lt;alias=BanditLocation&gt;. I learned the bandits&apos; journal that they sold &lt;alias=waifu&gt; to the necromancers of &lt;alias=NecromancerLocation&gt;. I learned the necromancers&apos; journal that they accidentally sacrificed &lt;alias=waifu&gt; to Morven Stroud, who asked me for 30 Soul Husks for her freedom.</Source>
-      <Dest>贝莱托尔告诉我，他为了钱把自己的妹妹 &lt;alias=waifu&gt; 卖了，并请我把她找回来。贝莱托尔告诉我，他把 &lt;alias=waifu&gt; 卖给了伊索尔达。伊索尔达告诉我，她把 &lt;alias=waifu&gt; 卖给了玛&apos;德兰。玛&apos;德兰告诉我，他把 &lt;alias=waifu&gt; 卖给了 &lt;alias=BanditLocation&gt; 的强盗。我从强盗的日记中得知，他们把 &lt;alias=waifu&gt; 卖给了 &lt;alias=NecromancerLocation&gt; 的死灵法师。我从死灵法师的日记中得知，他们意外地把 &lt;alias=waifu&gt; 献祭到了莫尔文·斯特劳德那里，他向我索要 30 个灵魂荚才肯放她自由。</Dest>
+      <Dest>贝莱托尔告诉我，他为了钱把自己的妹妹 &lt;alias=waifu&gt; 卖了，并请我把她找回来。贝莱托尔告诉我，他把 &lt;alias=waifu&gt; 卖给了伊索尔达。伊索尔达告诉我，她把 &lt;alias=waifu&gt; 卖给了玛&apos;德兰。玛&apos;德兰告诉我，他把 &lt;alias=waifu&gt; 卖给了 &lt;alias=BanditLocation&gt; 的强盗。我从强盗的日记中得知，他们把 &lt;alias=waifu&gt; 卖给了 &lt;alias=NecromancerLocation&gt; 的死灵法师。我从死灵法师的日记中得知，他们意外地把 &lt;alias=waifu&gt; 献祭给了莫尔文·斯特劳德，他向我索要 30 个灵魂荚才肯放她自由。</Dest>
     </String>
     <String List="1">
       <EDID>belethorSisterQuest01</EDID>
       <REC id="8" idMax="10">QUST:CNAM</REC>
       <Source>Belethor told me he sold his sister &lt;alias=waifu&gt; for money and has asked me to get her back. Belethor told me he sold &lt;alias=waifu&gt; to Ysolda. Ysolda told me she sold &lt;alias=waifu&gt; to Ma&apos;dran. Ma&apos;dran told me he sold &lt;alias=waifu&gt; to the bandits of &lt;alias=BanditLocation&gt;. I learned the bandits&apos; journal that they sold &lt;alias=waifu&gt; to the necromancers of &lt;alias=NecromancerLocation&gt;. I learned the necromancers&apos; journal that they accidentally sacrificed &lt;alias=waifu&gt; to Morven Stroud, from whom I bought &lt;alias=waifu&gt;&apos;s freedom with 30 Soul Husks.</Source>
-      <Dest>贝莱托尔告诉我，他为了钱把自己的妹妹 &lt;alias=waifu&gt; 卖了，并请我把她找回来。贝莱托尔告诉我，他把 &lt;alias=waifu&gt; 卖给了伊索尔达。伊索尔达告诉我，她把 &lt;alias=waifu&gt; 卖给了玛&apos;德兰。玛&apos;德兰告诉我，他把 &lt;alias=waifu&gt; 卖给了 &lt;alias=BanditLocation&gt; 的强盗。我从强盗的日记中得知，他们把 &lt;alias=waifu&gt; 卖给了 &lt;alias=NecromancerLocation&gt; 的死灵法师。我从死灵法师的日记中得知，他们意外地把 &lt;alias=waifu&gt; 献祭到了莫尔文·斯特劳德那里，我从他那里用 30 个灵魂荚买回了 &lt;alias=waifu&gt; 的自由。</Dest>
+      <Dest>贝莱托尔告诉我，他为了钱把自己的妹妹 &lt;alias=waifu&gt; 卖了，并请我把她找回来。贝莱托尔告诉我，他把 &lt;alias=waifu&gt; 卖给了伊索尔达。伊索尔达告诉我，她把 &lt;alias=waifu&gt; 卖给了玛&apos;德兰。玛&apos;德兰告诉我，他把 &lt;alias=waifu&gt; 卖给了 &lt;alias=BanditLocation&gt; 的强盗。我从强盗的日记中得知，他们把 &lt;alias=waifu&gt; 卖给了 &lt;alias=NecromancerLocation&gt; 的死灵法师。我从死灵法师的日记中得知，他们意外地把 &lt;alias=waifu&gt; 献祭给了莫尔文·斯特劳德，我从他那里用 30 个灵魂荚买回了 &lt;alias=waifu&gt; 的自由。</Dest>
     </String>
     <String List="1">
       <EDID>belethorSisterQuest01</EDID>
       <REC id="9" idMax="10">QUST:CNAM</REC>
       <Source>Belethor told me he sold his sister &lt;alias=waifu&gt; for money and has asked me to get her back. Belethor told me he sold &lt;alias=waifu&gt; to Ysolda. Ysolda told me she sold &lt;alias=waifu&gt; to Ma&apos;dran. Ma&apos;dran told me he sold &lt;alias=waifu&gt; to the bandits of &lt;alias=BanditLocation&gt;. I learned the bandits&apos; journal that they sold &lt;alias=waifu&gt; to the necromancers of &lt;alias=NecromancerLocation&gt;. I learned the necromancers&apos; journal that they accidentally sacrificed &lt;alias=waifu&gt; to Morven Stroud, from whom I bought &lt;alias=waifu&gt;&apos;s freedom with 30 Soul Husks.</Source>
-      <Dest>贝莱托尔告诉我，他为了钱把自己的妹妹 &lt;alias=waifu&gt; 卖了，并请我把她找回来。贝莱托尔告诉我，他把 &lt;alias=waifu&gt; 卖给了伊索尔达。伊索尔达告诉我，她把 &lt;alias=waifu&gt; 卖给了玛&apos;德兰。玛&apos;德兰告诉我，他把 &lt;alias=waifu&gt; 卖给了 &lt;alias=BanditLocation&gt; 的强盗。我从强盗的日记中得知，他们把 &lt;alias=waifu&gt; 卖给了 &lt;alias=NecromancerLocation&gt; 的死灵法师。我从死灵法师的日记中得知，他们意外地把 &lt;alias=waifu&gt; 献祭到了莫尔文·斯特劳德那里，我从他那里用 30 个灵魂荚买回了 &lt;alias=waifu&gt; 的自由。</Dest>
+      <Dest>贝莱托尔告诉我，他为了钱把自己的妹妹 &lt;alias=waifu&gt; 卖了，并请我把她找回来。贝莱托尔告诉我，他把 &lt;alias=waifu&gt; 卖给了伊索尔达。伊索尔达告诉我，她把 &lt;alias=waifu&gt; 卖给了玛&apos;德兰。玛&apos;德兰告诉我，他把 &lt;alias=waifu&gt; 卖给了 &lt;alias=BanditLocation&gt; 的强盗。我从强盗的日记中得知，他们把 &lt;alias=waifu&gt; 卖给了 &lt;alias=NecromancerLocation&gt; 的死灵法师。我从死灵法师的日记中得知，他们意外地把 &lt;alias=waifu&gt; 献祭给了莫尔文·斯特劳德，我从他那里用 30 个灵魂荚买回了 &lt;alias=waifu&gt; 的自由。</Dest>
     </String>
     <String List="1">
       <EDID>belethorSisterQuest01</EDID>
       <REC id="10" idMax="10">QUST:CNAM</REC>
       <Source>Belethor told me he sold his sister &lt;alias=waifu&gt; for money and has asked me to get her back. Belethor told me he sold &lt;alias=waifu&gt; to Ysolda. Ysolda told me she sold &lt;alias=waifu&gt; to Ma&apos;dran. Ma&apos;dran told me he sold &lt;alias=waifu&gt; to the bandits of &lt;alias=BanditLocation&gt;. I learned the bandits&apos; journal that they sold &lt;alias=waifu&gt; to the necromancers of &lt;alias=NecromancerLocation&gt;. I learned the necromancers&apos; journal that they accidentally sacrificed &lt;alias=waifu&gt; to Morven Stroud, from whom I bought &lt;alias=waifu&gt;&apos;s freedom with 30 Soul Husks. I returned &lt;alias=waifu&gt; to Belethor.</Source>
-      <Dest>贝莱托尔告诉我，他为了钱把自己的妹妹 &lt;alias=waifu&gt; 卖了，并请我把她找回来。贝莱托尔告诉我，他把 &lt;alias=waifu&gt; 卖给了伊索尔达。伊索尔达告诉我，她把 &lt;alias=waifu&gt; 卖给了玛&apos;德兰。玛&apos;德兰告诉我，他把 &lt;alias=waifu&gt; 卖给了 &lt;alias=BanditLocation&gt; 的强盗。我从强盗的日记中得知，他们把 &lt;alias=waifu&gt; 卖给了 &lt;alias=NecromancerLocation&gt; 的死灵法师。我从死灵法师的日记中得知，他们意外地把 &lt;alias=waifu&gt; 献祭到了莫尔文·斯特劳德那里，我从他那里用 30 个灵魂荚买回了 &lt;alias=waifu&gt; 的自由。我把 &lt;alias=waifu&gt; 送回了贝莱托尔身边。</Dest>
+      <Dest>贝莱托尔告诉我，他为了钱把自己的妹妹 &lt;alias=waifu&gt; 卖了，并请我把她找回来。贝莱托尔告诉我，他把 &lt;alias=waifu&gt; 卖给了伊索尔达。伊索尔达告诉我，她把 &lt;alias=waifu&gt; 卖给了玛&apos;德兰。玛&apos;德兰告诉我，他把 &lt;alias=waifu&gt; 卖给了 &lt;alias=BanditLocation&gt; 的强盗。我从强盗的日记中得知，他们把 &lt;alias=waifu&gt; 卖给了 &lt;alias=NecromancerLocation&gt; 的死灵法师。我从死灵法师的日记中得知，他们意外地把 &lt;alias=waifu&gt; 献祭给了莫尔文·斯特劳德，我从他那里用 30 个灵魂荚买回了 &lt;alias=waifu&gt; 的自由。我把 &lt;alias=waifu&gt; 送回了贝莱托尔身边。</Dest>
     </String>
     <String List="1">
       <EDID>belethorSisterQuest02</EDID>
@@ -1247,13 +1247,13 @@ Love,
       <EDID>belethorSisterQuest02</EDID>
       <REC id="4" idMax="5">QUST:CNAM</REC>
       <Source>&lt;alias=waifu&gt; has a plan to gain majority ownership of Belethor&apos;s General Goods. I bought shares from Ysolda, Hulda, and Nazeem like &lt;alias=waifu&gt; requested. After holding a shareholders&apos; meeting between Belethor, &lt;alias=waifu&gt;, and me, we elected &lt;alias=waifu&gt; as the new store manager of Belethor&apos;s General Goods.</Source>
-      <Dest>&lt;alias=waifu&gt; 有一个计划，想取得贝莱托尔杂货店的多数股权。我已按 &lt;alias=waifu&gt; 的要求，从伊索尔达、胡尔达和纳奇姆手中买下了股份。在贝莱托尔、&lt;alias=waifu&gt; 和我之间召开股东大会后，我们推选 &lt;alias=waifu&gt; 成为贝莱托尔杂货店的新任店长。</Dest>
+      <Dest>&lt;alias=waifu&gt; 有一个计划，想取得贝莱托尔杂货店的多数股权。我已按 &lt;alias=waifu&gt; 的要求，从伊索尔达、胡尔达和纳奇姆手中买下了股份。贝莱托尔、&lt;alias=waifu&gt; 和我召开股东大会后，我们推选 &lt;alias=waifu&gt; 成为贝莱托尔杂货店的新任店长。</Dest>
     </String>
     <String List="1">
       <EDID>belethorSisterQuest02</EDID>
       <REC id="5" idMax="5">QUST:CNAM</REC>
       <Source>&lt;alias=waifu&gt; has a plan to gain majority ownership of Belethor&apos;s General Goods. I bought shares from Ysolda, Hulda, and Nazeem like &lt;alias=waifu&gt; requested. After holding a shareholders&apos; meeting between Belethor, &lt;alias=waifu&gt;, and me, we elected for Belethor to remain as the store manager of Belethor&apos;s General Goods.</Source>
-      <Dest>&lt;alias=waifu&gt; 有一个计划，想取得贝莱托尔杂货店的多数股权。我已按 &lt;alias=waifu&gt; 的要求，从伊索尔达、胡尔达和纳奇姆手中买下了股份。在贝莱托尔、&lt;alias=waifu&gt; 和我之间召开股东大会后，我们推选贝莱托尔继续担任贝莱托尔杂货店的店长。</Dest>
+      <Dest>&lt;alias=waifu&gt; 有一个计划，想取得贝莱托尔杂货店的多数股权。我已按 &lt;alias=waifu&gt; 的要求，从伊索尔达、胡尔达和纳奇姆手中买下了股份。贝莱托尔、&lt;alias=waifu&gt; 和我召开股东大会后，我们推选贝莱托尔继续担任贝莱托尔杂货店的店长。</Dest>
     </String>
     <String List="1">
       <EDID>belethorSisterQuestFetch</EDID>
@@ -1403,7 +1403,7 @@ Love,
       <EDID>[0300081C]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Ah, well. It was worth a try. If you ever change your mind, I&apos;ll be here.</Source>
-      <Dest>唉，好吧。总得试一试。你要是改变主意，我就在这儿。</Dest>
+      <Dest>唉，好吧。试试也无妨。你要是改变主意，我就在这儿。</Dest>
     </String>
     <String List="2">
       <EDID>[03000820]</EDID>
@@ -1427,7 +1427,7 @@ Love,
       <EDID>[03000827]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Yes... To Ma&apos;dran, one of the Khajiit caravaneers, for valuable business insight regarding the Sleeping Tree Sap.</Source>
-      <Dest>对……卖给了一个叫玛&apos;德兰的卡吉特商队商人，换来了关于沉睡之树汁液的宝贵生意门路。</Dest>
+      <Dest>对……卖给了一个叫玛&apos;德兰的卡吉特商队商人，换来了关于沉睡之树汁液的宝贵生意情报。</Dest>
     </String>
     <String List="2">
       <EDID>[03000836]</EDID>
@@ -1571,7 +1571,7 @@ Love,
       <EDID>[0300086E]</EDID>
       <REC id="2" idMax="2">INFO:NAM1</REC>
       <Source>If we can acquire their stakes, we&apos;ll gain the majority control we need to vote Belethor out.</Source>
-      <Dest>只要我们能买下他们的股份，就能取得多数控制权，把贝莱托尔投票赶下台。</Dest>
+      <Dest>只要我们能买下他们的股份，就能取得多数控制权，投票把贝莱托尔赶下台。</Dest>
     </String>
     <String List="2">
       <EDID>[03000870]</EDID>
@@ -1595,7 +1595,7 @@ Love,
       <EDID>[03000872]</EDID>
       <REC id="2" idMax="2">INFO:NAM1</REC>
       <Source>I can provide you with some funds to get started. But be prepared, you may have to spend some of your own gold to secure the remaining stakes.</Source>
-      <Dest>我可以给你一些启动资金。但要有准备，为了拿下剩下的股份，你可能得自掏一些金币。</Dest>
+      <Dest>我可以给你一些启动资金。但要有准备，为了拿下剩下的股份，你可能得自己贴一些金币。</Dest>
     </String>
     <String List="2">
       <EDID>[03000874]</EDID>
@@ -1727,7 +1727,7 @@ Love,
       <EDID>[030008B3]</EDID>
       <REC id="0" idMax="2">INFO:NAM1</REC>
       <Source>What!? How could you do this to me?</Source>
-      <Dest>什么！？你怎么能这样对我？</Dest>
+      <Dest>什么？！你怎么能这样对我？</Dest>
     </String>
     <String List="2">
       <EDID>[030008B3]</EDID>
@@ -1763,7 +1763,7 @@ Love,
       <EDID>[030008BD]</EDID>
       <REC id="0" idMax="1">INFO:NAM1</REC>
       <Source>I don&apos;t know what madness has gotten into my sister&apos;s head, but thank you for stopping it.</Source>
-      <Dest>我不知道我妹妹脑子里进了什么邪，但谢谢你阻止了她。</Dest>
+      <Dest>我不知道我妹妹脑子里进了什么邪，但谢谢你阻止了这一切。</Dest>
     </String>
     <String List="2">
       <EDID>[030008BD]</EDID>
@@ -2003,7 +2003,7 @@ Love,
       <EDID>belethorSisterStoreQuestSharedInfoDone02</EDID>
       <REC>INFO:NAM1</REC>
       <Source>You&apos;re the best partner I can ask for. Here is your reward.</Source>
-      <Dest>你是我能指望的最好的搭档。这是你的报酬。</Dest>
+      <Dest>你是我求之不得的好搭档。这是你的报酬。</Dest>
     </String>
     <String List="2">
       <EDID>belethorSisterStoreQuestSharedInfoDone03</EDID>
@@ -2069,7 +2069,7 @@ Love,
       <EDID>[03000945]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>I&apos;m glad you asked. There are a few things you can help me with.</Source>
-      <Dest>很高兴你问起。有几件事你能帮我。</Dest>
+      <Dest>很高兴你问起。有几件事想请你帮忙。</Dest>
     </String>
     <String List="2">
       <EDID>[03000964]</EDID>
@@ -2087,7 +2087,7 @@ Love,
       <EDID>[03000946]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>No. I don&apos;t have any tasks for you right now. Why don&apos;t you take the rest of the day off? You deserve the break.</Source>
-      <Dest>没有。我现在没有任务交给你。不如你今天剩下的时间就休息吧？你该歇歇了。</Dest>
+      <Dest>没有。我现在没有任务交给你。今天剩下的时间你就休息吧。你该歇歇了。</Dest>
     </String>
     <String List="2">
       <EDID>[03000949]</EDID>
