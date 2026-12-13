@@ -2,6 +2,12 @@
   "_comment": "由 sync_translation.py 维护，请勿手改。记录上次确认时每个已翻译键的英文原文。",
   "sources": {
     "line:menu_translation/notification-tweaks:interface/translations/NotificationTweaks_ENGLISH.txt": {
+      "$NT_Align": "Alignment",
+      "$NT_AlignAuto": "Auto",
+      "$NT_AlignCenter": "Center",
+      "$NT_AlignLeft": "Left",
+      "$NT_AlignRight": "Right",
+      "$NT_AlignTip": "Auto: follows where the lines are placed in the layout editor (left third left, right third right, else centered).",
       "$NT_Background": "Background opacity",
       "$NT_CenterLocation": "Locations",
       "$NT_CenterQuest": "Quests",
