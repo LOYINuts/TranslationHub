@@ -155,13 +155,13 @@
       <EDID>belethorSisterQuest01RestartTopic</EDID>
       <REC>DIAL:FULL</REC>
       <Source>I have decided to help you find your sister.</Source>
-      <Dest>我决定帮你找回你的姐妹。</Dest>
+      <Dest>我决定帮你找回你的妹妹。</Dest>
     </String>
     <String List="0">
       <EDID>belethorSisterQuest01YsoldaTopic01</EDID>
       <REC>DIAL:FULL</REC>
       <Source>Belethor told me he sold you his sister.</Source>
-      <Dest>贝莱托尔告诉我，他把自己的姐妹卖给了你。</Dest>
+      <Dest>贝莱托尔告诉我，他把自己的妹妹卖给了你。</Dest>
     </String>
     <String List="0">
       <EDID>belethorSisterQuest01YsoldaTopic02</EDID>
@@ -179,7 +179,7 @@
       <EDID>belethorSisterQuest01MadranTopic01</EDID>
       <REC>DIAL:FULL</REC>
       <Source>Ysolda told me she sold you Belethor&apos;s sister.</Source>
-      <Dest>伊索尔达告诉我，她把贝莱托尔的姐妹卖给了你。</Dest>
+      <Dest>伊索尔达告诉我，她把贝莱托尔的妹妹卖给了你。</Dest>
     </String>
     <String List="0">
       <EDID>belethorSisterQuest01MadranTopic02Bribe</EDID>
@@ -191,7 +191,7 @@
       <EDID>belethorSisterQuest01MadranTopic02Persuade</EDID>
       <REC>DIAL:FULL</REC>
       <Source>Belethor really misses his sister. Can you show some compassion? (Persuade)</Source>
-      <Dest>贝莱托尔真的很想念他的姐妹。你就不能发发善心吗？（说服）</Dest>
+      <Dest>贝莱托尔真的很想念他的妹妹。你就不能发发善心吗？（说服）</Dest>
     </String>
     <String List="0">
       <EDID>belethorSisterQuest01MadranTopic02Intimidate</EDID>
@@ -245,7 +245,7 @@
       <EDID>belethorSisterQuest01BelethorEndTopic01</EDID>
       <REC>DIAL:FULL</REC>
       <Source>Belethor, I&apos;ve brought your sister back.</Source>
-      <Dest>贝莱托尔，我把你姐妹带回来了。</Dest>
+      <Dest>贝莱托尔，我把你妹妹带回来了。</Dest>
     </String>
     <String List="0">
       <EDID>belethorSisterQuest01BelethorNegotiateTopic</EDID>
@@ -605,7 +605,7 @@
       <EDID>belethorSisterQuest01</EDID>
       <REC>QUST:FULL</REC>
       <Source>Belethor&apos;s Sister</Source>
-      <Dest>贝莱托尔的姐妹</Dest>
+      <Dest>贝莱托尔的妹妹</Dest>
     </String>
     <String List="0">
       <EDID>belethorSisterQuest01</EDID>
@@ -1157,67 +1157,67 @@ Love,
       <EDID>belethorSisterQuest01</EDID>
       <REC id="0" idMax="10">QUST:CNAM</REC>
       <Source>Belethor told me he sold his sister &lt;alias=waifu&gt; for money and has asked me to get her back. Belethor told me he sold &lt;alias=waifu&gt; to Ysolda.</Source>
-      <Dest>贝莱托尔告诉我，他为了钱把自己的姐妹 &lt;alias=waifu&gt; 卖了，并请我把她找回来。贝莱托尔告诉我，他把 &lt;alias=waifu&gt; 卖给了伊索尔达。</Dest>
+      <Dest>贝莱托尔告诉我，他为了钱把自己的妹妹 &lt;alias=waifu&gt; 卖了，并请我把她找回来。贝莱托尔告诉我，他把 &lt;alias=waifu&gt; 卖给了伊索尔达。</Dest>
     </String>
     <String List="1">
       <EDID>belethorSisterQuest01</EDID>
       <REC id="1" idMax="10">QUST:CNAM</REC>
       <Source>Belethor told me he sold his sister &lt;alias=waifu&gt; for money and has asked me to get her back. Belethor told me he sold &lt;alias=waifu&gt; to Ysolda. Ysolda told me she sold &lt;alias=waifu&gt; to Ma&apos;dran.</Source>
-      <Dest>贝莱托尔告诉我，他为了钱把自己的姐妹 &lt;alias=waifu&gt; 卖了，并请我把她找回来。贝莱托尔告诉我，他把 &lt;alias=waifu&gt; 卖给了伊索尔达。伊索尔达告诉我，她把 &lt;alias=waifu&gt; 卖给了玛&apos;德兰。</Dest>
+      <Dest>贝莱托尔告诉我，他为了钱把自己的妹妹 &lt;alias=waifu&gt; 卖了，并请我把她找回来。贝莱托尔告诉我，他把 &lt;alias=waifu&gt; 卖给了伊索尔达。伊索尔达告诉我，她把 &lt;alias=waifu&gt; 卖给了玛&apos;德兰。</Dest>
     </String>
     <String List="1">
       <EDID>belethorSisterQuest01</EDID>
       <REC id="2" idMax="10">QUST:CNAM</REC>
       <Source>Belethor told me he sold his sister &lt;alias=waifu&gt; for money and has asked me to get her back. Belethor told me he sold &lt;alias=waifu&gt; to Ysolda. Ysolda told me she sold &lt;alias=waifu&gt; to Ma&apos;dran. Ma&apos;dran gave me a contract, I should read it.</Source>
-      <Dest>贝莱托尔告诉我，他为了钱把自己的姐妹 &lt;alias=waifu&gt; 卖了，并请我把她找回来。贝莱托尔告诉我，他把 &lt;alias=waifu&gt; 卖给了伊索尔达。伊索尔达告诉我，她把 &lt;alias=waifu&gt; 卖给了玛&apos;德兰。玛&apos;德兰给了我一份契约，我应该读一读。</Dest>
+      <Dest>贝莱托尔告诉我，他为了钱把自己的妹妹 &lt;alias=waifu&gt; 卖了，并请我把她找回来。贝莱托尔告诉我，他把 &lt;alias=waifu&gt; 卖给了伊索尔达。伊索尔达告诉我，她把 &lt;alias=waifu&gt; 卖给了玛&apos;德兰。玛&apos;德兰给了我一份契约，我应该读一读。</Dest>
     </String>
     <String List="1">
       <EDID>belethorSisterQuest01</EDID>
       <REC id="3" idMax="10">QUST:CNAM</REC>
       <Source>Belethor told me he sold his sister &lt;alias=waifu&gt; for money and has asked me to get her back. Belethor told me he sold &lt;alias=waifu&gt; to Ysolda. Ysolda told me she sold &lt;alias=waifu&gt; to Ma&apos;dran. Ma&apos;dran told me he sold &lt;alias=waifu&gt; to the bandits of &lt;alias=BanditLocation&gt;.</Source>
-      <Dest>贝莱托尔告诉我，他为了钱把自己的姐妹 &lt;alias=waifu&gt; 卖了，并请我把她找回来。贝莱托尔告诉我，他把 &lt;alias=waifu&gt; 卖给了伊索尔达。伊索尔达告诉我，她把 &lt;alias=waifu&gt; 卖给了玛&apos;德兰。玛&apos;德兰告诉我，他把 &lt;alias=waifu&gt; 卖给了 &lt;alias=BanditLocation&gt; 的强盗。</Dest>
+      <Dest>贝莱托尔告诉我，他为了钱把自己的妹妹 &lt;alias=waifu&gt; 卖了，并请我把她找回来。贝莱托尔告诉我，他把 &lt;alias=waifu&gt; 卖给了伊索尔达。伊索尔达告诉我，她把 &lt;alias=waifu&gt; 卖给了玛&apos;德兰。玛&apos;德兰告诉我，他把 &lt;alias=waifu&gt; 卖给了 &lt;alias=BanditLocation&gt; 的强盗。</Dest>
     </String>
     <String List="1">
       <EDID>belethorSisterQuest01</EDID>
       <REC id="4" idMax="10">QUST:CNAM</REC>
       <Source>Belethor told me he sold his sister &lt;alias=waifu&gt; for money and has asked me to get her back. Belethor told me he sold &lt;alias=waifu&gt; to Ysolda. Ysolda told me she sold &lt;alias=waifu&gt; to Ma&apos;dran. Ma&apos;dran told me he sold &lt;alias=waifu&gt; to the bandits of &lt;alias=BanditLocation&gt;. I learned the bandits&apos; journal that they sold &lt;alias=waifu&gt; to the necromancers of &lt;alias=NecromancerLocation&gt;.</Source>
-      <Dest>贝莱托尔告诉我，他为了钱把自己的姐妹 &lt;alias=waifu&gt; 卖了，并请我把她找回来。贝莱托尔告诉我，他把 &lt;alias=waifu&gt; 卖给了伊索尔达。伊索尔达告诉我，她把 &lt;alias=waifu&gt; 卖给了玛&apos;德兰。玛&apos;德兰告诉我，他把 &lt;alias=waifu&gt; 卖给了 &lt;alias=BanditLocation&gt; 的强盗。我从强盗的日记中得知，他们把 &lt;alias=waifu&gt; 卖给了 &lt;alias=NecromancerLocation&gt; 的死灵法师。</Dest>
+      <Dest>贝莱托尔告诉我，他为了钱把自己的妹妹 &lt;alias=waifu&gt; 卖了，并请我把她找回来。贝莱托尔告诉我，他把 &lt;alias=waifu&gt; 卖给了伊索尔达。伊索尔达告诉我，她把 &lt;alias=waifu&gt; 卖给了玛&apos;德兰。玛&apos;德兰告诉我，他把 &lt;alias=waifu&gt; 卖给了 &lt;alias=BanditLocation&gt; 的强盗。我从强盗的日记中得知，他们把 &lt;alias=waifu&gt; 卖给了 &lt;alias=NecromancerLocation&gt; 的死灵法师。</Dest>
     </String>
     <String List="1">
       <EDID>belethorSisterQuest01</EDID>
       <REC id="5" idMax="10">QUST:CNAM</REC>
       <Source>Belethor told me he sold his sister &lt;alias=waifu&gt; for money and has asked me to get her back. Belethor told me he sold &lt;alias=waifu&gt; to Ysolda. Ysolda told me she sold &lt;alias=waifu&gt; to Ma&apos;dran. Ma&apos;dran told me he sold &lt;alias=waifu&gt; to the bandits of &lt;alias=BanditLocation&gt;. I learned the bandits&apos; journal that they sold &lt;alias=waifu&gt; to the necromancers of &lt;alias=NecromancerLocation&gt;. I learned the necromancers&apos; journal that they sacrificed &lt;alias=waifu&gt; to the Ideal Masters.</Source>
-      <Dest>贝莱托尔告诉我，他为了钱把自己的姐妹 &lt;alias=waifu&gt; 卖了，并请我把她找回来。贝莱托尔告诉我，他把 &lt;alias=waifu&gt; 卖给了伊索尔达。伊索尔达告诉我，她把 &lt;alias=waifu&gt; 卖给了玛&apos;德兰。玛&apos;德兰告诉我，他把 &lt;alias=waifu&gt; 卖给了 &lt;alias=BanditLocation&gt; 的强盗。我从强盗的日记中得知，他们把 &lt;alias=waifu&gt; 卖给了 &lt;alias=NecromancerLocation&gt; 的死灵法师。我从死灵法师的日记中得知，他们已把 &lt;alias=waifu&gt; 献祭给了理想之主。</Dest>
+      <Dest>贝莱托尔告诉我，他为了钱把自己的妹妹 &lt;alias=waifu&gt; 卖了，并请我把她找回来。贝莱托尔告诉我，他把 &lt;alias=waifu&gt; 卖给了伊索尔达。伊索尔达告诉我，她把 &lt;alias=waifu&gt; 卖给了玛&apos;德兰。玛&apos;德兰告诉我，他把 &lt;alias=waifu&gt; 卖给了 &lt;alias=BanditLocation&gt; 的强盗。我从强盗的日记中得知，他们把 &lt;alias=waifu&gt; 卖给了 &lt;alias=NecromancerLocation&gt; 的死灵法师。我从死灵法师的日记中得知，他们已把 &lt;alias=waifu&gt; 献祭给了理想之主。</Dest>
     </String>
     <String List="1">
       <EDID>belethorSisterQuest01</EDID>
       <REC id="6" idMax="10">QUST:CNAM</REC>
       <Source>Belethor told me he sold his sister &lt;alias=waifu&gt; for money and has asked me to get her back. Belethor told me he sold &lt;alias=waifu&gt; to Ysolda. Ysolda told me she sold &lt;alias=waifu&gt; to Ma&apos;dran. Ma&apos;dran told me he sold &lt;alias=waifu&gt; to the bandits of &lt;alias=BanditLocation&gt;. I learned the bandits&apos; journal that they sold &lt;alias=waifu&gt; to the necromancers of &lt;alias=NecromancerLocation&gt;. I learned the necromancers&apos; journal that they sacrificed &lt;alias=waifu&gt; to the Ideal Masters. I found &lt;alias=waifu&gt; in the Soul Cairn; she told me to speak to Morven Stroud.</Source>
-      <Dest>贝莱托尔告诉我，他为了钱把自己的姐妹 &lt;alias=waifu&gt; 卖了，并请我把她找回来。贝莱托尔告诉我，他把 &lt;alias=waifu&gt; 卖给了伊索尔达。伊索尔达告诉我，她把 &lt;alias=waifu&gt; 卖给了玛&apos;德兰。玛&apos;德兰告诉我，他把 &lt;alias=waifu&gt; 卖给了 &lt;alias=BanditLocation&gt; 的强盗。我从强盗的日记中得知，他们把 &lt;alias=waifu&gt; 卖给了 &lt;alias=NecromancerLocation&gt; 的死灵法师。我从死灵法师的日记中得知，他们已把 &lt;alias=waifu&gt; 献祭给了理想之主。我在灵魂石冢找到了 &lt;alias=waifu&gt;；她让我去和莫尔文·斯特劳德谈谈。</Dest>
+      <Dest>贝莱托尔告诉我，他为了钱把自己的妹妹 &lt;alias=waifu&gt; 卖了，并请我把她找回来。贝莱托尔告诉我，他把 &lt;alias=waifu&gt; 卖给了伊索尔达。伊索尔达告诉我，她把 &lt;alias=waifu&gt; 卖给了玛&apos;德兰。玛&apos;德兰告诉我，他把 &lt;alias=waifu&gt; 卖给了 &lt;alias=BanditLocation&gt; 的强盗。我从强盗的日记中得知，他们把 &lt;alias=waifu&gt; 卖给了 &lt;alias=NecromancerLocation&gt; 的死灵法师。我从死灵法师的日记中得知，他们已把 &lt;alias=waifu&gt; 献祭给了理想之主。我在灵魂石冢找到了 &lt;alias=waifu&gt;；她让我去和莫尔文·斯特劳德谈谈。</Dest>
     </String>
     <String List="1">
       <EDID>belethorSisterQuest01</EDID>
       <REC id="7" idMax="10">QUST:CNAM</REC>
       <Source>Belethor told me he sold his sister &lt;alias=waifu&gt; for money and has asked me to get her back. Belethor told me he sold &lt;alias=waifu&gt; to Ysolda. Ysolda told me she sold &lt;alias=waifu&gt; to Ma&apos;dran. Ma&apos;dran told me he sold &lt;alias=waifu&gt; to the bandits of &lt;alias=BanditLocation&gt;. I learned the bandits&apos; journal that they sold &lt;alias=waifu&gt; to the necromancers of &lt;alias=NecromancerLocation&gt;. I learned the necromancers&apos; journal that they accidentally sacrificed &lt;alias=waifu&gt; to Morven Stroud, who asked me for 30 Soul Husks for her freedom.</Source>
-      <Dest>贝莱托尔告诉我，他为了钱把自己的姐妹 &lt;alias=waifu&gt; 卖了，并请我把她找回来。贝莱托尔告诉我，他把 &lt;alias=waifu&gt; 卖给了伊索尔达。伊索尔达告诉我，她把 &lt;alias=waifu&gt; 卖给了玛&apos;德兰。玛&apos;德兰告诉我，他把 &lt;alias=waifu&gt; 卖给了 &lt;alias=BanditLocation&gt; 的强盗。我从强盗的日记中得知，他们把 &lt;alias=waifu&gt; 卖给了 &lt;alias=NecromancerLocation&gt; 的死灵法师。我从死灵法师的日记中得知，他们意外地把 &lt;alias=waifu&gt; 献祭到了莫尔文·斯特劳德那里，他向我索要 30 个灵魂荚才肯放她自由。</Dest>
+      <Dest>贝莱托尔告诉我，他为了钱把自己的妹妹 &lt;alias=waifu&gt; 卖了，并请我把她找回来。贝莱托尔告诉我，他把 &lt;alias=waifu&gt; 卖给了伊索尔达。伊索尔达告诉我，她把 &lt;alias=waifu&gt; 卖给了玛&apos;德兰。玛&apos;德兰告诉我，他把 &lt;alias=waifu&gt; 卖给了 &lt;alias=BanditLocation&gt; 的强盗。我从强盗的日记中得知，他们把 &lt;alias=waifu&gt; 卖给了 &lt;alias=NecromancerLocation&gt; 的死灵法师。我从死灵法师的日记中得知，他们意外地把 &lt;alias=waifu&gt; 献祭到了莫尔文·斯特劳德那里，他向我索要 30 个灵魂荚才肯放她自由。</Dest>
     </String>
     <String List="1">
       <EDID>belethorSisterQuest01</EDID>
       <REC id="8" idMax="10">QUST:CNAM</REC>
       <Source>Belethor told me he sold his sister &lt;alias=waifu&gt; for money and has asked me to get her back. Belethor told me he sold &lt;alias=waifu&gt; to Ysolda. Ysolda told me she sold &lt;alias=waifu&gt; to Ma&apos;dran. Ma&apos;dran told me he sold &lt;alias=waifu&gt; to the bandits of &lt;alias=BanditLocation&gt;. I learned the bandits&apos; journal that they sold &lt;alias=waifu&gt; to the necromancers of &lt;alias=NecromancerLocation&gt;. I learned the necromancers&apos; journal that they accidentally sacrificed &lt;alias=waifu&gt; to Morven Stroud, from whom I bought &lt;alias=waifu&gt;&apos;s freedom with 30 Soul Husks.</Source>
-      <Dest>贝莱托尔告诉我，他为了钱把自己的姐妹 &lt;alias=waifu&gt; 卖了，并请我把她找回来。贝莱托尔告诉我，他把 &lt;alias=waifu&gt; 卖给了伊索尔达。伊索尔达告诉我，她把 &lt;alias=waifu&gt; 卖给了玛&apos;德兰。玛&apos;德兰告诉我，他把 &lt;alias=waifu&gt; 卖给了 &lt;alias=BanditLocation&gt; 的强盗。我从强盗的日记中得知，他们把 &lt;alias=waifu&gt; 卖给了 &lt;alias=NecromancerLocation&gt; 的死灵法师。我从死灵法师的日记中得知，他们意外地把 &lt;alias=waifu&gt; 献祭到了莫尔文·斯特劳德那里，我从他那里用 30 个灵魂荚买回了 &lt;alias=waifu&gt; 的自由。</Dest>
+      <Dest>贝莱托尔告诉我，他为了钱把自己的妹妹 &lt;alias=waifu&gt; 卖了，并请我把她找回来。贝莱托尔告诉我，他把 &lt;alias=waifu&gt; 卖给了伊索尔达。伊索尔达告诉我，她把 &lt;alias=waifu&gt; 卖给了玛&apos;德兰。玛&apos;德兰告诉我，他把 &lt;alias=waifu&gt; 卖给了 &lt;alias=BanditLocation&gt; 的强盗。我从强盗的日记中得知，他们把 &lt;alias=waifu&gt; 卖给了 &lt;alias=NecromancerLocation&gt; 的死灵法师。我从死灵法师的日记中得知，他们意外地把 &lt;alias=waifu&gt; 献祭到了莫尔文·斯特劳德那里，我从他那里用 30 个灵魂荚买回了 &lt;alias=waifu&gt; 的自由。</Dest>
     </String>
     <String List="1">
       <EDID>belethorSisterQuest01</EDID>
       <REC id="9" idMax="10">QUST:CNAM</REC>
       <Source>Belethor told me he sold his sister &lt;alias=waifu&gt; for money and has asked me to get her back. Belethor told me he sold &lt;alias=waifu&gt; to Ysolda. Ysolda told me she sold &lt;alias=waifu&gt; to Ma&apos;dran. Ma&apos;dran told me he sold &lt;alias=waifu&gt; to the bandits of &lt;alias=BanditLocation&gt;. I learned the bandits&apos; journal that they sold &lt;alias=waifu&gt; to the necromancers of &lt;alias=NecromancerLocation&gt;. I learned the necromancers&apos; journal that they accidentally sacrificed &lt;alias=waifu&gt; to Morven Stroud, from whom I bought &lt;alias=waifu&gt;&apos;s freedom with 30 Soul Husks.</Source>
-      <Dest>贝莱托尔告诉我，他为了钱把自己的姐妹 &lt;alias=waifu&gt; 卖了，并请我把她找回来。贝莱托尔告诉我，他把 &lt;alias=waifu&gt; 卖给了伊索尔达。伊索尔达告诉我，她把 &lt;alias=waifu&gt; 卖给了玛&apos;德兰。玛&apos;德兰告诉我，他把 &lt;alias=waifu&gt; 卖给了 &lt;alias=BanditLocation&gt; 的强盗。我从强盗的日记中得知，他们把 &lt;alias=waifu&gt; 卖给了 &lt;alias=NecromancerLocation&gt; 的死灵法师。我从死灵法师的日记中得知，他们意外地把 &lt;alias=waifu&gt; 献祭到了莫尔文·斯特劳德那里，我从他那里用 30 个灵魂荚买回了 &lt;alias=waifu&gt; 的自由。</Dest>
+      <Dest>贝莱托尔告诉我，他为了钱把自己的妹妹 &lt;alias=waifu&gt; 卖了，并请我把她找回来。贝莱托尔告诉我，他把 &lt;alias=waifu&gt; 卖给了伊索尔达。伊索尔达告诉我，她把 &lt;alias=waifu&gt; 卖给了玛&apos;德兰。玛&apos;德兰告诉我，他把 &lt;alias=waifu&gt; 卖给了 &lt;alias=BanditLocation&gt; 的强盗。我从强盗的日记中得知，他们把 &lt;alias=waifu&gt; 卖给了 &lt;alias=NecromancerLocation&gt; 的死灵法师。我从死灵法师的日记中得知，他们意外地把 &lt;alias=waifu&gt; 献祭到了莫尔文·斯特劳德那里，我从他那里用 30 个灵魂荚买回了 &lt;alias=waifu&gt; 的自由。</Dest>
     </String>
     <String List="1">
       <EDID>belethorSisterQuest01</EDID>
       <REC id="10" idMax="10">QUST:CNAM</REC>
       <Source>Belethor told me he sold his sister &lt;alias=waifu&gt; for money and has asked me to get her back. Belethor told me he sold &lt;alias=waifu&gt; to Ysolda. Ysolda told me she sold &lt;alias=waifu&gt; to Ma&apos;dran. Ma&apos;dran told me he sold &lt;alias=waifu&gt; to the bandits of &lt;alias=BanditLocation&gt;. I learned the bandits&apos; journal that they sold &lt;alias=waifu&gt; to the necromancers of &lt;alias=NecromancerLocation&gt;. I learned the necromancers&apos; journal that they accidentally sacrificed &lt;alias=waifu&gt; to Morven Stroud, from whom I bought &lt;alias=waifu&gt;&apos;s freedom with 30 Soul Husks. I returned &lt;alias=waifu&gt; to Belethor.</Source>
-      <Dest>贝莱托尔告诉我，他为了钱把自己的姐妹 &lt;alias=waifu&gt; 卖了，并请我把她找回来。贝莱托尔告诉我，他把 &lt;alias=waifu&gt; 卖给了伊索尔达。伊索尔达告诉我，她把 &lt;alias=waifu&gt; 卖给了玛&apos;德兰。玛&apos;德兰告诉我，他把 &lt;alias=waifu&gt; 卖给了 &lt;alias=BanditLocation&gt; 的强盗。我从强盗的日记中得知，他们把 &lt;alias=waifu&gt; 卖给了 &lt;alias=NecromancerLocation&gt; 的死灵法师。我从死灵法师的日记中得知，他们意外地把 &lt;alias=waifu&gt; 献祭到了莫尔文·斯特劳德那里，我从他那里用 30 个灵魂荚买回了 &lt;alias=waifu&gt; 的自由。我把 &lt;alias=waifu&gt; 送回了贝莱托尔身边。</Dest>
+      <Dest>贝莱托尔告诉我，他为了钱把自己的妹妹 &lt;alias=waifu&gt; 卖了，并请我把她找回来。贝莱托尔告诉我，他把 &lt;alias=waifu&gt; 卖给了伊索尔达。伊索尔达告诉我，她把 &lt;alias=waifu&gt; 卖给了玛&apos;德兰。玛&apos;德兰告诉我，他把 &lt;alias=waifu&gt; 卖给了 &lt;alias=BanditLocation&gt; 的强盗。我从强盗的日记中得知，他们把 &lt;alias=waifu&gt; 卖给了 &lt;alias=NecromancerLocation&gt; 的死灵法师。我从死灵法师的日记中得知，他们意外地把 &lt;alias=waifu&gt; 献祭到了莫尔文·斯特劳德那里，我从他那里用 30 个灵魂荚买回了 &lt;alias=waifu&gt; 的自由。我把 &lt;alias=waifu&gt; 送回了贝莱托尔身边。</Dest>
     </String>
     <String List="1">
       <EDID>belethorSisterQuest02</EDID>
@@ -1331,13 +1331,13 @@ Love,
       <EDID>[000E14E1]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Everything&apos;s for sale, my friend. Everything. If I had a sister, I&apos;d sell her in a second.</Source>
-      <Dest>什么都卖，朋友，什么都卖。如果我有个姐妹，我立马就把她卖了。</Dest>
+      <Dest>什么都卖，朋友，什么都卖。如果我有个妹妹，我立马就把她卖了。</Dest>
     </String>
     <String List="2">
       <EDID>[030008D1]</EDID>
       <REC id="0" idMax="1">INFO:NAM1</REC>
       <Source>Everything&apos;s for sale, my friend. Everything. If I had a sister, I&apos;d sell her in a second.</Source>
-      <Dest>什么都卖，朋友，什么都卖。如果我有个姐妹，我立马就把她卖了。</Dest>
+      <Dest>什么都卖，朋友，什么都卖。如果我有个妹妹，我立马就把她卖了。</Dest>
     </String>
     <String List="2">
       <EDID>[030008D1]</EDID>
@@ -1373,13 +1373,13 @@ Love,
       <EDID>[03000817]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Remember when I said &quot;if I had a sister, I&apos;d sell her in a second&quot;?</Source>
-      <Dest>还记得我说过“要是我有个姐妹，我立马就把她卖了”吗？</Dest>
+      <Dest>还记得我说过“要是我有个妹妹，我立马就把她卖了”吗？</Dest>
     </String>
     <String List="2">
       <EDID>[03000819]</EDID>
       <REC id="0" idMax="2">INFO:NAM1</REC>
       <Source>Well, I did have a sister... And, I am ashamed to say it, I did sell her.</Source>
-      <Dest>唉，我确实有过一个姐妹……而且，说来惭愧，我真的把她卖了。</Dest>
+      <Dest>唉，我确实有过一个妹妹……而且，说来惭愧，我真的把她卖了。</Dest>
     </String>
     <String List="2">
       <EDID>[03000819]</EDID>
@@ -1391,13 +1391,13 @@ Love,
       <EDID>[03000819]</EDID>
       <REC id="2" idMax="2">INFO:NAM1</REC>
       <Source>I know you are very capable and heroic, so will you find it in your heart to help a desperate brother reunite with his beloved sister?</Source>
-      <Dest>我知道你很有本事，又有一副侠义心肠，能不能发发善心，帮一个走投无路的哥哥和他心爱的姐妹团聚？</Dest>
+      <Dest>我知道你很有本事，又有一副侠义心肠，能不能发发善心，帮一个走投无路的哥哥和他心爱的妹妹团聚？</Dest>
     </String>
     <String List="2">
       <EDID>[0300081D]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Great! You should talk to Ysolda first; that&apos;s whom I sold my sister to.</Source>
-      <Dest>太好了！你先去和伊索尔达谈谈，我就是把姐妹卖给了她。</Dest>
+      <Dest>太好了！你先去和伊索尔达谈谈，我就是把妹妹卖给了她。</Dest>
     </String>
     <String List="2">
       <EDID>[0300081C]</EDID>
@@ -1517,7 +1517,7 @@ Love,
       <EDID>[03000858]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Once again, thank you so much for your help reuniting me with my sister.</Source>
-      <Dest>再次感谢你帮我和姐妹团聚。</Dest>
+      <Dest>再次感谢你帮我和妹妹团聚。</Dest>
     </String>
     <String List="2">
       <EDID>[0300085B]</EDID>
@@ -1763,7 +1763,7 @@ Love,
       <EDID>[030008BD]</EDID>
       <REC id="0" idMax="1">INFO:NAM1</REC>
       <Source>I don&apos;t know what madness has gotten into my sister&apos;s head, but thank you for stopping it.</Source>
-      <Dest>我不知道我姐妹脑子里进了什么邪，但谢谢你阻止了她。</Dest>
+      <Dest>我不知道我妹妹脑子里进了什么邪，但谢谢你阻止了她。</Dest>
     </String>
     <String List="2">
       <EDID>[030008BD]</EDID>
