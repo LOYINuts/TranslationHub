@@ -215,7 +215,7 @@
       <EDID>belethorSisterQuest01MorvenStartTopic02</EDID>
       <REC>DIAL:FULL</REC>
       <Source>You&apos;re a ghost! What do you need her to help you with anyways?</Source>
-      <Dest>你是鬼魂！再说了，你到底要她帮你做什么？</Dest>
+      <Dest>你都是个鬼魂了！再说了，你到底要她帮你做什么？</Dest>
     </String>
     <String List="0">
       <EDID>belethorSisterQuest01MorvenStartTopic03</EDID>
@@ -257,13 +257,13 @@
       <EDID>belethorSisterQuest01BelethorNegotiateTopicP</EDID>
       <REC>DIAL:FULL</REC>
       <Source>You&apos;re paying me less than what I spent on this quest. (Persuade)</Source>
-      <Dest>你付给我的还比不上我为这趟任务花掉的钱。（说服）</Dest>
+      <Dest>你给我的报酬，还不够我跑这趟任务的花销。（说服）</Dest>
     </String>
     <String List="0">
       <EDID>belethorSisterQuest01BelethorNegotiateTopicI</EDID>
       <REC>DIAL:FULL</REC>
       <Source>I just went to Oblivion and back. Is it wise to skimp on me? (Intimidate)</Source>
-      <Dest>我可是刚从湮灭走了一遭回来。你确定要在我的报酬上省钱？（威吓）</Dest>
+      <Dest>我可是刚从湮灭走了一遭回来。你确定要在我身上抠这点钱？（威吓）</Dest>
     </String>
     <String List="0">
       <EDID>belethorSisterQuest01BelethorNegotiateTopicN</EDID>
@@ -353,7 +353,7 @@
       <EDID>belethorSisterQuest02YsoldaTopic03P</EDID>
       <REC>DIAL:FULL</REC>
       <Source>Belethor barely pays dividends. these shares are worthless. 500 gold. (Persuade)</Source>
-      <Dest>贝莱托尔几乎从不分红，这些股份根本不值钱。500 金币。（说服）</Dest>
+      <Dest>贝莱托尔分红少得可怜，这些股份根本不值钱。500 金币。（说服）</Dest>
     </String>
     <String List="0">
       <EDID>belethorSisterQuest02YsoldaTopic03I</EDID>
@@ -389,7 +389,7 @@
       <EDID>belethorSisterQuest02OthersTopic03P</EDID>
       <REC>DIAL:FULL</REC>
       <Source>Belethor barely pays dividends. these shares are worthless. 500 gold. (Persuade)</Source>
-      <Dest>贝莱托尔几乎从不分红，这些股份根本不值钱。500 金币。（说服）</Dest>
+      <Dest>贝莱托尔分红少得可怜，这些股份根本不值钱。500 金币。（说服）</Dest>
     </String>
     <String List="0">
       <EDID>belethorSisterQuest02MiddleTopic</EDID>
@@ -437,7 +437,7 @@
       <EDID>belethorSisterStoreQuestStoreTopic</EDID>
       <REC>DIAL:FULL</REC>
       <Source>Can you hold on to my stock certificates for me for safekeeping?</Source>
-      <Dest>你能帮我保管我的股票凭证吗？</Dest>
+      <Dest>你能帮我把股票凭证保管起来吗？</Dest>
     </String>
     <String List="0">
       <EDID>belethorSisterQuest01EndTopic02</EDID>
@@ -527,7 +527,7 @@
       <EDID>belethorSisterQuestDeliveryStartTopicYsolda</EDID>
       <REC>DIAL:FULL</REC>
       <Source>Tusks? Why does Ysolda need tusks?</Source>
-      <Dest>长牙？伊索尔达要长牙做什么？</Dest>
+      <Dest>兽牙？伊索尔达要兽牙做什么？</Dest>
     </String>
     <String List="0">
       <EDID>belethorSisterQuestDeliveryMiddleTopic</EDID>
@@ -587,7 +587,7 @@
       <EDID>belethorSisterQuest01SoulCairnTopic02</EDID>
       <REC>DIAL:FULL</REC>
       <Source>How you were able to enter the Soul Cairn while still alive?</Source>
-      <Dest>你是怎么活着进入灵魂石冢的？</Dest>
+      <Dest>你到底是怎么活着进入灵魂石冢的？</Dest>
     </String>
     <String List="0">
       <EDID>belethorSisterQuest01SoulCairnTopic01</EDID>
@@ -919,7 +919,7 @@ I delivered the &lt;alias=waifu&gt; through the portal as the promised sacrifice
 那个该死的长舌妇莫尔特瓦又在背后说我坏话。她总是想方设法贬低我这个首领，说我是只会复活僵尸的三流召唤法师。我要给她点教训：我恰好跟一些死灵法师混过几年，学了几手关于灵魂石冢的把戏。走着瞧吧，莫尔特瓦。我要让你把说过的话吞回去，你等着。
 [pagebreak]
 周一
-我向灵魂石冢伸出意识，一个声音低语着回应了我。这一定是我研究过的理想之主。我问那声音，我们能否做交易，它回答“可以”。我提出献上我们新得的“管家”，作为交换，那声音许诺给我“一份厚礼：灵魂石冢中无价的收获”。理想之主指的想必是灵魂，毕竟在灵魂石冢里，除了灵魂它们还能收获什么？一番讨价还价之后，我们定下了最终契约：我交出管家，换取 20 份这样的“收获”。真不敢相信我谈成了这么划算的买卖。
+我将意识探入灵魂石冢，一个声音低语着回应了我。这一定是我研究过的理想之主。我问那声音，我们能否做交易，它回答“可以”。我提出献上我们新得的“管家”，作为交换，那声音许诺给我“一份厚礼：灵魂石冢中无价的收获”。理想之主指的想必是灵魂，毕竟在灵魂石冢里，除了灵魂它们还能收获什么？一番讨价还价之后，我们定下了最终契约：我交出管家，换取 20 份这样的“收获”。真不敢相信我谈成了这么划算的买卖。
 [pagebreak]
 周二
 我按约定把 &lt;alias=waifu&gt; 当作祭品从传送门送了过去，可换回来的却只有一堆海绵似的、植物般的“灵魂荚”。这些东西对我有什么用？还没等我提出异议，交易就已完成，管家也被卷入了灵魂石冢。我是不是被骗了？这件事绝不能对莫尔特瓦走漏半点风声。要是让她知道了，我这辈子都别想安生。
@@ -940,7 +940,7 @@ We&apos;ve had enough of &lt;alias=waifu&gt; and her obsessive cleanliness. The 
 Day 24
 We bid farewell to &lt;alias=waifu&gt;, our housekeeper-turned-nightmare. The warlocks now have her, and we hope to never cross paths with her again. Our lair will return to its beloved dishevelled state.&lt;/font&gt;</Source>
       <Dest>&lt;font face=&quot;$HandwrittenFont&quot;  size=&quot;19&quot;&gt;第 0 天
-今天我们这群强盗截住了一支卡吉特商队，领头的是一头名叫玛&apos;德兰的狡猾猫咪。我们索要他们的财物，玛&apos;德兰却提出了一桩古怪的交易：用一名管家换取他们的自由。有何不可？我们的巢穴已经开始臭气熏天了。
+今天我们这群强盗截住了一支卡吉特商队，领头的是一只名叫玛&apos;德兰的狡猾猫咪。我们索要他们的财物，玛&apos;德兰却提出了一桩古怪的交易：用一名管家换取他们的自由。有何不可？我们的巢穴已经开始臭气熏天了。
 [pagebreak]
 第 12 天
 那位管家 &lt;alias=waifu&gt; 简直是个噩梦。她对干净的要求没完没了。我们被迫把每个犄角旮旯都擦洗干净，哪怕沾上一点灰尘她也要训斥我们。这日子越来越让人受不了。
@@ -994,7 +994,7 @@ Belethor&apos;s General Goods
 &lt;font size=&quot;13&quot;&gt;
 条款与条件：
 
-1. 所有权：本股票凭证持有人有权享有贝莱托尔杂货店百分之十（10%）的所有权股份。该股份赋予持有人获得公司百分之十（10%）利润与资产的权利。
+1. 所有权：本股票凭证持有人有权享有贝莱托尔杂货店百分之十（10%）的股权。该股权赋予持有人获得公司百分之十（10%）利润与资产的权利。
 2. 表决权：持有人有权在股东大会及涉及公司经营决策的过程中，按其持股比例行使表决权。
 3. 分红：持有人有权获得贝莱托尔杂货店宣布的任何分红的百分之十（10%），依照公司的分红政策发放。
 4. 可转让性：本股票凭证经适当背书并交出实体凭证后即可转让。所有权转让应由公司登记处正式记录。
@@ -1056,7 +1056,7 @@ Belethor&apos;s General Goods
 &lt;font size=&quot;13&quot;&gt;
 条款与条件：
 
-1. 所有权：本股票凭证持有人有权享有贝莱托尔杂货店百分之十（10%）的所有权股份。该股份赋予持有人获得公司百分之十（10%）利润与资产的权利。
+1. 所有权：本股票凭证持有人有权享有贝莱托尔杂货店百分之十（10%）的股权。该股权赋予持有人获得公司百分之十（10%）利润与资产的权利。
 2. 表决权：持有人有权在股东大会及涉及公司经营决策的过程中，按其持股比例行使表决权。
 3. 分红：持有人有权获得贝莱托尔杂货店宣布的任何分红的百分之十（10%），依照公司的分红政策发放。
 4. 可转让性：本股票凭证经适当背书并交出实体凭证后即可转让。所有权转让应由公司登记处正式记录。
@@ -1118,7 +1118,7 @@ Belethor&apos;s General Goods
 &lt;font size=&quot;13&quot;&gt;
 条款与条件：
 
-1. 所有权：本股票凭证持有人有权享有贝莱托尔杂货店百分之十（10%）的所有权股份。该股份赋予持有人获得公司百分之十（10%）利润与资产的权利。
+1. 所有权：本股票凭证持有人有权享有贝莱托尔杂货店百分之十（10%）的股权。该股权赋予持有人获得公司百分之十（10%）利润与资产的权利。
 2. 表决权：持有人有权在股东大会及涉及公司经营决策的过程中，按其持股比例行使表决权。
 3. 分红：持有人有权获得贝莱托尔杂货店宣布的任何分红的百分之十（10%），依照公司的分红政策发放。
 4. 可转让性：本股票凭证经适当背书并交出实体凭证后即可转让。所有权转让应由公司登记处正式记录。
@@ -1247,13 +1247,13 @@ Love,
       <EDID>belethorSisterQuest02</EDID>
       <REC id="4" idMax="5">QUST:CNAM</REC>
       <Source>&lt;alias=waifu&gt; has a plan to gain majority ownership of Belethor&apos;s General Goods. I bought shares from Ysolda, Hulda, and Nazeem like &lt;alias=waifu&gt; requested. After holding a shareholders&apos; meeting between Belethor, &lt;alias=waifu&gt;, and me, we elected &lt;alias=waifu&gt; as the new store manager of Belethor&apos;s General Goods.</Source>
-      <Dest>&lt;alias=waifu&gt; 有一个计划，想取得贝莱托尔杂货店的多数股权。我已按 &lt;alias=waifu&gt; 的要求，从伊索尔达、胡尔达和纳奇姆手中买下了股份。在贝莱托尔、&lt;alias=waifu&gt; 和我之间召开股东大会后，我们推选 &lt;alias=waifu&gt; 成为贝莱托尔杂货店的新任店主。</Dest>
+      <Dest>&lt;alias=waifu&gt; 有一个计划，想取得贝莱托尔杂货店的多数股权。我已按 &lt;alias=waifu&gt; 的要求，从伊索尔达、胡尔达和纳奇姆手中买下了股份。在贝莱托尔、&lt;alias=waifu&gt; 和我之间召开股东大会后，我们推选 &lt;alias=waifu&gt; 成为贝莱托尔杂货店的新任店长。</Dest>
     </String>
     <String List="1">
       <EDID>belethorSisterQuest02</EDID>
       <REC id="5" idMax="5">QUST:CNAM</REC>
       <Source>&lt;alias=waifu&gt; has a plan to gain majority ownership of Belethor&apos;s General Goods. I bought shares from Ysolda, Hulda, and Nazeem like &lt;alias=waifu&gt; requested. After holding a shareholders&apos; meeting between Belethor, &lt;alias=waifu&gt;, and me, we elected for Belethor to remain as the store manager of Belethor&apos;s General Goods.</Source>
-      <Dest>&lt;alias=waifu&gt; 有一个计划，想取得贝莱托尔杂货店的多数股权。我已按 &lt;alias=waifu&gt; 的要求，从伊索尔达、胡尔达和纳奇姆手中买下了股份。在贝莱托尔、&lt;alias=waifu&gt; 和我之间召开股东大会后，我们推选贝莱托尔继续担任贝莱托尔杂货店的店主。</Dest>
+      <Dest>&lt;alias=waifu&gt; 有一个计划，想取得贝莱托尔杂货店的多数股权。我已按 &lt;alias=waifu&gt; 的要求，从伊索尔达、胡尔达和纳奇姆手中买下了股份。在贝莱托尔、&lt;alias=waifu&gt; 和我之间召开股东大会后，我们推选贝莱托尔继续担任贝莱托尔杂货店的店长。</Dest>
     </String>
     <String List="1">
       <EDID>belethorSisterQuestFetch</EDID>
@@ -1295,7 +1295,7 @@ Love,
       <EDID>belethorSisterQuestDelivery</EDID>
       <REC id="2" idMax="3">QUST:CNAM</REC>
       <Source>&lt;alias=waifu&gt; asked me to make a delivery to &lt;alias=npc&gt;. I completed the delivery. I should return to &lt;alias=waifu&gt;.</Source>
-      <Dest>&lt;alias=waifu&gt; 让我送一批货给 &lt;alias=npc&gt;。我已经完成了送货。我应该回去找 &lt;alias=waifu&gt;。</Dest>
+      <Dest>&lt;alias=waifu&gt; 让我送一批货给 &lt;alias=npc&gt;。货已经送到了。我应该回去找 &lt;alias=waifu&gt;。</Dest>
     </String>
     <String List="1">
       <EDID>belethorSisterQuestDelivery</EDID>
@@ -1331,13 +1331,13 @@ Love,
       <EDID>[000E14E1]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Everything&apos;s for sale, my friend. Everything. If I had a sister, I&apos;d sell her in a second.</Source>
-      <Dest>什么都卖，朋友，什么都卖。如果我有个妹妹，我立马就把她卖了。</Dest>
+      <Dest>什么都卖，朋友，什么都卖。要是我有个妹妹，我立马就把她卖了。</Dest>
     </String>
     <String List="2">
       <EDID>[030008D1]</EDID>
       <REC id="0" idMax="1">INFO:NAM1</REC>
       <Source>Everything&apos;s for sale, my friend. Everything. If I had a sister, I&apos;d sell her in a second.</Source>
-      <Dest>什么都卖，朋友，什么都卖。如果我有个妹妹，我立马就把她卖了。</Dest>
+      <Dest>什么都卖，朋友，什么都卖。要是我有个妹妹，我立马就把她卖了。</Dest>
     </String>
     <String List="2">
       <EDID>[030008D1]</EDID>
@@ -1379,7 +1379,7 @@ Love,
       <EDID>[03000819]</EDID>
       <REC id="0" idMax="2">INFO:NAM1</REC>
       <Source>Well, I did have a sister... And, I am ashamed to say it, I did sell her.</Source>
-      <Dest>唉，我确实有过一个妹妹……而且，说来惭愧，我真的把她卖了。</Dest>
+      <Dest>唉，我确实有个妹妹……而且，说来惭愧，我真的把她卖了。</Dest>
     </String>
     <String List="2">
       <EDID>[03000819]</EDID>
@@ -1439,7 +1439,7 @@ Love,
       <EDID>[03000836]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Either way, I work for Morven now. If you want me to come with you, you&apos;ll need to work something out with him.</Source>
-      <Dest>不管是为什么，我现在替莫尔文做事。你要想让我跟你走，就得和他谈妥。</Dest>
+      <Dest>不管怎样，我现在替莫尔文做事。你要想让我跟你走，就得和他谈妥。</Dest>
     </String>
     <String List="2">
       <EDID>[03000839]</EDID>
@@ -1511,7 +1511,7 @@ Love,
       <EDID>[03000850]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Yes... A most generous reward!</Source>
-      <Dest>对……一份极其丰厚的报酬！</Dest>
+      <Dest>对……真是份慷慨至极的报酬！</Dest>
     </String>
     <String List="2">
       <EDID>[03000858]</EDID>
@@ -1679,7 +1679,7 @@ Love,
       <EDID>[030008A0]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>We are having a shareholders&apos; meeting. We&apos;re electing a new manager for the store.</Source>
-      <Dest>我们正在召开股东大会。我们要为店铺选出一位新店主。</Dest>
+      <Dest>我们正在召开股东大会。我们要为店铺选出一位新店长。</Dest>
     </String>
     <String List="2">
       <EDID>[030008A2]</EDID>
@@ -1703,13 +1703,13 @@ Love,
       <EDID>[030008AB]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>If that&apos;s the case, I vote for myself. I should retain my position as store manager.</Source>
-      <Dest>既然如此，我投我自己一票。我应该保住我店主的位子。</Dest>
+      <Dest>既然如此，我投我自己一票。我应该保住我店长的位子。</Dest>
     </String>
     <String List="2">
       <EDID>[030008AD]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>And I think the store manager should be me.</Source>
-      <Dest>而我认为店主应该由我来当。</Dest>
+      <Dest>而我认为店长应该由我来当。</Dest>
     </String>
     <String List="2">
       <EDID>[030008B0]</EDID>
@@ -1793,7 +1793,7 @@ Love,
       <EDID>[03000801]</EDID>
       <REC id="3" idMax="4">INFO:NAM1</REC>
       <Source>And as my first official act as store manager of Belethor&apos;s General Goods, I&apos;m giving you your first dividend payment, from this week&apos;s earnings.</Source>
-      <Dest>作为我担任贝莱托尔杂货店店主后的第一个正式举动，我把本周收益里的第一笔分红发给你。</Dest>
+      <Dest>作为我出任贝莱托尔杂货店店长后的第一项正式举措，我把本周收益里的第一笔分红发给你。</Dest>
     </String>
     <String List="2">
       <EDID>[03000801]</EDID>
@@ -1919,7 +1919,7 @@ Love,
       <EDID>[030008DA]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>This and that, knicks and knacks, odds and ends, bits and bobs. All for you. Take a look.</Source>
-      <Dest>杂七杂八、零零碎碎、大大小小，应有尽有。全是为了你备的，看看吧。</Dest>
+      <Dest>杂七杂八、零零碎碎、大大小小，应有尽有。全是给你备的，看看吧。</Dest>
     </String>
     <String List="2">
       <EDID>[03000973]</EDID>
@@ -2033,7 +2033,7 @@ Love,
       <EDID>[0300092A]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Arcadia, the alchemist, recently ordered an alembic from us. Can you deliver it to her at Arcadia&apos;s Cauldron?</Source>
-      <Dest>炼金术士阿尔凯迪雅最近从我们这儿订了一台蒸馏器。你能送到她的阿尔凯迪雅之釜吗？</Dest>
+      <Dest>炼金术士阿尔凯迪雅最近从我们这儿订了一台蒸馏器。你能送到阿尔凯迪雅之釜交给她吗？</Dest>
     </String>
     <String List="2">
       <EDID>[0300092B]</EDID>
@@ -2069,7 +2069,7 @@ Love,
       <EDID>[03000945]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>I&apos;m glad you asked. There are a few things you can help me with.</Source>
-      <Dest>很高兴你开口。有几件事你能帮我。</Dest>
+      <Dest>很高兴你问起。有几件事你能帮我。</Dest>
     </String>
     <String List="2">
       <EDID>[03000964]</EDID>
