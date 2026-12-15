@@ -1,0 +1,64 @@
+unit UserScript;
+
+// Replace TARGET and TRANSFILE before running.
+// TRANSFILE contains {"entries":[{"path":"...","translation":"..."}]}.
+const
+  TARGET = 'TARGET_PLUGIN.esp';
+  TRANSFILE = 'C:\Temp\xedit-translations.json';
+
+var
+  map: TJsonObject;
+  cnt: integer;
+
+procedure Scan(e: IInterface);
+var
+  i, dt: integer;
+  p: string;
+begin
+  dt := DefType(e);
+  if (dt = dtLString) or (dt = dtLenString) then begin
+    p := PathName(e);
+    if map.Contains(p) then begin
+      SetEditValue(e, map.S[p]);
+      Inc(cnt);
+    end;
+  end;
+  for i := 0 to Pred(ElementCount(e)) do
+    Scan(ElementByIndex(e, i));
+end;
+
+function Initialize: integer;
+var
+  j: TJsonObject;
+  arr: TJsonArray;
+  i: integer;
+begin
+  map := TJsonObject.Create;
+  j := TJsonObject.Create;
+  try
+    j.LoadFromFile(TRANSFILE);
+    arr := j.A['entries'];
+    for i := 0 to Pred(arr.Count) do
+      map.S[arr.O[i].S['path']] := arr.O[i].S['translation'];
+  finally
+    j.Free;
+  end;
+  cnt := 0;
+  Result := 0;
+end;
+
+function Process(e: IInterface): integer;
+begin
+  Result := 0;
+  if not SameText(GetFileName(GetFile(e)), TARGET) then Exit;
+  Scan(e);
+end;
+
+function Finalize: integer;
+begin
+  map.Free;
+  AddMessage('TRANSLATED ' + IntToStr(cnt));
+  Result := 0;
+end;
+
+end.

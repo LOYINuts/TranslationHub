@@ -2,7 +2,7 @@
 
 英文源文件是全部输入，`translations.json` 是唯一可编辑源；产物与英文源只读，
 `.translations.source.json` 由 `sync_translation.py` 维护。风格见 `game-translation`，
-字段、编码与 `upstream` 见 `translation-io`。
+字段、编码与 `upstream` 见 `translation-io`。ESP/ESL 的 xEdit 字符串导入导出见 `xedit-esp`。
 
 ## 翻译一个模组
 
