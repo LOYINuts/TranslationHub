@@ -11,8 +11,8 @@ Run ``uv run build_provenance_fomod.py --build``. The builder:
      external masters, and the extracted Provenance ESPs.
   3. Runs one xEdit script that writes the translations from
      ``translations.zh.json`` into the staged ESPs and verifies the counts.
-  4. Copies the translated ESPs into the FOMOD output tree, writes fomod XML,
-     and creates the final 7z archive.
+  4. Copies the translated ESPs and Apprentice trait text into the FOMOD output
+     tree, writes fomod XML, and creates the final 7z archive.
 """
 
 from __future__ import annotations
@@ -33,6 +33,7 @@ PROJECT = HERE / "other_translation" / "provenance"
 MANIFEST = PROJECT / "manifest.json"
 UNITS = PROJECT / "units.json"
 TRANSLATIONS = PROJECT / "translations.zh.json"
+APP_TRAITS = PROJECT / "app_traits.zh.json"
 
 
 def load_json(path: Path):
@@ -164,7 +165,8 @@ function Initialize: integer;
 var
   j: TJsonObject;
   arr: TJsonArray;
-  i: integer;
+  i, k: integer;
+  f: IInterface;
 begin
   map := TJsonObject.Create;
   j := TJsonObject.Create;
@@ -179,14 +181,13 @@ begin
   seen := 0;
   matched := 0;
   mismatch := 0;
+  for i := 0 to Pred(FileCount) do begin
+    f := FileByIndex(i);
+    if IsTarget(GetFileName(f)) then
+      for k := 0 to Pred(RecordCount(f)) do
+        Scan(RecordByIndex(f, k));
+  end;
   Result := 0;
-end;
-
-function Process(e: IInterface): integer;
-begin
-  Result := 0;
-  if not IsTarget(GetFileName(GetFile(e))) then Exit;
-  Scan(e);
 end;
 
 function Finalize: integer;
@@ -234,6 +235,33 @@ def write_import_json(units: list[dict], translations: dict, path: Path) -> None
     )
 
 
+def write_app_traits(extracted: Path, root: Path, app_traits: dict) -> None:
+    mapping = app_traits.get("values", {})
+    used: set[str] = set()
+    for variant in ("apprentice-simons-cut", "apprentice-standard"):
+        src = extracted / "patches" / variant / "SKSE" / "Plugins" / "app_traits.json"
+        if not src.exists():
+            raise SystemExit(f"解压目录缺少 {src}")
+        items = json.loads(src.read_text(encoding="utf-8-sig"))
+        for item in items:
+            key = item["UniqueKey"]
+            translated = mapping.get(key)
+            if translated is None:
+                raise SystemExit(f"app_traits.zh.json 缺少 {key}")
+            item["Name"] = translated["Name"]
+            item["Description"] = translated["Description"]
+            used.add(key)
+        dst = root / "patches" / variant / "SKSE" / "Plugins" / "app_traits.json"
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        dst.write_text(
+            json.dumps(items, ensure_ascii=False, indent=2) + "\n",
+            encoding="utf-8",
+        )
+    unused = sorted(set(mapping) - used)
+    if unused:
+        raise SystemExit(f"app_traits.zh.json 存在未使用的键：{unused}")
+
+
 def type_required(name: str) -> str:
     return (
         "\t\t\t\t\t\t\t<typeDescriptor>\n"
@@ -274,6 +302,41 @@ def type_dependency(
         lines.append("\t\t\t\t\t\t\t\t\t\t</pattern>")
     lines.extend(
         [
+            "\t\t\t\t\t\t\t\t\t</patterns>",
+            "\t\t\t\t\t\t\t\t</dependencyType>",
+            "\t\t\t\t\t\t\t</typeDescriptor>",
+        ]
+    )
+    return "\n".join(lines)
+
+
+def apprentice_dependency(simons_cut: bool) -> str:
+    lines = [
+        "\t\t\t\t\t\t\t<typeDescriptor>",
+        "\t\t\t\t\t\t\t\t<dependencyType>",
+        '\t\t\t\t\t\t\t\t\t<defaultType name="Optional"/>',
+        "\t\t\t\t\t\t\t\t\t<patterns>",
+        "\t\t\t\t\t\t\t\t\t\t<pattern>",
+        '\t\t\t\t\t\t\t\t\t\t\t<dependencies operator="And">',
+        '\t\t\t\t\t\t\t\t\t\t\t\t<fileDependency file="Apprentice.esp" state="Active"/>',
+    ]
+    if simons_cut:
+        lines.append('\t\t\t\t\t\t\t\t\t\t\t\t<dependencies operator="Or">')
+        for name in ("BladeAndBlunt.esp", "Pilgrim.esp", "Gourmet.esp"):
+            lines.append(
+                f'\t\t\t\t\t\t\t\t\t\t\t\t\t<fileDependency file="{name}" state="Active"/>'
+            )
+        lines.append("\t\t\t\t\t\t\t\t\t\t\t\t</dependencies>")
+    else:
+        for name in ("BladeAndBlunt.esp", "Pilgrim.esp", "Gourmet.esp"):
+            lines.append(
+                f'\t\t\t\t\t\t\t\t\t\t\t\t<fileDependency file="{name}" state="Missing"/>'
+            )
+    lines.extend(
+        [
+            "\t\t\t\t\t\t\t\t\t\t\t</dependencies>",
+            '\t\t\t\t\t\t\t\t\t\t\t<type name="Recommended"/>',
+            "\t\t\t\t\t\t\t\t\t\t</pattern>",
             "\t\t\t\t\t\t\t\t\t</patterns>",
             "\t\t\t\t\t\t\t\t</dependencyType>",
             "\t\t\t\t\t\t\t</typeDescriptor>",
@@ -386,7 +449,7 @@ def write_module_config(root: Path, manifest: dict) -> None:
     group_apprentice = [
         render_plugin(
             "None（不安装）",
-            "不安装 Apprentice - A Class Overhaul 整合补丁的 ESP 汉化。",
+            "不安装 Apprentice - A Class Overhaul 整合补丁的 ESP 与特性文本汉化。",
             [],
             type_dependency(
                 "Recommended",
@@ -395,13 +458,17 @@ def write_module_config(root: Path, manifest: dict) -> None:
             {"opt_apprentice": "Off"},
         ),
         render_plugin(
-            "Apprentice 补丁",
-            "Apprentice - A Class Overhaul 整合 ESP 汉化（Provenance - Apprentice.esp，同时适用于 Simon's Cut 与 Standard 变体）。请确保原版对应选项已安装。",
-            [("patches/apprentice", 3)],
-            type_dependency(
-                "Optional",
-                [("And", [("file", "Apprentice.esp")], "Recommended")],
-            ),
+            "Apprentice 补丁（Simon's Cut）",
+            "Apprentice - A Class Overhaul 整合汉化（Provenance - Apprentice.esp + Simon's Cut 版 app_traits.json，32 项特性）。若安装 Apprentice 时启用了 Simon's Cut（Simonrim 套件），请选此项。",
+            [("patches/apprentice", 3), ("patches/apprentice-simons-cut", 4)],
+            apprentice_dependency(True),
+            {"opt_apprentice": "On"},
+        ),
+        render_plugin(
+            "Apprentice 补丁（Standard）",
+            "Apprentice - A Class Overhaul 整合汉化（Provenance - Apprentice.esp + Standard 版 app_traits.json，27 项特性）。若安装 Apprentice 时未勾选 Simon's Cut，请选此项。",
+            [("patches/apprentice", 3), ("patches/apprentice-standard", 4)],
+            apprentice_dependency(False),
             {"opt_apprentice": "On"},
         ),
     ]
@@ -550,7 +617,7 @@ def write_info(root: Path, manifest: dict) -> None:
         "\t<Author>LOYINuts</Author>\n"
         f"\t<Version>{escape(manifest['version'])}</Version>\n"
         "\t<Website>https://github.com/Akryllic/Provenance</Website>\n"
-        "\t<Description>Provenance - A Race Overhaul 简体中文 ESP 汉化。请先安装原版模组，再用本汉化覆盖对应 ESP。</Description>\n"
+        "\t<Description>Provenance - A Race Overhaul 简体中文 ESP 与 Apprentice 特性文本汉化。请先安装原版模组，再用本汉化覆盖对应文件。</Description>\n"
         "</fomod>\n"
     )
     (root / "fomod").mkdir(parents=True, exist_ok=True)
@@ -560,6 +627,7 @@ def write_info(root: Path, manifest: dict) -> None:
 def cmd_build(manifest: dict) -> int:
     units = load_json(UNITS)["units"]
     translations = load_json(TRANSLATIONS)
+    app_traits = load_json(APP_TRAITS)
     if len({u["key"] for u in units}) != len(units):
         raise SystemExit("units.json 存在重复键")
     missing = [
@@ -647,6 +715,7 @@ def cmd_build(manifest: dict) -> int:
             dst.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(src_new, dst)
 
+        write_app_traits(extracted, root, app_traits)
         write_info(root, manifest)
         write_module_config(root, manifest)
 
