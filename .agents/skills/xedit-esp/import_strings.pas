@@ -31,7 +31,8 @@ function Initialize: integer;
 var
   j: TJsonObject;
   arr: TJsonArray;
-  i: integer;
+  i, k: integer;
+  f: IInterface;
 begin
   map := TJsonObject.Create;
   j := TJsonObject.Create;
@@ -44,14 +45,13 @@ begin
     j.Free;
   end;
   cnt := 0;
+  for i := 0 to Pred(FileCount) do begin
+    f := FileByIndex(i);
+    if not SameText(GetFileName(f), TARGET) then Continue;
+    for k := 0 to Pred(RecordCount(f)) do
+      Scan(RecordByIndex(f, k));
+  end;
   Result := 0;
-end;
-
-function Process(e: IInterface): integer;
-begin
-  Result := 0;
-  if not SameText(GetFileName(GetFile(e)), TARGET) then Exit;
-  Scan(e);
 end;
 
 function Finalize: integer;

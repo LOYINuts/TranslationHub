@@ -56,12 +56,26 @@ Staging files:
 as code page 1252 and Chinese becomes `?????`. Confirm the log line
 `Using translatable string encoding: 65001 (UTF-8)`.
 
-`Process(e)` runs for every loaded record (~1.18M records for full SSE, about
-18 seconds with `-nobuildrefs`). Filter to the target plugin first:
+Do not use `Process(e)` to filter: xEdit calls it for every loaded record
+(~1.18M records for full SSE). Iterate only the target file's records in
+`Initialize` instead:
 
 ```pascal
-if not SameText(GetFileName(GetFile(e)), TARGET) then Exit;
+for i := 0 to Pred(FileCount) do begin
+  f := FileByIndex(i);
+  if not SameText(GetFileName(f), TARGET) then Continue;
+  for k := 0 to Pred(RecordCount(f)) do
+    Scan(RecordByIndex(f, k));
+end;
 ```
+
+This avoids walking `Skyrim.esm` and every other master. For 15 Provenance
+plugins with 434 strings, a full rebuild including archive extraction, one
+xEdit pass and 7z packing fell from about two minutes to 35 seconds; the
+import still reported `seen=434 matched=434 mismatch=0`. The same pattern works
+for export. Caveat: `RecordCount`/`RecordByIndex` cover top-level records; if a
+target plugin stores strings only inside nested groups (for example cell
+children), fall back to `Process(e)` or recurse into the group manually.
 
 ## String filter
 

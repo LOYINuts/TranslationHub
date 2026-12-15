@@ -36,26 +36,29 @@ begin
 end;
 
 function Initialize: integer;
+var
+  i, k: integer;
+  f, e: IInterface;
+  recEdid: string;
+  edidElem: IInterface;
 begin
   root := TJsonObject.Create;
   root.S['plugin'] := TARGET;
   arr := root.A['entries'];
   cnt := 0;
+  for i := 0 to Pred(FileCount) do begin
+    f := FileByIndex(i);
+    if not SameText(GetFileName(f), TARGET) then Continue;
+    for k := 0 to Pred(RecordCount(f)) do begin
+      e := RecordByIndex(f, k);
+      recEdid := '';
+      edidElem := ElementBySignature(e, 'EDID');
+      if edidElem <> nil then
+        recEdid := GetEditValue(edidElem);
+      Scan(e, Signature(e), recEdid);
+    end;
+  end;
   Result := 0;
-end;
-
-function Process(e: IInterface): integer;
-var
-  recEdid: string;
-  edidElem: IInterface;
-begin
-  Result := 0;
-  if not SameText(GetFileName(GetFile(e)), TARGET) then Exit;
-  recEdid := '';
-  edidElem := ElementBySignature(e, 'EDID');
-  if edidElem <> nil then
-    recEdid := GetEditValue(edidElem);
-  Scan(e, Signature(e), recEdid);
 end;
 
 function Finalize: integer;
