@@ -396,7 +396,7 @@ def write_module_config(root: Path, manifest: dict) -> None:
 
     group_patches = [
         render_plugin(
-            "Paths of Empyrean 1.5 补丁",
+            "Paths of Empyrean 补丁",
             "可选 ESL 补丁（Provenance - Paths of Empyrean.esp）汉化。需要 PathsOfEmpyrean.esp 及其主文件（包括 LostGrimoire.esp）。",
             [("patches/poe", 1)],
             type_dependency(
