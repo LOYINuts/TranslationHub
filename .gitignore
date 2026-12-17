@@ -23,3 +23,6 @@ Thumbs.db
 */Export/
 dist/
 *.qm
+
+# ── Claude Code 本地个人设置 ──
+.claude/settings.local.json
