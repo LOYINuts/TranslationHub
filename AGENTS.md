@@ -45,6 +45,8 @@ Python 代码统一用 `uv run ruff format .` 格式化，门禁会检查格式�
 提交信息 `type(scope): 中文描述`：type 取 feat/fix/chore/docs/refactor，scope 用模组短名或工具名
 （package/upstream/agents），一句话讲清变更，带数量更好（如「跟进上游 17 条新词条」）。
 只暂存本次相关文件；禁止强推，远端正分叉先整合。
+完成任一模组的翻译或上游更新后，必须提交并推送到远端（`git push`），
+不能只留工作区或只做本地提交；检查确认无更新时无需提交。
 
 ## 打包与部署
 
