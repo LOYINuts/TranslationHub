@@ -539,7 +539,21 @@
     "wheel.advanced": "轮盘高级按键绑定",
     "wheel.gesture": "在轮盘设置中选择轻按或长按手势。若要松开即选中，按住按键并点击进入文件夹；在条目上松开即选中，在文件夹上松开则关闭。",
     "wheel.capture_failed": "无法开始录制，请重试。",
-    "wheel.clear": "清除快捷键。启动器与轮盘至少保留一项绑定。"
+    "wheel.clear": "清除快捷键。启动器与轮盘至少保留一项绑定。",
+    "tween.button": "快捷按钮",
+    "tween.clear": "清除快捷键。请至少保留一项快捷键绑定，或启用过渡菜单。",
+    "tween.corner": "位置",
+    "tween.hint": "在过渡菜单中显示 Risa。点击它，或将左摇杆指向它并按 A / 叉。",
+    "tween.keep_binding": "请先分配轮盘快捷键，或启用过渡菜单。",
+    "tween.launcher": "Risa 菜单",
+    "tween.locked": "关闭此项前，请先分配启动器或轮盘快捷键。",
+    "tween.ne": "右上",
+    "tween.nw": "左上",
+    "tween.quick_hint": "过渡菜单显示时，可直接打开 Risa。关闭后仍可使用摇杆进行选择。",
+    "tween.se": "右下",
+    "tween.show": "过渡菜单",
+    "tween.sw": "左下",
+    "tween.unavailable": "本次会话中无法使用过渡菜单集成。"
   },
   "RisaUI": {
     "language": "Chinese (Simplified)",
