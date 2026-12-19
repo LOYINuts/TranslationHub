@@ -355,7 +355,6 @@
   "HorsePicker.NotOwnedTooltip": "你不再拥有这匹坐骑",
   "HorsePicker.IHManaged": "坐骑由 Immersive Horses 管理",
   "InspectCard.ConcentrationFades": "你的专注力逐渐消散……",
-  "InspectCard.LowAlterationEssence": "检查失败. 你的变化系等级过低",
   "Hotkeys.ModAlt": "Alt",
   "Hotkeys.ModCtrl": "Ctrl",
   "Hotkeys.ModShift": "Shift",
@@ -569,5 +568,14 @@
   "Supplies.Tents": "帐篷",
   "Supplies.Torches": "火把",
   "Supplies.Waterskin": "水袋",
-  "Widgets.kyne-feather": "凯娜的羽毛"
+  "Widgets.kyne-feather": "凯娜的羽毛",
+  "InspectCard.HintInspect": "查看",
+  "InspectCard.Loot": "搜刮",
+  "InspectCard.Purse": "钱袋",
+  "InspectCard.WeaknessesLearned": "你已了解 %1 的弱点。",
+  "KnowYourEnemy.NoNotableResistances": "无显著抗性。",
+  "KnowYourEnemy.Nothing": "无",
+  "KnowYourEnemy.Resists": "抗性",
+  "PartySheetV2.RetakePortrait": "重新拍摄肖像",
+  "PartySheetV2.RetakingPortrait": "正在拍摄肖像……"
 }

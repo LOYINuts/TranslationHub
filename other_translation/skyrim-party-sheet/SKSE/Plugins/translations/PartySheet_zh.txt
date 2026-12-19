@@ -331,6 +331,10 @@ Header=KNOW YOUR ENEMY
 WeakTo=弱点
 ResistantTo=抗性
 HighlyResistantTo=高抗性
+NoNotableResistances=无显著抗性。
+; Compact card layout, weak and resist split
+Resists=抗性
+Nothing=无
 
 ; Trait / type badges
 Cold Adapted=寒冷适应
@@ -439,6 +443,8 @@ EffectsAndSpells=法术 [P]
 Inventory=背包 [I]
 ControlsHint=[ TAB ] 返回
 PauseGame=暂停游戏
+RetakePortrait=重新拍摄肖像
+RetakingPortrait=正在拍摄肖像……
 SpellTypeAbility=天赋
 SpellTypePower=种族能力
 SpellTypeLesserPower=小型能力
@@ -580,7 +586,10 @@ IHManaged=坐骑由 Immersive Horses 管理
 
 [InspectCard]
 ConcentrationFades=你的专注力逐渐消散……
-LowAlterationEssence=检查失败. 你的变化系等级过低
+HintInspect=查看
+Purse=钱袋
+Loot=搜刮
+WeaknessesLearned=你已了解 %1 的弱点。
 
 [Hotkeys]
 ModAlt=Alt

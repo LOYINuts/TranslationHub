@@ -331,6 +331,10 @@ Header=KNOW YOUR ENEMY
 WeakTo=Weak to
 ResistantTo=Resistant to
 HighlyResistantTo=Highly resistant to
+NoNotableResistances=No notable resistances.
+; Compact card layout, weak and resist split
+Resists=Resists
+Nothing=Nothing
 
 ; Trait / type badges
 Cold Adapted=Cold Adapted
@@ -439,6 +443,8 @@ EffectsAndSpells=Spells [P]
 Inventory=Inventory [I]
 ControlsHint=[ TAB ]  RETURN
 PauseGame=PAUSE GAME
+RetakePortrait=RETAKE PORTRAIT
+RetakingPortrait=TAKING PORTRAIT...
 SpellTypeAbility=Ability
 SpellTypePower=Power
 SpellTypeLesserPower=Lesser Power
@@ -580,7 +586,10 @@ IHManaged=Horses are managed by Immersive Horses.
 
 [InspectCard]
 ConcentrationFades=Your concentration fades...
-LowAlterationEssence=Inspection failed. Your Alteration is too low.
+HintInspect=Inspect
+Purse=Purse
+Loot=Loot
+WeaknessesLearned=You have learned the weaknesses of %1.
 
 [Hotkeys]
 ModAlt=Alt
