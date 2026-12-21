@@ -76,7 +76,7 @@ FOMOD 工作目录在 `F:/archive/FOMOD/<name>`，发布用 7z 统一放 `<archi
 
 ## 对话模组 ESP（dialogue_mod_translation 下的可构建模块）
 
-角色对话类模组没有 FOMOD，直接覆盖 ESP：在 `dialogue_mod_translation/<dir>/` 放
+角色对话类模组一般没有 FOMOD，直接覆盖 ESP：在 `dialogue_mod_translation/<dir>/` 放
 `manifest.json`、`units.json`、`translations.zh.json`、`pending.json`，
 用 `build_dialogue_esp.py` 刷新与构建（原文译文库，不改 ESP 源）：
 
@@ -88,6 +88,9 @@ uv run build_dialogue_esp.py <dir> --build     # 写回译文、校验回读 →
 更新流程：模组更新后 `--refresh` → 按 `pending.json` 把新原文补译进
 `translations.zh.json` 的 `values`（同原文不同插件译法用 `overrides`）→ `--build`。
 `units.json` 的 `path` 只在当次导出/构建有效，xEdit 保存会重排子记录，不要拿它当长期键。
+带可选补丁（如 Auri patch）的模块在 manifest 写 `fomod` 块，`--build` 生成
+`Base/` + 补丁子目录 + `fomod/` 到 `fomod.output_dir` 再压 7z；补丁前置写 `real_masters`
+并加入 `load_order`。
 
 ## 约定
 

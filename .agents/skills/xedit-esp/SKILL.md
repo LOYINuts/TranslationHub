@@ -60,6 +60,11 @@ uv run build_dialogue_esp.py <dir> --build     # 写回译文、校验、打包�
 ```
 
 更新：`--refresh` → 按 `pending.json` 补译进 `values`/`overrides` → `--build`。
+带可选补丁（如 Auri patch）的模块在 manifest 写 `fomod` 块：`output_dir`、`module_name`、
+`description`、`base_folder`、`base_group`、`base_plugin`、`base_description`、
+`optional[{folder, plugin, group, name, description, dependency}]`。`--build` 把本体放
+`Base/`、补丁放各自目录并生成 `fomod/` XML，补丁按 `dependency` 自动推荐；补丁外部前置
+写 `real_masters` 并加进 `load_order`。
 
 **B. 新模组 ESP 汉化 + FOMOD**（`other_translation/<mod>/`）：
 照抄 `vagrants` / `provenance`（三份 JSON：`manifest.json`、`units.json`、

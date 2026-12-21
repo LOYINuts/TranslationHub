@@ -3,7 +3,7 @@
 
 每个模组目录（``dialogue_mod_translation/<dir>/``）维护三份文件：
 
-  manifest.json          上游英文 ESP 路径、加载顺序、发布包落点
+  manifest.json          上游英文 ESP 路径、加载顺序、发布包落点；可选 ``fomod`` 块
   units.json             从上游英文 ESP 导出的原文单元（可重建）
   translations.zh.json   ``{"values": {原文: 译文}, "overrides": {插件: {原文: 译文}}}``
 
@@ -15,6 +15,9 @@
 
 更新流程：模组更新后先 ``--refresh``，按 ``pending.json`` 补译并写进
 ``translations.zh.json``，再 ``--build``。发布包直接放到 ``output_archive``。
+manifest 写了 ``fomod`` 块时，``--build`` 会把本体插件放 ``Base/``、可选补丁放各自
+子目录，生成 ``fomod/ModuleConfig.xml`` + ``info.xml`` 到 ``fomod.output_dir`` 再压 7z
+（补丁按 manifest 的 ``dependency`` 用 ``fileDependency state="Active"`` 默认推荐）。
 xEdit staging / 导入导出模板 / 校验都在 ``xedit_esp.py``。
 """
 
@@ -26,6 +29,7 @@ import shutil
 import subprocess
 import sys
 from pathlib import Path
+from xml.sax.saxutils import escape
 
 from config import repo_root, setup_cli_logging
 from xedit_esp import (
@@ -134,6 +138,97 @@ def cmd_refresh(module_dir: Path, manifest: dict, module: str) -> int:
     return 0
 
 
+def attr(text: str) -> str:
+    return escape(text, {'"': "&quot;"})
+
+
+def fomod_layout(manifest: dict) -> dict[str, str]:
+    """插件 → FOMOD 输出子目录；optional 之外的插件放 base_folder。"""
+    fomod = manifest["fomod"]
+    base_folder = fomod.get("base_folder", "Base")
+    layout = {item["plugin"]: item["folder"] for item in fomod.get("optional", [])}
+    extra = set(layout) - set(manifest["plugins"])
+    if extra:
+        raise SystemExit(f"fomod.optional 引用了不存在的插件：{sorted(extra)}")
+    for plugin in manifest["plugins"]:
+        layout.setdefault(plugin, base_folder)
+    return layout
+
+
+def fomod_xml(manifest: dict) -> tuple[str, str]:
+    """返回 (ModuleConfig.xml, info.xml)。"""
+    fomod = manifest["fomod"]
+    base_folder = fomod.get("base_folder", "Base")
+    lines = [
+        '<?xml version="1.0" encoding="utf-8"?>',
+        '<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"',
+        '        xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">',
+        f"\t<moduleName>{escape(fomod['module_name'])}</moduleName>",
+        "\t<requiredInstallFiles>",
+        f'\t\t<folder source="{attr(base_folder)}" destination="" priority="0"/>',
+        "\t</requiredInstallFiles>",
+        '\t<installSteps order="Explicit">',
+        f'\t\t<installStep name="{attr(fomod.get("step_name", "汉化选项"))}">',
+        '\t\t\t<optionalFileGroups order="Explicit">',
+        f'\t\t\t\t<group name="{attr(fomod["base_group"])}" type="SelectExactlyOne">',
+        '\t\t\t\t\t<plugins order="Explicit">',
+        f'\t\t\t\t\t\t<plugin name="{attr(fomod["base_plugin"])}">',
+        f"\t\t\t\t\t\t\t<description>{escape(fomod['base_description'])}</description>",
+        "\t\t\t\t\t\t\t<files>",
+        f'\t\t\t\t\t\t\t\t<folder source="{attr(base_folder)}" destination="" priority="0"/>',
+        "\t\t\t\t\t\t\t</files>",
+        "\t\t\t\t\t\t\t<typeDescriptor>",
+        '\t\t\t\t\t\t\t\t<type name="Required"/>',
+        "\t\t\t\t\t\t\t</typeDescriptor>",
+        "\t\t\t\t\t\t</plugin>",
+        "\t\t\t\t\t</plugins>",
+        "\t\t\t\t</group>",
+    ]
+    for item in fomod.get("optional", []):
+        lines += [
+            f'\t\t\t\t<group name="{attr(item["group"])}" type="SelectAny">',
+            '\t\t\t\t\t<plugins order="Explicit">',
+            f'\t\t\t\t\t\t<plugin name="{attr(item["name"])}">',
+            f"\t\t\t\t\t\t\t<description>{escape(item['description'])}</description>",
+            "\t\t\t\t\t\t\t<files>",
+            f'\t\t\t\t\t\t\t\t<folder source="{attr(item["folder"])}" destination="" priority="0"/>',
+            "\t\t\t\t\t\t\t</files>",
+            "\t\t\t\t\t\t\t<typeDescriptor>",
+            "\t\t\t\t\t\t\t\t<dependencyType>",
+            '\t\t\t\t\t\t\t\t\t<defaultType name="Optional"/>',
+            "\t\t\t\t\t\t\t\t\t<patterns>",
+            "\t\t\t\t\t\t\t\t\t\t<pattern>",
+            '\t\t\t\t\t\t\t\t\t\t\t<dependencies operator="And">',
+            f'\t\t\t\t\t\t\t\t\t\t\t\t<fileDependency file="{attr(item["dependency"])}" state="Active"/>',
+            "\t\t\t\t\t\t\t\t\t\t\t</dependencies>",
+            '\t\t\t\t\t\t\t\t\t\t\t<type name="Recommended"/>',
+            "\t\t\t\t\t\t\t\t\t\t</pattern>",
+            "\t\t\t\t\t\t\t\t\t</patterns>",
+            "\t\t\t\t\t\t\t\t</dependencyType>",
+            "\t\t\t\t\t\t\t</typeDescriptor>",
+            "\t\t\t\t\t\t</plugin>",
+            "\t\t\t\t\t</plugins>",
+            "\t\t\t\t</group>",
+        ]
+    lines += [
+        "\t\t\t</optionalFileGroups>",
+        "\t\t</installStep>",
+        "\t</installSteps>",
+        "</config>",
+        "",
+    ]
+    info = (
+        '<?xml version="1.0" encoding="utf-8"?>\n'
+        "<fomod>\n"
+        f"\t<Name>{escape(fomod['module_name'])}</Name>\n"
+        "\t<Author>汉化</Author>\n"
+        f"\t<Version>{escape(manifest['version'])}</Version>\n"
+        f"\t<Description>{escape(fomod['description'])}</Description>\n"
+        "</fomod>\n"
+    )
+    return "\n".join(lines), info
+
+
 def cmd_build(module_dir: Path, manifest: dict, module: str) -> int:
     units_data = load_json(module_dir / "units.json")
     units = units_data["units"]
@@ -152,11 +247,11 @@ def cmd_build(module_dir: Path, manifest: dict, module: str) -> int:
     xedit = Path(manifest["xedit_exe"])
     stage = xedit.parent / f"_{module}_build_stage"
     work_dir = xedit.parent / f"_{module}_build_work"
-    out_dir = xedit.parent / f"_{module}_build_out"
-    for path in (work_dir, out_dir):
-        if path.exists():
-            shutil.rmtree(path)
-        path.mkdir(parents=True)
+    fomod = manifest.get("fomod")
+    temp_out: Path | None = None
+    if work_dir.exists():
+        shutil.rmtree(work_dir)
+    work_dir.mkdir(parents=True)
     try:
         prepare_staging(manifest, stage, plugin_sources(manifest))
 
@@ -182,23 +277,50 @@ def cmd_build(module_dir: Path, manifest: dict, module: str) -> int:
         )
         check_import_result(result, expected, total)
 
+        if fomod:
+            root = Path(fomod["output_dir"])
+            if root.exists():
+                shutil.rmtree(root)
+            root.mkdir(parents=True)
+            layout = fomod_layout(manifest)
+        else:
+            temp_out = xedit.parent / f"_{module}_build_out"
+            if temp_out.exists():
+                shutil.rmtree(temp_out)
+            temp_out.mkdir(parents=True)
+            root = temp_out
+            layout = dict.fromkeys(manifest["plugins"], "")
+
         for plugin, raw in manifest["plugins"].items():
             src_new = stage / plugin
             if not src_new.exists():
                 raise SystemExit(f"staging 缺少输出插件 {plugin}")
             check_plugin_header(plugin, Path(raw), src_new)
-            shutil.copy2(src_new, out_dir / plugin)
+            dst = root / layout[plugin] / plugin
+            dst.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(src_new, dst)
+
+        if fomod:
+            module_config, info = fomod_xml(manifest)
+            (root / "fomod").mkdir(parents=True, exist_ok=True)
+            (root / "fomod" / "ModuleConfig.xml").write_text(
+                module_config, encoding="utf-8"
+            )
+            (root / "fomod" / "info.xml").write_text(info, encoding="utf-8")
 
         archive = Path(manifest["output_archive"])
         archive.parent.mkdir(parents=True, exist_ok=True)
         archive.unlink(missing_ok=True)
+        packed = ["*"] if fomod else list(manifest["plugins"])
         subprocess.run(
-            [seven, "a", "-t7z", str(archive), *manifest["plugins"]],
-            cwd=out_dir,
+            [seven, "a", "-t7z", str(archive), *packed],
+            cwd=root,
             check=True,
             stdout=subprocess.DEVNULL,
             stderr=subprocess.DEVNULL,
         )
+        if fomod:
+            log.info("[完成] %s: FOMOD %s", module, root)
         log.info(
             "[完成] %s: %s (%d KB)", module, archive, archive.stat().st_size // 1024
         )
@@ -206,7 +328,8 @@ def cmd_build(module_dir: Path, manifest: dict, module: str) -> int:
     finally:
         shutil.rmtree(stage, ignore_errors=True)
         shutil.rmtree(work_dir, ignore_errors=True)
-        shutil.rmtree(out_dir, ignore_errors=True)
+        if temp_out is not None:
+            shutil.rmtree(temp_out, ignore_errors=True)
 
 
 def main() -> int:
