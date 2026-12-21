@@ -63,19 +63,11 @@ Python 代码统一用 `uv run ruff format .` 格式化，门禁会检查格式�
 
 ## ESP 汉化（other_translation）
 
-新模组 ESP 汉化 + 翻译 FOMOD：项目放 `other_translation/<mod>/`（`manifest.json` / `units.json` /
-`translations.zh.json`），构建脚本 `build_<mod>_fomod.py`，照抄 `provenance` / `vagrants` 两份实现；
-完整流程与坑见 skill `xedit-esp`。要点：
-
-- 稳定键用 `插件|记录签名|EDID|字段`，不要用 FormID / PathName（ESL 光索引随加载顺序变）；
-  导出的 `path` 只在同 load_order 的构建 staging 里有效，`plugins.txt` 顺序两边必须一致。
-- 外部前置缺文件就写 stub master（只在 staging，绝不打包）；Data 里有的直接链接。
-- 只翻 `FULL` / `SHRT` / `DNAM`；`HDPT` 头模名、`VMAD` 脚本名不翻，`CLAS` 默认保留原文。
-- 复用已有参考 ESP/DSD 译文按稳定键对齐；同原文多译文取多数并与 `bdd.tsv` 对齐，个别用 `overrides`。
-- 校验 `matched == len(units)`、`mismatch == 0`、`seen == matched + untranslated_expected`；
-  只打包有译文的 ESP，头部 flags 与 masters 必须与上游一致。
-- 翻译完成后 `uv run ruff format .` → `uv run check_all.py` → 提交并 `git push`（门禁里的
-  `[[line]]` / `[[json]]` / `[[qt]]` 流程不适用这类 FOMOD 工具）。
+新模组 ESP 汉化 + 翻译 FOMOD：数据放 `other_translation/<mod>/`，构建脚本
+`build_<mod>_fomod.py`，照抄 `vagrants` 实现；流程与坑见 skill `xedit-esp`。
+要点：键用 `插件|记录|EDID|字段`（不用 FormID）；缺的前置写 staging stub，不打包；
+只翻 `FULL`/`SHRT`/`DNAM`，`HDPT`/`VMAD`/`CLAS` 不翻；只打包有译文的 ESP；
+完成后 `uv run ruff format .` → `uv run check_all.py` → 提交并 `git push`。
 
 ## 约定
 
