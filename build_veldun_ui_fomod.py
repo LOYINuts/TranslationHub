@@ -36,7 +36,7 @@ import tempfile
 from pathlib import Path
 
 from config import fomod_archive_path
-from xedit_esp import find_seven_zip
+from esp_io import find_seven_zip
 
 HERE = Path(__file__).resolve().parent
 PROJECT = HERE / "other_translation" / "veldun-ui"

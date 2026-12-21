@@ -3,7 +3,7 @@
 
 每个模组目录（``dialogue_mod_translation/<dir>/``）维护三份文件：
 
-  manifest.json          上游英文 ESP 路径、加载顺序、发布包落点；可选 ``fomod`` 块
+  manifest.json          上游英文 ESP 路径、发布包落点；可选 ``fomod`` 块
   units.json             从上游英文 ESP 导出的原文单元（可重建）
   translations.zh.json   ``{"values": {原文: 译文}, "overrides": {插件: {原文: 译文}}}``
 
@@ -18,7 +18,7 @@
 manifest 写了 ``fomod`` 块时，``--build`` 会把本体插件放 ``Base/``、可选补丁放各自
 子目录，生成 ``fomod/ModuleConfig.xml`` + ``info.xml`` 到 ``fomod.output_dir`` 再压 7z
 （补丁按 manifest 的 ``dependency`` 用 ``fileDependency state="Active"`` 默认推荐）。
-xEdit staging / 导入导出模板 / 校验都在 ``xedit_esp.py``。
+ESP 解析 / 写回 / 校验都在 ``esp_io.py``（bethkit，不需要 xEdit 与前置文件）。
 """
 
 from __future__ import annotations
@@ -28,23 +28,19 @@ import logging
 import shutil
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 from xml.sax.saxutils import escape
 
 from config import repo_root, setup_cli_logging
-from xedit_esp import (
-    build_units,
+from esp_io import (
     check_import_result,
-    check_plugin_header,
     dump_json,
+    extract_units,
     find_seven_zip,
     load_json,
-    make_export_script,
-    make_import_script,
-    prepare_staging,
     resolve_translation,
-    run_xedit,
-    write_import_json,
+    write_translated_plugin,
 )
 
 log = logging.getLogger(__name__)
@@ -56,39 +52,12 @@ def plugin_sources(manifest: dict) -> dict[str, Path]:
     return {plugin: Path(raw) for plugin, raw in manifest["plugins"].items()}
 
 
-def export_strings(
-    manifest: dict, module: str, work_dir: Path
-) -> tuple[list[dict], int]:
-    xedit = Path(manifest["xedit_exe"])
-    stage = xedit.parent / f"_{module}_export_stage"
-    out_json = work_dir / "export.json"
-    try:
-        prepare_staging(manifest, stage, plugin_sources(manifest))
-        script = make_export_script(manifest["plugins"], work_dir, out_json)
-        run_xedit(manifest, stage, script)
-        if not out_json.exists():
-            raise SystemExit("xEdit 未生成 export.json，检查 SSEScript_log.txt")
-        data = load_json(out_json)
-        return data["entries"], int(data["count"])
-    finally:
-        shutil.rmtree(stage, ignore_errors=True)
-
-
 def cmd_refresh(module_dir: Path, manifest: dict, module: str) -> int:
     old_units = []
     if (module_dir / "units.json").exists():
         old_units = load_json(module_dir / "units.json").get("units", [])
 
-    work_dir = Path(manifest["xedit_exe"]).parent / f"_{module}_export_work"
-    if work_dir.exists():
-        shutil.rmtree(work_dir)
-    work_dir.mkdir(parents=True)
-    try:
-        entries, total = export_strings(manifest, module, work_dir)
-    finally:
-        shutil.rmtree(work_dir, ignore_errors=True)
-
-    units = build_units(entries)
+    units, total = extract_units(plugin_sources(manifest))
     keys = [unit["key"] for unit in units]
     if len(set(keys)) != len(keys):
         raise SystemExit("units.json 存在重复键")
@@ -244,39 +213,11 @@ def cmd_build(module_dir: Path, manifest: dict, module: str) -> int:
         return 1
 
     seven = find_seven_zip()
-    xedit = Path(manifest["xedit_exe"])
-    stage = xedit.parent / f"_{module}_build_stage"
-    work_dir = xedit.parent / f"_{module}_build_work"
     fomod = manifest.get("fomod")
-    temp_out: Path | None = None
-    if work_dir.exists():
-        shutil.rmtree(work_dir)
-    work_dir.mkdir(parents=True)
+    work_dir = Path(tempfile.mkdtemp(prefix=f"{module}_build_"))
+    out_dir = work_dir / "out"
+    out_dir.mkdir()
     try:
-        prepare_staging(manifest, stage, plugin_sources(manifest))
-
-        trans_file = work_dir / "translations.json"
-        result_file = work_dir / "result.json"
-        write_import_json(units, translations, trans_file)
-        script = make_import_script(
-            manifest["plugins"], work_dir, trans_file, result_file
-        )
-        run_xedit(manifest, stage, script)
-        if not result_file.exists():
-            raise SystemExit("xEdit 未生成 result.json，检查 SSEScript_log.txt")
-        result = load_json(result_file)
-        expected = len(units)
-        total = int(units_data.get("strings_total", expected))
-        log.info(
-            "[构建] %s: seen=%s matched=%s mismatch=%s expected=%d",
-            module,
-            result.get("seen"),
-            result.get("matched"),
-            result.get("mismatch"),
-            expected,
-        )
-        check_import_result(result, expected, total)
-
         if fomod:
             root = Path(fomod["output_dir"])
             if root.exists():
@@ -284,21 +225,34 @@ def cmd_build(module_dir: Path, manifest: dict, module: str) -> int:
             root.mkdir(parents=True)
             layout = fomod_layout(manifest)
         else:
-            temp_out = xedit.parent / f"_{module}_build_out"
-            if temp_out.exists():
-                shutil.rmtree(temp_out)
-            temp_out.mkdir(parents=True)
-            root = temp_out
+            root = work_dir / "pkg"
+            root.mkdir()
             layout = dict.fromkeys(manifest["plugins"], "")
 
+        seen = matched = mismatch = 0
+        expected = 0
         for plugin, raw in manifest["plugins"].items():
-            src_new = stage / plugin
-            if not src_new.exists():
-                raise SystemExit(f"staging 缺少输出插件 {plugin}")
-            check_plugin_header(plugin, Path(raw), src_new)
+            plugin_expected = sum(1 for unit in units if unit["plugin"] == plugin)
+            expected += plugin_expected
+            result = write_translated_plugin(
+                plugin, Path(raw), out_dir, units, translations
+            )
+            check_import_result(result, plugin_expected)
+            seen += result["seen"]
+            matched += result["matched"]
+            mismatch += result["mismatch"]
             dst = root / layout[plugin] / plugin
             dst.parent.mkdir(parents=True, exist_ok=True)
-            shutil.copy2(src_new, dst)
+            shutil.copy2(out_dir / plugin, dst)
+
+        log.info(
+            "[构建] %s: seen=%d matched=%d mismatch=%d expected=%d",
+            module,
+            seen,
+            matched,
+            mismatch,
+            expected,
+        )
 
         if fomod:
             module_config, info = fomod_xml(manifest)
@@ -326,10 +280,7 @@ def cmd_build(module_dir: Path, manifest: dict, module: str) -> int:
         )
         return 0
     finally:
-        shutil.rmtree(stage, ignore_errors=True)
         shutil.rmtree(work_dir, ignore_errors=True)
-        if temp_out is not None:
-            shutil.rmtree(temp_out, ignore_errors=True)
 
 
 def main() -> int:

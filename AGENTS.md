@@ -2,7 +2,7 @@
 
 英文源文件是全部输入，`translations.json` 是唯一可编辑源；产物与英文源只读，
 `.translations.source.json` 由 `sync_translation.py` 维护。风格见 `game-translation`，
-字段、编码与 `upstream` 见 `translation-io`。ESP/ESL 的 xEdit 字符串导入导出见 `xedit-esp`。
+字段、编码与 `upstream` 见 `translation-io`。ESP/ESL 的 bethkit 字符串读写见 `esp-bethkit`。
 
 ## 翻译一个模组
 
@@ -69,16 +69,19 @@ Python 代码统一用 `uv run ruff format .` 格式化，门禁会检查格式�
 
 ## ESP 汉化（other_translation）
 
-所有 xEdit 管道（staging、导出/导入 .pas 模板、参数、回读校验）只在 `xedit_esp.py` 实现，
-构建脚本直接 import，不要再复制。新模组 ESP 汉化 + 翻译 FOMOD：数据放
-`other_translation/<mod>/`，构建脚本 `build_<mod>_fomod.py`，照抄 `vagrants` 实现；
-流程与坑见 skill `xedit-esp`。要点：键用 `插件|记录|ident|字段|n`（INFO 的 ident 用 path
-里的 FormID，其余用 EDID；不用裸 FormID）；译文库
-`{"values": {原文: 译文}, "overrides": {插件: {原文: 译文}}}`；缺的前置写 staging stub，不打包；
-`HDPT`/`VMAD`/`CLAS` 不翻；只打包有译文的 ESP；
-FOMOD 工作目录在 `F:/archive/FOMOD/<name>`，发布用 7z 统一放 `<archive_root>/<name>.7z`
-（`archive_root` 只取 `[upstream] archive_root`）；完成后 `uv run ruff format .` →
-`uv run check_all.py` → 实跑构建脚本 → 提交并 `git push`。
+所有 ESP 读写与校验（提取原文、写回、回读、头部校验、7z 查找）只在 `esp_io.py` 实现
+（基于 bethkit 直接解析插件，不需要 xEdit、masters、staging 或 load order），构建脚本直接
+import，不要再复制。新模组 ESP 汉化 + 翻译 FOMOD：数据放 `other_translation/<mod>/`，
+构建脚本 `build_<mod>_fomod.py`，照抄 `vagrants` 实现；流程与坑见 skill `esp-bethkit`。
+要点：manifest 只需 `archive`、`output_fomod`、`plugins`（插件→解压子目录），只打包部分插件时
+另写 `translated`（插件→输出目录）；键用 `插件|记录|ident|字段|n`（INFO 的 ident 用
+bethkit FormID，其余用 EDID）；译文库 `{"values": {原文: 译文}, "overrides": {插件: {原文: 译文}}}`；
+写回必须显式 `inline_encoding="utf-8"`（插件内联串默认按 Windows-1252 解码）；
+原文保留尾部空白，查译文精确匹配失败再回退 `rstrip()`（兼容旧 units）；`HDPT`/`CLAS` 不翻
+（VMAD 不在 bethkit 文本枚举内）；
+只打包有译文的 ESP；FOMOD 工作目录在 `F:/archive/FOMOD/<name>`，发布用 7z 统一放
+`<archive_root>/<name>.7z`（`archive_root` 只取 `[upstream] archive_root`）；完成后
+`uv run ruff format .` → `uv run check_all.py` → 实跑构建脚本 → 提交并 `git push`。
 
 ## 对话模组 ESP（dialogue_mod_translation 下的可构建模块）
 
@@ -87,16 +90,15 @@ FOMOD 工作目录在 `F:/archive/FOMOD/<name>`，发布用 7z 统一放 `<archi
 用 `build_dialogue_esp.py` 刷新与构建（原文译文库，不改 ESP 源）：
 
 ```bash
-uv run build_dialogue_esp.py <dir> --refresh   # xEdit 重导原文 → units.json + pending.json
+uv run build_dialogue_esp.py <dir> --refresh   # bethkit 重导原文 → units.json + pending.json
 uv run build_dialogue_esp.py <dir> --build     # 写回译文、校验回读 → <archive_root>/<name>.7z
 ```
 
 更新流程：模组更新后 `--refresh` → 按 `pending.json` 把新原文补译进
 `translations.zh.json` 的 `values`（同原文不同插件译法用 `overrides`）→ `--build`。
-`units.json` 的 `path` 只在当次导出/构建有效，xEdit 保存会重排子记录，不要拿它当长期键。
+`units.json` 键按 bethkit 枚举顺序生成，不依赖 xEdit path；构建按 `插件 + 原文` 查译文。
 带可选补丁（如 Auri patch）的模块在 manifest 写 `fomod` 块，`--build` 生成
-`Base/` + 补丁子目录 + `fomod/` 到 `fomod.output_dir` 再压 7z；补丁前置写 `real_masters`
-并加入 `load_order`。
+`Base/` + 补丁子目录 + `fomod/` 到 `fomod.output_dir` 再压 7z；不需要写 masters/load_order。
 
 ## 约定
 

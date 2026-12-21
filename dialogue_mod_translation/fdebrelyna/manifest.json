@@ -1,32 +1,10 @@
 {
   "module": "FDE Brelyna Maryon",
   "version": "3.0.2",
-  "xedit_exe": "F:/games/MO2TOOLS/xEdit/xTESEdit.exe",
-  "game_data": "F:/SteamLibrary/steamapps/common/Skyrim Special Edition/Data",
-  "base_masters": [
-    "Skyrim.esm",
-    "Update.esm",
-    "Dawnguard.esm",
-    "HearthFires.esm",
-    "Dragonborn.esm"
-  ],
-  "real_masters": {
-    "018Auri.esp": "F:/games/MO2data/MYSSE/mods/Song of the Green (Auri Follower)/018Auri.esp"
-  },
   "plugins": {
     "FDE Brelyna.esp": "F:/games/MO2data/MYSSE/mods/Follower Dialogue Expansion - Brelyna Maryon/FDE Brelyna.esp",
     "FDE Brelyna Auri.esp": "F:/games/MO2data/MYSSE/mods/Follower Dialogue Expansion - Brelyna Maryon Auri Patch/FDE Brelyna Auri.esp"
   },
-  "load_order": [
-    "Skyrim.esm",
-    "Update.esm",
-    "Dawnguard.esm",
-    "HearthFires.esm",
-    "Dragonborn.esm",
-    "018Auri.esp",
-    "FDE Brelyna.esp",
-    "FDE Brelyna Auri.esp"
-  ],
   "output_archive": "F:/汉化发布/fde-brelyna.7z",
   "fomod": {
     "output_dir": "F:/archive/FOMOD/fde-brelyna",

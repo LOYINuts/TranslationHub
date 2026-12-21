@@ -4,57 +4,6 @@
   "version": "2.14",
   "archive": "F:/games/MO2data/MYSSE/downloads/Missives - Worldspace Additions FOMOD_26788 26788 2.14 2026-11-29T00-03Z zYsEpAhXG.7z",
   "output_fomod": "F:/archive/FOMOD/Missives - Worldspace Additions - LOYI CHS",
-  "xedit_exe": "F:/games/MO2TOOLS/xEdit/xTESEdit.exe",
-  "game_data": "F:/SteamLibrary/steamapps/common/Skyrim Special Edition/Data",
-  "base_masters": [
-    "Skyrim.esm",
-    "Update.esm",
-    "Dawnguard.esm",
-    "HearthFires.esm",
-    "Dragonborn.esm"
-  ],
-  "game_masters": [
-    "_ResourcePack.esl"
-  ],
-  "real_masters": {
-    "Missives.esp": "F:/games/MO2data/MYSSE/mods/Missives/Missives.esp",
-    "Wyrmstooth.esp": "F:/games/MO2data/MYSSE/mods/Wyrmstooth/Wyrmstooth.esp"
-  },
-  "stub_masters": [
-    "BSAssets.esm",
-    "BSHeartland.esm",
-    "Falskaar.esm",
-    "arnima.esm",
-    "Midwood Isle.esp",
-    "Northpoint.esp",
-    "Gray Fox Cowl.esm"
-  ],
-  "untranslated_expected": 8142,
-  "load_order": [
-    "Skyrim.esm",
-    "Update.esm",
-    "Dawnguard.esm",
-    "HearthFires.esm",
-    "Dragonborn.esm",
-    "_ResourcePack.esl",
-    "Missives.esp",
-    "BSAssets.esm",
-    "BSHeartland.esm",
-    "Falskaar.esm",
-    "Wyrmstooth.esp",
-    "arnima.esm",
-    "Midwood Isle.esp",
-    "Northpoint.esp",
-    "Gray Fox Cowl.esm",
-    "Missives - Solstheim.esp",
-    "Missives - Heartland.esp",
-    "Missives - Falskaar Patch.esp",
-    "Missives - Wyrmstooth.esp",
-    "Missives - Beyond Reach.esp",
-    "Missives - Midwood Isle.esp",
-    "Missives - Northpoint Patch.esp",
-    "Missives - Gray Cowl Patch.esp"
-  ],
   "plugins": {
     "Missives - Solstheim.esp": "1. Missives - Solstheim Patch",
     "Missives - Heartland.esp": "2. Missives - Bruma Patch",

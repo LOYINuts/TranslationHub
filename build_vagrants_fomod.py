@@ -7,11 +7,10 @@ this translation package on top.
 
 Run ``uv run build_vagrants_fomod.py --build``. The builder:
   1. Extracts the upstream archive into a temporary directory.
-  2. Builds a disposable xEdit staging directory from base game ESMs, real and
-     stub external masters, and the extracted Vagrants ESPs.
-  3. Runs one xEdit script that writes the translations from
-     ``translations.zh.json`` into the staged ESPs and verifies the counts.
-  4. Copies the translated ESPs into the FOMOD output tree, writes fomod XML,
+  2. Writes the translations from ``translations.zh.json`` directly into the
+     extracted ESPs with bethkit (``esp_io.write_translated_plugin``) and
+     verifies the readback counts and plugin headers.
+  3. Copies the translated ESPs into the FOMOD output tree, writes fomod XML,
      and creates the final 7z archive.
 """
 
@@ -26,16 +25,12 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 from config import fomod_archive_path
-from xedit_esp import (
+from esp_io import (
     check_import_result,
-    check_plugin_header,
     find_seven_zip,
     load_json,
-    make_import_script,
-    prepare_staging,
     resolve_translation,
-    run_xedit,
-    write_import_json,
+    write_translated_plugin,
 )
 
 HERE = Path(__file__).resolve().parent
@@ -271,10 +266,10 @@ def cmd_build(manifest: dict) -> int:
         raise SystemExit(f"缺少 {len(missing)} 条译文，示例：{missing[:5]}")
 
     seven = find_seven_zip()
-    xedit = Path(manifest["xedit_exe"])
-    stage = xedit.parent / "_vagrants_build_stage"
-    work_dir = xedit.parent / "_vagrants_build_work"
     extracted = Path(tempfile.mkdtemp(prefix="vagrants_src_"))
+    work_dir = Path(tempfile.mkdtemp(prefix="vagrants_out_"))
+    out_dir = work_dir / "out"
+    out_dir.mkdir()
     try:
         subprocess.run(
             [seven, "x", str(manifest["archive"]), f"-o{extracted}", "-y"],
@@ -282,51 +277,32 @@ def cmd_build(manifest: dict) -> int:
             stdout=subprocess.DEVNULL,
             stderr=subprocess.DEVNULL,
         )
-        prepare_staging(
-            manifest,
-            stage,
-            {
-                plugin: extracted / folder / plugin
-                for plugin, folder in manifest["plugins"].items()
-            },
-        )
-        if work_dir.exists():
-            shutil.rmtree(work_dir)
-        work_dir.mkdir(parents=True)
-
-        trans_file = work_dir / "translations.json"
-        result_file = work_dir / "result.json"
-        write_import_json(units, translations, trans_file)
-        script = make_import_script(
-            manifest["plugins"], work_dir, trans_file, result_file
-        )
-        run_xedit(manifest, stage, script)
-        if not result_file.exists():
-            raise SystemExit("xEdit 未生成 result.json，检查 SSEScript_log.txt")
-        result = load_json(result_file)
-        expected = len(units)
-        skip = manifest["untranslated_expected"]
-        print(
-            f"xEdit: seen={result.get('seen')} matched={result.get('matched')} "
-            f"mismatch={result.get('mismatch')} expected={expected} "
-            f"(未翻译:{skip})"
-        )
-        check_import_result(result, expected, expected + skip)
-
         root = Path(manifest["output_fomod"])
         if root.exists():
             shutil.rmtree(root)
         root.mkdir(parents=True)
 
+        seen = matched = mismatch = 0
+        expected = 0
         for plugin, folder in manifest["translated"].items():
             src_orig = extracted / manifest["plugins"][plugin] / plugin
-            src_new = stage / plugin
-            if not src_new.exists():
-                raise SystemExit(f"staging 缺少输出插件 {plugin}")
-            check_plugin_header(plugin, src_orig, src_new)
+            plugin_expected = sum(1 for unit in units if unit["plugin"] == plugin)
+            expected += plugin_expected
+            result = write_translated_plugin(
+                plugin, src_orig, out_dir, units, translations
+            )
+            check_import_result(result, plugin_expected)
+            seen += result["seen"]
+            matched += result["matched"]
+            mismatch += result["mismatch"]
             dst = root / folder / plugin
             dst.parent.mkdir(parents=True, exist_ok=True)
-            shutil.copy2(src_new, dst)
+            shutil.copy2(out_dir / plugin, dst)
+
+        print(
+            f"bethkit: seen={seen} matched={matched} "
+            f"mismatch={mismatch} expected={expected}"
+        )
 
         write_info(root, manifest)
         write_module_config(root, manifest)
@@ -351,7 +327,6 @@ def cmd_build(manifest: dict) -> int:
         return 0
     finally:
         shutil.rmtree(extracted, ignore_errors=True)
-        shutil.rmtree(stage, ignore_errors=True)
         shutil.rmtree(work_dir, ignore_errors=True)
 
 
