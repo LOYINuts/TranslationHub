@@ -41,7 +41,8 @@ is GUI-only).
   FormID（INFO 无 EDID），其余取 EDID；`n` 为同基出现序号（0 起）。不用裸 FormID
   （ESL 的 `FE xxx` 随加载顺序变）。
 - **译文库**：`translations.zh.json` = `{"values": {原文: 译文}, "overrides": {插件: {原文: 译文}}}`。
-  同原文不同插件译法用 `overrides`。专名查 `bdd.tsv`（只读、优先），再查模组 `terms.tsv`。
+  同原文不同插件译法用 `overrides`。专名查全局表：先 `withlight-bdd.tsv`（原 `bdd.tsv`，只读、优先），
+  再 `packrat-bdd.jsonl`，最后才看模组 `terms.tsv`。
 - **path 只在当次导出/构建的加载顺序下有效**（xEdit 保存会重排子记录），不能当长期键；
   上游更新后重导重建 units.json。
 - **Pascal 小坑**：JSON 追加用 `AddObject`（`Add` 报 `VarType 276`）；用
@@ -72,7 +73,7 @@ uv run build_dialogue_esp.py <dir> --build     # 写回译文、校验、打包�
 全程只起 2 次 xEdit（导出 1 次、构建 1 次）：
 
 1. 解压上游压缩包到临时目录，`prepare_staging`，导出 → `build_units` → `units.json`。
-2. 合并参考译文（ESP/DSD 只按原文取 `value`，同原文多译文取多数并以 `bdd.tsv` 为准）。
+2. 合并参考译文（ESP/DSD 只按原文取 `value`，同原文多译文取多数，并以 `withlight-bdd.tsv` / `packrat-bdd.jsonl` 为准）。
 3. manifest 写 `untranslated_expected = 总字符串数 − len(units)`；构建校验
    `check_import_result(result, len(units), len(units) + untranslated_expected)`。
    manifest 还需 `plugins`（插件→解压后子目录）、`translated`（只打包有译文的插件）、

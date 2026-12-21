@@ -23,9 +23,11 @@ uv run package.py <name>                        # dist/ + 部署到 MO2 汉化�
 上游改文案：`--check` → `--changed` 核对 → `--sync` 补新键 → `--accept-source` 接受新英文；
 `--changed` 不能与其他写命令同用。新模组在 `mods.toml` 加 `[[line]]` / `[[json]]` / `[[qt]]`，
 不要在模组目录放脚本，不要在 Python 里维护模组列表，字段白名单见 `translation-io`。
-专有名词查全局表 `bdd.tsv`（grup / original / traduit，只读）：`rg -N "\tX\t" bdd.tsv`。
-它管人名、地名、装备、技能、派系这类专名；通用 UI 词（Opacity、Ladder 之类）
-按语义自己定，不硬套 bdd 里的整串条目。键名含 `_Title` / `_ConfigTitle`
+专有名词查全局表，**优先级：先 `withlight-bdd.tsv`（原 `bdd.tsv` 改名，grup / original /
+traduit，只读），再 `packrat-bdd.jsonl`（term / translation / note，含大量异世界地名）**。
+按此顺序查（`rg -N "\tX\t" withlight-bdd.tsv`），withlight 有命中就以其译法为准，无命中才用
+packrat；两者都无再由 packrat 的 note 或上下文判断。它管人名、地名、装备、技能、派系这类专名；
+通用 UI 词（Opacity、Ladder 之类）按语义自己定，不硬套词典里的整串条目。键名含 `_Title` / `_ConfigTitle`
 且原文就是模组名的，保留英文不译（如 `$QTY_ConfigTitle`）。
 
 ## 上游更新
@@ -107,5 +109,5 @@ uv run build_dialogue_esp.py <dir> --build     # 写回译文、校验回读 →
 | `dialogue_mod_translation/` | 角色理解文档 + `terms.tsv`；带 `manifest.json` 的是可构建对话 ESP 模块 | 每模组一个目录；Tab 分隔四列（原文/译文/类别/备注），别名、全名单独成行 |
 
 三者都不建 `mods.toml` 条目、不跑门禁，但翻完必须提交推送，不能只留工作区；
-`terms.tsv` 与 `bdd.tsv` 重叠时以 bdd 为准。类别只用：人名、地名、组织、称号、技能、物品、名词、玩家名；
+`terms.tsv` 与全局表（`withlight-bdd.tsv`、`packrat-bdd.jsonl`）重叠时以全局表为准。类别只用：人名、地名、组织、称号、技能、物品、名词、玩家名；
 查词：`rg -N "^X\t" dialogue_mod_translation/*/terms.tsv`。

@@ -17,10 +17,11 @@ only to chat.
   literary text. Use natural Chinese grammar, not literal English syntax or
   redundant pronouns and articles.
 - Terminology: reuse wording already in the same `translations.json` first.
-  Proper nouns follow the `bdd.tsv` rule in `AGENTS.md`; if absent, decide from
-  context. Plain words, UI strings and descriptions need no lookup.
-- Perk names: use the `PERK` entry in `bdd.tsv` when present; otherwise translate
-  from context.
+  Proper nouns follow the global-table rule in `AGENTS.md` — check
+  `withlight-bdd.tsv` first, then `packrat-bdd.jsonl`; if neither has it,
+  decide from context. Plain words, UI strings and descriptions need no lookup.
+- Perk names: use the `PERK` entry in `withlight-bdd.tsv` when present; otherwise
+  translate from context.
 - Mod names, framework names, and tool names stay English (SimpleIME, Frostfall,
   AddItemMenu); translate their descriptions instead.
 
