@@ -26,8 +26,8 @@ Edit only `translations.json`, then build. `descriptionmods` uses
   `uv run check_upstream.py <mod>` (workflow and proxy in `AGENTS.md`). Either a URL or a
   local path: an absolute path is used as is, a relative one is joined against
   `[upstream] local_roots` in `mods.toml` (MO2 mods folder) and the first hit wins.
-  A `.bsa` target is unpacked with `BSARCH_EXE` and the member at the entry's own
-  `source` path is compared.
+  A `.bsa` / `.ba2` target is read with bethkit's `Archive` (no `BSARCH_EXE` needed);
+  the member at the entry's own `source` path is compared.
 - `deploy` (any type): where `package.py` copies the built files inside MO2. A directory
   name pins the 汉化 folder; `false` skips deploying (self-maintained FOMOD, mod not
   installed). Omitted, the folder is derived from the `upstream` MO2 directory name.

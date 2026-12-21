@@ -20,15 +20,16 @@ import logging
 import os
 import subprocess
 import sys
-import tempfile
 import tomllib
 import urllib.request
+from pathlib import Path
+
+from bethkit import Archive
 
 from config import matches_filter, repo_root, setup_cli_logging
 
 log = logging.getLogger("check_upstream")
 DEFAULT_PROXY = "http://127.0.0.1:7897"
-DEFAULT_BSARCH = "F:/games/MO2TOOLS/BSArch/BSArch.exe"
 TIMEOUT = 30
 
 
@@ -81,26 +82,12 @@ def fetch(kind: str, target: str) -> bytes:
 
 
 def read_bsa_member(archive: str, member: str) -> bytes:
-    """解包到临时目录，取包内与 source 同路径的文件。"""
-    bsarch = os.environ.get("BSARCH_EXE", DEFAULT_BSARCH)
-    if not os.path.exists(bsarch):
-        raise FileNotFoundError(f"找不到 BSArch: {bsarch}（用 BSARCH_EXE 覆盖）")
-    with tempfile.TemporaryDirectory() as tmp:
-        result = subprocess.run(
-            [bsarch, "unpack", archive, tmp],
-            capture_output=True,
-            text=True,
-            check=False,
-        )
-        if result.returncode != 0:
-            raise RuntimeError(
-                f"BSArch 解包失败: {result.stderr.strip() or result.stdout.strip()}"
-            )
-        path = os.path.join(tmp, member)
-        if not os.path.exists(path):
-            raise FileNotFoundError(f"包内没有 {member}: {os.path.basename(archive)}")
-        with open(path, "rb") as file:
-            return file.read()
+    """从 .bsa / .ba2 取出与 source 同路径的成员（bethkit 直接解析，无需 BSArch）。"""
+    with Archive.open(Path(archive)) as arc:
+        data = arc.extract(member)
+    if data is None:
+        raise FileNotFoundError(f"包内没有 {member}: {os.path.basename(archive)}")
+    return data
 
 
 def run_check(mod_dir: str) -> int:

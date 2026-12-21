@@ -38,7 +38,8 @@ uv run package.py <name>                        # dist/ + 部署到 MO2 汉化�
 
 `uv run check_upstream.py <name> [--dry]` 拉上游覆盖本地英文源，再自动跑 `--check`。
 退出码：0 无差异、1 有差异、2 网络/路径/失败；`--dry` 只比字节不写。
-URL 走 `UPSTREAM_PROXY`（默认 127.0.0.1:7897，空 = 直连）；`.bsa` 用 `BSARCH_EXE` 解包。
+URL 走 `UPSTREAM_PROXY`（默认 127.0.0.1:7897，空 = 直连）；`.bsa` / `.ba2` 用 bethkit 的
+`Archive` 直接读成员（不再需要 `BSARCH_EXE`）。
 变化落地后按上面「上游改文案」流程核对。
 
 ## 提交前
