@@ -1,0 +1,3490 @@
+{
+  "module": "FDE Brelyna Maryon",
+  "version": "3.0.2",
+  "strings_total": 499,
+  "units": [
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelynaExpectation0|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelynaExpectation0",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [1] aaBrelynaExpectation0 [DIAL:FE000802] \\ [2] FULL - Name",
+      "source": "How do you handle your family's expectation?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000803|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [2] Children of 05000802 \\ [0] [INFO:FE000803] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "My family has a long-standing tradition of exceptional magic users, and they expect me to excel in my studies at the College of Winterhold."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000803|NAM1|1",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [2] Children of 05000802 \\ [0] [INFO:FE000803] \\ [6] Responses \\ [1] Response \\ [1] NAM1 - Response Text",
+      "source": "There's this constant pressure to live up to their legacy."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000803|NAM1|2",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [2] Children of 05000802 \\ [0] [INFO:FE000803] \\ [6] Responses \\ [2] Response \\ [1] NAM1 - Response Text",
+      "source": "But at least here, I can pretend that I am not expected to do anything except learn."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelynaExpectation1|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelynaExpectation1",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [3] aaBrelynaExpectation1 [DIAL:FE000804] \\ [2] FULL - Name",
+      "source": "Your family's legacy?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000805|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [4] Children of 05000804 \\ [0] [INFO:FE000805] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "For generations, we have produced exceptional spellcasters who have left their mark on history."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000805|NAM1|1",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [4] Children of 05000804 \\ [0] [INFO:FE000805] \\ [6] Responses \\ [1] Response \\ [1] NAM1 - Response Text",
+      "source": "Growing up, I was surrounded by stories of their incredible achievements. Their names are renowned among magical circles, and their expertise is highly respected in Morrowind."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000805|NAM1|2",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [4] Children of 05000804 \\ [0] [INFO:FE000805] \\ [6] Responses \\ [2] Response \\ [1] NAM1 - Response Text",
+      "source": "The weight of their expectations hangs heavy on my shoulders. I must strive to live up to their lofty standards."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelynaExpectation3|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelynaExpectation3",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [5] aaBrelynaExpectation3 [DIAL:FE000806] \\ [2] FULL - Name",
+      "source": "You're far away from your family. Out here, you can be who you want."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000807|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [6] Children of 05000806 \\ [0] [INFO:FE000807] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Sometimes I daydream about that. Being free from their expectations, studying at my own pace, maybe even pursuing my passion for singing."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000807|NAM1|1",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [6] Children of 05000806 \\ [0] [INFO:FE000807] \\ [6] Responses \\ [1] Response \\ [1] NAM1 - Response Text",
+      "source": "But my family requires me to be a conjuration master like my father. I can't treat magic like a hobby, or it'll break their hearts."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelynaExpectation3a|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelynaExpectation3a",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [7] aaBrelynaExpectation3a [DIAL:FE000808] \\ [2] FULL - Name",
+      "source": "It's your life, Brelyna. Find the balance that makes you happy."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000809|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [8] Children of 05000808 \\ [0] [INFO:FE000809] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Easier said than done. If I am to be half as good as my father is, I must dedicate all of my time to my studies."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelynaExpectation3b|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelynaExpectation3b",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [9] aaBrelynaExpectation3b [DIAL:FE00080A] \\ [2] FULL - Name",
+      "source": "Family is important."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00080B|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [10] Children of 0500080A \\ [0] [INFO:FE00080B] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I know. That's why I'm here."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelynaExpectation3c|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelynaExpectation3c",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [11] aaBrelynaExpectation3c [DIAL:FE00080C] \\ [2] FULL - Name",
+      "source": "You like to sing? Sing a song to me."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00080D|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [12] Children of 0500080C \\ [0] [INFO:FE00080D] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Maybe someday. I'm not sure if I'm ready yet."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00080D|NAM1|1",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [12] Children of 0500080C \\ [0] [INFO:FE00080D] \\ [6] Responses \\ [1] Response \\ [1] NAM1 - Response Text",
+      "source": "I'm writing a song in what little time I have aside from studies and researches. \"Matze All Day\". It's my proudest work so far."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00080D|NAM1|2",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [12] Children of 0500080C \\ [0] [INFO:FE00080D] \\ [6] Responses \\ [2] Response \\ [1] NAM1 - Response Text",
+      "source": "I hope I can perform that song to you. Maybe I'll even summon a violin and a lute - a good application of my knowledge, huh?"
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelynaExpectation2|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelynaExpectation2",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [13] aaBrelynaExpectation2 [DIAL:FE00080E] \\ [2] FULL - Name",
+      "source": "But do you like magic?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00080F|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [14] Children of 0500080E \\ [0] [INFO:FE00080F] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Honestly? Yeah. And I'm glad I came to Skyrim before my parents' expectations could erode my passion."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00080F|NAM1|1",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [14] Children of 0500080E \\ [0] [INFO:FE00080F] \\ [6] Responses \\ [1] Response \\ [1] NAM1 - Response Text",
+      "source": "Learning theories surely isn't as fun as conjuring atronachs on the field, though."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelynaExpectation4|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelynaExpectation4",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [15] aaBrelynaExpectation4 [DIAL:FE000810] \\ [2] FULL - Name",
+      "source": "What if you fail them?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000811|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [16] Children of 05000810 \\ [0] [INFO:FE000811] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Well, then I guess they'll make another heir."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000811|NAM1|1",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [16] Children of 05000810 \\ [0] [INFO:FE000811] \\ [6] Responses \\ [1] Response \\ [1] NAM1 - Response Text",
+      "source": "Many of my siblings were named heir before. Some were even old enough to be my grandparent... but none of them could match my father in magic."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000811|NAM1|2",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [16] Children of 05000810 \\ [0] [INFO:FE000811] \\ [6] Responses \\ [2] Response \\ [1] NAM1 - Response Text",
+      "source": "My father has been disappointed for so many times. I don't want to add to that list."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaExitTopic|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaExitTopic",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [17] aaExitTopic [DIAL:FE000813] \\ [2] FULL - Name",
+      "source": "Let's talk about something else."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelynaWinterhold0|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelynaWinterhold0",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [19] aaBrelynaWinterhold0 [DIAL:FE000816] \\ [2] FULL - Name",
+      "source": "Why study in Winterhold and not somewhere else?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000817|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [20] Children of 05000816 \\ [0] [INFO:FE000817] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "The Telvanni wizards are more interested in politics than magical education. My parents didn't expect me to learn any real magic from them."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000817|NAM1|1",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [20] Children of 05000816 \\ [0] [INFO:FE000817] \\ [6] Responses \\ [1] Response \\ [1] NAM1 - Response Text",
+      "source": "But at least the Telvanni know what they're doing. The Synods, on the other hand, barely even do magical studies."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000817|NAM1|2",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [20] Children of 05000816 \\ [0] [INFO:FE000817] \\ [6] Responses \\ [2] Response \\ [1] NAM1 - Response Text",
+      "source": "Of course, there's also the Thalmor in Alinor, where they apparently teach advanced magic... But it's not worth being branded a \"second-class elf\"."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000817|NAM1|3",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [20] Children of 05000816 \\ [0] [INFO:FE000817] \\ [6] Responses \\ [3] Response \\ [1] NAM1 - Response Text",
+      "source": "So, Winterhold it is. One of the few places in the world that actually exists to educate."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelynaWinterhold1|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelynaWinterhold1",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [21] aaBrelynaWinterhold1 [DIAL:FE000818] \\ [2] FULL - Name",
+      "source": "Why didn't your parents teach you?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000819|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [22] Children of 05000818 \\ [0] [INFO:FE000819] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Maybe they would have, had they been able to find the time amidst their schemes against the other Telvanni and Great Houses."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00081B|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [30] Children of 05000869 \\ [34] [INFO:FE00081B] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Hi there. Got any interesting stories from your travels?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00081C|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [7] [INFO:FE00081C] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "How have your magical studies been progressing?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00081D|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [26] Children of 0500081E \\ [0] [INFO:FE00081D] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I hope your day is filled with enchanting possibilities."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00081F|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [8] [INFO:FE00081F] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "It's never easy, having a house's legacy on your shoulders."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000820|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [26] Children of 0500081E \\ [1] [INFO:FE000820] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Farewell. Enjoy the wide open world out there."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000821|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [30] Children of 05000869 \\ [28] [INFO:FE000821] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I must strive to be better."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000822|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [30] Children of 05000869 \\ [32] [INFO:FE000822] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I love seeing the world with you."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000823|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [11] [INFO:FE000823] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Just because I come from House Telvanni, doesn't automatically make me a prodigy. I wish my parents understood that."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000824|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [5] [INFO:FE000824] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Skyrim is different from Morrowind in so many ways."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000825|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [6] [INFO:FE000825] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Skyrim's air is such a refreshing change from Morrowind's. Back there, we had to use magic to filter the ash out."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000826|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [37] [INFO:FE000826] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "My parents were right when they decided against sending me to Alinor. Just look at the damage Ancano has done."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000827|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [30] Children of 05000869 \\ [17] [INFO:FE000827] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I wonder how it's like to exist like the Augur of Dunlain. Life must be painfully dull."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000828|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [2] [INFO:FE000828] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "You're more of a conjuration master than I can ever hope to be."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000829|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [3] [INFO:FE000829] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "If only I could be half as good in conjuration as you are."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00082A|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [30] Children of 05000869 \\ [21] [INFO:FE00082A] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I wonder if the Staff of Magnus can make me a better conjuration mage."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00082B|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [30] Children of 05000869 \\ [22] [INFO:FE00082B] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "The Eye of Magnus is too dangerous an artifact to be kept near a Thalmor."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00082C|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [4] [INFO:FE00082C] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I envy you. You always know exactly the right words to say."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00082D|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [30] Children of 05000869 \\ [31] [INFO:FE00082D] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Your words are like magic to me."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00082E|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [30] Children of 05000869 \\ [18] [INFO:FE00082E] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Book searching. What an uninspiring journey."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00082F|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [30] Children of 05000869 \\ [19] [INFO:FE00082F] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I don't see how some books could help us understand the orb from Saarthal."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000830|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [30] Children of 05000869 \\ [20] [INFO:FE000830] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "You'd think the College had more fervent readers, but it seems once the book is gone, no one knows its content anymore."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000831|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [26] Children of 0500081E \\ [2] [INFO:FE000831] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Save the College from this madness."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000832|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [26] Children of 0500081E \\ [3] [INFO:FE000832] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Together, we'll save the College of Winterhold."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000833|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [26] Children of 0500081E \\ [4] [INFO:FE000833] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Let's continue our journeys."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000834|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [26] Children of 0500081E \\ [5] [INFO:FE000834] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "More wonders to discover."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000835|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [26] Children of 0500081E \\ [6] [INFO:FE000835] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Maybe we can travel together sometime."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000836|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [26] Children of 0500081E \\ [8] [INFO:FE000836] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Come back to me sometime."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000837|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [26] Children of 0500081E \\ [7] [INFO:FE000837] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Let's go, my friend."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000838|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [30] Children of 05000869 \\ [35] [INFO:FE000838] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Sometimes, I can't help but wonder if I'll disappoint my parents after all."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000839|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [9] [INFO:FE000839] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Traveling out here surely beats being at the College all day."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00083A|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [10] [INFO:FE00083A] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I wonder if field experience counts towards my College credits."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00083B|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [12] [INFO:FE00083B] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "What would I have done with my life without you?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00083C|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [30] Children of 05000869 \\ [30] [INFO:FE00083C] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I'm glad I met you. My love."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00083D|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [49] [INFO:FE00083D] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I can finally brag about my College sweetheart to the other Telvanni."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00083E|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [30] Children of 05000869 \\ [33] [INFO:FE00083E] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "You're my source of inspiration, my dear."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00083F|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [50] [INFO:FE00083F] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "We deserve to be happy together."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000840|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [51] [INFO:FE000840] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I hope you're happy when you're with me."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000841|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [26] Children of 0500081E \\ [9] [INFO:FE000841] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Be safe, my love."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000842|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [38] [INFO:FE000842] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "How different is the Voice from spells? Seems to me it's just magic cast from your mouth."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000843|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [30] Children of 05000869 \\ [23] [INFO:FE000843] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "The Greybeards are masters of their craft, but they wouldn't brag about it to the whole world. That makes them better than the Telvanni."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000844|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [30] Children of 05000869 \\ [25] [INFO:FE000844] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "My parents were always wary of the Thalmor. There's a good reason behind that."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000845|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [30] Children of 05000869 \\ [26] [INFO:FE000845] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I wonder what's really keeping the Thalmor from starting another war. Their grasp of magic surpasses even the Telvanni's."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000846|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [30] Children of 05000869 \\ [24] [INFO:FE000846] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "The Thalmor are ruthless. Be careful in their Embassy."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000847|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [39] [INFO:FE000847] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I guess you taught the Thalmor a lesson of humility, huh?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000848|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [40] [INFO:FE000848] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Ancano and the Embassy. How will the Thalmor ever recover from their humiliation at your hands?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000849|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [30] Children of 05000869 \\ [27] [INFO:FE000849] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Stopping a mad Thalmor is one thing, fighting a mad dragon god is something else entirely."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00084A|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [0] [INFO:FE00084A] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "The world may thank you for defeating Alduin, but I'm just glad we all survived it."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00084B|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [1] [INFO:FE00084B] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Maybe there will be fewer dragon attacks, now that Alduin is gone."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00084C|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [41] [INFO:FE00084C] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "There were lots of Dwarven ruins in Morrowind. I always avoided them."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00084D|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [42] [INFO:FE00084D] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "For all their glory, the Dwemer still fell anyway. A lesson we Telvanni will never learn from."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00084E|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [43] [INFO:FE00084E] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "These rogue mages remind us that there are many sides to magic."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00084F|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [44] [INFO:FE00084F] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Vampires give me the chills."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000850|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [45] [INFO:FE000850] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "The Falmer are sick creatures."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000851|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [46] [INFO:FE000851] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "It's hard to imagine that these Falmer were once elves like us."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000852|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [47] [INFO:FE000852] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Who knows what kinds of epic we can uncover from these ruins?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000853|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [48] [INFO:FE000853] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "If you look far enough, you can see my home from Raven Rock."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000854|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [52] [INFO:FE000854] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Glad to be back in Morrowind, for better or for worse."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000855|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [53] [INFO:FE000855] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Believe it or not, Raven Rock is one of the more diverse settlements of Morrowind."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000856|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [54] [INFO:FE000856] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I'd much rather we finish our business here quickly."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000857|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [55] [INFO:FE000857] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Master Neloth signifies the definitive qualities of a Telvanni."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000858|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [56] [INFO:FE000858] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Do refrain from eating the mushrooms here."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000859|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [57] [INFO:FE000859] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "It's sickening to see my kind struggle in slums."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00085A|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [58] [INFO:FE00085A] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I hope we can do something to help my fellow Dunmer here."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00085B|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [59] [INFO:FE00085B] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "This is truly a majestic city."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00085C|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [60] [INFO:FE00085C] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I wonder who came up with the genius idea of building a city on a sea arch."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00085D|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [61] [INFO:FE00085D] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I hope we can pay the Bards College a visit sometime."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00085E|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [62] [INFO:FE00085E] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Maybe I can attend the Bards College after I've completed my studies in Winterhold."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00085F|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [63] [INFO:FE00085F] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Sleeping in stone beds doesn't sound comfortable."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000860|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [64] [INFO:FE000860] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Markarth would almost be a pleasant city, if not for the issues with the Forsworn."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000861|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [65] [INFO:FE000861] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I never grow tired of the bustling market of Whiterun."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000862|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [66] [INFO:FE000862] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Whiterun is not just the wealthiest city of Skyrim. It's also the cleanest."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000863|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [67] [INFO:FE000863] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Riften would've been more pleasant if it didn't smell of sewage."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000864|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [68] [INFO:FE000864] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I better watch my pocket around here."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelynaRes0|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelynaRes0",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [27] aaBrelynaRes0 [DIAL:FE000866] \\ [2] FULL - Name",
+      "source": "How do you find the College of Winterhold?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000867|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [28] Children of 05000866 \\ [0] [INFO:FE000867] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Truthfully, I think my parents reserved a spot for me here the day I was born."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000867|NAM1|1",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [28] Children of 05000866 \\ [0] [INFO:FE000867] \\ [5] Responses \\ [1] Response \\ [1] NAM1 - Response Text",
+      "source": "It's everything that I expected it to be. A place where I'm free to explore different domains of magic at my own pace."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000867|NAM1|2",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [28] Children of 05000866 \\ [0] [INFO:FE000867] \\ [5] Responses \\ [2] Response \\ [1] NAM1 - Response Text",
+      "source": "I hope the College can help me reach the level of skills expected of me."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00086A|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [30] Children of 05000869 \\ [1] [INFO:FE00086A] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "It's already confusing enough that you need to find a Horn. Now someone even steals it just to get to you!"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00086B|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [30] Children of 05000869 \\ [0] [INFO:FE00086B] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I don't understand the fuss about this Windcaller's Horn. Why can't the Greybeards just teach you what they know?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00086C|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [30] Children of 05000869 \\ [2] [INFO:FE00086C] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "\"Alduin's Wall\" - sounds like an ominous name."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00086D|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [30] Children of 05000869 \\ [3] [INFO:FE00086D] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "When I came to Skyrim, I never thought I'd climb its highest mountain."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00086E|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [30] Children of 05000869 \\ [4] [INFO:FE00086E] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I wonder if I can see the Red Mountain from the Throat of the World?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00086F|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [30] Children of 05000869 \\ [5] [INFO:FE00086F] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Maybe the Elder Scroll can reveal whether I'll become a conjuration master after all."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000870|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [30] Children of 05000869 \\ [6] [INFO:FE000870] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "The Empire used to have a monopoly over the Elder Scrolls. Now it's scattered all over the world."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000871|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [30] Children of 05000869 \\ [7] [INFO:FE000871] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "House Telvanni has an Elder Scroll too, but I don't think any of us has actually read it."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000872|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [30] Children of 05000869 \\ [8] [INFO:FE000872] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I'll be so pissed if our journey against Alduin doesn't count towards College credits."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000873|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [30] Children of 05000869 \\ [9] [INFO:FE000873] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I hope capturing a dragon will be proof enough to my parents about my worth."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000874|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [30] Children of 05000869 \\ [10] [INFO:FE000874] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I came to Skyrim to escape Telvanni politics; and somehow, I still managed to get entangled into civil war negotiations!"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000875|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [30] Children of 05000869 \\ [11] [INFO:FE000875] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Serana looks different from the other vampires."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000876|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [30] Children of 05000869 \\ [12] [INFO:FE000876] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Do we really have to go to that haunted castle of Serana's?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000877|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [30] Children of 05000869 \\ [13] [INFO:FE000877] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "If Harkon blocks the sun, I'll never become a conjuration master. Why, magicka can scarcely come through the sun by then!"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000878|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [13] [INFO:FE000878] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Conjuration interests me, but necromancy is... just something else."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000879|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [14] [INFO:FE000879] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Solstheim is not exactly home, but it's the closest I get for the time being, I guess."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00087A|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [15] [INFO:FE00087A] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I'll never grow tired of the Red Mountain's view, however deadly it is."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00087B|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [16] [INFO:FE00087B] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Solstheim only became a part of Morrowind two centuries ago, but my people have settled in quite well."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00087C|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [30] Children of 05000869 \\ [29] [INFO:FE00087C] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Master Neloth may have an ego larger than the Red Mountain, but that's only because he has the skills to back it up."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00087D|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [17] [INFO:FE00087D] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Solstheim has a good blend of Dunmer and Nordic sceneries."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00087E|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [30] Children of 05000869 \\ [14] [INFO:FE00087E] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I've never heard of this Miraak before his people attacked you. Be careful, alright?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00087F|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [30] Children of 05000869 \\ [15] [INFO:FE00087F] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "On one hand, I have a bad feeling about working with Hermaeus Mora; on the other hand, I wonder if he can show me the secrets of conjuration..."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000880|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [18] [INFO:FE000880] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "My parents have always been intimidated by Master Neloth."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000881|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [30] Children of 05000869 \\ [16] [INFO:FE000881] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I came to Skyrim to escape Telvanni politics, and now I'm about to help you take down the Emperor!"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000882|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [19] [INFO:FE000882] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I've always dreamed about summoning a flying broom, but you're ten steps ahead - you can fly on dragons!"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000883|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [20] [INFO:FE000883] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "The Dwemer automatons are all fueld by soul gems. Who knows what kind of conjuration magic they've employed here?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000884|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [21] [INFO:FE000884] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I've always wondered if one can be too smart for their own good. Seeing these ruins gives me the answer."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000885|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [22] [INFO:FE000885] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Even if I'm desperate to become a conjuration master, I'll never become like these rogue mages."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000886|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [24] [INFO:FE000886] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Is this crypt really cold, or is it just me?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000887|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [25] [INFO:FE000887] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "There must be some ancient secrets behind these walls."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000888|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [23] [INFO:FE000888] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I wonder why the Nords didn't just burn their dead, knowing the Draugr are a thing."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000889|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [26] [INFO:FE000889] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Do we really have to provoke the dragon?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00088A|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [27] [INFO:FE00088A] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "No treasure is worth becoming a dragon's meal."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00088B|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [28] [INFO:FE00088B] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "If I didn't know history, I would almost think the Falmer were a subspecies of Goblins."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00088C|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [29] [INFO:FE00088C] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Why don't the bandits just get a job?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00088D|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [30] [INFO:FE00088D] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Let's take down these bandits."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00088E|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [31] [INFO:FE00088E] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Why can't the bandits just... I don't know, go to the College and learn to be better?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00088F|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [32] [INFO:FE00088F] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "It's a great privilege to be named Azura's chosen. I'm happy for you."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000890|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [33] [INFO:FE000890] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Are you sure it was wise to corrupt Azura's Star?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000891|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [34] [INFO:FE000891] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I've never seen a group so barbaric like the Forsworn."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000892|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [35] [INFO:FE000892] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Seeing what these Forsworn do to people... really makes you question many things."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000893|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [36] [INFO:FE000893] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Be careful. I wouldn't want to see you end up on a Forsworn's altar."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000894|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [69] [INFO:FE000894] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Do you think Serana can teach me conjuration spells? ...Aside from necromancy, that is."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000895|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [70] [INFO:FE000895] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I'm glad I don't have to watch out for Serana's fangs anymore... Not that I was ever afraid, mind you!"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000896|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [71] [INFO:FE000896] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I'm happy that Serana was freed from Molag Bal's curse. You've indeed helped her find herself."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|BrelynaSerana00|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "BrelynaSerana00",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [31] BrelynaSerana00 [DIAL:FE000898] \\ [2] FULL - Name",
+      "source": "What about Serana?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000899|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [32] Children of 05000898 \\ [0] [INFO:FE000899] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "She's unlike most vampires that I encountered before. Regal, but troubled."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|BrelynaSerana01|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "BrelynaSerana01",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [33] BrelynaSerana01 [DIAL:FE00089A] \\ [2] FULL - Name",
+      "source": "She'll be better."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00089B|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [34] Children of 0500089A \\ [0] [INFO:FE00089B] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I hope that's true. Some scars don't heal so easily."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|BrelynaSerana02|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "BrelynaSerana02",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [35] BrelynaSerana02 [DIAL:FE00089C] \\ [2] FULL - Name",
+      "source": "I'm trying to help her become happier."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00089D|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [32] Children of 05000898 \\ [1] [INFO:FE00089D] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "She looks regal, but troubled."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00089E|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [36] Children of 0500089C \\ [0] [INFO:FE00089E] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I hope you succeed in that. Some scars don't heal easily."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008A0|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [38] Children of 0500089F \\ [0] [INFO:FE0008A0] \\ [7] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Either way, I bet she can even match the College's professors on equal footings!"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008A0|NAM1|1",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [38] Children of 0500089F \\ [0] [INFO:FE0008A0] \\ [7] Responses \\ [1] Response \\ [1] NAM1 - Response Text",
+      "source": "Do you think she's willing to share a few tips with me?"
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|BrelynaSerana02a|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "BrelynaSerana02a",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [39] BrelynaSerana02a [DIAL:FE0008A1] \\ [2] FULL - Name",
+      "source": "Feel free to ask her."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008A2|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [40] Children of 050008A1 \\ [0] [INFO:FE0008A2] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Haha. Now I just need to work up my courage and calm my nerves... Maybe I can do that later."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|BrelynaSerana02b|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "BrelynaSerana02b",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [41] BrelynaSerana02b [DIAL:FE0008A3] \\ [2] FULL - Name",
+      "source": "You can. But she's specialized in necromancy. Do you want to learn that?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008A4|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [42] Children of 050008A3 \\ [0] [INFO:FE0008A4] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Oh. Well. Maybe some other day then."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|BrelynaSerana02c|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "BrelynaSerana02c",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [43] BrelynaSerana02c [DIAL:FE0008A5] \\ [2] FULL - Name",
+      "source": "Maybe not."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008A6|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [44] Children of 050008A5 \\ [0] [INFO:FE0008A6] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Oh. Alright then."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008A9|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [46] Children of 050008A8 \\ [0] [INFO:FE0008A9] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "That being said, she's probably the most seasoned mage I've ever known, considering her age."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008AA|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [72] [INFO:FE0008AA] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Congratulations on becoming a Telvanni. You're now part of the most intricate network in Tamriel. Be wary of the hidden fireballs hurling your way."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelyna3MG03Topic|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelyna3MG03Topic",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [47] aaBrelyna3MG03Topic [DIAL:FE0008AD] \\ [2] FULL - Name",
+      "source": "Any thoughts about our current College assignment?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008AE|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [48] Children of 050008AD \\ [0] [INFO:FE0008AE] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "We recovered an unknown artifact from the first human city, and the next thing they had us do is running errands for the librarian."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008AE|NAM1|1",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [48] Children of 050008AD \\ [0] [INFO:FE0008AE] \\ [5] Responses \\ [1] Response \\ [1] NAM1 - Response Text",
+      "source": "I don't know about you, but I kind of... expected something more exciting."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008AE|NAM1|2",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [48] Children of 050008AD \\ [0] [INFO:FE0008AE] \\ [5] Responses \\ [2] Response \\ [1] NAM1 - Response Text",
+      "source": "But who am I to complain if this counts towards College credits?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008AF|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [48] Children of 050008AD \\ [1] [INFO:FE0008AF] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "It's kind of funny when you think about it. We had to take a god's own weapon just to stop a crazy Altmer."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008AF|NAM1|1",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [48] Children of 050008AD \\ [1] [INFO:FE0008AF] \\ [5] Responses \\ [1] Response \\ [1] NAM1 - Response Text",
+      "source": "But jokes can wait. Let's bring the Staff back to the College and end Ancano."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008AF|NAM1|2",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [48] Children of 050008AD \\ [1] [INFO:FE0008AF] \\ [5] Responses \\ [2] Response \\ [1] NAM1 - Response Text",
+      "source": "Seriously, all our effort had better be worth a full semester's credit."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008AF|RNAM|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "RNAM",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [48] Children of 050008AD \\ [1] [INFO:FE0008AF] \\ [7] RNAM - Prompt",
+      "source": "We have the Staff of Magnus."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelyna3TTR3aTopic|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelyna3TTR3aTopic",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [49] aaBrelyna3TTR3aTopic [DIAL:FE0008B1] \\ [2] FULL - Name",
+      "source": "Any thoughts about Neloth's research on the Ash Spawn?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008B2|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [50] Children of 050008B1 \\ [0] [INFO:FE0008B2] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Why would Master Neloth be interested in summoning an Ash Spawn?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008B2|NAM1|1",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [50] Children of 050008B1 \\ [0] [INFO:FE0008B2] \\ [5] Responses \\ [1] Response \\ [1] NAM1 - Response Text",
+      "source": "I mean... a wizard of his status could probably conjure Dremora Overlords, Storm Thralls or whatnot."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008B2|NAM1|2",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [50] Children of 050008B1 \\ [0] [INFO:FE0008B2] \\ [5] Responses \\ [2] Response \\ [1] NAM1 - Response Text",
+      "source": "Sounds to me he's researching the Ash Spawn for the sake of the research itself."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008B3|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [50] Children of 050008B1 \\ [1] [INFO:FE0008B3] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Nowadays, Azra's Staves are more antiques to be collected than something we actually use."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008B3|NAM1|1",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [50] Children of 050008B1 \\ [1] [INFO:FE0008B3] \\ [5] Responses \\ [1] Response \\ [1] NAM1 - Response Text",
+      "source": "I hadn't pictured Master Neloth to be a collector though."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008B3|NAM1|2",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [50] Children of 050008B1 \\ [1] [INFO:FE0008B3] \\ [5] Responses \\ [2] Response \\ [1] NAM1 - Response Text",
+      "source": "Either way, this could be a good chance to get on his good side. It never hurts to have a powerful Telvanni wizard's favor."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008B3|RNAM|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "RNAM",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [50] Children of 050008B1 \\ [1] [INFO:FE0008B3] \\ [7] RNAM - Prompt",
+      "source": "Any thought about finding Azra Nightwielder's Staff for Neloth?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008B4|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [50] Children of 050008B1 \\ [2] [INFO:FE0008B4] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Oh dear. We better go back to Master Neloth and have him fix this for you!"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008B4|NAM1|1",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [50] Children of 050008B1 \\ [2] [INFO:FE0008B4] \\ [5] Responses \\ [1] Response \\ [1] NAM1 - Response Text",
+      "source": "I wish I could do something for you. But Master Neloth's spells are still kind of beyond my comprehension..."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008B4|NAM1|2",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [50] Children of 050008B1 \\ [2] [INFO:FE0008B4] \\ [5] Responses \\ [2] Response \\ [1] NAM1 - Response Text",
+      "source": "Please, I promise you... Not all Telvanni are like this!"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008B4|RNAM|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "RNAM",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [50] Children of 050008B1 \\ [2] [INFO:FE0008B4] \\ [7] RNAM - Prompt",
+      "source": "Neloth's magic made me weaker when I got wet!"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008B5|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [50] Children of 050008B1 \\ [3] [INFO:FE0008B5] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "If it were for anyone else, I'd be very, very cautious."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008B5|NAM1|1",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [50] Children of 050008B1 \\ [3] [INFO:FE0008B5] \\ [5] Responses \\ [1] Response \\ [1] NAM1 - Response Text",
+      "source": "But it's Master Neloth. Surely the wisest of the Telvanni knows what he's doing."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008B5|NAM1|2",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [50] Children of 050008B1 \\ [3] [INFO:FE0008B5] \\ [5] Responses \\ [2] Response \\ [1] NAM1 - Response Text",
+      "source": "Does he...?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008B5|RNAM|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "RNAM",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [50] Children of 050008B1 \\ [3] [INFO:FE0008B5] \\ [7] RNAM - Prompt",
+      "source": "What do you think about finding a Black Book for Neloth?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008B6|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [50] Children of 050008B1 \\ [4] [INFO:FE0008B6] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Oh, what a pity. Comes with the occupation, I guess."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008B6|NAM1|1",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [50] Children of 050008B1 \\ [4] [INFO:FE0008B6] \\ [5] Responses \\ [1] Response \\ [1] NAM1 - Response Text",
+      "source": "I imagine Master Neloth will need a new steward very soon. You can't expect a master Telvanni wizard to brew his own tea now, can you?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008B6|RNAM|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "RNAM",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [50] Children of 050008B1 \\ [4] [INFO:FE0008B6] \\ [7] RNAM - Prompt",
+      "source": "Looks like Neloth's steward died while running his errand."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008B7|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [50] Children of 050008B1 \\ [5] [INFO:FE0008B7] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Surely, you don't even need to look? Just throw Master Neloth's name out on the street, and you can choose whoever you like the most."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008B7|RNAM|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "RNAM",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [50] Children of 050008B1 \\ [5] [INFO:FE0008B7] \\ [7] RNAM - Prompt",
+      "source": "What do you think about finding a new Steward for Neloth?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008B9|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [52] Children of 050008B8 \\ [0] [INFO:FE0008B9] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "It's a shame that Mirabelle died before we could make it back."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008BA|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [52] Children of 050008B8 \\ [1] [INFO:FE0008BA] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Mirabelle sacrificed herself to buy us time. Now it's time we finish what we started."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008BB|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [24] Children of 0500081A \\ [73] [INFO:FE0008BB] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I never knew Mirabelle well. But it seems she would've been a great teacher."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|BrelynaLydia0|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "BrelynaLydia0",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [53] BrelynaLydia0 [DIAL:FE0008BD] \\ [2] FULL - Name",
+      "source": "What about Lydia?"
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|BrelynaCompanionTopic|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "BrelynaCompanionTopic",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [55] BrelynaCompanionTopic [DIAL:FE0008BF] \\ [2] FULL - Name",
+      "source": "Any thoughts about our companions?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008C1|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [54] Children of 050008BD \\ [0] [INFO:FE0008C1] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Lydia seems pretty loyal to you. Reminds me of the servant we had back in Morrowind."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008C1|NAM1|1",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [54] Children of 050008BD \\ [0] [INFO:FE0008C1] \\ [5] Responses \\ [1] Response \\ [1] NAM1 - Response Text",
+      "source": "She's fiercely loyal to my family, even willing to kill and steal for House Telvanni. Of course, we... I mean I never asked her to."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008C1|NAM1|2",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [54] Children of 050008BD \\ [0] [INFO:FE0008C1] \\ [5] Responses \\ [2] Response \\ [1] NAM1 - Response Text",
+      "source": "And she hates drinking too, just like Lydia. Say, Lydia wouldn't happen to have a Dunmer cousin, would she?"
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|BrelynaMjollTopic|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "BrelynaMjollTopic",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [57] BrelynaMjollTopic [DIAL:FE0008C3] \\ [2] FULL - Name",
+      "source": "What about Mjoll?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008C4|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [58] Children of 050008C3 \\ [0] [INFO:FE0008C4] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I loved reading about heroes, but I haven't really met someone like her until I came to Skyrim."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008C4|NAM1|1",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [58] Children of 050008C3 \\ [0] [INFO:FE0008C4] \\ [5] Responses \\ [1] Response \\ [1] NAM1 - Response Text",
+      "source": "Mjoll seems like the kind of woman who'd pick fights with evil wherever she sees the chance."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008C4|NAM1|2",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [58] Children of 050008C3 \\ [0] [INFO:FE0008C4] \\ [5] Responses \\ [2] Response \\ [1] NAM1 - Response Text",
+      "source": "That being said... I think it's best if we don't take her anywhere near my family estate."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelyna3QuestTopic|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelyna3QuestTopic",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [59] aaBrelyna3QuestTopic [DIAL:FE0008C6] \\ [2] FULL - Name",
+      "source": "Is there any College assignment I can help with?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008CB|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [62] Children of 050008CA \\ [0] [INFO:FE0008CB] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Illia, is it true that you trained with the Hagravens?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008CD|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [64] Children of 050008CC \\ [0] [INFO:FE0008CD] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I did. It was a memory I have tried painstakingly to forget... Why do you ask?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008CF|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [66] Children of 050008CE \\ [0] [INFO:FE0008CF] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Oh. I didn't realize it was like that."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008D1|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [68] Children of 050008D0 \\ [0] [INFO:FE0008D1] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "It's just... The Hagravens are some of the beings closest to the Daedra. I simply wondered... if they had imparted some of that knowledge to you?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008D3|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [70] Children of 050008D2 \\ [0] [INFO:FE0008D3] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "They did. And I am never going to burden you with that knowledge."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008D5|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [72] Children of 050008D4 \\ [0] [INFO:FE0008D5] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Right. I understand. Perfectly understood."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008DC|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [74] Children of 050008DB \\ [0] [INFO:FE0008DC] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Master Neloth, may I have just a moment of your valuable time?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008DE|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [76] Children of 050008DD \\ [0] [INFO:FE0008DE] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "No. Come back in another few decades, I have researches to do."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008E0|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [78] Children of 050008DF \\ [0] [INFO:FE0008E0] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "But I'm a Telvanni! I'm your... Well, your niece!"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008E2|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [80] Children of 050008E1 \\ [0] [INFO:FE0008E2] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I've decided to make that centuries."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008E7|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [82] Children of 050008E6 \\ [0] [INFO:FE0008E7] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "So, Telvanni girl, is it? You've got 30 seconds. Speak your plea, but no handout."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008E9|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [84] Children of 050008E8 \\ [0] [INFO:FE0008E9] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Thank you, Master Neloth! I promise, I won't waste your time."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008EB|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [86] Children of 050008EA \\ [0] [INFO:FE0008EB] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "You already do. 20 seconds left."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008ED|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [88] Children of 050008EC \\ [0] [INFO:FE0008ED] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "So, I'm the daughter of Master Cirainque, your cousin. I'm currently studying in the College of Winterhold."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008EF|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [90] Children of 050008EE \\ [0] [INFO:FE0008EF] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I was wondering if you could write me a reference letter for the professors, so that my thesis could-"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008F1|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [92] Children of 050008F0 \\ [0] [INFO:FE0008F1] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Times up. And defend your damn paper as any respectable scholar would."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008F4|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [94] Children of 050008F3 \\ [0] [INFO:FE0008F4] \\ [7] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Master Neloth is everything I had pictured him to be. It seems my father didn't exaggerate about him at all!"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008F4|NAM1|1",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [94] Children of 050008F3 \\ [0] [INFO:FE0008F4] \\ [7] Responses \\ [1] Response \\ [1] NAM1 - Response Text",
+      "source": "Well, he was always intimidated by Master Neloth's accomplishments. Now I finally see why!"
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelyna3aNeloth1|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelyna3aNeloth1",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [95] aaBrelyna3aNeloth1 [DIAL:FE0008F6] \\ [2] FULL - Name",
+      "source": "What does your father have to do with Master Neloth?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008F7|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [96] Children of 050008F6 \\ [0] [INFO:FE0008F7] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Well... they have everything to do with each other."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008F7|NAM1|1",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [96] Children of 050008F6 \\ [0] [INFO:FE0008F7] \\ [6] Responses \\ [1] Response \\ [1] NAM1 - Response Text",
+      "source": "I mean, they're first cousins... which sort of makes Master Neloth my uncle, I guess."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelyna3aNeloth1a|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelyna3aNeloth1a",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [97] aaBrelyna3aNeloth1a [DIAL:FE0008F8] \\ [2] FULL - Name",
+      "source": "Neloth is your uncle?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008F9|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [98] Children of 050008F8 \\ [0] [INFO:FE0008F9] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Now that you've said it, it does sound weird somehow."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008F9|NAM1|1",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [98] Children of 050008F8 \\ [0] [INFO:FE0008F9] \\ [6] Responses \\ [1] Response \\ [1] NAM1 - Response Text",
+      "source": "I've never met Master Neloth until you brought me to Solstheim, and I don't think my father meets him that often, either."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008F9|NAM1|2",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [98] Children of 050008F8 \\ [0] [INFO:FE0008F9] \\ [6] Responses \\ [2] Response \\ [1] NAM1 - Response Text",
+      "source": "Hardly your regular relatives. But that's the way of the Telvanni, I would imagine."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelyna3aNeloth2|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelyna3aNeloth2",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [99] aaBrelyna3aNeloth2 [DIAL:FE0008FA] \\ [2] FULL - Name",
+      "source": "You don't sound like a Telvanni at all, if Neloth's any telling."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008FB|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [100] Children of 050008FA \\ [0] [INFO:FE0008FB] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "What is a Telvanni to you? Majestic? Powerful? Impressive? Ah! You mean classy?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008FB|NAM1|1",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [100] Children of 050008FA \\ [0] [INFO:FE0008FB] \\ [6] Responses \\ [1] Response \\ [1] NAM1 - Response Text",
+      "source": "I may be no Master Neloth yet. But I'm working towards that! I kind of have to, anyway, if I am to inherit my parents' positions."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelyna3aNeloth2a|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelyna3aNeloth2a",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [101] aaBrelyna3aNeloth2a [DIAL:FE0008FC] \\ [2] FULL - Name",
+      "source": "Yes, that's exactly it. Good luck becoming the next Master Neloth."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008FD|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [102] Children of 050008FC \\ [0] [INFO:FE0008FD] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Luck. That's exactly what I need. That and a fascinating grade for my thesis."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelyna3aNeloth2b|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelyna3aNeloth2b",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [103] aaBrelyna3aNeloth2b [DIAL:FE0008FE] \\ [2] FULL - Name",
+      "source": "Arrogant and snobbish. That's what I was talking about."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0008FF|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [104] Children of 050008FE \\ [0] [INFO:FE0008FF] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "That's because he has the skills to back it up. Well, what can I say - not everyone can be a prodigy among the Telvanni. Not me, anyway..."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelyna3azExit0|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelyna3azExit0",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [105] aaBrelyna3azExit0 [DIAL:FE000901] \\ [2] FULL - Name",
+      "source": "Let's talk about something else."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000905|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [108] Children of 05000904 \\ [0] [INFO:FE000905] \\ [7] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "After so much chaos in the College... I am surprised we're even still alive to talk about how lucky we are."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000905|NAM1|1",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [108] Children of 05000904 \\ [0] [INFO:FE000905] \\ [7] Responses \\ [1] Response \\ [1] NAM1 - Response Text",
+      "source": "Though I suppose \"luck\" alone didn't save us all. You did, with your skills and the Staff of Magnus."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000905|NAM1|2",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [108] Children of 05000904 \\ [0] [INFO:FE000905] \\ [7] Responses \\ [2] Response \\ [1] NAM1 - Response Text",
+      "source": "I believe I owe you my congratulations... and gratitude, Arch-Mage."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelyna3aMG081|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelyna3aMG081",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [109] aaBrelyna3aMG081 [DIAL:FE000906] \\ [2] FULL - Name",
+      "source": "Aren't you jealous? I jumped from an Apprentice like you to the Arch-Mage."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000907|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [110] Children of 05000906 \\ [0] [INFO:FE000907] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Oh, that's the last thing you need to worry about."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000907|NAM1|1",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [110] Children of 05000906 \\ [0] [INFO:FE000907] \\ [6] Responses \\ [1] Response \\ [1] NAM1 - Response Text",
+      "source": "I may have helped kill a magical anomaly or two, but it was you who led us all to stop Ancano and recover the Staff of Magnus."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000907|NAM1|2",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [110] Children of 05000906 \\ [0] [INFO:FE000907] \\ [6] Responses \\ [2] Response \\ [1] NAM1 - Response Text",
+      "source": "While I worried myself with grades and exams, you were out there saving the world."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000907|NAM1|3",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [110] Children of 05000906 \\ [0] [INFO:FE000907] \\ [6] Responses \\ [3] Response \\ [1] NAM1 - Response Text",
+      "source": "Were I in your shoes, I'd probably still be stuck figuring out what to do with that wall in Saarthal."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelyna3aMG082|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelyna3aMG082",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [111] aaBrelyna3aMG082 [DIAL:FE000908] \\ [2] FULL - Name",
+      "source": "I am the Arch-Mage now. I can give you a few pointers on your studies."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000909|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [112] Children of 05000908 \\ [0] [INFO:FE000909] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Azura knows I could use them. Anything to help me become a better conjurer, really."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000909|NAM1|1",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [112] Children of 05000908 \\ [0] [INFO:FE000909] \\ [6] Responses \\ [1] Response \\ [1] NAM1 - Response Text",
+      "source": "Anyway, Arch-Mage - I'm not really confident with my grade in Illusion... Would you do your friend a favor and \"talk\" to Professor Drevis?"
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelyna3aMG083|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelyna3aMG083",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [113] aaBrelyna3aMG083 [DIAL:FE00090A] \\ [2] FULL - Name",
+      "source": "Thank you for all your help, Brelyna."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00090B|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [114] Children of 0500090A \\ [0] [INFO:FE00090B] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "If you want to thank me, there are a few assignments that I didn't do as well as I should have... I'm sure you have the means to help me, Arch-Mage."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelyna3aJenassa0|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelyna3aJenassa0",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [115] aaBrelyna3aJenassa0 [DIAL:FE00090D] \\ [2] FULL - Name",
+      "source": "What about Jenassa?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00090E|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [116] Children of 0500090D \\ [0] [INFO:FE00090E] \\ [7] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "She has been giving me that dead cold look since we first met. I hoped it wasn't just me, but it seems only I receive that look from her."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00090E|NAM1|1",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [116] Children of 0500090D \\ [0] [INFO:FE00090E] \\ [7] Responses \\ [1] Response \\ [1] NAM1 - Response Text",
+      "source": "What's wrong with her, anyway?"
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelyna3aJenassa1|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelyna3aJenassa1",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [117] aaBrelyna3aJenassa1 [DIAL:FE00090F] \\ [2] FULL - Name",
+      "source": "I think she has a problem with the Telvanni."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000910|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [118] Children of 0500090F \\ [0] [INFO:FE000910] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Now, I can hardly control which family I was born to, right?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000910|NAM1|1",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [118] Children of 0500090F \\ [0] [INFO:FE000910] \\ [6] Responses \\ [1] Response \\ [1] NAM1 - Response Text",
+      "source": "Not that I would've chosen any family other than the Telvanni, even with all the stress that comes with it - but it is what it is."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelyna3aJenassa2|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelyna3aJenassa2",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [119] aaBrelyna3aJenassa2 [DIAL:FE000911] \\ [2] FULL - Name",
+      "source": "Don't mind her."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000912|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [120] Children of 05000911 \\ [0] [INFO:FE000912] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I'll try not to mind her too much. But with those strange looks of hers, I can't really trust my back to her."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelyna3aJenassa3|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelyna3aJenassa3",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [121] aaBrelyna3aJenassa3 [DIAL:FE000913] \\ [2] FULL - Name",
+      "source": "Maybe you need time to warm up to each other."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000914|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [122] Children of 05000913 \\ [0] [INFO:FE000914] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I hope so. There's no reason we can't be friends, considering we're both fighting in the same team."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelyna3aJenassa4|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelyna3aJenassa4",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [123] aaBrelyna3aJenassa4 [DIAL:FE000915] \\ [2] FULL - Name",
+      "source": "Just work together. I don't need you to be friends."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000916|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [124] Children of 05000915 \\ [0] [INFO:FE000916] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Alright. But I still think there's no reason we can't be friends. At the very least, I want to be someone she can trust her back to."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00091A|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [126] Children of 05000919 \\ [0] [INFO:FE00091A] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Jenassa, why is it that you're giving me that look?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00091C|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [128] Children of 0500091B \\ [0] [INFO:FE00091C] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I do not have to explain myself to you, Telvanni girl."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00091E|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [130] Children of 0500091D \\ [0] [INFO:FE00091E] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Is this about me being a Telvanni?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000920|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [132] Children of 0500091F \\ [0] [INFO:FE000920] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Like I said, I do not have to explain myself to a Telvanni. I owe nothing to your kind."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000922|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [134] Children of 05000921 \\ [0] [INFO:FE000922] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Look, I'm just trying to talk to you. How can I trust you when I don't even understand you?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000924|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [136] Children of 05000923 \\ [0] [INFO:FE000924] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "You shouldn't. I paint my art, and you play your politics - we may walk on the same roads, but we do not share the same path."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000929|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [138] Children of 05000928 \\ [0] [INFO:FE000929] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Why do you hate the Telvanni so much, Jenassa?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00092B|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [140] Children of 0500092A \\ [0] [INFO:FE00092B] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Make a guess, Telvanni girl."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00092D|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [142] Children of 0500092C \\ [0] [INFO:FE00092D] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Is it because we're rich? We're natural talents? We have big mushroom houses?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00092F|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [144] Children of 0500092E \\ [0] [INFO:FE00092F] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "You speak as if I should envy you, that all the world harbor nothing but jealousy for the magnificent House Telvanni."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000931|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [146] Children of 05000930 \\ [0] [INFO:FE000931] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Why not? Isn't that why everyone was so afraid of- I mean, respect us?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000933|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [148] Children of 05000932 \\ [0] [INFO:FE000933] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Will they still be, when they realize even the great Telvanni are flesh and bones all the same?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000937|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [150] Children of 05000936 \\ [0] [INFO:FE000937] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Jenassa, the last time we spoke... You said we Telvanni were flesh and bones. Why? Are we just that despicable to you?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000939|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [152] Children of 05000938 \\ [0] [INFO:FE000939] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "First of all, you are indeed flesh and bones, unless you've somehow replaced your body with a Dwemer machine."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00093B|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [154] Children of 0500093A \\ [0] [INFO:FE00093B] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Well, some of us did. But I try to avoid them."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00093D|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [156] Children of 0500093C \\ [0] [INFO:FE00093D] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Second of all, whenever the Argonians invaded Morrowind, the Telvanni were the first to scatter in fright, as if they were birds hearing a fireball."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00093F|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [158] Children of 0500093E \\ [0] [INFO:FE00093F] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "If they were not flesh and bones, what reasons had these glorious, powerful wizards to fear the An-Xileel's behemoths?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000941|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [160] Children of 05000940 \\ [0] [INFO:FE000941] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "By Azura... That explains those times my parents took me to the north for the social gatherings. I thought I'd seen the fire at the south, but..."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000945|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [162] Children of 05000944 \\ [0] [INFO:FE000945] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "While the wretched and the insignificant are slaughtered by the Argonians' claws, you Telvanni feast and get drunk."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000947|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [164] Children of 05000946 \\ [0] [INFO:FE000947] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Look... I'm sorry, Jenassa, for what my family did to you."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000949|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [166] Children of 05000948 \\ [0] [INFO:FE000949] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Or more specifically, what they didn't do for you."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00094B|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [168] Children of 0500094A \\ [0] [INFO:FE00094B] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Your apologies do not have magic, contrary to what you might think, Telvanni."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00094D|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [170] Children of 0500094C \\ [0] [INFO:FE00094D] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Those who died will not be back from their graves, just because a Telvanni wished it so."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00094F|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [172] Children of 0500094E \\ [0] [INFO:FE00094F] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "That's right, Jenassa, I can't resurrect dead people - not in the way you'd want, anyway. What do you expect me to say?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000951|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [174] Children of 05000950 \\ [0] [INFO:FE000951] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "\"I'm a Telvanni, and I'm not sorry!\" - Is that what you want to hear?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000955|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [176] Children of 05000954 \\ [0] [INFO:FE000955] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Jenassa, I get that you lost your family and home to the Argonians - but the truth is House Telvanni could barely sustain itself, let alone save you."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000957|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [178] Children of 05000956 \\ [0] [INFO:FE000957] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "And so the glorious Great House fled at the first sight of the An-Xileel."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000959|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [180] Children of 05000958 \\ [0] [INFO:FE000959] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "If I hadn't been a little girl - had I the power I possess now, I would have stood between you and the An-Xileel."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00095B|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [182] Children of 0500095A \\ [0] [INFO:FE00095B] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I believe you."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00095D|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [184] Children of 0500095C \\ [0] [INFO:FE00095D] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Really? I hadn't expected it to go so smoothly."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00095F|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [186] Children of 0500095E \\ [0] [INFO:FE00095F] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "You already did in our journeys."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000961|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [188] Children of 05000960 \\ [0] [INFO:FE000961] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "It still doesn't make us friends."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000963|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [190] Children of 05000962 \\ [0] [INFO:FE000963] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Well, at least that's... something. I hope we can trust each other from now on."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000968|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [192] Children of 05000967 \\ [0] [INFO:FE000968] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "So... Aranea, what brought you to the path of our Lady Azura?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00096A|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [194] Children of 05000969 \\ [0] [INFO:FE00096A] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I mean - I believe in her, but I can hardly imagine myself staying in the wilds just for her prophecy."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00096C|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [196] Children of 0500096B \\ [0] [INFO:FE00096C] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "That is because Azura had intended a different path for you, my child."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00096E|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [198] Children of 0500096D \\ [0] [INFO:FE00096E] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "It was my journey to await the Chosen's arrival, just as it is yours to be an accomplished scholar."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000970|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [200] Children of 0500096F \\ [0] [INFO:FE000970] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Really? Azura has told you that? What else did she say - will I become a Conjuration Master? Will I finally see my parents' smile?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000972|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [202] Children of 05000971 \\ [0] [INFO:FE000972] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "All in due time, young one. But for now, you have an adventure ahead with us."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000974|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [116] Children of 0500090D \\ [1] [INFO:FE000974] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "We had a rough start... But I think Jenassa is beginning to trust me. At least she isn't looking at me as if I conjured those Argonians to hurt her."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000974|NAM1|1",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [116] Children of 0500090D \\ [1] [INFO:FE000974] \\ [5] Responses \\ [1] Response \\ [1] NAM1 - Response Text",
+      "source": "I think we can manage our relationship from there. Thanks for asking me about this."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelyna3aAranea0|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelyna3aAranea0",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [203] aaBrelyna3aAranea0 [DIAL:FE000976] \\ [2] FULL - Name",
+      "source": "What about Aranea?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000977|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [204] Children of 05000976 \\ [0] [INFO:FE000977] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "She seems more devoted to Lady Azura than any of us ever can be. No wonder our goddess has kept her alive for so long."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000977|NAM1|1",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [204] Children of 05000976 \\ [0] [INFO:FE000977] \\ [6] Responses \\ [1] Response \\ [1] NAM1 - Response Text",
+      "source": "Is it true that she has been alive since the Third Era? The knowledge and magic she has accumulated through these centuries - can you even imagine?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000977|NAM1|2",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [204] Children of 05000976 \\ [0] [INFO:FE000977] \\ [6] Responses \\ [2] Response \\ [1] NAM1 - Response Text",
+      "source": "If only she could show me how to conjure a Winged Twilight... I'd even settle for a Dremora soldier, come to think of it."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelyna3aAranea1|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelyna3aAranea1",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [205] aaBrelyna3aAranea1 [DIAL:FE000978] \\ [2] FULL - Name",
+      "source": "Be patient, you'll learn to be a better conjurer yet."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000979|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [206] Children of 05000978 \\ [0] [INFO:FE000979] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Oh, not you too!"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00097A|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [206] Children of 05000978 \\ [1] [INFO:FE00097A] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I can't really afford patience when I have two Telvanni Masters' expectation on my shoulders. But I suppose I'll just have to keep pestering Aranea."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelyna3aAranea2|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelyna3aAranea2",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [207] aaBrelyna3aAranea2 [DIAL:FE00097B] \\ [2] FULL - Name",
+      "source": "Do you believe in Azura?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00097C|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [208] Children of 0500097B \\ [0] [INFO:FE00097C] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Yeah. But it's never really been a big deal to me."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00097C|NAM1|1",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [208] Children of 0500097B \\ [0] [INFO:FE00097C] \\ [6] Responses \\ [1] Response \\ [1] NAM1 - Response Text",
+      "source": "My parents would take me to the temple and hear the sermons, but most of the time, they'd just leave me to the servants' care and run off mid-way."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00097C|NAM1|2",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [208] Children of 0500097B \\ [0] [INFO:FE00097C] \\ [6] Responses \\ [2] Response \\ [1] NAM1 - Response Text",
+      "source": "So eventually, I learned to slip away like them. Conjuring a familiar to play with was far more fun than hearing the priest talk, anyway."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelyna3aAranea2a|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelyna3aAranea2a",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [209] aaBrelyna3aAranea2a [DIAL:FE00097D] \\ [2] FULL - Name",
+      "source": "Sounds impious."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00097E|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [210] Children of 0500097D \\ [0] [INFO:FE00097E] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Oh, you know - if what Aranea said was true, and Azura indeed foresees all our paths, who is to say my skipping the sermon wasn't part of her plan?"
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelyna3aAranea2b|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelyna3aAranea2b",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [211] aaBrelyna3aAranea2b [DIAL:FE00097F] \\ [2] FULL - Name",
+      "source": "Do you find Aranea boring, like the priest?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000980|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [212] Children of 0500097F \\ [0] [INFO:FE000980] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Not at all. She actually gives a mystical color to Azura, making the goddess feel so close yet still untouchable."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000980|NAM1|1",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [212] Children of 0500097F \\ [0] [INFO:FE000980] \\ [6] Responses \\ [1] Response \\ [1] NAM1 - Response Text",
+      "source": "All the priest does is just talk and endure our snore, but Aranea actually lives for the goddess - why, she is a living miracle herself!"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000980|NAM1|2",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [212] Children of 0500097F \\ [0] [INFO:FE000980] \\ [6] Responses \\ [2] Response \\ [1] NAM1 - Response Text",
+      "source": "Isn't that far more exciting than hearing \"in the end, the moon and star cometh\" for the thousandth time?"
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelyna3aTalvas0|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelyna3aTalvas0",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [213] aaBrelyna3aTalvas0 [DIAL:FE000982] \\ [2] FULL - Name",
+      "source": "What about Talvas Fathryon?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000983|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [214] Children of 05000982 \\ [0] [INFO:FE000983] \\ [7] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I refuse to believe he's just an apprentice! He knows even more about conjuration than Professor Phinis."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000983|NAM1|1",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [214] Children of 05000982 \\ [0] [INFO:FE000983] \\ [7] Responses \\ [1] Response \\ [1] NAM1 - Response Text",
+      "source": "Look at him, then look at me! How can I ever compare to the masters if I can't even match a mere apprentice?"
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelyna3aTalvas1|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelyna3aTalvas1",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [215] aaBrelyna3aTalvas1 [DIAL:FE000984] \\ [2] FULL - Name",
+      "source": "Maybe you should just learn to be better."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000985|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [216] Children of 05000984 \\ [0] [INFO:FE000985] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Alright, I suppose... And here I thought I've already tried hard enough."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelyna3aTalvas2|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelyna3aTalvas2",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [217] aaBrelyna3aTalvas2 [DIAL:FE000986] \\ [2] FULL - Name",
+      "source": "He's taught by Master Neloth, the legendary wizard. That's hardly surprising."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelyna3aTalvas3|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelyna3aTalvas3",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [219] aaBrelyna3aTalvas3 [DIAL:FE000988] \\ [2] FULL - Name",
+      "source": "You could always ask Talvas to help train you."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00098B|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "aaandyeti",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [222] Children of 0500098A \\ [0] aaandyeti [INFO:FE00098B] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "And yet I went to Winterhold just so I could be taught by someone who wasn't a Telvanni, away from their politics..."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00098B|NAM1|1",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "aaandyeti",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [222] Children of 0500098A \\ [0] aaandyeti [INFO:FE00098B] \\ [6] Responses \\ [1] Response \\ [1] NAM1 - Response Text",
+      "source": "I suppose there's no escaping my House if I am to become the master that my parents expect me to be."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelyna3aTalvas4|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelyna3aTalvas4",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [223] aaBrelyna3aTalvas4 [DIAL:FE00098C] \\ [2] FULL - Name",
+      "source": "He has been training for decades. Given another decade, you can be even better."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00098D|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [224] Children of 0500098C \\ [0] [INFO:FE00098D] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I suppose that's a good way to look at it. Thank you... for always showing me another perspective."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelyna3aTalvas5|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelyna3aTalvas5",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [225] aaBrelyna3aTalvas5 [DIAL:FE00098E] \\ [2] FULL - Name",
+      "source": "You're more than just a conjurer, Brelyna. Don't let that define your value."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00098F|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [226] Children of 0500098E \\ [0] [INFO:FE00098F] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "You're being kind... But I see the reason behind your words. Thank you for trying to make me feel better."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000996|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [228] Children of 05000995 \\ [0] [INFO:FE000996] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Talvas, I'm just curious... How did you get so good with conjuration?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE000998|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [230] Children of 05000997 \\ [0] [INFO:FE000998] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Being taught by House Telvanni's best wizard has its perks."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00099A|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [232] Children of 05000999 \\ [0] [INFO:FE00099A] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "But... merely an apprentice, and you've already mastered conjuration! I mean, how?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00099C|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [234] Children of 0500099B \\ [0] [INFO:FE00099C] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Is Master Neloth even a conjuration wizard?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE00099E|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [236] Children of 0500099D \\ [0] [INFO:FE00099E] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Master Neloth is an \"everything\" wizard, and he excels in everything he does."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0009A0|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [238] Children of 0500099F \\ [0] [INFO:FE0009A0] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Wonder when I can excel in everything I do..."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0009A4|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [240] Children of 050009A3 \\ [0] [INFO:FE0009A4] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Have you ever thought of going to the College of Winterhold, Talvas?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0009A6|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [242] Children of 050009A5 \\ [0] [INFO:FE0009A6] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Eh, I thought of that once. But I eventually knew better and went for Master Neloth instead."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0009A8|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [244] Children of 050009A7 \\ [0] [INFO:FE0009A8] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "How so? I mean, Master Neloth is in a league of his own, but surely the College of Winterhold couldn't be that bad, right?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0009AA|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [246] Children of 050009A9 \\ [0] [INFO:FE0009AA] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Man, it's a crumbling building on a frozen wasteland, where the Nords are looking to burn a mage or two every moment."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0009AC|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [248] Children of 050009AB \\ [0] [INFO:FE0009AC] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Besides, why learn from some professors who have more passion in publishing papers than a master who actually knows what he's doing?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0009AE|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [250] Children of 050009AD \\ [0] [INFO:FE0009AE] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Wow. Now that you phrase it that way... Do you think I made the wrong choice going to the College?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0009B0|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [252] Children of 050009AF \\ [0] [INFO:FE0009B0] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Well - at least you don't have to worry about healing your ears every few years, what with Master Neloth's constant nagging and loud spells."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0009B2|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [254] Children of 050009B1 \\ [0] [INFO:FE0009B2] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Twice the gain, twice the pain, am I right?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0009B6|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [256] Children of 050009B5 \\ [0] [INFO:FE0009B6] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "So, how is it like, being Master Neloth's apprentice?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0009B8|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [258] Children of 050009B7 \\ [0] [INFO:FE0009B8] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Exhausting. I always have to sleep with one eye open, in case Master Neloth has need for an assistant in one of his midnight experiments again."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0009BA|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [260] Children of 050009B9 \\ [0] [INFO:FE0009BA] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Is it worth it?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0009BC|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [262] Children of 050009BB \\ [0] [INFO:FE0009BC] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "It has to be. All that power, all that prestige - they have to mean something."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0009BE|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [264] Children of 050009BD \\ [0] [INFO:FE0009BE] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "When I complete my apprenticeship, I'm going to be known as the second greatest Telvanni. This pain? It's nothing."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0009C0|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [266] Children of 050009BF \\ [0] [INFO:FE0009C0] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Funny. I'm studying to one day inherit my father Cirainque's position, but I'm not even half as confident as you."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0009C2|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [268] Children of 050009C1 \\ [0] [INFO:FE0009C2] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I don't know how to help you except by sharing some of what I know. It won't be free, of course. I still got to pay for the medicines for my ears."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0009C3|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [214] Children of 05000982 \\ [1] [INFO:FE0009C3] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "He's a fine fellow, all things considered."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0009C3|NAM1|1",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [214] Children of 05000982 \\ [1] [INFO:FE0009C3] \\ [5] Responses \\ [1] Response \\ [1] NAM1 - Response Text",
+      "source": "I admit - I was a bit jealous of him in the beginning, but I suppose he earned what he's achieved... Now, it's my turn."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0009C3|NAM1|2",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [214] Children of 05000982 \\ [1] [INFO:FE0009C3] \\ [5] Responses \\ [2] Response \\ [1] NAM1 - Response Text",
+      "source": "If only he doesn't charge so much for private conjuration classes though. I mean, how expensive can those ear medicines of his be?"
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelyna3aNelothComfort0|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelyna3aNelothComfort0",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [269] aaBrelyna3aNelothComfort0 [DIAL:FE0009C5] \\ [2] FULL - Name",
+      "source": "Are you alright?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0009C6|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [270] Children of 050009C5 \\ [0] [INFO:FE0009C6] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "You mean after how Master Neloth just refused to write me even a reference letter? I'm doing as fine as can be, I suppose."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelyna3aNelothComfort1|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelyna3aNelothComfort1",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [271] aaBrelyna3aNelothComfort1 [DIAL:FE0009C7] \\ [2] FULL - Name",
+      "source": "To be fair, he was right. You should defend your paper, not use his influence."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0009C8|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [272] Children of 050009C7 \\ [0] [INFO:FE0009C8] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I know! But... I'm a Telvanni. Can't I use this single advantage that I have?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0009C8|NAM1|1",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [272] Children of 050009C7 \\ [0] [INFO:FE0009C8] \\ [6] Responses \\ [1] Response \\ [1] NAM1 - Response Text",
+      "source": "I'm not saying it's the way of things back home, but... What's the big deal, anyway? It's just a paper. Alright, more like a book."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0009C8|NAM1|2",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [272] Children of 050009C7 \\ [0] [INFO:FE0009C8] \\ [6] Responses \\ [2] Response \\ [1] NAM1 - Response Text",
+      "source": "It's not as if I'm plagiarizing J'zargo's work or buying a pass on my exams."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelyna3aNelothComfort2|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelyna3aNelothComfort2",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [273] aaBrelyna3aNelothComfort2 [DIAL:FE0009C9] \\ [2] FULL - Name",
+      "source": "Why do you need a reference letter from him?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0009CA|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [274] Children of 050009C9 \\ [0] [INFO:FE0009CA] \\ [6] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Well, surely the professors would be willing to pay my thesis extra care, if the renowned Master Neloth himself recognizes my potential?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0009CA|NAM1|1",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [274] Children of 050009C9 \\ [0] [INFO:FE0009CA] \\ [6] Responses \\ [1] Response \\ [1] NAM1 - Response Text",
+      "source": "I've already spent months writing that paper. Anything I can do to make it pass, I will."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelyna3aNelothComfort3|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelyna3aNelothComfort3",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [275] aaBrelyna3aNelothComfort3 [DIAL:FE0009CB] \\ [2] FULL - Name",
+      "source": "You came to the College to escape Telvanni politics, not to bring it here."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0009CC|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [276] Children of 050009CB \\ [0] [INFO:FE0009CC] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Azura above, you're right! Why hadn't I thought of that before?"
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0009CC|NAM1|1",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [276] Children of 050009CB \\ [0] [INFO:FE0009CC] \\ [5] Responses \\ [1] Response \\ [1] NAM1 - Response Text",
+      "source": "I guess I can bring myself out of the Telvanni... but I can never bring the Telvanni out of myself."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0009CC|NAM1|2",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [276] Children of 050009CB \\ [0] [INFO:FE0009CC] \\ [5] Responses \\ [2] Response \\ [1] NAM1 - Response Text",
+      "source": "Thank you for helping me realize that. I promise, I will finish my paper like a worthy academic, then defend it before the professors like a true scholar."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelyna3aNelothComfort4|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelyna3aNelothComfort4",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [277] aaBrelyna3aNelothComfort4 [DIAL:FE0009CD] \\ [2] FULL - Name",
+      "source": "Don't be upset. As the Arch-Mage, I can give you a few hints to succeed."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0009CE|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [278] Children of 050009CD \\ [0] [INFO:FE0009CE] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Oh, you're too kind. Even without Master Neloth's reference letter, your word should carry just as much weight as his."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0009CE|NAM1|1",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [278] Children of 050009CD \\ [0] [INFO:FE0009CE] \\ [5] Responses \\ [1] Response \\ [1] NAM1 - Response Text",
+      "source": "I'll count on your help when I face any obstacle... or need for a good word."
+    },
+    {
+      "key": "FDE Brelyna.esp|DIAL|aaBrelyna3aNelothComfort5|FULL|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "DIAL",
+      "edid": "aaBrelyna3aNelothComfort5",
+      "field": "FULL",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [279] aaBrelyna3aNelothComfort5 [DIAL:FE0009CF] \\ [2] FULL - Name",
+      "source": "Neloth has always been a jerk. Don't mind him."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0009D0|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [280] Children of 050009CF \\ [0] [INFO:FE0009D0] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "If you say so. Still, jerk or not, a Master is a Master, and his words carry weight."
+    },
+    {
+      "key": "FDE Brelyna.esp|INFO|FE0009D2|NAM1|0",
+      "plugin": "FDE Brelyna.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [282] Children of 050009D1 \\ [0] [INFO:FE0009D2] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Let the villagers be their meat shield, for the last of the Telvanni were too precious to die."
+    }
+  ]
+}

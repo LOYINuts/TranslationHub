@@ -67,7 +67,24 @@ Python 代码统一用 `uv run ruff format .` 格式化，门禁会检查格式�
 `build_<mod>_fomod.py`，照抄 `vagrants` 实现；流程与坑见 skill `xedit-esp`。
 要点：键用 `插件|记录|EDID|字段`（不用 FormID）；缺的前置写 staging stub，不打包；
 只翻 `FULL`/`SHRT`/`DNAM`，`HDPT`/`VMAD`/`CLAS` 不翻；只打包有译文的 ESP；
-完成后 `uv run ruff format .` → `uv run check_all.py` → 提交并 `git push`。
+FOMOD 工作目录在 `F:/archive/FOMOD/<name>`，发布用 7z 统一放 `<archive_root>/<name>.7z`
+（`archive_root` 只取 `[upstream] archive_root`）；完成后 `uv run ruff format .` →
+`uv run check_all.py` → 提交并 `git push`。
+
+## 对话模组 ESP（dialogue_mod_translation 下的可构建模块）
+
+角色对话类模组没有 FOMOD，直接覆盖 ESP：在 `dialogue_mod_translation/<dir>/` 放
+`manifest.json`、`units.json`、`translations.zh.json`、`pending.json`，
+用 `build_dialogue_esp.py` 刷新与构建（原文译文库，不改 ESP 源）：
+
+```bash
+uv run build_dialogue_esp.py <dir> --refresh   # xEdit 重导原文 → units.json + pending.json
+uv run build_dialogue_esp.py <dir> --build     # 写回译文、校验回读 → <archive_root>/<name>.7z
+```
+
+更新流程：模组更新后 `--refresh` → 按 `pending.json` 把新原文补译进
+`translations.zh.json` 的 `values`（同原文不同插件译法用 `overrides`）→ `--build`。
+`units.json` 的 `path` 只在当次导出/构建有效，xEdit 保存会重排子记录，不要拿它当长期键。
 
 ## 约定
 
@@ -81,7 +98,7 @@ Python 代码统一用 `uv run ruff format .` 格式化，门禁会检查格式�
 |---|---|---|
 | `dsd/` | DSD 导出的 ESP 字符串 JSON | 只改 `string` 字段 |
 | `xml/` | xTranslator 导出的 SST XML | 只改 `<Dest>`，保留 BOM、缩进与 `&apos;` |
-| `dialogue_mod_translation/` | 角色理解文档 + `terms.tsv` | 每模组一个目录；Tab 分隔四列（原文/译文/类别/备注），别名、全名单独成行 |
+| `dialogue_mod_translation/` | 角色理解文档 + `terms.tsv`；带 `manifest.json` 的是可构建对话 ESP 模块 | 每模组一个目录；Tab 分隔四列（原文/译文/类别/备注），别名、全名单独成行 |
 
 三者都不建 `mods.toml` 条目、不跑门禁，但翻完必须提交推送，不能只留工作区；
 `terms.tsv` 与 `bdd.tsv` 重叠时以 bdd 为准。类别只用：人名、地名、组织、称号、技能、物品、名词、玩家名；

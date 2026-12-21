@@ -29,6 +29,8 @@ import tempfile
 from pathlib import Path
 from xml.sax.saxutils import escape
 
+from config import fomod_archive_path
+
 HERE = Path(__file__).resolve().parent
 PROJECT = HERE / "other_translation" / "missives"
 MANIFEST = PROJECT / "manifest.json"
@@ -511,7 +513,13 @@ def cmd_build(manifest: dict) -> int:
         write_info(root, manifest)
         write_module_config(root, manifest)
 
-        archive = Path(f"{root}.7z")
+        archive = fomod_archive_path(manifest["output_fomod"])
+        if archive is None:
+            raise SystemExit(
+                "mods.toml 没配 [upstream] archive_root，无法确定发布包落点"
+            )
+        archive = Path(archive)
+        archive.parent.mkdir(parents=True, exist_ok=True)
         archive.unlink(missing_ok=True)
         subprocess.run(
             [seven, "a", "-t7z", str(archive), "*"],

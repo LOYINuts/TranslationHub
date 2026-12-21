@@ -141,8 +141,9 @@ After import, re-export the staged plugin and compare values. Also verify:
    `entries` 的 `path→translation`，只扫目标插件的 `RecordCount`/`RecordByIndex`（别用
    `Process`），`PathName(e)` 命中就 `SetEditValue` 并回读比对。参数必带 `-cp-trans:utf-8`。
    只打包有译文的插件（`manifest["translated"]`），复制前比对原/新 flags 与 masters；
-   写 `fomod/info.xml` + `ModuleConfig.xml`（镜像上游分组/依赖），`7z a -t7z`，产物放
-   `F:/archive/FOMOD/<name>`。
+   写 `fomod/info.xml` + `ModuleConfig.xml`（镜像上游分组/依赖），`7z a -t7z`。
+   FOMOD 工作目录在 `F:/archive/FOMOD/<name>`，发布用 7z 统一放
+   `<archive_root>/<name>.7z`（`mods.toml` 的 `[upstream] archive_root`，经 `config.fomod_archive_path`）。
 6. **小坑**：Pascal 追加用 `AddObject`（`Add` 报 `VarType 276`）；JSON 用
    `TJsonObject.LoadFromFile` / `SaveToFile(F, False, TEncoding.UTF8, True)`；
    临时脚本放独立 temp 用 `uv run python -I` 跑。完成后 `uv run ruff format .` →

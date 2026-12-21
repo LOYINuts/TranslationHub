@@ -1,0 +1,25 @@
+{
+  "module": "FDE Camilla Valerius",
+  "version": "2.0.2",
+  "xedit_exe": "F:/games/MO2TOOLS/xEdit/xTESEdit.exe",
+  "game_data": "F:/SteamLibrary/steamapps/common/Skyrim Special Edition/Data",
+  "base_masters": [
+    "Skyrim.esm",
+    "Update.esm",
+    "Dawnguard.esm",
+    "HearthFires.esm",
+    "Dragonborn.esm"
+  ],
+  "plugins": {
+    "FDE Camilla.esp": "F:/games/MO2data/MYSSE/mods/Follower Dialogue Expansion - Camilla Valerius/FDE Camilla.esp"
+  },
+  "load_order": [
+    "Skyrim.esm",
+    "Update.esm",
+    "Dawnguard.esm",
+    "HearthFires.esm",
+    "Dragonborn.esm",
+    "FDE Camilla.esp"
+  ],
+  "output_archive": "F:/汉化发布/fde-camilla.7z"
+}

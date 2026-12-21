@@ -116,6 +116,27 @@ def repo_root() -> str:
     return os.path.dirname(os.path.abspath(__file__))
 
 
+def archive_root_from_mods_toml(root: str | None = None) -> str | None:
+    """发布包目录：只取 mods.toml 的 [upstream] archive_root，没配返回 None。"""
+    toml_path = os.path.join(root or repo_root(), "mods.toml")
+    with open(toml_path, "rb") as file:
+        data = tomllib.load(file)
+    return data.get("upstream", {}).get("archive_root") or None
+
+
+def fomod_archive_path(output_fomod: str, root: str | None = None) -> str | None:
+    """FOMOD 发布包落点：<archive_root>/<FOMOD 目录名>.7z；没配 archive_root 返回 None。
+
+    FOMOD 工作目录（manifest 的 output_fomod）仍在 F:/archive/FOMOD 下，
+    发布用的 7z 统一放到 mods.toml 的 archive_root。
+    """
+    publish_root = archive_root_from_mods_toml(root)
+    if not publish_root:
+        return None
+    name = os.path.basename(output_fomod.rstrip("/\\"))
+    return os.path.join(publish_root, f"{name}.7z")
+
+
 def load_repo_configs(root: str | None = None):
     root = root or repo_root()
     return load_configs_from_toml(os.path.join(root, "mods.toml"))
