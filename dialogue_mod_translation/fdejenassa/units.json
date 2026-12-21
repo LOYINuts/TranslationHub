@@ -1,7 +1,7 @@
 {
   "module": "FDE Jenassa",
   "version": "9.0.1",
-  "strings_total": 4858,
+  "strings_total": 4863,
   "units": [
     {
       "key": "FDE Jenassa.esp|CELL|KynesgroveSteamscorchGullyMine|FULL|0",
@@ -28307,6 +28307,51 @@
       "field": "FULL",
       "path": " \\ [FE 001] FDE Jenassa Part 2.esp \\ [7] Weapon \\ [0] aaJenassaAtteatrtDagger [WEAP:FE001B8C] \\ [3] FULL - Name",
       "source": "Adara's Dagger"
+    },
+    {
+      "key": "FDE Jenassa Auri.esp|INFO|FE002802|NAM1|0",
+      "plugin": "FDE Jenassa Auri.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 002] FDE Jenassa Auri.esp \\ [1] Dialog Topic \\ [1] Children of 06000801 \\ [0] [INFO:FE002802] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Auri is not half bad as an archer, I will give her that."
+    },
+    {
+      "key": "FDE Jenassa Auri.esp|INFO|FE002803|NAM1|0",
+      "plugin": "FDE Jenassa Auri.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 002] FDE Jenassa Auri.esp \\ [1] Dialog Topic \\ [1] Children of 06000801 \\ [1] [INFO:FE002803] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I may not understand Auri's Bosmeri... \"practices\", but the least I could do is to respect them."
+    },
+    {
+      "key": "FDE Jenassa Auri.esp|INFO|FE002804|NAM1|0",
+      "plugin": "FDE Jenassa Auri.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 002] FDE Jenassa Auri.esp \\ [1] Dialog Topic \\ [1] Children of 06000801 \\ [2] [INFO:FE002804] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I wonder if the Bosmer from Valenwood are all like Auri. The ones I've met behaved more like Imperials than elves."
+    },
+    {
+      "key": "FDE Jenassa Auri.esp|INFO|FE002805|NAM1|0",
+      "plugin": "FDE Jenassa Auri.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 002] FDE Jenassa Auri.esp \\ [1] Dialog Topic \\ [1] Children of 06000801 \\ [3] [INFO:FE002805] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "We have to be careful not to include vegetables when we dine with Auri."
+    },
+    {
+      "key": "FDE Jenassa Auri.esp|INFO|FE002806|NAM1|0",
+      "plugin": "FDE Jenassa Auri.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 002] FDE Jenassa Auri.esp \\ [1] Dialog Topic \\ [1] Children of 06000801 \\ [4] [INFO:FE002806] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Someday, maybe I can exchange a thing or two with Auri about bows and arrows..."
     }
   ]
 }

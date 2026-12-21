@@ -1,7 +1,7 @@
 {
   "module": "FDE Brelyna Maryon",
   "version": "3.0.2",
-  "strings_total": 499,
+  "strings_total": 504,
   "units": [
     {
       "key": "FDE Brelyna.esp|DIAL|aaBrelynaExpectation0|FULL|0",
@@ -3485,6 +3485,51 @@
       "field": "NAM1",
       "path": " \\ [FE 000] FDE Brelyna.esp \\ [2] Dialog Topic \\ [282] Children of 050009D1 \\ [0] [INFO:FE0009D2] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
       "source": "Let the villagers be their meat shield, for the last of the Telvanni were too precious to die."
+    },
+    {
+      "key": "FDE Brelyna Auri.esp|INFO|FE001802|NAM1|0",
+      "plugin": "FDE Brelyna Auri.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 001] FDE Brelyna Auri.esp \\ [1] Dialog Topic \\ [1] Children of 06000801 \\ [0] [INFO:FE001802] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Auri seems to have many fascinating tales to share! I wonder if there has ever been a great conjurer in Valenwood's history."
+    },
+    {
+      "key": "FDE Brelyna Auri.esp|INFO|FE001803|NAM1|0",
+      "plugin": "FDE Brelyna Auri.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 001] FDE Brelyna Auri.esp \\ [1] Dialog Topic \\ [1] Children of 06000801 \\ [1] [INFO:FE001803] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Why does Auri hate eating plants so much? Ash yam is quite the delicacy in Morrowind."
+    },
+    {
+      "key": "FDE Brelyna Auri.esp|INFO|FE001804|NAM1|0",
+      "plugin": "FDE Brelyna Auri.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 001] FDE Brelyna Auri.esp \\ [1] Dialog Topic \\ [1] Children of 06000801 \\ [2] [INFO:FE001804] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "My teachers used to tell me the Bosmer were all savage tree-lovers. Now, Auri didn't quite challenge that view... But at least she's our savage!"
+    },
+    {
+      "key": "FDE Brelyna Auri.esp|INFO|FE001805|NAM1|0",
+      "plugin": "FDE Brelyna Auri.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 001] FDE Brelyna Auri.esp \\ [1] Dialog Topic \\ [1] Children of 06000801 \\ [3] [INFO:FE001805] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "I used to think Bosmeri cannibalism was just a slander... Imagine my shock when Auri proved it's the otherwise, and is even proud of it!"
+    },
+    {
+      "key": "FDE Brelyna Auri.esp|INFO|FE001806|NAM1|0",
+      "plugin": "FDE Brelyna Auri.esp",
+      "rec": "INFO",
+      "edid": "",
+      "field": "NAM1",
+      "path": " \\ [FE 001] FDE Brelyna Auri.esp \\ [1] Dialog Topic \\ [1] Children of 06000801 \\ [4] [INFO:FE001806] \\ [5] Responses \\ [0] Response \\ [1] NAM1 - Response Text",
+      "source": "Auri is such an energetic girl, reminds me of when I was... Hey, wait, I'm just as young as she is!"
     }
   ]
 }

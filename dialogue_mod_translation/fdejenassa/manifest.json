@@ -10,9 +10,13 @@
     "HearthFires.esm",
     "Dragonborn.esm"
   ],
+  "real_masters": {
+    "018Auri.esp": "F:/games/MO2data/MYSSE/mods/Song of the Green (Auri Follower)/018Auri.esp"
+  },
   "plugins": {
     "FDE Jenassa.esp": "F:/games/MO2data/MYSSE/mods/Follower Dialogue Expansion - Jenassa/FDE Jenassa.esp",
-    "FDE Jenassa Part 2.esp": "F:/games/MO2data/MYSSE/mods/Follower Dialogue Expansion - Jenassa/FDE Jenassa Part 2.esp"
+    "FDE Jenassa Part 2.esp": "F:/games/MO2data/MYSSE/mods/Follower Dialogue Expansion - Jenassa/FDE Jenassa Part 2.esp",
+    "FDE Jenassa Auri.esp": "F:/games/MO2data/MYSSE/mods/FDE Jenassa Auri Patch/FDE Jenassa Auri.esp"
   },
   "load_order": [
     "Skyrim.esm",
@@ -20,8 +24,29 @@
     "Dawnguard.esm",
     "HearthFires.esm",
     "Dragonborn.esm",
+    "018Auri.esp",
     "FDE Jenassa.esp",
-    "FDE Jenassa Part 2.esp"
+    "FDE Jenassa Part 2.esp",
+    "FDE Jenassa Auri.esp"
   ],
-  "output_archive": "F:/汉化发布/fde-jenassa.7z"
+  "output_archive": "F:/汉化发布/fde-jenassa.7z",
+  "fomod": {
+    "output_dir": "F:/archive/FOMOD/fde-jenassa",
+    "module_name": "FDE Jenassa - CHS",
+    "description": "FDE Jenassa 本体及 Auri 补丁简体中文汉化。",
+    "base_folder": "Base",
+    "base_group": "FDE Jenassa 基础汉化（必装）",
+    "base_plugin": "基础汉化（必装）",
+    "base_description": "包含 FDE Jenassa.esp 与 FDE Jenassa Part 2.esp 的简体中文汉化。此为必需项，无法取消。",
+    "optional": [
+      {
+        "folder": "Auri",
+        "plugin": "FDE Jenassa Auri.esp",
+        "group": "FDE Jenassa Auri 汉化（可选）",
+        "name": "安装 Auri 补丁汉化",
+        "description": "为 FDE Jenassa Auri 补丁提供汉化。已安装并启用 FDE Jenassa Auri.esp 时默认勾选；未安装则跳过。",
+        "dependency": "FDE Jenassa Auri.esp"
+      }
+    ]
+  }
 }

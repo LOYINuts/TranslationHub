@@ -10,8 +10,12 @@
     "HearthFires.esm",
     "Dragonborn.esm"
   ],
+  "real_masters": {
+    "018Auri.esp": "F:/games/MO2data/MYSSE/mods/Song of the Green (Auri Follower)/018Auri.esp"
+  },
   "plugins": {
-    "FDE Brelyna.esp": "F:/games/MO2data/MYSSE/mods/Follower Dialogue Expansion - Brelyna Maryon/FDE Brelyna.esp"
+    "FDE Brelyna.esp": "F:/games/MO2data/MYSSE/mods/Follower Dialogue Expansion - Brelyna Maryon/FDE Brelyna.esp",
+    "FDE Brelyna Auri.esp": "F:/games/MO2data/MYSSE/mods/Follower Dialogue Expansion - Brelyna Maryon Auri Patch/FDE Brelyna Auri.esp"
   },
   "load_order": [
     "Skyrim.esm",
@@ -19,7 +23,28 @@
     "Dawnguard.esm",
     "HearthFires.esm",
     "Dragonborn.esm",
-    "FDE Brelyna.esp"
+    "018Auri.esp",
+    "FDE Brelyna.esp",
+    "FDE Brelyna Auri.esp"
   ],
-  "output_archive": "F:/汉化发布/fde-brelyna.7z"
+  "output_archive": "F:/汉化发布/fde-brelyna.7z",
+  "fomod": {
+    "output_dir": "F:/archive/FOMOD/fde-brelyna",
+    "module_name": "FDE Brelyna Maryon - CHS",
+    "description": "FDE Brelyna Maryon 本体及 Auri 补丁简体中文汉化。",
+    "base_folder": "Base",
+    "base_group": "FDE Brelyna Maryon 基础汉化（必装）",
+    "base_plugin": "基础汉化（必装）",
+    "base_description": "包含 FDE Brelyna.esp 的简体中文汉化。此为必需项，无法取消。",
+    "optional": [
+      {
+        "folder": "Auri",
+        "plugin": "FDE Brelyna Auri.esp",
+        "group": "FDE Brelyna Maryon Auri 汉化（可选）",
+        "name": "安装 Auri 补丁汉化",
+        "description": "为 FDE Brelyna Maryon Auri 补丁提供汉化。已安装并启用 FDE Brelyna Auri.esp 时默认勾选；未安装则跳过。",
+        "dependency": "FDE Brelyna Auri.esp"
+      }
+    ]
+  }
 }
