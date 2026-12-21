@@ -33,7 +33,9 @@ masters、staging、load order 或游戏 Data 目录。
   直接 `replace` 中文会抛 `UnsupportedEditError`（对齐旧流程 `-cp-trans:utf-8`）。
 - `units` 键：`插件|记录|ident|字段|n`。`INFO` 的 ident 用 bethkit `form_id:08X`，其余用
   EDID；`n` 为同基出现序号（0 起）。构建按 `插件 + 原文` 查译文，重导后键顺序变化
-  不影响已有译文；不用 xEdit `path` 当键。
+  不影响已有译文；不用 xEdit `path` 当键。旧 xEdit 时代的 `units.json` 带 `path` 字段且
+  键序不同，首次重导会重排键并去掉 `path`（正常）；只要原文多重集不变，译文无需改动。
+  重导前先比对旧/新原文多重集，确认无上游漂移再写回。
 - 译文库：`translations.zh.json` =
   `{"values": {原文: 译文}, "overrides": {插件: {原文: 译文}}}`。同原文不同插件译法用
   `overrides`。专名查全局表：先 `withlight-bdd.tsv`（只读；命中即用其译法，即使 packrat
