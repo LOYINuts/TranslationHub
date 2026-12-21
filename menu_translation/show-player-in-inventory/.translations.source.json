@@ -8,6 +8,8 @@
       "$SPII_AnimateTT": "Keeps your character's idle animation playing. Off, they hold still.",
       "$SPII_BenchLabelX": "Crafting Reqs X",
       "$SPII_BenchLabelXTT": "Nudges the crafting requirements left or right.",
+      "$SPII_BenchLabelY": "Crafting Reqs Y",
+      "$SPII_BenchLabelYTT": "Nudges the crafting requirements up or down.",
       "$SPII_BookModel": "Book Model",
       "$SPII_BookModelTT": "Nudges the open book from where it's fitted to the screen. Changes show live with a book open underneath.",
       "$SPII_Camera": "CAMERA",

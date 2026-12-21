@@ -108,5 +108,7 @@
   "$SPII_RememberFacingTT": "同时让角色转回上次面对镜头的朝向。",
   "$SPII_ResetSlidersTT": "把它们恢复到适配屏幕时的位置。",
   "$SPII_ShowInCombatSoulsTT": "[Skyrim Souls] 有自己的战斗菜单暂停选项。",
-  "$SPII_TabAdvanced": "高级"
+  "$SPII_TabAdvanced": "高级",
+  "$SPII_BenchLabelY": "制作需求 Y",
+  "$SPII_BenchLabelYTT": "上下微调制作需求文字。"
 }
