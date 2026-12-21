@@ -28,7 +28,6 @@ from __future__ import annotations
 
 import argparse
 import json
-import os
 import re
 import shutil
 import subprocess
@@ -37,6 +36,7 @@ import tempfile
 from pathlib import Path
 
 from config import fomod_archive_path
+from xedit_esp import find_seven_zip
 
 HERE = Path(__file__).resolve().parent
 PROJECT = HERE / "other_translation" / "veldun-ui"
@@ -59,20 +59,6 @@ def save_json(path: Path, data) -> None:
     path.write_text(
         json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
-
-
-def find_seven_zip() -> str:
-    for cand in (os.environ.get("SEVEN_ZIP"), shutil.which("7z"), shutil.which("7za")):
-        if cand and Path(cand).exists():
-            return cand
-    for cand in (
-        r"D:/Scoop/Global/shims/7z.exe",
-        r"C:/Program Files/7-Zip/7z.exe",
-        r"C:/Program Files (x86)/7-Zip/7z.exe",
-    ):
-        if Path(cand).exists():
-            return cand
-    raise SystemExit("找不到 7z；设置 SEVEN_ZIP 环境变量")
 
 
 def decode(raw: bytes, encoding: str) -> str:

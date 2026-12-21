@@ -63,13 +63,16 @@ Python 代码统一用 `uv run ruff format .` 格式化，门禁会检查格式�
 
 ## ESP 汉化（other_translation）
 
-新模组 ESP 汉化 + 翻译 FOMOD：数据放 `other_translation/<mod>/`，构建脚本
-`build_<mod>_fomod.py`，照抄 `vagrants` 实现；流程与坑见 skill `xedit-esp`。
-要点：键用 `插件|记录|EDID|字段`（不用 FormID）；缺的前置写 staging stub，不打包；
-只翻 `FULL`/`SHRT`/`DNAM`，`HDPT`/`VMAD`/`CLAS` 不翻；只打包有译文的 ESP；
+所有 xEdit 管道（staging、导出/导入 .pas 模板、参数、回读校验）只在 `xedit_esp.py` 实现，
+构建脚本直接 import，不要再复制。新模组 ESP 汉化 + 翻译 FOMOD：数据放
+`other_translation/<mod>/`，构建脚本 `build_<mod>_fomod.py`，照抄 `vagrants` 实现；
+流程与坑见 skill `xedit-esp`。要点：键用 `插件|记录|ident|字段|n`（INFO 的 ident 用 path
+里的 FormID，其余用 EDID；不用裸 FormID）；译文库
+`{"values": {原文: 译文}, "overrides": {插件: {原文: 译文}}}`；缺的前置写 staging stub，不打包；
+`HDPT`/`VMAD`/`CLAS` 不翻；只打包有译文的 ESP；
 FOMOD 工作目录在 `F:/archive/FOMOD/<name>`，发布用 7z 统一放 `<archive_root>/<name>.7z`
 （`archive_root` 只取 `[upstream] archive_root`）；完成后 `uv run ruff format .` →
-`uv run check_all.py` → 提交并 `git push`。
+`uv run check_all.py` → 实跑构建脚本 → 提交并 `git push`。
 
 ## 对话模组 ESP（dialogue_mod_translation 下的可构建模块）
 

@@ -19,9 +19,7 @@ from __future__ import annotations
 
 import argparse
 import json
-import os
 import shutil
-import struct
 import subprocess
 import sys
 import tempfile
@@ -29,6 +27,17 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 from config import fomod_archive_path
+from xedit_esp import (
+    check_import_result,
+    check_plugin_header,
+    find_seven_zip,
+    load_json,
+    make_import_script,
+    prepare_staging,
+    resolve_translation,
+    run_xedit,
+    write_import_json,
+)
 
 HERE = Path(__file__).resolve().parent
 PROJECT = HERE / "other_translation" / "provenance"
@@ -38,203 +47,8 @@ TRANSLATIONS = PROJECT / "translations.zh.json"
 APP_TRAITS = PROJECT / "app_traits.zh.json"
 
 
-def load_json(path: Path):
-    return json.loads(path.read_text(encoding="utf-8"))
-
-
-def find_seven_zip() -> str:
-    for cand in (os.environ.get("SEVEN_ZIP"), shutil.which("7z"), shutil.which("7za")):
-        if cand and Path(cand).exists():
-            return cand
-    for cand in (
-        r"D:/Scoop/Global/shims/7z.exe",
-        r"C:/Program Files/7-Zip/7z.exe",
-        r"C:/Program Files (x86)/7-Zip/7z.exe",
-    ):
-        if Path(cand).exists():
-            return cand
-    raise SystemExit("找不到 7z；设置 SEVEN_ZIP 环境变量")
-
-
 def attr(text: str) -> str:
     return escape(text, {'"': "&quot;"})
-
-
-def write_stub_master(path: Path) -> None:
-    hedr = b"HEDR" + struct.pack("<H", 12) + struct.pack("<fII", 1.70, 0, 0x800)
-    cnam = b"CNAM" + struct.pack("<H", 5) + b"Dummy"
-    data = hedr + cnam
-    header = (
-        b"TES4"
-        + struct.pack("<I", len(data))
-        + struct.pack("<I", 0)
-        + struct.pack("<I", 0)
-        + bytes.fromhex("000000002c000000")
-    )
-    path.write_bytes(header + data)
-
-
-def read_plugin_header(path: Path) -> tuple[int, list[str]]:
-    b = path.read_bytes()
-    size = struct.unpack_from("<I", b, 4)[0]
-    flags = struct.unpack_from("<I", b, 8)[0]
-    pos, end = 24, 24 + size
-    masters: list[str] = []
-    while pos + 6 <= end:
-        sig = b[pos : pos + 4]
-        sz = struct.unpack_from("<H", b, pos + 4)[0]
-        data = b[pos + 6 : pos + 6 + sz]
-        if sig == b"MAST":
-            masters.append(data.rstrip(b"\x00").decode("utf-8", "replace"))
-        pos += 6 + sz
-    return flags, masters
-
-
-def prepare_staging(manifest: dict, extracted: Path, stage: Path) -> None:
-    if stage.exists():
-        shutil.rmtree(stage)
-    stage.mkdir(parents=True)
-
-    game_data = Path(manifest["game_data"])
-    for name in manifest["base_masters"]:
-        src = game_data / name
-        dst = stage / name
-        try:
-            os.link(src, dst)
-        except OSError:
-            shutil.copy2(src, dst)
-    for name in manifest["stub_masters"]:
-        write_stub_master(stage / name)
-
-    for plugin, folder in manifest["plugins"].items():
-        src = extracted / folder / plugin
-        if not src.exists():
-            raise SystemExit(f"解压目录缺少 {src}")
-        shutil.copy2(src, stage / plugin)
-
-    (stage / "plugins.txt").write_text(
-        "".join(f"*{name}\n" for name in manifest["load_order"]), encoding="ascii"
-    )
-    (stage / "Skyrim.ini").write_text(
-        "[General]\nsLanguage=ENGLISH\n", encoding="ascii"
-    )
-
-
-def make_import_script(
-    manifest: dict, work_dir: Path, trans_file: Path, result_file: Path
-) -> Path:
-    targets = "|" + "|".join(manifest["plugins"]) + "|"
-    script = f"""unit UserScript;
-
-const
-  TARGETS = '{targets}';
-  TRANSFILE = '{trans_file}';
-  RESULTFILE = '{result_file}';
-
-var
-  map: TJsonObject;
-  seen, matched, mismatch: integer;
-
-function IsTarget(nm: string): boolean;
-begin
-  Result := Pos('|' + nm + '|', TARGETS) > 0;
-end;
-
-procedure Scan(e: IInterface);
-var
-  i, dt: integer;
-  p, expected: string;
-begin
-  dt := DefType(e);
-  if (dt = dtLString) or (dt = dtLenString) then begin
-    if GetEditValue(e) <> '' then begin
-      Inc(seen);
-      p := PathName(e);
-      if map.Contains(p) then begin
-        expected := map.S[p];
-        SetEditValue(e, expected);
-        Inc(matched);
-        if GetEditValue(e) <> expected then
-          Inc(mismatch);
-      end;
-    end;
-  end;
-  for i := 0 to Pred(ElementCount(e)) do
-    Scan(ElementByIndex(e, i));
-end;
-
-function Initialize: integer;
-var
-  j: TJsonObject;
-  arr: TJsonArray;
-  i, k: integer;
-  f: IInterface;
-begin
-  map := TJsonObject.Create;
-  j := TJsonObject.Create;
-  try
-    j.LoadFromFile(TRANSFILE);
-    arr := j.A['entries'];
-    for i := 0 to Pred(arr.Count) do
-      map.S[arr.O[i].S['path']] := arr.O[i].S['translation'];
-  finally
-    j.Free;
-  end;
-  seen := 0;
-  matched := 0;
-  mismatch := 0;
-  for i := 0 to Pred(FileCount) do begin
-    f := FileByIndex(i);
-    if IsTarget(GetFileName(f)) then
-      for k := 0 to Pred(RecordCount(f)) do
-        Scan(RecordByIndex(f, k));
-  end;
-  Result := 0;
-end;
-
-function Finalize: integer;
-var
-  res: TJsonObject;
-begin
-  res := TJsonObject.Create;
-  res.I['seen'] := seen;
-  res.I['matched'] := matched;
-  res.I['mismatch'] := mismatch;
-  res.SaveToFile(RESULTFILE, False, TEncoding.UTF8, True);
-  res.Free;
-  map.Free;
-  AddMessage('SEEN ' + IntToStr(seen) + ' MATCHED ' + IntToStr(matched) + ' MISMATCH ' + IntToStr(mismatch));
-  Result := 0;
-end;
-
-end.
-"""
-    script_path = work_dir / "import_strings.pas"
-    script_path.write_text(script, encoding="utf-8")
-    return script_path
-
-
-def write_import_json(units: list[dict], translations: dict, path: Path) -> None:
-    values = translations.get("values", {})
-    overrides = translations.get("overrides", {})
-    entries = []
-    missing = []
-    for unit in units:
-        key = unit["key"]
-        if key in overrides:
-            translated = overrides[key]
-        else:
-            translated = values.get(unit["source"])
-        if translated is None:
-            missing.append(key)
-            continue
-        entries.append({"path": unit["path"], "translation": translated})
-    if missing:
-        raise SystemExit(f"缺少 {len(missing)} 条译文，示例：{missing[:5]}")
-    path.write_text(
-        json.dumps({"entries": entries}, ensure_ascii=False, indent=2) + "\n",
-        encoding="utf-8",
-    )
 
 
 def write_app_traits(extracted: Path, root: Path, app_traits: dict) -> None:
@@ -632,12 +446,7 @@ def cmd_build(manifest: dict) -> int:
     app_traits = load_json(APP_TRAITS)
     if len({u["key"] for u in units}) != len(units):
         raise SystemExit("units.json 存在重复键")
-    missing = [
-        u["key"]
-        for u in units
-        if u["source"] not in translations.get("values", {})
-        and u["key"] not in translations.get("overrides", {})
-    ]
+    missing = [u["key"] for u in units if resolve_translation(u, translations) is None]
     if missing:
         raise SystemExit(f"缺少 {len(missing)} 条译文，示例：{missing[:5]}")
 
@@ -659,7 +468,14 @@ def cmd_build(manifest: dict) -> int:
             stdout=subprocess.DEVNULL,
             stderr=subprocess.DEVNULL,
         )
-        prepare_staging(manifest, extracted, stage)
+        prepare_staging(
+            manifest,
+            stage,
+            {
+                plugin: extracted / folder / plugin
+                for plugin, folder in manifest["plugins"].items()
+            },
+        )
         if work_dir.exists():
             shutil.rmtree(work_dir)
         work_dir.mkdir(parents=True)
@@ -667,23 +483,10 @@ def cmd_build(manifest: dict) -> int:
         trans_file = work_dir / "translations.json"
         result_file = work_dir / "result.json"
         write_import_json(units, translations, trans_file)
-        script = make_import_script(manifest, work_dir, trans_file, result_file)
-
-        args = [
-            str(xedit),
-            "-sse",
-            f"-D:{stage}\\",
-            f"-P:{stage}\\plugins.txt",
-            f"-I:{stage}\\Skyrim.ini",
-            "-cp-trans:utf-8",
-            "-autoload",
-            "-nobuildrefs",
-            f"-script:{script}",
-            "-autoexit",
-        ]
-        proc = subprocess.run(args, check=False)
-        if proc.returncode != 0:
-            raise SystemExit(f"xEdit 退出码 {proc.returncode}")
+        script = make_import_script(
+            manifest["plugins"], work_dir, trans_file, result_file
+        )
+        run_xedit(manifest, stage, script)
         if not result_file.exists():
             raise SystemExit("xEdit 未生成 result.json，检查 SSEScript_log.txt")
         result = load_json(result_file)
@@ -692,12 +495,7 @@ def cmd_build(manifest: dict) -> int:
             f"xEdit: seen={result.get('seen')} matched={result.get('matched')} "
             f"mismatch={result.get('mismatch')} expected={expected}"
         )
-        if (
-            result.get("seen") != expected
-            or result.get("matched") != expected
-            or result.get("mismatch") != 0
-        ):
-            raise SystemExit("xEdit 翻译覆盖不完整，终止打包")
+        check_import_result(result, expected, expected)
 
         root = Path(manifest["output_fomod"])
         if root.exists():
@@ -709,10 +507,7 @@ def cmd_build(manifest: dict) -> int:
             src_new = stage / plugin
             if not src_new.exists():
                 raise SystemExit(f"staging 缺少输出插件 {plugin}")
-            flags_orig, masters_orig = read_plugin_header(src_orig)
-            flags_new, masters_new = read_plugin_header(src_new)
-            if flags_orig != flags_new or masters_orig != masters_new:
-                raise SystemExit(f"{plugin} 头部标记或主文件列表发生变化")
+            check_plugin_header(plugin, src_orig, src_new)
             dst = root / folder / plugin
             dst.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(src_new, dst)

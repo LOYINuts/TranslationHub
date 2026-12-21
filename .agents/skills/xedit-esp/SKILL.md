@@ -7,144 +7,79 @@ description: Export, translate, and write back embedded strings in Skyrim ESP/ES
 
 Use headless xEdit (`xTESEdit.exe`) for Skyrim SE plugins. Never automate the
 xTranslator GUI: its BatchProcessor has no XML export command (`SaveCurrentXml`
-is GUI-only). xEdit can export to JSON and write back strings from the command
-line.
+is GUI-only).
 
-## Paths
+## 唯一实现：`xedit_esp.py`
 
-- xEdit: `F:\games\MO2TOOLS\xEdit\xTESEdit.exe`
-- Game data: read `Installed Path` from
-  `HKLM:\SOFTWARE\WOW6432Node\Bethesda Softworks\Skyrim Special Edition`, then
-  use its `Data` folder for masters (`Skyrim.esm`, `Update.esm`, DLC ESMs).
-- Keep helper scripts and temporary JSON in a separate temp directory.
+所有 xEdit 管道（staging、Pascal 导出/导入模板、参数、回读校验、7z 查找）都在仓库根的
+`xedit_esp.py`，构建脚本只 import，**不要在脚本里复制粘贴 xEdit 代码**；缺能力就扩展
+`xedit_esp.py`。
 
-## Safety
+| 函数 | 作用 |
+|---|---|
+| `prepare_staging(manifest, stage, plugin_sources)` | base/game masters 硬链接、真实前置、stub（`.get` 可选）、目标插件、`plugins.txt`、`Skyrim.ini` |
+| `make_export_script` / `make_import_script` / `run_xedit` | 写 `.pas` 并以固定参数跑 xEdit |
+| `build_units(entries)` | 导出 entries → units，跳过空字段 |
+| `resolve_translation` / `write_import_json` | 按 `overrides[插件][原文]` → `values[原文]` 取译文，生成导入 JSON |
+| `check_import_result` / `check_plugin_header` | 校验 matched/mismatch/seen 与插件 flags/masters |
+| `load_json` / `dump_json` / `find_seven_zip` | 通用小工具 |
 
-- **Never load the original source plugin.** xEdit auto-saves modified plugins
-  back to the directory it loaded them from on exit.
-- Build a disposable staging directory for every run. If it is on the same
-  drive as game data, hardlink the base masters and copy the target ESP.
-- Never edit `.esp` files outside the staging directory.
-- Names of the plugins, masters, and record layout must stay unchanged. The
-  translated plugin must keep ESL/localized flags and its master list.
+固定参数：`-sse -D:<stage>\ -P:<stage>\plugins.txt -I:<stage>\Skyrim.ini
+-cp-trans:utf-8 -autoload -nobuildrefs -script:<abs .pas> -autoexit`。
+`-cp-trans:utf-8` 必带，否则中文变 `?????`。
 
-## Command line
+## 约定
 
-All paths below must be space-free. Do not wrap `-D:` in quotes when it ends
-with a backslash.
+- **只用 staging**：xEdit 退出时会自动保存修改过的插件，绝不加载原插件或真实 Data。
+  stub 前置只存在于 staging，绝不打包。输出前用 `check_plugin_header` 确认 flags 与 masters 未变。
+- **Pascal 只遍历目标插件**：`FileCount`/`FileByIndex` + `RecordCount`/`RecordByIndex`，不用
+  `Process`（会走遍 118 万条冰霜天际记录，慢且卡）。注意 `RecordCount` 只覆盖顶层记录，
+  目标插件若有嵌套组内文本需自行递归组。
+- **只翻非空 `dtLString` / `dtLenString`**：`dtString` 是 EDID/模型路径/枚举名。
+  `HDPT`、`VMAD`、`CLAS` 不翻。
+- **units 键**：`插件|rec|ident|field|n`。`ident`：`INFO` 取 path 里的 `[INFO:XXXXXXXX]`
+  FormID（INFO 无 EDID），其余取 EDID；`n` 为同基出现序号（0 起）。不用裸 FormID
+  （ESL 的 `FE xxx` 随加载顺序变）。
+- **译文库**：`translations.zh.json` = `{"values": {原文: 译文}, "overrides": {插件: {原文: 译文}}}`。
+  同原文不同插件译法用 `overrides`。专名查 `bdd.tsv`（只读、优先），再查模组 `terms.tsv`。
+- **path 只在当次导出/构建的加载顺序下有效**（xEdit 保存会重排子记录），不能当长期键；
+  上游更新后重导重建 units.json。
+- **Pascal 小坑**：JSON 追加用 `AddObject`（`Add` 报 `VarType 276`）；用
+  `TJsonObject.LoadFromFile` / `SaveToFile(F, False, TEncoding.UTF8, True)`（带 BOM）。
+  临时脚本放独立 temp 目录，用 `uv run python -I` 跑，避免 cwd 污染。
 
-```powershell
-& 'F:\games\MO2TOOLS\xEdit\xTESEdit.exe' -sse `
-  -D:<staging>\ `
-  -P:<staging>\plugins.txt `
-  -I:<staging>\Skyrim.ini `
-  -cp-trans:utf-8 `
-  -autoload -nobuildrefs `
-  -script:<absolute-path-to-script.pas> `
-  -autoexit
+## 落地流程（二选一）
+
+**A. 对话模组直接覆盖 ESP**（`dialogue_mod_translation/<dir>/`，无 FOMOD）：
+`manifest.json`（`module`、`plugins` 插件→源 ESP 路径、`load_order`、`output_archive`）、
+`units.json`、`translations.zh.json`、`pending.json`。
+
+```bash
+uv run build_dialogue_esp.py <dir> --refresh   # 重导原文 → units.json + pending.json
+uv run build_dialogue_esp.py <dir> --build     # 写回译文、校验、打包到 output_archive
 ```
 
-Staging files:
+更新：`--refresh` → 按 `pending.json` 补译进 `values`/`overrides` → `--build`。
 
-- `plugins.txt`: one plugin per line in load order, base masters first, target
-  ESP last. Prefix each enabled line with `*` (`*Skyrim.esm`,
-  `*Provenance.esp`); xEdit's `-autoload` ignores lines without `*`. Include
-  `Update.esm` if present for normal SSE load order.
-- `Skyrim.ini`: minimal file with `[General]` and `sLanguage=ENGLISH`.
+**B. 新模组 ESP 汉化 + FOMOD**（`other_translation/<mod>/`）：
+照抄 `vagrants` / `provenance`（三份 JSON：`manifest.json`、`units.json`、
+`translations.zh.json`），构建脚本 `build_<mod>_fomod.py`。
+全程只起 2 次 xEdit（导出 1 次、构建 1 次）：
 
-`-cp-trans:utf-8` is mandatory. Without it xEdit writes translatable strings
-as code page 1252 and Chinese becomes `?????`. Confirm the log line
-`Using translatable string encoding: 65001 (UTF-8)`.
+1. 解压上游压缩包到临时目录，`prepare_staging`，导出 → `build_units` → `units.json`。
+2. 合并参考译文（ESP/DSD 只按原文取 `value`，同原文多译文取多数并以 `bdd.tsv` 为准）。
+3. manifest 写 `untranslated_expected = 总字符串数 − len(units)`；构建校验
+   `check_import_result(result, len(units), len(units) + untranslated_expected)`。
+   manifest 还需 `plugins`（插件→解压后子目录）、`translated`（只打包有译文的插件）、
+   `load_order`、`archive`、`output_fomod`、`xedit_exe`、`game_data`、`base_masters`
+   （外部前置分 `game_masters` / `real_masters` / `stub_masters`）。
+4. 写 `fomod/info.xml` + `ModuleConfig.xml`（镜像上游分组与依赖）。FOMOD 工作目录
+   `F:/archive/FOMOD/<name>`，发布压缩包统一放 `<archive_root>/<name>.7z`
+   （`mods.toml` 的 `[upstream] archive_root`，用 `config.fomod_archive_path()`）。
 
-Do not use `Process(e)` to filter: xEdit calls it for every loaded record
-(~1.18M records for full SSE). Iterate only the target file's records in
-`Initialize` instead:
+## 排错
 
-```pascal
-for i := 0 to Pred(FileCount) do begin
-  f := FileByIndex(i);
-  if not SameText(GetFileName(f), TARGET) then Continue;
-  for k := 0 to Pred(RecordCount(f)) do
-    Scan(RecordByIndex(f, k));
-end;
-```
-
-This avoids walking `Skyrim.esm` and every other master. For 15 Provenance
-plugins with 434 strings, a full rebuild including archive extraction, one
-xEdit pass and 7z packing fell from about two minutes to 35 seconds; the
-import still reported `seen=434 matched=434 mismatch=0`. The same pattern works
-for export. Caveat: `RecordCount`/`RecordByIndex` cover top-level records; if a
-target plugin stores strings only inside nested groups (for example cell
-children), fall back to `Process(e)` or recurse into the group manually.
-
-## String filter
-
-Only `dtLString` and `dtLenString` are translatable embedded strings. `dtString`
-covers `EDID`, model paths, enum names, `MAST`, etc. Also skip empty values,
-which xTranslator omits:
-
-```pascal
-dt := DefType(e);
-if ((dt = dtLString) or (dt = dtLenString)) and (GetEditValue(e) <> '') then ...
-```
-
-Record `Signature(e)`, EDID, field `Signature(e)`, `PathName(e)`, and
-`GetEditValue(e)` in the export JSON. `TES4:CNAM` and `TES4:SNAM` (author/mod
-title) are `dtString` and are not included by this filter; xTranslator shows them
-as `Partial="2"`, and they normally need no translation.
-
-Templates:
-
-- `export_strings.pas` — export non-empty translatable strings to JSON.
-- `import_strings.pas` — write `translation` values back using exported
-  `path` keys.
-- `stub_master.py` — write a minimal `TES4`-only stub master.
-
-Copy a template to the temp script directory and replace `TARGET` and the JSON
-path constants. `stub_master.py` is for patches whose external master is not
-installed: create a stub with that exact filename in staging. Stub files only
-exist in staging and must never be shipped.
-
-## Verification
-
-After import, re-export the staged plugin and compare values. Also verify:
-
-- ESL/localized header flags unchanged
-- master list unchanged
-- record and string counts unchanged after filtering empties
-- Chinese round-trips as UTF-8 (no `?????`)
-
-`SSEScript_log.txt` next to `xTESEdit.exe` records load errors, encoding, and
-`EXPORTED` / `TRANSLATED` counts.
-
-## 新模组 ESP 汉化 + FOMOD 工作流
-
-照抄 `build_provenance_fomod.py` / `build_vagrants_fomod.py` 和
-`other_translation/vagrants/` 三份 JSON，别从零分析。全程只起 2 次 xEdit（导出 1 次、构建 1 次）。
-
-1. **staging**：base ESMs 硬链接自 Data → Data 里有的外部 master 硬链接 → 其余写 stub
-   （只放 staging，不打包）→ 插件按 `manifest["plugins"]` 复制。`plugins.txt` 每行 `*名`，
-   顺序 `base → 外部 master → 主插件 → 其余按名排序`；**导出和构建用同一顺序**，否则
-   `units.json` 的 `path` 失效。
-2. **导出与稳定键**：导出每条 `{plugin, rec, edid, field, path, value}`；键用
-   `plugin|rec|edid|FULL/SHRT/DNAM`。**不用 FormID**（ESL 光索引 `FE xxx` 随加载顺序变）。
-   上游改名时按（rec, 字段, 原文）配对，先确认文本是否真的变了。
-3. **范围**：只取 `FULL - Name` / `SHRT - Short Name` / `DNAM - Magic Item Description`；
-   `HDPT` 头模名、`VMAD`、`CLAS` 不翻、不进 units。manifest 写
-   `untranslated_expected = 总字符串数 − len(units)`，校验
-   `matched == len(units)`、`mismatch == 0`、`seen == matched + untranslated_expected`。
-4. **复用参考译文**：参考 ESP/DSD 只取 `value` 按稳定键对齐（不管其 FormID/路径）。同原文
-   多译文取多数并以 `bdd.tsv` 为准，个别用 `overrides`。缺的用 DSD 术语表 + `bdd.tsv` 补新词。
-   `translations.zh.json` = `{"values": {source: 译文}, "overrides": {unit key: 译文}}`。
-5. **构建**：复用 `write_stub_master` / `read_plugin_header` / `prepare_staging` /
-   `make_import_script` / `write_import_json`。导入 .pas 在 `Initialize` 读
-   `entries` 的 `path→translation`，只扫目标插件的 `RecordCount`/`RecordByIndex`（别用
-   `Process`），`PathName(e)` 命中就 `SetEditValue` 并回读比对。参数必带 `-cp-trans:utf-8`。
-   只打包有译文的插件（`manifest["translated"]`），复制前比对原/新 flags 与 masters；
-   写 `fomod/info.xml` + `ModuleConfig.xml`（镜像上游分组/依赖），`7z a -t7z`。
-   FOMOD 工作目录在 `F:/archive/FOMOD/<name>`，发布用 7z 统一放
-   `<archive_root>/<name>.7z`（`mods.toml` 的 `[upstream] archive_root`，经 `config.fomod_archive_path`）。
-6. **小坑**：Pascal 追加用 `AddObject`（`Add` 报 `VarType 276`）；JSON 用
-   `TJsonObject.LoadFromFile` / `SaveToFile(F, False, TEncoding.UTF8, True)`；
-   临时脚本放独立 temp 用 `uv run python -I` 跑。完成后 `uv run ruff format .` →
-   `uv run check_all.py` → 只 add 本次文件 → `git push`。
+- `SSEScript_log.txt` 在 `xTESEdit.exe` 旁边，看加载错误、编码、`EXPORTED` / `SEEN` 计数。
+- 回读不一致会由 `check_import_result` 列出 path/expected/actual 前 10 条。
+- 完成后：`uv run ruff format .` → `uv run check_all.py`（改了工具或 `mods.toml` 时）→
+  构建脚本本身不在门禁内，改动了要实跑一次对应 build → 提交并 `git push`。
