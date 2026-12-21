@@ -18,8 +18,9 @@ only to chat.
   redundant pronouns and articles.
 - Terminology: reuse wording already in the same `translations.json` first.
   Proper nouns follow the global-table rule in `AGENTS.md` — check
-  `withlight-bdd.tsv` first, then `packrat-bdd.jsonl`; if neither has it,
-  decide from context. Plain words, UI strings and descriptions need no lookup.
+  `withlight-bdd.tsv` first and keep its wording even when `packrat-bdd.jsonl`
+  differs; fall back to packrat only when withlight has no entry. If neither
+  has it, decide from context. Plain words, UI strings and descriptions need no lookup.
 - Perk names: use the `PERK` entry in `withlight-bdd.tsv` when present; otherwise
   translate from context.
 - Mod names, framework names, and tool names stay English (SimpleIME, Frostfall,

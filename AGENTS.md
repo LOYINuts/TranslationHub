@@ -23,11 +23,15 @@ uv run package.py <name>                        # dist/ + 部署到 MO2 汉化�
 上游改文案：`--check` → `--changed` 核对 → `--sync` 补新键 → `--accept-source` 接受新英文；
 `--changed` 不能与其他写命令同用。新模组在 `mods.toml` 加 `[[line]]` / `[[json]]` / `[[qt]]`，
 不要在模组目录放脚本，不要在 Python 里维护模组列表，字段白名单见 `translation-io`。
-专有名词查全局表，**优先级：先 `withlight-bdd.tsv`（原 `bdd.tsv` 改名，grup / original /
-traduit，只读），再 `packrat-bdd.jsonl`（term / translation / note，含大量异世界地名）**。
-按此顺序查（`rg -N "\tX\t" withlight-bdd.tsv`），withlight 有命中就以其译法为准，无命中才用
-packrat；两者都无再由 packrat 的 note 或上下文判断。它管人名、地名、装备、技能、派系这类专名；
-通用 UI 词（Opacity、Ladder 之类）按语义自己定，不硬套词典里的整串条目。键名含 `_Title` / `_ConfigTitle`
+专有名词查全局表，**优先级：`withlight-bdd.tsv` → `packrat-bdd.jsonl`**：
+
+- `withlight-bdd.tsv`（原 `bdd.tsv` 改名，TSV `grup / original / traduit`，只读）：
+  `rg -N "\tX\t" withlight-bdd.tsv`；**命中即以其译法为准，即使 packrat 给出不同写法也
+  不得改用 packrat 的变体**（专名常出现在长句条目里，注意别只按整行精确匹配就误判为“没有”）。
+- `packrat-bdd.jsonl`（JSONL `term / translation / note`，含大量异世界地名）：
+  `rg -N '"term": "X"' packrat-bdd.jsonl`；**仅在 withlight 无命中时使用**，同形多义按 `note` 区分。
+两者都无给定译法时按上下文判断。人名、地名、装备、技能、派系属专名；通用 UI 词（Opacity、Ladder 之类）
+按语义自己定，不硬套词典里的整串条目。键名含 `_Title` / `_ConfigTitle`
 且原文就是模组名的，保留英文不译（如 `$QTY_ConfigTitle`）。
 
 ## 上游更新
