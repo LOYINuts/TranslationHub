@@ -887,3 +887,11 @@ upstream = "MCM Helper/MCMHelper.bsa"
 output = "interface/translations/mcmhelper_chinese.txt"
 sep = "\t"
 encoding = "utf16-le-bom"
+
+[[line]]
+dir = "menu_translation/auto-track-nearby-quests"
+source = "SKSE/Plugins/AutoNearbyQuestTracker_Translation.ini"
+upstream = "Auto Track Nearby Quests/SKSE/Plugins/AutoNearbyQuestTracker_Translation.ini"
+output = "SKSE/Plugins/AutoNearbyQuestTracker_Translation_zh.ini"
+sep = "="
+encoding = "utf-8"
