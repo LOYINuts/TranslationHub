@@ -181,7 +181,7 @@
   },
   {
     "original": "The Masters prefer despair. You offer none.",
-    "string": "理想之主最喜欢看人绝望，你一点都没给。",
+    "string": "理想之主最爱看人绝望，偏不让他们如愿。",
     "status": "TranslationComplete",
     "form_id": "04000043|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -289,7 +289,7 @@
   },
   {
     "original": "The Masters bargain in desperation. Offer none.",
-    "string": "理想之主的买卖，谈的全是绝望，一点都别拿出来。",
+    "string": "理想之主专靠绝望做交易，你别给他们任何可乘之机。",
     "status": "TranslationComplete",
     "form_id": "0400001D|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -451,7 +451,7 @@
   },
   {
     "original": "The sky above never changes. We will.",
-    "string": "头顶这片天从不改样，我们会。",
+    "string": "头顶这片天永远不会变，可我们会变。",
     "status": "TranslationComplete",
     "form_id": "04000030|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -1531,7 +1531,7 @@
   },
   {
     "original": "His ambition devoured centuries. Your resolve ended it.",
-    "string": "他的野心吞掉了几百年，你的意志把这吞东西的给掐断了。",
+    "string": "他的野心吞噬了几个世纪，是你的意志终结了这一切。",
     "status": "TranslationComplete",
     "form_id": "040000C8|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -1783,7 +1783,7 @@
   },
   {
     "original": "You owe destiny nothing now.",
-    "string": "如今你什么都不欠命运了。",
+    "string": "如今你不再欠命运什么了。",
     "status": "TranslationComplete",
     "form_id": "040000E3|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -2278,7 +2278,7 @@
   },
   {
     "original": "You ended nothing. You began something far more complex. ",
-    "string": "你什么都没了结，你开了个复杂得多的头。",
+    "string": "你并没有结束什么，反而开了个复杂得多的头。",
     "status": "TranslationComplete",
     "form_id": "04000104|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -4402,7 +4402,7 @@
   },
   {
     "original": "The snow will drink your blood and remain unstirred.",
-    "string": "雪会喝下你的血，然后像什么都没发生过。",
+    "string": "雪会喝下你的血，连一点动静都不会有。",
     "status": "TranslationComplete",
     "form_id": "04000202|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -7885,7 +7885,7 @@
   },
   {
     "original": "The horizon here offers no comfort-only distance.",
-    "string": "这里的地平线不给人安慰，只给遥远。",
+    "string": "这儿的地平线只让人感到遥远，给不了半点安慰。",
     "status": "TranslationComplete",
     "form_id": "040003A7|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -23806,7 +23806,7 @@
   },
   {
     "original": "You look dangerous tonight. Good. I prefer what belongs to me sharp and unafraid.",
-    "string": "你今晚看着很危险。很好。我的人，我偏爱他锋利，又什么都不怕。",
+    "string": "你今晚看着很危险。很好。我的人，就该锋利无畏，什么都不怕。",
     "status": "TranslationComplete",
     "form_id": "04000ACD|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -23815,7 +23815,7 @@
   },
   {
     "original": "I trust no one easily. You have earned something rarer than trust-continued interest. Do not waste it.",
-    "string": "我很少轻易信任谁。你得到的比信任更难得，是我持续的兴趣。别糟蹋了。",
+    "string": "我很少轻易信任谁。你得到的比信任还稀罕——是我对你一直没消失的兴趣。别糟蹋了。",
     "status": "TranslationComplete",
     "form_id": "04000ACE|ValericaDAO.esp",
     "type": "INFO NAM1",
