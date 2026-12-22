@@ -26,7 +26,6 @@ from __future__ import annotations
 import argparse
 import logging
 import shutil
-import subprocess
 import sys
 import tempfile
 from pathlib import Path
@@ -39,6 +38,8 @@ from esp_io import (
     extract_units,
     find_seven_zip,
     load_json,
+    pack_7z,
+    publish_dir,
     resolve_translation,
     write_translated_plugin,
 )
@@ -217,17 +218,12 @@ def cmd_build(module_dir: Path, manifest: dict, module: str) -> int:
     work_dir = Path(tempfile.mkdtemp(prefix=f"{module}_build_"))
     out_dir = work_dir / "out"
     out_dir.mkdir()
+    stage = work_dir / "stage"
+    stage.mkdir()
     try:
-        if fomod:
-            root = Path(fomod["output_dir"])
-            if root.exists():
-                shutil.rmtree(root)
-            root.mkdir(parents=True)
-            layout = fomod_layout(manifest)
-        else:
-            root = work_dir / "pkg"
-            root.mkdir()
-            layout = dict.fromkeys(manifest["plugins"], "")
+        layout = (
+            fomod_layout(manifest) if fomod else dict.fromkeys(manifest["plugins"], "")
+        )
 
         seen = matched = mismatch = 0
         expected = 0
@@ -241,7 +237,7 @@ def cmd_build(module_dir: Path, manifest: dict, module: str) -> int:
             seen += result["seen"]
             matched += result["matched"]
             mismatch += result["mismatch"]
-            dst = root / layout[plugin] / plugin
+            dst = stage / layout[plugin] / plugin
             dst.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(out_dir / plugin, dst)
 
@@ -256,24 +252,19 @@ def cmd_build(module_dir: Path, manifest: dict, module: str) -> int:
 
         if fomod:
             module_config, info = fomod_xml(manifest)
-            (root / "fomod").mkdir(parents=True, exist_ok=True)
-            (root / "fomod" / "ModuleConfig.xml").write_text(
+            (stage / "fomod").mkdir(parents=True, exist_ok=True)
+            (stage / "fomod" / "ModuleConfig.xml").write_text(
                 module_config, encoding="utf-8"
             )
-            (root / "fomod" / "info.xml").write_text(info, encoding="utf-8")
+            (stage / "fomod" / "info.xml").write_text(info, encoding="utf-8")
 
         archive = Path(manifest["output_archive"])
-        archive.parent.mkdir(parents=True, exist_ok=True)
-        archive.unlink(missing_ok=True)
         packed = ["*"] if fomod else list(manifest["plugins"])
-        subprocess.run(
-            [seven, "a", "-t7z", str(archive), *packed],
-            cwd=root,
-            check=True,
-            stdout=subprocess.DEVNULL,
-            stderr=subprocess.DEVNULL,
-        )
+        pack_7z(seven, stage, archive, *packed)
+
         if fomod:
+            root = Path(fomod["output_dir"])
+            publish_dir(stage, root)
             log.info("[完成] %s: FOMOD %s", module, root)
         log.info(
             "[完成] %s: %s (%d KB)", module, archive, archive.stat().st_size // 1024

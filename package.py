@@ -41,6 +41,7 @@ from config import (
     matches_filter,
     setup_cli_logging,
 )
+from esp_io import find_seven_zip
 from locale_utils import glob_line_sources
 
 log = logging.getLogger(__name__)
@@ -303,14 +304,6 @@ def plan_for(cfg) -> list[PackItem]:
     return []
 
 
-def find_seven_zip() -> str | None:
-    for name in ("7z", "7za", "7zr"):
-        found = shutil.which(name)
-        if found:
-            return found
-    return None
-
-
 def archive_root(configured: str | None) -> str | None:
     """发布包目录：只认 mods.toml 的 archive_root，没配就不归档。"""
     return configured or None
@@ -442,7 +435,7 @@ def main() -> int:
         log.error("没有匹配的模组")
         return 1
 
-    seven_zip = None if args.list else find_seven_zip()
+    seven_zip = None if args.list else find_seven_zip(required=False)
     if args.archive and not args.list and not seven_zip:
         log.error("未找到 7z 命令，请安装 7-Zip 或去掉 --archive")
         return 1

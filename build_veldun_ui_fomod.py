@@ -36,7 +36,7 @@ import tempfile
 from pathlib import Path
 
 from config import fomod_archive_path
-from esp_io import find_seven_zip
+from esp_io import find_seven_zip, pack_7z, publish_dir
 
 HERE = Path(__file__).resolve().parent
 PROJECT = HERE / "other_translation" / "veldun-ui"
@@ -551,12 +551,9 @@ def cmd_build(manifest: dict) -> int:
         for k in changed[:20]:
             print(f"  = {k}: {units[k][:60]}")
 
-    root = Path(manifest["output_fomod"])
-    if root.exists():
-        shutil.rmtree(root)
-    root.mkdir(parents=True)
-
+    final_root = Path(manifest["output_fomod"])
     extracted = prepare_extracted(manifest)
+    root = Path(tempfile.mkdtemp(prefix="veldun_out_"))
     try:
         for comp in manifest["components"]:
             cid = comp["id"]
@@ -599,31 +596,27 @@ def cmd_build(manifest: dict) -> int:
                     dst.parent.mkdir(parents=True, exist_ok=True)
                     dst.write_bytes(encode(content, comp["encoding"]))
                 print(f"  {cid}: {len(values)} 条 -> {len(comp['outputs'])} 个文件")
+
+        write_info(root, manifest["module_name"], manifest["version"])
+        write_module_config(root, manifest)
+
+        # 分发用压缩包：7z 打包目录内容，fomod/ 位于压缩包根。
+        seven = find_seven_zip()
+        archive = fomod_archive_path(manifest["output_fomod"])
+        if archive is None:
+            raise SystemExit(
+                "mods.toml 没配 [upstream] archive_root，无法确定发布包落点"
+            )
+        archive = Path(archive)
+        pack_7z(seven, root, archive)
+        publish_dir(root, final_root)
+        print(f"\nFOMOD 已生成: {final_root}")
+        print(f"已打包: {archive}")
+        return 0
     finally:
         for p in {u for u in extracted.values()}:
             shutil.rmtree(p.parent, ignore_errors=True)
-
-    write_info(root, manifest["module_name"], manifest["version"])
-    write_module_config(root, manifest)
-    print(f"\nFOMOD 已生成: {root}")
-
-    # 分发用压缩包：7z 打包目录内容，fomod/ 位于压缩包根。
-    seven = find_seven_zip()
-    archive = fomod_archive_path(manifest["output_fomod"])
-    if archive is None:
-        raise SystemExit("mods.toml 没配 [upstream] archive_root，无法确定发布包落点")
-    archive = Path(archive)
-    archive.parent.mkdir(parents=True, exist_ok=True)
-    archive.unlink(missing_ok=True)
-    subprocess.run(
-        [seven, "a", "-t7z", str(archive), "*"],
-        cwd=root,
-        check=True,
-        stdout=subprocess.DEVNULL,
-        stderr=subprocess.DEVNULL,
-    )
-    print(f"已打包: {archive}")
-    return 0
+        shutil.rmtree(root, ignore_errors=True)
 
 
 def main() -> int:

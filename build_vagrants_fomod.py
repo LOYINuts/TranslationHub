@@ -29,6 +29,8 @@ from esp_io import (
     check_import_result,
     find_seven_zip,
     load_json,
+    pack_7z,
+    publish_dir,
     resolve_translation,
     write_translated_plugin,
 )
@@ -270,6 +272,8 @@ def cmd_build(manifest: dict) -> int:
     work_dir = Path(tempfile.mkdtemp(prefix="vagrants_out_"))
     out_dir = work_dir / "out"
     out_dir.mkdir()
+    stage = work_dir / "stage"
+    stage.mkdir()
     try:
         subprocess.run(
             [seven, "x", str(manifest["archive"]), f"-o{extracted}", "-y"],
@@ -277,10 +281,6 @@ def cmd_build(manifest: dict) -> int:
             stdout=subprocess.DEVNULL,
             stderr=subprocess.DEVNULL,
         )
-        root = Path(manifest["output_fomod"])
-        if root.exists():
-            shutil.rmtree(root)
-        root.mkdir(parents=True)
 
         seen = matched = mismatch = 0
         expected = 0
@@ -295,7 +295,7 @@ def cmd_build(manifest: dict) -> int:
             seen += result["seen"]
             matched += result["matched"]
             mismatch += result["mismatch"]
-            dst = root / folder / plugin
+            dst = stage / folder / plugin
             dst.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(out_dir / plugin, dst)
 
@@ -304,8 +304,8 @@ def cmd_build(manifest: dict) -> int:
             f"mismatch={mismatch} expected={expected}"
         )
 
-        write_info(root, manifest)
-        write_module_config(root, manifest)
+        write_info(stage, manifest)
+        write_module_config(stage, manifest)
 
         archive = fomod_archive_path(manifest["output_fomod"])
         if archive is None:
@@ -313,15 +313,9 @@ def cmd_build(manifest: dict) -> int:
                 "mods.toml 没配 [upstream] archive_root，无法确定发布包落点"
             )
         archive = Path(archive)
-        archive.parent.mkdir(parents=True, exist_ok=True)
-        archive.unlink(missing_ok=True)
-        subprocess.run(
-            [seven, "a", "-t7z", str(archive), "*"],
-            cwd=root,
-            check=True,
-            stdout=subprocess.DEVNULL,
-            stderr=subprocess.DEVNULL,
-        )
+        pack_7z(seven, stage, archive)
+        root = Path(manifest["output_fomod"])
+        publish_dir(stage, root)
         print(f"FOMOD 已生成: {root}")
         print(f"压缩包已生成: {archive}")
         return 0

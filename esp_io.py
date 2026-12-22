@@ -26,6 +26,7 @@ import json
 import os
 import shutil
 import struct
+import subprocess
 from collections import Counter
 from collections.abc import Iterator
 from contextlib import contextmanager
@@ -54,7 +55,7 @@ def dump_json(path: Path, data) -> None:
     )
 
 
-def find_seven_zip() -> str:
+def find_seven_zip(required: bool = True) -> str | None:
     for cand in (os.environ.get("SEVEN_ZIP"), shutil.which("7z"), shutil.which("7za")):
         if cand and Path(cand).exists():
             return cand
@@ -65,7 +66,39 @@ def find_seven_zip() -> str:
     ):
         if Path(cand).exists():
             return cand
-    raise SystemExit("找不到 7z；设置 SEVEN_ZIP 环境变量")
+    if required:
+        raise SystemExit("找不到 7z；设置 SEVEN_ZIP 环境变量")
+    return None
+
+
+def pack_7z(seven: str, source: Path, archive: Path, *names: str) -> None:
+    """把 source 目录压成 7z；先写临时文件再 ``os.replace``，失败不毁旧包。"""
+    source = Path(source)
+    archive = Path(archive)
+    archive.parent.mkdir(parents=True, exist_ok=True)
+    tmp = archive.with_name(f"{archive.stem}.tmp{archive.suffix}")
+    tmp.unlink(missing_ok=True)
+    try:
+        subprocess.run(
+            [seven, "a", "-t7z", str(tmp), *(names or ("*",))],
+            cwd=source,
+            check=True,
+            stdout=subprocess.DEVNULL,
+            stderr=subprocess.DEVNULL,
+        )
+        os.replace(tmp, archive)
+    finally:
+        tmp.unlink(missing_ok=True)
+
+
+def publish_dir(stage: Path, dest: Path) -> None:
+    """用已就绪的 stage 替换 dest；旧 dest 只在 stage 构建完成后才删除。"""
+    stage = Path(stage)
+    dest = Path(dest)
+    if dest.exists():
+        shutil.rmtree(dest)
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    shutil.move(str(stage), str(dest))
 
 
 def read_plugin_header(path: Path) -> tuple[int, list[str]]:
@@ -185,15 +218,20 @@ def extract_units(plugins: dict[str, Path]) -> tuple[list[dict], int]:
 
 
 def _lookup_translation(plugin: str, source: str, translations: dict) -> str | None:
+    """按插件 override → values 取译文；空/纯空白视为未译（回读会跳过空串）。"""
     overrides = translations.get("overrides", {}).get(plugin, {})
     keys = (source, source.rstrip())
     for key in keys:
         if key in overrides:
-            return overrides[key]
+            value = overrides[key]
+            if isinstance(value, str) and value.strip():
+                return value
     values = translations.get("values", {})
     for key in keys:
         if key in values:
-            return values[key]
+            value = values[key]
+            if isinstance(value, str) and value.strip():
+                return value
     return None
 
 

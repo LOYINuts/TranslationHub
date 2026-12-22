@@ -46,13 +46,16 @@ from source_baseline import (
 log = logging.getLogger(__name__)  # ponytail: named logger per spec
 
 
-def extract_keys_from_source(source_path: str, sep: str | None) -> dict[str, str]:
+def extract_keys_from_source(
+    source_path: str, sep: str | None
+) -> tuple[dict[str, str], dict[str, str]]:
     """从英文源文件提取所有 key=value 对。
 
-    返回: {完整键: 英文值} 字典
+    返回: ({完整键: 英文值}, {完整键: 裸键})。裸键用于匹配未带节前缀的旧译文。
     """
     lines = read_lines(source_path)
-    keys = {}
+    keys: dict[str, str] = {}
+    bare_keys: dict[str, str] = {}
     current_section = ""
 
     for line in lines:
@@ -79,8 +82,9 @@ def extract_keys_from_source(source_path: str, sep: str | None) -> dict[str, str
             if full_key in keys and keys[full_key] != val.strip():
                 log.warning(f"重复键且英文不同：{full_key}")
             keys[full_key] = val.strip()
+            bare_keys[full_key] = lookup_key
 
-    return keys
+    return keys, bare_keys
 
 
 def find_missing_keys(
@@ -92,6 +96,7 @@ def find_missing_keys(
            已翻译键 -> 当前英文值)
     """
     is_glob = glob.has_magic(mod_config.source)
+    bare_keys: dict[str, str] = {}
     if is_glob:
         source_keys = {}
         for source_path in glob_line_sources(mod_path, mod_config.source):
@@ -104,11 +109,12 @@ def find_missing_keys(
             ):
                 if glob_key is not None:
                     source_keys[glob_key] = fields[mod_config.value_field].strip()
+                    bare_keys[glob_key] = glob_key
     else:
         source_path = os.path.join(mod_path, mod_config.source)
         if not os.path.exists(source_path):
             raise FileNotFoundError(f"源文件不存在: {source_path}")
-        source_keys = extract_keys_from_source(source_path, mod_config.sep)
+        source_keys, bare_keys = extract_keys_from_source(source_path, mod_config.sep)
     trans_path = os.path.join(mod_path, "translations.json")
     translations = load_json(trans_path) if os.path.exists(trans_path) else {}
     if not isinstance(translations, dict):
@@ -118,7 +124,7 @@ def find_missing_keys(
     missing = {}
     current = {}
     for full_key, en_value in source_keys.items():
-        bare_key = full_key.split(".", 1)[-1] if "." in full_key else full_key
+        bare_key = bare_keys.get(full_key, full_key)
         if full_key in trans_keys:
             lookup = full_key
         elif not is_glob and bare_key in trans_keys:
@@ -284,7 +290,11 @@ def sync_translations(
         if interactive:
             print(f"\n[{key}]")
             print(f"  英文: {missing[key]}")
-            target_value = input("  中文: ").strip() or missing[key]
+            try:
+                typed = input("  中文: ").strip()
+            except EOFError:
+                raise ValueError("非交互环境无法读取交互输入") from None
+            target_value = typed or missing[key]
         else:
             target_value = missing[key]
         if nested:
@@ -466,14 +476,45 @@ def process_task(
         return False
 
     if check_only:
-        return bool(missing or changed or unbaselined or (current and not initialized))
+        pending: set[str] = set()
+        if kind in ("line", "json") and current:
+            try:
+                zh_check = translation_values(kind, cfg, mod_path)
+            except (
+                OSError,
+                ValueError,
+                TypeError,
+                json.JSONDecodeError,
+                UnicodeDecodeError,
+            ) as exc:
+                log.error(f"读取译文失败: {exc}")
+                return True
+            pending = set(_untranslated_from_values(current, zh_check))
+        elif kind == "qt":
+            pending = set(untranslated_keys(kind, cfg, mod_path))
+        if pending:
+            log.warning("%d 条译文仍与英文原文相同（疑似未译）", len(pending))
+        return bool(
+            missing
+            or changed
+            or unbaselined
+            or pending
+            or (current and not initialized)
+        )
 
     added: set[str] = set()
     if missing and allow_write:
         prompt = (
             "交互式添加翻译？[y/N] " if interactive else "自动添加（英文占位）？[y/N] "
         )
-        answer = "y" if assume_yes else input(f"\n{prompt}").strip().lower()
+        if assume_yes:
+            answer = "y"
+        else:
+            try:
+                answer = input(f"\n{prompt}").strip().lower()
+            except EOFError:
+                log.error("非交互环境无法确认，请加 --yes 或去掉写命令")
+                return True
         if answer == "y":
             try:
                 added = sync_translations(
@@ -490,6 +531,7 @@ def process_task(
             except (
                 OSError,
                 ValueError,
+                TypeError,
                 json.JSONDecodeError,
                 UnicodeDecodeError,
             ) as exc:
@@ -503,15 +545,23 @@ def process_task(
     if kind in ("line", "json") and current:
         try:
             zh = translation_values(kind, cfg, mod_path)
-        except (OSError, ValueError, json.JSONDecodeError, UnicodeDecodeError) as exc:
+        except (
+            OSError,
+            ValueError,
+            TypeError,
+            json.JSONDecodeError,
+            UnicodeDecodeError,
+        ) as exc:
             log.error(f"读取译文失败: {exc}")
             return True
         untranslated = set(_untranslated_from_values(current, zh))
-        if untranslated:
-            log.warning(
-                "%d 条译文仍与英文原文相同（疑似未译），基线不收录；补齐后重跑 --accept-source",
-                len(untranslated),
-            )
+    elif kind == "qt":
+        untranslated = set(untranslated_keys(kind, cfg, mod_path))
+    if untranslated:
+        log.warning(
+            "%d 条译文仍与英文原文相同（疑似未译），基线不收录；补齐后重跑 --accept-source",
+            len(untranslated),
+        )
 
     if kind in ("line", "json") and current and not remaining:
         try:
@@ -540,7 +590,7 @@ def process_task(
             changed, unbaselined, initialized = compare_baseline(
                 mod_path, source_key(kind, cfg), current
             )
-        except (OSError, ValueError) as exc:
+        except (OSError, ValueError, TypeError) as exc:
             log.error(f"英文基线处理失败: {exc}")
             return True
     elif remaining:
@@ -552,7 +602,7 @@ def process_task(
         log.info(f"[OK] 无缺失词条（已有 {len(existing)} 条翻译）")
     if missing and not added:
         return True
-    return bool(changed or unbaselined or (current and not initialized))
+    return bool(changed or unbaselined or untranslated or (current and not initialized))
 
 
 def _self_check() -> None:

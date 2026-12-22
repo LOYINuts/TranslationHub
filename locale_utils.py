@@ -106,10 +106,10 @@ def iter_glob_line_entries(
     relative = os.path.relpath(source_path, mod_path).replace(os.sep, "/")
     occurrences: dict[str, int] = {}
     for line in read_lines(source_path):
-        if not line or sep not in line:
+        fields = line.split(sep) if sep is not None else line.split()
+        if not line or len(fields) < 2:
             yield line, None, None
             continue
-        fields = line.split(sep)
         if value_field >= len(fields):
             if strict:
                 raise ValueError(f"Missing field {value_field}: {relative}")

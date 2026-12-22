@@ -17,9 +17,13 @@ masters、staging、load order 或游戏 Data 目录。
 | `write_translated_plugin(plugin, src, out_dir, units, translations)` | 写回译文、`save_bundle` 到 `out_dir/plugin`、回读校验、校验插件头 |
 | `check_import_result(result, expected)` | 要求 `matched == expected` 且 `mismatch == 0` |
 | `check_plugin_header(plugin, orig, new)` | 确认 flags 与 masters 未变 |
-| `load_json` / `dump_json` / `find_seven_zip` | 通用小工具 |
+| `pack_7z(seven, source, archive, *names)` | 压 7z；先写临时包再 `os.replace`，失败不毁旧包 |
+| `publish_dir(stage, dest)` | 构建完成后用暂存目录替换 dest，失败不毁旧产物 |
+| `load_json` / `dump_json` / `find_seven_zip` | 通用小工具；`find_seven_zip(required=False)` 找不到返回 `None` |
 
 构建脚本只 import `esp_io`，**不要在脚本里复制解析/写回代码**；缺能力就扩展 `esp_io.py`。
+构建顺序：全部产物先写到临时暂存目录，成功后才 `pack_7z` / `publish_dir` 落到最终位置，
+**不要先删旧 FOMOD/7z 再构建**（中途失败会毁掉上一份好产物）。
 
 ## 约定
 

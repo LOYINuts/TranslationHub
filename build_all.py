@@ -505,6 +505,7 @@ def build_all(root_dir: str, filters: set[str] | None = None) -> dict:
             ValueError,
             KeyError,
             TypeError,
+            RuntimeError,
             json.JSONDecodeError,
             UnicodeDecodeError,
             ET.ParseError,
