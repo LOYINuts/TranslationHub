@@ -1,24 +1,24 @@
 #!/usr/bin/env python3
-"""构建 / 刷新 dialogue_mod_translation 下的 ESP 对话模组。
+"""构建 / 维护 dialogue_mod_translation 下的 ESP 对话模组。
 
-每个模组目录（``dialogue_mod_translation/<dir>/``）维护三份文件：
+每个模组目录（``dialogue_mod_translation/<dir>/``）维护：
 
-  manifest.json          上游英文 ESP 路径、发布包落点；可选 ``fomod`` 块
-  units.json             从上游英文 ESP 导出的原文单元（可重建）
-  translations.zh.json   ``{"values": {原文: 译文}, "overrides": {插件: {原文: 译文}}}``
+  manifest.json              上游英文 ESP 路径、发布包落点；可选 ``fomod`` 块
+  translations.dsd.json      DSD 导出格式的原文+译文（唯一可编辑源）
 
 用法：
 
-  uv run build_dialogue_esp.py <module> --refresh   # 重导原文，生成 pending.json
-  uv run build_dialogue_esp.py <module> --build     # 把译文写回 ESP 并打包 7z
-  uv run build_dialogue_esp.py <module>             # refresh 后 build
+  uv run build_dialogue_esp.py <module> --check          # 只读检查译文库
+  uv run build_dialogue_esp.py <module> --changed        # 列出原文变更（只读）
+  uv run build_dialogue_esp.py <module> --sync --yes     # 新条目补空译文
+  uv run build_dialogue_esp.py <module> --accept-source  # 接受上游原文变更
+  uv run build_dialogue_esp.py <module> --build          # 写回 ESP 并打包 7z
 
-更新流程：模组更新后先 ``--refresh``，按 ``pending.json`` 补译并写进
-``translations.zh.json``，再 ``--build``。发布包直接放到 ``output_archive``。
-manifest 写了 ``fomod`` 块时，``--build`` 会把本体插件放 ``Base/``、可选补丁放各自
-子目录，生成 ``fomod/ModuleConfig.xml`` + ``info.xml`` 到 ``fomod.output_dir`` 再压 7z
-（补丁按 manifest 的 ``dependency`` 用 ``fileDependency state="Active"`` 默认推荐）。
-ESP 解析 / 写回 / 校验都在 ``esp_io.py``（bethkit，不需要 xEdit 与前置文件）。
+发布包直接放到 ``output_archive``。manifest 写了 ``fomod`` 块时，``--build`` 会把
+本体插件放 ``Base/``、可选补丁放各自子目录，生成 ``fomod/ModuleConfig.xml`` +
+``info.xml`` 到 ``fomod.output_dir`` 再压 7z（补丁按 manifest 的 ``dependency`` 用
+``fileDependency state="Active"`` 默认推荐）。ESP 解析 / 写回 / 校验都在
+``esp_io.py``（bethkit，不需要 xEdit 与前置文件）。
 """
 
 from __future__ import annotations
@@ -33,14 +33,20 @@ from xml.sax.saxutils import escape
 
 from config import repo_root, setup_cli_logging
 from esp_io import (
+    DSD_FILENAME,
     check_import_result,
-    dump_json,
-    extract_units,
+    dsd_accept_command,
+    dsd_changed_command,
+    dsd_check_command,
+    dsd_plugin,
+    dsd_report,
+    dsd_sync_command,
+    extract_dsd_entries,
     find_seven_zip,
+    load_dsd,
     load_json,
     pack_7z,
     publish_dir,
-    resolve_translation,
     write_translated_plugin,
 )
 
@@ -51,61 +57,6 @@ MODULES = ROOT / "dialogue_mod_translation"
 
 def plugin_sources(manifest: dict) -> dict[str, Path]:
     return {plugin: Path(raw) for plugin, raw in manifest["plugins"].items()}
-
-
-def cmd_refresh(module_dir: Path, manifest: dict, module: str) -> int:
-    old_units = []
-    if (module_dir / "units.json").exists():
-        old_units = load_json(module_dir / "units.json").get("units", [])
-
-    units, total = extract_units(plugin_sources(manifest))
-    keys = [unit["key"] for unit in units]
-    if len(set(keys)) != len(keys):
-        raise SystemExit("units.json 存在重复键")
-
-    dump_json(
-        module_dir / "units.json",
-        {
-            "module": manifest["module"],
-            "version": manifest["version"],
-            "strings_total": total,
-            "units": units,
-        },
-    )
-
-    translations = load_json(module_dir / "translations.zh.json")
-    pending = [
-        unit for unit in units if resolve_translation(unit, translations) is None
-    ]
-    dump_json(
-        module_dir / "pending.json",
-        {
-            "module": manifest["module"],
-            "version": manifest["version"],
-            "count": len(pending),
-            "pending": pending,
-        },
-    )
-
-    old_sources = {unit["source"] for unit in old_units}
-    new_sources = {unit["source"] for unit in units}
-    log.info(
-        "[刷新] %s: 原文 %d 条（总字符串 %d），待译 %d 条",
-        module,
-        len(units),
-        total,
-        len(pending),
-    )
-    if old_units:
-        log.info(
-            "[刷新] %s: 新增原文 %d 条，消失 %d 条",
-            module,
-            len(new_sources - old_sources),
-            len(old_sources - new_sources),
-        )
-    if pending:
-        log.info("[刷新] %s: 待译见 %s", module, module_dir / "pending.json")
-    return 0
 
 
 def attr(text: str) -> str:
@@ -200,16 +151,17 @@ def fomod_xml(manifest: dict) -> tuple[str, str]:
 
 
 def cmd_build(module_dir: Path, manifest: dict, module: str) -> int:
-    units_data = load_json(module_dir / "units.json")
-    units = units_data["units"]
-    translations = load_json(module_dir / "translations.zh.json")
-
-    missing = [
-        unit for unit in units if resolve_translation(unit, translations) is None
-    ]
-    if missing:
+    dsd_path = module_dir / DSD_FILENAME
+    entries = load_dsd(dsd_path)
+    live = extract_dsd_entries(plugin_sources(manifest))
+    report = dsd_report(live, entries)
+    if report["missing"] or report["changed"] or report["untranslated"]:
         log.error(
-            "[构建] %s: 缺少 %d 条译文，先跑 --refresh 并补译", module, len(missing)
+            "[构建] %s: 译文库未就绪（缺条目 %d，原文变更 %d，空译文 %d）",
+            module,
+            len(report["missing"]),
+            len(report["changed"]),
+            len(report["untranslated"]),
         )
         return 1
 
@@ -227,12 +179,10 @@ def cmd_build(module_dir: Path, manifest: dict, module: str) -> int:
 
         seen = matched = mismatch = 0
         expected = 0
-        for plugin, raw in manifest["plugins"].items():
-            plugin_expected = sum(1 for unit in units if unit["plugin"] == plugin)
+        for plugin, path in plugin_sources(manifest).items():
+            plugin_expected = sum(1 for entry in entries if dsd_plugin(entry) == plugin)
             expected += plugin_expected
-            result = write_translated_plugin(
-                plugin, Path(raw), out_dir, units, translations
-            )
+            result = write_translated_plugin(plugin, path, out_dir, entries)
             check_import_result(result, plugin_expected)
             seen += result["seen"]
             matched += result["matched"]
@@ -277,13 +227,23 @@ def cmd_build(module_dir: Path, manifest: dict, module: str) -> int:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("module", help="dialogue_mod_translation 下的模块目录名")
-    parser.add_argument(
-        "--refresh", action="store_true", help="重导原文并生成 pending.json"
+    actions = parser.add_mutually_exclusive_group()
+    actions.add_argument("--check", action="store_true", help="只读检查译文库")
+    actions.add_argument("--changed", action="store_true", help="列出原文变更（只读）")
+    actions.add_argument("--sync", action="store_true", help="新条目补空译文")
+    actions.add_argument("--accept-source", action="store_true", help="接受原文变更")
+    actions.add_argument(
+        "--build", action="store_true", help="把译文写回 ESP 并打包 7z"
     )
-    parser.add_argument("--build", action="store_true", help="把译文写回 ESP 并打包 7z")
+    parser.add_argument("--yes", action="store_true", help="配合 --sync 非交互写入")
     parser.add_argument("--verbose", "-v", action="store_true", help="显示详细日志")
     args = parser.parse_args()
     setup_cli_logging(verbose=args.verbose)
+
+    if args.yes and not args.sync:
+        parser.error("--yes 只能与 --sync 一起使用")
+    if not any((args.check, args.changed, args.sync, args.accept_source, args.build)):
+        args.check = True
 
     module = args.module.replace("\\", "/").rstrip("/").split("/")[-1]
     module_dir = MODULES / module
@@ -291,13 +251,21 @@ def main() -> int:
         log.error("找不到模块目录 %s", module_dir)
         return 1
     manifest = load_json(module_dir / "manifest.json")
-    if not args.refresh and not args.build:
-        args.refresh = args.build = True
-    if args.refresh and cmd_refresh(module_dir, manifest, module) != 0:
-        return 1
-    if args.build and cmd_build(module_dir, manifest, module) != 0:
-        return 1
-    return 0
+    dsd_path = module_dir / DSD_FILENAME
+
+    if args.build:
+        return cmd_build(module_dir, manifest, module)
+    if args.changed:
+        live = extract_dsd_entries(plugin_sources(manifest))
+        return dsd_changed_command(live, dsd_path, log, module)
+    if args.sync:
+        live = extract_dsd_entries(plugin_sources(manifest))
+        return dsd_sync_command(live, dsd_path, log, assume_yes=args.yes, label=module)
+    if args.accept_source:
+        live = extract_dsd_entries(plugin_sources(manifest))
+        return dsd_accept_command(live, dsd_path, log, module)
+    live = extract_dsd_entries(plugin_sources(manifest))
+    return dsd_check_command(live, dsd_path, log, module)
 
 
 if __name__ == "__main__":

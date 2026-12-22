@@ -7,16 +7,20 @@ this translation package on top.
 
 Run ``uv run build_vagrants_fomod.py --build``. The builder:
   1. Extracts the upstream archive into a temporary directory.
-  2. Writes the translations from ``translations.zh.json`` directly into the
+  2. Writes the translations from ``translations.dsd.json`` directly into the
      extracted ESPs with bethkit (``esp_io.write_translated_plugin``) and
      verifies the readback counts and plugin headers.
   3. Copies the translated ESPs into the FOMOD output tree, writes fomod XML,
      and creates the final 7z archive.
+
+Also supports ``--check`` / ``--changed`` / ``--sync --yes`` / ``--accept-source``
+for the DSD translation store.
 """
 
 from __future__ import annotations
 
 import argparse
+import logging
 import shutil
 import subprocess
 import sys
@@ -24,22 +28,31 @@ import tempfile
 from pathlib import Path
 from xml.sax.saxutils import escape
 
-from config import fomod_archive_path
+from config import fomod_archive_path, setup_cli_logging
 from esp_io import (
+    DSD_FILENAME,
     check_import_result,
+    dsd_accept_command,
+    dsd_changed_command,
+    dsd_check_command,
+    dsd_plugin,
+    dsd_report,
+    dsd_sync_command,
+    extract_archive_entries,
+    extract_dsd_entries,
     find_seven_zip,
+    load_dsd,
     load_json,
     pack_7z,
     publish_dir,
-    resolve_translation,
     write_translated_plugin,
 )
 
+log = logging.getLogger(__name__)
 HERE = Path(__file__).resolve().parent
 PROJECT = HERE / "other_translation" / "vagrants"
 MANIFEST = PROJECT / "manifest.json"
-UNITS = PROJECT / "units.json"
-TRANSLATIONS = PROJECT / "translations.zh.json"
+DSD = PROJECT / DSD_FILENAME
 
 
 def attr(text: str) -> str:
@@ -259,14 +272,7 @@ def write_info(root: Path, manifest: dict) -> None:
 
 
 def cmd_build(manifest: dict) -> int:
-    units = load_json(UNITS)["units"]
-    translations = load_json(TRANSLATIONS)
-    if len({u["key"] for u in units}) != len(units):
-        raise SystemExit("units.json 存在重复键")
-    missing = [u["key"] for u in units if resolve_translation(u, translations) is None]
-    if missing:
-        raise SystemExit(f"缺少 {len(missing)} 条译文，示例：{missing[:5]}")
-
+    entries = load_dsd(DSD)
     seven = find_seven_zip()
     extracted = Path(tempfile.mkdtemp(prefix="vagrants_src_"))
     work_dir = Path(tempfile.mkdtemp(prefix="vagrants_out_"))
@@ -281,16 +287,28 @@ def cmd_build(manifest: dict) -> int:
             stdout=subprocess.DEVNULL,
             stderr=subprocess.DEVNULL,
         )
+        sources = {
+            plugin: extracted / folder / plugin
+            for plugin, folder in manifest["plugins"].items()
+        }
+        live = extract_dsd_entries(sources)
+        report = dsd_report(live, entries)
+        if report["missing"] or report["changed"] or report["untranslated"]:
+            log.error(
+                "译文库未就绪（缺条目 %d，原文变更 %d，空译文 %d）",
+                len(report["missing"]),
+                len(report["changed"]),
+                len(report["untranslated"]),
+            )
+            return 1
 
         seen = matched = mismatch = 0
         expected = 0
         for plugin, folder in manifest["translated"].items():
-            src_orig = extracted / manifest["plugins"][plugin] / plugin
-            plugin_expected = sum(1 for unit in units if unit["plugin"] == plugin)
+            src_orig = sources[plugin]
+            plugin_expected = sum(1 for entry in live if dsd_plugin(entry) == plugin)
             expected += plugin_expected
-            result = write_translated_plugin(
-                plugin, src_orig, out_dir, units, translations
-            )
+            result = write_translated_plugin(plugin, src_orig, out_dir, entries)
             check_import_result(result, plugin_expected)
             seen += result["seen"]
             matched += result["matched"]
@@ -299,9 +317,12 @@ def cmd_build(manifest: dict) -> int:
             dst.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(out_dir / plugin, dst)
 
-        print(
-            f"bethkit: seen={seen} matched={matched} "
-            f"mismatch={mismatch} expected={expected}"
+        log.info(
+            "bethkit: seen=%d matched=%d mismatch=%d expected=%d",
+            seen,
+            matched,
+            mismatch,
+            expected,
         )
 
         write_info(stage, manifest)
@@ -316,8 +337,8 @@ def cmd_build(manifest: dict) -> int:
         pack_7z(seven, stage, archive)
         root = Path(manifest["output_fomod"])
         publish_dir(stage, root)
-        print(f"FOMOD 已生成: {root}")
-        print(f"压缩包已生成: {archive}")
+        log.info("FOMOD 已生成: %s", root)
+        log.info("压缩包已生成: %s", archive)
         return 0
     finally:
         shutil.rmtree(extracted, ignore_errors=True)
@@ -325,16 +346,32 @@ def cmd_build(manifest: dict) -> int:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser()
-    parser.add_argument(
-        "--build", action="store_true", help="生成汉化 FOMOD 与 7z 压缩包"
-    )
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    actions = parser.add_mutually_exclusive_group()
+    actions.add_argument("--check", action="store_true", help="只读检查译文库")
+    actions.add_argument("--changed", action="store_true", help="列出原文变更（只读）")
+    actions.add_argument("--sync", action="store_true", help="新条目补空译文")
+    actions.add_argument("--accept-source", action="store_true", help="接受原文变更")
+    actions.add_argument("--build", action="store_true", help="生成汉化 FOMOD 与 7z")
+    parser.add_argument("--yes", action="store_true", help="配合 --sync 非交互写入")
+    parser.add_argument("--verbose", "-v", action="store_true", help="显示详细日志")
     args = parser.parse_args()
+    if args.yes and not args.sync:
+        parser.error("--yes 只能与 --sync 一起使用")
+    if not any((args.check, args.changed, args.sync, args.accept_source, args.build)):
+        args.check = True
+    setup_cli_logging(verbose=args.verbose)
     manifest = load_json(MANIFEST)
     if args.build:
         return cmd_build(manifest)
-    parser.print_help()
-    return 1
+    live = extract_archive_entries(Path(manifest["archive"]), manifest["plugins"])
+    if args.changed:
+        return dsd_changed_command(live, DSD, log, "vagrants")
+    if args.sync:
+        return dsd_sync_command(live, DSD, log, assume_yes=args.yes, label="vagrants")
+    if args.accept_source:
+        return dsd_accept_command(live, DSD, log, "vagrants")
+    return dsd_check_command(live, DSD, log, "vagrants")
 
 
 if __name__ == "__main__":

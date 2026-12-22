@@ -1,32 +1,37 @@
 #!/usr/bin/env python3
 """bethkit ESP 字符串工作流（所有 ESP 汉化构建脚本共用的唯一实现）。
 
-流程：
-  1. ``extract_units(plugins)``：直接用 bethkit 解析插件，导出原文单元
-     （不需要 xEdit、masters、staging 或 load order）。
-  2. 译文库：translations.zh.json =
-     ``{"values": {原文: 译文}, "overrides": {插件: {原文: 译文}}}``。
-  3. ``write_translated_plugin()``：打开原插件写回译文并 ``save_bundle``，
-     回读校验所有字符串与插件头（flags / masters）。
+译文库采用 DSD 导出格式（``translations.dsd.json``，JSON 数组）：
 
-约定：
-  - 只处理非本地化插件（``is_localized=False``）；本地化插件（外部 .strings 表）报错。
-  - 跳过空字符串；``HDPT`` / ``CLAS`` 不翻（VMAD 不在 bethkit 的文本枚举内）。
-  - 原文保留原始尾部空白（尾部空格可能有语义）；查译文先精确匹配，
-    再回退 ``rstrip()`` 以兼容旧 xEdit 导出去掉尾部空格的 units。
-  - bethkit 对内联字符串按 Windows-1252 解码，写入中文必须显式
-    ``inline_encoding="utf-8"``（对齐旧流程的 ``-cp-trans:utf-8``）。
-  - units 键 ``插件|记录|ident|字段|n``：``INFO`` 的 ident 用 FormID，其余用 EDID；
-    ``n`` 为同基出现序号（0 起）。
+  {
+    "original": "英文原文",
+    "string": "中文译文",
+    "status": "TranslationRequired" | "TranslationComplete",
+    "form_id": "00045457|FDE Camilla.esp",
+    "type": "INFO NAM1",
+    "index": 0 | null,
+    "editor_id": "..."
+  }
+
+``index`` 是记录内同字段的出现序号：只出现一次为 ``null``，重复时从 0 起编号。
+``(form_id, type, index)`` 唯一确定一条字符串。``status`` 只按译文是否为空推导，
+不参与构建判断；空串/纯空白视为未译。``HDPT`` / ``CLAS`` 不翻。
+
+构建时实时枚举插件原文，不再维护 ``units.json`` / ``pending.json`` 快照。
+上游原文变化用 ``--changed`` 核对、``--accept-source`` 接受；新条目用 ``--sync``
+补空译文。所有写回都显式 ``inline_encoding="utf-8"``（插件内联串默认按
+Windows-1252 解码）。
 """
 
 from __future__ import annotations
 
 import json
+import logging
 import os
 import shutil
 import struct
 import subprocess
+import tempfile
 from collections import Counter
 from collections.abc import Iterator
 from contextlib import contextmanager
@@ -43,6 +48,10 @@ from bethkit import (
 GAME = Game.SKYRIM_SE
 IGNORED_RECORDS = frozenset({"HDPT", "CLAS"})
 """不翻的记录类型（VMAD 不会出现在 bethkit 的文本枚举里）。"""
+
+DSD_FILENAME = "translations.dsd.json"
+DSD_REQUIRED = "TranslationRequired"
+DSD_COMPLETE = "TranslationComplete"
 
 
 def load_json(path: Path):
@@ -179,14 +188,78 @@ def _iter_plugin_strings(plugin, context) -> Iterator[tuple]:
         yield ref, rec, edid, field, text, ignored
 
 
-def extract_units(plugins: dict[str, Path]) -> tuple[list[dict], int]:
-    """导出插件原文单元；返回 ``(units, total)``。
+def _record_rows(plugin, context, plugin_name: str) -> list[dict]:
+    """枚举插件全部非空字符串，并算出 DSD 的 ``type`` / ``index``。
 
-    ``total`` 为所有非空字符串数（含 HDPT/CLAS 等不翻记录）。
+    ``index`` 只按同一记录内同字段的出现次数决定：单值为 ``None``，重复为 0 起序号。
     """
-    units: list[dict] = []
-    counters: dict[str, int] = {}
-    total = 0
+    rows: list[dict] = []
+    for ref, rec, edid, field, source, ignored in _iter_plugin_strings(plugin, context):
+        rows.append(
+            {
+                "ref": ref,
+                "rec": rec,
+                "field": field,
+                "edid": edid,
+                "source": source,
+                "ignored": ignored,
+                "form_id": ref.identity.form_id,
+            }
+        )
+
+    counts = Counter(
+        (row["form_id"], row["field"]) for row in rows if not row["ignored"]
+    )
+    seen: Counter = Counter()
+    for row in rows:
+        if row["ignored"]:
+            continue
+        base = (row["form_id"], row["field"])
+        n = seen[base]
+        seen[base] += 1
+        row["index"] = None if counts[base] == 1 else n
+        row["type"] = f"{row['rec']} {row['field']}"
+        row["form_id_text"] = f"{row['form_id']:08X}|{plugin_name}"
+    return rows
+
+
+def _public_entry(row: dict) -> dict:
+    return {
+        "original": row["source"],
+        "string": "",
+        "status": DSD_REQUIRED,
+        "form_id": row["form_id_text"],
+        "type": row["type"],
+        "index": row["index"],
+        "editor_id": row["edid"],
+    }
+
+
+def dsd_key(entry: dict) -> tuple[str, str, int | None]:
+    return entry["form_id"], entry["type"], entry["index"]
+
+
+def dsd_plugin(entry: dict) -> str:
+    return entry["form_id"].rsplit("|", 1)[1]
+
+
+def format_dsd_key(key: tuple[str, str, int | None]) -> str:
+    form_id, type_, index = key
+    return f"{form_id} {type_} index={index}"
+
+
+def is_translated(entry: dict) -> bool:
+    value = entry.get("string")
+    return isinstance(value, str) and bool(value.strip())
+
+
+def entry_status(entry: dict) -> str:
+    return DSD_COMPLETE if is_translated(entry) else DSD_REQUIRED
+
+
+def extract_dsd_entries(plugins: dict[str, Path]) -> list[dict]:
+    """实时枚举插件，返回 DSD 条目骨架（``string`` 为空）。"""
+    entries: list[dict] = []
     for plugin_name, raw_path in plugins.items():
         path = Path(raw_path)
         if not path.is_file():
@@ -194,49 +267,258 @@ def extract_units(plugins: dict[str, Path]) -> tuple[list[dict], int]:
         with _open_plugin(path) as (plugin, context):
             if plugin.is_localized:
                 raise SystemExit(f"本地化插件（外部字符串表）不支持：{plugin_name}")
-            for ref, rec, edid, field, source, ignored in _iter_plugin_strings(
-                plugin, context
-            ):
-                total += 1
-                if ignored:
-                    continue
-                ident = f"{ref.identity.form_id:08X}" if rec == "INFO" else edid
-                base = f"{plugin_name}|{rec}|{ident}|{field}"
-                n = counters.get(base, 0)
-                counters[base] = n + 1
-                units.append(
-                    {
-                        "key": f"{base}|{n}",
-                        "plugin": plugin_name,
-                        "rec": rec,
-                        "edid": edid,
-                        "field": field,
-                        "source": source,
-                    }
-                )
-    return units, total
+            rows = _record_rows(plugin, context, plugin_name)
+            entries.extend(_public_entry(row) for row in rows if not row["ignored"])
+
+    keys = [dsd_key(entry) for entry in entries]
+    if len(set(keys)) != len(keys):
+        dupes = [key for key, n in Counter(keys).items() if n > 1]
+        raise SystemExit(f"DSD 键重复：{format_dsd_key(dupes[0])}")
+    return entries
 
 
-def _lookup_translation(plugin: str, source: str, translations: dict) -> str | None:
-    """按插件 override → values 取译文；空/纯空白视为未译（回读会跳过空串）。"""
-    overrides = translations.get("overrides", {}).get(plugin, {})
-    keys = (source, source.rstrip())
-    for key in keys:
-        if key in overrides:
-            value = overrides[key]
-            if isinstance(value, str) and value.strip():
-                return value
-    values = translations.get("values", {})
-    for key in keys:
-        if key in values:
-            value = values[key]
-            if isinstance(value, str) and value.strip():
-                return value
-    return None
+def load_dsd(path: Path, missing_ok: bool = False) -> list[dict]:
+    path = Path(path)
+    if not path.exists():
+        if missing_ok:
+            return []
+        raise SystemExit(f"缺少译文库 {path}")
+    data = load_json(path)
+    if not isinstance(data, list):
+        raise SystemExit(f"{path} 必须是 DSD 导出格式的 JSON 数组")
+
+    seen: set[tuple[str, str, int | None]] = set()
+    for i, entry in enumerate(data):
+        where = f"{path} 第 {i + 1} 条"
+        if not isinstance(entry, dict):
+            raise SystemExit(f"{where} 不是对象")
+        for field in ("original", "string", "form_id", "type"):
+            if not isinstance(entry.get(field), str):
+                raise SystemExit(f"{where} 缺少字符串字段 {field}")
+        if "|" not in entry["form_id"]:
+            raise SystemExit(f"{where} form_id 必须是 'FormID|插件名'")
+        if not entry["type"].strip():
+            raise SystemExit(f"{where} type 不能为空")
+        index = entry.get("index")
+        if index is not None and (
+            isinstance(index, bool) or not isinstance(index, int)
+        ):
+            raise SystemExit(f"{where} index 必须是整数或 null")
+        if isinstance(index, int) and index < 0:
+            raise SystemExit(f"{where} index 不能为负数")
+        editor_id = entry.get("editor_id")
+        if editor_id is None:
+            entry["editor_id"] = ""
+        elif not isinstance(editor_id, str):
+            raise SystemExit(f"{where} editor_id 必须是字符串")
+        status = entry.get("status")
+        if status is not None and not isinstance(status, str):
+            raise SystemExit(f"{where} status 必须是字符串")
+        entry.setdefault("status", entry_status(entry))
+        key = dsd_key(entry)
+        if key in seen:
+            raise SystemExit(f"{where} 重复键 {format_dsd_key(key)}")
+        seen.add(key)
+    return data
 
 
-def resolve_translation(unit: dict, translations: dict) -> str | None:
-    return _lookup_translation(unit["plugin"], unit["source"], translations)
+def dsd_report(live: list[dict], stored: list[dict]) -> dict:
+    """对比实时原文与译文库，返回缺条目/原文变更/多余条目/空译文。"""
+    live_map = {dsd_key(entry): entry for entry in live}
+    stored_map = {dsd_key(entry): entry for entry in stored}
+    missing = [key for key in live_map if key not in stored_map]
+    extra = [key for key in stored_map if key not in live_map]
+    changed = [
+        key
+        for key in live_map
+        if key in stored_map
+        and stored_map[key]["original"] != live_map[key]["original"]
+    ]
+    untranslated = [
+        key
+        for key in live_map
+        if key in stored_map and not is_translated(stored_map[key])
+    ]
+    equal = [
+        key
+        for key in live_map
+        if key in stored_map
+        and is_translated(stored_map[key])
+        and stored_map[key]["string"].strip() == live_map[key]["original"].strip()
+    ]
+    return {
+        "missing": missing,
+        "extra": extra,
+        "changed": changed,
+        "untranslated": untranslated,
+        "equal": equal,
+        "live_map": live_map,
+        "stored_map": stored_map,
+    }
+
+
+def sync_dsd(stored: list[dict], live: list[dict]) -> tuple[list[dict], list]:
+    """把实时原文里的新条目补进译文库（空译文），保留已有条目。"""
+    stored_map = {dsd_key(entry): entry for entry in stored}
+    result = list(stored)
+    added: list[tuple[str, str, int | None]] = []
+    for entry in live:
+        key = dsd_key(entry)
+        if key in stored_map:
+            continue
+        new_entry = dict(entry)
+        new_entry["string"] = ""
+        new_entry["status"] = DSD_REQUIRED
+        result.append(new_entry)
+        added.append(key)
+    for entry in result:
+        entry["status"] = entry_status(entry)
+    return result, added
+
+
+def accept_source_dsd(stored: list[dict], live: list[dict]) -> tuple[list[dict], list]:
+    """接受上游原文变更：更新 ``original`` / ``editor_id``，保留译文。"""
+    live_map = {dsd_key(entry): entry for entry in live}
+    changed: list[tuple[str, str, int | None]] = []
+    for entry in stored:
+        key = dsd_key(entry)
+        live_entry = live_map.get(key)
+        if live_entry is None:
+            continue
+        if entry["original"] != live_entry["original"]:
+            entry["original"] = live_entry["original"]
+            changed.append(key)
+        entry["editor_id"] = live_entry.get("editor_id", "")
+        entry["status"] = entry_status(entry)
+    return stored, changed
+
+
+def extract_archive_entries(
+    archive: Path, plugin_folders: dict[str, str]
+) -> list[dict]:
+    """解压上游 7z 后枚举 DSD 条目，供 FOMOD 构建脚本做检查/同步。"""
+    seven = find_seven_zip()
+    extracted = Path(tempfile.mkdtemp(prefix="esp_archive_"))
+    try:
+        subprocess.run(
+            [seven, "x", str(archive), f"-o{extracted}", "-y"],
+            check=True,
+            stdout=subprocess.DEVNULL,
+            stderr=subprocess.DEVNULL,
+        )
+        sources = {
+            plugin: extracted / folder / plugin
+            for plugin, folder in plugin_folders.items()
+        }
+        return extract_dsd_entries(sources)
+    finally:
+        shutil.rmtree(extracted, ignore_errors=True)
+
+
+def dsd_check_command(
+    live: list[dict], path: Path, logger: logging.Logger, label: str = ""
+) -> int:
+    prefix = f"{label}: " if label else ""
+    path = Path(path)
+    if not path.exists():
+        logger.warning("%s译文库不存在 %s", prefix, path)
+    stored = load_dsd(path, missing_ok=True)
+    report = dsd_report(live, stored)
+    logger.info(
+        "%s原文 %d 条，缺条目 %d，原文变更 %d，多余条目 %d，空译文 %d",
+        prefix,
+        len(live),
+        len(report["missing"]),
+        len(report["changed"]),
+        len(report["extra"]),
+        len(report["untranslated"]),
+    )
+    for key in report["missing"][:5]:
+        logger.warning("  缺条目 %s", format_dsd_key(key))
+    for key in report["changed"][:5]:
+        logger.warning("  原文变更 %s", format_dsd_key(key))
+    for key in report["untranslated"][:5]:
+        logger.warning("  空译文 %s", format_dsd_key(key))
+    for key in report["extra"][:5]:
+        logger.warning("  多余条目 %s", format_dsd_key(key))
+    if report["equal"]:
+        logger.warning(
+            "%s%d 条译文与原文相同（保留英文时忽略）", prefix, len(report["equal"])
+        )
+    if not (
+        report["missing"]
+        or report["changed"]
+        or report["untranslated"]
+        or report["extra"]
+    ):
+        logger.info("%s[OK] 译文库与插件一致", prefix)
+    return (
+        1 if (report["missing"] or report["changed"] or report["untranslated"]) else 0
+    )
+
+
+def dsd_changed_command(
+    live: list[dict], path: Path, logger: logging.Logger, label: str = ""
+) -> int:
+    prefix = f"{label}: " if label else ""
+    stored = load_dsd(path, missing_ok=True)
+    report = dsd_report(live, stored)
+    if not report["changed"]:
+        logger.info("%s无原文变更", prefix)
+        return 0
+    logger.info("%s%d 条原文变更：", prefix, len(report["changed"]))
+    for key in report["changed"]:
+        old = report["stored_map"][key]["original"]
+        new = report["live_map"][key]["original"]
+        logger.info(
+            "%s%s\n  旧原文: %s\n  新原文: %s", prefix, format_dsd_key(key), old, new
+        )
+    return 0
+
+
+def dsd_sync_command(
+    live: list[dict],
+    path: Path,
+    logger: logging.Logger,
+    assume_yes: bool = False,
+    label: str = "",
+) -> int:
+    prefix = f"{label}: " if label else ""
+    stored = load_dsd(path, missing_ok=True)
+    report = dsd_report(live, stored)
+    if not report["missing"]:
+        logger.info("%s无新增条目", prefix)
+        return 0
+    if not assume_yes:
+        logger.error(
+            "%s有 %d 条新条目，非交互环境无法确认，请加 --yes 写入",
+            prefix,
+            len(report["missing"]),
+        )
+        return 1
+    entries, added = sync_dsd(stored, live)
+    dump_json(path, entries)
+    logger.info("%s已写入 %d 条新条目（空译文，待补译）", prefix, len(added))
+    return 0
+
+
+def dsd_accept_command(
+    live: list[dict], path: Path, logger: logging.Logger, label: str = ""
+) -> int:
+    prefix = f"{label}: " if label else ""
+    path = Path(path)
+    if not path.exists():
+        logger.error("%s缺少译文库 %s", prefix, path)
+        return 1
+    stored = load_dsd(path)
+    report = dsd_report(live, stored)
+    if not report["changed"]:
+        logger.info("%s无原文变更", prefix)
+        return 0
+    entries, changed = accept_source_dsd(stored, live)
+    dump_json(path, entries)
+    logger.info("%s已接受 %d 条原文变更", prefix, len(changed))
+    return 0
 
 
 def check_import_result(result: dict, expected: int) -> None:
@@ -260,30 +542,26 @@ def write_translated_plugin(
     plugin_name: str,
     src: Path,
     out_dir: Path,
-    units: list[dict],
-    translations: dict,
+    entries: list[dict],
 ) -> dict:
-    """写回译文到 ``out_dir/plugin_name``，保存并回读校验。
+    """按 DSD 译文库把译文写回 ``out_dir/plugin_name``，保存并回读校验。
 
-    校验项：units.json 的原文集合与当前插件一致（防上游漂移）、所有译文存在、
-    输出插件回读后每条字符串等于预期译文（未翻记录保持原样）、插件头未变。
+    校验项：实时原文与译文库的 ``(form_id, type, index)`` 一致（防上游漂移）、
+    所有译文非空、输出插件回读后每条字符串等于预期译文（未翻记录保持原样）、
+    插件头未变。
     """
     src = Path(src)
     if not src.is_file():
         raise SystemExit(f"目标插件缺失 {src}")
 
-    expected = [unit for unit in units if unit["plugin"] == plugin_name]
-    # 旧 xEdit units 去掉过尾部空白；比较时按 rstrip 对齐，实际写回仍用原样 source。
-    expected_sources = Counter(unit["source"].rstrip() for unit in expected)
-    missing_units = [
-        unit["key"]
-        for unit in expected
-        if resolve_translation(unit, translations) is None
-    ]
-    if missing_units:
-        raise SystemExit(
-            f"{plugin_name}: 缺少 {len(missing_units)} 条译文，示例：{missing_units[:5]}"
-        )
+    stored: dict[tuple[str, str, int | None], dict] = {}
+    for entry in entries:
+        if dsd_plugin(entry) != plugin_name:
+            continue
+        key = dsd_key(entry)
+        if key in stored:
+            raise SystemExit(f"{plugin_name}: 译文库重复键 {format_dsd_key(key)}")
+        stored[key] = entry
 
     output_dir = Path(out_dir)
     output_dir.mkdir(parents=True, exist_ok=True)
@@ -291,41 +569,52 @@ def write_translated_plugin(
     with _open_plugin(src) as (plugin, context):
         if plugin.is_localized:
             raise SystemExit(f"本地化插件（外部字符串表）不支持：{plugin_name}")
-        with LocalizationEditor(plugin, context) as editor:
-            entries = list(_iter_plugin_strings(plugin, context))
-            actual_counter = Counter(
-                source.rstrip()
-                for _ref, _rec, _edid, _field, source, ignored in entries
-                if not ignored
-            )
-            if actual_counter != expected_sources:
-                added = list((actual_counter - expected_sources).elements())
-                removed = list((expected_sources - actual_counter).elements())
-                raise SystemExit(
-                    f"{plugin_name}: units.json 与上游插件原文不一致"
-                    f"（新增 {len(added)} 条 / 消失 {len(removed)} 条），"
-                    f"先重导 units.json；示例：{added[:3]} / {removed[:3]}"
-                )
+        rows = _record_rows(plugin, context, plugin_name)
 
-            expected_outputs: list[tuple[str, bool, str, str]] = []
-            missing: list[str] = []
-            for ref, rec, _edid, field, source, ignored in entries:
-                if ignored:
-                    expected_outputs.append((ref.text, False, rec, field))
-                    continue
-                translation = _lookup_translation(plugin_name, source, translations)
-                if translation is None:
-                    missing.append(source)
-                    expected_outputs.append(("", False, rec, field))
-                    continue
-                if translation != ref.text:
-                    editor.replace(ref, translation, inline_encoding="utf-8")
-                expected_outputs.append((translation, True, rec, field))
-
+        missing: list[tuple[str, str, int | None]] = []
+        changed: list[tuple[str, str, int | None]] = []
+        untranslated: list[tuple[str, str, int | None]] = []
+        for row in rows:
+            if row["ignored"]:
+                continue
+            key = (row["form_id_text"], row["type"], row["index"])
+            entry = stored.get(key)
+            if entry is None:
+                missing.append(key)
+            elif entry["original"] != row["source"]:
+                changed.append(key)
+            elif not is_translated(entry):
+                untranslated.append(key)
+        if missing or changed or untranslated:
+            parts = []
             if missing:
-                raise SystemExit(
-                    f"{plugin_name}: 缺少 {len(missing)} 条译文，示例：{missing[:5]}"
+                parts.append(f"缺条目 {len(missing)}（先 --sync --yes）")
+            if changed:
+                parts.append(
+                    f"原文变更 {len(changed)}（先 --changed 核对，再 --accept-source）"
                 )
+            if untranslated:
+                parts.append(f"空译文 {len(untranslated)}（先补译）")
+            samples = " / ".join(
+                format_dsd_key(key) for key in (missing + changed + untranslated)[:5]
+            )
+            raise SystemExit(
+                f"{plugin_name}: " + "，".join(parts) + f"；示例：{samples}"
+            )
+
+        with LocalizationEditor(plugin, context) as editor:
+            expected_outputs: list[tuple[str, bool, str, str]] = []
+            for row in rows:
+                if row["ignored"]:
+                    expected_outputs.append(
+                        (row["ref"].text, False, row["rec"], row["field"])
+                    )
+                    continue
+                key = (row["form_id_text"], row["type"], row["index"])
+                translation = stored[key]["string"]
+                if translation != row["ref"].text:
+                    editor.replace(row["ref"], translation, inline_encoding="utf-8")
+                expected_outputs.append((translation, True, row["rec"], row["field"]))
 
             saved = editor.save_bundle(output_dir, plugin_name, exist_ok=True)
 

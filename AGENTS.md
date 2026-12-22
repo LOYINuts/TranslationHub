@@ -75,11 +75,16 @@ Python 代码统一用 `uv run ruff format .` 格式化，门禁会检查格式�
 import，不要再复制。新模组 ESP 汉化 + 翻译 FOMOD：数据放 `other_translation/<mod>/`，
 构建脚本 `build_<mod>_fomod.py`，照抄 `vagrants` 实现；流程与坑见 skill `esp-bethkit`。
 要点：manifest 只需 `archive`、`output_fomod`、`plugins`（插件→解压子目录），只打包部分插件时
-另写 `translated`（插件→输出目录）；键用 `插件|记录|ident|字段|n`（INFO 的 ident 用
-bethkit FormID，其余用 EDID）；译文库 `{"values": {原文: 译文}, "overrides": {插件: {原文: 译文}}}`；
+另写 `translated`（插件→输出目录）；译文库是 `translations.dsd.json`（DSD 导出格式 JSON 数组，
+唯一可编辑源，只改 `string`）：每条含 `original` / `string` / `status` / `form_id`（`FormID|插件`）/
+`type`（`记录 字段`，如 `INFO NAM1`）/ `index` / `editor_id`，键为 `(form_id, type, index)`，
+`index` 在同记录同字段只出现一次时为 `null`、重复时按 bethkit 枚举顺序 0 起编号；
+`status` 仅按 `string` 是否为空推导（`TranslationRequired` / `TranslationComplete`），不参与构建；
+构建实时枚举插件原文，不再维护 `units.json` / `pending.json`（`--check` / `--changed` /
+`--sync --yes` / `--accept-source` / `--build` 五个子命令，和对话模组一致）；
 写回必须显式 `inline_encoding="utf-8"`（插件内联串默认按 Windows-1252 解码）；
-原文保留尾部空白，查译文精确匹配失败再回退 `rstrip()`（兼容旧 units）；空串/纯空白视为缺译；
-`HDPT`/`CLAS` 不翻（VMAD 不在 bethkit 文本枚举内）；
+原文保留尾部空白，精确匹配；空串/纯空白视为缺译；译文与原文相同视为保留英文（不阻止构建，
+`--check` 仅警告）；`HDPT`/`CLAS` 不翻（VMAD 不在 bethkit 文本枚举内）；
 只打包有译文的 ESP；构建先写暂存目录，成功后 `pack_7z` / `publish_dir` 落位（失败不毁旧产物）；
 FOMOD 工作目录在 `F:/archive/FOMOD/<name>`，发布用 7z 统一放
 `<archive_root>/<name>.7z`（`archive_root` 只取 `[upstream] archive_root`）；完成后
@@ -88,17 +93,19 @@ FOMOD 工作目录在 `F:/archive/FOMOD/<name>`，发布用 7z 统一放
 ## 对话模组 ESP（dialogue_mod_translation 下的可构建模块）
 
 角色对话类模组一般没有 FOMOD，直接覆盖 ESP：在 `dialogue_mod_translation/<dir>/` 放
-`manifest.json`、`units.json`、`translations.zh.json`、`pending.json`，
-用 `build_dialogue_esp.py` 刷新与构建（原文译文库，不改 ESP 源）：
+`manifest.json`、`translations.dsd.json`，用 `build_dialogue_esp.py` 维护与构建
+（原文译文库，不改 ESP 源）：
 
 ```bash
-uv run build_dialogue_esp.py <dir> --refresh   # bethkit 重导原文 → units.json + pending.json
-uv run build_dialogue_esp.py <dir> --build     # 写回译文、校验回读 → <archive_root>/<name>.7z
+uv run build_dialogue_esp.py <dir> --check          # 只读检查；缺条目/原文变更/空译文非零
+uv run build_dialogue_esp.py <dir> --changed        # 列出原文变更（只读，可打印原文）
+uv run build_dialogue_esp.py <dir> --sync --yes     # 新条目补空译文
+uv run build_dialogue_esp.py <dir> --accept-source  # 接受上游原文变更（保留译文）
+uv run build_dialogue_esp.py <dir> --build          # 写回译文、校验回读 → output_archive 的 7z
 ```
 
-更新流程：模组更新后 `--refresh` → 按 `pending.json` 把新原文补译进
-`translations.zh.json` 的 `values`（同原文不同插件译法用 `overrides`）→ `--build`。
-`units.json` 键按 bethkit 枚举顺序生成，不依赖 xEdit path；构建按 `插件 + 原文` 查译文。
+更新流程：模组更新后 `--check` → `--changed` 核对 → `--sync --yes` 补新键 →
+补译 `translations.dsd.json` 的 `string` → `--accept-source` 接受新英文 → `--build`。
 带可选补丁（如 Auri patch）的模块在 manifest 写 `fomod` 块，`--build` 生成
 `Base/` + 补丁子目录 + `fomod/` 到 `fomod.output_dir` 再压 7z；不需要写 masters/load_order。
 

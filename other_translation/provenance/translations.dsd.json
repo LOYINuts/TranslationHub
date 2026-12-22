@@ -1,0 +1,3944 @@
+[
+  {
+    "original": "Argonian",
+    "string": "阿尔贡",
+    "status": "TranslationComplete",
+    "form_id": "00013740|Provenance.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "ArgonianRace"
+  },
+  {
+    "original": "Swimming or fighting in the rain quickens and heals Argonians, beneficial potions restore Health, and poison, Restoration magic and flanking strikes build Hist-Sap Surge toward a corrosive venom, while near death the Hist purges toxins and floods them with healing. Their cold blood leaves them vulnerable to Frost and less helped by Stamina potions until mastered.",
+    "string": "游泳或在雨中战斗会加快阿尔贡人的行动并治疗他们；有益药剂可恢复生命；毒素、恢复系法术和侧翼攻击会积累希斯特树液涌动，导向腐蚀毒液；濒死时，希斯特会净化毒素并倾注治疗。他们的冷血使他们对寒霜脆弱，且耐力药剂的帮助较小，直至精通炼金术。",
+    "status": "TranslationComplete",
+    "form_id": "00013740|Provenance.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "ArgonianRace"
+  },
+  {
+    "original": "Breton",
+    "string": "布莱顿人",
+    "status": "TranslationComplete",
+    "form_id": "00013741|Provenance.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "BretonRace"
+  },
+  {
+    "original": "Bretons resist and absorb hostile magic, cast Conjuration cheaply and draw Magicka through their wards, and every spell they absorb or block builds Direnni Riposte toward a counter-seal that silences and drains the attacker. Physical armour serves them less and their weapons strike weaker when Magicka runs low, limits bypassed by bound weapons and Mage Armour or overcome through mastery.",
+    "string": "布莱顿人抵抗并吸收敌对魔法，以更低消耗施放召唤系法术，并通过结界汲取魔力；他们每吸收或格挡一个法术，都会积累迪伦尼还击，导向一记使攻击者沉默并汲取其魔力的反制封印。实体护甲对他们的作用较弱，且魔力低落时武器攻击也会变弱；这些限制可借凝聚武器与法师护甲绕过，或通过精通加以克服。",
+    "status": "TranslationComplete",
+    "form_id": "00013741|Provenance.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "BretonRace"
+  },
+  {
+    "original": "Dunmer",
+    "string": "丹莫",
+    "status": "TranslationComplete",
+    "form_id": "00013742|Provenance.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "DarkElfRace"
+  },
+  {
+    "original": "With a blade in hand, Dunmer Fire and Illusion spells grow stronger and cheaper, their strikes build Cinder-Edge to ignite the blade with Ash-Brand, and once per fight combat damage near death triggers Veloth's Pyre, consuming Cinder-Edge stacks to unleash a volcanic shockwave. Their bond to flame weakens their Frost and Shock magic and leaves them vulnerable to Frost until they master multi-elemental Destruction.",
+    "string": "手持利刃时，丹莫的火焰与幻术系法术更强大且消耗更低，其攻击会积累烬刃，以灰烬烙印点燃刀刃；每场战斗一次，濒死时受到的战斗伤害会触发维洛斯之焚，消耗烬刃层数释放一道火山冲击波。他们与火焰的羁绊会削弱其寒霜与闪电系法术，并使他们对寒霜脆弱，直至精通多元素毁灭系。",
+    "status": "TranslationComplete",
+    "form_id": "00013742|Provenance.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "DarkElfRace"
+  },
+  {
+    "original": "Altmer",
+    "string": "傲特莫",
+    "status": "TranslationComplete",
+    "form_id": "00013743|Provenance.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "HighElfRace"
+  },
+  {
+    "original": "The Altmer's deep Magicka reserves fuel spells that grow stronger the fuller their vessel, and steady casting builds Aetherial Resonance toward a supercharged dual-cast that refunds Magicka. Their radiant blood weakens their Magic Resistance and leaves them fragile when drained, a weakness eased by protective magic and overcome through Alteration mastery.",
+    "string": "傲特莫深厚的魔力储备为法术供能，其魔力容器越充盈，法术就越强；稳定施法会积累以太共振，导向一次返还魔力的超载双重施法。他们光辉的血脉会削弱其魔法抗性，并在魔力枯竭时使他们变得脆弱；这一弱点可借防护魔法缓解，并通过精通变化系加以克服。",
+    "status": "TranslationComplete",
+    "form_id": "00013743|Provenance.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "HighElfRace"
+  },
+  {
+    "original": "Imperial",
+    "string": "帝国人",
+    "status": "TranslationComplete",
+    "form_id": "00013744|Provenance.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "ImperialRace"
+  },
+  {
+    "original": "Imperials strike harder with swords, spears and crossbows while healthy, reflect melee damage when blocking, and build Legion Discipline toward a Commanding Riposte that breaks the enemy's guard and rallies allies. Legion rationing weakens potions taken while healthy, and their sneak attacks and bow draws suffer until they train in covert warfare.",
+    "string": "帝国人在健康时使用剑、矛和弩攻击伤害更高，格挡时反弹近战伤害，并积累军团纪律以发动统御还击，击碎敌人的守势并鼓舞盟友。军团配给制会削弱健康时使用的药剂效果；在受训于隐蔽战法之前，他们的潜行攻击和拉弓都会受到影响。",
+    "status": "TranslationComplete",
+    "form_id": "00013744|Provenance.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "ImperialRace"
+  },
+  {
+    "original": "Khajiit",
+    "string": "卡吉特",
+    "status": "TranslationComplete",
+    "form_id": "00013745|Provenance.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "KhajiitRace"
+  },
+  {
+    "original": "In shadow, Jone quickens the Khajiit's step and sharpens their sneak attacks; in open combat, Jode's fury builds Lunar Rhythm from claw and blade, leaving bleeding foes open to a devastating Artery Rend. Heavy Armour protects them less, slows their Stamina and leaves them more vulnerable to power attacks until they adapt.",
+    "string": "在暗影中，乔恩会加快卡吉特人的步伐并强化其潜行攻击；在正面战斗中，乔德的怒火会从利爪与刀刃中积累月之韵律，使流血的敌人暴露在毁灭性的裂脉之下。重甲对他们的保护较弱，会拖慢其耐力恢复，并使他们更容易受到重击伤害，直至他们适应。",
+    "status": "TranslationComplete",
+    "form_id": "00013745|Provenance.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "KhajiitRace"
+  },
+  {
+    "original": "Nord",
+    "string": "诺德人",
+    "status": "TranslationComplete",
+    "form_id": "00013746|Provenance.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "NordRace"
+  },
+  {
+    "original": "Nords carry the courage of Skyrim's ancient heroes: power attacks, bashes and Shouts build Sovngarde's Mettle, their Shouts hit harder and last longer, kills shorten a recovering Voice, and once per battle a brush with death restores Stamina and empowers heavy power attacks. Until battle warms their blood, they take more damage at full Health, do not regenerate Health while healthy, and resist magic poorly.",
+    "string": "诺德人承袭了天际古代英雄的勇气：重击、猛击和龙吼会积累松加德之勇；他们的龙吼更强且持续更久；在吐目恢复期间击杀敌人会缩短冷却；每场战斗一次，濒死经历会恢复耐力并强化重型重击。在战斗让他们的血液沸腾之前，他们在满生命值时承受更多伤害，健康时不会自然恢复生命，且魔法抗性较差。",
+    "status": "TranslationComplete",
+    "form_id": "00013746|Provenance.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "NordRace"
+  },
+  {
+    "original": "Orc",
+    "string": "兽人",
+    "status": "TranslationComplete",
+    "form_id": "00013747|Provenance.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "OrcRace"
+  },
+  {
+    "original": "Every blow landed or suffered builds Oath-Forged fury, raising melee damage and feeding Bloodthirst, which drains life from living foes and, when wounded, tears back missing Health in a single power attack, while Heavy Armour serves them better and costs less Stamina to fight in. Healing magic mends them poorly and non-combat spells cost more until they master Restoration.",
+    "string": "每次命中或承受打击都会积累誓铸之怒，提高近战伤害并滋养嗜血；嗜血会从活体敌人身上汲取生命，且在你受伤时，一次重击可夺回已损失的生命。同时，重甲对他们更有效，穿着重甲战斗消耗的耐力也更少。治疗法术对他们的疗效较差，非战斗法术消耗更高，直至精通恢复系。",
+    "status": "TranslationComplete",
+    "form_id": "00013747|Provenance.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "OrcRace"
+  },
+  {
+    "original": "Redguard",
+    "string": "红卫人",
+    "status": "TranslationComplete",
+    "form_id": "00013748|Provenance.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "RedguardRace"
+  },
+  {
+    "original": "With a sword in hand, Redguards evade blows, strike critically more often and dodge for less, and a quick flurry of strikes or dodges awakens the Shehai, wreathing their blades in spirit-fire. Enclosed Heavy Armour leaves them more vulnerable to spells, and Conjuration and Illusion cost more until mastered.",
+    "string": "手持剑时，红卫人能够闪避攻击、更频繁地造成暴击，且闪避消耗更低；一连串快速攻击或闪避会唤醒舍海，以灵焰环绕其刀刃。封闭式重甲会使他们更容易受到法术伤害，且召唤系与幻术系法术消耗更高，直至精通这两系。",
+    "status": "TranslationComplete",
+    "form_id": "00013748|Provenance.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "RedguardRace"
+  },
+  {
+    "original": "Bosmer",
+    "string": "波斯莫",
+    "status": "TranslationComplete",
+    "form_id": "00013749|Provenance.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "WoodElfRace"
+  },
+  {
+    "original": "Consecutive arrow hits build the Green Pact's cadence and brand prey with the Mark of the Horn, stripping armour and slowing it, and closing in on marked prey turns the hunt into a deadly pounce. Against unmarked foes their melee strikes are weaker until mastered, and the Green Pact forbids them to harvest plants or wood.",
+    "string": "连续箭矢命中会积累绿约的韵律，并以号角印记标记猎物，削减其护甲并使其减速；逼近被标记的猎物时，狩猎将化作致命的扑击。面对未被标记的敌人，他们的近战攻击会较弱，直至精通近战；此外，绿约禁止他们采集植物或砍伐木材。",
+    "status": "TranslationComplete",
+    "form_id": "00013749|Provenance.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "WoodElfRace"
+  },
+  {
+    "original": "Nord",
+    "string": "诺德人",
+    "status": "TranslationComplete",
+    "form_id": "00088794|Provenance.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "NordRaceVampire"
+  },
+  {
+    "original": "Nords carry the courage of Skyrim's ancient heroes: power attacks, bashes and Shouts build Sovngarde's Mettle, their Shouts hit harder and last longer, kills shorten a recovering Voice, and once per battle a brush with death restores Stamina and empowers heavy power attacks. Until battle warms their blood, they take more damage at full Health, do not regenerate Health while healthy, and resist magic poorly.",
+    "string": "诺德人承袭了天际古代英雄的勇气：重击、猛击和龙吼会积累松加德之勇；他们的龙吼更强且持续更久；在吐目恢复期间击杀敌人会缩短冷却；每场战斗一次，濒死经历会恢复耐力并强化重型重击。在战斗让他们的血液沸腾之前，他们在满生命值时承受更多伤害，健康时不会自然恢复生命，且魔法抗性较差。",
+    "status": "TranslationComplete",
+    "form_id": "00088794|Provenance.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "NordRaceVampire"
+  },
+  {
+    "original": "Argonian",
+    "string": "阿尔贡",
+    "status": "TranslationComplete",
+    "form_id": "0008883A|Provenance.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "ArgonianRaceVampire"
+  },
+  {
+    "original": "Swimming or fighting in the rain quickens and heals Argonians, beneficial potions restore Health, and poison, Restoration magic and flanking strikes build Hist-Sap Surge toward a corrosive venom, while near death the Hist purges toxins and floods them with healing. Their cold blood leaves them vulnerable to Frost and less helped by Stamina potions until mastered.",
+    "string": "游泳或在雨中战斗会加快阿尔贡人的行动并治疗他们；有益药剂可恢复生命；毒素、恢复系法术和侧翼攻击会积累希斯特树液涌动，导向腐蚀毒液；濒死时，希斯特会净化毒素并倾注治疗。他们的冷血使他们对寒霜脆弱，且耐力药剂的帮助较小，直至精通炼金术。",
+    "status": "TranslationComplete",
+    "form_id": "0008883A|Provenance.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "ArgonianRaceVampire"
+  },
+  {
+    "original": "Breton",
+    "string": "布莱顿人",
+    "status": "TranslationComplete",
+    "form_id": "0008883C|Provenance.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "BretonRaceVampire"
+  },
+  {
+    "original": "Bretons resist and absorb hostile magic, cast Conjuration cheaply and draw Magicka through their wards, and every spell they absorb or block builds Direnni Riposte toward a counter-seal that silences and drains the attacker. Physical armour serves them less and their weapons strike weaker when Magicka runs low, limits bypassed by bound weapons and Mage Armour or overcome through mastery.",
+    "string": "布莱顿人抵抗并吸收敌对魔法，以更低消耗施放召唤系法术，并通过结界汲取魔力；他们每吸收或格挡一个法术，都会积累迪伦尼还击，导向一记使攻击者沉默并汲取其魔力的反制封印。实体护甲对他们的作用较弱，且魔力低落时武器攻击也会变弱；这些限制可借凝聚武器与法师护甲绕过，或通过精通加以克服。",
+    "status": "TranslationComplete",
+    "form_id": "0008883C|Provenance.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "BretonRaceVampire"
+  },
+  {
+    "original": "Dunmer",
+    "string": "丹莫",
+    "status": "TranslationComplete",
+    "form_id": "0008883D|Provenance.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "DarkElfRaceVampire"
+  },
+  {
+    "original": "With a blade in hand, Dunmer Fire and Illusion spells grow stronger and cheaper, their strikes build Cinder-Edge to ignite the blade with Ash-Brand, and once per fight combat damage near death triggers Veloth's Pyre, consuming Cinder-Edge stacks to unleash a volcanic shockwave. Their bond to flame weakens their Frost and Shock magic and leaves them vulnerable to Frost until they master multi-elemental Destruction.",
+    "string": "手持利刃时，丹莫的火焰与幻术系法术更强大且消耗更低，其攻击会积累烬刃，以灰烬烙印点燃刀刃；每场战斗一次，濒死时受到的战斗伤害会触发维洛斯之焚，消耗烬刃层数释放一道火山冲击波。他们与火焰的羁绊会削弱其寒霜与闪电系法术，并使他们对寒霜脆弱，直至精通多元素毁灭系。",
+    "status": "TranslationComplete",
+    "form_id": "0008883D|Provenance.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "DarkElfRaceVampire"
+  },
+  {
+    "original": "Altmer",
+    "string": "傲特莫",
+    "status": "TranslationComplete",
+    "form_id": "00088840|Provenance.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "HighElfRaceVampire"
+  },
+  {
+    "original": "The Altmer's deep Magicka reserves fuel spells that grow stronger the fuller their vessel, and steady casting builds Aetherial Resonance toward a supercharged dual-cast that refunds Magicka. Their radiant blood weakens their Magic Resistance and leaves them fragile when drained, a weakness eased by protective magic and overcome through Alteration mastery.",
+    "string": "傲特莫深厚的魔力储备为法术供能，其魔力容器越充盈，法术就越强；稳定施法会积累以太共振，导向一次返还魔力的超载双重施法。他们光辉的血脉会削弱其魔法抗性，并在魔力枯竭时使他们变得脆弱；这一弱点可借防护魔法缓解，并通过精通变化系加以克服。",
+    "status": "TranslationComplete",
+    "form_id": "00088840|Provenance.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "HighElfRaceVampire"
+  },
+  {
+    "original": "Imperial",
+    "string": "帝国人",
+    "status": "TranslationComplete",
+    "form_id": "00088844|Provenance.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "ImperialRaceVampire"
+  },
+  {
+    "original": "Imperials strike harder with swords, spears and crossbows while healthy, reflect melee damage when blocking, and build Legion Discipline toward a Commanding Riposte that breaks the enemy's guard and rallies allies. Legion rationing weakens potions taken while healthy, and their sneak attacks and bow draws suffer until they train in covert warfare.",
+    "string": "帝国人在健康时使用剑、矛和弩攻击伤害更高，格挡时反弹近战伤害，并积累军团纪律以发动统御还击，击碎敌人的守势并鼓舞盟友。军团配给制会削弱健康时使用的药剂效果；在受训于隐蔽战法之前，他们的潜行攻击和拉弓都会受到影响。",
+    "status": "TranslationComplete",
+    "form_id": "00088844|Provenance.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "ImperialRaceVampire"
+  },
+  {
+    "original": "Khajiit",
+    "string": "卡吉特",
+    "status": "TranslationComplete",
+    "form_id": "00088845|Provenance.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "KhajiitRaceVampire"
+  },
+  {
+    "original": "In shadow, Jone quickens the Khajiit's step and sharpens their sneak attacks; in open combat, Jode's fury builds Lunar Rhythm from claw and blade, leaving bleeding foes open to a devastating Artery Rend. Heavy Armour protects them less, slows their Stamina and leaves them more vulnerable to power attacks until they adapt.",
+    "string": "在暗影中，乔恩会加快卡吉特人的步伐并强化其潜行攻击；在正面战斗中，乔德的怒火会从利爪与刀刃中积累月之韵律，使流血的敌人暴露在毁灭性的裂脉之下。重甲对他们的保护较弱，会拖慢其耐力恢复，并使他们更容易受到重击伤害，直至他们适应。",
+    "status": "TranslationComplete",
+    "form_id": "00088845|Provenance.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "KhajiitRaceVampire"
+  },
+  {
+    "original": "Redguard",
+    "string": "红卫人",
+    "status": "TranslationComplete",
+    "form_id": "00088846|Provenance.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "RedguardRaceVampire"
+  },
+  {
+    "original": "With a sword in hand, Redguards evade blows, strike critically more often and dodge for less, and a quick flurry of strikes or dodges awakens the Shehai, wreathing their blades in spirit-fire. Enclosed Heavy Armour leaves them more vulnerable to spells, and Conjuration and Illusion cost more until mastered.",
+    "string": "手持剑时，红卫人能够闪避攻击、更频繁地造成暴击，且闪避消耗更低；一连串快速攻击或闪避会唤醒舍海，以灵焰环绕其刀刃。封闭式重甲会使他们更容易受到法术伤害，且召唤系与幻术系法术消耗更高，直至精通这两系。",
+    "status": "TranslationComplete",
+    "form_id": "00088846|Provenance.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "RedguardRaceVampire"
+  },
+  {
+    "original": "Bosmer",
+    "string": "波斯莫",
+    "status": "TranslationComplete",
+    "form_id": "00088884|Provenance.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "WoodElfRaceVampire"
+  },
+  {
+    "original": "Consecutive arrow hits build the Green Pact's cadence and brand prey with the Mark of the Horn, stripping armour and slowing it, and closing in on marked prey turns the hunt into a deadly pounce. Against unmarked foes their melee strikes are weaker until mastered, and the Green Pact forbids them to harvest plants or wood.",
+    "string": "连续箭矢命中会积累绿约的韵律，并以号角印记标记猎物，削减其护甲并使其减速；逼近被标记的猎物时，狩猎将化作致命的扑击。面对未被标记的敌人，他们的近战攻击会较弱，直至精通近战；此外，绿约禁止他们采集植物或砍伐木材。",
+    "status": "TranslationComplete",
+    "form_id": "00088884|Provenance.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "WoodElfRaceVampire"
+  },
+  {
+    "original": "Orc",
+    "string": "兽人",
+    "status": "TranslationComplete",
+    "form_id": "000A82B9|Provenance.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "OrcRaceVampire"
+  },
+  {
+    "original": "Every blow landed or suffered builds Oath-Forged fury, raising melee damage and feeding Bloodthirst, which drains life from living foes and, when wounded, tears back missing Health in a single power attack, while Heavy Armour serves them better and costs less Stamina to fight in. Healing magic mends them poorly and non-combat spells cost more until they master Restoration.",
+    "string": "每次命中或承受打击都会积累誓铸之怒，提高近战伤害并滋养嗜血；嗜血会从活体敌人身上汲取生命，且在你受伤时，一次重击可夺回已损失的生命。同时，重甲对他们更有效，穿着重甲战斗消耗的耐力也更少。治疗法术对他们的疗效较差，非战斗法术消耗更高，直至精通恢复系。",
+    "status": "TranslationComplete",
+    "form_id": "000A82B9|Provenance.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "OrcRaceVampire"
+  },
+  {
+    "original": "Onryo Dread",
+    "string": "怨灵恐惧",
+    "status": "TranslationComplete",
+    "form_id": "04000804|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Core_OnryoDreadEffect"
+  },
+  {
+    "original": "Provenance Base Health",
+    "string": "Provenance 基础生命",
+    "status": "TranslationComplete",
+    "form_id": "04000806|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Core_PlayerHealthOffsetEffect"
+  },
+  {
+    "original": "Provenance Base Magicka",
+    "string": "Provenance 基础魔力",
+    "status": "TranslationComplete",
+    "form_id": "04000807|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Core_PlayerMagickaOffsetEffect"
+  },
+  {
+    "original": "Provenance Base Stamina",
+    "string": "Provenance 基础耐力",
+    "status": "TranslationComplete",
+    "form_id": "04000808|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Core_PlayerStaminaOffsetEffect"
+  },
+  {
+    "original": "Sovngarde's Mettle",
+    "string": "松加德之勇",
+    "status": "TranslationComplete",
+    "form_id": "04000881|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Nord_MettleEffect"
+  },
+  {
+    "original": "Nord Magic Resistance Penalty",
+    "string": "诺德魔法抗性惩罚",
+    "status": "TranslationComplete",
+    "form_id": "04000883|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Nord_MagicResistEffect"
+  },
+  {
+    "original": "Nord Health Regeneration Pause",
+    "string": "诺德生命恢复暂停",
+    "status": "TranslationComplete",
+    "form_id": "04000884|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Nord_RegenPauseEffect"
+  },
+  {
+    "original": "Nord Crisis Stamina",
+    "string": "诺德危机耐力",
+    "status": "TranslationComplete",
+    "form_id": "04000886|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Nord_CrisisStaminaEffect"
+  },
+  {
+    "original": "Nord Crisis Power Attacks",
+    "string": "诺德危机重击",
+    "status": "TranslationComplete",
+    "form_id": "04000887|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Nord_CrisisPowerEffect"
+  },
+  {
+    "original": "Thu'um Rekindled",
+    "string": "龙吼重燃",
+    "status": "TranslationComplete",
+    "form_id": "04000889|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Nord_ThuumRekindledEffect"
+  },
+  {
+    "original": "Hist-Sap Surge",
+    "string": "希斯特树液涌动",
+    "status": "TranslationComplete",
+    "form_id": "04000901|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Argonian_HistSapEffect"
+  },
+  {
+    "original": "Marsh-Born Speed",
+    "string": "沼泽之裔速度",
+    "status": "TranslationComplete",
+    "form_id": "04000903|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Argonian_MarshSpeedEffect"
+  },
+  {
+    "original": "Marsh-Born Health Regeneration",
+    "string": "沼泽之裔生命恢复",
+    "status": "TranslationComplete",
+    "form_id": "04000904|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Argonian_MarshHealthRegenEffect"
+  },
+  {
+    "original": "Marsh-Born Stamina Regeneration",
+    "string": "沼泽之裔耐力恢复",
+    "status": "TranslationComplete",
+    "form_id": "04000905|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Argonian_MarshStaminaRegenEffect"
+  },
+  {
+    "original": "Hist-Sap Health Recovery",
+    "string": "希斯特树液生命恢复",
+    "status": "TranslationComplete",
+    "form_id": "04000906|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Argonian_HistSapHealthEffect"
+  },
+  {
+    "original": "Hist-Sap Stamina Recovery",
+    "string": "希斯特树液耐力恢复",
+    "status": "TranslationComplete",
+    "form_id": "04000907|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Argonian_HistSapStaminaEffect"
+  },
+  {
+    "original": "Hist Crisis Health Regeneration",
+    "string": "希斯特危机生命恢复",
+    "status": "TranslationComplete",
+    "form_id": "04000908|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Argonian_CrisisRegenEffect"
+  },
+  {
+    "original": "Argonian Frost Weakness",
+    "string": "阿尔贡寒霜虚弱",
+    "status": "TranslationComplete",
+    "form_id": "04000909|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Argonian_FrostWeaknessEffect"
+  },
+  {
+    "original": "Hist Potion Recovery",
+    "string": "希斯特药剂恢复",
+    "status": "TranslationComplete",
+    "form_id": "0400090B|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Argonian_PotionHealEffect"
+  },
+  {
+    "original": "Corrosive Venom",
+    "string": "腐蚀毒液",
+    "status": "TranslationComplete",
+    "form_id": "0400090D|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Argonian_CorrosiveVenomPoisonResistEffect"
+  },
+  {
+    "original": "Strips <mag>% Poison Resistance, 167 Armour Rating, and inflicts 5 Poison damage per second for <dur> seconds.",
+    "string": "削减 <mag>% 毒素抗性与 167 点护甲值，并每秒造成 5 点毒素伤害，持续 <dur> 秒。",
+    "status": "TranslationComplete",
+    "form_id": "0400090D|Provenance.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "Apo_Prov_Argonian_CorrosiveVenomPoisonResistEffect"
+  },
+  {
+    "original": "Corrosive Venom Armour Shred",
+    "string": "腐蚀毒液碎甲",
+    "status": "TranslationComplete",
+    "form_id": "0400090E|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Argonian_CorrosiveVenomArmorEffect"
+  },
+  {
+    "original": "Corrosive Venom Poison",
+    "string": "腐蚀毒液毒素",
+    "status": "TranslationComplete",
+    "form_id": "0400090F|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Argonian_CorrosiveVenomDamageEffect"
+  },
+  {
+    "original": "Hist Purge Disease",
+    "string": "希斯特净化疾病",
+    "status": "TranslationComplete",
+    "form_id": "04000911|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Argonian_CrisisCureDiseaseEffect"
+  },
+  {
+    "original": "Hist Purge Poison",
+    "string": "希斯特净化毒素",
+    "status": "TranslationComplete",
+    "form_id": "04000912|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Argonian_CrisisCurePoisonEffect"
+  },
+  {
+    "original": "Hist Awakening",
+    "string": "希斯特觉醒",
+    "status": "TranslationComplete",
+    "form_id": "04000913|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Argonian_CrisisMarkerEffect"
+  },
+  {
+    "original": "Aetherial Resonance",
+    "string": "以太共振",
+    "status": "TranslationComplete",
+    "form_id": "04000981|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Altmer_ResonanceEffect"
+  },
+  {
+    "original": "Altmer Vessel Magicka",
+    "string": "傲特莫魔力容器",
+    "status": "TranslationComplete",
+    "form_id": "04000983|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Altmer_VesselMagickaEffect"
+  },
+  {
+    "original": "Altmer Magic Resistance Penalty",
+    "string": "傲特莫魔法抗性惩罚",
+    "status": "TranslationComplete",
+    "form_id": "04000984|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Altmer_MagicResistEffect"
+  },
+  {
+    "original": "Aetherial Convergence",
+    "string": "以太汇聚",
+    "status": "TranslationComplete",
+    "form_id": "04000986|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Altmer_ConvergenceEffect"
+  },
+  {
+    "original": "Aetherial Convergence Magicka",
+    "string": "以太汇聚魔力",
+    "status": "TranslationComplete",
+    "form_id": "04000988|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Altmer_RefundEffect"
+  },
+  {
+    "original": "Veloth's Flame",
+    "string": "维洛斯之焰",
+    "status": "TranslationComplete",
+    "form_id": "04000A01|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_FlameEffect"
+  },
+  {
+    "original": "Dunmer Frost Weakness",
+    "string": "丹莫寒霜虚弱",
+    "status": "TranslationComplete",
+    "form_id": "04000A03|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_FrostWeaknessEffect"
+  },
+  {
+    "original": "Ash-Brand",
+    "string": "灰烬烙印",
+    "status": "TranslationComplete",
+    "form_id": "04000A05|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_AshBrandBuffEffect"
+  },
+  {
+    "original": "Your right-hand blade is wreathed in ash-flame for <dur> seconds, searing targets with bonus Fire damage and reducing their Fire and Magic Resistance.",
+    "string": "你的右手刀刃被灰烬烈焰环绕 <dur> 秒，灼烧目标造成额外火焰伤害，并降低其火焰与魔法抗性。",
+    "status": "TranslationComplete",
+    "form_id": "04000A05|Provenance.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_AshBrandBuffEffect"
+  },
+  {
+    "original": "Ash-Brand Fire",
+    "string": "灰烬烙印火焰",
+    "status": "TranslationComplete",
+    "form_id": "04000A09|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_AshBrandFireEffect"
+  },
+  {
+    "original": "Ash-Brand",
+    "string": "灰烬烙印",
+    "status": "TranslationComplete",
+    "form_id": "04000A0A|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_AshBrandResistFireEffect"
+  },
+  {
+    "original": "Fire and Magic Resistance reduced by <mag>% for <dur> seconds.",
+    "string": "火焰与魔法抗性降低 <mag>%，持续 <dur> 秒。",
+    "status": "TranslationComplete",
+    "form_id": "04000A0A|Provenance.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_AshBrandResistFireEffect"
+  },
+  {
+    "original": "Ash-Brand Magic Weakness",
+    "string": "灰烬烙印魔法虚弱",
+    "status": "TranslationComplete",
+    "form_id": "04000A0B|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_AshBrandResistMagicEffect"
+  },
+  {
+    "original": "Veloth's Pyre",
+    "string": "维洛斯之焚",
+    "status": "TranslationComplete",
+    "form_id": "04000A0F|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_PyreStateEffect1"
+  },
+  {
+    "original": "Veloth's Pyre burns within you for <dur> seconds, forged from your Cinder-Edge stacks and granting +40% Fire Resistance.",
+    "string": "维洛斯之焚在你体内燃烧 <dur> 秒，由你的烬刃层数铸成，并提供 +40% 火焰抗性。",
+    "status": "TranslationComplete",
+    "form_id": "04000A0F|Provenance.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_PyreStateEffect1"
+  },
+  {
+    "original": "Veloth's Pyre",
+    "string": "维洛斯之焚",
+    "status": "TranslationComplete",
+    "form_id": "04000A10|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_PyreStateEffect2"
+  },
+  {
+    "original": "Veloth's Pyre burns within you for <dur> seconds, forged from your Cinder-Edge stacks and granting +40% Fire Resistance.",
+    "string": "维洛斯之焚在你体内燃烧 <dur> 秒，由你的烬刃层数铸成，并提供 +40% 火焰抗性。",
+    "status": "TranslationComplete",
+    "form_id": "04000A10|Provenance.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_PyreStateEffect2"
+  },
+  {
+    "original": "Veloth's Pyre",
+    "string": "维洛斯之焚",
+    "status": "TranslationComplete",
+    "form_id": "04000A11|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_PyreStateEffect3"
+  },
+  {
+    "original": "Veloth's Pyre burns within you for <dur> seconds, forged from your Cinder-Edge stacks and granting +40% Fire Resistance.",
+    "string": "维洛斯之焚在你体内燃烧 <dur> 秒，由你的烬刃层数铸成，并提供 +40% 火焰抗性。",
+    "status": "TranslationComplete",
+    "form_id": "04000A11|Provenance.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_PyreStateEffect3"
+  },
+  {
+    "original": "Veloth's Pyre Fire Resistance",
+    "string": "维洛斯之焚火焰抗性",
+    "status": "TranslationComplete",
+    "form_id": "04000A12|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_PyreResistFireEffect"
+  },
+  {
+    "original": "Your Fire Resistance is increased by <mag>% for <dur> seconds.",
+    "string": "你的火焰抗性提高 <mag>%，持续 <dur> 秒。",
+    "status": "TranslationComplete",
+    "form_id": "04000A12|Provenance.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_PyreResistFireEffect"
+  },
+  {
+    "original": "Veloth's Pyre Burn",
+    "string": "维洛斯之焚灼烧",
+    "status": "TranslationComplete",
+    "form_id": "04000A16|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_PyreDamageEffect"
+  },
+  {
+    "original": "Targets burn for <mag> Fire damage per second for <dur> seconds.",
+    "string": "目标每秒受到 <mag> 点火焰伤害，持续 <dur> 秒。",
+    "status": "TranslationComplete",
+    "form_id": "04000A16|Provenance.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_PyreDamageEffect"
+  },
+  {
+    "original": "Cinder-Edge Carry 1",
+    "string": "烬刃蓄积 1",
+    "status": "TranslationComplete",
+    "form_id": "04000A18|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_CinderCarryEffect1"
+  },
+  {
+    "original": "Cinder-Edge Carry 2",
+    "string": "烬刃蓄积 2",
+    "status": "TranslationComplete",
+    "form_id": "04000A1A|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_CinderCarryEffect2"
+  },
+  {
+    "original": "Cinder-Edge Carry 3",
+    "string": "烬刃蓄积 3",
+    "status": "TranslationComplete",
+    "form_id": "04000A1C|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_CinderCarryEffect3"
+  },
+  {
+    "original": "Veloth's Pyre Terror",
+    "string": "维洛斯之焚恐惧",
+    "status": "TranslationComplete",
+    "form_id": "04000A1D|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_PyreTerrorEffect"
+  },
+  {
+    "original": "Targets up to level <mag> flee in terror for <dur> seconds.",
+    "string": "等级不高于 <mag> 的目标会恐惧逃跑，持续 <dur> 秒。",
+    "status": "TranslationComplete",
+    "form_id": "04000A1D|Provenance.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_PyreTerrorEffect"
+  },
+  {
+    "original": "Legion Discipline",
+    "string": "军团纪律",
+    "status": "TranslationComplete",
+    "form_id": "04000A81|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Imperial_LegionEffect"
+  },
+  {
+    "original": "Imperial Melee Reflect",
+    "string": "帝国人近战反弹",
+    "status": "TranslationComplete",
+    "form_id": "04000A83|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Imperial_ReflectEffect"
+  },
+  {
+    "original": "Imperial Bow Draw Penalty",
+    "string": "帝国人拉弓速度惩罚",
+    "status": "TranslationComplete",
+    "form_id": "04000A84|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Imperial_BowDrawEffect"
+  },
+  {
+    "original": "Commanding Riposte Stamina",
+    "string": "统御还击耐力",
+    "status": "TranslationComplete",
+    "form_id": "04000A86|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Imperial_RiposteStaminaEffect"
+  },
+  {
+    "original": "Shattered Guard",
+    "string": "守势破碎",
+    "status": "TranslationComplete",
+    "form_id": "04000A88|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Imperial_RiposteShatterEffect"
+  },
+  {
+    "original": "Guard shattered by Commanding Riposte: Armour Rating reduced by <mag> for <dur> seconds.",
+    "string": "守势被统御还击击碎：护甲值降低 <mag>，持续 <dur> 秒。",
+    "status": "TranslationComplete",
+    "form_id": "04000A88|Provenance.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "Apo_Prov_Imperial_RiposteShatterEffect"
+  },
+  {
+    "original": "Commanding Riposte",
+    "string": "统御还击",
+    "status": "TranslationComplete",
+    "form_id": "04000A8A|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Imperial_RiposteRallyDamageEffect"
+  },
+  {
+    "original": "Rallied by Imperial command: +15% attack damage and +50 Armour Rating for <dur> seconds.",
+    "string": "受帝国号令鼓舞：攻击伤害 +15%，护甲值 +50，持续 <dur> 秒。",
+    "status": "TranslationComplete",
+    "form_id": "04000A8A|Provenance.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "Apo_Prov_Imperial_RiposteRallyDamageEffect"
+  },
+  {
+    "original": "Commanding Riposte Armour",
+    "string": "统御还击护甲",
+    "status": "TranslationComplete",
+    "form_id": "04000A8B|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Imperial_RiposteRallyArmorEffect"
+  },
+  {
+    "original": "Rhythm of Jone and Jode",
+    "string": "乔恩与乔德之韵律",
+    "status": "TranslationComplete",
+    "form_id": "04000B01|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Khajiit_RhythmEffect"
+  },
+  {
+    "original": "Khajiit Poison Resistance",
+    "string": "卡吉特毒素抗性",
+    "status": "TranslationComplete",
+    "form_id": "04000B03|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Khajiit_PoisonResistEffect"
+  },
+  {
+    "original": "Khajiit Disease Resistance",
+    "string": "卡吉特疾病抗性",
+    "status": "TranslationComplete",
+    "form_id": "04000B04|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Khajiit_DiseaseResistEffect"
+  },
+  {
+    "original": "Jone's Shadow Speed",
+    "string": "乔恩之影速度",
+    "status": "TranslationComplete",
+    "form_id": "04000B05|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Khajiit_ShadowSpeedEffect"
+  },
+  {
+    "original": "Khajiit Heavy Armour Stamina Penalty",
+    "string": "卡吉特重甲耐力惩罚",
+    "status": "TranslationComplete",
+    "form_id": "04000B06|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Khajiit_StaminaRegenEffect"
+  },
+  {
+    "original": "Jone's Pounce",
+    "string": "乔恩之扑",
+    "status": "TranslationComplete",
+    "form_id": "04000B08|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Khajiit_PounceSpeedEffect"
+  },
+  {
+    "original": "Shadow strike momentum: movement speed increased by <mag>% for <dur> seconds.",
+    "string": "暗影打击的势头：移动速度提高 <mag>%，持续 <dur> 秒。",
+    "status": "TranslationComplete",
+    "form_id": "04000B08|Provenance.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "Apo_Prov_Khajiit_PounceSpeedEffect"
+  },
+  {
+    "original": "Bleeding",
+    "string": "流血",
+    "status": "TranslationComplete",
+    "form_id": "04000B0A|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Khajiit_BleedEffect"
+  },
+  {
+    "original": "Raking wounds deal <mag> bleeding damage per second for <dur> seconds.",
+    "string": "撕裂伤口每秒造成 <mag> 点流血伤害，持续 <dur> 秒。",
+    "status": "TranslationComplete",
+    "form_id": "04000B0A|Provenance.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "Apo_Prov_Khajiit_BleedEffect"
+  },
+  {
+    "original": "Artery Rend Stamina",
+    "string": "裂脉耐力",
+    "status": "TranslationComplete",
+    "form_id": "04000B0C|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Khajiit_ArteryRendStaminaEffect"
+  },
+  {
+    "original": "Artery Rend",
+    "string": "裂脉",
+    "status": "TranslationComplete",
+    "form_id": "04000B0E|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Khajiit_ArteryRendDamageEffect"
+  },
+  {
+    "original": "Artery Rend Stagger",
+    "string": "裂脉失衡",
+    "status": "TranslationComplete",
+    "form_id": "04000B10|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Khajiit_ArteryRendStaggerEffect"
+  },
+  {
+    "original": "Direnni Riposte",
+    "string": "迪伦尼还击",
+    "status": "TranslationComplete",
+    "form_id": "04000B81|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Breton_RiposteEffect"
+  },
+  {
+    "original": "Breton Spell Absorption",
+    "string": "布莱顿人法术吸收",
+    "status": "TranslationComplete",
+    "form_id": "04000B83|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Breton_SpellAbsorbEffect"
+  },
+  {
+    "original": "Lion's Counter-Seal Magicka",
+    "string": "雄狮反制封印魔力",
+    "status": "TranslationComplete",
+    "form_id": "04000B85|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Breton_CounterSealMagickaEffect"
+  },
+  {
+    "original": "Lion's Counter-Seal Stamina",
+    "string": "雄狮反制封印耐力",
+    "status": "TranslationComplete",
+    "form_id": "04000B86|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Breton_CounterSealStaminaEffect"
+  },
+  {
+    "original": "Lion's Counter-Seal Drain",
+    "string": "雄狮反制封印汲取",
+    "status": "TranslationComplete",
+    "form_id": "04000B88|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Breton_CounterSealDrainEffect"
+  },
+  {
+    "original": "Silenced",
+    "string": "沉默",
+    "status": "TranslationComplete",
+    "form_id": "04000B89|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Breton_CounterSealSilenceEffect"
+  },
+  {
+    "original": "Disrupted by Lion's Counter-Seal: unable to cast spells for <dur> seconds.",
+    "string": "被雄狮反制封印扰乱：在 <dur> 秒内无法施放法术。",
+    "status": "TranslationComplete",
+    "form_id": "04000B89|Provenance.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "Apo_Prov_Breton_CounterSealSilenceEffect"
+  },
+  {
+    "original": "Direnni Riposte Carry",
+    "string": "迪伦尼还击蓄积",
+    "status": "TranslationComplete",
+    "form_id": "04000B8B|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Breton_CarryEffect"
+  },
+  {
+    "original": "Oath-Forged",
+    "string": "誓铸",
+    "status": "TranslationComplete",
+    "form_id": "04000C01|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Orsimer_OathForgedEffect"
+  },
+  {
+    "original": "Bloodthirst",
+    "string": "嗜血",
+    "status": "TranslationComplete",
+    "form_id": "04000C04|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Orsimer_BloodthirstHealEffect"
+  },
+  {
+    "original": "Unbroken Pariah",
+    "string": "不屈的弃民",
+    "status": "TranslationComplete",
+    "form_id": "04000C06|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Orsimer_PariahEffect"
+  },
+  {
+    "original": "Hardened by Bloodthirst: immune to incoming stagger for <dur> seconds.",
+    "string": "受嗜血淬炼：在 <dur> 秒内免疫失衡。",
+    "status": "TranslationComplete",
+    "form_id": "04000C06|Provenance.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "Apo_Prov_Orsimer_PariahEffect"
+  },
+  {
+    "original": "Ansei's Gambit",
+    "string": "安赛的赌注",
+    "status": "TranslationComplete",
+    "form_id": "04000C81|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Redguard_GambitEffect"
+  },
+  {
+    "original": "Shehai",
+    "string": "舍海",
+    "status": "TranslationComplete",
+    "form_id": "04000C84|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Redguard_ShehaiEffect"
+  },
+  {
+    "original": "Your blades are wreathed in spirit-fire: +15% Critical Chance, +15% attack damage, and 35% armour penetration for <dur> seconds.",
+    "string": "你的刀刃被灵焰环绕：在 <dur> 秒内，暴击几率 +15%，攻击伤害 +15%，护甲穿透 +35%。",
+    "status": "TranslationComplete",
+    "form_id": "04000C84|Provenance.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "Apo_Prov_Redguard_ShehaiEffect"
+  },
+  {
+    "original": "Redguard Heavy Cuirass",
+    "string": "红卫人重型胸甲",
+    "status": "TranslationComplete",
+    "form_id": "04000C86|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Redguard_HeavyCuirassEffect"
+  },
+  {
+    "original": "Green Pact",
+    "string": "绿约",
+    "status": "TranslationComplete",
+    "form_id": "04000D01|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Bosmer_GreenPactEffect"
+  },
+  {
+    "original": "Mark of the Horn",
+    "string": "号角印记",
+    "status": "TranslationComplete",
+    "form_id": "04000D04|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Bosmer_MarkArmorEffect"
+  },
+  {
+    "original": "Branded by the Mark of the Horn: -<mag> Armour Rating and -15% movement speed for <dur> seconds.",
+    "string": "被号角印记标记：护甲值 -<mag>，移动速度 -15%，持续 <dur> 秒。",
+    "status": "TranslationComplete",
+    "form_id": "04000D04|Provenance.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "Apo_Prov_Bosmer_MarkArmorEffect"
+  },
+  {
+    "original": "Mark of the Horn Slow",
+    "string": "号角印记减速",
+    "status": "TranslationComplete",
+    "form_id": "04000D05|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Bosmer_MarkSlowEffect"
+  },
+  {
+    "original": "Pact Shot",
+    "string": "绿约射击",
+    "status": "TranslationComplete",
+    "form_id": "04000D07|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Bosmer_PactStaminaEffect"
+  },
+  {
+    "original": "Green Pact Broken",
+    "string": "绿约破裂",
+    "status": "TranslationComplete",
+    "form_id": "04000D09|Provenance.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Bosmer_OathPenaltyEffect"
+  },
+  {
+    "original": "You have broken the Green Pact: food provides no benefits for <dur> seconds.",
+    "string": "你已违背绿约：在 <dur> 秒内食物不会提供任何增益。",
+    "status": "TranslationComplete",
+    "form_id": "04000D09|Provenance.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "Apo_Prov_Bosmer_OathPenaltyEffect"
+  },
+  {
+    "original": "Magic Resistance",
+    "string": "魔法抗性",
+    "status": "TranslationComplete",
+    "form_id": "000AA01F|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "RaceBreton"
+  },
+  {
+    "original": "Your Breton blood gives you <15>% resistance to magic.",
+    "string": "你的布莱顿血脉赋予你 <15>% 的魔法抗性。",
+    "status": "TranslationComplete",
+    "form_id": "000AA01F|Provenance.esp",
+    "type": "SPEL DESC",
+    "index": null,
+    "editor_id": "RaceBreton"
+  },
+  {
+    "original": "Resist Frost",
+    "string": "寒霜抗性",
+    "status": "TranslationComplete",
+    "form_id": "000AA020|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "RaceNord"
+  },
+  {
+    "original": "Your Nord blood gives you <35>% resistance to Frost.",
+    "string": "你的诺德血脉赋予你 <35>% 的寒霜抗性。",
+    "status": "TranslationComplete",
+    "form_id": "000AA020|Provenance.esp",
+    "type": "SPEL DESC",
+    "index": null,
+    "editor_id": "RaceNord"
+  },
+  {
+    "original": "Resist Fire",
+    "string": "火焰抗性",
+    "status": "TranslationComplete",
+    "form_id": "000AA021|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "RaceDarkElf"
+  },
+  {
+    "original": "Your Dunmer blood gives you <35>% resistance to Fire.",
+    "string": "你的丹莫血脉赋予你 <35>% 的火焰抗性。",
+    "status": "TranslationComplete",
+    "form_id": "000AA021|Provenance.esp",
+    "type": "SPEL DESC",
+    "index": null,
+    "editor_id": "RaceDarkElf"
+  },
+  {
+    "original": "Resist Disease and Poison",
+    "string": "毒素和疾病抗性",
+    "status": "TranslationComplete",
+    "form_id": "000AA025|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "RaceWoodElf"
+  },
+  {
+    "original": "Your Bosmer blood gives you <35>% resistance to poison and disease.",
+    "string": "你的波斯莫血脉赋予你 <35>% 的毒素与疾病抗性。",
+    "status": "TranslationComplete",
+    "form_id": "000AA025|Provenance.esp",
+    "type": "SPEL DESC",
+    "index": null,
+    "editor_id": "RaceWoodElf"
+  },
+  {
+    "original": "Resist Disease and Poison",
+    "string": "毒素和疾病抗性",
+    "status": "TranslationComplete",
+    "form_id": "00104ACF|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "RaceArgonianResistDisease"
+  },
+  {
+    "original": "Your Argonian blood gives you <75>% resistance to disease and poison.",
+    "string": "你的阿尔贡血脉赋予你 <75>% 的疾病与毒素抗性。",
+    "status": "TranslationComplete",
+    "form_id": "00104ACF|Provenance.esp",
+    "type": "SPEL DESC",
+    "index": null,
+    "editor_id": "RaceArgonianResistDisease"
+  },
+  {
+    "original": "Onryo Dread",
+    "string": "怨灵恐惧",
+    "status": "TranslationComplete",
+    "form_id": "04000805|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Core_OnryoDreadSpell"
+  },
+  {
+    "original": "Provenance Attributes",
+    "string": "Provenance 属性",
+    "status": "TranslationComplete",
+    "form_id": "04000809|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Core_PlayerStatsAb"
+  },
+  {
+    "original": "Sovngarde's Mettle",
+    "string": "松加德之勇",
+    "status": "TranslationComplete",
+    "form_id": "04000880|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Nord_Ab"
+  },
+  {
+    "original": "Deal +15% damage to Mer; Shouts are +15% stronger, and cooldown kills cut recovery by 33%. Power attacks, bashes, and Shouts build Mettle stacks; below 30% Health restores 140 Stamina and buffs 2H power attacks.",
+    "string": "对精灵造成 +15% 伤害；龙吼威力 +15%，冷却期间击杀会缩短 33% 恢复时间。重击、猛击和龙吼会积累松加德之勇层数；生命低于 30% 时恢复 140 耐力并强化双手武器重击。",
+    "status": "TranslationComplete",
+    "form_id": "04000880|Provenance.esp",
+    "type": "SPEL DESC",
+    "index": null,
+    "editor_id": "Apo_Prov_Nord_Ab"
+  },
+  {
+    "original": "Nord Crisis",
+    "string": "诺德危机",
+    "status": "TranslationComplete",
+    "form_id": "04000885|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Nord_CrisisSpell"
+  },
+  {
+    "original": "Thu'um Rekindled",
+    "string": "龙吼重燃",
+    "status": "TranslationComplete",
+    "form_id": "04000888|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Nord_ThuumRekindledSpell"
+  },
+  {
+    "original": "Hist-Sap Surge",
+    "string": "希斯特树液涌动",
+    "status": "TranslationComplete",
+    "form_id": "04000900|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Argonian_Ab"
+  },
+  {
+    "original": "Potions restore +20 Health; rain or water boosts speed and regen. Poison, Restoration, and flanking build 4 stacks into Corrosive Venom; below 30% Health purges debuffs and triples Health regen.",
+    "string": "药剂额外恢复 20 点生命；雨水或水域会提升速度与恢复。毒素、恢复系和侧翼攻击会积累 4 层以触发腐蚀毒液；生命低于 30% 时净化减益并使生命恢复速度提高至三倍。",
+    "status": "TranslationComplete",
+    "form_id": "04000900|Provenance.esp",
+    "type": "SPEL DESC",
+    "index": null,
+    "editor_id": "Apo_Prov_Argonian_Ab"
+  },
+  {
+    "original": "Hist Potion Recovery",
+    "string": "希斯特药剂恢复",
+    "status": "TranslationComplete",
+    "form_id": "0400090A|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Argonian_PotionHealSpell"
+  },
+  {
+    "original": "Corrosive Venom",
+    "string": "腐蚀毒液",
+    "status": "TranslationComplete",
+    "form_id": "0400090C|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Argonian_CorrosiveVenomSpell"
+  },
+  {
+    "original": "Hist Awakening",
+    "string": "希斯特觉醒",
+    "status": "TranslationComplete",
+    "form_id": "04000910|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Argonian_CrisisPurgeSpell"
+  },
+  {
+    "original": "Aetherial Resonance",
+    "string": "以太共振",
+    "status": "TranslationComplete",
+    "form_id": "04000980|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Altmer_Ab"
+  },
+  {
+    "original": "Grants +60 Magicka and scales spell power with current Magicka (+25% above 75%). Casts build 5 stacks; a 5-stack dual-cast, staff, or bound power attack triggers Convergence (+25% power, 40 Magicka).",
+    "string": "获得 +60 魔力，并依据当前魔力提升法术强度（高于 75% 时 +25%）。施法会积累 5 层；满 5 层时，双重施法、法杖攻击或凝聚武器重击会触发以太汇聚（威力 +25%，返还 40 魔力）。",
+    "status": "TranslationComplete",
+    "form_id": "04000980|Provenance.esp",
+    "type": "SPEL DESC",
+    "index": null,
+    "editor_id": "Apo_Prov_Altmer_Ab"
+  },
+  {
+    "original": "Aetherial Convergence",
+    "string": "以太汇聚",
+    "status": "TranslationComplete",
+    "form_id": "04000985|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Altmer_ConvergenceSpell"
+  },
+  {
+    "original": "Aetherial Convergence Magicka",
+    "string": "以太汇聚魔力",
+    "status": "TranslationComplete",
+    "form_id": "04000987|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Altmer_RefundSpell"
+  },
+  {
+    "original": "Veloth's Flame",
+    "string": "维洛斯之焰",
+    "status": "TranslationComplete",
+    "form_id": "04000A00|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_Ab"
+  },
+  {
+    "original": "Sword and dagger strikes boost Fire and Illusion (+25% power, 15% cheaper) and build 3 Cinder-Edge stacks that shred resistance on cast. Once per fight when combat damage drops you to 20% Health, Veloth's Pyre consumes Cinder-Edge stacks to erupt in a volcanic shockwave.",
+    "string": "剑与匕首攻击会强化火焰与幻术系法术（威力 +25%，消耗降低 15%），并积累 3 层烬刃，在施法时消耗层数以削减抗性。每场战斗一次，当战斗伤害使你的生命降至 20% 时，维洛斯之焚会消耗烬刃层数，喷发为一道火山冲击波。",
+    "status": "TranslationComplete",
+    "form_id": "04000A00|Provenance.esp",
+    "type": "SPEL DESC",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_Ab"
+  },
+  {
+    "original": "Ash-Brand",
+    "string": "灰烬烙印",
+    "status": "TranslationComplete",
+    "form_id": "04000A04|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_AshBrandBuffSpell"
+  },
+  {
+    "original": "Ash-Brand",
+    "string": "灰烬烙印",
+    "status": "TranslationComplete",
+    "form_id": "04000A06|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_AshBrandHitSpell1"
+  },
+  {
+    "original": "Ash-Brand",
+    "string": "灰烬烙印",
+    "status": "TranslationComplete",
+    "form_id": "04000A07|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_AshBrandHitSpell2"
+  },
+  {
+    "original": "Ash-Brand",
+    "string": "灰烬烙印",
+    "status": "TranslationComplete",
+    "form_id": "04000A08|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_AshBrandHitSpell3"
+  },
+  {
+    "original": "Veloth's Pyre",
+    "string": "维洛斯之焚",
+    "status": "TranslationComplete",
+    "form_id": "04000A0C|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_PyreSpell1"
+  },
+  {
+    "original": "Veloth's Pyre",
+    "string": "维洛斯之焚",
+    "status": "TranslationComplete",
+    "form_id": "04000A0D|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_PyreSpell2"
+  },
+  {
+    "original": "Veloth's Pyre",
+    "string": "维洛斯之焚",
+    "status": "TranslationComplete",
+    "form_id": "04000A0E|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_PyreSpell3"
+  },
+  {
+    "original": "Veloth's Pyre",
+    "string": "维洛斯之焚",
+    "status": "TranslationComplete",
+    "form_id": "04000A13|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_PyreDamageSpell1"
+  },
+  {
+    "original": "Veloth's Pyre",
+    "string": "维洛斯之焚",
+    "status": "TranslationComplete",
+    "form_id": "04000A14|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_PyreDamageSpell2"
+  },
+  {
+    "original": "Veloth's Pyre",
+    "string": "维洛斯之焚",
+    "status": "TranslationComplete",
+    "form_id": "04000A15|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_PyreDamageSpell3"
+  },
+  {
+    "original": "Cinder-Edge Carry 1",
+    "string": "烬刃蓄积 1",
+    "status": "TranslationComplete",
+    "form_id": "04000A17|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_CinderCarrySpell1"
+  },
+  {
+    "original": "Cinder-Edge Carry 2",
+    "string": "烬刃蓄积 2",
+    "status": "TranslationComplete",
+    "form_id": "04000A19|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_CinderCarrySpell2"
+  },
+  {
+    "original": "Cinder-Edge Carry 3",
+    "string": "烬刃蓄积 3",
+    "status": "TranslationComplete",
+    "form_id": "04000A1B|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_CinderCarrySpell3"
+  },
+  {
+    "original": "Veloth's Pyre",
+    "string": "维洛斯之焚",
+    "status": "TranslationComplete",
+    "form_id": "04000A1E|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_PyreTerrorSpell"
+  },
+  {
+    "original": "Legion Discipline",
+    "string": "军团纪律",
+    "status": "TranslationComplete",
+    "form_id": "04000A80|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Imperial_Ab"
+  },
+  {
+    "original": "Above 70% Health, swords, greatswords, spears, and crossbows deal +15% damage and blocks reflect 10%. Blocks, bashes, and counters stack Block and damage (up to 5); 5 stacks arm Commanding Riposte.",
+    "string": "生命高于 70% 时，剑、巨剑、矛和弩造成 +15% 伤害，格挡可反弹 10% 伤害。格挡、猛击和反击会叠加格挡与伤害（最多 5 层）；5 层时解锁统御还击。",
+    "status": "TranslationComplete",
+    "form_id": "04000A80|Provenance.esp",
+    "type": "SPEL DESC",
+    "index": null,
+    "editor_id": "Apo_Prov_Imperial_Ab"
+  },
+  {
+    "original": "Commanding Riposte",
+    "string": "统御还击",
+    "status": "TranslationComplete",
+    "form_id": "04000A85|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Imperial_RiposteSelfSpell"
+  },
+  {
+    "original": "Commanding Riposte",
+    "string": "统御还击",
+    "status": "TranslationComplete",
+    "form_id": "04000A87|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Imperial_RiposteShatterSpell"
+  },
+  {
+    "original": "Commanding Riposte",
+    "string": "统御还击",
+    "status": "TranslationComplete",
+    "form_id": "04000A89|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Imperial_RiposteRallySpell"
+  },
+  {
+    "original": "Rhythm of Jone and Jode",
+    "string": "乔恩与乔德之韵律",
+    "status": "TranslationComplete",
+    "form_id": "04000B00|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Khajiit_Ab"
+  },
+  {
+    "original": "Lockpicks never break; sneaking adds +15% speed and +35% sneak damage. Hits and dodges build 5 Lunar Rhythm stacks (+4% damage and crit; claws and daggers bleed), arming Artery Rend at 5 stacks.",
+    "string": "开锁器永不损坏；潜行时移动速度 +15%、潜行伤害 +35%。命中与闪避会最多积累 5 层月之韵律（每层伤害与暴击 +4%；利爪和匕首造成流血），5 层时解锁裂脉。",
+    "status": "TranslationComplete",
+    "form_id": "04000B00|Provenance.esp",
+    "type": "SPEL DESC",
+    "index": null,
+    "editor_id": "Apo_Prov_Khajiit_Ab"
+  },
+  {
+    "original": "Jone's Pounce",
+    "string": "乔恩之扑",
+    "status": "TranslationComplete",
+    "form_id": "04000B07|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Khajiit_PounceSpell"
+  },
+  {
+    "original": "Khajiit Bleed",
+    "string": "卡吉特流血",
+    "status": "TranslationComplete",
+    "form_id": "04000B09|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Khajiit_BleedSpell"
+  },
+  {
+    "original": "Artery Rend",
+    "string": "裂脉",
+    "status": "TranslationComplete",
+    "form_id": "04000B0B|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Khajiit_ArteryRendSelfSpell"
+  },
+  {
+    "original": "Artery Rend",
+    "string": "裂脉",
+    "status": "TranslationComplete",
+    "form_id": "04000B0D|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Khajiit_ArteryRendDamageSpell"
+  },
+  {
+    "original": "Artery Rend Stagger",
+    "string": "裂脉失衡",
+    "status": "TranslationComplete",
+    "form_id": "04000B0F|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Khajiit_ArteryRendStaggerSpell"
+  },
+  {
+    "original": "Direnni Riposte",
+    "string": "迪伦尼还击",
+    "status": "TranslationComplete",
+    "form_id": "04000B80|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Breton_Ab"
+  },
+  {
+    "original": "Conjuration costs 25% less and Wards absorb 50% of spell Magicka. Absorbing or blocking magic builds up to 3 stacks (+8% spell and bound power); 3 stacks arm Lion's Counter-Seal to drain and silence.",
+    "string": "召唤系消耗降低 25%，结界可吸收法术 50% 的魔力。吸收或格挡魔法会积累最多 3 层（法术与凝聚武器威力 +8%）；3 层时解锁雄狮反制封印，用以汲取并沉默。",
+    "status": "TranslationComplete",
+    "form_id": "04000B80|Provenance.esp",
+    "type": "SPEL DESC",
+    "index": null,
+    "editor_id": "Apo_Prov_Breton_Ab"
+  },
+  {
+    "original": "Lion's Counter-Seal",
+    "string": "雄狮反制封印",
+    "status": "TranslationComplete",
+    "form_id": "04000B84|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Breton_CounterSealSelfSpell"
+  },
+  {
+    "original": "Lion's Counter-Seal",
+    "string": "雄狮反制封印",
+    "status": "TranslationComplete",
+    "form_id": "04000B87|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Breton_CounterSealTargetSpell"
+  },
+  {
+    "original": "Direnni Riposte Carry",
+    "string": "迪伦尼还击蓄积",
+    "status": "TranslationComplete",
+    "form_id": "04000B8A|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Breton_CarrySpell"
+  },
+  {
+    "original": "Oath-Forged",
+    "string": "誓铸",
+    "status": "TranslationComplete",
+    "form_id": "04000C00|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Orsimer_Ab"
+  },
+  {
+    "original": "Grants +10% Heavy Armour and 15% cheaper power attacks. Melee hits leech Health and build 6 stacks (+4% damage); below 70% Health, resist stagger and spend stacks on power attacks to heal.",
+    "string": "获得 +10% 重甲效果，重击消耗降低 15%。近战命中会汲取生命并最多积累 6 层（每层伤害 +4%）；生命低于 70% 时免疫失衡，并可在重击时消耗层数治疗。",
+    "status": "TranslationComplete",
+    "form_id": "04000C00|Provenance.esp",
+    "type": "SPEL DESC",
+    "index": null,
+    "editor_id": "Apo_Prov_Orsimer_Ab"
+  },
+  {
+    "original": "Bloodthirst",
+    "string": "嗜血",
+    "status": "TranslationComplete",
+    "form_id": "04000C03|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Orsimer_BloodthirstHealSpell"
+  },
+  {
+    "original": "Unbroken Pariah",
+    "string": "不屈的弃民",
+    "status": "TranslationComplete",
+    "form_id": "04000C05|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Orsimer_PariahSpell"
+  },
+  {
+    "original": "Ansei's Gambit",
+    "string": "安赛的赌注",
+    "status": "TranslationComplete",
+    "form_id": "04000C80|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Redguard_Ab"
+  },
+  {
+    "original": "Sword dueling stances grant 10% melee evasion and 25% cheaper dodges. Three rapid strikes, bashes, or dodges awaken the Shehai for 5s: +15% attack damage, +15% crit chance, and 35% armour penetration.",
+    "string": "剑术决斗架势提供 10% 近战闪避，并使闪避消耗降低 25%。三次快速攻击、猛击或闪避会唤醒舍海 5 秒：攻击伤害 +15%，暴击几率 +15%，护甲穿透 +35%。",
+    "status": "TranslationComplete",
+    "form_id": "04000C80|Provenance.esp",
+    "type": "SPEL DESC",
+    "index": null,
+    "editor_id": "Apo_Prov_Redguard_Ab"
+  },
+  {
+    "original": "Shehai",
+    "string": "舍海",
+    "status": "TranslationComplete",
+    "form_id": "04000C83|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Redguard_ShehaiSpell"
+  },
+  {
+    "original": "Redguard Heavy Cuirass",
+    "string": "红卫人重型胸甲",
+    "status": "TranslationComplete",
+    "form_id": "04000C85|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Redguard_HeavyCuirassSpell"
+  },
+  {
+    "original": "Green Pact",
+    "string": "绿约",
+    "status": "TranslationComplete",
+    "form_id": "04000D00|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Bosmer_Ab"
+  },
+  {
+    "original": "Arrow hits build 4 stacks (+6% bow damage) and mark prey (-75 Armour, -15% speed), boosting melee follow-ups by +15%. Bound by the Green Pact against plant food, flora harvesting, and woodcutting.",
+    "string": "箭矢命中会积累层数（每层弓伤害 +6%，最多 4 层），并以印记标记猎物（护甲值 -75，速度 -15%），同时使后续近战攻击提高 +15%。受绿约约束，不得食用植物性食物、采集植物或砍伐木材。",
+    "status": "TranslationComplete",
+    "form_id": "04000D00|Provenance.esp",
+    "type": "SPEL DESC",
+    "index": null,
+    "editor_id": "Apo_Prov_Bosmer_Ab"
+  },
+  {
+    "original": "Mark of the Horn",
+    "string": "号角印记",
+    "status": "TranslationComplete",
+    "form_id": "04000D03|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Bosmer_MarkSpell"
+  },
+  {
+    "original": "Pact Shot",
+    "string": "绿约射击",
+    "status": "TranslationComplete",
+    "form_id": "04000D06|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Bosmer_PactStaminaSpell"
+  },
+  {
+    "original": "Green Pact Broken",
+    "string": "绿约破裂",
+    "status": "TranslationComplete",
+    "form_id": "04000D08|Provenance.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Bosmer_OathPenaltySpell"
+  },
+  {
+    "original": "Prisoner",
+    "string": "囚犯",
+    "status": "TranslationComplete",
+    "form_id": "00000007|Provenance.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "Player"
+  },
+  {
+    "original": "The Hist's ancient roots bind Argonians to marsh, venom, and survival. Swimming or fighting in the rain quickens their step and recovery, poisons and Restoration magic build Hist-Sap Surge toward a corrosive venom, and near death the Hist purges toxins and floods them with healing. Their cold blood leaves them vulnerable to frost and less helped by Stamina potions until mastered.",
+    "string": "希斯特古老的根系将阿尔贡人与沼泽、毒素和生存相连。游泳或在雨中战斗会加快他们的步伐与恢复；毒素与恢复系法术会积累希斯特树液涌动，导向腐蚀毒液；濒死时，希斯特会净化毒素并倾注治疗。他们的冷血使他们对寒霜脆弱，且耐力药剂的帮助较小，直至精通炼金术。",
+    "status": "TranslationComplete",
+    "form_id": "00104ABE|Provenance.esp",
+    "type": "LSCR DESC",
+    "index": null,
+    "editor_id": "RacialPowersArgonian"
+  },
+  {
+    "original": "Bretons resist and absorb hostile magic, cast Conjuration cheaply and draw Magicka through their wards, and every spell they absorb or block builds Direnni Riposte toward a counter-seal that silences and drains the attacker. Physical armour serves them less and their weapons strike weaker when Magicka runs low, limits bypassed by bound weapons and Mage Armour or overcome through mastery.",
+    "string": "布莱顿人抵抗并吸收敌对魔法，以更低消耗施放召唤系法术，并通过结界汲取魔力；他们每吸收或格挡一个法术，都会积累迪伦尼还击，导向一记使攻击者沉默并汲取其魔力的反制封印。实体护甲对他们的作用较弱，且魔力低落时武器攻击也会变弱；这些限制可借凝聚武器与法师护甲绕过，或通过精通加以克服。",
+    "status": "TranslationComplete",
+    "form_id": "00104ABF|Provenance.esp",
+    "type": "LSCR DESC",
+    "index": null,
+    "editor_id": "RacialPowersBreton"
+  },
+  {
+    "original": "With a blade in hand, Dunmer Fire and Illusion spells grow stronger and cheaper, their strikes build Cinder-Edge to ignite the blade with Ash-Brand, and once per fight combat damage near death triggers Veloth's Pyre, consuming Cinder-Edge stacks to unleash a volcanic shockwave. Their bond to flame weakens their Frost and Shock magic and leaves them vulnerable to Frost until they master multi-elemental Destruction.",
+    "string": "手持利刃时，丹莫的火焰与幻术系法术更强大且消耗更低，其攻击会积累烬刃，以灰烬烙印点燃刀刃；每场战斗一次，濒死时受到的战斗伤害会触发维洛斯之焚，消耗烬刃层数释放一道火山冲击波。他们与火焰的羁绊会削弱其寒霜与闪电系法术，并使他们对寒霜脆弱，直至精通多元素毁灭系。",
+    "status": "TranslationComplete",
+    "form_id": "00104AC0|Provenance.esp",
+    "type": "LSCR DESC",
+    "index": null,
+    "editor_id": "RacialPowersDarkElf"
+  },
+  {
+    "original": "The Altmer carry a deep +60 Magicka vessel whose fullness governs their spell power, and steady casting builds Aetherial Resonance toward a supercharged dual-cast that refunds Magicka. Their radiant blood weakens their Magic Resistance and leaves them fragile when drained, a vulnerability eased by Flesh spells or Wards and overcome through Alteration mastery.",
+    "string": "傲特莫拥有深厚的 +60 魔力容器，其充盈程度决定法术强度；稳定施法会积累以太共振，导向一次返还魔力的超载双重施法。他们光辉的血脉会削弱魔法抗性，并在魔力枯竭时使他们脆弱；这一弱点可由血肉法术或结界缓解，并通过精通变化系克服。",
+    "status": "TranslationComplete",
+    "form_id": "00104AC1|Provenance.esp",
+    "type": "LSCR DESC",
+    "index": null,
+    "editor_id": "RacialPowersHighElf"
+  },
+  {
+    "original": "In shadow, Jone quickens the Khajiit's step and sharpens their sneak attacks; in open combat, Jode's fury builds Lunar Rhythm from claw and blade, leaving bleeding foes open to a devastating Artery Rend. Heavy Armour protects them less, slows their Stamina and leaves them more vulnerable to power attacks until they adapt.",
+    "string": "在暗影中，乔恩会加快卡吉特人的步伐并强化其潜行攻击；在正面战斗中，乔德的怒火会从利爪与刀刃中积累月之韵律，使流血的敌人暴露在毁灭性的裂脉之下。重甲对他们的保护较弱，会拖慢其耐力恢复，并使他们更容易受到重击伤害，直至他们适应。",
+    "status": "TranslationComplete",
+    "form_id": "00104AC2|Provenance.esp",
+    "type": "LSCR DESC",
+    "index": null,
+    "editor_id": "RacialPowersKhajiit"
+  },
+  {
+    "original": "Nords carry the courage of Skyrim's ancient heroes. Power attacks, bashes and Shouts build Sovngarde's Mettle, and a Nord brought low surges back once per battle. Until the first blows warm their blood, though, they take more harm at full health, their wounds do not mend while they stand hale, and magic bites deeper.",
+    "string": "诺德人承袭了天际古代英雄的勇气。重击、猛击和龙吼会积累松加德之勇，诺德人濒死时每场战斗可爆发复苏一次。然而，在第一击温暖他们的血液之前，他们在满生命值时承受更多伤害，健康时伤口不会愈合，且魔法伤害更深。",
+    "status": "TranslationComplete",
+    "form_id": "00104AC3|Provenance.esp",
+    "type": "LSCR DESC",
+    "index": null,
+    "editor_id": "RacialPowersNord"
+  },
+  {
+    "original": "Every blow landed or suffered builds Oath-Forged fury, raising melee damage and feeding Bloodthirst, which drains life from living foes and, when wounded, tears back missing Health in a single power attack, while Heavy Armour serves them better and costs less Stamina to fight in. Healing magic mends them poorly and non-combat spells cost more until they master Restoration.",
+    "string": "每次命中或承受打击都会积累誓铸之怒，提高近战伤害并滋养嗜血；嗜血会从活体敌人身上汲取生命，且在你受伤时，一次重击可夺回已损失的生命。同时，重甲对他们更有效，穿着重甲战斗消耗的耐力也更少。治疗法术对他们的疗效较差，非战斗法术消耗更高，直至精通恢复系。",
+    "status": "TranslationComplete",
+    "form_id": "00104AC4|Provenance.esp",
+    "type": "LSCR DESC",
+    "index": null,
+    "editor_id": "RacialPowersOrc"
+  },
+  {
+    "original": "With a sword in hand, Redguards evade blows, strike critically more often and dodge for less, and a quick flurry of strikes or dodges awakens the Shehai, wreathing their blades in spirit-fire. Enclosed Heavy Armour leaves them more vulnerable to spells, and Conjuration and Illusion cost more until mastered.",
+    "string": "手持剑时，红卫人能够闪避攻击、更频繁地造成暴击，且闪避消耗更低；一连串快速攻击或闪避会唤醒舍海，以灵焰环绕其刀刃。封闭式重甲会使他们更容易受到法术伤害，且召唤系与幻术系法术消耗更高，直至精通这两系。",
+    "status": "TranslationComplete",
+    "form_id": "00104AC5|Provenance.esp",
+    "type": "LSCR DESC",
+    "index": null,
+    "editor_id": "RacialPowersRedguard"
+  },
+  {
+    "original": "Consecutive arrow hits build the Green Pact's cadence and brand prey with the Mark of the Horn, stripping armour and slowing it, and closing in on marked prey turns the hunt into a deadly pounce. Against unmarked foes their melee strikes are weaker until mastered, and the Green Pact forbids them to harvest plants or wood.",
+    "string": "连续箭矢命中会积累绿约的韵律，并以号角印记标记猎物，削减其护甲并使其减速；逼近被标记的猎物时，狩猎将化作致命的扑击。面对未被标记的敌人，他们的近战攻击会较弱，直至精通近战；此外，绿约禁止他们采集植物或砍伐木材。",
+    "status": "TranslationComplete",
+    "form_id": "00104AC6|Provenance.esp",
+    "type": "LSCR DESC",
+    "index": null,
+    "editor_id": "RacialPowersWoodElf"
+  },
+  {
+    "original": "Imperials strike harder with swords, spears and crossbows while healthy, reflect melee damage when blocking, and build Legion Discipline toward a Commanding Riposte that breaks the enemy's guard and rallies allies. Legion rationing weakens potions taken while healthy, and their sneak attacks and bow draws suffer until they train in covert warfare.",
+    "string": "帝国人在健康时使用剑、矛和弩攻击伤害更高，格挡时反弹近战伤害，并积累军团纪律以发动统御还击，击碎敌人的守势并鼓舞盟友。军团配给制会削弱健康时使用的药剂效果；在受训于隐蔽战法之前，他们的潜行攻击和拉弓都会受到影响。",
+    "status": "TranslationComplete",
+    "form_id": "0010E70D|Provenance.esp",
+    "type": "LSCR DESC",
+    "index": null,
+    "editor_id": "RacialPowersImperials"
+  },
+  {
+    "original": "Ward Absorb",
+    "string": "结界吸收",
+    "status": "TranslationComplete",
+    "form_id": "00068BCC|Provenance.esp",
+    "type": "PERK FULL",
+    "index": null,
+    "editor_id": "wardAbsorb"
+  },
+  {
+    "original": "Wards that absorb spells recharge your magicka.",
+    "string": "吸收法术的结界会为你恢复魔力。",
+    "status": "TranslationComplete",
+    "form_id": "00068BCC|Provenance.esp",
+    "type": "PERK DESC",
+    "index": null,
+    "editor_id": "wardAbsorb"
+  },
+  {
+    "original": "The Green Pact forbids you this.",
+    "string": "绿约禁止你这样做。",
+    "status": "TranslationComplete",
+    "form_id": "04000D0B|Provenance.esp",
+    "type": "MESG DESC",
+    "index": null,
+    "editor_id": "Apo_Prov_Bosmer_OathBrokenMsg"
+  },
+  {
+    "original": "Sovngarde's Mettle",
+    "string": "松加德之勇",
+    "status": "TranslationComplete",
+    "form_id": "05000880|Provenance - Paths of Empyrean.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Nord_Ab"
+  },
+  {
+    "original": "Deal +15% damage to Mer; Shouts are +15% stronger, and cooldown kills cut recovery by 33%. Power attacks, bashes, and Shouts build Mettle stacks; below 30% Health restores 140 Stamina and buffs 2H power attacks.",
+    "string": "对精灵造成 +15% 伤害；龙吼威力 +15%，冷却期间击杀会缩短 33% 恢复时间。重击、猛击和龙吼会积累松加德之勇层数；生命低于 30% 时恢复 140 耐力并强化双手武器重击。",
+    "status": "TranslationComplete",
+    "form_id": "05000880|Provenance - Paths of Empyrean.esp",
+    "type": "SPEL DESC",
+    "index": null,
+    "editor_id": "Apo_Prov_Nord_Ab"
+  },
+  {
+    "original": "Hist-Sap Surge",
+    "string": "希斯特树液涌动",
+    "status": "TranslationComplete",
+    "form_id": "05000900|Provenance - Paths of Empyrean.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Argonian_Ab"
+  },
+  {
+    "original": "Potions restore +20 Health; rain or water boosts speed and regen. Poison, Restoration, and flanking build 4 stacks into Corrosive Venom; below 30% Health purges debuffs and triples Health regen.",
+    "string": "药剂额外恢复 20 点生命；雨水或水域会提升速度与恢复。毒素、恢复系和侧翼攻击会积累 4 层以触发腐蚀毒液；生命低于 30% 时净化减益并使生命恢复速度提高至三倍。",
+    "status": "TranslationComplete",
+    "form_id": "05000900|Provenance - Paths of Empyrean.esp",
+    "type": "SPEL DESC",
+    "index": null,
+    "editor_id": "Apo_Prov_Argonian_Ab"
+  },
+  {
+    "original": "Aetherial Resonance",
+    "string": "以太共振",
+    "status": "TranslationComplete",
+    "form_id": "05000980|Provenance - Paths of Empyrean.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Altmer_Ab"
+  },
+  {
+    "original": "Grants +60 Magicka and scales spell power with current Magicka (+25% above 75%). Casts build 5 stacks; a 5-stack dual-cast, staff, or bound power attack triggers Convergence (+25% power, 40 Magicka).",
+    "string": "获得 +60 魔力，并依据当前魔力提升法术强度（高于 75% 时 +25%）。施法会积累 5 层；满 5 层时，双重施法、法杖攻击或凝聚武器重击会触发以太汇聚（威力 +25%，返还 40 魔力）。",
+    "status": "TranslationComplete",
+    "form_id": "05000980|Provenance - Paths of Empyrean.esp",
+    "type": "SPEL DESC",
+    "index": null,
+    "editor_id": "Apo_Prov_Altmer_Ab"
+  },
+  {
+    "original": "Veloth's Flame",
+    "string": "维洛斯之焰",
+    "status": "TranslationComplete",
+    "form_id": "05000A00|Provenance - Paths of Empyrean.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_Ab"
+  },
+  {
+    "original": "Sword and dagger strikes boost Fire and Illusion (+25% power, 15% cheaper) and build 3 Cinder-Edge stacks that shred resistance on cast. Once per fight when combat damage drops you to 20% Health, Veloth's Pyre consumes Cinder-Edge stacks to erupt in a volcanic shockwave.",
+    "string": "剑与匕首攻击会强化火焰与幻术系法术（威力 +25%，消耗降低 15%），并积累 3 层烬刃，在施法时消耗层数以削减抗性。每场战斗一次，当战斗伤害使你的生命降至 20% 时，维洛斯之焚会消耗烬刃层数，喷发为一道火山冲击波。",
+    "status": "TranslationComplete",
+    "form_id": "05000A00|Provenance - Paths of Empyrean.esp",
+    "type": "SPEL DESC",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_Ab"
+  },
+  {
+    "original": "Rhythm of Jone and Jode",
+    "string": "乔恩与乔德之韵律",
+    "status": "TranslationComplete",
+    "form_id": "05000B00|Provenance - Paths of Empyrean.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Khajiit_Ab"
+  },
+  {
+    "original": "Lockpicks never break; sneaking adds +15% speed and +35% sneak damage. Hits and dodges build 5 Lunar Rhythm stacks (+4% damage and crit; claws and daggers bleed), arming Artery Rend at 5 stacks.",
+    "string": "开锁器永不损坏；潜行时移动速度 +15%、潜行伤害 +35%。命中与闪避会最多积累 5 层月之韵律（每层伤害与暴击 +4%；利爪和匕首造成流血），5 层时解锁裂脉。",
+    "status": "TranslationComplete",
+    "form_id": "05000B00|Provenance - Paths of Empyrean.esp",
+    "type": "SPEL DESC",
+    "index": null,
+    "editor_id": "Apo_Prov_Khajiit_Ab"
+  },
+  {
+    "original": "Ward Absorb",
+    "string": "结界吸收",
+    "status": "TranslationComplete",
+    "form_id": "00068BCC|Provenance - Paths of Empyrean.esp",
+    "type": "PERK FULL",
+    "index": null,
+    "editor_id": "wardAbsorb"
+  },
+  {
+    "original": "Wards recharge your Magicka by 75% of the cost of incoming spells.",
+    "string": "结界会按来袭法术消耗的 75% 为你恢复魔力。",
+    "status": "TranslationComplete",
+    "form_id": "00068BCC|Provenance - Paths of Empyrean.esp",
+    "type": "PERK DESC",
+    "index": null,
+    "editor_id": "wardAbsorb"
+  },
+  {
+    "original": "Sovngarde's Mettle",
+    "string": "松加德之勇",
+    "status": "TranslationComplete",
+    "form_id": "04000880|Provenance - Adamant.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Nord_Ab"
+  },
+  {
+    "original": "Deal +15% damage to Mer; Shouts are +15% stronger, and cooldown kills cut recovery by 33%. Power attacks, bashes, and Shouts build Mettle stacks; below 30% Health restores 140 Stamina and buffs 2H power attacks.",
+    "string": "对精灵造成 +15% 伤害；龙吼威力 +15%，冷却期间击杀会缩短 33% 恢复时间。重击、猛击和龙吼会积累松加德之勇层数；生命低于 30% 时恢复 140 耐力并强化双手武器重击。",
+    "status": "TranslationComplete",
+    "form_id": "04000880|Provenance - Adamant.esp",
+    "type": "SPEL DESC",
+    "index": null,
+    "editor_id": "Apo_Prov_Nord_Ab"
+  },
+  {
+    "original": "Hist-Sap Surge",
+    "string": "希斯特树液涌动",
+    "status": "TranslationComplete",
+    "form_id": "04000900|Provenance - Adamant.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Argonian_Ab"
+  },
+  {
+    "original": "Potions restore +20 Health; rain or water boosts speed and regen. Poison, Restoration, and flanking build 4 stacks into Corrosive Venom; below 30% Health purges debuffs and triples Health regen.",
+    "string": "药剂额外恢复 20 点生命；雨水或水域会提升速度与恢复。毒素、恢复系和侧翼攻击会积累 4 层以触发腐蚀毒液；生命低于 30% 时净化减益并使生命恢复速度提高至三倍。",
+    "status": "TranslationComplete",
+    "form_id": "04000900|Provenance - Adamant.esp",
+    "type": "SPEL DESC",
+    "index": null,
+    "editor_id": "Apo_Prov_Argonian_Ab"
+  },
+  {
+    "original": "Aetherial Resonance",
+    "string": "以太共振",
+    "status": "TranslationComplete",
+    "form_id": "04000980|Provenance - Adamant.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Altmer_Ab"
+  },
+  {
+    "original": "Grants +60 Magicka and scales spell power with current Magicka (+25% above 75%). Casts build 5 stacks; a 5-stack dual-cast, staff, or bound power attack triggers Convergence (+25% power, 40 Magicka).",
+    "string": "获得 +60 魔力，并依据当前魔力提升法术强度（高于 75% 时 +25%）。施法会积累 5 层；满 5 层时，双重施法、法杖攻击或凝聚武器重击会触发以太汇聚（威力 +25%，返还 40 魔力）。",
+    "status": "TranslationComplete",
+    "form_id": "04000980|Provenance - Adamant.esp",
+    "type": "SPEL DESC",
+    "index": null,
+    "editor_id": "Apo_Prov_Altmer_Ab"
+  },
+  {
+    "original": "Veloth's Flame",
+    "string": "维洛斯之焰",
+    "status": "TranslationComplete",
+    "form_id": "04000A00|Provenance - Adamant.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_Ab"
+  },
+  {
+    "original": "Sword and dagger strikes boost Fire and Illusion (+25% power, 15% cheaper) and build 3 Cinder-Edge stacks that shred resistance on cast. Once per fight when combat damage drops you to 20% Health, Veloth's Pyre consumes Cinder-Edge stacks to erupt in a volcanic shockwave.",
+    "string": "剑与匕首攻击会强化火焰与幻术系法术（威力 +25%，消耗降低 15%），并积累 3 层烬刃，在施法时消耗层数以削减抗性。每场战斗一次，当战斗伤害使你的生命降至 20% 时，维洛斯之焚会消耗烬刃层数，喷发为一道火山冲击波。",
+    "status": "TranslationComplete",
+    "form_id": "04000A00|Provenance - Adamant.esp",
+    "type": "SPEL DESC",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_Ab"
+  },
+  {
+    "original": "Rhythm of Jone and Jode",
+    "string": "乔恩与乔德之韵律",
+    "status": "TranslationComplete",
+    "form_id": "04000B00|Provenance - Adamant.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Khajiit_Ab"
+  },
+  {
+    "original": "Lockpicks never break; sneaking adds +15% speed and +35% sneak damage. Hits and dodges build 5 Lunar Rhythm stacks (+4% damage and crit; claws and daggers bleed), arming Artery Rend at 5 stacks.",
+    "string": "开锁器永不损坏；潜行时移动速度 +15%、潜行伤害 +35%。命中与闪避会最多积累 5 层月之韵律（每层伤害与暴击 +4%；利爪和匕首造成流血），5 层时解锁裂脉。",
+    "status": "TranslationComplete",
+    "form_id": "04000B00|Provenance - Adamant.esp",
+    "type": "SPEL DESC",
+    "index": null,
+    "editor_id": "Apo_Prov_Khajiit_Ab"
+  },
+  {
+    "original": "Prismatic Ward",
+    "string": "棱光结界",
+    "status": "TranslationComplete",
+    "form_id": "032DEA8B|Provenance - Adamant.esp",
+    "type": "PERK FULL",
+    "index": null,
+    "editor_id": "MAG_PrismaticWard"
+  },
+  {
+    "original": "Ward spells absorb Magicka from incoming spells.",
+    "string": "结界法术会从来袭法术中吸收魔力。",
+    "status": "TranslationComplete",
+    "form_id": "032DEA8B|Provenance - Adamant.esp",
+    "type": "PERK DESC",
+    "index": null,
+    "editor_id": "MAG_PrismaticWard"
+  },
+  {
+    "original": "Argonian",
+    "string": "阿尔贡",
+    "status": "TranslationComplete",
+    "form_id": "00013740|Provenance - Apprentice.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "ArgonianRace"
+  },
+  {
+    "original": "Swimming or fighting in the rain quickens and heals Argonians, beneficial potions restore Health, and poison, Restoration magic and flanking strikes build Hist-Sap Surge toward a corrosive venom, while near death the Hist purges toxins and floods them with healing. Their cold blood leaves them vulnerable to Frost and less helped by Stamina potions until mastered.",
+    "string": "游泳或在雨中战斗会加快阿尔贡人的行动并治疗他们；有益药剂可恢复生命；毒素、恢复系法术和侧翼攻击会积累希斯特树液涌动，导向腐蚀毒液；濒死时，希斯特会净化毒素并倾注治疗。他们的冷血使他们对寒霜脆弱，且耐力药剂的帮助较小，直至精通炼金术。",
+    "status": "TranslationComplete",
+    "form_id": "00013740|Provenance - Apprentice.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "ArgonianRace"
+  },
+  {
+    "original": "Breton",
+    "string": "布莱顿人",
+    "status": "TranslationComplete",
+    "form_id": "00013741|Provenance - Apprentice.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "BretonRace"
+  },
+  {
+    "original": "Bretons resist and absorb hostile magic, cast Conjuration cheaply and draw Magicka through their wards, and every spell they absorb or block builds Direnni Riposte toward a counter-seal that silences and drains the attacker. Physical armour serves them less and their weapons strike weaker when Magicka runs low, limits bypassed by bound weapons and Mage Armour or overcome through mastery.",
+    "string": "布莱顿人抵抗并吸收敌对魔法，以更低消耗施放召唤系法术，并通过结界汲取魔力；他们每吸收或格挡一个法术，都会积累迪伦尼还击，导向一记使攻击者沉默并汲取其魔力的反制封印。实体护甲对他们的作用较弱，且魔力低落时武器攻击也会变弱；这些限制可借凝聚武器与法师护甲绕过，或通过精通加以克服。",
+    "status": "TranslationComplete",
+    "form_id": "00013741|Provenance - Apprentice.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "BretonRace"
+  },
+  {
+    "original": "Dunmer",
+    "string": "丹莫",
+    "status": "TranslationComplete",
+    "form_id": "00013742|Provenance - Apprentice.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "DarkElfRace"
+  },
+  {
+    "original": "With a blade in hand, Dunmer Fire and Illusion spells grow stronger and cheaper, their strikes build Cinder-Edge to ignite the blade with Ash-Brand, and once per fight combat damage near death triggers Veloth's Pyre, consuming Cinder-Edge stacks to unleash a volcanic shockwave. Their bond to flame weakens their Frost and Shock magic and leaves them vulnerable to Frost until they master multi-elemental Destruction.",
+    "string": "手持利刃时，丹莫的火焰与幻术系法术更强大且消耗更低，其攻击会积累烬刃，以灰烬烙印点燃刀刃；每场战斗一次，濒死时受到的战斗伤害会触发维洛斯之焚，消耗烬刃层数释放一道火山冲击波。他们与火焰的羁绊会削弱其寒霜与闪电系法术，并使他们对寒霜脆弱，直至精通多元素毁灭系。",
+    "status": "TranslationComplete",
+    "form_id": "00013742|Provenance - Apprentice.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "DarkElfRace"
+  },
+  {
+    "original": "Altmer",
+    "string": "傲特莫",
+    "status": "TranslationComplete",
+    "form_id": "00013743|Provenance - Apprentice.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "HighElfRace"
+  },
+  {
+    "original": "The Altmer's deep Magicka reserves fuel spells that grow stronger the fuller their vessel, and steady casting builds Aetherial Resonance toward a supercharged dual-cast that refunds Magicka. Their radiant blood weakens their Magic Resistance and leaves them fragile when drained, a weakness eased by protective magic and overcome through Alteration mastery.",
+    "string": "傲特莫深厚的魔力储备为法术供能，其魔力容器越充盈，法术就越强；稳定施法会积累以太共振，导向一次返还魔力的超载双重施法。他们光辉的血脉会削弱其魔法抗性，并在魔力枯竭时使他们变得脆弱；这一弱点可借防护魔法缓解，并通过精通变化系加以克服。",
+    "status": "TranslationComplete",
+    "form_id": "00013743|Provenance - Apprentice.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "HighElfRace"
+  },
+  {
+    "original": "Imperial",
+    "string": "帝国人",
+    "status": "TranslationComplete",
+    "form_id": "00013744|Provenance - Apprentice.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "ImperialRace"
+  },
+  {
+    "original": "Imperials strike harder with swords, spears and crossbows while healthy, reflect melee damage when blocking, and build Legion Discipline toward a Commanding Riposte that breaks the enemy's guard and rallies allies. Legion rationing weakens potions taken while healthy, and their sneak attacks and bow draws suffer until they train in covert warfare.",
+    "string": "帝国人在健康时使用剑、矛和弩攻击伤害更高，格挡时反弹近战伤害，并积累军团纪律以发动统御还击，击碎敌人的守势并鼓舞盟友。军团配给制会削弱健康时使用的药剂效果；在受训于隐蔽战法之前，他们的潜行攻击和拉弓都会受到影响。",
+    "status": "TranslationComplete",
+    "form_id": "00013744|Provenance - Apprentice.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "ImperialRace"
+  },
+  {
+    "original": "Khajiit",
+    "string": "卡吉特",
+    "status": "TranslationComplete",
+    "form_id": "00013745|Provenance - Apprentice.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "KhajiitRace"
+  },
+  {
+    "original": "In shadow, Jone quickens the Khajiit's step and sharpens their sneak attacks; in open combat, Jode's fury builds Lunar Rhythm from claw and blade, leaving bleeding foes open to a devastating Artery Rend. Heavy Armour protects them less, slows their Stamina and leaves them more vulnerable to power attacks until they adapt.",
+    "string": "在暗影中，乔恩会加快卡吉特人的步伐并强化其潜行攻击；在正面战斗中，乔德的怒火会从利爪与刀刃中积累月之韵律，使流血的敌人暴露在毁灭性的裂脉之下。重甲对他们的保护较弱，会拖慢其耐力恢复，并使他们更容易受到重击伤害，直至他们适应。",
+    "status": "TranslationComplete",
+    "form_id": "00013745|Provenance - Apprentice.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "KhajiitRace"
+  },
+  {
+    "original": "Nord",
+    "string": "诺德人",
+    "status": "TranslationComplete",
+    "form_id": "00013746|Provenance - Apprentice.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "NordRace"
+  },
+  {
+    "original": "Nords carry the courage of Skyrim's ancient heroes: power attacks, bashes and Shouts build Sovngarde's Mettle, their Shouts hit harder and last longer, kills shorten a recovering Voice, and once per battle a brush with death restores Stamina and empowers heavy power attacks. Until battle warms their blood, they take more damage at full Health, do not regenerate Health while healthy, and resist magic poorly.",
+    "string": "诺德人承袭了天际古代英雄的勇气：重击、猛击和龙吼会积累松加德之勇；他们的龙吼更强且持续更久；在吐目恢复期间击杀敌人会缩短冷却；每场战斗一次，濒死经历会恢复耐力并强化重型重击。在战斗让他们的血液沸腾之前，他们在满生命值时承受更多伤害，健康时不会自然恢复生命，且魔法抗性较差。",
+    "status": "TranslationComplete",
+    "form_id": "00013746|Provenance - Apprentice.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "NordRace"
+  },
+  {
+    "original": "Orc",
+    "string": "兽人",
+    "status": "TranslationComplete",
+    "form_id": "00013747|Provenance - Apprentice.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "OrcRace"
+  },
+  {
+    "original": "Every blow landed or suffered builds Oath-Forged fury, raising melee damage and feeding Bloodthirst, which drains life from living foes and, when wounded, tears back missing Health in a single power attack, while Heavy Armour serves them better and costs less Stamina to fight in. Healing magic mends them poorly and non-combat spells cost more until they master Restoration.",
+    "string": "每次命中或承受打击都会积累誓铸之怒，提高近战伤害并滋养嗜血；嗜血会从活体敌人身上汲取生命，且在你受伤时，一次重击可夺回已损失的生命。同时，重甲对他们更有效，穿着重甲战斗消耗的耐力也更少。治疗法术对他们的疗效较差，非战斗法术消耗更高，直至精通恢复系。",
+    "status": "TranslationComplete",
+    "form_id": "00013747|Provenance - Apprentice.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "OrcRace"
+  },
+  {
+    "original": "Redguard",
+    "string": "红卫人",
+    "status": "TranslationComplete",
+    "form_id": "00013748|Provenance - Apprentice.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "RedguardRace"
+  },
+  {
+    "original": "With a sword in hand, Redguards evade blows, strike critically more often and dodge for less, and a quick flurry of strikes or dodges awakens the Shehai, wreathing their blades in spirit-fire. Enclosed Heavy Armour leaves them more vulnerable to spells, and Conjuration and Illusion cost more until mastered.",
+    "string": "手持剑时，红卫人能够闪避攻击、更频繁地造成暴击，且闪避消耗更低；一连串快速攻击或闪避会唤醒舍海，以灵焰环绕其刀刃。封闭式重甲会使他们更容易受到法术伤害，且召唤系与幻术系法术消耗更高，直至精通这两系。",
+    "status": "TranslationComplete",
+    "form_id": "00013748|Provenance - Apprentice.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "RedguardRace"
+  },
+  {
+    "original": "Bosmer",
+    "string": "波斯莫",
+    "status": "TranslationComplete",
+    "form_id": "00013749|Provenance - Apprentice.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "WoodElfRace"
+  },
+  {
+    "original": "Consecutive arrow hits build the Green Pact's cadence and brand prey with the Mark of the Horn, stripping armour and slowing it, and closing in on marked prey turns the hunt into a deadly pounce. Against unmarked foes their melee strikes are weaker until mastered, and the Green Pact forbids them to harvest plants or wood.",
+    "string": "连续箭矢命中会积累绿约的韵律，并以号角印记标记猎物，削减其护甲并使其减速；逼近被标记的猎物时，狩猎将化作致命的扑击。面对未被标记的敌人，他们的近战攻击会较弱，直至精通近战；此外，绿约禁止他们采集植物或砍伐木材。",
+    "status": "TranslationComplete",
+    "form_id": "00013749|Provenance - Apprentice.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "WoodElfRace"
+  },
+  {
+    "original": "Nord",
+    "string": "诺德人",
+    "status": "TranslationComplete",
+    "form_id": "00088794|Provenance - Apprentice.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "NordRaceVampire"
+  },
+  {
+    "original": "Nords carry the courage of Skyrim's ancient heroes: power attacks, bashes and Shouts build Sovngarde's Mettle, their Shouts hit harder and last longer, kills shorten a recovering Voice, and once per battle a brush with death restores Stamina and empowers heavy power attacks. Until battle warms their blood, they take more damage at full Health, do not regenerate Health while healthy, and resist magic poorly.",
+    "string": "诺德人承袭了天际古代英雄的勇气：重击、猛击和龙吼会积累松加德之勇；他们的龙吼更强且持续更久；在吐目恢复期间击杀敌人会缩短冷却；每场战斗一次，濒死经历会恢复耐力并强化重型重击。在战斗让他们的血液沸腾之前，他们在满生命值时承受更多伤害，健康时不会自然恢复生命，且魔法抗性较差。",
+    "status": "TranslationComplete",
+    "form_id": "00088794|Provenance - Apprentice.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "NordRaceVampire"
+  },
+  {
+    "original": "Argonian",
+    "string": "阿尔贡",
+    "status": "TranslationComplete",
+    "form_id": "0008883A|Provenance - Apprentice.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "ArgonianRaceVampire"
+  },
+  {
+    "original": "Swimming or fighting in the rain quickens and heals Argonians, beneficial potions restore Health, and poison, Restoration magic and flanking strikes build Hist-Sap Surge toward a corrosive venom, while near death the Hist purges toxins and floods them with healing. Their cold blood leaves them vulnerable to Frost and less helped by Stamina potions until mastered.",
+    "string": "游泳或在雨中战斗会加快阿尔贡人的行动并治疗他们；有益药剂可恢复生命；毒素、恢复系法术和侧翼攻击会积累希斯特树液涌动，导向腐蚀毒液；濒死时，希斯特会净化毒素并倾注治疗。他们的冷血使他们对寒霜脆弱，且耐力药剂的帮助较小，直至精通炼金术。",
+    "status": "TranslationComplete",
+    "form_id": "0008883A|Provenance - Apprentice.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "ArgonianRaceVampire"
+  },
+  {
+    "original": "Breton",
+    "string": "布莱顿人",
+    "status": "TranslationComplete",
+    "form_id": "0008883C|Provenance - Apprentice.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "BretonRaceVampire"
+  },
+  {
+    "original": "Bretons resist and absorb hostile magic, cast Conjuration cheaply and draw Magicka through their wards, and every spell they absorb or block builds Direnni Riposte toward a counter-seal that silences and drains the attacker. Physical armour serves them less and their weapons strike weaker when Magicka runs low, limits bypassed by bound weapons and Mage Armour or overcome through mastery.",
+    "string": "布莱顿人抵抗并吸收敌对魔法，以更低消耗施放召唤系法术，并通过结界汲取魔力；他们每吸收或格挡一个法术，都会积累迪伦尼还击，导向一记使攻击者沉默并汲取其魔力的反制封印。实体护甲对他们的作用较弱，且魔力低落时武器攻击也会变弱；这些限制可借凝聚武器与法师护甲绕过，或通过精通加以克服。",
+    "status": "TranslationComplete",
+    "form_id": "0008883C|Provenance - Apprentice.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "BretonRaceVampire"
+  },
+  {
+    "original": "Dunmer",
+    "string": "丹莫",
+    "status": "TranslationComplete",
+    "form_id": "0008883D|Provenance - Apprentice.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "DarkElfRaceVampire"
+  },
+  {
+    "original": "With a blade in hand, Dunmer Fire and Illusion spells grow stronger and cheaper, their strikes build Cinder-Edge to ignite the blade with Ash-Brand, and once per fight combat damage near death triggers Veloth's Pyre, consuming Cinder-Edge stacks to unleash a volcanic shockwave. Their bond to flame weakens their Frost and Shock magic and leaves them vulnerable to Frost until they master multi-elemental Destruction.",
+    "string": "手持利刃时，丹莫的火焰与幻术系法术更强大且消耗更低，其攻击会积累烬刃，以灰烬烙印点燃刀刃；每场战斗一次，濒死时受到的战斗伤害会触发维洛斯之焚，消耗烬刃层数释放一道火山冲击波。他们与火焰的羁绊会削弱其寒霜与闪电系法术，并使他们对寒霜脆弱，直至精通多元素毁灭系。",
+    "status": "TranslationComplete",
+    "form_id": "0008883D|Provenance - Apprentice.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "DarkElfRaceVampire"
+  },
+  {
+    "original": "Altmer",
+    "string": "傲特莫",
+    "status": "TranslationComplete",
+    "form_id": "00088840|Provenance - Apprentice.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "HighElfRaceVampire"
+  },
+  {
+    "original": "The Altmer's deep Magicka reserves fuel spells that grow stronger the fuller their vessel, and steady casting builds Aetherial Resonance toward a supercharged dual-cast that refunds Magicka. Their radiant blood weakens their Magic Resistance and leaves them fragile when drained, a weakness eased by protective magic and overcome through Alteration mastery.",
+    "string": "傲特莫深厚的魔力储备为法术供能，其魔力容器越充盈，法术就越强；稳定施法会积累以太共振，导向一次返还魔力的超载双重施法。他们光辉的血脉会削弱其魔法抗性，并在魔力枯竭时使他们变得脆弱；这一弱点可借防护魔法缓解，并通过精通变化系加以克服。",
+    "status": "TranslationComplete",
+    "form_id": "00088840|Provenance - Apprentice.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "HighElfRaceVampire"
+  },
+  {
+    "original": "Imperial",
+    "string": "帝国人",
+    "status": "TranslationComplete",
+    "form_id": "00088844|Provenance - Apprentice.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "ImperialRaceVampire"
+  },
+  {
+    "original": "Imperials strike harder with swords, spears and crossbows while healthy, reflect melee damage when blocking, and build Legion Discipline toward a Commanding Riposte that breaks the enemy's guard and rallies allies. Legion rationing weakens potions taken while healthy, and their sneak attacks and bow draws suffer until they train in covert warfare.",
+    "string": "帝国人在健康时使用剑、矛和弩攻击伤害更高，格挡时反弹近战伤害，并积累军团纪律以发动统御还击，击碎敌人的守势并鼓舞盟友。军团配给制会削弱健康时使用的药剂效果；在受训于隐蔽战法之前，他们的潜行攻击和拉弓都会受到影响。",
+    "status": "TranslationComplete",
+    "form_id": "00088844|Provenance - Apprentice.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "ImperialRaceVampire"
+  },
+  {
+    "original": "Khajiit",
+    "string": "卡吉特",
+    "status": "TranslationComplete",
+    "form_id": "00088845|Provenance - Apprentice.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "KhajiitRaceVampire"
+  },
+  {
+    "original": "In shadow, Jone quickens the Khajiit's step and sharpens their sneak attacks; in open combat, Jode's fury builds Lunar Rhythm from claw and blade, leaving bleeding foes open to a devastating Artery Rend. Heavy Armour protects them less, slows their Stamina and leaves them more vulnerable to power attacks until they adapt.",
+    "string": "在暗影中，乔恩会加快卡吉特人的步伐并强化其潜行攻击；在正面战斗中，乔德的怒火会从利爪与刀刃中积累月之韵律，使流血的敌人暴露在毁灭性的裂脉之下。重甲对他们的保护较弱，会拖慢其耐力恢复，并使他们更容易受到重击伤害，直至他们适应。",
+    "status": "TranslationComplete",
+    "form_id": "00088845|Provenance - Apprentice.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "KhajiitRaceVampire"
+  },
+  {
+    "original": "Redguard",
+    "string": "红卫人",
+    "status": "TranslationComplete",
+    "form_id": "00088846|Provenance - Apprentice.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "RedguardRaceVampire"
+  },
+  {
+    "original": "With a sword in hand, Redguards evade blows, strike critically more often and dodge for less, and a quick flurry of strikes or dodges awakens the Shehai, wreathing their blades in spirit-fire. Enclosed Heavy Armour leaves them more vulnerable to spells, and Conjuration and Illusion cost more until mastered.",
+    "string": "手持剑时，红卫人能够闪避攻击、更频繁地造成暴击，且闪避消耗更低；一连串快速攻击或闪避会唤醒舍海，以灵焰环绕其刀刃。封闭式重甲会使他们更容易受到法术伤害，且召唤系与幻术系法术消耗更高，直至精通这两系。",
+    "status": "TranslationComplete",
+    "form_id": "00088846|Provenance - Apprentice.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "RedguardRaceVampire"
+  },
+  {
+    "original": "Bosmer",
+    "string": "波斯莫",
+    "status": "TranslationComplete",
+    "form_id": "00088884|Provenance - Apprentice.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "WoodElfRaceVampire"
+  },
+  {
+    "original": "Consecutive arrow hits build the Green Pact's cadence and brand prey with the Mark of the Horn, stripping armour and slowing it, and closing in on marked prey turns the hunt into a deadly pounce. Against unmarked foes their melee strikes are weaker until mastered, and the Green Pact forbids them to harvest plants or wood.",
+    "string": "连续箭矢命中会积累绿约的韵律，并以号角印记标记猎物，削减其护甲并使其减速；逼近被标记的猎物时，狩猎将化作致命的扑击。面对未被标记的敌人，他们的近战攻击会较弱，直至精通近战；此外，绿约禁止他们采集植物或砍伐木材。",
+    "status": "TranslationComplete",
+    "form_id": "00088884|Provenance - Apprentice.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "WoodElfRaceVampire"
+  },
+  {
+    "original": "Orc",
+    "string": "兽人",
+    "status": "TranslationComplete",
+    "form_id": "000A82B9|Provenance - Apprentice.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "OrcRaceVampire"
+  },
+  {
+    "original": "Every blow landed or suffered builds Oath-Forged fury, raising melee damage and feeding Bloodthirst, which drains life from living foes and, when wounded, tears back missing Health in a single power attack, while Heavy Armour serves them better and costs less Stamina to fight in. Healing magic mends them poorly and non-combat spells cost more until they master Restoration.",
+    "string": "每次命中或承受打击都会积累誓铸之怒，提高近战伤害并滋养嗜血；嗜血会从活体敌人身上汲取生命，且在你受伤时，一次重击可夺回已损失的生命。同时，重甲对他们更有效，穿着重甲战斗消耗的耐力也更少。治疗法术对他们的疗效较差，非战斗法术消耗更高，直至精通恢复系。",
+    "status": "TranslationComplete",
+    "form_id": "000A82B9|Provenance - Apprentice.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "OrcRaceVampire"
+  },
+  {
+    "original": "Versatile",
+    "string": "多面手",
+    "status": "TranslationComplete",
+    "form_id": "04000197|Provenance - Apprentice.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "MAG_TraitVersatileEffect01"
+  },
+  {
+    "original": "Your Health, Magicka, and Stamina are increased by <50>. ",
+    "string": "你的生命、魔力和耐力提高 <50>。 ",
+    "status": "TranslationComplete",
+    "form_id": "04000197|Provenance - Apprentice.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "MAG_TraitVersatileEffect01"
+  },
+  {
+    "original": "Argonian",
+    "string": "阿尔贡",
+    "status": "TranslationComplete",
+    "form_id": "040000AC|Provenance - Apprentice.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "MAG_RaceArgonianCorrector"
+  },
+  {
+    "original": "Breton",
+    "string": "布莱顿人",
+    "status": "TranslationComplete",
+    "form_id": "040000AD|Provenance - Apprentice.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "MAG_RaceBretonCorrector"
+  },
+  {
+    "original": "Dark Elf",
+    "string": "暗精灵",
+    "status": "TranslationComplete",
+    "form_id": "040000AE|Provenance - Apprentice.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "MAG_RaceDarkElfCorrector"
+  },
+  {
+    "original": "High Elf",
+    "string": "高精灵",
+    "status": "TranslationComplete",
+    "form_id": "040000AF|Provenance - Apprentice.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "MAG_RaceHighElfCorrector"
+  },
+  {
+    "original": "Imperial",
+    "string": "帝国人",
+    "status": "TranslationComplete",
+    "form_id": "040000B0|Provenance - Apprentice.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "MAG_RaceImperialCorrector"
+  },
+  {
+    "original": "Khajiit",
+    "string": "卡吉特",
+    "status": "TranslationComplete",
+    "form_id": "040000B1|Provenance - Apprentice.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "MAG_RaceKhajiitCorrector"
+  },
+  {
+    "original": "Nord",
+    "string": "诺德人",
+    "status": "TranslationComplete",
+    "form_id": "040000B2|Provenance - Apprentice.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "MAG_RaceNordCorrector"
+  },
+  {
+    "original": "Redguard",
+    "string": "红卫人",
+    "status": "TranslationComplete",
+    "form_id": "040000B4|Provenance - Apprentice.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "MAG_RaceRedguardCorrector"
+  },
+  {
+    "original": "Versatile",
+    "string": "多面手",
+    "status": "TranslationComplete",
+    "form_id": "0400019B|Provenance - Apprentice.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "MAG_TraitVersatileAbility"
+  },
+  {
+    "original": "Sovngarde's Mettle",
+    "string": "松加德之勇",
+    "status": "TranslationComplete",
+    "form_id": "05000880|Provenance - Apprentice.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Nord_Ab"
+  },
+  {
+    "original": "Deal +15% damage to Mer; Shouts are +15% stronger, and cooldown kills cut recovery by 33%. Power attacks, bashes, and Shouts build Mettle stacks; below 30% Health restores 140 Stamina and buffs 2H power attacks.",
+    "string": "对精灵造成 +15% 伤害；龙吼威力 +15%，冷却期间击杀会缩短 33% 恢复时间。重击、猛击和龙吼会积累松加德之勇层数；生命低于 30% 时恢复 140 耐力并强化双手武器重击。",
+    "status": "TranslationComplete",
+    "form_id": "05000880|Provenance - Apprentice.esp",
+    "type": "SPEL DESC",
+    "index": null,
+    "editor_id": "Apo_Prov_Nord_Ab"
+  },
+  {
+    "original": "Hist-Sap Surge",
+    "string": "希斯特树液涌动",
+    "status": "TranslationComplete",
+    "form_id": "05000900|Provenance - Apprentice.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Argonian_Ab"
+  },
+  {
+    "original": "Potions restore +20 Health; rain or water boosts speed and regen. Poison, Restoration, and flanking build 4 stacks into Corrosive Venom; below 30% Health purges debuffs and triples Health regen.",
+    "string": "药剂额外恢复 20 点生命；雨水或水域会提升速度与恢复。毒素、恢复系和侧翼攻击会积累 4 层以触发腐蚀毒液；生命低于 30% 时净化减益并使生命恢复速度提高至三倍。",
+    "status": "TranslationComplete",
+    "form_id": "05000900|Provenance - Apprentice.esp",
+    "type": "SPEL DESC",
+    "index": null,
+    "editor_id": "Apo_Prov_Argonian_Ab"
+  },
+  {
+    "original": "Aetherial Resonance",
+    "string": "以太共振",
+    "status": "TranslationComplete",
+    "form_id": "05000980|Provenance - Apprentice.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Altmer_Ab"
+  },
+  {
+    "original": "Grants +60 Magicka and scales spell power with current Magicka (+25% above 75%). Casts build 5 stacks; a 5-stack dual-cast, staff, or bound power attack triggers Convergence (+25% power, 40 Magicka).",
+    "string": "获得 +60 魔力，并依据当前魔力提升法术强度（高于 75% 时 +25%）。施法会积累 5 层；满 5 层时，双重施法、法杖攻击或凝聚武器重击会触发以太汇聚（威力 +25%，返还 40 魔力）。",
+    "status": "TranslationComplete",
+    "form_id": "05000980|Provenance - Apprentice.esp",
+    "type": "SPEL DESC",
+    "index": null,
+    "editor_id": "Apo_Prov_Altmer_Ab"
+  },
+  {
+    "original": "Veloth's Flame",
+    "string": "维洛斯之焰",
+    "status": "TranslationComplete",
+    "form_id": "05000A00|Provenance - Apprentice.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_Ab"
+  },
+  {
+    "original": "Sword and dagger strikes boost Fire and Illusion (+25% power, 15% cheaper) and build 3 Cinder-Edge stacks that shred resistance on cast. Once per fight when combat damage drops you to 20% Health, Veloth's Pyre consumes Cinder-Edge stacks to erupt in a volcanic shockwave.",
+    "string": "剑与匕首攻击会强化火焰与幻术系法术（威力 +25%，消耗降低 15%），并积累 3 层烬刃，在施法时消耗层数以削减抗性。每场战斗一次，当战斗伤害使你的生命降至 20% 时，维洛斯之焚会消耗烬刃层数，喷发为一道火山冲击波。",
+    "status": "TranslationComplete",
+    "form_id": "05000A00|Provenance - Apprentice.esp",
+    "type": "SPEL DESC",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_Ab"
+  },
+  {
+    "original": "Legion Discipline",
+    "string": "军团纪律",
+    "status": "TranslationComplete",
+    "form_id": "05000A80|Provenance - Apprentice.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Imperial_Ab"
+  },
+  {
+    "original": "Above 70% Health, swords, greatswords, spears, and crossbows deal +15% damage and blocks reflect 10%. Blocks, bashes, and counters stack Block and damage (up to 5); 5 stacks arm Commanding Riposte.",
+    "string": "生命高于 70% 时，剑、巨剑、矛和弩造成 +15% 伤害，格挡可反弹 10% 伤害。格挡、猛击和反击会叠加格挡与伤害（最多 5 层）；5 层时解锁统御还击。",
+    "status": "TranslationComplete",
+    "form_id": "05000A80|Provenance - Apprentice.esp",
+    "type": "SPEL DESC",
+    "index": null,
+    "editor_id": "Apo_Prov_Imperial_Ab"
+  },
+  {
+    "original": "Rhythm of Jone and Jode",
+    "string": "乔恩与乔德之韵律",
+    "status": "TranslationComplete",
+    "form_id": "05000B00|Provenance - Apprentice.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Khajiit_Ab"
+  },
+  {
+    "original": "Lockpicks never break; sneaking adds +15% speed and +35% sneak damage. Hits and dodges build 5 Lunar Rhythm stacks (+4% damage and crit; claws and daggers bleed), arming Artery Rend at 5 stacks.",
+    "string": "开锁器永不损坏；潜行时移动速度 +15%、潜行伤害 +35%。命中与闪避会最多积累 5 层月之韵律（每层伤害与暴击 +4%；利爪和匕首造成流血），5 层时解锁裂脉。",
+    "status": "TranslationComplete",
+    "form_id": "05000B00|Provenance - Apprentice.esp",
+    "type": "SPEL DESC",
+    "index": null,
+    "editor_id": "Apo_Prov_Khajiit_Ab"
+  },
+  {
+    "original": "Direnni Riposte",
+    "string": "迪伦尼还击",
+    "status": "TranslationComplete",
+    "form_id": "05000B80|Provenance - Apprentice.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Breton_Ab"
+  },
+  {
+    "original": "Conjuration costs 25% less and Wards absorb 50% of spell Magicka. Absorbing or blocking magic builds up to 3 stacks (+8% spell and bound power); 3 stacks arm Lion's Counter-Seal to drain and silence.",
+    "string": "召唤系消耗降低 25%，结界可吸收法术 50% 的魔力。吸收或格挡魔法会积累最多 3 层（法术与凝聚武器威力 +8%）；3 层时解锁雄狮反制封印，用以汲取并沉默。",
+    "status": "TranslationComplete",
+    "form_id": "05000B80|Provenance - Apprentice.esp",
+    "type": "SPEL DESC",
+    "index": null,
+    "editor_id": "Apo_Prov_Breton_Ab"
+  },
+  {
+    "original": "Oath-Forged",
+    "string": "誓铸",
+    "status": "TranslationComplete",
+    "form_id": "05000C00|Provenance - Apprentice.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Orsimer_Ab"
+  },
+  {
+    "original": "Grants +10% Heavy Armour and 15% cheaper power attacks. Melee hits leech Health and build 6 stacks (+4% damage); below 70% Health, resist stagger and spend stacks on power attacks to heal.",
+    "string": "获得 +10% 重甲效果，重击消耗降低 15%。近战命中会汲取生命并最多积累 6 层（每层伤害 +4%）；生命低于 70% 时免疫失衡，并可在重击时消耗层数治疗。",
+    "status": "TranslationComplete",
+    "form_id": "05000C00|Provenance - Apprentice.esp",
+    "type": "SPEL DESC",
+    "index": null,
+    "editor_id": "Apo_Prov_Orsimer_Ab"
+  },
+  {
+    "original": "Ansei's Gambit",
+    "string": "安赛的赌注",
+    "status": "TranslationComplete",
+    "form_id": "05000C80|Provenance - Apprentice.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Redguard_Ab"
+  },
+  {
+    "original": "Sword dueling stances grant 10% melee evasion and 25% cheaper dodges. Three rapid strikes, bashes, or dodges awaken the Shehai for 5s: +15% attack damage, +15% crit chance, and 35% armour penetration.",
+    "string": "剑术决斗架势提供 10% 近战闪避，并使闪避消耗降低 25%。三次快速攻击、猛击或闪避会唤醒舍海 5 秒：攻击伤害 +15%，暴击几率 +15%，护甲穿透 +35%。",
+    "status": "TranslationComplete",
+    "form_id": "05000C80|Provenance - Apprentice.esp",
+    "type": "SPEL DESC",
+    "index": null,
+    "editor_id": "Apo_Prov_Redguard_Ab"
+  },
+  {
+    "original": "Green Pact",
+    "string": "绿约",
+    "status": "TranslationComplete",
+    "form_id": "05000D00|Provenance - Apprentice.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Bosmer_Ab"
+  },
+  {
+    "original": "Arrow hits build 4 stacks (+6% bow damage) and mark prey (-75 Armour, -15% speed), boosting melee follow-ups by +15%. Bound by the Green Pact against plant food, flora harvesting, and woodcutting.",
+    "string": "箭矢命中会积累层数（每层弓伤害 +6%，最多 4 层），并以印记标记猎物（护甲值 -75，速度 -15%），同时使后续近战攻击提高 +15%。受绿约约束，不得食用植物性食物、采集植物或砍伐木材。",
+    "status": "TranslationComplete",
+    "form_id": "05000D00|Provenance - Apprentice.esp",
+    "type": "SPEL DESC",
+    "index": null,
+    "editor_id": "Apo_Prov_Bosmer_Ab"
+  },
+  {
+    "original": "Imperial Perk",
+    "string": "帝国人专长",
+    "status": "TranslationComplete",
+    "form_id": "0400011E|Provenance - Apprentice.esp",
+    "type": "PERK FULL",
+    "index": null,
+    "editor_id": "MAG_RaceImperialPerkNPC"
+  },
+  {
+    "original": "Vampiric Bloodline",
+    "string": "吸血鬼血统",
+    "status": "TranslationComplete",
+    "form_id": "000F5B54|Provenance - Scion.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "MAG_VampireRacials"
+  },
+  {
+    "original": "The Hist's ancient roots bind Argonians to marsh, venom, and survival. Swimming or fighting in the rain quickens their step and recovery, poisons and Restoration magic build Hist-Sap Surge toward a corrosive venom, and near death the Hist purges toxins and floods them with healing. Their cold blood leaves them vulnerable to frost and less helped by Stamina potions until mastered.",
+    "string": "希斯特古老的根系将阿尔贡人与沼泽、毒素和生存相连。游泳或在雨中战斗会加快他们的步伐与恢复；毒素与恢复系法术会积累希斯特树液涌动，导向腐蚀毒液；濒死时，希斯特会净化毒素并倾注治疗。他们的冷血使他们对寒霜脆弱，且耐力药剂的帮助较小，直至精通炼金术。",
+    "status": "TranslationComplete",
+    "form_id": "00104ABE|Provenance - Disable Racial Load Screens.esp",
+    "type": "LSCR DESC",
+    "index": null,
+    "editor_id": "RacialPowersArgonian"
+  },
+  {
+    "original": "Bretons resist and absorb hostile magic, cast Conjuration cheaply and draw Magicka through their wards, and every spell they absorb or block builds Direnni Riposte toward a counter-seal that silences and drains the attacker. Physical armour serves them less and their weapons strike weaker when Magicka runs low, limits bypassed by bound weapons and Mage Armour or overcome through mastery.",
+    "string": "布莱顿人抵抗并吸收敌对魔法，以更低消耗施放召唤系法术，并通过结界汲取魔力；他们每吸收或格挡一个法术，都会积累迪伦尼还击，导向一记使攻击者沉默并汲取其魔力的反制封印。实体护甲对他们的作用较弱，且魔力低落时武器攻击也会变弱；这些限制可借凝聚武器与法师护甲绕过，或通过精通加以克服。",
+    "status": "TranslationComplete",
+    "form_id": "00104ABF|Provenance - Disable Racial Load Screens.esp",
+    "type": "LSCR DESC",
+    "index": null,
+    "editor_id": "RacialPowersBreton"
+  },
+  {
+    "original": "With a blade in hand, Dunmer Fire and Illusion spells grow stronger and cheaper, their strikes build Cinder-Edge to ignite the blade with Ash-Brand, and once per fight combat damage near death triggers Veloth's Pyre, consuming Cinder-Edge stacks to unleash a volcanic shockwave. Their bond to flame weakens their Frost and Shock magic and leaves them vulnerable to Frost until they master multi-elemental Destruction.",
+    "string": "手持利刃时，丹莫的火焰与幻术系法术更强大且消耗更低，其攻击会积累烬刃，以灰烬烙印点燃刀刃；每场战斗一次，濒死时受到的战斗伤害会触发维洛斯之焚，消耗烬刃层数释放一道火山冲击波。他们与火焰的羁绊会削弱其寒霜与闪电系法术，并使他们对寒霜脆弱，直至精通多元素毁灭系。",
+    "status": "TranslationComplete",
+    "form_id": "00104AC0|Provenance - Disable Racial Load Screens.esp",
+    "type": "LSCR DESC",
+    "index": null,
+    "editor_id": "RacialPowersDarkElf"
+  },
+  {
+    "original": "The Altmer carry a deep +60 Magicka vessel whose fullness governs their spell power, and steady casting builds Aetherial Resonance toward a supercharged dual-cast that refunds Magicka. Their radiant blood weakens their Magic Resistance and leaves them fragile when drained, a vulnerability eased by Flesh spells or Wards and overcome through Alteration mastery.",
+    "string": "傲特莫拥有深厚的 +60 魔力容器，其充盈程度决定法术强度；稳定施法会积累以太共振，导向一次返还魔力的超载双重施法。他们光辉的血脉会削弱魔法抗性，并在魔力枯竭时使他们脆弱；这一弱点可由血肉法术或结界缓解，并通过精通变化系克服。",
+    "status": "TranslationComplete",
+    "form_id": "00104AC1|Provenance - Disable Racial Load Screens.esp",
+    "type": "LSCR DESC",
+    "index": null,
+    "editor_id": "RacialPowersHighElf"
+  },
+  {
+    "original": "In shadow, Jone quickens the Khajiit's step and sharpens their sneak attacks; in open combat, Jode's fury builds Lunar Rhythm from claw and blade, leaving bleeding foes open to a devastating Artery Rend. Heavy Armour protects them less, slows their Stamina and leaves them more vulnerable to power attacks until they adapt.",
+    "string": "在暗影中，乔恩会加快卡吉特人的步伐并强化其潜行攻击；在正面战斗中，乔德的怒火会从利爪与刀刃中积累月之韵律，使流血的敌人暴露在毁灭性的裂脉之下。重甲对他们的保护较弱，会拖慢其耐力恢复，并使他们更容易受到重击伤害，直至他们适应。",
+    "status": "TranslationComplete",
+    "form_id": "00104AC2|Provenance - Disable Racial Load Screens.esp",
+    "type": "LSCR DESC",
+    "index": null,
+    "editor_id": "RacialPowersKhajiit"
+  },
+  {
+    "original": "Nords carry the courage of Skyrim's ancient heroes. Power attacks, bashes and Shouts build Sovngarde's Mettle, and a Nord brought low surges back once per battle. Until the first blows warm their blood, though, they take more harm at full health, their wounds do not mend while they stand hale, and magic bites deeper.",
+    "string": "诺德人承袭了天际古代英雄的勇气。重击、猛击和龙吼会积累松加德之勇，诺德人濒死时每场战斗可爆发复苏一次。然而，在第一击温暖他们的血液之前，他们在满生命值时承受更多伤害，健康时伤口不会愈合，且魔法伤害更深。",
+    "status": "TranslationComplete",
+    "form_id": "00104AC3|Provenance - Disable Racial Load Screens.esp",
+    "type": "LSCR DESC",
+    "index": null,
+    "editor_id": "RacialPowersNord"
+  },
+  {
+    "original": "Every blow landed or suffered builds Oath-Forged fury, raising melee damage and feeding Bloodthirst, which drains life from living foes and, when wounded, tears back missing Health in a single power attack, while Heavy Armour serves them better and costs less Stamina to fight in. Healing magic mends them poorly and non-combat spells cost more until they master Restoration.",
+    "string": "每次命中或承受打击都会积累誓铸之怒，提高近战伤害并滋养嗜血；嗜血会从活体敌人身上汲取生命，且在你受伤时，一次重击可夺回已损失的生命。同时，重甲对他们更有效，穿着重甲战斗消耗的耐力也更少。治疗法术对他们的疗效较差，非战斗法术消耗更高，直至精通恢复系。",
+    "status": "TranslationComplete",
+    "form_id": "00104AC4|Provenance - Disable Racial Load Screens.esp",
+    "type": "LSCR DESC",
+    "index": null,
+    "editor_id": "RacialPowersOrc"
+  },
+  {
+    "original": "With a sword in hand, Redguards evade blows, strike critically more often and dodge for less, and a quick flurry of strikes or dodges awakens the Shehai, wreathing their blades in spirit-fire. Enclosed Heavy Armour leaves them more vulnerable to spells, and Conjuration and Illusion cost more until mastered.",
+    "string": "手持剑时，红卫人能够闪避攻击、更频繁地造成暴击，且闪避消耗更低；一连串快速攻击或闪避会唤醒舍海，以灵焰环绕其刀刃。封闭式重甲会使他们更容易受到法术伤害，且召唤系与幻术系法术消耗更高，直至精通这两系。",
+    "status": "TranslationComplete",
+    "form_id": "00104AC5|Provenance - Disable Racial Load Screens.esp",
+    "type": "LSCR DESC",
+    "index": null,
+    "editor_id": "RacialPowersRedguard"
+  },
+  {
+    "original": "Consecutive arrow hits build the Green Pact's cadence and brand prey with the Mark of the Horn, stripping armour and slowing it, and closing in on marked prey turns the hunt into a deadly pounce. Against unmarked foes their melee strikes are weaker until mastered, and the Green Pact forbids them to harvest plants or wood.",
+    "string": "连续箭矢命中会积累绿约的韵律，并以号角印记标记猎物，削减其护甲并使其减速；逼近被标记的猎物时，狩猎将化作致命的扑击。面对未被标记的敌人，他们的近战攻击会较弱，直至精通近战；此外，绿约禁止他们采集植物或砍伐木材。",
+    "status": "TranslationComplete",
+    "form_id": "00104AC6|Provenance - Disable Racial Load Screens.esp",
+    "type": "LSCR DESC",
+    "index": null,
+    "editor_id": "RacialPowersWoodElf"
+  },
+  {
+    "original": "Imperials strike harder with swords, spears and crossbows while healthy, reflect melee damage when blocking, and build Legion Discipline toward a Commanding Riposte that breaks the enemy's guard and rallies allies. Legion rationing weakens potions taken while healthy, and their sneak attacks and bow draws suffer until they train in covert warfare.",
+    "string": "帝国人在健康时使用剑、矛和弩攻击伤害更高，格挡时反弹近战伤害，并积累军团纪律以发动统御还击，击碎敌人的守势并鼓舞盟友。军团配给制会削弱健康时使用的药剂效果；在受训于隐蔽战法之前，他们的潜行攻击和拉弓都会受到影响。",
+    "status": "TranslationComplete",
+    "form_id": "0010E70D|Provenance - Disable Racial Load Screens.esp",
+    "type": "LSCR DESC",
+    "index": null,
+    "editor_id": "RacialPowersImperials"
+  },
+  {
+    "original": "Argonian",
+    "string": "阿尔贡",
+    "status": "TranslationComplete",
+    "form_id": "00013740|Provenance - Racial Body Morphs.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "ArgonianRace"
+  },
+  {
+    "original": "Swimming or fighting in the rain quickens and heals Argonians, beneficial potions restore Health, and poison, Restoration magic and flanking strikes build Hist-Sap Surge toward a corrosive venom, while near death the Hist purges toxins and floods them with healing. Their cold blood leaves them vulnerable to Frost and less helped by Stamina potions until mastered.",
+    "string": "游泳或在雨中战斗会加快阿尔贡人的行动并治疗他们；有益药剂可恢复生命；毒素、恢复系法术和侧翼攻击会积累希斯特树液涌动，导向腐蚀毒液；濒死时，希斯特会净化毒素并倾注治疗。他们的冷血使他们对寒霜脆弱，且耐力药剂的帮助较小，直至精通炼金术。",
+    "status": "TranslationComplete",
+    "form_id": "00013740|Provenance - Racial Body Morphs.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "ArgonianRace"
+  },
+  {
+    "original": "Breton",
+    "string": "布莱顿人",
+    "status": "TranslationComplete",
+    "form_id": "00013741|Provenance - Racial Body Morphs.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "BretonRace"
+  },
+  {
+    "original": "Bretons resist and absorb hostile magic, cast Conjuration cheaply and draw Magicka through their wards, and every spell they absorb or block builds Direnni Riposte toward a counter-seal that silences and drains the attacker. Physical armour serves them less and their weapons strike weaker when Magicka runs low, limits bypassed by bound weapons and Mage Armour or overcome through mastery.",
+    "string": "布莱顿人抵抗并吸收敌对魔法，以更低消耗施放召唤系法术，并通过结界汲取魔力；他们每吸收或格挡一个法术，都会积累迪伦尼还击，导向一记使攻击者沉默并汲取其魔力的反制封印。实体护甲对他们的作用较弱，且魔力低落时武器攻击也会变弱；这些限制可借凝聚武器与法师护甲绕过，或通过精通加以克服。",
+    "status": "TranslationComplete",
+    "form_id": "00013741|Provenance - Racial Body Morphs.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "BretonRace"
+  },
+  {
+    "original": "Dunmer",
+    "string": "丹莫",
+    "status": "TranslationComplete",
+    "form_id": "00013742|Provenance - Racial Body Morphs.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "DarkElfRace"
+  },
+  {
+    "original": "With a blade in hand, Dunmer Fire and Illusion spells grow stronger and cheaper, their strikes build Cinder-Edge to ignite the blade with Ash-Brand, and once per fight combat damage near death triggers Veloth's Pyre, consuming Cinder-Edge stacks to unleash a volcanic shockwave. Their bond to flame weakens their Frost and Shock magic and leaves them vulnerable to Frost until they master multi-elemental Destruction.",
+    "string": "手持利刃时，丹莫的火焰与幻术系法术更强大且消耗更低，其攻击会积累烬刃，以灰烬烙印点燃刀刃；每场战斗一次，濒死时受到的战斗伤害会触发维洛斯之焚，消耗烬刃层数释放一道火山冲击波。他们与火焰的羁绊会削弱其寒霜与闪电系法术，并使他们对寒霜脆弱，直至精通多元素毁灭系。",
+    "status": "TranslationComplete",
+    "form_id": "00013742|Provenance - Racial Body Morphs.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "DarkElfRace"
+  },
+  {
+    "original": "Altmer",
+    "string": "傲特莫",
+    "status": "TranslationComplete",
+    "form_id": "00013743|Provenance - Racial Body Morphs.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "HighElfRace"
+  },
+  {
+    "original": "The Altmer's deep Magicka reserves fuel spells that grow stronger the fuller their vessel, and steady casting builds Aetherial Resonance toward a supercharged dual-cast that refunds Magicka. Their radiant blood weakens their Magic Resistance and leaves them fragile when drained, a weakness eased by protective magic and overcome through Alteration mastery.",
+    "string": "傲特莫深厚的魔力储备为法术供能，其魔力容器越充盈，法术就越强；稳定施法会积累以太共振，导向一次返还魔力的超载双重施法。他们光辉的血脉会削弱其魔法抗性，并在魔力枯竭时使他们变得脆弱；这一弱点可借防护魔法缓解，并通过精通变化系加以克服。",
+    "status": "TranslationComplete",
+    "form_id": "00013743|Provenance - Racial Body Morphs.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "HighElfRace"
+  },
+  {
+    "original": "Imperial",
+    "string": "帝国人",
+    "status": "TranslationComplete",
+    "form_id": "00013744|Provenance - Racial Body Morphs.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "ImperialRace"
+  },
+  {
+    "original": "Imperials strike harder with swords, spears and crossbows while healthy, reflect melee damage when blocking, and build Legion Discipline toward a Commanding Riposte that breaks the enemy's guard and rallies allies. Legion rationing weakens potions taken while healthy, and their sneak attacks and bow draws suffer until they train in covert warfare.",
+    "string": "帝国人在健康时使用剑、矛和弩攻击伤害更高，格挡时反弹近战伤害，并积累军团纪律以发动统御还击，击碎敌人的守势并鼓舞盟友。军团配给制会削弱健康时使用的药剂效果；在受训于隐蔽战法之前，他们的潜行攻击和拉弓都会受到影响。",
+    "status": "TranslationComplete",
+    "form_id": "00013744|Provenance - Racial Body Morphs.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "ImperialRace"
+  },
+  {
+    "original": "Khajiit",
+    "string": "卡吉特",
+    "status": "TranslationComplete",
+    "form_id": "00013745|Provenance - Racial Body Morphs.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "KhajiitRace"
+  },
+  {
+    "original": "In shadow, Jone quickens the Khajiit's step and sharpens their sneak attacks; in open combat, Jode's fury builds Lunar Rhythm from claw and blade, leaving bleeding foes open to a devastating Artery Rend. Heavy Armour protects them less, slows their Stamina and leaves them more vulnerable to power attacks until they adapt.",
+    "string": "在暗影中，乔恩会加快卡吉特人的步伐并强化其潜行攻击；在正面战斗中，乔德的怒火会从利爪与刀刃中积累月之韵律，使流血的敌人暴露在毁灭性的裂脉之下。重甲对他们的保护较弱，会拖慢其耐力恢复，并使他们更容易受到重击伤害，直至他们适应。",
+    "status": "TranslationComplete",
+    "form_id": "00013745|Provenance - Racial Body Morphs.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "KhajiitRace"
+  },
+  {
+    "original": "Nord",
+    "string": "诺德人",
+    "status": "TranslationComplete",
+    "form_id": "00013746|Provenance - Racial Body Morphs.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "NordRace"
+  },
+  {
+    "original": "Nords carry the courage of Skyrim's ancient heroes: power attacks, bashes and Shouts build Sovngarde's Mettle, their Shouts hit harder and last longer, kills shorten a recovering Voice, and once per battle a brush with death restores Stamina and empowers heavy power attacks. Until battle warms their blood, they take more damage at full Health, do not regenerate Health while healthy, and resist magic poorly.",
+    "string": "诺德人承袭了天际古代英雄的勇气：重击、猛击和龙吼会积累松加德之勇；他们的龙吼更强且持续更久；在吐目恢复期间击杀敌人会缩短冷却；每场战斗一次，濒死经历会恢复耐力并强化重型重击。在战斗让他们的血液沸腾之前，他们在满生命值时承受更多伤害，健康时不会自然恢复生命，且魔法抗性较差。",
+    "status": "TranslationComplete",
+    "form_id": "00013746|Provenance - Racial Body Morphs.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "NordRace"
+  },
+  {
+    "original": "Orc",
+    "string": "兽人",
+    "status": "TranslationComplete",
+    "form_id": "00013747|Provenance - Racial Body Morphs.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "OrcRace"
+  },
+  {
+    "original": "Every blow landed or suffered builds Oath-Forged fury, raising melee damage and feeding Bloodthirst, which drains life from living foes and, when wounded, tears back missing Health in a single power attack, while Heavy Armour serves them better and costs less Stamina to fight in. Healing magic mends them poorly and non-combat spells cost more until they master Restoration.",
+    "string": "每次命中或承受打击都会积累誓铸之怒，提高近战伤害并滋养嗜血；嗜血会从活体敌人身上汲取生命，且在你受伤时，一次重击可夺回已损失的生命。同时，重甲对他们更有效，穿着重甲战斗消耗的耐力也更少。治疗法术对他们的疗效较差，非战斗法术消耗更高，直至精通恢复系。",
+    "status": "TranslationComplete",
+    "form_id": "00013747|Provenance - Racial Body Morphs.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "OrcRace"
+  },
+  {
+    "original": "Redguard",
+    "string": "红卫人",
+    "status": "TranslationComplete",
+    "form_id": "00013748|Provenance - Racial Body Morphs.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "RedguardRace"
+  },
+  {
+    "original": "With a sword in hand, Redguards evade blows, strike critically more often and dodge for less, and a quick flurry of strikes or dodges awakens the Shehai, wreathing their blades in spirit-fire. Enclosed Heavy Armour leaves them more vulnerable to spells, and Conjuration and Illusion cost more until mastered.",
+    "string": "手持剑时，红卫人能够闪避攻击、更频繁地造成暴击，且闪避消耗更低；一连串快速攻击或闪避会唤醒舍海，以灵焰环绕其刀刃。封闭式重甲会使他们更容易受到法术伤害，且召唤系与幻术系法术消耗更高，直至精通这两系。",
+    "status": "TranslationComplete",
+    "form_id": "00013748|Provenance - Racial Body Morphs.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "RedguardRace"
+  },
+  {
+    "original": "Bosmer",
+    "string": "波斯莫",
+    "status": "TranslationComplete",
+    "form_id": "00013749|Provenance - Racial Body Morphs.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "WoodElfRace"
+  },
+  {
+    "original": "Consecutive arrow hits build the Green Pact's cadence and brand prey with the Mark of the Horn, stripping armour and slowing it, and closing in on marked prey turns the hunt into a deadly pounce. Against unmarked foes their melee strikes are weaker until mastered, and the Green Pact forbids them to harvest plants or wood.",
+    "string": "连续箭矢命中会积累绿约的韵律，并以号角印记标记猎物，削减其护甲并使其减速；逼近被标记的猎物时，狩猎将化作致命的扑击。面对未被标记的敌人，他们的近战攻击会较弱，直至精通近战；此外，绿约禁止他们采集植物或砍伐木材。",
+    "status": "TranslationComplete",
+    "form_id": "00013749|Provenance - Racial Body Morphs.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "WoodElfRace"
+  },
+  {
+    "original": "Nord",
+    "string": "诺德人",
+    "status": "TranslationComplete",
+    "form_id": "00088794|Provenance - Racial Body Morphs.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "NordRaceVampire"
+  },
+  {
+    "original": "Nords carry the courage of Skyrim's ancient heroes: power attacks, bashes and Shouts build Sovngarde's Mettle, their Shouts hit harder and last longer, kills shorten a recovering Voice, and once per battle a brush with death restores Stamina and empowers heavy power attacks. Until battle warms their blood, they take more damage at full Health, do not regenerate Health while healthy, and resist magic poorly.",
+    "string": "诺德人承袭了天际古代英雄的勇气：重击、猛击和龙吼会积累松加德之勇；他们的龙吼更强且持续更久；在吐目恢复期间击杀敌人会缩短冷却；每场战斗一次，濒死经历会恢复耐力并强化重型重击。在战斗让他们的血液沸腾之前，他们在满生命值时承受更多伤害，健康时不会自然恢复生命，且魔法抗性较差。",
+    "status": "TranslationComplete",
+    "form_id": "00088794|Provenance - Racial Body Morphs.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "NordRaceVampire"
+  },
+  {
+    "original": "Argonian",
+    "string": "阿尔贡",
+    "status": "TranslationComplete",
+    "form_id": "0008883A|Provenance - Racial Body Morphs.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "ArgonianRaceVampire"
+  },
+  {
+    "original": "Swimming or fighting in the rain quickens and heals Argonians, beneficial potions restore Health, and poison, Restoration magic and flanking strikes build Hist-Sap Surge toward a corrosive venom, while near death the Hist purges toxins and floods them with healing. Their cold blood leaves them vulnerable to Frost and less helped by Stamina potions until mastered.",
+    "string": "游泳或在雨中战斗会加快阿尔贡人的行动并治疗他们；有益药剂可恢复生命；毒素、恢复系法术和侧翼攻击会积累希斯特树液涌动，导向腐蚀毒液；濒死时，希斯特会净化毒素并倾注治疗。他们的冷血使他们对寒霜脆弱，且耐力药剂的帮助较小，直至精通炼金术。",
+    "status": "TranslationComplete",
+    "form_id": "0008883A|Provenance - Racial Body Morphs.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "ArgonianRaceVampire"
+  },
+  {
+    "original": "Breton",
+    "string": "布莱顿人",
+    "status": "TranslationComplete",
+    "form_id": "0008883C|Provenance - Racial Body Morphs.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "BretonRaceVampire"
+  },
+  {
+    "original": "Bretons resist and absorb hostile magic, cast Conjuration cheaply and draw Magicka through their wards, and every spell they absorb or block builds Direnni Riposte toward a counter-seal that silences and drains the attacker. Physical armour serves them less and their weapons strike weaker when Magicka runs low, limits bypassed by bound weapons and Mage Armour or overcome through mastery.",
+    "string": "布莱顿人抵抗并吸收敌对魔法，以更低消耗施放召唤系法术，并通过结界汲取魔力；他们每吸收或格挡一个法术，都会积累迪伦尼还击，导向一记使攻击者沉默并汲取其魔力的反制封印。实体护甲对他们的作用较弱，且魔力低落时武器攻击也会变弱；这些限制可借凝聚武器与法师护甲绕过，或通过精通加以克服。",
+    "status": "TranslationComplete",
+    "form_id": "0008883C|Provenance - Racial Body Morphs.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "BretonRaceVampire"
+  },
+  {
+    "original": "Dunmer",
+    "string": "丹莫",
+    "status": "TranslationComplete",
+    "form_id": "0008883D|Provenance - Racial Body Morphs.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "DarkElfRaceVampire"
+  },
+  {
+    "original": "With a blade in hand, Dunmer Fire and Illusion spells grow stronger and cheaper, their strikes build Cinder-Edge to ignite the blade with Ash-Brand, and once per fight combat damage near death triggers Veloth's Pyre, consuming Cinder-Edge stacks to unleash a volcanic shockwave. Their bond to flame weakens their Frost and Shock magic and leaves them vulnerable to Frost until they master multi-elemental Destruction.",
+    "string": "手持利刃时，丹莫的火焰与幻术系法术更强大且消耗更低，其攻击会积累烬刃，以灰烬烙印点燃刀刃；每场战斗一次，濒死时受到的战斗伤害会触发维洛斯之焚，消耗烬刃层数释放一道火山冲击波。他们与火焰的羁绊会削弱其寒霜与闪电系法术，并使他们对寒霜脆弱，直至精通多元素毁灭系。",
+    "status": "TranslationComplete",
+    "form_id": "0008883D|Provenance - Racial Body Morphs.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "DarkElfRaceVampire"
+  },
+  {
+    "original": "Altmer",
+    "string": "傲特莫",
+    "status": "TranslationComplete",
+    "form_id": "00088840|Provenance - Racial Body Morphs.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "HighElfRaceVampire"
+  },
+  {
+    "original": "The Altmer's deep Magicka reserves fuel spells that grow stronger the fuller their vessel, and steady casting builds Aetherial Resonance toward a supercharged dual-cast that refunds Magicka. Their radiant blood weakens their Magic Resistance and leaves them fragile when drained, a weakness eased by protective magic and overcome through Alteration mastery.",
+    "string": "傲特莫深厚的魔力储备为法术供能，其魔力容器越充盈，法术就越强；稳定施法会积累以太共振，导向一次返还魔力的超载双重施法。他们光辉的血脉会削弱其魔法抗性，并在魔力枯竭时使他们变得脆弱；这一弱点可借防护魔法缓解，并通过精通变化系加以克服。",
+    "status": "TranslationComplete",
+    "form_id": "00088840|Provenance - Racial Body Morphs.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "HighElfRaceVampire"
+  },
+  {
+    "original": "Imperial",
+    "string": "帝国人",
+    "status": "TranslationComplete",
+    "form_id": "00088844|Provenance - Racial Body Morphs.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "ImperialRaceVampire"
+  },
+  {
+    "original": "Imperials strike harder with swords, spears and crossbows while healthy, reflect melee damage when blocking, and build Legion Discipline toward a Commanding Riposte that breaks the enemy's guard and rallies allies. Legion rationing weakens potions taken while healthy, and their sneak attacks and bow draws suffer until they train in covert warfare.",
+    "string": "帝国人在健康时使用剑、矛和弩攻击伤害更高，格挡时反弹近战伤害，并积累军团纪律以发动统御还击，击碎敌人的守势并鼓舞盟友。军团配给制会削弱健康时使用的药剂效果；在受训于隐蔽战法之前，他们的潜行攻击和拉弓都会受到影响。",
+    "status": "TranslationComplete",
+    "form_id": "00088844|Provenance - Racial Body Morphs.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "ImperialRaceVampire"
+  },
+  {
+    "original": "Khajiit",
+    "string": "卡吉特",
+    "status": "TranslationComplete",
+    "form_id": "00088845|Provenance - Racial Body Morphs.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "KhajiitRaceVampire"
+  },
+  {
+    "original": "In shadow, Jone quickens the Khajiit's step and sharpens their sneak attacks; in open combat, Jode's fury builds Lunar Rhythm from claw and blade, leaving bleeding foes open to a devastating Artery Rend. Heavy Armour protects them less, slows their Stamina and leaves them more vulnerable to power attacks until they adapt.",
+    "string": "在暗影中，乔恩会加快卡吉特人的步伐并强化其潜行攻击；在正面战斗中，乔德的怒火会从利爪与刀刃中积累月之韵律，使流血的敌人暴露在毁灭性的裂脉之下。重甲对他们的保护较弱，会拖慢其耐力恢复，并使他们更容易受到重击伤害，直至他们适应。",
+    "status": "TranslationComplete",
+    "form_id": "00088845|Provenance - Racial Body Morphs.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "KhajiitRaceVampire"
+  },
+  {
+    "original": "Redguard",
+    "string": "红卫人",
+    "status": "TranslationComplete",
+    "form_id": "00088846|Provenance - Racial Body Morphs.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "RedguardRaceVampire"
+  },
+  {
+    "original": "With a sword in hand, Redguards evade blows, strike critically more often and dodge for less, and a quick flurry of strikes or dodges awakens the Shehai, wreathing their blades in spirit-fire. Enclosed Heavy Armour leaves them more vulnerable to spells, and Conjuration and Illusion cost more until mastered.",
+    "string": "手持剑时，红卫人能够闪避攻击、更频繁地造成暴击，且闪避消耗更低；一连串快速攻击或闪避会唤醒舍海，以灵焰环绕其刀刃。封闭式重甲会使他们更容易受到法术伤害，且召唤系与幻术系法术消耗更高，直至精通这两系。",
+    "status": "TranslationComplete",
+    "form_id": "00088846|Provenance - Racial Body Morphs.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "RedguardRaceVampire"
+  },
+  {
+    "original": "Bosmer",
+    "string": "波斯莫",
+    "status": "TranslationComplete",
+    "form_id": "00088884|Provenance - Racial Body Morphs.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "WoodElfRaceVampire"
+  },
+  {
+    "original": "Consecutive arrow hits build the Green Pact's cadence and brand prey with the Mark of the Horn, stripping armour and slowing it, and closing in on marked prey turns the hunt into a deadly pounce. Against unmarked foes their melee strikes are weaker until mastered, and the Green Pact forbids them to harvest plants or wood.",
+    "string": "连续箭矢命中会积累绿约的韵律，并以号角印记标记猎物，削减其护甲并使其减速；逼近被标记的猎物时，狩猎将化作致命的扑击。面对未被标记的敌人，他们的近战攻击会较弱，直至精通近战；此外，绿约禁止他们采集植物或砍伐木材。",
+    "status": "TranslationComplete",
+    "form_id": "00088884|Provenance - Racial Body Morphs.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "WoodElfRaceVampire"
+  },
+  {
+    "original": "Orc",
+    "string": "兽人",
+    "status": "TranslationComplete",
+    "form_id": "000A82B9|Provenance - Racial Body Morphs.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "OrcRaceVampire"
+  },
+  {
+    "original": "Every blow landed or suffered builds Oath-Forged fury, raising melee damage and feeding Bloodthirst, which drains life from living foes and, when wounded, tears back missing Health in a single power attack, while Heavy Armour serves them better and costs less Stamina to fight in. Healing magic mends them poorly and non-combat spells cost more until they master Restoration.",
+    "string": "每次命中或承受打击都会积累誓铸之怒，提高近战伤害并滋养嗜血；嗜血会从活体敌人身上汲取生命，且在你受伤时，一次重击可夺回已损失的生命。同时，重甲对他们更有效，穿着重甲战斗消耗的耐力也更少。治疗法术对他们的疗效较差，非战斗法术消耗更高，直至精通恢复系。",
+    "status": "TranslationComplete",
+    "form_id": "000A82B9|Provenance - Racial Body Morphs.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "OrcRaceVampire"
+  },
+  {
+    "original": "Sovngarde's Mettle",
+    "string": "松加德之勇",
+    "status": "TranslationComplete",
+    "form_id": "05000880|Provenance - Adamant + Apprentice.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Nord_Ab"
+  },
+  {
+    "original": "Deal +15% damage to Mer; Shouts are +15% stronger, and cooldown kills cut recovery by 33%. Power attacks, bashes, and Shouts build Mettle stacks; below 30% Health restores 140 Stamina and buffs 2H power attacks.",
+    "string": "对精灵造成 +15% 伤害；龙吼威力 +15%，冷却期间击杀会缩短 33% 恢复时间。重击、猛击和龙吼会积累松加德之勇层数；生命低于 30% 时恢复 140 耐力并强化双手武器重击。",
+    "status": "TranslationComplete",
+    "form_id": "05000880|Provenance - Adamant + Apprentice.esp",
+    "type": "SPEL DESC",
+    "index": null,
+    "editor_id": "Apo_Prov_Nord_Ab"
+  },
+  {
+    "original": "Hist-Sap Surge",
+    "string": "希斯特树液涌动",
+    "status": "TranslationComplete",
+    "form_id": "05000900|Provenance - Adamant + Apprentice.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Argonian_Ab"
+  },
+  {
+    "original": "Potions restore +20 Health; rain or water boosts speed and regen. Poison, Restoration, and flanking build 4 stacks into Corrosive Venom; below 30% Health purges debuffs and triples Health regen.",
+    "string": "药剂额外恢复 20 点生命；雨水或水域会提升速度与恢复。毒素、恢复系和侧翼攻击会积累 4 层以触发腐蚀毒液；生命低于 30% 时净化减益并使生命恢复速度提高至三倍。",
+    "status": "TranslationComplete",
+    "form_id": "05000900|Provenance - Adamant + Apprentice.esp",
+    "type": "SPEL DESC",
+    "index": null,
+    "editor_id": "Apo_Prov_Argonian_Ab"
+  },
+  {
+    "original": "Aetherial Resonance",
+    "string": "以太共振",
+    "status": "TranslationComplete",
+    "form_id": "05000980|Provenance - Adamant + Apprentice.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Altmer_Ab"
+  },
+  {
+    "original": "Grants +60 Magicka and scales spell power with current Magicka (+25% above 75%). Casts build 5 stacks; a 5-stack dual-cast, staff, or bound power attack triggers Convergence (+25% power, 40 Magicka).",
+    "string": "获得 +60 魔力，并依据当前魔力提升法术强度（高于 75% 时 +25%）。施法会积累 5 层；满 5 层时，双重施法、法杖攻击或凝聚武器重击会触发以太汇聚（威力 +25%，返还 40 魔力）。",
+    "status": "TranslationComplete",
+    "form_id": "05000980|Provenance - Adamant + Apprentice.esp",
+    "type": "SPEL DESC",
+    "index": null,
+    "editor_id": "Apo_Prov_Altmer_Ab"
+  },
+  {
+    "original": "Veloth's Flame",
+    "string": "维洛斯之焰",
+    "status": "TranslationComplete",
+    "form_id": "05000A00|Provenance - Adamant + Apprentice.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_Ab"
+  },
+  {
+    "original": "Sword and dagger strikes boost Fire and Illusion (+25% power, 15% cheaper) and build 3 Cinder-Edge stacks that shred resistance on cast. Once per fight when combat damage drops you to 20% Health, Veloth's Pyre consumes Cinder-Edge stacks to erupt in a volcanic shockwave.",
+    "string": "剑与匕首攻击会强化火焰与幻术系法术（威力 +25%，消耗降低 15%），并积累 3 层烬刃，在施法时消耗层数以削减抗性。每场战斗一次，当战斗伤害使你的生命降至 20% 时，维洛斯之焚会消耗烬刃层数，喷发为一道火山冲击波。",
+    "status": "TranslationComplete",
+    "form_id": "05000A00|Provenance - Adamant + Apprentice.esp",
+    "type": "SPEL DESC",
+    "index": null,
+    "editor_id": "Apo_Prov_Dunmer_Ab"
+  },
+  {
+    "original": "Rhythm of Jone and Jode",
+    "string": "乔恩与乔德之韵律",
+    "status": "TranslationComplete",
+    "form_id": "05000B00|Provenance - Adamant + Apprentice.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "Apo_Prov_Khajiit_Ab"
+  },
+  {
+    "original": "Lockpicks never break; sneaking adds +15% speed and +35% sneak damage. Hits and dodges build 5 Lunar Rhythm stacks (+4% damage and crit; claws and daggers bleed), arming Artery Rend at 5 stacks.",
+    "string": "开锁器永不损坏；潜行时移动速度 +15%、潜行伤害 +35%。命中与闪避会最多积累 5 层月之韵律（每层伤害与暴击 +4%；利爪和匕首造成流血），5 层时解锁裂脉。",
+    "status": "TranslationComplete",
+    "form_id": "05000B00|Provenance - Adamant + Apprentice.esp",
+    "type": "SPEL DESC",
+    "index": null,
+    "editor_id": "Apo_Prov_Khajiit_Ab"
+  },
+  {
+    "original": "Argonian",
+    "string": "阿尔贡",
+    "status": "TranslationComplete",
+    "form_id": "00013740|Provenance - Hand to Hand (Races).esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "ArgonianRace"
+  },
+  {
+    "original": "Swimming or fighting in the rain quickens and heals Argonians, beneficial potions restore Health, and poison, Restoration magic and flanking strikes build Hist-Sap Surge toward a corrosive venom, while near death the Hist purges toxins and floods them with healing. Their cold blood leaves them vulnerable to Frost and less helped by Stamina potions until mastered.",
+    "string": "游泳或在雨中战斗会加快阿尔贡人的行动并治疗他们；有益药剂可恢复生命；毒素、恢复系法术和侧翼攻击会积累希斯特树液涌动，导向腐蚀毒液；濒死时，希斯特会净化毒素并倾注治疗。他们的冷血使他们对寒霜脆弱，且耐力药剂的帮助较小，直至精通炼金术。",
+    "status": "TranslationComplete",
+    "form_id": "00013740|Provenance - Hand to Hand (Races).esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "ArgonianRace"
+  },
+  {
+    "original": "Bosmer",
+    "string": "波斯莫",
+    "status": "TranslationComplete",
+    "form_id": "00013749|Provenance - Hand to Hand (Races).esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "WoodElfRace"
+  },
+  {
+    "original": "Consecutive arrow hits build the Green Pact's cadence and brand prey with the Mark of the Horn, stripping armour and slowing it, and closing in on marked prey turns the hunt into a deadly pounce. Against unmarked foes their melee strikes are weaker until mastered, and the Green Pact forbids them to harvest plants or wood.",
+    "string": "连续箭矢命中会积累绿约的韵律，并以号角印记标记猎物，削减其护甲并使其减速；逼近被标记的猎物时，狩猎将化作致命的扑击。面对未被标记的敌人，他们的近战攻击会较弱，直至精通近战；此外，绿约禁止他们采集植物或砍伐木材。",
+    "status": "TranslationComplete",
+    "form_id": "00013749|Provenance - Hand to Hand (Races).esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "WoodElfRace"
+  },
+  {
+    "original": "Argonian",
+    "string": "阿尔贡",
+    "status": "TranslationComplete",
+    "form_id": "0008883A|Provenance - Hand to Hand (Races).esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "ArgonianRaceVampire"
+  },
+  {
+    "original": "Swimming or fighting in the rain quickens and heals Argonians, beneficial potions restore Health, and poison, Restoration magic and flanking strikes build Hist-Sap Surge toward a corrosive venom, while near death the Hist purges toxins and floods them with healing. Their cold blood leaves them vulnerable to Frost and less helped by Stamina potions until mastered.",
+    "string": "游泳或在雨中战斗会加快阿尔贡人的行动并治疗他们；有益药剂可恢复生命；毒素、恢复系法术和侧翼攻击会积累希斯特树液涌动，导向腐蚀毒液；濒死时，希斯特会净化毒素并倾注治疗。他们的冷血使他们对寒霜脆弱，且耐力药剂的帮助较小，直至精通炼金术。",
+    "status": "TranslationComplete",
+    "form_id": "0008883A|Provenance - Hand to Hand (Races).esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "ArgonianRaceVampire"
+  },
+  {
+    "original": "Bosmer",
+    "string": "波斯莫",
+    "status": "TranslationComplete",
+    "form_id": "00088884|Provenance - Hand to Hand (Races).esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "WoodElfRaceVampire"
+  },
+  {
+    "original": "Consecutive arrow hits build the Green Pact's cadence and brand prey with the Mark of the Horn, stripping armour and slowing it, and closing in on marked prey turns the hunt into a deadly pounce. Against unmarked foes their melee strikes are weaker until mastered, and the Green Pact forbids them to harvest plants or wood.",
+    "string": "连续箭矢命中会积累绿约的韵律，并以号角印记标记猎物，削减其护甲并使其减速；逼近被标记的猎物时，狩猎将化作致命的扑击。面对未被标记的敌人，他们的近战攻击会较弱，直至精通近战；此外，绿约禁止他们采集植物或砍伐木材。",
+    "status": "TranslationComplete",
+    "form_id": "00088884|Provenance - Hand to Hand (Races).esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "WoodElfRaceVampire"
+  },
+  {
+    "original": "Argonian",
+    "string": "阿尔贡",
+    "status": "TranslationComplete",
+    "form_id": "020000AC|Provenance - Hand to Hand + Apprentice.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "MAG_RaceArgonianCorrector"
+  },
+  {
+    "original": "Wood Elf",
+    "string": "木精灵",
+    "status": "TranslationComplete",
+    "form_id": "020000B5|Provenance - Hand to Hand + Apprentice.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "MAG_RaceWoodElfCorrector"
+  },
+  {
+    "original": "Argonian",
+    "string": "阿尔贡",
+    "status": "TranslationComplete",
+    "form_id": "00013740|Provenance - Racial Body Morphs + Apprentice.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "ArgonianRace"
+  },
+  {
+    "original": "Swimming or fighting in the rain quickens and heals Argonians, beneficial potions restore Health, and poison, Restoration magic and flanking strikes build Hist-Sap Surge toward a corrosive venom, while near death the Hist purges toxins and floods them with healing. Their cold blood leaves them vulnerable to Frost and less helped by Stamina potions until mastered.",
+    "string": "游泳或在雨中战斗会加快阿尔贡人的行动并治疗他们；有益药剂可恢复生命；毒素、恢复系法术和侧翼攻击会积累希斯特树液涌动，导向腐蚀毒液；濒死时，希斯特会净化毒素并倾注治疗。他们的冷血使他们对寒霜脆弱，且耐力药剂的帮助较小，直至精通炼金术。",
+    "status": "TranslationComplete",
+    "form_id": "00013740|Provenance - Racial Body Morphs + Apprentice.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "ArgonianRace"
+  },
+  {
+    "original": "Breton",
+    "string": "布莱顿人",
+    "status": "TranslationComplete",
+    "form_id": "00013741|Provenance - Racial Body Morphs + Apprentice.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "BretonRace"
+  },
+  {
+    "original": "Bretons resist and absorb hostile magic, cast Conjuration cheaply and draw Magicka through their wards, and every spell they absorb or block builds Direnni Riposte toward a counter-seal that silences and drains the attacker. Physical armour serves them less and their weapons strike weaker when Magicka runs low, limits bypassed by bound weapons and Mage Armour or overcome through mastery.",
+    "string": "布莱顿人抵抗并吸收敌对魔法，以更低消耗施放召唤系法术，并通过结界汲取魔力；他们每吸收或格挡一个法术，都会积累迪伦尼还击，导向一记使攻击者沉默并汲取其魔力的反制封印。实体护甲对他们的作用较弱，且魔力低落时武器攻击也会变弱；这些限制可借凝聚武器与法师护甲绕过，或通过精通加以克服。",
+    "status": "TranslationComplete",
+    "form_id": "00013741|Provenance - Racial Body Morphs + Apprentice.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "BretonRace"
+  },
+  {
+    "original": "Dunmer",
+    "string": "丹莫",
+    "status": "TranslationComplete",
+    "form_id": "00013742|Provenance - Racial Body Morphs + Apprentice.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "DarkElfRace"
+  },
+  {
+    "original": "With a blade in hand, Dunmer Fire and Illusion spells grow stronger and cheaper, their strikes build Cinder-Edge to ignite the blade with Ash-Brand, and once per fight combat damage near death triggers Veloth's Pyre, consuming Cinder-Edge stacks to unleash a volcanic shockwave. Their bond to flame weakens their Frost and Shock magic and leaves them vulnerable to Frost until they master multi-elemental Destruction.",
+    "string": "手持利刃时，丹莫的火焰与幻术系法术更强大且消耗更低，其攻击会积累烬刃，以灰烬烙印点燃刀刃；每场战斗一次，濒死时受到的战斗伤害会触发维洛斯之焚，消耗烬刃层数释放一道火山冲击波。他们与火焰的羁绊会削弱其寒霜与闪电系法术，并使他们对寒霜脆弱，直至精通多元素毁灭系。",
+    "status": "TranslationComplete",
+    "form_id": "00013742|Provenance - Racial Body Morphs + Apprentice.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "DarkElfRace"
+  },
+  {
+    "original": "Altmer",
+    "string": "傲特莫",
+    "status": "TranslationComplete",
+    "form_id": "00013743|Provenance - Racial Body Morphs + Apprentice.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "HighElfRace"
+  },
+  {
+    "original": "The Altmer's deep Magicka reserves fuel spells that grow stronger the fuller their vessel, and steady casting builds Aetherial Resonance toward a supercharged dual-cast that refunds Magicka. Their radiant blood weakens their Magic Resistance and leaves them fragile when drained, a weakness eased by protective magic and overcome through Alteration mastery.",
+    "string": "傲特莫深厚的魔力储备为法术供能，其魔力容器越充盈，法术就越强；稳定施法会积累以太共振，导向一次返还魔力的超载双重施法。他们光辉的血脉会削弱其魔法抗性，并在魔力枯竭时使他们变得脆弱；这一弱点可借防护魔法缓解，并通过精通变化系加以克服。",
+    "status": "TranslationComplete",
+    "form_id": "00013743|Provenance - Racial Body Morphs + Apprentice.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "HighElfRace"
+  },
+  {
+    "original": "Imperial",
+    "string": "帝国人",
+    "status": "TranslationComplete",
+    "form_id": "00013744|Provenance - Racial Body Morphs + Apprentice.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "ImperialRace"
+  },
+  {
+    "original": "Imperials strike harder with swords, spears and crossbows while healthy, reflect melee damage when blocking, and build Legion Discipline toward a Commanding Riposte that breaks the enemy's guard and rallies allies. Legion rationing weakens potions taken while healthy, and their sneak attacks and bow draws suffer until they train in covert warfare.",
+    "string": "帝国人在健康时使用剑、矛和弩攻击伤害更高，格挡时反弹近战伤害，并积累军团纪律以发动统御还击，击碎敌人的守势并鼓舞盟友。军团配给制会削弱健康时使用的药剂效果；在受训于隐蔽战法之前，他们的潜行攻击和拉弓都会受到影响。",
+    "status": "TranslationComplete",
+    "form_id": "00013744|Provenance - Racial Body Morphs + Apprentice.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "ImperialRace"
+  },
+  {
+    "original": "Khajiit",
+    "string": "卡吉特",
+    "status": "TranslationComplete",
+    "form_id": "00013745|Provenance - Racial Body Morphs + Apprentice.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "KhajiitRace"
+  },
+  {
+    "original": "In shadow, Jone quickens the Khajiit's step and sharpens their sneak attacks; in open combat, Jode's fury builds Lunar Rhythm from claw and blade, leaving bleeding foes open to a devastating Artery Rend. Heavy Armour protects them less, slows their Stamina and leaves them more vulnerable to power attacks until they adapt.",
+    "string": "在暗影中，乔恩会加快卡吉特人的步伐并强化其潜行攻击；在正面战斗中，乔德的怒火会从利爪与刀刃中积累月之韵律，使流血的敌人暴露在毁灭性的裂脉之下。重甲对他们的保护较弱，会拖慢其耐力恢复，并使他们更容易受到重击伤害，直至他们适应。",
+    "status": "TranslationComplete",
+    "form_id": "00013745|Provenance - Racial Body Morphs + Apprentice.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "KhajiitRace"
+  },
+  {
+    "original": "Nord",
+    "string": "诺德人",
+    "status": "TranslationComplete",
+    "form_id": "00013746|Provenance - Racial Body Morphs + Apprentice.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "NordRace"
+  },
+  {
+    "original": "Nords carry the courage of Skyrim's ancient heroes: power attacks, bashes and Shouts build Sovngarde's Mettle, their Shouts hit harder and last longer, kills shorten a recovering Voice, and once per battle a brush with death restores Stamina and empowers heavy power attacks. Until battle warms their blood, they take more damage at full Health, do not regenerate Health while healthy, and resist magic poorly.",
+    "string": "诺德人承袭了天际古代英雄的勇气：重击、猛击和龙吼会积累松加德之勇；他们的龙吼更强且持续更久；在吐目恢复期间击杀敌人会缩短冷却；每场战斗一次，濒死经历会恢复耐力并强化重型重击。在战斗让他们的血液沸腾之前，他们在满生命值时承受更多伤害，健康时不会自然恢复生命，且魔法抗性较差。",
+    "status": "TranslationComplete",
+    "form_id": "00013746|Provenance - Racial Body Morphs + Apprentice.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "NordRace"
+  },
+  {
+    "original": "Orc",
+    "string": "兽人",
+    "status": "TranslationComplete",
+    "form_id": "00013747|Provenance - Racial Body Morphs + Apprentice.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "OrcRace"
+  },
+  {
+    "original": "Every blow landed or suffered builds Oath-Forged fury, raising melee damage and feeding Bloodthirst, which drains life from living foes and, when wounded, tears back missing Health in a single power attack, while Heavy Armour serves them better and costs less Stamina to fight in. Healing magic mends them poorly and non-combat spells cost more until they master Restoration.",
+    "string": "每次命中或承受打击都会积累誓铸之怒，提高近战伤害并滋养嗜血；嗜血会从活体敌人身上汲取生命，且在你受伤时，一次重击可夺回已损失的生命。同时，重甲对他们更有效，穿着重甲战斗消耗的耐力也更少。治疗法术对他们的疗效较差，非战斗法术消耗更高，直至精通恢复系。",
+    "status": "TranslationComplete",
+    "form_id": "00013747|Provenance - Racial Body Morphs + Apprentice.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "OrcRace"
+  },
+  {
+    "original": "Redguard",
+    "string": "红卫人",
+    "status": "TranslationComplete",
+    "form_id": "00013748|Provenance - Racial Body Morphs + Apprentice.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "RedguardRace"
+  },
+  {
+    "original": "With a sword in hand, Redguards evade blows, strike critically more often and dodge for less, and a quick flurry of strikes or dodges awakens the Shehai, wreathing their blades in spirit-fire. Enclosed Heavy Armour leaves them more vulnerable to spells, and Conjuration and Illusion cost more until mastered.",
+    "string": "手持剑时，红卫人能够闪避攻击、更频繁地造成暴击，且闪避消耗更低；一连串快速攻击或闪避会唤醒舍海，以灵焰环绕其刀刃。封闭式重甲会使他们更容易受到法术伤害，且召唤系与幻术系法术消耗更高，直至精通这两系。",
+    "status": "TranslationComplete",
+    "form_id": "00013748|Provenance - Racial Body Morphs + Apprentice.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "RedguardRace"
+  },
+  {
+    "original": "Bosmer",
+    "string": "波斯莫",
+    "status": "TranslationComplete",
+    "form_id": "00013749|Provenance - Racial Body Morphs + Apprentice.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "WoodElfRace"
+  },
+  {
+    "original": "Consecutive arrow hits build the Green Pact's cadence and brand prey with the Mark of the Horn, stripping armour and slowing it, and closing in on marked prey turns the hunt into a deadly pounce. Against unmarked foes their melee strikes are weaker until mastered, and the Green Pact forbids them to harvest plants or wood.",
+    "string": "连续箭矢命中会积累绿约的韵律，并以号角印记标记猎物，削减其护甲并使其减速；逼近被标记的猎物时，狩猎将化作致命的扑击。面对未被标记的敌人，他们的近战攻击会较弱，直至精通近战；此外，绿约禁止他们采集植物或砍伐木材。",
+    "status": "TranslationComplete",
+    "form_id": "00013749|Provenance - Racial Body Morphs + Apprentice.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "WoodElfRace"
+  },
+  {
+    "original": "Nord",
+    "string": "诺德人",
+    "status": "TranslationComplete",
+    "form_id": "00088794|Provenance - Racial Body Morphs + Apprentice.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "NordRaceVampire"
+  },
+  {
+    "original": "Nords carry the courage of Skyrim's ancient heroes: power attacks, bashes and Shouts build Sovngarde's Mettle, their Shouts hit harder and last longer, kills shorten a recovering Voice, and once per battle a brush with death restores Stamina and empowers heavy power attacks. Until battle warms their blood, they take more damage at full Health, do not regenerate Health while healthy, and resist magic poorly.",
+    "string": "诺德人承袭了天际古代英雄的勇气：重击、猛击和龙吼会积累松加德之勇；他们的龙吼更强且持续更久；在吐目恢复期间击杀敌人会缩短冷却；每场战斗一次，濒死经历会恢复耐力并强化重型重击。在战斗让他们的血液沸腾之前，他们在满生命值时承受更多伤害，健康时不会自然恢复生命，且魔法抗性较差。",
+    "status": "TranslationComplete",
+    "form_id": "00088794|Provenance - Racial Body Morphs + Apprentice.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "NordRaceVampire"
+  },
+  {
+    "original": "Argonian",
+    "string": "阿尔贡",
+    "status": "TranslationComplete",
+    "form_id": "0008883A|Provenance - Racial Body Morphs + Apprentice.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "ArgonianRaceVampire"
+  },
+  {
+    "original": "Swimming or fighting in the rain quickens and heals Argonians, beneficial potions restore Health, and poison, Restoration magic and flanking strikes build Hist-Sap Surge toward a corrosive venom, while near death the Hist purges toxins and floods them with healing. Their cold blood leaves them vulnerable to Frost and less helped by Stamina potions until mastered.",
+    "string": "游泳或在雨中战斗会加快阿尔贡人的行动并治疗他们；有益药剂可恢复生命；毒素、恢复系法术和侧翼攻击会积累希斯特树液涌动，导向腐蚀毒液；濒死时，希斯特会净化毒素并倾注治疗。他们的冷血使他们对寒霜脆弱，且耐力药剂的帮助较小，直至精通炼金术。",
+    "status": "TranslationComplete",
+    "form_id": "0008883A|Provenance - Racial Body Morphs + Apprentice.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "ArgonianRaceVampire"
+  },
+  {
+    "original": "Breton",
+    "string": "布莱顿人",
+    "status": "TranslationComplete",
+    "form_id": "0008883C|Provenance - Racial Body Morphs + Apprentice.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "BretonRaceVampire"
+  },
+  {
+    "original": "Bretons resist and absorb hostile magic, cast Conjuration cheaply and draw Magicka through their wards, and every spell they absorb or block builds Direnni Riposte toward a counter-seal that silences and drains the attacker. Physical armour serves them less and their weapons strike weaker when Magicka runs low, limits bypassed by bound weapons and Mage Armour or overcome through mastery.",
+    "string": "布莱顿人抵抗并吸收敌对魔法，以更低消耗施放召唤系法术，并通过结界汲取魔力；他们每吸收或格挡一个法术，都会积累迪伦尼还击，导向一记使攻击者沉默并汲取其魔力的反制封印。实体护甲对他们的作用较弱，且魔力低落时武器攻击也会变弱；这些限制可借凝聚武器与法师护甲绕过，或通过精通加以克服。",
+    "status": "TranslationComplete",
+    "form_id": "0008883C|Provenance - Racial Body Morphs + Apprentice.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "BretonRaceVampire"
+  },
+  {
+    "original": "Dunmer",
+    "string": "丹莫",
+    "status": "TranslationComplete",
+    "form_id": "0008883D|Provenance - Racial Body Morphs + Apprentice.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "DarkElfRaceVampire"
+  },
+  {
+    "original": "With a blade in hand, Dunmer Fire and Illusion spells grow stronger and cheaper, their strikes build Cinder-Edge to ignite the blade with Ash-Brand, and once per fight combat damage near death triggers Veloth's Pyre, consuming Cinder-Edge stacks to unleash a volcanic shockwave. Their bond to flame weakens their Frost and Shock magic and leaves them vulnerable to Frost until they master multi-elemental Destruction.",
+    "string": "手持利刃时，丹莫的火焰与幻术系法术更强大且消耗更低，其攻击会积累烬刃，以灰烬烙印点燃刀刃；每场战斗一次，濒死时受到的战斗伤害会触发维洛斯之焚，消耗烬刃层数释放一道火山冲击波。他们与火焰的羁绊会削弱其寒霜与闪电系法术，并使他们对寒霜脆弱，直至精通多元素毁灭系。",
+    "status": "TranslationComplete",
+    "form_id": "0008883D|Provenance - Racial Body Morphs + Apprentice.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "DarkElfRaceVampire"
+  },
+  {
+    "original": "Altmer",
+    "string": "傲特莫",
+    "status": "TranslationComplete",
+    "form_id": "00088840|Provenance - Racial Body Morphs + Apprentice.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "HighElfRaceVampire"
+  },
+  {
+    "original": "The Altmer's deep Magicka reserves fuel spells that grow stronger the fuller their vessel, and steady casting builds Aetherial Resonance toward a supercharged dual-cast that refunds Magicka. Their radiant blood weakens their Magic Resistance and leaves them fragile when drained, a weakness eased by protective magic and overcome through Alteration mastery.",
+    "string": "傲特莫深厚的魔力储备为法术供能，其魔力容器越充盈，法术就越强；稳定施法会积累以太共振，导向一次返还魔力的超载双重施法。他们光辉的血脉会削弱其魔法抗性，并在魔力枯竭时使他们变得脆弱；这一弱点可借防护魔法缓解，并通过精通变化系加以克服。",
+    "status": "TranslationComplete",
+    "form_id": "00088840|Provenance - Racial Body Morphs + Apprentice.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "HighElfRaceVampire"
+  },
+  {
+    "original": "Imperial",
+    "string": "帝国人",
+    "status": "TranslationComplete",
+    "form_id": "00088844|Provenance - Racial Body Morphs + Apprentice.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "ImperialRaceVampire"
+  },
+  {
+    "original": "Imperials strike harder with swords, spears and crossbows while healthy, reflect melee damage when blocking, and build Legion Discipline toward a Commanding Riposte that breaks the enemy's guard and rallies allies. Legion rationing weakens potions taken while healthy, and their sneak attacks and bow draws suffer until they train in covert warfare.",
+    "string": "帝国人在健康时使用剑、矛和弩攻击伤害更高，格挡时反弹近战伤害，并积累军团纪律以发动统御还击，击碎敌人的守势并鼓舞盟友。军团配给制会削弱健康时使用的药剂效果；在受训于隐蔽战法之前，他们的潜行攻击和拉弓都会受到影响。",
+    "status": "TranslationComplete",
+    "form_id": "00088844|Provenance - Racial Body Morphs + Apprentice.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "ImperialRaceVampire"
+  },
+  {
+    "original": "Khajiit",
+    "string": "卡吉特",
+    "status": "TranslationComplete",
+    "form_id": "00088845|Provenance - Racial Body Morphs + Apprentice.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "KhajiitRaceVampire"
+  },
+  {
+    "original": "In shadow, Jone quickens the Khajiit's step and sharpens their sneak attacks; in open combat, Jode's fury builds Lunar Rhythm from claw and blade, leaving bleeding foes open to a devastating Artery Rend. Heavy Armour protects them less, slows their Stamina and leaves them more vulnerable to power attacks until they adapt.",
+    "string": "在暗影中，乔恩会加快卡吉特人的步伐并强化其潜行攻击；在正面战斗中，乔德的怒火会从利爪与刀刃中积累月之韵律，使流血的敌人暴露在毁灭性的裂脉之下。重甲对他们的保护较弱，会拖慢其耐力恢复，并使他们更容易受到重击伤害，直至他们适应。",
+    "status": "TranslationComplete",
+    "form_id": "00088845|Provenance - Racial Body Morphs + Apprentice.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "KhajiitRaceVampire"
+  },
+  {
+    "original": "Redguard",
+    "string": "红卫人",
+    "status": "TranslationComplete",
+    "form_id": "00088846|Provenance - Racial Body Morphs + Apprentice.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "RedguardRaceVampire"
+  },
+  {
+    "original": "With a sword in hand, Redguards evade blows, strike critically more often and dodge for less, and a quick flurry of strikes or dodges awakens the Shehai, wreathing their blades in spirit-fire. Enclosed Heavy Armour leaves them more vulnerable to spells, and Conjuration and Illusion cost more until mastered.",
+    "string": "手持剑时，红卫人能够闪避攻击、更频繁地造成暴击，且闪避消耗更低；一连串快速攻击或闪避会唤醒舍海，以灵焰环绕其刀刃。封闭式重甲会使他们更容易受到法术伤害，且召唤系与幻术系法术消耗更高，直至精通这两系。",
+    "status": "TranslationComplete",
+    "form_id": "00088846|Provenance - Racial Body Morphs + Apprentice.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "RedguardRaceVampire"
+  },
+  {
+    "original": "Bosmer",
+    "string": "波斯莫",
+    "status": "TranslationComplete",
+    "form_id": "00088884|Provenance - Racial Body Morphs + Apprentice.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "WoodElfRaceVampire"
+  },
+  {
+    "original": "Consecutive arrow hits build the Green Pact's cadence and brand prey with the Mark of the Horn, stripping armour and slowing it, and closing in on marked prey turns the hunt into a deadly pounce. Against unmarked foes their melee strikes are weaker until mastered, and the Green Pact forbids them to harvest plants or wood.",
+    "string": "连续箭矢命中会积累绿约的韵律，并以号角印记标记猎物，削减其护甲并使其减速；逼近被标记的猎物时，狩猎将化作致命的扑击。面对未被标记的敌人，他们的近战攻击会较弱，直至精通近战；此外，绿约禁止他们采集植物或砍伐木材。",
+    "status": "TranslationComplete",
+    "form_id": "00088884|Provenance - Racial Body Morphs + Apprentice.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "WoodElfRaceVampire"
+  },
+  {
+    "original": "Orc",
+    "string": "兽人",
+    "status": "TranslationComplete",
+    "form_id": "000A82B9|Provenance - Racial Body Morphs + Apprentice.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "OrcRaceVampire"
+  },
+  {
+    "original": "Every blow landed or suffered builds Oath-Forged fury, raising melee damage and feeding Bloodthirst, which drains life from living foes and, when wounded, tears back missing Health in a single power attack, while Heavy Armour serves them better and costs less Stamina to fight in. Healing magic mends them poorly and non-combat spells cost more until they master Restoration.",
+    "string": "每次命中或承受打击都会积累誓铸之怒，提高近战伤害并滋养嗜血；嗜血会从活体敌人身上汲取生命，且在你受伤时，一次重击可夺回已损失的生命。同时，重甲对他们更有效，穿着重甲战斗消耗的耐力也更少。治疗法术对他们的疗效较差，非战斗法术消耗更高，直至精通恢复系。",
+    "status": "TranslationComplete",
+    "form_id": "000A82B9|Provenance - Racial Body Morphs + Apprentice.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "OrcRaceVampire"
+  },
+  {
+    "original": "Argonian",
+    "string": "阿尔贡",
+    "status": "TranslationComplete",
+    "form_id": "00013740|Provenance - Racial Body Morphs + Hand to Hand.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "ArgonianRace"
+  },
+  {
+    "original": "Swimming or fighting in the rain quickens and heals Argonians, beneficial potions restore Health, and poison, Restoration magic and flanking strikes build Hist-Sap Surge toward a corrosive venom, while near death the Hist purges toxins and floods them with healing. Their cold blood leaves them vulnerable to Frost and less helped by Stamina potions until mastered.",
+    "string": "游泳或在雨中战斗会加快阿尔贡人的行动并治疗他们；有益药剂可恢复生命；毒素、恢复系法术和侧翼攻击会积累希斯特树液涌动，导向腐蚀毒液；濒死时，希斯特会净化毒素并倾注治疗。他们的冷血使他们对寒霜脆弱，且耐力药剂的帮助较小，直至精通炼金术。",
+    "status": "TranslationComplete",
+    "form_id": "00013740|Provenance - Racial Body Morphs + Hand to Hand.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "ArgonianRace"
+  },
+  {
+    "original": "Bosmer",
+    "string": "波斯莫",
+    "status": "TranslationComplete",
+    "form_id": "00013749|Provenance - Racial Body Morphs + Hand to Hand.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "WoodElfRace"
+  },
+  {
+    "original": "Consecutive arrow hits build the Green Pact's cadence and brand prey with the Mark of the Horn, stripping armour and slowing it, and closing in on marked prey turns the hunt into a deadly pounce. Against unmarked foes their melee strikes are weaker until mastered, and the Green Pact forbids them to harvest plants or wood.",
+    "string": "连续箭矢命中会积累绿约的韵律，并以号角印记标记猎物，削减其护甲并使其减速；逼近被标记的猎物时，狩猎将化作致命的扑击。面对未被标记的敌人，他们的近战攻击会较弱，直至精通近战；此外，绿约禁止他们采集植物或砍伐木材。",
+    "status": "TranslationComplete",
+    "form_id": "00013749|Provenance - Racial Body Morphs + Hand to Hand.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "WoodElfRace"
+  },
+  {
+    "original": "Argonian",
+    "string": "阿尔贡",
+    "status": "TranslationComplete",
+    "form_id": "0008883A|Provenance - Racial Body Morphs + Hand to Hand.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "ArgonianRaceVampire"
+  },
+  {
+    "original": "Swimming or fighting in the rain quickens and heals Argonians, beneficial potions restore Health, and poison, Restoration magic and flanking strikes build Hist-Sap Surge toward a corrosive venom, while near death the Hist purges toxins and floods them with healing. Their cold blood leaves them vulnerable to Frost and less helped by Stamina potions until mastered.",
+    "string": "游泳或在雨中战斗会加快阿尔贡人的行动并治疗他们；有益药剂可恢复生命；毒素、恢复系法术和侧翼攻击会积累希斯特树液涌动，导向腐蚀毒液；濒死时，希斯特会净化毒素并倾注治疗。他们的冷血使他们对寒霜脆弱，且耐力药剂的帮助较小，直至精通炼金术。",
+    "status": "TranslationComplete",
+    "form_id": "0008883A|Provenance - Racial Body Morphs + Hand to Hand.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "ArgonianRaceVampire"
+  },
+  {
+    "original": "Bosmer",
+    "string": "波斯莫",
+    "status": "TranslationComplete",
+    "form_id": "00088884|Provenance - Racial Body Morphs + Hand to Hand.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "WoodElfRaceVampire"
+  },
+  {
+    "original": "Consecutive arrow hits build the Green Pact's cadence and brand prey with the Mark of the Horn, stripping armour and slowing it, and closing in on marked prey turns the hunt into a deadly pounce. Against unmarked foes their melee strikes are weaker until mastered, and the Green Pact forbids them to harvest plants or wood.",
+    "string": "连续箭矢命中会积累绿约的韵律，并以号角印记标记猎物，削减其护甲并使其减速；逼近被标记的猎物时，狩猎将化作致命的扑击。面对未被标记的敌人，他们的近战攻击会较弱，直至精通近战；此外，绿约禁止他们采集植物或砍伐木材。",
+    "status": "TranslationComplete",
+    "form_id": "00088884|Provenance - Racial Body Morphs + Hand to Hand.esp",
+    "type": "RACE DESC",
+    "index": null,
+    "editor_id": "WoodElfRaceVampire"
+  }
+]
