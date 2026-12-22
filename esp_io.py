@@ -52,6 +52,15 @@ IGNORED_RECORDS = frozenset({"HDPT", "CLAS"})
 DSD_FILENAME = "translations.dsd.json"
 DSD_REQUIRED = "TranslationRequired"
 DSD_COMPLETE = "TranslationComplete"
+DSD_FIELD_ORDER = (
+    "original",
+    "string",
+    "status",
+    "form_id",
+    "type",
+    "index",
+    "editor_id",
+)
 
 
 def load_json(path: Path):
@@ -62,6 +71,12 @@ def dump_json(path: Path, data) -> None:
     path.write_text(
         json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
+
+
+def dump_dsd(path: Path, entries: list[dict]) -> None:
+    """写 DSD 译文库，字段按 DSD 标准顺序输出。"""
+    ordered = [{field: entry[field] for field in DSD_FIELD_ORDER} for entry in entries]
+    dump_json(path, ordered)
 
 
 def find_seven_zip(required: bool = True) -> str | None:
@@ -306,6 +321,7 @@ def load_dsd(path: Path, missing_ok: bool = False) -> list[dict]:
             raise SystemExit(f"{where} index 必须是整数或 null")
         if isinstance(index, int) and index < 0:
             raise SystemExit(f"{where} index 不能为负数")
+        entry.setdefault("index", None)
         editor_id = entry.get("editor_id")
         if editor_id is None:
             entry["editor_id"] = ""
@@ -497,7 +513,7 @@ def dsd_sync_command(
         )
         return 1
     entries, added = sync_dsd(stored, live)
-    dump_json(path, entries)
+    dump_dsd(path, entries)
     logger.info("%s已写入 %d 条新条目（空译文，待补译）", prefix, len(added))
     return 0
 
@@ -516,7 +532,7 @@ def dsd_accept_command(
         logger.info("%s无原文变更", prefix)
         return 0
     entries, changed = accept_source_dsd(stored, live)
-    dump_json(path, entries)
+    dump_dsd(path, entries)
     logger.info("%s已接受 %d 条原文变更", prefix, len(changed))
     return 0
 
