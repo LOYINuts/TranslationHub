@@ -1,0 +1,13 @@
+{
+  "module_name": "Thaumaturgy - An Enchanting Overhaul - zh_CN",
+  "display_name": "Thaumaturgy - An Enchanting Overhaul - zh_CN",
+  "version": "1.5.2",
+  "archive": "F:/games/MO2data/MYSSE/downloads/Thaumaturgy An Enchanting Overhaul 57138 1.5.2 2026-12-11T00-37Z Ks18nT6Dn.7z",
+  "output_fomod": "F:/archive/FOMOD/Thaumaturgy - An Enchanting Overhaul - zh_CN",
+  "plugins": {
+    "Thaumaturgy.esp": ""
+  },
+  "translated": {
+    "Thaumaturgy.esp": "main"
+  }
+}
