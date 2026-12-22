@@ -1,0 +1,2540 @@
+[
+  {
+    "original": "Goat",
+    "string": "山羊",
+    "status": "TranslationComplete",
+    "form_id": "070001C4|MissivesExpansion.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "_ME_GoatRace"
+  },
+  {
+    "original": "Dog",
+    "string": "狗",
+    "status": "TranslationComplete",
+    "form_id": "07000A2A|MissivesExpansion.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "_ME_DogRace"
+  },
+  {
+    "original": "Goat",
+    "string": "山羊",
+    "status": "TranslationComplete",
+    "form_id": "070001C6|MissivesExpansion.esp",
+    "type": "ARMO FULL",
+    "index": null,
+    "editor_id": "_ME_SkinGoatDomestic"
+  },
+  {
+    "original": "Dog",
+    "string": "狗",
+    "status": "TranslationComplete",
+    "form_id": "07000A2B|MissivesExpansion.esp",
+    "type": "ARMO FULL",
+    "index": null,
+    "editor_id": "_ME_SkinDog"
+  },
+  {
+    "original": "Missive: Find Common Book",
+    "string": "委托公文：寻找普通书籍",
+    "status": "TranslationComplete",
+    "form_id": "0700000C|MissivesExpansion.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "_ME_MissiveFindCommonBook"
+  },
+  {
+    "original": "<font face=\"$HandwrittenFont\">\r\nI've heard interesting things about the book <Alias=Book>. Unfortunately, I haven't been able to find it in any local store.\r\n\r\nIf you come upon this book in your travels, please bring it to me. I will reward you for your time.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n我听闻<Alias=Book>这本书很有意思。可惜，我在本地的任何店铺都没能找到它。\r\n\r\n如果你在旅途中碰巧遇到这本书，请务必带给我。我会为你的付出给予报酬。\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete",
+    "form_id": "0700000C|MissivesExpansion.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "_ME_MissiveFindCommonBook"
+  },
+  {
+    "original": "Missive: Find Uncommon Book",
+    "string": "委托公文：寻找不常见书籍",
+    "status": "TranslationComplete",
+    "form_id": "07000011|MissivesExpansion.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "_ME_MissiveFindUncommonBook"
+  },
+  {
+    "original": "<font face=\"$HandwrittenFont\">\r\nIt's been weeks since I started looking for a copy of <Alias=Book>. \r\n\r\nIf you come upon this book in your travels, please bring it to me. I will reward you for your time.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n我寻找<Alias=Book>的副本已经好几周了。\r\n\r\n如果你在旅途中碰巧遇到这本书，请务必带给我。我会为你的付出给予报酬。\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete",
+    "form_id": "07000011|MissivesExpansion.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "_ME_MissiveFindUncommonBook"
+  },
+  {
+    "original": "Missive: Find Rare Book",
+    "string": "委托公文：寻找稀有书籍",
+    "status": "TranslationComplete",
+    "form_id": "07000012|MissivesExpansion.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "_ME_MissiveFindRareBook"
+  },
+  {
+    "original": "<font face=\"$HandwrittenFont\">\r\nI've been looking for a copy of <Alias=Book> for the longest time, but it seems it's pretty hard to come by. \r\n\r\nIf you find this book in your travels, please bring it to me. I will reward you for your time.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n我寻找<Alias=Book>的副本已经有很长一段时间了，但它似乎相当稀有，很难找到。\r\n\r\n如果你在旅途中找到这本书，请务必带给我。我会为你的付出给予报酬。\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete",
+    "form_id": "07000012|MissivesExpansion.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "_ME_MissiveFindRareBook"
+  },
+  {
+    "original": "Missive: Find Apprentice Spell Tome",
+    "string": "委托公文：寻找学徒级法术书",
+    "status": "TranslationComplete",
+    "form_id": "07000013|MissivesExpansion.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "_ME_MissiveFindApprenticeTome"
+  },
+  {
+    "original": "<font face=\"$HandwrittenFont\">\r\nI'm looking for the Apprentice <Alias=Book>. It's a popular spell among magic apprentices, so it tends to sell fast. If you come upon this tome in your travels, please bring it to me. I will reward you for your time.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n我在寻找学徒级<Alias=Book>。这是魔法学生中很受欢迎的法术，所以总是卖得很快。如果你在旅途中碰巧遇到这本法术书，请务必带给我。我会为你的付出给予报酬。\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete",
+    "form_id": "07000013|MissivesExpansion.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "_ME_MissiveFindApprenticeTome"
+  },
+  {
+    "original": "Missive: Find Adept Spell Tome",
+    "string": "委托公文：寻找老手级法术书",
+    "status": "TranslationComplete",
+    "form_id": "07000014|MissivesExpansion.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "_ME_MissiveFindAdeptTome"
+  },
+  {
+    "original": "<font face=\"$HandwrittenFont\">\r\nI'm looking for the Adept <Alias=Book>. It's a popular spell among those that are adept with magic, so it tends to sell fast. If you come upon this tome in your travels, please bring it to me. I will reward you for your time.\r\n\r\n--<Alias=QuestGiver>\r\n",
+    "string": "<font face=\"$HandwrittenFont\">\r\n我在寻找老手级<Alias=Book>。这是精通魔法之人中很受欢迎的法术，所以总是卖得很快。如果你在旅途中碰巧遇到这本法术书，请务必带给我。我会为你的付出给予报酬。\r\n\r\n--<Alias=QuestGiver>\r\n",
+    "status": "TranslationComplete",
+    "form_id": "07000014|MissivesExpansion.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "_ME_MissiveFindAdeptTome"
+  },
+  {
+    "original": "Missive: Find Expert Spell Tome",
+    "string": "委托公文：寻找专家级法术书",
+    "status": "TranslationComplete",
+    "form_id": "07000015|MissivesExpansion.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "_ME_MissiveFindExpertTome"
+  },
+  {
+    "original": "<font face=\"$HandwrittenFont\">\r\nI'm looking for the Expert <Alias=Book>. This tome is advanced and pretty hard to come by, so it tends to sell fast among mages. If you come upon this tome in your travels, please bring it to me. I will reward you for your time.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n我在寻找专家级<Alias=Book>。这本法术书属于高阶内容，相当稀有，因此在法师之间总是卖得很快。如果你在旅途中碰巧遇到这本法术书，请务必带给我。我会为你的付出给予报酬。\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete",
+    "form_id": "07000015|MissivesExpansion.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "_ME_MissiveFindExpertTome"
+  },
+  {
+    "original": "Missive: Find Common Accessory",
+    "string": "委托公文：寻找普通饰品",
+    "status": "TranslationComplete",
+    "form_id": "07000016|MissivesExpansion.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "_ME_MissiveFindCommonClothItem"
+  },
+  {
+    "original": "<font face=\"$HandwrittenFont\">\r\nI've been looking for a certain item, but I haven't had any luck at the local stores. I'm willing to pay a reward to anyone who brings me one <Alias=Book>.\r\n\r\nYour help is much appreciated. I will reward you for your time.\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n我一直在寻找某件物品，但在本地店铺里始终一无所获。任何人只要能带给我一件<Alias=Book>，我愿意支付报酬。\r\n\r\n非常感谢你的帮助。我会为你的付出给予报酬。\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete",
+    "form_id": "07000016|MissivesExpansion.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "_ME_MissiveFindCommonClothItem"
+  },
+  {
+    "original": "Missive: Find Rare Accessory",
+    "string": "委托公文：寻找稀有饰品",
+    "status": "TranslationComplete",
+    "form_id": "07000019|MissivesExpansion.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "_ME_MissiveFindRareClothItem"
+  },
+  {
+    "original": "<font face=\"$HandwrittenFont\">\r\nI have a big occasion coming up, and I want to look my best. I'm willing to pay a reward to anyone who brings me what I need to complete my look. I'm looking for a <Alias=Book>.\r\n\r\nPlease, bring it to me. I will reward you for your time.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n我即将参加一个重要场合，希望能以最佳状态示人。任何人只要能带给我完成造型所需的物品，我愿意支付报酬。我正在寻找一件<Alias=Book>。\r\n\r\n拜托了，把它带给我。我会为你的付出给予报酬。\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete",
+    "form_id": "07000019|MissivesExpansion.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "_ME_MissiveFindRareClothItem"
+  },
+  {
+    "original": "Missive: Catch Fish",
+    "string": "委托公文：捕鱼",
+    "status": "TranslationComplete",
+    "form_id": "0700001A|MissivesExpansion.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "_ME_MissiveFindFish"
+  },
+  {
+    "original": "<font face=\"$HandwrittenFont\">\r\nIt's been far too long since I last had <Alias=Book>. I'm offering a reward to anyone who can bring me one. And no, I will not be paying for small cuts, I want the whole fish so I can prepare it properly.\r\n\r\nIf you happen to catch one, bring it to me and you'll be rewarded for your trouble.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n我已经太久没有吃到<Alias=Book>了。任何人只要能带给我一份，我愿意支付报酬。另外，丑话说在前头，切碎的小块我可不要，我要整条鱼，这样才能好好烹饪。\r\n\r\n如果你碰巧捕到一条，就带给我吧，你的辛苦会得到回报的。\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete",
+    "form_id": "0700001A|MissivesExpansion.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "_ME_MissiveFindFish"
+  },
+  {
+    "original": "Missive: Find Toy",
+    "string": "委托公文：寻找玩具",
+    "status": "TranslationComplete",
+    "form_id": "0700001B|MissivesExpansion.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "_ME_MissiveFindToy"
+  },
+  {
+    "original": "<font face=\"$HandwrittenFont\">\r\nI've been saving and saving all my coin for a <Alias=Book>, but the shops don't have one anywhere! It's not fair, I've been waiting forever!\r\n\r\nIf anyone has a <Alias=Book> they don't want, or knows where to find one, I'll give a reward for it. I don't care if it's old, I just want one I can play with!\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n我一直存啊存，把所有钱都攒起来想买个<Alias=Book>，可到处的商店都没货！太不公平了，我等了好久好久！\r\n\r\n谁要是有不想要的<Alias=Book>，或者知道哪儿能找到，我愿意给报酬。旧的也没关系，我只要一个能玩的就行！\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete",
+    "form_id": "0700001B|MissivesExpansion.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "_ME_MissiveFindToy"
+  },
+  {
+    "original": "Missive: Find a Dunmer Delicacy",
+    "string": "委托公文：寻找暗精灵美食",
+    "status": "TranslationComplete",
+    "form_id": "0700001C|MissivesExpansion.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "_ME_MissiveFindSolstheimFood"
+  },
+  {
+    "original": "<font face=\"$HandwrittenFont\">\r\nIt has been many years since I last tasted <Alias=Book>, and I find myself longing for it more with each passing day. Skyrim has its own fare of delicacies to be sure, but nothing warms the heart like the flavors of home.\r\n\r\nIf anyone is able to bring me <Alias.BaseName=Item> from Morrowind or even Solstheim, I would be most grateful. I am willing to offer a fair reward to anyone who can satisfy my craving.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n距离我上次品尝<Alias=Book>已经过去许多年了，如今我对它的渴望与日俱增。天际固然有自己的美味佳肴，但没有什么能比得上家乡的味道更温暖人心。\r\n\r\n任何人如果能从晨风甚至索瑟海姆带给我<Alias.BaseName=Item>，我将不胜感激。只要能满足我的口腹之欲，我愿意支付丰厚的报酬。\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete",
+    "form_id": "0700001C|MissivesExpansion.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "_ME_MissiveFindSolstheimFood"
+  },
+  {
+    "original": "Missive: Gather Firewood",
+    "string": "委托公文：收集柴火",
+    "status": "TranslationComplete",
+    "form_id": "0700001D|MissivesExpansion.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "_ME_MissiveGatherFirewood"
+  },
+  {
+    "original": "<font face=\"$HandwrittenFont\">\r\nTo all patrons and travelers,\r\n\r\nAs the nights grow colder, our hearth devours firewood faster than we can keep it stacked. Should you bring enough logs of firewood to <Alias=Inn>, I'll see you well paid for your trouble. I'll even throw in a warm meal as a thanks.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n致所有顾客与旅人：\r\n\r\n夜色渐寒，壁炉消耗柴火的速度已远超我们的补给能力。若你能为<Alias=Inn>带来足量柴火，我必为你的辛劳给予丰厚报酬。作为感谢，我还会额外奉上一顿热餐。\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete",
+    "form_id": "0700001D|MissivesExpansion.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "_ME_MissiveGatherFirewood"
+  },
+  {
+    "original": "Missive: Gather Nord Mead",
+    "string": "委托公文：收集诺德蜜酒",
+    "status": "TranslationComplete",
+    "form_id": "0700001E|MissivesExpansion.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "_ME_MissiveGatherNordMead"
+  },
+  {
+    "original": "<font face=\"$HandwrittenFont\">\r\nTo all patrons and travelers,\r\n\r\nA grand celebration is soon upon us, and I've no wish to see my storeroom run dry before the toasts are done. I'll pay well for anyone who can bring me enough bottles of Nord Mead to <Alias=Inn>. I'll also make sure you get a warm meal for your troubles too.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n致所有顾客与旅人：\r\n\r\n一场盛大庆典即将举行，我可不愿祝酒尚未尽兴，酒窖便已告罄。若你能为<Alias=Inn>带来足量诺德蜜酒，我必给予丰厚报酬。为感谢你的辛劳，我还会为你准备一顿热餐。\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete",
+    "form_id": "0700001E|MissivesExpansion.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "_ME_MissiveGatherNordMead"
+  },
+  {
+    "original": "Missive: Find Dwemer Rarity",
+    "string": "委托公文：寻找锻莫稀有物品",
+    "status": "TranslationComplete",
+    "form_id": "07000184|MissivesExpansion.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "_ME_MissiveFindDwemerRarity"
+  },
+  {
+    "original": "<font face=\"$HandwrittenFont\">\r\nI keep a small collection of Dwemer related objects, but there's a certain item I haven't been able to find. If anyone happens to come upon a <Alias=Book>, I'll be happy to give you a small reward for it.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n我收藏了一些与锻莫相关的物品，但有一件特定的物品始终没能找到。任何人若碰巧遇到<Alias=Book>，我很乐意给予小额报酬。\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete",
+    "form_id": "07000184|MissivesExpansion.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "_ME_MissiveFindDwemerRarity"
+  },
+  {
+    "original": "Missive: Gather Steel Swords",
+    "string": "委托公文：收集钢剑",
+    "status": "TranslationComplete",
+    "form_id": "07000185|MissivesExpansion.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "_ME_MissiveGatherSwordsForGuard"
+  },
+  {
+    "original": "<font face=\"$HandwrittenFont\"> To all citizens,\r\n\r\nThe city guard requires additional steel swords. Our recruits stand ready to protect the city, but we are running low on weapons, and local smiths are stretched thin\r\n\r\nAny adventurer or blacksmith willing to provide steel swords, please do so. A fair reward will be given for your support.\r\n\r\n--<Alias=QuestGiver></font>",
+    "string": "<font face=\"$HandwrittenFont\"> 致所有市民：\r\n\r\n城市卫兵需要补充钢剑。我们的新兵已整装待发，随时准备保卫城市，但武器库存即将告急，本地铁匠的产能也已不堪重负。\r\n\r\n任何愿意提供钢剑的冒险家或铁匠，恳请伸出援手。你的支持将获得丰厚报酬。\r\n\r\n--<Alias=QuestGiver></font>",
+    "status": "TranslationComplete",
+    "form_id": "07000185|MissivesExpansion.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "_ME_MissiveGatherSwordsForGuard"
+  },
+  {
+    "original": "Missive: Clear out <Alias=Dungeon>",
+    "string": "委托公文：清理<Alias=Dungeon>",
+    "status": "TranslationComplete",
+    "form_id": "0700019B|MissivesExpansion.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "_ME_MissiveKillUndead"
+  },
+  {
+    "original": "<font face=\"$HandwrittenFont\">\r\nBy order of <Alias=Jarl>:\r\n\r\nCitizens of <Alias=Hold>, beware! The crypt of <Alias=Dungeon> stirs with the undead. Travelers and townsfolk alike have fallen prey to their attacks.\r\n\r\nA reward is promised to any who dare to cleanse the crypt and put the undead to rest.",
+    "string": "<font face=\"$HandwrittenFont\">\r\n奉<Alias=Jarl>之命：\r\n\r\n<Alias=Hold>的市民们，警惕！<Alias=Dungeon>的墓穴中亡灵作祟，旅人与乡邻皆遭其毒手。\r\n\r\n凡敢深入墓穴、净化邪秽、令亡灵安息者，必有重赏。",
+    "status": "TranslationComplete",
+    "form_id": "0700019B|MissivesExpansion.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "_ME_MissiveKillUndead"
+  },
+  {
+    "original": "Missive: Find the Missing Dog",
+    "string": "委托公文：寻找失踪的狗",
+    "status": "TranslationComplete",
+    "form_id": "070001A0|MissivesExpansion.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "_ME_MissingDog"
+  },
+  {
+    "original": "<font face=\"$HandwrittenFont\">Our farm dog has gone missing. I swear he carries the spirit of some ancient explorer the way he chases after old things.\r\n\r\nHe's wandered near ruins before, but he's usually too afraid to go inside. Still, I'm worried something's happened to him. If you find him, I'll pay whatever I can for his safe return. He's no war hound, but he's family, and the house feels colder without him.\r\n\r\n--<Alias=QuestGiver></font>",
+    "string": "<font face=\"$HandwrittenFont\">我们家的农场狗失踪了。我敢说他身上一定藏着某位古代探险家的灵魂，不然怎么总追着老物件跑。\r\n\r\n他以前也在废墟附近闲逛过，但通常没胆子进去。可这次，我真担心他出事了。如果你能找到他，只要能平安带回，我愿意倾尽所有作为报酬。他虽不是什么战犬，却是我们的家人——没有他，这房子都显得冷清多了。\r\n\r\n--<Alias=QuestGiver></font>",
+    "status": "TranslationComplete",
+    "form_id": "070001A0|MissivesExpansion.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "_ME_MissingDog"
+  },
+  {
+    "original": "Missive: Exterminate the pests in <Alias=Den>",
+    "string": "委托公文：消灭<Alias=Den>中的害虫",
+    "status": "TranslationComplete",
+    "form_id": "070001A6|MissivesExpansion.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "_ME_MissiveKillPests"
+  },
+  {
+    "original": "<font face=\"$HandwrittenFont\">\r\n<font size=\"40\">Bounty</font>\r\n\r\nBy order of <Alias=Jarl>:\r\n\r\n<Alias=Den> has been infested by pests. A reward will be granted to anyone who clears the place",
+    "string": "<font face=\"$HandwrittenFont\">\r\n<font size=\"40\">悬赏令</font>\r\n\r\n奉<Alias=Jarl>之命：\r\n\r\n<Alias=Den>已遭害虫侵扰。凡能清理此地者，必有重赏。",
+    "status": "TranslationComplete",
+    "form_id": "070001A6|MissivesExpansion.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "_ME_MissiveKillPests"
+  },
+  {
+    "original": "Missive: Provide Cure Disease Potion",
+    "string": "委托公文：提供治病药水",
+    "status": "TranslationComplete",
+    "form_id": "070001AA|MissivesExpansion.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "_ME_MissiveSick"
+  },
+  {
+    "original": "<font face=\"$HandwrittenFont\">\r\nIf any healer reads this, I beg your aid. A skeever sank its filthy teeth into my leg two nights past, and I've felt terrible ever since. It may be the rattles or brain rot... Everything hurts...\r\n\r\nIf you carry a potion of Cure Disease, or possess the art to cleanse sickness, seek me at once. I will pay what coin I can spare.\r\n\r\n--<Alias=Recipient>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n若有医者读到这封信，恳请施以援手。两晚前，一只肮脏的恶鼠咬了我的腿，从那以后我便一直痛苦不堪——或许是得了颤抖症，又或是脑腐症……浑身都在疼……\r\n\r\n如果你携带治病药水，或身怀驱病之术，烦请即刻寻我。我会倾尽所有余钱作为报酬。\r\n\r\n--<Alias=Recipient>",
+    "status": "TranslationComplete",
+    "form_id": "070001AA|MissivesExpansion.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "_ME_MissiveSick"
+  },
+  {
+    "original": "Missive: Find the Missing Goat",
+    "string": "委托公文：寻找失踪的山羊",
+    "status": "TranslationComplete",
+    "form_id": "070001B8|MissivesExpansion.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "_ME_MissingGoat"
+  },
+  {
+    "original": "<font face=\"$HandwrittenFont\">\r\nMy goat has wandered off again. She's such a spirited creature... always too curious for her own good. Last time I saw her, she was investigating some passing giants.\r\n\r\nIf you happen upon her, I'll gladly pay for her safe return. She's no prize beast, but she's mine, and the farm feels empty without her.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n我的山羊又跑丢了。她性子可野了...好奇心总害她闯祸。我最后见她时，她正凑上去打量路过的巨人呢。\r\n\r\n要是你碰巧见到她，能把她平安送回来，我一定好好答谢你。她算不上什么名贵的牲畜，但终究是我的家人——没了她，这农场都显得空落落的。\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete",
+    "form_id": "070001B8|MissivesExpansion.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "_ME_MissingGoat"
+  },
+  {
+    "original": "Goat",
+    "string": "山羊",
+    "status": "TranslationComplete",
+    "form_id": "070001C5|MissivesExpansion.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "_ME_EncGoatDomestic"
+  },
+  {
+    "original": "Dog",
+    "string": "狗",
+    "status": "TranslationComplete",
+    "form_id": "070001C8|MissivesExpansion.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "_ME_EncDog"
+  },
+  {
+    "original": "Magic Visuals Test Hall",
+    "string": "魔法视觉测试大厅",
+    "status": "TranslationComplete",
+    "form_id": "000F7631|MissivesExpansion.esp",
+    "type": "CELL FULL",
+    "index": null,
+    "editor_id": "XTestGrantInt5"
+  },
+  {
+    "original": "I have your <Alias.BaseName=Item>.",
+    "string": "我取回了你的<Alias.BaseName=Item>。",
+    "status": "TranslationComplete",
+    "form_id": "06006E77|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_M_QuestWhiterunRetrieveWildernessRewardTopic"
+  },
+  {
+    "original": "I recovered your <Alias.BaseName=Item>.",
+    "string": "我找回了你的<Alias.BaseName=Item>。",
+    "status": "TranslationComplete",
+    "form_id": "070002A0|MissivesExpansion.esp",
+    "type": "INFO RNAM",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "I'm here for the delivery job you posted.",
+    "string": "我是来接手你发布的递送工作的。",
+    "status": "TranslationComplete",
+    "form_id": "0600BAAA|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_M_QuestWhiterunCourierLetterLowAcceptTopic"
+  },
+  {
+    "original": "I have a letter for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "我这里有一封来自<Alias=City>的<Alias=QuestGiver>的信件。",
+    "status": "TranslationComplete",
+    "form_id": "0600C00E|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_M_QuestWhiterunCourierLetterLowDeliverTopic"
+  },
+  {
+    "original": "I'm here for the delivery job you posted.",
+    "string": "我是来接手你发布的递送工作的。",
+    "status": "TranslationComplete",
+    "form_id": "0600D5A3|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_M_QuestWhiterunCourierWeaponLowAcceptTopic"
+  },
+  {
+    "original": "I have a weapon for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "我有一把<Alias=City>的<Alias=QuestGiver>托我送来的武器。",
+    "status": "TranslationComplete",
+    "form_id": "0600D5A6|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_M_QuestWhiterunCourierWeaponLowDeliverTopic"
+  },
+  {
+    "original": "I'm here for the delivery job you posted.",
+    "string": "我是来接手你发布的递送工作的。",
+    "status": "TranslationComplete",
+    "form_id": "0600E082|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_M_QuestWhiterunCourierLetterMedAcceptTopic"
+  },
+  {
+    "original": "I have a letter for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "我这里有一封来自<Alias=City>的<Alias=QuestGiver>的信件。",
+    "status": "TranslationComplete",
+    "form_id": "0600E086|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_M_QuestWhiterunCourierLetterMedDeliverTopic"
+  },
+  {
+    "original": "I'm here for the delivery job you posted.",
+    "string": "我是来接手你发布的递送工作的。",
+    "status": "TranslationComplete",
+    "form_id": "0600E5ED|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_M_QuestWhiterunCourierLetterHighAcceptTopic"
+  },
+  {
+    "original": "I have a letter for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "我这里有一封来自<Alias=City>的<Alias=QuestGiver>的信件。",
+    "status": "TranslationComplete",
+    "form_id": "0600E5F1|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_M_QuestWhiterunCourierLetterHighDeliveryTopic"
+  },
+  {
+    "original": "I'm here for the delivery job you posted.",
+    "string": "我是来接手你发布的递送工作的。",
+    "status": "TranslationComplete",
+    "form_id": "0600EB57|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_M_QuestWhiterunCourierWeaponMedAcceptTopic"
+  },
+  {
+    "original": "I have a weapon for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "我有一把<Alias=City>的<Alias=QuestGiver>托我送来的武器。",
+    "status": "TranslationComplete",
+    "form_id": "0600EB5A|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_M_QuestWhiterunCourierWeaponMedDeliveryTopic"
+  },
+  {
+    "original": "I'm here for the delivery job you posted.",
+    "string": "我是来接手你发布的递送工作的。",
+    "status": "TranslationComplete",
+    "form_id": "0600EB5E|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_M_QuestWhiterunCourierWeaponHighAcceptTopic"
+  },
+  {
+    "original": "I have a weapon for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "我有一把<Alias=City>的<Alias=QuestGiver>托我送来的武器。",
+    "status": "TranslationComplete",
+    "form_id": "0600EB61|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_M_QuestWhiterunCourierWeaponHighDeliveryTopic"
+  },
+  {
+    "original": "I have your <Alias.BaseName=Item>.",
+    "string": "我取回了你的<Alias.BaseName=Item>。",
+    "status": "TranslationComplete",
+    "form_id": "0600F0D9|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_M_QuestWhiterunRetrieveHideoutRewardTopic"
+  },
+  {
+    "original": "I recovered your <Alias.BaseName=Item>.",
+    "string": "我找回了你的<Alias.BaseName=Item>。",
+    "status": "TranslationComplete",
+    "form_id": "0700024F|MissivesExpansion.esp",
+    "type": "INFO RNAM",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "I recovered your <Alias.BaseName=Item>.",
+    "string": "我找回了你的<Alias.BaseName=Item>。",
+    "status": "TranslationComplete",
+    "form_id": "0700025A|MissivesExpansion.esp",
+    "type": "INFO RNAM",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "I recovered your <Alias.BaseName=Item>.",
+    "string": "我找回了你的<Alias.BaseName=Item>。",
+    "status": "TranslationComplete",
+    "form_id": "0700025B|MissivesExpansion.esp",
+    "type": "INFO RNAM",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "I have the <Alias=Item> that you were looking for.",
+    "string": "我找到了你要的<Alias=Item>。",
+    "status": "TranslationComplete",
+    "form_id": "0600F0DD|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_M_QuestWhiterunRetrieveRuinsRewardTopic"
+  },
+  {
+    "original": "I'm here for the delivery job you posted.",
+    "string": "我是来接手你发布的递送工作的。",
+    "status": "TranslationComplete",
+    "form_id": "0600F650|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_M_QuestEastmarchCourierLetterHighAcceptTopic"
+  },
+  {
+    "original": "I have a letter for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "我这里有一封来自<Alias=City>的<Alias=QuestGiver>的信件。",
+    "status": "TranslationComplete",
+    "form_id": "0600F653|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_M_QuestEastmarchCourierLetterHighDeliverTopic"
+  },
+  {
+    "original": "I have a letter for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "我这里有一封来自<Alias=City>的<Alias=QuestGiver>的信件。",
+    "status": "TranslationComplete",
+    "form_id": "0600F65A|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_M_QuestEastmarchCourierLetterLowDeliverTopic"
+  },
+  {
+    "original": "I have your <Alias.BaseName=Item>.",
+    "string": "我取回了你的<Alias.BaseName=Item>。",
+    "status": "TranslationComplete",
+    "form_id": "06011717|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_M_QuestEastmarchRetrieveHideoutRewardTopic"
+  },
+  {
+    "original": "I recovered your <Alias.BaseName=Item>.",
+    "string": "我找回了你的<Alias.BaseName=Item>。",
+    "status": "TranslationComplete",
+    "form_id": "07000083|MissivesExpansion.esp",
+    "type": "INFO RNAM",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "I recovered your <Alias.BaseName=Item>.",
+    "string": "我找回了你的<Alias.BaseName=Item>。",
+    "status": "TranslationComplete",
+    "form_id": "0700008F|MissivesExpansion.esp",
+    "type": "INFO RNAM",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "I have your <Alias.BaseName=Item>.",
+    "string": "我取回了你的<Alias.BaseName=Item>。",
+    "status": "TranslationComplete",
+    "form_id": "0601761E|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_M_QuestFalkreathRetrieveHideoutRewardTopic"
+  },
+  {
+    "original": "I recovered your <Alias.BaseName=Item>.",
+    "string": "我找回了你的<Alias.BaseName=Item>。",
+    "status": "TranslationComplete",
+    "form_id": "0700026B|MissivesExpansion.esp",
+    "type": "INFO RNAM",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "I have your <Alias.BaseName=Item>.",
+    "string": "我取回了你的<Alias.BaseName=Item>。",
+    "status": "TranslationComplete",
+    "form_id": "06017632|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_M_QuestRiftRetrieveHideoutRewardTopic"
+  },
+  {
+    "original": "I have the <Alias=Item> that you were looking for.",
+    "string": "我找到了你要的<Alias=Item>。",
+    "status": "TranslationComplete",
+    "form_id": "0601763A|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_M_QuestFalkreathRetrieveRuinsRewardTopic"
+  },
+  {
+    "original": "I have your <Alias.BaseName=Item>.",
+    "string": "我取回了你的<Alias.BaseName=Item>。",
+    "status": "TranslationComplete",
+    "form_id": "06017656|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_M_QuestFalkreathRetrieveWildernessRewardTopic"
+  },
+  {
+    "original": "I have a potion for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "我有一瓶<Alias=City>的<Alias=QuestGiver>托我送来的药水。",
+    "status": "TranslationComplete",
+    "form_id": "0603B3D5|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_M_QuestWhiterunCourierPotionLowDeliverTopic"
+  },
+  {
+    "original": "I have a potion for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "我有一瓶<Alias=City>的<Alias=QuestGiver>托我送来的药水。",
+    "status": "TranslationComplete",
+    "form_id": "0603DA3F|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_M_QuestWhiterunCourierPotionHighDeliveryTopic"
+  },
+  {
+    "original": "I have a potion for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "我有一瓶<Alias=City>的<Alias=QuestGiver>托我送来的药水。",
+    "status": "TranslationComplete",
+    "form_id": "0603DA45|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_M_QuestWhiterunCourierPotionMedDeliveryTopic"
+  },
+  {
+    "original": "I found the book you were looking for.",
+    "string": "我找到了你要找的书。",
+    "status": "TranslationComplete",
+    "form_id": "07000003|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_ME_QuestWhiterunFindRareBookTopic"
+  },
+  {
+    "original": "I've got the <Alias=Book> you wanted.",
+    "string": "我拿到你想要的<Alias=Book>了。",
+    "status": "TranslationComplete",
+    "form_id": "07000036|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_ME_QuestWhiterunFindToy_FirstTopic"
+  },
+  {
+    "original": "Truly? Well done!",
+    "string": "真的吗？干得好！",
+    "status": "TranslationComplete",
+    "form_id": "0700003D|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_WellDone_DLC2FemDarkElf"
+  },
+  {
+    "original": "Here, this is for you.",
+    "string": "来，这是给你的。",
+    "status": "TranslationComplete",
+    "form_id": "0700003E|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_ChildrenThanks_FemaleChild"
+  },
+  {
+    "original": "Thanks a lot! Here... Take this. For all your hard work!",
+    "string": "非常感谢！来...拿着这个。感谢你的辛勤付出！",
+    "status": "TranslationComplete",
+    "form_id": "07000040|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_ChildrenThanks_MaleChild"
+  },
+  {
+    "original": "Whoa, seriously? No way! Wow! Thanks!",
+    "string": "哇，真的吗？不可能吧！哇！谢谢！",
+    "status": "TranslationComplete",
+    "form_id": "0700003F|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_Children_Reaction"
+  },
+  {
+    "original": "Masterful. That's a work of art, right there.",
+    "string": "太精湛了。这简直就是件艺术品。",
+    "status": "TranslationComplete",
+    "form_id": "07000041|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_MasterfulWorkOfArt"
+  },
+  {
+    "original": "Well done. Not many enchanters could pull that off.",
+    "string": "干得好。没多少附魔师能有这手能耐。",
+    "status": "TranslationComplete",
+    "form_id": "07000047|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_NotManyEnchanters"
+  },
+  {
+    "original": "Ah, yes! There it is.",
+    "string": "啊，是的！就是它。",
+    "status": "TranslationComplete",
+    "form_id": "0700006C|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_AcceptLetter_FoundIt_MaleOldKindly"
+  },
+  {
+    "original": "Oh, finally.",
+    "string": "哦，终于找到了。",
+    "status": "TranslationComplete",
+    "form_id": "07000042|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_AcceptLetter_FemaleCommoner"
+  },
+  {
+    "original": "Ah, finally.",
+    "string": "啊，终于找到了。",
+    "status": "TranslationComplete",
+    "form_id": "07000070|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_AcceptLetter_MaleSlyCynical"
+  },
+  {
+    "original": "Finally...",
+    "string": "终于……",
+    "status": "TranslationComplete",
+    "form_id": "07000044|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_AcceptLetter_FemaleDarkElf"
+  },
+  {
+    "original": "Ah, there it is!",
+    "string": "啊，找到了！",
+    "status": "TranslationComplete",
+    "form_id": "0700004E|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_FoundIt_FemaleNord"
+  },
+  {
+    "original": "Ah, here it is!",
+    "string": "啊，在这里！",
+    "status": "TranslationComplete",
+    "form_id": "07000062|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_FoundIt_MaleEvenToned"
+  },
+  {
+    "original": "Oh, Azura bless you!",
+    "string": "哦，阿祖拉保佑你！",
+    "status": "TranslationComplete",
+    "form_id": "07000045|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_FoundIt_FemaleDarkElf"
+  },
+  {
+    "original": "Hmm? Ah, yes!",
+    "string": "嗯？啊，是的！",
+    "status": "TranslationComplete",
+    "form_id": "07000050|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_AcceptLetter_FemaleNord"
+  },
+  {
+    "original": "Perfect, just perfect! I'll be sure to put it to good use!",
+    "string": "完美，太完美了！我一定会好好利用它的！",
+    "status": "TranslationComplete",
+    "form_id": "07000046|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_DarkElfSpecial_FemaleDarkElf"
+  },
+  {
+    "original": "My daughter Braith says I read too much. Well, she's wrong.",
+    "string": "我女儿布赖斯说我读书太多了。哼，她错了。",
+    "status": "TranslationComplete",
+    "form_id": "07000043|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_Reading_Saffir"
+  },
+  {
+    "original": "May you lose yourself in the pages of a good book!",
+    "string": "愿你沉浸在一本好书里！",
+    "status": "TranslationComplete",
+    "form_id": "0700005A|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_Reading_MaleCondescending"
+  },
+  {
+    "original": "Have the book, do you? That's wonderful.",
+    "string": "书带来了吗？太好了。",
+    "status": "TranslationComplete",
+    "form_id": "0700005B|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_Reading_MaleCoward"
+  },
+  {
+    "original": "I'm feeling much better now thanks to you.",
+    "string": "多亏了你，我感觉好多了。",
+    "status": "TranslationComplete",
+    "form_id": "07000048|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_Healed_Argonian"
+  },
+  {
+    "original": "My thanks. I feel... better.",
+    "string": "谢谢。我感觉...好多了。",
+    "status": "TranslationComplete",
+    "form_id": "07000049|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_Healed_FemaleCommander"
+  },
+  {
+    "original": "I'm feeling much better thanks to your efforts.",
+    "string": "多亏了你的努力，我觉得好多了。",
+    "status": "TranslationComplete",
+    "form_id": "0700004A|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_Healed_FemaleEvenToned"
+  },
+  {
+    "original": "Much better. Thanks, friend. I wouldn't have lasted much longer without that.",
+    "string": "好多了。谢谢你，朋友。没有这个我撑不了多久了。",
+    "status": "TranslationComplete",
+    "form_id": "0700004B|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_Healed_MaleEvenToned"
+  },
+  {
+    "original": "Suddenly, I feel much better!",
+    "string": "突然感觉好多了！",
+    "status": "TranslationComplete",
+    "form_id": "0700004C|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_Healed_MaleNord"
+  },
+  {
+    "original": "My old bones don't hurt so much now!",
+    "string": "我的老骨头现在不那么疼了！",
+    "status": "TranslationComplete",
+    "form_id": "0700004D|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_Healed_MaleOldGrumpy"
+  },
+  {
+    "original": "Forget wine, women and wealth. Give me a good book, and I'm happy.",
+    "string": "别管酒、女人和财富了。给我一本好书，我就很开心了。",
+    "status": "TranslationComplete",
+    "form_id": "07000063|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_Reading_MaleEvenToned"
+  },
+  {
+    "original": "Well done!",
+    "string": "干得好！",
+    "status": "TranslationComplete",
+    "form_id": "07000064|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_WellDone_MaleNordEvenToned"
+  },
+  {
+    "original": "Wonderful.",
+    "string": "太好了。",
+    "status": "TranslationComplete",
+    "form_id": "07000066|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_WellDone_MaleEvenToned"
+  },
+  {
+    "original": "There it is! Good job.",
+    "string": "找到了！做得好。",
+    "status": "TranslationComplete",
+    "form_id": "07000052|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_FoundIt_FemaleNord2"
+  },
+  {
+    "original": "Ah, you already found it!",
+    "string": "啊，你已经找到了！",
+    "status": "TranslationComplete",
+    "form_id": "07000067|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_FoundIt_MaleEvenTonedAcc"
+  },
+  {
+    "original": "Excellent! Very good! This is exactly what I need.",
+    "string": "太棒了！非常好！这正是我需要的。",
+    "status": "TranslationComplete",
+    "form_id": "0700006D|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_FoundIt_MaleOldKindly2"
+  },
+  {
+    "original": "You did it! Nice job.",
+    "string": "你做到了！干得好。",
+    "status": "TranslationComplete",
+    "form_id": "07000053|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_WellDone_FemaleNord"
+  },
+  {
+    "original": "You did it! Well done.",
+    "string": "你做到了！干得好。",
+    "status": "TranslationComplete",
+    "form_id": "0700005C|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_WellDone_MaleDarkElf"
+  },
+  {
+    "original": "That's it! You found it!",
+    "string": "就是它！你找到了！",
+    "status": "TranslationComplete",
+    "form_id": "0700005E|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_FoundIt_MaleDarkElf"
+  },
+  {
+    "original": "There it is! Ahhh... Good job!",
+    "string": "找到了！啊...干得好！",
+    "status": "TranslationComplete",
+    "form_id": "07000068|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_FoundIt_MaleKhajiit"
+  },
+  {
+    "original": "You found it, ha! There it is!",
+    "string": "你找到了，哈！就是它！",
+    "status": "TranslationComplete",
+    "form_id": "07000071|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_FoundIt_MaleSlyCynical"
+  },
+  {
+    "original": "Yes, yes... This is it! I don't know how you found this... But you obviously succeeded where I have failed.",
+    "string": "是的，是的...就是这个！我不知道你是怎么找到的...但显然你做到了我没能做到的事。",
+    "status": "TranslationComplete",
+    "form_id": "0700005F|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_DarkElfSpecial_MaleDarkElf"
+  },
+  {
+    "original": "What? You did? Oh sweet Divines! You did!",
+    "string": "什么？你成功了？哦圣灵啊！你成功了！",
+    "status": "TranslationComplete",
+    "form_id": "07000054|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_FoundIt_FemaleOldGrumpy"
+  },
+  {
+    "original": "Perfect, my dear. Absolutely perfect.",
+    "string": "完美，亲爱的。绝对完美。",
+    "status": "TranslationComplete",
+    "form_id": "07000055|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_WellDone_FemaleOldKindly"
+  },
+  {
+    "original": "It's amazing how much you can learn from a book.",
+    "string": "你能从书本里学的东西多到惊人。",
+    "status": "TranslationComplete",
+    "form_id": "07000051|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_Reading_FemaleNord"
+  },
+  {
+    "original": "Here you go.",
+    "string": "给你。",
+    "status": "TranslationComplete",
+    "form_id": "0700004F|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_HereYouGo_FemaleNord"
+  },
+  {
+    "original": "Great! Here you go.",
+    "string": "太棒了！给你。",
+    "status": "TranslationComplete",
+    "form_id": "07000059|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_HereYouGo_MaleCommonerAccented"
+  },
+  {
+    "original": "Of course! Here you go.",
+    "string": "当然！给你。",
+    "status": "TranslationComplete",
+    "form_id": "07000069|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_HereYouGo_MaleNord"
+  },
+  {
+    "original": "Of course! There you go.",
+    "string": "当然！拿去吧。",
+    "status": "TranslationComplete",
+    "form_id": "0700006E|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_HereYouGo_MaleOldKindly"
+  },
+  {
+    "original": "Oh yes, that. Here you go. I hope this can be ready soon.",
+    "string": "啊，没错。给你。希望这东西能尽快弄好。",
+    "status": "TranslationComplete",
+    "form_id": "0700005D|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_HereYouGo_MaleDarkElf"
+  },
+  {
+    "original": "Well... here you go.",
+    "string": "嗯...给你。",
+    "status": "TranslationComplete",
+    "form_id": "07000065|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_HereYouGo_MaleEvenToned"
+  },
+  {
+    "original": "You found it! Good job.",
+    "string": "你找到了！干得好。",
+    "status": "TranslationComplete",
+    "form_id": "07000056|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_FoundIt_MaleNord2"
+  },
+  {
+    "original": "You found it! Well done.",
+    "string": "你找到了！干得好。",
+    "status": "TranslationComplete",
+    "form_id": "0700006B|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_FoundIt_MaleNord"
+  },
+  {
+    "original": "Would you look at that!",
+    "string": "快看啊！",
+    "status": "TranslationComplete",
+    "form_id": "0700006A|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_FoundIt_FemaleYoungEager"
+  },
+  {
+    "original": "Ah, good! You found it! Well done.",
+    "string": "啊，太好了！你找到了！干得好。",
+    "status": "TranslationComplete",
+    "form_id": "07000061|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_FoundIt_MaleElfHaughty"
+  },
+  {
+    "original": "Well, would you look at that!",
+    "string": "哟，瞧瞧这个！",
+    "status": "TranslationComplete",
+    "form_id": "07000060|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_FoundIt_MaleDrunk"
+  },
+  {
+    "original": "Well now... Would you look at that!",
+    "string": "哦...看看这个！",
+    "status": "TranslationComplete",
+    "form_id": "0700006F|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_FoundIt_MaleOldKindly"
+  },
+  {
+    "original": "You did? Good job! I can see you know what you're doing.",
+    "string": "你做到了？干得好！我看你很懂行。",
+    "status": "TranslationComplete",
+    "form_id": "07000057|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_WellDone_MaleBrute"
+  },
+  {
+    "original": "You did? We were waiting for the Jarl to send an entire regiment to clear that place.",
+    "string": "你做到了？我们还在等领主派一整个军团去清理那个地方呢。",
+    "status": "TranslationComplete",
+    "form_id": "07000058|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_WaitingForJarlToClear_MaleComm"
+  },
+  {
+    "original": "There you are!",
+    "string": "你在这儿！",
+    "status": "TranslationComplete",
+    "form_id": "070001CA|MissivesExpansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "_ME_ThereYouAreGoatDog"
+  },
+  {
+    "original": "I've got the <Alias=Book> you asked for.",
+    "string": "我带来了你要的<Alias=Book>。",
+    "status": "TranslationComplete",
+    "form_id": "070000A8|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_ME_QuestWhiterunSolstheimThanksTopic"
+  },
+  {
+    "original": "I saw your missive. I caught a <Alias=Book> for you.",
+    "string": "我看到了你的委托。我为你捕到了<Alias=Book>。",
+    "status": "TranslationComplete",
+    "form_id": "070000B9|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_ME_QuestWhiterunCatchFishRewardTopic"
+  },
+  {
+    "original": "I've brought the Nord Mead you needed.",
+    "string": "我带来了你需要的诺德蜜酒。",
+    "status": "TranslationComplete",
+    "form_id": "070000CC|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_ME_QuestWhiterunGatherNordMeadRewardTopic"
+  },
+  {
+    "original": "I've brought the firewood you needed for the inn.",
+    "string": "我带来了你酒馆需要的柴火。",
+    "status": "TranslationComplete",
+    "form_id": "070000D1|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_ME_QuestWhiterunGatherFirewoodRewardTopic"
+  },
+  {
+    "original": "I saw your missive. Is this the <Alias=Book> you wanted?",
+    "string": "我看到了你的委托。这是你想要的<Alias=Book>吗？",
+    "status": "TranslationComplete",
+    "form_id": "070000EC|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_ME_QuestWhiterunFindRareAccessoryRewardTopic"
+  },
+  {
+    "original": "I found the spell tome you were looking for.",
+    "string": "我找到了你要找的法术书。",
+    "status": "TranslationComplete",
+    "form_id": "070000FD|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_ME_QuestWhiterunFindExpertTomeRewardTopic"
+  },
+  {
+    "original": "I saw your missive. Is this the <Alias=Book> you wanted?",
+    "string": "我看到了你的委托。这是你想要的<Alias=Book>吗？",
+    "status": "TranslationComplete",
+    "form_id": "07000109|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_ME_QuestWhiterunFindCommonAccessoryRewardTopic"
+  },
+  {
+    "original": "I found the book you were looking for.",
+    "string": "我找到了你要找的书。",
+    "status": "TranslationComplete",
+    "form_id": "07000115|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_ME_QuestWhiterunFindBookUncommonRewardTopic"
+  },
+  {
+    "original": "I found the book you were looking for.",
+    "string": "我找到了你要找的书。",
+    "status": "TranslationComplete",
+    "form_id": "0700013F|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_ME_QuestWhiterunFindBookCommonRewardTopic"
+  },
+  {
+    "original": "I found the spell tome you were looking for.",
+    "string": "我找到了你要找的法术书。",
+    "status": "TranslationComplete",
+    "form_id": "07000151|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_ME_QuestWhiterunFindApprenticeTomeRewardTopic"
+  },
+  {
+    "original": "I found the spell tome you were looking for.",
+    "string": "我找到了你要找的法术书。",
+    "status": "TranslationComplete",
+    "form_id": "07000169|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_ME_QuestWhiterunFindAdeptTomeRewardTopic"
+  },
+  {
+    "original": "I've brought the swords you needed for the guards.",
+    "string": "我带来了卫兵们需要的剑。",
+    "status": "TranslationComplete",
+    "form_id": "0700018B|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_ME_QuestWhiterunGatherSteelSwordsRewardTopic"
+  },
+  {
+    "original": "I found the <Alias=Book> you wanted.",
+    "string": "我找到了你想要的<Alias=Book>。",
+    "status": "TranslationComplete",
+    "form_id": "0700018E|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_ME_QuestWhiterunFindDwemerRarityRewardTopic"
+  },
+  {
+    "original": "<Alias=Dungeon> has been cleared, I'm here for the bounty.",
+    "string": "<Alias=Dungeon>已经被清理干净了，我是来领取赏金的。",
+    "status": "TranslationComplete",
+    "form_id": "0700019D|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_ME_QuestWhiterunKillUndeadRewardTopic"
+  },
+  {
+    "original": "The pests in <Alias=Den> have been exterminated, I'm here for the reward.",
+    "string": "<Alias=Den>里的害虫已经被消灭了，我是来领奖励的。",
+    "status": "TranslationComplete",
+    "form_id": "070001A4|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_ME_QuestWhiterunKillPestsRewardTopic"
+  },
+  {
+    "original": "I read your missive. How are you feeling?",
+    "string": "我读了你的委托。你感觉怎么样？",
+    "status": "TranslationComplete",
+    "form_id": "070001AD|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_M_QuestWhiterunHealTheSick_ConvoTopic"
+  },
+  {
+    "original": "Hold on, I'll find a way to heal your illness.",
+    "string": "等等，我会想办法治好你的病。",
+    "status": "TranslationComplete",
+    "form_id": "070001AF|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_M_QuestWhiterunHealTheSick_2"
+  },
+  {
+    "original": "Here, take this potion of Cure Disease.",
+    "string": "来，拿着这瓶治病药水。",
+    "status": "TranslationComplete",
+    "form_id": "070001B0|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_M_QuestWhiterunHealTheSick_2b"
+  },
+  {
+    "original": "That's it. You should start feeling better soon.",
+    "string": "好了。你应该很快就会感觉好起来的。",
+    "status": "TranslationComplete",
+    "form_id": "070001B5|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_M_QuestWhiterunHealTheSick_HealedTopic"
+  },
+  {
+    "original": "Come now, let's take you back to <Alias.ShortName=QuestGiver>.",
+    "string": "来吧，我带你回<Alias.ShortName=QuestGiver>那里。",
+    "status": "TranslationComplete",
+    "form_id": "070001BC|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_M_QuestWhiterunFindTheGoat_ConvoTopic"
+  },
+  {
+    "original": "I found your goat.",
+    "string": "我找到了你的山羊。",
+    "status": "TranslationComplete",
+    "form_id": "070001C0|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_M_QuestWhiterunFindTheGoat_FoundItTopic"
+  },
+  {
+    "original": "There you are! <Alias=QuestGiver> is worried sick. Come now, let's go.",
+    "string": "你在这里！<Alias=QuestGiver>都快担心死了。来吧，我们走。",
+    "status": "TranslationComplete",
+    "form_id": "070001CC|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_ME_QuestWhiterunFindTheDog_DoggoTopic"
+  },
+  {
+    "original": "Look who I found near an old ruin.",
+    "string": "看看我在一座古老废墟附近找到了谁。",
+    "status": "TranslationComplete",
+    "form_id": "070001D0|MissivesExpansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "_ME_QuestWhiterunFindTheDog_OwnerTopic"
+  },
+  {
+    "original": "Find Rare Book",
+    "string": "寻找稀有书籍",
+    "status": "TranslationComplete",
+    "form_id": "07000001|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestWhiterunFindBookRare"
+  },
+  {
+    "original": "Find a copy of <Alias=Book>",
+    "string": "寻找一本<Alias=Book>",
+    "status": "TranslationComplete",
+    "form_id": "07000001|MissivesExpansion.esp",
+    "type": "QUST NNAM",
+    "index": 0,
+    "editor_id": "_ME_QuestWhiterunFindBookRare"
+  },
+  {
+    "original": "Deliver <Alias=Book> to <Alias=QuestGiver>",
+    "string": "将<Alias=Book>交给<Alias=QuestGiver>",
+    "status": "TranslationComplete",
+    "form_id": "07000001|MissivesExpansion.esp",
+    "type": "QUST NNAM",
+    "index": 1,
+    "editor_id": "_ME_QuestWhiterunFindBookRare"
+  },
+  {
+    "original": "Find Common Book",
+    "string": "寻找普通书籍",
+    "status": "TranslationComplete",
+    "form_id": "0700000E|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestWhiterunFindBookCommon"
+  },
+  {
+    "original": "Find a copy of <Alias=Book>",
+    "string": "寻找一本<Alias=Book>",
+    "status": "TranslationComplete",
+    "form_id": "0700000E|MissivesExpansion.esp",
+    "type": "QUST NNAM",
+    "index": 0,
+    "editor_id": "_ME_QuestWhiterunFindBookCommon"
+  },
+  {
+    "original": "Deliver <Alias=Book> to <Alias=QuestGiver>",
+    "string": "将<Alias=Book>交给<Alias=QuestGiver>",
+    "status": "TranslationComplete",
+    "form_id": "0700000E|MissivesExpansion.esp",
+    "type": "QUST NNAM",
+    "index": 1,
+    "editor_id": "_ME_QuestWhiterunFindBookCommon"
+  },
+  {
+    "original": "Find Uncommon Book",
+    "string": "寻找不常见书籍",
+    "status": "TranslationComplete",
+    "form_id": "0700000F|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestWhiterunFindBookUncommon"
+  },
+  {
+    "original": "Find a copy of <Alias=Book>",
+    "string": "寻找一本<Alias=Book>",
+    "status": "TranslationComplete",
+    "form_id": "0700000F|MissivesExpansion.esp",
+    "type": "QUST NNAM",
+    "index": 0,
+    "editor_id": "_ME_QuestWhiterunFindBookUncommon"
+  },
+  {
+    "original": "Deliver <Alias=Book> to <Alias=QuestGiver>",
+    "string": "将<Alias=Book>交给<Alias=QuestGiver>",
+    "status": "TranslationComplete",
+    "form_id": "0700000F|MissivesExpansion.esp",
+    "type": "QUST NNAM",
+    "index": 1,
+    "editor_id": "_ME_QuestWhiterunFindBookUncommon"
+  },
+  {
+    "original": "Find Apprentice Spell Tome",
+    "string": "寻找学徒级法术书",
+    "status": "TranslationComplete",
+    "form_id": "0700001F|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestWhiterunFindApprenticeTome"
+  },
+  {
+    "original": "Find a copy of the <Alias=Book>",
+    "string": "寻找一本<Alias=Book>",
+    "status": "TranslationComplete",
+    "form_id": "0700001F|MissivesExpansion.esp",
+    "type": "QUST NNAM",
+    "index": 0,
+    "editor_id": "_ME_QuestWhiterunFindApprenticeTome"
+  },
+  {
+    "original": "Deliver the <Alias=Book> to <Alias=QuestGiver>",
+    "string": "将<Alias=Book>交给<Alias=QuestGiver>",
+    "status": "TranslationComplete",
+    "form_id": "0700001F|MissivesExpansion.esp",
+    "type": "QUST NNAM",
+    "index": 1,
+    "editor_id": "_ME_QuestWhiterunFindApprenticeTome"
+  },
+  {
+    "original": "Find Adept Spell Tome",
+    "string": "寻找老手级法术书",
+    "status": "TranslationComplete",
+    "form_id": "07000020|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestWhiterunFindAdeptTome"
+  },
+  {
+    "original": "Find a copy of the <Alias=Book>",
+    "string": "寻找一本<Alias=Book>",
+    "status": "TranslationComplete",
+    "form_id": "07000020|MissivesExpansion.esp",
+    "type": "QUST NNAM",
+    "index": 0,
+    "editor_id": "_ME_QuestWhiterunFindAdeptTome"
+  },
+  {
+    "original": "Deliver the <Alias=Book> to <Alias=QuestGiver>",
+    "string": "将<Alias=Book>交给<Alias=QuestGiver>",
+    "status": "TranslationComplete",
+    "form_id": "07000020|MissivesExpansion.esp",
+    "type": "QUST NNAM",
+    "index": 1,
+    "editor_id": "_ME_QuestWhiterunFindAdeptTome"
+  },
+  {
+    "original": "Find Expert Spell Tome",
+    "string": "寻找专家级法术书",
+    "status": "TranslationComplete",
+    "form_id": "07000021|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestWhiterunFindExpertTome"
+  },
+  {
+    "original": "Find a copy of the <Alias=Book>",
+    "string": "寻找一本<Alias=Book>",
+    "status": "TranslationComplete",
+    "form_id": "07000021|MissivesExpansion.esp",
+    "type": "QUST NNAM",
+    "index": 0,
+    "editor_id": "_ME_QuestWhiterunFindExpertTome"
+  },
+  {
+    "original": "Deliver the <Alias=Book> to <Alias=QuestGiver>",
+    "string": "将<Alias=Book>交给<Alias=QuestGiver>",
+    "status": "TranslationComplete",
+    "form_id": "07000021|MissivesExpansion.esp",
+    "type": "QUST NNAM",
+    "index": 1,
+    "editor_id": "_ME_QuestWhiterunFindExpertTome"
+  },
+  {
+    "original": "Find Common Accessory",
+    "string": "寻找普通饰品",
+    "status": "TranslationComplete",
+    "form_id": "07000026|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestWhiterunFindCommonAccessory"
+  },
+  {
+    "original": "Find or craft a <Alias=Book>",
+    "string": "寻找或制作一件<Alias=Book>",
+    "status": "TranslationComplete",
+    "form_id": "07000026|MissivesExpansion.esp",
+    "type": "QUST NNAM",
+    "index": 0,
+    "editor_id": "_ME_QuestWhiterunFindCommonAccessory"
+  },
+  {
+    "original": "Deliver the <Alias=Book> to <Alias=QuestGiver>",
+    "string": "将<Alias=Book>交给<Alias=QuestGiver>",
+    "status": "TranslationComplete",
+    "form_id": "07000026|MissivesExpansion.esp",
+    "type": "QUST NNAM",
+    "index": 1,
+    "editor_id": "_ME_QuestWhiterunFindCommonAccessory"
+  },
+  {
+    "original": "Find Rare Accessory",
+    "string": "寻找稀有饰品",
+    "status": "TranslationComplete",
+    "form_id": "07000027|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestWhiterunFindRareAccessory"
+  },
+  {
+    "original": "Find or craft a <Alias=Book>",
+    "string": "寻找或制作一件<Alias=Book>",
+    "status": "TranslationComplete",
+    "form_id": "07000027|MissivesExpansion.esp",
+    "type": "QUST NNAM",
+    "index": 0,
+    "editor_id": "_ME_QuestWhiterunFindRareAccessory"
+  },
+  {
+    "original": "Deliver the <Alias=Book> to <Alias=QuestGiver>",
+    "string": "将<Alias=Book>交给<Alias=QuestGiver>",
+    "status": "TranslationComplete",
+    "form_id": "07000027|MissivesExpansion.esp",
+    "type": "QUST NNAM",
+    "index": 1,
+    "editor_id": "_ME_QuestWhiterunFindRareAccessory"
+  },
+  {
+    "original": "Catch Fish",
+    "string": "捕鱼",
+    "status": "TranslationComplete",
+    "form_id": "07000028|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestWhiterunCatchFish"
+  },
+  {
+    "original": "Catch a <Alias=Book>",
+    "string": "捕到一条<Alias=Book>",
+    "status": "TranslationComplete",
+    "form_id": "07000028|MissivesExpansion.esp",
+    "type": "QUST NNAM",
+    "index": 0,
+    "editor_id": "_ME_QuestWhiterunCatchFish"
+  },
+  {
+    "original": "Deliver the <Alias=Book> to <Alias=QuestGiver>",
+    "string": "将<Alias=Book>交给<Alias=QuestGiver>",
+    "status": "TranslationComplete",
+    "form_id": "07000028|MissivesExpansion.esp",
+    "type": "QUST NNAM",
+    "index": 1,
+    "editor_id": "_ME_QuestWhiterunCatchFish"
+  },
+  {
+    "original": "Find Toy",
+    "string": "寻找玩具",
+    "status": "TranslationComplete",
+    "form_id": "07000029|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestWhiterunFindToy"
+  },
+  {
+    "original": "Find a <Alias=Book>",
+    "string": "寻找一个<Alias=Book>",
+    "status": "TranslationComplete",
+    "form_id": "07000029|MissivesExpansion.esp",
+    "type": "QUST NNAM",
+    "index": 0,
+    "editor_id": "_ME_QuestWhiterunFindToy"
+  },
+  {
+    "original": "Deliver the <Alias=Book> to <Alias=QuestGiver>",
+    "string": "将<Alias=Book>交给<Alias=QuestGiver>",
+    "status": "TranslationComplete",
+    "form_id": "07000029|MissivesExpansion.esp",
+    "type": "QUST NNAM",
+    "index": 1,
+    "editor_id": "_ME_QuestWhiterunFindToy"
+  },
+  {
+    "original": "Find Item From Solstheim",
+    "string": "寻找索瑟海姆物品",
+    "status": "TranslationComplete",
+    "form_id": "0700002A|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestWhiterunSolstheimItem"
+  },
+  {
+    "original": "Find a <Alias=Book>",
+    "string": "寻找一份<Alias=Book>",
+    "status": "TranslationComplete",
+    "form_id": "0700002A|MissivesExpansion.esp",
+    "type": "QUST NNAM",
+    "index": 0,
+    "editor_id": "_ME_QuestWhiterunSolstheimItem"
+  },
+  {
+    "original": "Deliver the <Alias=Book> to <Alias=QuestGiver>",
+    "string": "将<Alias=Book>交给<Alias=QuestGiver>",
+    "status": "TranslationComplete",
+    "form_id": "0700002A|MissivesExpansion.esp",
+    "type": "QUST NNAM",
+    "index": 1,
+    "editor_id": "_ME_QuestWhiterunSolstheimItem"
+  },
+  {
+    "original": "Gather Firewood",
+    "string": "收集柴火",
+    "status": "TranslationComplete",
+    "form_id": "0700002E|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestWhiterunGatherFirewood"
+  },
+  {
+    "original": "Gather <Alias=Item> (<Global=_ME_GlobalCountWhiterunFirewood>/<Global=_ME_GlobalTotalWhiterunFirewood>)",
+    "string": "收集<Alias=Item>（<Global=_ME_GlobalCountWhiterunFirewood>/<Global=_ME_GlobalTotalWhiterunFirewood>）",
+    "status": "TranslationComplete",
+    "form_id": "0700002E|MissivesExpansion.esp",
+    "type": "QUST NNAM",
+    "index": 0,
+    "editor_id": "_ME_QuestWhiterunGatherFirewood"
+  },
+  {
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "把<Alias=Item>带给<Alias=QuestGiver>",
+    "status": "TranslationComplete",
+    "form_id": "0700002E|MissivesExpansion.esp",
+    "type": "QUST NNAM",
+    "index": 1,
+    "editor_id": "_ME_QuestWhiterunGatherFirewood"
+  },
+  {
+    "original": "Gather Nord Mead",
+    "string": "收集诺德蜜酒",
+    "status": "TranslationComplete",
+    "form_id": "0700002F|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestWhiterunGatherNordMead"
+  },
+  {
+    "original": "Gather <Alias=Item> (<Global=_ME_GlobalCountWhiterunNordMead>/<Global=_ME_GlobalTotalWhiterunNordMead>)",
+    "string": "收集<Alias=Item>（<Global=_ME_GlobalCountWhiterunNordMead>/<Global=_ME_GlobalTotalWhiterunNordMead>）",
+    "status": "TranslationComplete",
+    "form_id": "0700002F|MissivesExpansion.esp",
+    "type": "QUST NNAM",
+    "index": 0,
+    "editor_id": "_ME_QuestWhiterunGatherNordMead"
+  },
+  {
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "把<Alias=Item>带给<Alias=QuestGiver>",
+    "status": "TranslationComplete",
+    "form_id": "0700002F|MissivesExpansion.esp",
+    "type": "QUST NNAM",
+    "index": 1,
+    "editor_id": "_ME_QuestWhiterunGatherNordMead"
+  },
+  {
+    "original": "Gather Steel Swords",
+    "string": "收集钢剑",
+    "status": "TranslationComplete",
+    "form_id": "07000188|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestWhiterunGatherSteelSwords"
+  },
+  {
+    "original": "Gather <Alias=Item>s (<Global=_ME_GlobalCountWhiterunSteelSword>/<Global=_ME_GlobalTotalWhiterunSteelSword>)",
+    "string": "收集<Alias=Item>（<Global=_ME_GlobalCountWhiterunSteelSword>/<Global=_ME_GlobalTotalWhiterunSteelSword>）",
+    "status": "TranslationComplete",
+    "form_id": "07000188|MissivesExpansion.esp",
+    "type": "QUST NNAM",
+    "index": 0,
+    "editor_id": "_ME_QuestWhiterunGatherSteelSwords"
+  },
+  {
+    "original": "Bring the <Alias=Item>s to <Alias=QuestGiver>",
+    "string": "把<Alias=Item>带给<Alias=QuestGiver>",
+    "status": "TranslationComplete",
+    "form_id": "07000188|MissivesExpansion.esp",
+    "type": "QUST NNAM",
+    "index": 1,
+    "editor_id": "_ME_QuestWhiterunGatherSteelSwords"
+  },
+  {
+    "original": "Find Dwemer Rarity",
+    "string": "寻找锻莫稀有物品",
+    "status": "TranslationComplete",
+    "form_id": "07000189|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestWhiterunFindDwemerRarity"
+  },
+  {
+    "original": "Find a <Alias=Book>",
+    "string": "寻找一件<Alias=Book>",
+    "status": "TranslationComplete",
+    "form_id": "07000189|MissivesExpansion.esp",
+    "type": "QUST NNAM",
+    "index": 0,
+    "editor_id": "_ME_QuestWhiterunFindDwemerRarity"
+  },
+  {
+    "original": "Deliver <Alias=Book> to <Alias=QuestGiver>",
+    "string": "将<Alias=Book>交给<Alias=QuestGiver>",
+    "status": "TranslationComplete",
+    "form_id": "07000189|MissivesExpansion.esp",
+    "type": "QUST NNAM",
+    "index": 1,
+    "editor_id": "_ME_QuestWhiterunFindDwemerRarity"
+  },
+  {
+    "original": "Kill The Draugr",
+    "string": "击杀尸鬼",
+    "status": "TranslationComplete",
+    "form_id": "07000199|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestWhiterunKillUndead"
+  },
+  {
+    "original": "Clear out <Alias=Dungeon>",
+    "string": "清理<Alias=Dungeon>",
+    "status": "TranslationComplete",
+    "form_id": "07000199|MissivesExpansion.esp",
+    "type": "QUST NNAM",
+    "index": 0,
+    "editor_id": "_ME_QuestWhiterunKillUndead"
+  },
+  {
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "从<Alias=Steward>处获得赏金",
+    "status": "TranslationComplete",
+    "form_id": "07000199|MissivesExpansion.esp",
+    "type": "QUST NNAM",
+    "index": 1,
+    "editor_id": "_ME_QuestWhiterunKillUndead"
+  },
+  {
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "从<Alias=Jarl>处获得赏金",
+    "status": "TranslationComplete",
+    "form_id": "07000199|MissivesExpansion.esp",
+    "type": "QUST NNAM",
+    "index": 2,
+    "editor_id": "_ME_QuestWhiterunKillUndead"
+  },
+  {
+    "original": "Find The Missing Dog",
+    "string": "寻找失踪的狗",
+    "status": "TranslationComplete",
+    "form_id": "0700019F|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestWhiterunFindTheDog"
+  },
+  {
+    "original": "Look for <Alias=Target> in old ruins in <Alias=Hold>",
+    "string": "在<Alias=Hold>的古老废墟中寻找<Alias=Target>",
+    "status": "TranslationComplete",
+    "form_id": "0700019F|MissivesExpansion.esp",
+    "type": "QUST NNAM",
+    "index": 0,
+    "editor_id": "_ME_QuestWhiterunFindTheDog"
+  },
+  {
+    "original": "Return the dog to <Alias=QuestGiver>",
+    "string": "将狗还给<Alias=QuestGiver>",
+    "status": "TranslationComplete",
+    "form_id": "0700019F|MissivesExpansion.esp",
+    "type": "QUST NNAM",
+    "index": 1,
+    "editor_id": "_ME_QuestWhiterunFindTheDog"
+  },
+  {
+    "original": "Kill Pests",
+    "string": "消灭害虫",
+    "status": "TranslationComplete",
+    "form_id": "070001A1|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestWhiterunKillPests"
+  },
+  {
+    "original": "Exterminate the pests in <Alias=Den>",
+    "string": "消灭<Alias=Den>中的害虫",
+    "status": "TranslationComplete",
+    "form_id": "070001A1|MissivesExpansion.esp",
+    "type": "QUST NNAM",
+    "index": 0,
+    "editor_id": "_ME_QuestWhiterunKillPests"
+  },
+  {
+    "original": "Collect the reward from <Alias=QuestGiver>",
+    "string": "向<Alias=QuestGiver>领取奖励",
+    "status": "TranslationComplete",
+    "form_id": "070001A1|MissivesExpansion.esp",
+    "type": "QUST NNAM",
+    "index": 1,
+    "editor_id": "_ME_QuestWhiterunKillPests"
+  },
+  {
+    "original": "Heal the Sick",
+    "string": "治愈病人",
+    "status": "TranslationComplete",
+    "form_id": "070001AB|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestWhiterunHealTheSick"
+  },
+  {
+    "original": "Give <Alias=Recipient> a potion of Cure Disease",
+    "string": "给<Alias=Recipient>一瓶治病药水",
+    "status": "TranslationComplete",
+    "form_id": "070001AB|MissivesExpansion.esp",
+    "type": "QUST NNAM",
+    "index": 0,
+    "editor_id": "_ME_QuestWhiterunHealTheSick"
+  },
+  {
+    "original": "Speak to <Alias=Recipient>",
+    "string": "与<Alias=Recipient>交谈",
+    "status": "TranslationComplete",
+    "form_id": "070001AB|MissivesExpansion.esp",
+    "type": "QUST NNAM",
+    "index": 1,
+    "editor_id": "_ME_QuestWhiterunHealTheSick"
+  },
+  {
+    "original": "Find The Missing Goat",
+    "string": "寻找失踪的山羊",
+    "status": "TranslationComplete",
+    "form_id": "070001B9|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestWhiterunFindTheGoat"
+  },
+  {
+    "original": "Look for <Alias=Target> in giant camps in <Alias=Hold>",
+    "string": "在<Alias=Hold>的巨人营地中寻找<Alias=Target>",
+    "status": "TranslationComplete",
+    "form_id": "070001B9|MissivesExpansion.esp",
+    "type": "QUST NNAM",
+    "index": 0,
+    "editor_id": "_ME_QuestWhiterunFindTheGoat"
+  },
+  {
+    "original": "Return the goat to <Alias=QuestGiver>",
+    "string": "将山羊还给<Alias=QuestGiver>",
+    "status": "TranslationComplete",
+    "form_id": "070001B9|MissivesExpansion.esp",
+    "type": "QUST NNAM",
+    "index": 1,
+    "editor_id": "_ME_QuestWhiterunFindTheGoat"
+  },
+  {
+    "original": "Find Rare Book Location",
+    "string": "寻找稀有书籍位置",
+    "status": "TranslationComplete",
+    "form_id": "07000901|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestFindBookRareLocation"
+  },
+  {
+    "original": "Find Rare Book Board",
+    "string": "寻找稀有书籍公告栏",
+    "status": "TranslationComplete",
+    "form_id": "07000902|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestFindBookRareBoard"
+  },
+  {
+    "original": "QuickStart",
+    "string": "快速开始",
+    "status": "TranslationComplete",
+    "form_id": "07000902|MissivesExpansion.esp",
+    "type": "QUST CNAM",
+    "index": null,
+    "editor_id": "_ME_QuestFindBookRareBoard"
+  },
+  {
+    "original": "Find Common Book Location",
+    "string": "寻找普通书籍位置",
+    "status": "TranslationComplete",
+    "form_id": "07000903|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestFindBookCommonLocation"
+  },
+  {
+    "original": "Find Common Book Board",
+    "string": "寻找普通书籍公告栏",
+    "status": "TranslationComplete",
+    "form_id": "07000904|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestFindBookCommonBoard"
+  },
+  {
+    "original": "QuickStart",
+    "string": "快速开始",
+    "status": "TranslationComplete",
+    "form_id": "07000904|MissivesExpansion.esp",
+    "type": "QUST CNAM",
+    "index": null,
+    "editor_id": "_ME_QuestFindBookCommonBoard"
+  },
+  {
+    "original": "Find Uncommon Book Location",
+    "string": "寻找不常见书籍位置",
+    "status": "TranslationComplete",
+    "form_id": "07000905|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestFindBookUncommonLocation"
+  },
+  {
+    "original": "Find Uncommon Book Board",
+    "string": "寻找不常见书籍公告栏",
+    "status": "TranslationComplete",
+    "form_id": "07000906|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestFindBookUncommonBoard"
+  },
+  {
+    "original": "QuickStart",
+    "string": "快速开始",
+    "status": "TranslationComplete",
+    "form_id": "07000906|MissivesExpansion.esp",
+    "type": "QUST CNAM",
+    "index": null,
+    "editor_id": "_ME_QuestFindBookUncommonBoard"
+  },
+  {
+    "original": "Find Apprentice Spell Tome Location",
+    "string": "寻找学徒级法术书位置",
+    "status": "TranslationComplete",
+    "form_id": "07000907|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestFindApprenticeTomeLocation"
+  },
+  {
+    "original": "Find Apprentice Spell Tome Board",
+    "string": "寻找学徒级法术书公告栏",
+    "status": "TranslationComplete",
+    "form_id": "07000908|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestFindApprenticeTomeBoard"
+  },
+  {
+    "original": "QuickStart",
+    "string": "快速开始",
+    "status": "TranslationComplete",
+    "form_id": "07000908|MissivesExpansion.esp",
+    "type": "QUST CNAM",
+    "index": null,
+    "editor_id": "_ME_QuestFindApprenticeTomeBoard"
+  },
+  {
+    "original": "Find Adept Tome Location",
+    "string": "寻找老手级法术书位置",
+    "status": "TranslationComplete",
+    "form_id": "07000909|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestFindAdeptTomeLocation"
+  },
+  {
+    "original": "Find Adept Spell Tome Board",
+    "string": "寻找老手级法术书公告栏",
+    "status": "TranslationComplete",
+    "form_id": "0700090A|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestFindAdeptTomeBoard"
+  },
+  {
+    "original": "QuickStart",
+    "string": "快速开始",
+    "status": "TranslationComplete",
+    "form_id": "0700090A|MissivesExpansion.esp",
+    "type": "QUST CNAM",
+    "index": null,
+    "editor_id": "_ME_QuestFindAdeptTomeBoard"
+  },
+  {
+    "original": "Find Expert Tome Location",
+    "string": "寻找专家级法术书位置",
+    "status": "TranslationComplete",
+    "form_id": "0700090B|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestFindExpertTomeLocation"
+  },
+  {
+    "original": "Find Expert Spell Tome Board",
+    "string": "寻找专家级法术书公告栏",
+    "status": "TranslationComplete",
+    "form_id": "0700090C|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestFindExpertTomeBoard"
+  },
+  {
+    "original": "QuickStart",
+    "string": "快速开始",
+    "status": "TranslationComplete",
+    "form_id": "0700090C|MissivesExpansion.esp",
+    "type": "QUST CNAM",
+    "index": null,
+    "editor_id": "_ME_QuestFindExpertTomeBoard"
+  },
+  {
+    "original": "Find Common Accessory Location",
+    "string": "寻找普通饰品位置",
+    "status": "TranslationComplete",
+    "form_id": "0700090D|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestFindCommonAccessoryLocation"
+  },
+  {
+    "original": "Find Common Accessory Board",
+    "string": "寻找普通饰品公告栏",
+    "status": "TranslationComplete",
+    "form_id": "0700090E|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestFindCommonAccessoryBoard"
+  },
+  {
+    "original": "QuickStart",
+    "string": "快速开始",
+    "status": "TranslationComplete",
+    "form_id": "0700090E|MissivesExpansion.esp",
+    "type": "QUST CNAM",
+    "index": null,
+    "editor_id": "_ME_QuestFindCommonAccessoryBoard"
+  },
+  {
+    "original": "Find Rare Accessory Location",
+    "string": "寻找稀有饰品位置",
+    "status": "TranslationComplete",
+    "form_id": "0700090F|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestFindRareAccessoryLocation"
+  },
+  {
+    "original": "Find Rare Accessory Board",
+    "string": "寻找稀有饰品公告栏",
+    "status": "TranslationComplete",
+    "form_id": "07000910|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestFindRareAccessoryBoard"
+  },
+  {
+    "original": "QuickStart",
+    "string": "快速开始",
+    "status": "TranslationComplete",
+    "form_id": "07000910|MissivesExpansion.esp",
+    "type": "QUST CNAM",
+    "index": null,
+    "editor_id": "_ME_QuestFindRareAccessoryBoard"
+  },
+  {
+    "original": "Catch Fish Location",
+    "string": "捕鱼位置",
+    "status": "TranslationComplete",
+    "form_id": "07000911|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestCatchFishLocation"
+  },
+  {
+    "original": "Catch Fish Board",
+    "string": "捕鱼公告栏",
+    "status": "TranslationComplete",
+    "form_id": "07000912|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestCatchFishBoard"
+  },
+  {
+    "original": "QuickStart",
+    "string": "快速开始",
+    "status": "TranslationComplete",
+    "form_id": "07000912|MissivesExpansion.esp",
+    "type": "QUST CNAM",
+    "index": null,
+    "editor_id": "_ME_QuestCatchFishBoard"
+  },
+  {
+    "original": "Find Toy Location",
+    "string": "寻找玩具位置",
+    "status": "TranslationComplete",
+    "form_id": "07000913|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestFindToyLocation"
+  },
+  {
+    "original": "Find Toy Board",
+    "string": "寻找玩具公告栏",
+    "status": "TranslationComplete",
+    "form_id": "07000914|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestFindToyBoard"
+  },
+  {
+    "original": "QuickStart",
+    "string": "快速开始",
+    "status": "TranslationComplete",
+    "form_id": "07000914|MissivesExpansion.esp",
+    "type": "QUST CNAM",
+    "index": null,
+    "editor_id": "_ME_QuestFindToyBoard"
+  },
+  {
+    "original": "Find Item From Solstheim Location",
+    "string": "寻找索瑟海姆物品位置",
+    "status": "TranslationComplete",
+    "form_id": "07000915|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestSolstheimItemLocation"
+  },
+  {
+    "original": "Find Item From Solstheim Board",
+    "string": "寻找索瑟海姆物品公告栏",
+    "status": "TranslationComplete",
+    "form_id": "07000916|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestSolstheimItemBoard"
+  },
+  {
+    "original": "QuickStart",
+    "string": "快速开始",
+    "status": "TranslationComplete",
+    "form_id": "07000916|MissivesExpansion.esp",
+    "type": "QUST CNAM",
+    "index": null,
+    "editor_id": "_ME_QuestSolstheimItemBoard"
+  },
+  {
+    "original": "Gather Firewood Location",
+    "string": "收集柴火位置",
+    "status": "TranslationComplete",
+    "form_id": "07000917|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestGatherFirewoodLocation"
+  },
+  {
+    "original": "Gather Firewood Board",
+    "string": "收集柴火公告栏",
+    "status": "TranslationComplete",
+    "form_id": "07000918|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestGatherFirewoodBoard"
+  },
+  {
+    "original": "QuickStart",
+    "string": "快速开始",
+    "status": "TranslationComplete",
+    "form_id": "07000918|MissivesExpansion.esp",
+    "type": "QUST CNAM",
+    "index": null,
+    "editor_id": "_ME_QuestGatherFirewoodBoard"
+  },
+  {
+    "original": "Gather Nord Mead Location",
+    "string": "收集诺德蜜酒位置",
+    "status": "TranslationComplete",
+    "form_id": "07000919|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestGatherNordMeadLocation"
+  },
+  {
+    "original": "Gather Nord Mead Board",
+    "string": "收集诺德蜜酒公告栏",
+    "status": "TranslationComplete",
+    "form_id": "0700091A|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestGatherNordMeadBoard"
+  },
+  {
+    "original": "QuickStart",
+    "string": "快速开始",
+    "status": "TranslationComplete",
+    "form_id": "0700091A|MissivesExpansion.esp",
+    "type": "QUST CNAM",
+    "index": null,
+    "editor_id": "_ME_QuestGatherNordMeadBoard"
+  },
+  {
+    "original": "Kill The Draugr Location",
+    "string": "击杀尸鬼位置",
+    "status": "TranslationComplete",
+    "form_id": "0700091B|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestKillUndeadLocation"
+  },
+  {
+    "original": "Kill The Draugr Board",
+    "string": "击杀尸鬼公告栏",
+    "status": "TranslationComplete",
+    "form_id": "0700091C|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestKillUndeadBoard"
+  },
+  {
+    "original": "QuickStart",
+    "string": "快速开始",
+    "status": "TranslationComplete",
+    "form_id": "0700091C|MissivesExpansion.esp",
+    "type": "QUST CNAM",
+    "index": null,
+    "editor_id": "_ME_QuestKillUndeadBoard"
+  },
+  {
+    "original": "Gather Steel Swords Location",
+    "string": "收集钢剑位置",
+    "status": "TranslationComplete",
+    "form_id": "0700091D|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestGatherSteelSwordsLocation"
+  },
+  {
+    "original": "Gather Steel Swords Board",
+    "string": "收集钢剑公告栏",
+    "status": "TranslationComplete",
+    "form_id": "0700091E|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestGatherSteelSwordsBoard"
+  },
+  {
+    "original": "QuickStart",
+    "string": "快速开始",
+    "status": "TranslationComplete",
+    "form_id": "0700091E|MissivesExpansion.esp",
+    "type": "QUST CNAM",
+    "index": null,
+    "editor_id": "_ME_QuestGatherSteelSwordsBoard"
+  },
+  {
+    "original": "Find Dwemer Rarity Location",
+    "string": "寻找锻莫稀有物品位置",
+    "status": "TranslationComplete",
+    "form_id": "0700091F|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestFindDwemerRarityLocation"
+  },
+  {
+    "original": "Find Dwemer Rarity Board",
+    "string": "寻找锻莫稀有物品公告栏",
+    "status": "TranslationComplete",
+    "form_id": "07000920|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestFindDwemerRarityBoard"
+  },
+  {
+    "original": "QuickStart",
+    "string": "快速开始",
+    "status": "TranslationComplete",
+    "form_id": "07000920|MissivesExpansion.esp",
+    "type": "QUST CNAM",
+    "index": null,
+    "editor_id": "_ME_QuestFindDwemerRarityBoard"
+  },
+  {
+    "original": "Find The Missing Dog Location",
+    "string": "寻找失踪的狗位置",
+    "status": "TranslationComplete",
+    "form_id": "07000921|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestFindTheDogLocation"
+  },
+  {
+    "original": "Find The Missing Dog Board",
+    "string": "寻找失踪的狗公告栏",
+    "status": "TranslationComplete",
+    "form_id": "07000922|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestFindTheDogBoard"
+  },
+  {
+    "original": "QuickStart",
+    "string": "快速开始",
+    "status": "TranslationComplete",
+    "form_id": "07000922|MissivesExpansion.esp",
+    "type": "QUST CNAM",
+    "index": null,
+    "editor_id": "_ME_QuestFindTheDogBoard"
+  },
+  {
+    "original": "Kill Pests Location",
+    "string": "消灭害虫位置",
+    "status": "TranslationComplete",
+    "form_id": "07000923|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestKillPestsLocation"
+  },
+  {
+    "original": "Kill Pests Board",
+    "string": "消灭害虫公告栏",
+    "status": "TranslationComplete",
+    "form_id": "07000924|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestKillPestsBoard"
+  },
+  {
+    "original": "QuickStart",
+    "string": "快速开始",
+    "status": "TranslationComplete",
+    "form_id": "07000924|MissivesExpansion.esp",
+    "type": "QUST CNAM",
+    "index": null,
+    "editor_id": "_ME_QuestKillPestsBoard"
+  },
+  {
+    "original": "Heal The Sick Location",
+    "string": "治愈病人位置",
+    "status": "TranslationComplete",
+    "form_id": "07000925|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestHealTheSickLocation"
+  },
+  {
+    "original": "Heal The Sick Board",
+    "string": "治愈病人公告栏",
+    "status": "TranslationComplete",
+    "form_id": "07000926|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestHealTheSickBoard"
+  },
+  {
+    "original": "QuickStart",
+    "string": "快速开始",
+    "status": "TranslationComplete",
+    "form_id": "07000926|MissivesExpansion.esp",
+    "type": "QUST CNAM",
+    "index": null,
+    "editor_id": "_ME_QuestHealTheSickBoard"
+  },
+  {
+    "original": "Find The Missing Goat Location",
+    "string": "寻找失踪的山羊位置",
+    "status": "TranslationComplete",
+    "form_id": "07000927|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestFindTheGoatLocation"
+  },
+  {
+    "original": "Find The Missing Goat Board",
+    "string": "寻找失踪的山羊公告栏",
+    "status": "TranslationComplete",
+    "form_id": "07000928|MissivesExpansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "_ME_QuestFindTheGoatBoard"
+  },
+  {
+    "original": "QuickStart",
+    "string": "快速开始",
+    "status": "TranslationComplete",
+    "form_id": "07000928|MissivesExpansion.esp",
+    "type": "QUST CNAM",
+    "index": null,
+    "editor_id": "_ME_QuestFindTheGoatBoard"
+  },
+  {
+    "original": "<Alias.ShortName=QuestGiver>'s Goat",
+    "string": "<Alias.ShortName=QuestGiver>的山羊",
+    "status": "TranslationComplete",
+    "form_id": "070001BA|MissivesExpansion.esp",
+    "type": "MESG FULL",
+    "index": null,
+    "editor_id": "_ME_GoatName"
+  },
+  {
+    "original": "<Alias.ShortName=QuestGiver>'s Dog",
+    "string": "<Alias.ShortName=QuestGiver>的狗",
+    "status": "TranslationComplete",
+    "form_id": "070001C9|MissivesExpansion.esp",
+    "type": "MESG FULL",
+    "index": null,
+    "editor_id": "_ME_DogName"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "module_name": "Missives - Voice and Quest Expansion - zh_CN",
+  "display_name": "Missives - Voice and Quest Expansion - zh_CN",
+  "version": "1.6.3",
+  "archive": "F:/games/MO2data/MYSSE/downloads/Missives - Voice and Quest Expansion-166094-1-6-3-1779266798.zip",
+  "output_fomod": "F:/archive/FOMOD/Missives - Voice and Quest Expansion - zh_CN",
+  "plugins": {
+    "MissivesExpansion.esp": ""
+  },
+  "translated": {
+    "MissivesExpansion.esp": "main"
+  }
+}
