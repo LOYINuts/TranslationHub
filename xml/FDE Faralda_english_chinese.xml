@@ -59,7 +59,7 @@
       <EDID>aaFaraldaMG010</EDID>
       <REC>DIAL:FULL</REC>
       <Source>So, how long have you been at the College?</Source>
-      <Dest>所以，你在冬堡学院任职多久了？</Dest>
+      <Dest>话说，你在冬堡学院待了多久了？</Dest>
     </String>
     <String List="0">
       <EDID>aaFaraldaMG011</EDID>
@@ -71,13 +71,13 @@
       <EDID>aaFaraldaMG011a</EDID>
       <REC>DIAL:FULL</REC>
       <Source>What was it like?</Source>
-      <Dest>那是一番什么样的景象？</Dest>
+      <Dest>当时是什么情形？</Dest>
     </String>
     <String List="0">
       <EDID>aaFaraldaMG011ai</EDID>
       <REC>DIAL:FULL</REC>
       <Source>It must have left a mark on you.</Source>
-      <Dest>那一定在你心里留下难以磨灭的阴影吧。</Dest>
+      <Dest>那件事一定对你影响很深吧。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaraldaMG011ai1</EDID>
@@ -89,19 +89,19 @@
       <EDID>aaFaraldaMG011ai2</EDID>
       <REC>DIAL:FULL</REC>
       <Source>How did the College survive the collapse, actually?</Source>
-      <Dest>那冬堡学院究竟是如何在大坍陷中幸存下来的？</Dest>
+      <Dest>话说回来，冬堡学院到底是怎么从大坍陷里撑过来的？</Dest>
     </String>
     <String List="0">
       <EDID>aaFaraldaMG011ai3</EDID>
       <REC>DIAL:FULL</REC>
       <Source>What did the Arch-Mage say about the Great Collapse?</Source>
-      <Dest>大法师对大坍陷是什么态度？</Dest>
+      <Dest>大法师是怎么说大坍陷的？</Dest>
     </String>
     <String List="0">
       <EDID>aaFaraldaMG011aii</EDID>
       <REC>DIAL:FULL</REC>
       <Source>Sounds like a sight to behold.</Source>
-      <Dest>听上去倒是场壮观的景象。</Dest>
+      <Dest>听起来倒是颇为壮观。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaraldaSaarthal0</EDID>
@@ -131,25 +131,25 @@
       <EDID>aaFaraldaSaarthal2a</EDID>
       <REC>DIAL:FULL</REC>
       <Source>You think Ancano is after something in Saarthal.</Source>
-      <Dest>你认为安卡诺在萨瑟尔另有所图？</Dest>
+      <Dest>你觉得安卡诺在萨瑟尔另有所图。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaraldaSaarthal2b</EDID>
       <REC>DIAL:FULL</REC>
       <Source>Have you voiced your concern to the Arch-Mage?</Source>
-      <Dest>你有没有向大法师表达过你的担忧？</Dest>
+      <Dest>你向大法师提过你的担忧吗？</Dest>
     </String>
     <String List="0">
       <EDID>aaFaraldaMG021</EDID>
       <REC>DIAL:FULL</REC>
       <Source>That was not my intention.</Source>
-      <Dest>我不是有意为之的。</Dest>
+      <Dest>我没那个意思。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaraldaMG022</EDID>
       <REC>DIAL:FULL</REC>
       <Source>I must say, it&apos;s hardly out of the ordinary at this point.</Source>
-      <Dest>说实话，这点事对我来说已算平常了，教授。</Dest>
+      <Dest>说实话，事到如今，这已经算不上什么新鲜事了。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaraldaMG060</EDID>
@@ -167,19 +167,19 @@
       <EDID>aaFaraldaFreeformA0</EDID>
       <REC>DIAL:FULL</REC>
       <Source>Did you need help with something?</Source>
-      <Dest>你是有什么事需要我帮忙吗？</Dest>
+      <Dest>你有什么事需要我帮忙吗？</Dest>
     </String>
     <String List="0">
       <EDID>aaFaraldaFreeformA1</EDID>
       <REC>DIAL:FULL</REC>
       <Source>Yes, Professor.</Source>
-      <Dest>当然了，教授。</Dest>
+      <Dest>是的，教授。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaraldaFreeformA2</EDID>
       <REC>DIAL:FULL</REC>
       <Source>Wouldn&apos;t that get me on Nirya&apos;s bad side?</Source>
-      <Dest>这样不会让我被尼尔雅记恨上吧？</Dest>
+      <Dest>这样不会得罪尼尔雅吧？</Dest>
     </String>
     <String List="0">
       <EDID>aaFaraldaFreeformA3</EDID>
@@ -191,7 +191,7 @@
       <EDID>aaFaraldaMG071a</EDID>
       <REC>DIAL:FULL</REC>
       <Source>Of course. I could use your help.</Source>
-      <Dest>当然。我本就需要你的协助。</Dest>
+      <Dest>当然。我正需要你帮忙。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaraldaMG071b</EDID>
@@ -209,7 +209,7 @@
       <EDID>aaFaraldaMG081a</EDID>
       <REC>DIAL:FULL</REC>
       <Source>What makes you think that?</Source>
-      <Dest>你为什么这么说？</Dest>
+      <Dest>你为什么这么想？</Dest>
     </String>
     <String List="0">
       <EDID>aaFaraldaMG082</EDID>
@@ -227,13 +227,13 @@
       <EDID>aaFaraldaMG084</EDID>
       <REC>DIAL:FULL</REC>
       <Source>True. We can&apos;t rely on anyone but ourselves to protect us.</Source>
-      <Dest>没错。除了自己，我们谁也不能依赖。</Dest>
+      <Dest>没错。能保护我们的，只有我们自己。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaraldaMG082a</EDID>
       <REC>DIAL:FULL</REC>
       <Source>Thank you, Faralda.</Source>
-      <Dest>谢谢你，法劳达教授。</Dest>
+      <Dest>谢谢你，法劳达。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaraldaQ0</EDID>
@@ -245,7 +245,7 @@
       <EDID>aaFaraldaFollow0</EDID>
       <REC>DIAL:FULL</REC>
       <Source>Would you be interested in traveling with me?</Source>
-      <Dest>你……愿意和我一起旅行吗？</Dest>
+      <Dest>你有兴趣和我一起旅行吗？</Dest>
     </String>
     <String List="0">
       <EDID>aaFaraldaMagnus0</EDID>
@@ -269,7 +269,7 @@
       <EDID>[050008B4]</EDID>
       <REC>INFO:RNAM</REC>
       <Source>How do you feel, now that Ancano is dead?</Source>
-      <Dest>安卡诺死了，你现在作何感想？</Dest>
+      <Dest>安卡诺死了，你现在感觉如何？</Dest>
     </String>
     <String List="0">
       <EDID>aaFaraldaAncano1</EDID>
@@ -305,13 +305,13 @@
       <EDID>aaFaraldaNirya1</EDID>
       <REC>DIAL:FULL</REC>
       <Source>What gave her that attitude?</Source>
-      <Dest>她为什么那样？</Dest>
+      <Dest>她为什么会有那种态度？</Dest>
     </String>
     <String List="0">
       <EDID>aaFaraldaNirya2</EDID>
       <REC>DIAL:FULL</REC>
       <Source>Her attitude isn&apos;t likable, that&apos;s for sure.</Source>
-      <Dest>她的态度确实不讨喜。</Dest>
+      <Dest>她那副态度确实让人喜欢不起来。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaraldaNirya3</EDID>
@@ -347,7 +347,7 @@
       <EDID>aaFaraldaSavos0</EDID>
       <REC>DIAL:FULL</REC>
       <Source>What were you and Savos&apos;s history?</Source>
-      <Dest>你和萨沃斯院长过去有什么交集吗？</Dest>
+      <Dest>你和萨沃斯过去有什么渊源？</Dest>
     </String>
     <String List="0">
       <EDID>aaFaraldaSavos1</EDID>
@@ -359,7 +359,7 @@
       <EDID>aaFaraldaSavos1a</EDID>
       <REC>DIAL:FULL</REC>
       <Source>How did Savos receive you?</Source>
-      <Dest>萨沃斯院长当初是怎么接待你的？</Dest>
+      <Dest>萨沃斯当时是怎么接待你的？</Dest>
     </String>
     <String List="0">
       <EDID>aaFaraldaMirabelle0</EDID>
@@ -383,13 +383,13 @@
       <EDID>aaFaraldaMirabelle1b</EDID>
       <REC>DIAL:FULL</REC>
       <Source>Mirabelle seems to have a good career here.</Source>
-      <Dest>但她在学院发展得很好。</Dest>
+      <Dest>可米拉贝勒在学院似乎发展得挺好。</Dest>
     </String>
     <String List="0">
       <EDID>[050008EC]</EDID>
       <REC>INFO:RNAM</REC>
       <Source>You must miss Mirabelle.</Source>
-      <Dest>你一定很思念米拉贝勒。</Dest>
+      <Dest>你一定很想念米拉贝勒。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaraldaMG030</EDID>
@@ -431,7 +431,7 @@
       <EDID>aaFaraldaWizard2</EDID>
       <REC>DIAL:FULL</REC>
       <Source>Was Destruction Magic always your passion?</Source>
-      <Dest>你一直都对毁灭系魔法感兴趣吗？</Dest>
+      <Dest>你一直都对毁灭系魔法情有独钟吗？</Dest>
     </String>
     <String List="0">
       <EDID>aaFaraldaWizard2a</EDID>
@@ -521,7 +521,7 @@
       <EDID>aaFaralda2QStartDelayed0</EDID>
       <REC>DIAL:FULL</REC>
       <Source>Did you need help with something?</Source>
-      <Dest>你是有什么事需要我帮忙吗？</Dest>
+      <Dest>你有什么事需要我帮忙吗？</Dest>
     </String>
     <String List="0">
       <EDID>[05000985]</EDID>
@@ -533,7 +533,7 @@
       <EDID>aaFaralda2QStart2</EDID>
       <REC>DIAL:FULL</REC>
       <Source>Of course. What do you need?</Source>
-      <Dest>当然。什么事？</Dest>
+      <Dest>当然。需要我做什么？</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda2QStart2a</EDID>
@@ -545,7 +545,7 @@
       <EDID>aaFaralda2QStart2b</EDID>
       <REC>DIAL:FULL</REC>
       <Source>Why not use telepathy?</Source>
-      <Dest>为什么不使用心灵感应法术呢？</Dest>
+      <Dest>为什么不用心灵感应呢？</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda2QStart2c</EDID>
@@ -563,7 +563,7 @@
       <EDID>aaFaralda2QStart2di</EDID>
       <REC>DIAL:FULL</REC>
       <Source>So, Vekel will get your letter to your aunt?</Source>
-      <Dest>所以，威克尔会把你的信送到你姑妈手里？</Dest>
+      <Dest>那么，威克尔会把信送到你姑妈手里？</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda2QStart2di1</EDID>
@@ -587,13 +587,13 @@
       <EDID>aaFaralda2Q2401</EDID>
       <REC>DIAL:FULL</REC>
       <Source>I&apos;m sorry for your loss. He didn&apos;t give us a choice.</Source>
-      <Dest>对他的离去我感到遗憾。但我们别无选择。</Dest>
+      <Dest>很遗憾。但他没给我们选择的余地。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda2Q2402</EDID>
       <REC>DIAL:FULL</REC>
       <Source>He was a bloody Thalmor. Death was a mercy to him.</Source>
-      <Dest>他是个该死的梭默。死亡对他来说反而是一种仁慈。</Dest>
+      <Dest>他不过是个该死的梭默。死对他来说反倒是一种解脱。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda2Q2403</EDID>
@@ -605,19 +605,19 @@
       <EDID>aaFaralda2Q1201</EDID>
       <REC>DIAL:FULL</REC>
       <Source>I&apos;ve just come to accept you are a fascinating and mysterious woman.</Source>
-      <Dest>我已经习惯了，你本来就是个迷人而又神秘的女人。</Dest>
+      <Dest>我已经接受了，你是个迷人又神秘的女人。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda2Q1202</EDID>
       <REC>DIAL:FULL</REC>
       <Source>A bit, I&apos;ll be honest.</Source>
-      <Dest>确实有点好奇，我得承认。</Dest>
+      <Dest>说实话，有一点。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda2Q1203</EDID>
       <REC>DIAL:FULL</REC>
       <Source>Its none of my business.</Source>
-      <Dest>与我无关。</Dest>
+      <Dest>这不关我的事。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda2Q1202a</EDID>
@@ -647,7 +647,7 @@
       <EDID>aaFaralda2Thalmor1</EDID>
       <REC>DIAL:FULL</REC>
       <Source>It was stupid for anyone to believe those zealots.</Source>
-      <Dest>任何人相信那些狂热分子都是愚蠢的。</Dest>
+      <Dest>会相信那些狂热分子的，都是蠢人。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda2Thalmor2</EDID>
@@ -659,13 +659,13 @@
       <EDID>aaFaralda2Thalmor3</EDID>
       <REC>DIAL:FULL</REC>
       <Source>I can see how people would want to put their trust in something after all that.</Source>
-      <Dest>经历了那些事，我能理解人们为何会渴望将信任寄托于某样东西。</Dest>
+      <Dest>经历了那些事，我能理解人们为什么想找个东西来寄托信任。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda2Thalmor1a</EDID>
       <REC>DIAL:FULL</REC>
       <Source>And they trusted the Thalmor despite their violence.</Source>
-      <Dest>而他们竟然在目睹了梭默的暴行后仍然选择信任他们。</Dest>
+      <Dest>而他们尽管见识过梭默的暴行，却还是选择了相信他们。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda2Thalmor1b</EDID>
@@ -701,7 +701,7 @@
       <EDID>aaFaralda2ThalmorFamily2</EDID>
       <REC>DIAL:FULL</REC>
       <Source>It can&apos;t be easy living with your ancestors&apos; sins.</Source>
-      <Dest>背负着你先祖的罪孽而活，想必一定很不好受。</Dest>
+      <Dest>背负先祖的罪孽活下去，肯定不好受。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda2ThalmorFamily3</EDID>
@@ -713,7 +713,7 @@
       <EDID>aaFaralda2ThalmorFamily4</EDID>
       <REC>DIAL:FULL</REC>
       <Source>How aren&apos;t you a Thalmor then?</Source>
-      <Dest>那你为什么不是梭默了？</Dest>
+      <Dest>那你怎么不是梭默？</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda2ThalmorFamily4a</EDID>
@@ -737,13 +737,13 @@
       <EDID>aaFaralda2ThalmorFamily4aiii</EDID>
       <REC>DIAL:FULL</REC>
       <Source>It&apos;s not as if you could&apos;ve known.</Source>
-      <Dest>你当时又怎么可能知道呢。</Dest>
+      <Dest>你那时候也不可能知道啊。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda2ThalmorFamily4ai1</EDID>
       <REC>DIAL:FULL</REC>
       <Source>What happened to your parents?</Source>
-      <Dest>你的父母发生了什么事？</Dest>
+      <Dest>你父母出了什么事？</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda2ThalmorFamily4ai1a</EDID>
@@ -755,7 +755,7 @@
       <EDID>aaFaralda2ThalmorFamily4ai1b</EDID>
       <REC>DIAL:FULL</REC>
       <Source>They made a gambit against the Thalmor, and they paid the price.</Source>
-      <Dest>他们铤而走险，与梭默对抗，并付出了代价。</Dest>
+      <Dest>他们冒险对抗梭默，结果付出了代价。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda2ThalmorFamily4ai1c</EDID>
@@ -809,19 +809,19 @@
       <EDID>aaFaralda2Elenwen4</EDID>
       <REC>DIAL:FULL</REC>
       <Source>How do you know Elenwen was involved in your parents&apos; death?</Source>
-      <Dest>你如何知道爱琳温参与了你父母的死？</Dest>
+      <Dest>你怎么知道爱琳温和父母的死有关？</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda2Q1501</EDID>
       <REC>DIAL:FULL</REC>
       <Source>I&apos;ve always loved Morrowind, even now.</Source>
-      <Dest>我一直都很喜欢晨风，即使是现在也一样。</Dest>
+      <Dest>我一直很喜欢晨风，到现在也是。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda2Q1502</EDID>
       <REC>DIAL:FULL</REC>
       <Source>Morrowind has certainly seen better days.</Source>
-      <Dest>晨风如今可真是今非昔比了。</Dest>
+      <Dest>晨风如今可是大不如前了。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda2Q1503</EDID>
@@ -851,31 +851,31 @@
       <EDID>aaFaralda2Q1501b</EDID>
       <REC>DIAL:FULL</REC>
       <Source>Maybe it&apos;s your family tradition to meet interesting people.</Source>
-      <Dest>也许结识有趣的灵魂是你家的传统。</Dest>
+      <Dest>也许结识有趣的人是你家的传统吧。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda2Q1501c</EDID>
       <REC>DIAL:FULL</REC>
       <Source>Did she say anything else about this new man?</Source>
-      <Dest>她还说了那个新男人的其他事吗？</Dest>
+      <Dest>关于那个新来的男人，她还说了别的什么吗？</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda2Q1501ai</EDID>
       <REC>DIAL:FULL</REC>
       <Source>What is it?</Source>
-      <Dest>什么意思？</Dest>
+      <Dest>怎么了？</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda2NameNelya0</EDID>
       <REC>DIAL:FULL</REC>
       <Source>Why did your brother call you Nelya? Is Faralda your real name?</Source>
-      <Dest>你哥哥为什么叫你娜莉娅？法劳达才是你的真名吗？</Dest>
+      <Dest>你哥哥为什么叫你娜莉娅？法劳达是你的真名吗？</Dest>
     </String>
     <String List="0">
       <EDID>aaFaraldaQ2Faralda11</EDID>
       <REC>DIAL:FULL</REC>
       <Source>Let&apos;s get there at once!</Source>
-      <Dest>我们立即赶过去！</Dest>
+      <Dest>我们马上赶过去！</Dest>
     </String>
     <String List="0">
       <EDID>aaFaraldaQ2Faralda12</EDID>
@@ -899,7 +899,7 @@
       <EDID>aaFaraldaQ2Merandil223</EDID>
       <REC>DIAL:FULL</REC>
       <Source>It&apos;s never too late, trust me. Return to your sister&apos;s side. Leave the Thalmor.</Source>
-      <Dest>回头是岸，相信我。回到你妹妹身边去。离开梭默。</Dest>
+      <Dest>现在回头还不晚，相信我。回到你妹妹身边吧。离开梭默。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaraldaQ2Merandil224</EDID>
@@ -1031,7 +1031,7 @@
       <EDID>aaFaralda3FirstLove2a</EDID>
       <REC>DIAL:FULL</REC>
       <Source>So your first love is your namesake?</Source>
-      <Dest>所以你的名字取自初恋？</Dest>
+      <Dest>所以你的初恋和你同名？</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda3FirstLove2ai</EDID>
@@ -1049,7 +1049,7 @@
       <EDID>aaFaralda3FirstLove2ai2</EDID>
       <REC>DIAL:FULL</REC>
       <Source>I sense a tragic turn in your tale coming.</Source>
-      <Dest>我感觉你的故事马上要转向悲剧了。</Dest>
+      <Dest>我觉得你的故事要往悲剧发展了。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda3FirstLove2ai1a</EDID>
@@ -1061,7 +1061,7 @@
       <EDID>aaFaralda3FirstLove2ai1b</EDID>
       <REC>DIAL:FULL</REC>
       <Source>I&apos;m sorry to hear that.</Source>
-      <Dest>我对此深表遗憾。</Dest>
+      <Dest>听到这个消息我很难过。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda3FirstLove2ai1c</EDID>
@@ -1133,7 +1133,7 @@
       <EDID>aaFaralda3Sergius1aii</EDID>
       <REC>DIAL:FULL</REC>
       <Source>I sense a &quot;but&quot; coming.</Source>
-      <Dest>我就知道你要说“但是”。</Dest>
+      <Dest>我感觉你要说“但是”了。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda3Sergius1aiii</EDID>
@@ -1151,7 +1151,7 @@
       <EDID>aaFaralda3Sergius1ai2</EDID>
       <REC>DIAL:FULL</REC>
       <Source>He probably didn&apos;t mean what he said.</Source>
-      <Dest>他大概不是真心的。</Dest>
+      <Dest>他大概不是那个意思。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda3Sergius1ai3</EDID>
@@ -1193,7 +1193,7 @@
       <EDID>aaFaralda3Sergius1ai3aiv1</EDID>
       <REC>DIAL:FULL</REC>
       <Source>I don&apos;t think so.</Source>
-      <Dest>我不这么看。</Dest>
+      <Dest>我觉得不会。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda3Sergius1ai3aiv2</EDID>
@@ -1211,7 +1211,7 @@
       <EDID>aaFaralda3Sergius1ai3aiv4</EDID>
       <REC>DIAL:FULL</REC>
       <Source>I&apos;m the Dragonborn. I&apos;m sure countless suitors are lining before me.</Source>
-      <Dest>我可是龙裔。想必追求者早就排成长队了。</Dest>
+      <Dest>我可是龙裔。追求者肯定早就排成长队了。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda3Sergius1ai3aiv5</EDID>
@@ -1271,7 +1271,7 @@
       <EDID>aaFaralda3MQ3021c</EDID>
       <REC>DIAL:FULL</REC>
       <Source>I don&apos;t care what they think. This is bigger than them.</Source>
-      <Dest>我不在乎他们怎么想。这件事比他们更重要。</Dest>
+      <Dest>我不在乎他们怎么想。这事比他们大得多。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda3MQ3031</EDID>
@@ -1295,13 +1295,13 @@
       <EDID>aaFaralda3MQ3051</EDID>
       <REC>DIAL:FULL</REC>
       <Source>The World-Eater is gone. He won&apos;t trouble us ever again.</Source>
-      <Dest>世界吞噬者已经消失了。他再也不会来烦我们了。</Dest>
+      <Dest>世界吞噬者已经不在了。他再也不会威胁我们了。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda3MQ3052</EDID>
       <REC>DIAL:FULL</REC>
       <Source>I&apos;m just glad to be back.</Source>
-      <Dest>我只是很高兴能回来。</Dest>
+      <Dest>能回来，我真高兴。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda3Romance10</EDID>
@@ -1313,7 +1313,7 @@
       <EDID>aaFaralda3Romance11</EDID>
       <REC>DIAL:FULL</REC>
       <Source>Never mind. Forget I said anything. (Block romance)</Source>
-      <Dest>算了。就当我没说过。（关闭恋爱）</Dest>
+      <Dest>算了。就当我没说过。（阻断浪漫对话）</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda3Romance12</EDID>
@@ -1433,13 +1433,13 @@
       <EDID>aaFaralda3Romance23aii</EDID>
       <REC>DIAL:FULL</REC>
       <Source>Everything contains risks, but that&apos;s the romance of life.</Source>
-      <Dest>凡事都有风险，但这也是人生的浪漫之处。</Dest>
+      <Dest>凡事皆有风险，但这不正是人生的浪漫所在吗？</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda3Romance23aiii</EDID>
       <REC>DIAL:FULL</REC>
       <Source>You&apos;re right. That&apos;s probably not the best idea.</Source>
-      <Dest>你说得对。那大概不是个好主意。</Dest>
+      <Dest>你说得对，那恐怕不是什么好主意。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda3Romance23ai1</EDID>
@@ -1463,13 +1463,13 @@
       <EDID>aaFaralda3Marriage1</EDID>
       <REC>DIAL:FULL</REC>
       <Source>That&apos;s not a very positive answer.</Source>
-      <Dest>这可不算什么积极的回答。</Dest>
+      <Dest>这回答可不怎么积极。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda3Marriage2</EDID>
       <REC>DIAL:FULL</REC>
       <Source>That&apos;s the burden I&apos;ll bear someday, but not today.</Source>
-      <Dest>那是我总有一天要承担的重担，但不是今天。</Dest>
+      <Dest>那份重担我总有一天要扛，但不是今天。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda3Marriage3</EDID>
@@ -1481,7 +1481,7 @@
       <EDID>aaFaralda3Marriage1a</EDID>
       <REC>DIAL:FULL</REC>
       <Source>Let us be together forever.</Source>
-      <Dest>让我们永远在一起。</Dest>
+      <Dest>就让我们永远在一起吧。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda3ASergiusFG1</EDID>
@@ -1493,7 +1493,7 @@
       <EDID>aaFaralda3ASergiusFG2</EDID>
       <REC>DIAL:FULL</REC>
       <Source>What is it now?</Source>
-      <Dest>怎么了？</Dest>
+      <Dest>又怎么了？</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda3ASergiusFG1a</EDID>
@@ -1523,7 +1523,7 @@
       <EDID>aaFaralda3AElenwenFG2</EDID>
       <REC>DIAL:FULL</REC>
       <Source>Stop bickering. The dragons need our attention.</Source>
-      <Dest>别吵了。现在该操心的是那些龙。</Dest>
+      <Dest>别吵了。那些龙才是我们该操心的。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda3AElenwenFG3</EDID>
@@ -1559,7 +1559,7 @@
       <EDID>aaFaralda3Elenwen2</EDID>
       <REC>DIAL:FULL</REC>
       <Source>She&apos;ll get what she deserves in the end. I&apos;m sure.</Source>
-      <Dest>她最终会得到应有的报应。我确信。</Dest>
+      <Dest>她最终会得到应有的报应。我敢肯定。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda3ElenwenDead1</EDID>
@@ -1583,7 +1583,7 @@
       <EDID>aaFaralda3ElenwenDead1c</EDID>
       <REC>DIAL:FULL</REC>
       <Source>Not just any lone man. I&apos;m the Dragonborn.</Source>
-      <Dest>我可不是什么普通的独行侠。我是龙裔。</Dest>
+      <Dest>我可不是什么普通的孤身之人。我是龙裔。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda3ElenwenDead1d</EDID>
@@ -1619,7 +1619,7 @@
       <EDID>FreeformWinterholdCollegeA</EDID>
       <REC id="1" idMax="2">QUST:NNAM</REC>
       <Source>Help Nirya steal the notes or tell Faralda the plot</Source>
-      <Dest>协助尼尔雅偷走笔记，或将她的阴谋告知法劳达。</Dest>
+      <Dest>帮尼尔雅偷走笔记，或将她的阴谋告诉法劳达。</Dest>
     </String>
     <String List="0">
       <EDID>FreeformWinterholdCollegeA</EDID>
@@ -1691,7 +1691,7 @@
       <EDID>aaFaraldaQ2</EDID>
       <REC id="2" idMax="5">QUST:NNAM</REC>
       <Source>(Optional) Attack Merandil now</Source>
-      <Dest>（可选） 攻击梅兰迪尔</Dest>
+      <Dest>（可选）立即攻击梅兰迪尔</Dest>
     </String>
     <String List="0">
       <EDID>aaFaraldaQ2</EDID>
@@ -1709,7 +1709,7 @@
       <EDID>aaFaraldaQ2</EDID>
       <REC id="5" idMax="5">QUST:NNAM</REC>
       <Source>Meet Faralda back at the College of Winterhold</Source>
-      <Dest>在冬堡学院与法劳达会合。</Dest>
+      <Dest>回冬堡学院与法劳达会合</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda3</EDID>
@@ -1739,7 +1739,7 @@
       <EDID>aaFaraldaQ1</EDID>
       <REC id="2" idMax="2">QUST:CNAM</REC>
       <Source>Faralda has received her aunt&apos;s reply to her family letter, and she seems quite pleased to hear back from her.</Source>
-      <Dest>法劳达已经收到了姑妈回复家书的信件，看起来她对能得到回应十分高兴。</Dest>
+      <Dest>法劳达已经收到了姑妈对家书的回信，看来姑妈的回音让她十分高兴。</Dest>
     </String>
     <String List="1">
       <EDID>aaFaraldaQ2</EDID>
@@ -1787,13 +1787,13 @@
       <EDID>[0500083E]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>So it was the Dragonborn who redeemed the College from annihilation? I would not have guessed.</Source>
-      <Dest>竟是那龙裔从毁灭中拯救了学院？我倒真没料到。</Dest>
+      <Dest>原来是龙裔让学院免遭灭顶之灾？倒真出乎我的意料。</Dest>
     </String>
     <String List="2">
       <EDID>[05000840]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Some &quot;friend&quot; this horn thief is. They could have chosen not to waste our time.</Source>
-      <Dest>这个偷角贼可真是个“好朋友”。他们本来可以不浪费我们的时间。</Dest>
+      <Dest>这个偷角贼可真是个“好朋友”。他们大可以不浪费我们的时间。</Dest>
     </String>
     <String List="2">
       <EDID>[05000841]</EDID>
@@ -1817,7 +1817,7 @@
       <EDID>[05000844]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Thalmor? Great. Our contact is even more popular than Nirya in a ball.</Source>
-      <Dest>梭默？真是“好”啊。我们的联系人竟比舞会上的尼尔雅还“受欢迎”。</Dest>
+      <Dest>梭默？好极了。咱们的联系人竟比舞会上的尼尔雅还“受欢迎”。</Dest>
     </String>
     <String List="2">
       <EDID>[05000949]</EDID>
@@ -1841,13 +1841,13 @@
       <EDID>[0500084A]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>I knew Septimus long ago. There was always a madness behind his eyes - who knows what insane plot holds his mind hostage now.</Source>
-      <Dest>我很早就认识赛普蒂莫斯。他眼里总藏着一丝疯狂——天知道现在又是什么疯狂的阴谋困住了他的心智。</Dest>
+      <Dest>我很早以前就认识赛普蒂莫斯。他眼里总透着一股疯劲——天知道如今又是怎样的疯狂念头在摆布他的心智。</Dest>
     </String>
     <String List="2">
       <EDID>[0500094E]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Septimus is just as mad as ever. The College was right to expel him.</Source>
-      <Dest>赛普蒂莫斯还是那般疯癫。学院把他除名，真是做对了。</Dest>
+      <Dest>赛普蒂莫斯还是疯疯癫癫的。学院把他逐出，倒是做对了。</Dest>
     </String>
     <String List="2">
       <EDID>[0500084E]</EDID>
@@ -1883,19 +1883,19 @@
       <EDID>[0500080E]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>That piece of Thalmor filth! I&apos;m going to turn him into dust for this!</Source>
-      <Dest>那个梭默的杂碎！我要把他变成尘埃，以泄我心头之恨！</Dest>
+      <Dest>那个梭默杂碎！我一定要把他化为灰烬！</Dest>
     </String>
     <String List="2">
       <EDID>[05000879]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Ancano, you Thalmor bastard! You&apos;ll pay for what you did to Mirabelle and Savos!</Source>
-      <Dest>安卡诺，你这个梭默杂种！你要为米拉贝勒和萨沃斯所受的一切付出代价！</Dest>
+      <Dest>安卡诺，你这个梭默杂种！你对米拉贝勒和萨沃斯做的一切，都得付出代价！</Dest>
     </String>
     <String List="2">
       <EDID>[05000852]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>The Vigilants visited Winterhold a few times, prying into Daedric matters. They were always self-righteous, but hardly deserving of death.</Source>
-      <Dest>警戒者们来过冬堡几次，总是对迪德拉的事情刨根问底。他们总是自以为是，但还不至于该死。</Dest>
+      <Dest>警戒者来过冬堡几次，到处打听迪德拉的事。他们向来自以为是，但还不至于该死。</Dest>
     </String>
     <String List="2">
       <EDID>[05000853]</EDID>
@@ -1931,7 +1931,7 @@
       <EDID>[05000859]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Why in Oblivion did these cultists attack you? Who have you managed to anger this time?</Source>
-      <Dest>天啊！这些邪教徒为何要攻击你？你这次又惹到谁了？</Dest>
+      <Dest>这些邪教徒究竟为何要攻击你？你这次又惹到谁了？</Dest>
     </String>
     <String List="2">
       <EDID>[0500085A]</EDID>
@@ -1943,13 +1943,13 @@
       <EDID>[0500085B]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Clearly, Miraak has a very specific aesthetic in mind. No accounting for taste, I suppose.</Source>
-      <Dest>显然，米拉克有着自己独特的“审美”。不过，品味这东西，向来是见仁见智。</Dest>
+      <Dest>显然，米拉克有着一套非常独特的审美。品味这东西，实在没法说理。</Dest>
     </String>
     <String List="2">
       <EDID>[05000952]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Apocrypha is known to twist the minds of men. Count yourself lucky to have returned with your sanity intact.</Source>
-      <Dest>异典可是出了名的能扭曲人心。你能完好无损地回来，算是运气不错了。</Dest>
+      <Dest>异典素来会扭曲人的心智。你能神志清醒地回来，已经算走运了。</Dest>
     </String>
     <String List="2">
       <EDID>[0500085C]</EDID>
@@ -1961,13 +1961,13 @@
       <EDID>[05000953]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>How do I look? Scholarly? My intent is Scholarly. This is my chance to work with one of the most renowned wizards. I won&apos;t squander this opportunity.</Source>
-      <Dest>我看上去如何？够有学者风范吗？我的目的就是展现学者气质。这可是与最负盛名的法师共事的机会，我可不能浪费。</Dest>
+      <Dest>我看上去怎么样？像学者吗？我要的就是一副学者派头。这可是我与最负盛名的法师之一共事的机会，绝不能白白错过。</Dest>
     </String>
     <String List="2">
       <EDID>[05000954]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>I admit, the Dwemer did create marvelous things. Flood control and steam engines... You know, Arniel&apos;s fascination with them seems to make sense now.</Source>
-      <Dest>我承认，锻莫确实创造了无数奇迹。洪水控制、蒸汽机……现在看来，阿内尔对他们的痴迷也不无道理。</Dest>
+      <Dest>我承认，锻莫确实造出了了不起的东西。治水工程、蒸汽机……说起来，阿内尔这么痴迷他们也就不奇怪了。</Dest>
     </String>
     <String List="2">
       <EDID>[05000955]</EDID>
@@ -1985,13 +1985,13 @@
       <EDID>[05000960]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Imagine how Harkon must have felt - waiting this long to fulfill one singular goal, only to have it destroyed at the last possible moment.</Source>
-      <Dest>想想哈孔得有多绝望——等了这么久，就为了实现一个目标，结果却在最后一刻化为泡影。</Dest>
+      <Dest>想想哈孔会是什么滋味——为了唯一的目标等了这么久，却在最后一刻功亏一篑。</Dest>
     </String>
     <String List="2">
       <EDID>[05000961]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>As a scholar, I almost pity Harkon - he spent his entire undeath to research on one thing, only to see it brought to ruin.</Source>
-      <Dest>身为学者，我几乎要同情哈孔了——他耗尽整个不死生涯去研究一件事，结果却毁于一旦。</Dest>
+      <Dest>身为学者，我几乎要同情哈孔了——他把整个不死生涯都耗在钻研一件事上，结果还是眼睁睁看着它毁于一旦。</Dest>
     </String>
     <String List="2">
       <EDID>[0500094D]</EDID>
@@ -2003,7 +2003,7 @@
       <EDID>[05000800]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>There are worse fates than becoming Hermaeus Mora&apos;s champion - Molag Bal, for example. At least the God of Knowledge is indifferent.</Source>
-      <Dest>沦为赫麦尤斯·莫拉的勇士，并非最糟糕的结局——比如莫拉格·巴尔。至少这位知识之神漠不关心。</Dest>
+      <Dest>沦为赫麦尤斯·莫拉的勇士，还不算最糟的结局——比如莫拉格·巴尔。至少这位知识之神还算淡漠。</Dest>
     </String>
     <String List="2">
       <EDID>[05000956]</EDID>
@@ -2021,7 +2021,7 @@
       <EDID>[05000868]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Whiterun is not too unpleasant. The people here are generally agreeable, the tavern is well maintained, and the Court Wizard is capable.</Source>
-      <Dest>白漫城倒也不差。这里的人挺和善，酒馆也干净，宫廷法师也颇有能力。</Dest>
+      <Dest>白漫城倒也不算太糟。这里的人大都还算随和，酒馆打理得也不错，宫廷法师也颇有本事。</Dest>
     </String>
     <String List="2">
       <EDID>[05000808]</EDID>
@@ -2045,7 +2045,7 @@
       <EDID>[05000919]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Jorrvaskr, home of the Companions. Magic is more my speed, obviously, but I can respect what they do.</Source>
-      <Dest>月瓦斯卡，战友团的家园。显然，魔法更合我意，但我对他们的行事风格倒也尊重。</Dest>
+      <Dest>月瓦斯卡，战友团的家园。显然，魔法更合我的胃口，不过他们那一套，我也敬三分。</Dest>
     </String>
     <String List="2">
       <EDID>[0500086D]</EDID>
@@ -2057,55 +2057,55 @@
       <EDID>[05000809]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Solitude is a beautiful city. It reminds me of Northpoint, in some ways.</Source>
-      <Dest>独孤城真是一座美丽的城市。在某些方面，它让我想起了北角城。</Dest>
+      <Dest>独孤城真是一座美丽的城市。在某些方面，它让我想起了北岬。</Dest>
     </String>
     <String List="2">
       <EDID>[05000931]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Your home is fit for a noble. It suits you well - I wouldn&apos;t expect anything less for the one who saved the College.</Source>
-      <Dest>你的家，真是有贵族气派。很适合你——对于拯救了学院的人来说，这再合适不过了。</Dest>
+      <Dest>你的家简直配得上贵族。很衬你——拯救学院的人，理应如此。</Dest>
     </String>
     <String List="2">
       <EDID>[05000932]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Yes, name your tavern after a giant rat. Why not.</Source>
-      <Dest>是啊，用一只恶鼠的名字来命名你的酒馆。有何不可呢。</Dest>
+      <Dest>是啊，拿一只大老鼠给你的酒馆命名。有什么不可以。</Dest>
     </String>
     <String List="2">
       <EDID>[05000871]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Windhelm is... fine, I suppose. If you&apos;re a fan of cold stone and good old bigotry.</Source>
-      <Dest>风舵城嘛……还算可以吧。要是你喜欢冷冰冰的石头和根深蒂固的偏见的话。</Dest>
+      <Dest>风舵城嘛……还行吧。前提是你喜欢冷冰冰的石头和古已有之的偏见。</Dest>
     </String>
     <String List="2">
       <EDID>[0500080A]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Windhelm&apos;s buildings remind me of Winterhold before the collapse. It&apos;s probably the closest we&apos;ll get to seeing what it was like back then.</Source>
-      <Dest>风舵城的建筑让我想起了坍陷前的冬堡。这大概是我们能最接近看到它昔日风貌的地方了。</Dest>
+      <Dest>风舵城的建筑让我想起大坍陷前的冬堡。想看看冬堡当年的风貌，这里恐怕是最接近的地方了。</Dest>
     </String>
     <String List="2">
       <EDID>[05000933]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Everyone here seems so serious and miserable. We get enough of that from me, we hardly need more.</Source>
-      <Dest>这里每个人都显得那么严肃、那么忧郁。我自己就够严肃、够阴郁了，不缺这一份。</Dest>
+      <Dest>这里的人个个都那么严肃、那么愁苦。我自个儿就够严肃够阴沉的了，实在不缺这一份。</Dest>
     </String>
     <String List="2">
       <EDID>[05000934]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Just so you know, Wuunferth, is... well, called the &quot;Unliving&quot; for a reason. He&apos;s not someone I&apos;m keen to socialize with.</Source>
-      <Dest>告诉你吧，巫恩菲斯……嗯，他被称为“活死人”是有原因的。我可不怎么想跟他来往。</Dest>
+      <Dest>顺便说一句，巫恩菲斯……嗯，他被人叫做“活死人”是有原因的。我可没兴趣跟他打交道。</Dest>
     </String>
     <String List="2">
       <EDID>[05000875]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Last time I was here, I set fire to a pickpocket who was trying to rob me. Bad timing for me, even worse luck for him.</Source>
-      <Dest>上次我来这儿的时候，把一个想偷我东西的扒手给烧了。对我来说时机不对，对他来说更是倒霉透顶。</Dest>
+      <Dest>上次我来这儿时，把一个想偷我东西的扒手给点着了。对我而言是时机不巧，对他而言更是倒了八辈子霉。</Dest>
     </String>
     <String List="2">
       <EDID>[0500080B]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Most Nords have little love for magic, even when it&apos;s used to scorch a thief. The only time they approve of it? When it&apos;s used to sweeten the mead.</Source>
-      <Dest>大多数诺德人对魔法都没什么好感，哪怕你是用魔法烧了小偷。他们唯一认可魔法的时候？就是魔法能让蜜酒更甜美的时候。</Dest>
+      <Dest>大多数诺德人对魔法都没什么好感，哪怕烧的是个小偷。他们唯一赞许魔法的时刻？大概就是魔法能把蜜酒变甜的时候。</Dest>
     </String>
     <String List="2">
       <EDID>[05000935]</EDID>
@@ -2117,19 +2117,19 @@
       <EDID>[05000936]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>This house is... Well, charming. Simple. You know how to make a home feel cozy, I&apos;ll give you that.</Source>
-      <Dest>这房子……嗯，挺有魅力的。简单。不得不说，你很懂得如何让家变得温馨。</Dest>
+      <Dest>这房子……嗯，倒挺别致的。简简单单。不得不说，你确实很懂得怎么把家布置得温馨。</Dest>
     </String>
     <String List="2">
       <EDID>[05000937]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>I don&apos;t know what&apos;s worse, the smell of the sewage or the smell of rotting skeevers.</Source>
-      <Dest>我不知道哪个更难闻，是污水味还是恶鼠腐烂的腥气。</Dest>
+      <Dest>我真分不清哪个更糟——是污水的臭味，还是烂恶鼠的腥臊。</Dest>
     </String>
     <String List="2">
       <EDID>[05000938]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>What&apos;s that smell? It smells like... oh, gods, never mind.</Source>
-      <Dest>那是什么味儿？闻起来像……哦，诸神啊，没事了。</Dest>
+      <Dest>那是什么味儿？闻起来像……噢，诸神在上，还是算了。</Dest>
     </String>
     <String List="2">
       <EDID>[0500087B]</EDID>
@@ -2141,13 +2141,13 @@
       <EDID>[0500080C]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>I suppose the security offered by the stone is comforting, especially with the dragons about. But more often, the true threat comes from within.</Source>
-      <Dest>我想，石头提供的保护还是让人安心的，尤其是在有龙出没的时候。但更多时候，真正的威胁往往来自内部。</Dest>
+      <Dest>石墙提供的庇护，我想还是让人安心的——尤其如今有龙出没。但更多时候，真正的威胁恰恰来自内部。</Dest>
     </String>
     <String List="2">
       <EDID>[05000939]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>The Temple of Dibella here is undoubtedly a popular draw for... specific reasons.</Source>
-      <Dest>这座迪贝拉神殿……无疑因其特殊缘由而吸引着特定人群。</Dest>
+      <Dest>这座迪贝拉神殿人气很旺，自然有它的……特殊原因。</Dest>
     </String>
     <String List="2">
       <EDID>[0500093A]</EDID>
@@ -2159,7 +2159,7 @@
       <EDID>[0500093B]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>The fabled Blackreach. I&apos;ve heard stories of its brilliance, and of its dangers.</Source>
-      <Dest>传说中的黑境。我听过关于它的辉煌传说，也听过其中的危险。</Dest>
+      <Dest>传说中的黑境。我听说过它的辉煌，也听说过它的危险。</Dest>
     </String>
     <String List="2">
       <EDID>[0500093D]</EDID>
@@ -2171,7 +2171,7 @@
       <EDID>[0500093E]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Dwemer automatons are still active here, and the Falmer have made parts of Blackreach their nest. We tread on perilous ground.</Source>
-      <Dest>锻莫机械守卫仍在此处活跃，伐莫也将黑境的部分区域作为巢穴。我们脚下的路很危险。</Dest>
+      <Dest>这里的锻莫机械守卫仍在运转，伐莫也在黑境的部分区域筑了巢。我们脚下步步惊险。</Dest>
     </String>
     <String List="2">
       <EDID>[0500093F]</EDID>
@@ -2183,7 +2183,7 @@
       <EDID>[05000886]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>I&apos;m glad I don&apos;t have to talk to these Thalmor. If I so much as open my mouth around these Thalmor twits... Oh, I can already smell the cooked flesh.</Source>
-      <Dest>我很高兴不用跟这些梭默打交道。我要是跟那些梭默蠢货开口……哦，我已经闻到烤肉味了。</Dest>
+      <Dest>幸好我不用跟这些梭默打交道。要我对着这些梭默蠢货张嘴……哦，我仿佛已经闻到肉烤焦的味儿了。</Dest>
     </String>
     <String List="2">
       <EDID>[05000887]</EDID>
@@ -2201,7 +2201,7 @@
       <EDID>[05000889]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Solstheim is a land of treacherous dangers. But have no fear - you were taught by the best.</Source>
-      <Dest>索瑟海姆是一片充满致命危险之地。但别怕——教你的可是最厉害的老师。</Dest>
+      <Dest>索瑟海姆是险象环生之地。但别怕——你可是最厉害的老师教出来的。</Dest>
     </String>
     <String List="2">
       <EDID>[0500088C]</EDID>
@@ -2225,25 +2225,25 @@
       <EDID>[05000942]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Life outside the city does have a certain appeal, I have no doubt. Privacy, for one. No one to interfere. I&apos;m sure I could get used to it.</Source>
-      <Dest>我毫不怀疑，城外的生活确实有其独特的吸引力。比如，隐私。没人打扰。我确信我能适应。</Dest>
+      <Dest>城外的生活自有它的好处，这我毫不怀疑。比如清净。没人来打扰。我想我大概能习惯。</Dest>
     </String>
     <String List="2">
       <EDID>[05000943]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>I must say, I love your home. It&apos;s so unique. It must have been quite the task to acquire.</Source>
-      <Dest>我得说，我很喜欢你的家。太独特了。要得到它，想必费了不少功夫。</Dest>
+      <Dest>不得不说，我很喜欢你的家。太独特了。要弄到手，想必费了不少周折吧。</Dest>
     </String>
     <String List="2">
       <EDID>[05000944]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Oh, Saarthal. Just as grey and intimidating as I remember.</Source>
-      <Dest>哦，萨瑟尔。和我记忆里一样阴沉，一样让人心生敬畏。</Dest>
+      <Dest>哦，萨瑟尔。还是像我记得的那样灰暗，那样令人望而生畏。</Dest>
     </String>
     <String List="2">
       <EDID>[05000945]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>On a clear day, you can see the shrine from the College. It never fails to impress.</Source>
-      <Dest>天气晴朗时，从学院就能看到那座神龛。总是那么令人印象深刻。</Dest>
+      <Dest>天气晴朗时，从学院就能望见那座神龛。无论看多少次，都令人叹为观止。</Dest>
     </String>
     <String List="2">
       <EDID>[05000946]</EDID>
@@ -2255,19 +2255,19 @@
       <EDID>[05000947]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>And I thought the tree in Whiterun was impressive. This is simply magnificent.</Source>
-      <Dest>我还以为白漫城那棵树已经够壮观了。这简直壮丽无比。</Dest>
+      <Dest>我还以为白漫城那棵树已经够气派了。眼前这个才真叫壮丽。</Dest>
     </String>
     <String List="2">
       <EDID>[05000892]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Skyrim may not be in the best of times, but reducing one self to banditry only leads to death. At our hands, no less.</Source>
-      <Dest>天际如今虽时局艰难，但沦为强盗只会招来杀身之祸。而且，还是死在我们手里。</Dest>
+      <Dest>天际或许时局不好，但落草为寇终究只有死路一条。而且，还正是死在咱们手里。</Dest>
     </String>
     <String List="2">
       <EDID>[05000893]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>The bandits have little appreciation for knowledge and the arcane. All they care about is gold.</Source>
-      <Dest>这些强盗对知识和奥术毫无欣赏之情。他们眼里只有金子。</Dest>
+      <Dest>这些强盗对知识和奥术毫无敬意，眼里只有金子。</Dest>
     </String>
     <String List="2">
       <EDID>[05000896]</EDID>
@@ -2279,19 +2279,19 @@
       <EDID>[05000897]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Let&apos;s see how the Forsworn&apos;s savage zeal fares against my elemental arcana, shall we?</Source>
-      <Dest>让我们看看弃誓者的野蛮狂热能否抵挡我的元素奥术，如何？</Dest>
+      <Dest>就让我们见识一下，弃誓者的野蛮狂热对上我的元素奥术，会是什么结果吧。</Dest>
     </String>
     <String List="2">
       <EDID>[05000962]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Even with the dark powers it offers, transforming into a grotesque bird-woman is hardly worth the tradeoff.</Source>
-      <Dest>即便它能赋予黑暗力量，变成一只丑陋的鸟身女妖也实在不值得。</Dest>
+      <Dest>就算它能带来黑暗的力量，要变成那样一只丑陋的鸟身女妖，也太不值当了。</Dest>
     </String>
     <String List="2">
       <EDID>[0500089A]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Imagine what our civilizations might have accomplished, had the Dwemer&apos;s hubris not exceeded their common sense.</Source>
-      <Dest>试想，若不是锻莫的傲慢超越了他们的理智，我们的文明可能会取得怎样的成就。</Dest>
+      <Dest>试想一下，如果锻莫的傲慢没有压过他们的常识，我们的文明本该有何等成就。</Dest>
     </String>
     <String List="2">
       <EDID>[0500089B]</EDID>
@@ -2303,7 +2303,7 @@
       <EDID>[0500089E]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>The Falmer are sad creatures who were reduced to blind abominations.</Source>
-      <Dest>伐莫真是可悲的生物，沦为了失明的怪物。</Dest>
+      <Dest>伐莫真是些可悲的生灵，竟沦落成一群失明的怪物。</Dest>
     </String>
     <String List="2">
       <EDID>[0500089F]</EDID>
@@ -2321,13 +2321,13 @@
       <EDID>[050008A3]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>What woke these Draugr up, I wonder? I doubt it&apos;s anything natural.</Source>
-      <Dest>我在想，到底是什么唤醒了这些尸鬼呢？我怀疑这绝非自然现象。</Dest>
+      <Dest>到底是什么把这些尸鬼唤醒的？我敢打赌绝不是什么自然现象。</Dest>
     </String>
     <String List="2">
       <EDID>[050008A6]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>These amateurs call themselves wizards. Let them observe and see what a real master can do.</Source>
-      <Dest>这些业余货色居然也敢自称法师。让他们瞧瞧，看看真正的大师能施展出什么手段。</Dest>
+      <Dest>这些半吊子也敢自称法师。就让他们睁大眼睛，见识一下真正的大师吧。</Dest>
     </String>
     <String List="2">
       <EDID>[050008A7]</EDID>
@@ -2345,7 +2345,7 @@
       <EDID>[050008B1]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>I don&apos;t have much love for the vampires. They are unnatural beings created by unholy magicks.</Source>
-      <Dest>我不太喜欢吸血鬼。他们是由邪恶魔法创造出来的不自然生物，实在令人厌恶。</Dest>
+      <Dest>我对吸血鬼没什么好感。它们是由不洁魔法造出来的非自然之物，本就令人厌恶。</Dest>
     </String>
     <String List="2">
       <EDID>[050008AB]</EDID>
@@ -2357,7 +2357,7 @@
       <EDID>[050008AE]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Keep your distance, and they&apos;ll keep theirs. A Giant is not worth provoking.</Source>
-      <Dest>跟它们保持距离，它们也会跟你保持距离。巨人可不好惹，千万别去招惹。</Dest>
+      <Dest>跟它们保持距离，它们也会离你远远的。巨人不值得招惹。</Dest>
     </String>
     <String List="2">
       <EDID>[05000963]</EDID>
@@ -2381,25 +2381,25 @@
       <EDID>[05000803]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>The clouds are thick with a pallid malice. A blanket of rain and snow.</Source>
-      <Dest>天空中乌云密布，带着一股阴森的恶意，仿佛要降下一层雨雪交织的帷幕。</Dest>
+      <Dest>云层厚重，透着一种苍白的恶意，仿佛铺开了一床雨雪织就的厚毯。</Dest>
     </String>
     <String List="2">
       <EDID>[05000964]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Oh, look... more snow. You&apos;d think I had grown accustomed to it by now, but an Altmer can never get used to it.</Source>
-      <Dest>哦，看啊……又下雪了。你或许会觉得，到现在我早该习惯了，但一个傲特莫永远都无法适应这样的天气。</Dest>
+      <Dest>哦，瞧啊……又下雪了。按说我现在也该习惯了，可傲特莫永远都习惯不了。</Dest>
     </String>
     <String List="2">
       <EDID>[05000965]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Having come from a warm climate, the cold really does bother me sometimes. Anyway...</Source>
-      <Dest>我来自气候温暖的地方，这寒冷有时真让我难受。不过，言归正传……</Dest>
+      <Dest>我来自温暖的地方，这寒气有时实在让我吃不消。不过，言归正传……</Dest>
     </String>
     <String List="2">
       <EDID>[05000804]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>The stars remind us of beauty and wonders beyond our world.</Source>
-      <Dest>星星让我们想起了这个世界之外的美丽与奇迹。</Dest>
+      <Dest>星空总让人想起世界之外的美丽与奇观。</Dest>
     </String>
     <String List="2">
       <EDID>[05000805]</EDID>
@@ -2423,19 +2423,19 @@
       <EDID>[05000813]</EDID>
       <REC id="0" idMax="1">INFO:NAM1</REC>
       <Source>I came to Skyrim... oh, almost 90 years ago, I think?</Source>
-      <Dest>我来到天际……哦，应该是差不多 90 年前了吧？</Dest>
+      <Dest>我来天际……噢，差不多是 90 年前吧，我想？</Dest>
     </String>
     <String List="2">
       <EDID>[05000813]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Somewhere around then. I&apos;ve left a few times, but always seem to find my way back.</Source>
-      <Dest>差不多就是那个时候。我期间也离开过几次，但不知为何，总还是会回到这里来。</Dest>
+      <Dest>差不多就是那个时候。这些年我离开过几次，可总能找到回来的路。</Dest>
     </String>
     <String List="2">
       <EDID>[05000816]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>I was.</Source>
-      <Dest>我是啊。</Dest>
+      <Dest>我在。</Dest>
     </String>
     <String List="2">
       <EDID>[05000818]</EDID>
@@ -2465,7 +2465,7 @@
       <EDID>[0500081C]</EDID>
       <REC id="0" idMax="2">INFO:NAM1</REC>
       <Source>When we took shelter in the Midden, we could hear the chaos, feel the ground shift as the city collapsed around us.</Source>
-      <Dest>当我们躲进秽道避难时，外头的混乱声清晰得仿佛就在耳边，城市在我们周围崩塌，大地随之震动。</Dest>
+      <Dest>我们躲进秽道避难时，外面的混乱清晰可闻，城市在四周崩塌，连大地都在震颤。</Dest>
     </String>
     <String List="2">
       <EDID>[0500081C]</EDID>
@@ -2477,13 +2477,13 @@
       <EDID>[0500081C]</EDID>
       <REC id="2" idMax="2">INFO:NAM1</REC>
       <Source>When we emerged from the College, we found only ruin, death... and contempt.</Source>
-      <Dest>当我们从学院走出时，眼前只有废墟、亡者……以及世人的蔑视。</Dest>
+      <Dest>我们从学院出来时，眼前只有废墟、死亡……还有轻蔑的目光。</Dest>
     </String>
     <String List="2">
       <EDID>[0500081E]</EDID>
       <REC id="0" idMax="3">INFO:NAM1</REC>
       <Source>The Nords of Winterhold blamed us and our &quot;unnatural and dark sorceries&quot;. They threw stones at our walls, attacked our novices outside the College...</Source>
-      <Dest>冬堡的诺德人把一切都归咎于我们，归咎于我们所谓的“反常与黑暗的魔法”。他们朝学院的墙上投石，在外头袭击我们的学徒……</Dest>
+      <Dest>冬堡的诺德人把一切归咎于我们，归咎于我们那所谓的“反常而黑暗的巫术”。他们朝我们的墙垣投石，在学院外头袭击我们的学徒……</Dest>
     </String>
     <String List="2">
       <EDID>[0500081E]</EDID>
@@ -2501,25 +2501,25 @@
       <EDID>[0500081E]</EDID>
       <REC id="3" idMax="3">INFO:NAM1</REC>
       <Source>But after that dreadful and short-lived conflict, what little warmth existed between mages and the Nords had grown colder than the frozen wastes.</Source>
-      <Dest>但在那场惊恐而短暂的冲突之后，学院和诺德人之间的关系比冬堡的寒霜更冷。</Dest>
+      <Dest>可那场可怕而短暂的冲突过后，法师与诺德人之间仅存的一丝温情，比冰原上的冻土还要冷。</Dest>
     </String>
     <String List="2">
       <EDID>[05000820]</EDID>
       <REC id="0" idMax="1">INFO:NAM1</REC>
       <Source>I was just an apprentice at the time, hardly someone the Masters would entrust such knowledge to.</Source>
-      <Dest>当时我只是个学徒，绝不是那些大师们会托付此等机密的人。</Dest>
+      <Dest>当时我不过是个学徒，大师们哪会把这种机密托付给我。</Dest>
     </String>
     <String List="2">
       <EDID>[05000820]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>There&apos;s no doubt the professors did something to save the College - but as far as the how and the what, I&apos;ve never been privy to any evidence.</Source>
-      <Dest>毫无疑问，诸位教授一定做了些什么来保全学院……但至于他们用了什么手段、施了何种力量，我从未见过任何确切的证据。</Dest>
+      <Dest>毫无疑问，诸位教授一定做了些什么来保全学院……但至于他们究竟做了什么、怎么做的，我从未接触过任何确凿的证据。</Dest>
     </String>
     <String List="2">
       <EDID>[05000822]</EDID>
       <REC id="0" idMax="1">INFO:NAM1</REC>
       <Source>Nothing. It was a subject of great ire after it all ended, so we were forbidden from discussing it.</Source>
-      <Dest>没什么可说的。大坍陷成了极为敏感的禁忌话题，我们被严令不得私下讨论。</Dest>
+      <Dest>没什么可说的。事情结束后，这成了惹人恼火的敏感话题，我们也被严令不得讨论。</Dest>
     </String>
     <String List="2">
       <EDID>[05000822]</EDID>
@@ -2531,7 +2531,7 @@
       <EDID>[05000824]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>For the first few moments, perhaps. But no sight is worth the scars it leaves behind.</Source>
-      <Dest>或许在最初的短短几瞬间是这样吧。但再震撼的景象，也不值得它留下的伤痕。</Dest>
+      <Dest>也许最初那片刻是这样吧。可再壮丽的景象，也不值得留下那样的伤痕。</Dest>
     </String>
     <String List="2">
       <EDID>[05000827]</EDID>
@@ -2543,13 +2543,13 @@
       <EDID>[05000827]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>The local Nords absolutely hate our presence there. Truthfully, I can&apos;t say I blame them.</Source>
-      <Dest>当地的诺德人极度厌恶我们在那里的存在。说实话，我也不能怪他们。</Dest>
+      <Dest>当地的诺德人恨透了我们在那儿出现。说实话，我也不怪他们。</Dest>
     </String>
     <String List="2">
       <EDID>[05000829]</EDID>
       <REC id="0" idMax="1">INFO:NAM1</REC>
       <Source>Well, were it the other way, say the Nords were digging their way through the ruins of the Crystal Tower, I&apos;d feel quite the same as they do...</Source>
-      <Dest>嗯，若是换成反过来，比如说诺德人正在挖掘水晶塔的废墟，我大概也会和他们一样心里不快……</Dest>
+      <Dest>嗯，要是反过来，比如诺德人在挖掘水晶塔的废墟，我大概也会和他们一样不痛快……</Dest>
     </String>
     <String List="2">
       <EDID>[05000829]</EDID>
@@ -2561,13 +2561,13 @@
       <EDID>[0500082E]</EDID>
       <REC id="0" idMax="1">INFO:NAM1</REC>
       <Source>I&apos;m not sure. Arch-Mage Savos isn&apos;t exactly communicative with his staff... but it was not long after Ancano made himself comfortable in the College.</Source>
-      <Dest>我不知道。大法师萨沃斯不太爱与下属交流……不过这事发生在安卡诺在学院安顿下来后不久。</Dest>
+      <Dest>我不清楚。大法师萨沃斯向来不怎么跟手下交底……不过，那是在安卡诺在学院安顿下来之后不久的事。</Dest>
     </String>
     <String List="2">
       <EDID>[0500082E]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Knowing his kind, I wouldn&apos;t be too surprised if he pulled the strings behind this expedition. I&apos;d be careful if I were you.</Source>
-      <Dest>我了解他这种人，要是他在这次远征背后暗中操纵，我一点也不意外。换作是我，定会多加小心。</Dest>
+      <Dest>就他那种人，这次远征背后由他牵线也不奇怪。换作是你，还是多加小心为好。</Dest>
     </String>
     <String List="2">
       <EDID>[05000830]</EDID>
@@ -2585,25 +2585,25 @@
       <EDID>[05000830]</EDID>
       <REC id="2" idMax="2">INFO:NAM1</REC>
       <Source>Whatever Ancano is seeking there, it bears no good omen.</Source>
-      <Dest>无论安卡诺在萨瑟尔找什么，都绝不会是好东西。</Dest>
+      <Dest>无论安卡诺在那里找什么，都绝不是什么好兆头。</Dest>
     </String>
     <String List="2">
       <EDID>[05000832]</EDID>
       <REC id="0" idMax="1">INFO:NAM1</REC>
       <Source>I tried, but it seems Savos was too seduced by the promises of Saarthal&apos;s power. Everything I said only fueled his curiosity further.</Source>
-      <Dest>我尝试过，但萨沃斯似乎被萨瑟尔的力量所吸引。我说的每句话，只让他的好奇心更甚。</Dest>
+      <Dest>我试过，可萨沃斯似乎被萨瑟尔之力的许诺迷住了心窍。我越是劝阻，他的好奇心反倒越重。</Dest>
     </String>
     <String List="2">
       <EDID>[05000832]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>But I suppose I&apos;ve revealed more knowledge than an apprentice should rightfully know. Now, your professor has an assignment for you, yes?</Source>
-      <Dest>不过我想，我透露的已经超出学徒该知道的范围了。现在，你的教授给你布置任务了吧？</Dest>
+      <Dest>不过，我似乎说得太多了，这些可不是一个学徒该知道的。好了，你的教授给你布置了任务，对吧？</Dest>
     </String>
     <String List="2">
       <EDID>[05000835]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Barely enrolled in the College, and you&apos;re already the talk of the town. What a way to make an entrance, I&apos;d say.</Source>
-      <Dest>才刚刚踏入学院，你就已经成为众人议论的焦点了。要我说，真是个惊艳的登场啊。</Dest>
+      <Dest>才刚入学就已成全镇的话题人物。要我说，这登场可真够轰动的。</Dest>
     </String>
     <String List="2">
       <EDID>[05000837]</EDID>
@@ -2627,7 +2627,7 @@
       <EDID>[0500083B]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Simply by standing near it, you can feel its aura, its pull. Our Thalmor guest has already been unnervingly curious.</Source>
-      <Dest>你只要站在它附近，就能感受到它散发的气场，还有那股吸引力。咱们那位梭默客人已经表现出令人不安的好奇心了。</Dest>
+      <Dest>你只要站在它附近，就能感受到它散发的气息，还有那股吸引力。咱们那位梭默客人已经好奇得让人不安了。</Dest>
     </String>
     <String List="2">
       <EDID>[05000847]</EDID>
@@ -2639,13 +2639,13 @@
       <EDID>[05000847]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Now, if you&apos;d like to know how to set ablaze or send shockwaves through the animunculi there, well then I&apos;m your mage.</Source>
-      <Dest>不过呢，要是你想知道怎么把那些机械守卫点着，或者用闪电把它们劈个七荤八素，那我这个法师就可以派上用场。</Dest>
+      <Dest>不过呢，要是你想知道怎么把那些机械体点着，或者用冲击波把它们震散架，那找我这个法师就对了。</Dest>
     </String>
     <String List="2">
       <EDID>[0500084C]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>I knew that fool Ancano was nothing but trouble. We&apos;ll make sure to rain Oblivion upon him! So, I assume you have a plan?</Source>
-      <Dest>我就知道安卡诺那个蠢货只会惹是生非。我们定要让他在湮灭之境里遭报应！那么，我猜你已有计划了？</Dest>
+      <Dest>我早就知道安卡诺那个蠢货只会坏事。我们一定要让他尝尝湮灭的滋味！那么，你已经有计划了？</Dest>
     </String>
     <String List="2">
       <EDID>[05000877]</EDID>
@@ -2675,7 +2675,7 @@
       <EDID>[05000866]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>It&apos;s a dangerous task you&apos;re facing, and I would be remiss if I didn&apos;t offer my aid to you. What do you say?</Source>
-      <Dest>这次的任务对你而言相当危险，如果我不提供援助，实在说不过去。你愿意让我帮忙吗？</Dest>
+      <Dest>你接下的任务相当危险，我若袖手旁观，未免太说不过去。你说呢？</Dest>
     </String>
     <String List="2">
       <EDID>[0500080F]</EDID>
@@ -2687,7 +2687,7 @@
       <EDID>[0500085E]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Heading to Saarthal? Well, do try to have fun. There are always so many tedious tasks when we&apos;re on field studies.</Source>
-      <Dest>要去萨瑟尔？嗯，尽量玩得开心点。我们外出实地研究时，总有一堆烦人的活儿要干。</Dest>
+      <Dest>要去萨瑟尔？嗯，那就尽量找点乐子吧。外出考察时，总有一堆烦人的杂活。</Dest>
     </String>
     <String List="2">
       <EDID>[0500083F]</EDID>
@@ -2705,7 +2705,7 @@
       <EDID>[0500085D]</EDID>
       <REC id="1" idMax="2">INFO:NAM1</REC>
       <Source>I&apos;d appreciate it if you could talk to her, see what she&apos;s plotting, then come back to me.</Source>
-      <Dest>要是你能去跟她聊聊，看看她在谋划什么，然后回来告诉我，我会很感激的。</Dest>
+      <Dest>要是你能去跟她谈谈，探探她在盘算什么，再回来告诉我，我会很感激。</Dest>
     </String>
     <String List="2">
       <EDID>[0500085D]</EDID>
@@ -2729,7 +2729,7 @@
       <EDID>[05000869]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Good. Let us head off immediately. The sooner we find the staff, the sooner that treacherous Thalmor will get what he deserves.</Source>
-      <Dest>好。那我们现在就出发。越早找到玛格努斯之杖，就能让那个背信弃义的梭默付出代价。</Dest>
+      <Dest>好。那我们马上出发。越早找到那根法杖，就能越早让那个背信弃义的梭默得到报应。</Dest>
     </String>
     <String List="2">
       <EDID>[0500086B]</EDID>
@@ -2789,13 +2789,13 @@
       <EDID>aaevenifthe</EDID>
       <REC id="0" idMax="2">INFO:NAM1</REC>
       <Source>Even if the Psijics can draw the attention away from us, many in Skyrim are going to demand answers.</Source>
-      <Dest>即便赛伊克教团能帮我们转移众人的注意力，但天际仍会有许多人要求我们给出解释。</Dest>
+      <Dest>就算赛伊克教团能把众人的目光引开，天际也仍会有人要求我们给出交代。</Dest>
     </String>
     <String List="2">
       <EDID>aaevenifthe</EDID>
       <REC id="1" idMax="2">INFO:NAM1</REC>
       <Source>Whatever the Eye unleashed... it will come back to haunt us either way, and all of Tamriel will pay the price.</Source>
-      <Dest>无论玛格努斯之眼释放出了什么……它迟早会回来纠缠我们，整个泰姆瑞尔大陆都将为此付出代价。</Dest>
+      <Dest>无论玛格努斯之眼释放了什么……它终究会回来纠缠我们，整个泰姆瑞尔都将为此付出代价。</Dest>
     </String>
     <String List="2">
       <EDID>aaevenifthe</EDID>
@@ -2813,13 +2813,13 @@
       <EDID>[050008A0]</EDID>
       <REC id="0" idMax="1">INFO:NAM1</REC>
       <Source>Mountains of research papers piled up on my desk, dozens of peer evaluation requests I&apos;ve yet to entertain, and you ask me to travel?</Source>
-      <Dest>我桌上堆着几十份研究报告要批改，还有一堆同行评审请求没处理——你让我抛下这些去旅行？</Dest>
+      <Dest>我桌上研究报告堆得像山一样，还有几十份同行评审的请求等着我处理——你却叫我去旅行？</Dest>
     </String>
     <String List="2">
       <EDID>[050008A0]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Why not? As the Akaviri proverb goes - walking a thousand miles is superior to reading a thousand tomes. Now, shall we?</Source>
-      <Dest>为何不可？正如阿卡维尔谚语所说——“行万里路，读万卷书”。现在，走吗？</Dest>
+      <Dest>为何不可？正如阿卡维尔谚语所言——“行万里路，胜读万卷书”。那么，我们出发吧？</Dest>
     </String>
     <String List="2">
       <EDID>[050008A5]</EDID>
@@ -2831,31 +2831,31 @@
       <EDID>[050008A5]</EDID>
       <REC id="1" idMax="3">INFO:NAM1</REC>
       <Source>Magnus guided the gods and our ancestors to create this world. But before he could complete his work, he... just left.</Source>
-      <Dest>他引领众神与我们的祖先创造了这个世界。但未等完成……他便离开了。</Dest>
+      <Dest>玛格努斯引领众神与我们的祖先创造了这个世界。可还没等他完成……他就这么走了。</Dest>
     </String>
     <String List="2">
       <EDID>[050008A5]</EDID>
       <REC id="2" idMax="3">INFO:NAM1</REC>
       <Source>Whether he left by choice or by necessity, no one knows. What we do know, though, is that the sun is the hole through which he departed.</Source>
-      <Dest>是主动离去，还是被迫逃离？无人知晓。但我们确信——太阳正是他离去时留下的裂隙。</Dest>
+      <Dest>他究竟是自愿离去，还是迫不得已，无人知晓。但我们知道，太阳就是他离去时留下的那个空洞。</Dest>
     </String>
     <String List="2">
       <EDID>[050008A5]</EDID>
       <REC id="3" idMax="3">INFO:NAM1</REC>
       <Source>As for the Eye - your guess is as good as mine. Obviously, I don&apos;t quite believe the orb to be the actual eye of a god.</Source>
-      <Dest>至于“玛格努斯之眼”……你的猜测与我无异。我自然不信那圆球真是神明之眼。</Dest>
+      <Dest>至于“玛格努斯之眼”……你我的猜测半斤八两。显然，我不太相信那圆球真是神的眼睛。</Dest>
     </String>
     <String List="2">
       <EDID>[050008A9]</EDID>
       <REC id="0" idMax="3">INFO:NAM1</REC>
       <Source>It bears no resemblance to the work of any culture we know. But... what if there are civilizations in history that have been lost to time?</Source>
-      <Dest>它与我们已知的任何文明造物都毫无相似之处。但……若历史上存在已被遗忘的文明呢？</Dest>
+      <Dest>它与我们已知的任何文明的造物都毫无相似之处。可是……万一历史上真有过被时间埋没的文明呢？</Dest>
     </String>
     <String List="2">
       <EDID>[050008A9]</EDID>
       <REC id="1" idMax="3">INFO:NAM1</REC>
       <Source>I&apos;m aware of at least one. Some dismiss them as fairy tales utilized by the Thalmor to bring all the elves under their fold, but...</Source>
-      <Dest>我至少知道一个。有人认为那不过是梭默编造的童话，用来统合所有精灵族——但……</Dest>
+      <Dest>我至少知道一个。有人把它们当作梭默用来收编精灵各族的童话，但……</Dest>
     </String>
     <String List="2">
       <EDID>[050008A9]</EDID>
@@ -2873,13 +2873,13 @@
       <EDID>[050008AC]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>What if it was no mere folklore, but actual history? What if that disaster was the very orb that now sits in our College?</Source>
-      <Dest>倘若那并非单纯的民间传说，而是真实发生过的历史呢？倘若那场灾难正是由如今摆放在我们学院里的那颗球体所引发的呢？</Dest>
+      <Dest>倘若那不只是传说，而是真实的历史呢？倘若那场灾难，正是如今摆在我们学院里的那颗球体呢？</Dest>
     </String>
     <String List="2">
       <EDID>[050008AD]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>What if it was no mere folklore, but actual history? What if that disaster was the very orb that now sits in the Psijics&apos; hands?</Source>
-      <Dest>倘若那并非单纯的民间传说，而是确有其事的历史呢？倘若那场灾难正是由如今掌握在赛伊克教团手中的那颗球体所造成的呢？</Dest>
+      <Dest>倘若那不只是传说，而是真实的历史呢？倘若那场灾难，正是如今落在赛伊克教团手里的那颗球体呢？</Dest>
     </String>
     <String List="2">
       <EDID>[050008B3]</EDID>
@@ -2891,13 +2891,13 @@
       <EDID>[050008B3]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>The moment he came through that gate meant we had caught the eye of the Eagle. That&apos;s bad news for us.</Source>
-      <Dest>他踏进学院大门的那一刻，就意味着我们引起了“雄鹰”的注意——这对我们可不是好消息。</Dest>
+      <Dest>他一踏进学院大门，就意味着我们被“雄鹰”盯上了——这对我们可不是什么好消息。</Dest>
     </String>
     <String List="2">
       <EDID>[050008B4]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>The moment he came through that gate meant we had caught the eye of the Eagle. Now that Ancano is dead, the Thalmor won&apos;t forgive this slight.</Source>
-      <Dest>他踏进学院大门的那一刻，就意味着我们引起了“雄鹰”的注意。如今安卡诺已死，梭默绝不会原谅这一冒犯。</Dest>
+      <Dest>他一踏进学院大门，就意味着我们被“雄鹰”盯上了。如今安卡诺已死，梭默绝不会善罢甘休。</Dest>
     </String>
     <String List="2">
       <EDID>[050008B6]</EDID>
@@ -2957,13 +2957,13 @@
       <EDID>[050008CA]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Now that&apos;s quite the understatement. Even for an Altmer, she spoke as if she couldn&apos;t breathe in anything but enchanted air.</Source>
-      <Dest>这还是轻描淡写了。就算在傲特莫里，她也像离了附魔空气就活不了似的。</Dest>
+      <Dest>这可太轻描淡写了。就算在傲特莫当中，她说话那口气也像是离开附魔的空气就活不下去。</Dest>
     </String>
     <String List="2">
       <EDID>[050008CC]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Yes, when the sun rises from the west and the snow of the Throat of the World melts.</Source>
-      <Dest>等世界颠倒、世界之喉的雪融化再说吧。</Dest>
+      <Dest>是啊，等太阳从西边升起、世界之喉的积雪融化的时候吧。</Dest>
     </String>
     <String List="2">
       <EDID>[050008CE]</EDID>
@@ -2975,7 +2975,7 @@
       <EDID>[050008D1]</EDID>
       <REC id="0" idMax="2">INFO:NAM1</REC>
       <Source>Arniel? He&apos;s a capable enough wizard, came to us from the College of Whispers some time back.</Source>
-      <Dest>阿内尔？他从低语学院来，是位颇有能力的法师。</Dest>
+      <Dest>阿内尔？他是个颇有本事的法师，前些时候从低语学院过来的。</Dest>
     </String>
     <String List="2">
       <EDID>[050008D1]</EDID>
@@ -2987,19 +2987,19 @@
       <EDID>[050008D1]</EDID>
       <REC id="2" idMax="2">INFO:NAM1</REC>
       <Source>One time, he even let his Dwemer Spider run around the College and... multiply! I hope it doesn&apos;t come back to bite him someday.</Source>
-      <Dest>有次他放任锻莫蜘蛛在学院里乱跑，还……繁殖了！希望这不会反噬他。</Dest>
+      <Dest>有一次，他竟让他的锻莫蜘蛛在学院里到处乱跑，还……繁殖了！希望有朝一日别反过来害了他。</Dest>
     </String>
     <String List="2">
       <EDID>[050008D4]</EDID>
       <REC id="0" idMax="1">INFO:NAM1</REC>
       <Source>He served as a court wizard for years before taking his position at the College, solved mysteries that troubled hundreds.</Source>
-      <Dest>他曾在宫廷担任法师多年，解开过困扰无数人的谜题。</Dest>
+      <Dest>在来学院任职前，他做过多年宫廷法师，还破解过困扰无数人的谜题。</Dest>
     </String>
     <String List="2">
       <EDID>[050008D4]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Looks may be misleading, but this kind old man is one of the greatest Alteration Masters to ever walk on Skyrim&apos;s soils.</Source>
-      <Dest>别被他的外表骗了——这位和蔼的老人，是天际最伟大的变化系大师之一。</Dest>
+      <Dest>人不可貌相——这位和蔼的老人，是天际史上最伟大的变化系大师之一。</Dest>
     </String>
     <String List="2">
       <EDID>[050008D7]</EDID>
@@ -3011,13 +3011,13 @@
       <EDID>[050008D7]</EDID>
       <REC id="1" idMax="3">INFO:NAM1</REC>
       <Source>It&apos;s nothing personal, but people tend to come and go. You know - thesis, exams, grades, and everything that makes College life exciting.</Source>
-      <Dest>并非针对谁——学院生活本就人来人往，论文、考试、成绩……这些才是日常。</Dest>
+      <Dest>并非针对谁，只是人来人往是常事。你知道的——论文、考试、成绩，还有那些让学院生活“精彩纷呈”的一切。</Dest>
     </String>
     <String List="2">
       <EDID>[050008D7]</EDID>
       <REC id="2" idMax="3">INFO:NAM1</REC>
       <Source>Until they prove they&apos;ll last, I try not to get too familiar. You might be the only apprentice I&apos;ve spoken to outside of classes.</Source>
-      <Dest>除非他们证明自己能留下，否则我不会投入太多感情。你大概是唯一一个我在课后愿意多聊几句的学徒。</Dest>
+      <Dest>在他们证明自己能留下来之前，我尽量不跟他们走得太近。你大概是我唯一在课后说过话的学徒。</Dest>
     </String>
     <String List="2">
       <EDID>[050008D7]</EDID>
@@ -3029,25 +3029,25 @@
       <EDID>[050008D8]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>We should be proud to have these worthy mages and academics among our ranks. And who knows? Maybe they&apos;ll become professors one day.</Source>
-      <Dest>不过，能有一群优秀的法师和学者加入我们，总归是件值得骄傲的事。说不定他们未来也会成为教授呢。</Dest>
+      <Dest>我们应当为队伍里有这些优秀的法师和学者而骄傲。谁知道呢？也许有一天他们也会成为教授。</Dest>
     </String>
     <String List="2">
       <EDID>[050008DB]</EDID>
       <REC id="0" idMax="3">INFO:NAM1</REC>
       <Source>I knew him when we were both just apprentices. Truthfully, I know little about his personal life... He&apos;s always been an exceedingly private person.</Source>
-      <Dest>我们曾是同期的学徒。说实话，我对他的私生活知之甚少……他一直是个非常注重隐私的人。</Dest>
+      <Dest>我们俩还都是学徒的时候我就认识他了。说实话，我对他的私生活知之甚少……他向来把私事捂得很严。</Dest>
     </String>
     <String List="2">
       <EDID>[050008DB]</EDID>
       <REC id="1" idMax="3">INFO:NAM1</REC>
       <Source>To be honest, we didn&apos;t see eye to eye since the days we were apprentices. He believed in the reckless pursuit of knowledge, and I, the opposite.</Source>
-      <Dest>其实，从学徒时代起，我们的观点就合不来。他主张为求知不择手段，而我恰恰相反。</Dest>
+      <Dest>其实，从学徒时代起，我们俩就谈不到一块儿去。他信奉不顾一切地追求知识，而我恰恰相反。</Dest>
     </String>
     <String List="2">
       <EDID>[050008DB]</EDID>
       <REC id="2" idMax="3">INFO:NAM1</REC>
       <Source>When it became clear that Arch-Mage Deneth intended for Savos to take his cloak, I left for Northpoint to serve as King Blanchett&apos;s Court Wizard.</Source>
-      <Dest>当大法师丹尼斯明确要让萨沃斯接任时，我离开学院，前往北角城担任布兰切特国王的宫廷法师。</Dest>
+      <Dest>大法师丹尼斯显然有意让萨沃斯接他的位子，我看明白后便离开学院，去北岬做了布兰切特国王的宫廷法师。</Dest>
     </String>
     <String List="2">
       <EDID>[050008DB]</EDID>
@@ -3059,13 +3059,13 @@
       <EDID>[050008DD]</EDID>
       <REC id="0" idMax="1">INFO:NAM1</REC>
       <Source>Blanchett&apos;s ambitions were too great for his own good. He poked the dragon and met the wrath of Emperor Titus - then just a prince.</Source>
-      <Dest>布兰切特的野心太大，最终害了自己。他捅了不该捅的龙，招来了提图斯皇帝的震怒——那时提图斯还只是位王子。</Dest>
+      <Dest>布兰切特的野心大过头了，最终害了自己。他去招惹巨龙，结果激怒了提图斯皇帝——那时提图斯还只是个王子。</Dest>
     </String>
     <String List="2">
       <EDID>[050008DD]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>I could not stay in Northpoint, but neither could I return to my homeland. So... Winterhold seemed like the only place left that&apos;d have me.</Source>
-      <Dest>我无法继续留在北角城，也无法返回故乡……于是冬堡便成了唯一还愿意接纳我的地方。</Dest>
+      <Dest>我无法继续留在北岬，也无法返回故乡……于是冬堡便成了唯一还愿意接纳我的地方。</Dest>
     </String>
     <String List="2">
       <EDID>[050008DF]</EDID>
@@ -3089,7 +3089,7 @@
       <EDID>[050008E5]</EDID>
       <REC id="0" idMax="1">INFO:NAM1</REC>
       <Source>I wouldn&apos;t call most of them &quot;friends&quot;. It&apos;s always healthy to maintain a professional boundary, you understand.</Source>
-      <Dest>“朋友”算不上。保持专业距离总是有益的，你明白的。</Dest>
+      <Dest>我可不会把大多数人都称作“朋友”。保持点职业距离总是好的，你明白的。</Dest>
     </String>
     <String List="2">
       <EDID>[050008E5]</EDID>
@@ -3101,19 +3101,19 @@
       <EDID>[050008E7]</EDID>
       <REC id="0" idMax="2">INFO:NAM1</REC>
       <Source>She was the daughter of one of King Blanchett&apos;s courtiers. Barely a child, but already, she displayed a talent in the arcane.</Source>
-      <Dest>她是布兰切特国王一位廷臣的女儿。那时她还是个孩子，但已展现出惊人的魔法天赋。</Dest>
+      <Dest>她是布兰切特国王一位廷臣的女儿。那时她不过是个孩子，却已显露魔法天赋。</Dest>
     </String>
     <String List="2">
       <EDID>[050008E7]</EDID>
       <REC id="1" idMax="2">INFO:NAM1</REC>
       <Source>When King Blanchett rebelled against the Empire, the Ervines begged me to take Mirabelle to Winterhold, for her to grow up away from the wars...</Source>
-      <Dest>当布兰切特国王反叛帝国时，厄文家族恳求我带米拉贝勒去冬堡，让她远离战乱长大……</Dest>
+      <Dest>布兰切特国王反叛帝国后，厄文家恳求我把米拉贝勒带去冬堡，让她远离战火长大……</Dest>
     </String>
     <String List="2">
       <EDID>[050008E7]</EDID>
       <REC id="2" idMax="2">INFO:NAM1</REC>
       <Source>Mirabelle never saw her parents again, but she would find her place in the College, as I had found mine again.</Source>
-      <Dest>她再也没见过父母，但在这里，她找到了属于自己的位置——就像我重新找到自己的归宿一样。</Dest>
+      <Dest>米拉贝勒再也没见过父母，但她在学院找到了自己的位置——就像我重新找到了归宿一样。</Dest>
     </String>
     <String List="2">
       <EDID>[050008E9]</EDID>
@@ -3155,7 +3155,7 @@
       <EDID>[050008F4]</EDID>
       <REC id="1" idMax="3">INFO:NAM1</REC>
       <Source>The College has its own perks. Here, we are afforded far more academic freedom than any other organization would allow.</Source>
-      <Dest>学院有它独特的优势。在这里，我们享有比其他任何组织都更多的学术自由。</Dest>
+      <Dest>学院有它独特的优势。在这里，我们享有的学术自由，是其他任何组织都给不了的。</Dest>
     </String>
     <String List="2">
       <EDID>[050008F4]</EDID>
@@ -3173,7 +3173,7 @@
       <EDID>[050008F7]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Nearly all of my life, yes. My teachers always said I had an affinity for the arcane, and learning the secrets of Aetherius is fascinating for me.</Source>
-      <Dest>几乎从我一生下来就是这样。我的老师们总说我有魔法的天赋，而探索光界的奥秘对我来说也充满吸引力。</Dest>
+      <Dest>差不多一辈子都是。老师们总说我对奥术有天赋，而探寻光界的奥秘，对我来说本身就是种乐趣。</Dest>
     </String>
     <String List="2">
       <EDID>[050008F9]</EDID>
@@ -3185,7 +3185,7 @@
       <EDID>[050008FB]</EDID>
       <REC id="0" idMax="1">INFO:NAM1</REC>
       <Source>They&apos;re such majestic, loyal creatures. Take care of them, and they take care of you - on treacherous mountain paths, or in a war&apos;s bloodbath.</Source>
-      <Dest>它们是如此威严、忠诚的生物。你照顾它们，它们也会照顾你——无论是在险峻的山路上，还是在战场的血雨腥风中。</Dest>
+      <Dest>它们高贵又忠诚。你善待它们，它们也会善待你——无论是在险峻的山路上，还是在血雨腥风的战场上。</Dest>
     </String>
     <String List="2">
       <EDID>[050008FB]</EDID>
@@ -3281,7 +3281,7 @@
       <EDID>[05000910]</EDID>
       <REC id="0" idMax="2">INFO:NAM1</REC>
       <Source>I only ever saw him emerge when his research took him elsewhere. He was a very secretive individual, like many here.</Source>
-      <Dest>我只见过他几次，都是因为研究需要他外出的时候。他非常神秘，就像这里很多人一样。</Dest>
+      <Dest>他只会在研究需要外出时才露面。他这人非常神秘，和这里许多人一样。</Dest>
     </String>
     <String List="2">
       <EDID>[05000910]</EDID>
@@ -3359,7 +3359,7 @@
       <EDID>[0500094C]</EDID>
       <REC id="0" idMax="1">INFO:NAM1</REC>
       <Source>Oh, no. Spending more time in yet another crumbling castle, battling fire-breathing monsters, is hardly on my list of priorities.</Source>
-      <Dest>哦，当然不。再待在另一座摇摇欲坠的城堡里，跟龙战斗？这可不是我优先考虑的事。</Dest>
+      <Dest>哦，算了吧。又在另一座摇摇欲坠的城堡里耗着，跟喷火的怪物打架？这可不在我的优先名单上。</Dest>
     </String>
     <String List="2">
       <EDID>[0500094C]</EDID>
@@ -3371,7 +3371,7 @@
       <EDID>[05000951]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>We made it! The dragon is all ours. I never doubted us for a second.</Source>
-      <Dest>咱们成功啦！这条龙归咱们了。我对咱们可是一点儿都没怀疑过。</Dest>
+      <Dest>我们成功了！这条龙归我们了。我从没怀疑过我们。</Dest>
     </String>
     <String List="2">
       <EDID>aawhenihave</EDID>
@@ -3383,13 +3383,13 @@
       <EDID>aaihaventseen</EDID>
       <REC>INFO:NAM1</REC>
       <Source>I haven&apos;t seen a Moth Priest since my aunt and I visited the Imperial City years ago. They were a rather solemn and serious group, as I recall.</Source>
-      <Dest>自从多年前我和姑妈去过帝都，就再没见过蛾祭司了。依我记忆，他们那群人可严肃庄重得很。</Dest>
+      <Dest>自从多年前我和姑妈去过帝都，就再没见过蛾祭司了。我记得他们那群人相当肃穆严肃。</Dest>
     </String>
     <String List="2">
       <EDID>[0500096E]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Actually, do you have a moment? I was wondering if you might be willing to do me a favor.</Source>
-      <Dest>其实，你现在方便吗？我在想，你是否愿意帮我个忙。</Dest>
+      <Dest>其实，你有空吗？我想请你帮个忙，不知道你愿不愿意。</Dest>
     </String>
     <String List="2">
       <EDID>[05000970]</EDID>
@@ -3467,7 +3467,7 @@
       <EDID>aaformanythe</EDID>
       <REC id="1" idMax="2">INFO:NAM1</REC>
       <Source>When the Oblivion Crisis ended, a brutal revolution came next. The execution of the royals, a dictatorship of the people...</Source>
-      <Dest>湮灭危机结束后，紧接着便是一场残酷的革命。王室成员遭到处决，人民迎来了独裁统治……</Dest>
+      <Dest>湮灭危机结束后，紧接着便是一场残酷的革命。王室成员被处决，人民的专政随之而来……</Dest>
     </String>
     <String List="2">
       <EDID>aaformanythe</EDID>
@@ -3479,7 +3479,7 @@
       <EDID>aaapparentlytheirstory</EDID>
       <REC id="0" idMax="3">INFO:NAM1</REC>
       <Source>Apparently their story was very convincing, some half-truths about ancient, powerful magic connected to our blood that saved the world.</Source>
-      <Dest>显然，他们的说辞极具蛊惑性，其中夹杂着关于古老而强大的魔法的半真半假之言——声称这种魔法流淌于我们的血脉之中，曾拯救了世界。</Dest>
+      <Dest>显然，他们的说辞很有说服力——半真半假地扯些什么与我们血脉相连的古老强大魔法拯救了世界。</Dest>
     </String>
     <String List="2">
       <EDID>aaapparentlytheirstory</EDID>
@@ -3503,13 +3503,13 @@
       <EDID>aayesunfortunatelysome</EDID>
       <REC id="0" idMax="2">INFO:NAM1</REC>
       <Source>Some were born to it like I was, the others joined them as they rose to power.</Source>
-      <Dest>有些人生来就属于其中，就如同我一样；而其他人则是在他们权柄渐盛之时，加入了梭默。</Dest>
+      <Dest>有些人像我一样，生来就身在其中；另一些人则是在他们掌权之后才投奔过去的。</Dest>
     </String>
     <String List="2">
       <EDID>aayesunfortunatelysome</EDID>
       <REC id="1" idMax="2">INFO:NAM1</REC>
       <Source>The Thalmor gave a sense of purpose to those who felt small in the old order, and those who felt their leaders had failed them.</Source>
-      <Dest>梭默为那些在旧秩序中感到卑微之人，以及那些认为领袖辜负了他们的人，提供了一种使命感。</Dest>
+      <Dest>梭默给了那些在旧秩序里自觉渺小的人、那些觉得领袖辜负了自己的人一种使命感。</Dest>
     </String>
     <String List="2">
       <EDID>aayesunfortunatelysome</EDID>
@@ -3521,7 +3521,7 @@
       <EDID>aayouveprovenyourself</EDID>
       <REC id="0" idMax="2">INFO:NAM1</REC>
       <Source>You&apos;ve proven yourself someone worthy of my trust time and time again, so I suppose it&apos;s only fair you know.</Source>
-      <Dest>你已一次又一次证明了你值得我的信任，所以我想让你知晓这些，也是理所应当。</Dest>
+      <Dest>你一次又一次证明了自己值得我信任，所以我想，让你知道这些也是应该的。</Dest>
     </String>
     <String List="2">
       <EDID>aayouveprovenyourself</EDID>
@@ -3563,7 +3563,7 @@
       <EDID>aaitsalittle</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Please, I wouldn&apos;t ask if it wasn&apos;t important. You&apos;re really one of the few I would trust with something this important to me.</Source>
-      <Dest>拜托，若非事关重大，我绝不会开口。你是少数我能托付这件对我如此重要之事的人。</Dest>
+      <Dest>求你了，要不是事关重大，我也不会开口。这件事对我这么重要，能托付的人真的没几个，而你是其中之一。</Dest>
     </String>
     <String List="2">
       <EDID>aaiwouldlike</EDID>
@@ -3611,13 +3611,13 @@
       <EDID>[05000984]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>A code word of sorts. I suppose the &quot;man&quot; finds that funny. But after that, it should be fairly straightforward.</Source>
-      <Dest>算是一种暗号吧。我想那位“大丈夫”觉得这么说很有趣。之后的事就应该相当简单了。</Dest>
+      <Dest>算是一种暗号吧。我想那位“勇士”觉得这么说很有趣。之后的事就应该相当简单了。</Dest>
     </String>
     <String List="2">
       <EDID>[05000988]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>I think I&apos;ll let you speak to Vekel. The last time I talked to him, things didn&apos;t quite end in a civil manner.</Source>
-      <Dest>我想这次还是由你去和威克尔说话吧。上次我和他谈话时，可没能在体面友好的气氛中结束。</Dest>
+      <Dest>我想这次还是由你去和威克尔说话吧。上次我跟他谈话，收场可不怎么体面。</Dest>
     </String>
     <String List="2">
       <EDID>[0500098B]</EDID>
@@ -3641,7 +3641,7 @@
       <EDID>[0500098D]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Perfect. I&apos;ll see to it that it gets where it should be. Pleasure doing business with you, and tell her she still owes me for my nephew.</Source>
-      <Dest>太好了。我会确保它送到该去的地方。很高兴和你做这笔交易，顺便告诉她，她还欠我一笔，为了我侄子的事。</Dest>
+      <Dest>好极了。我会让它送到该去的地方。跟你做生意很愉快——顺便告诉她，我侄子那笔账，她还欠着我呢。</Dest>
     </String>
     <String List="2">
       <EDID>[0500098F]</EDID>
@@ -3701,7 +3701,7 @@
       <EDID>[050009A5]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>I&apos;ve heard of such a thing, but typically mind magic is the method of the vampires. To think the Thalmor have mastered such sorcery...</Source>
-      <Dest>我听过这种事，但操控心智向来是吸血鬼的拿手把戏。没想到梭默竟也把这种邪术练到了炉火纯青……</Dest>
+      <Dest>我听说过这种事，但操控人心向来是吸血鬼的拿手好戏。想不到梭默连这种邪术都掌握了……</Dest>
     </String>
     <String List="2">
       <EDID>[050009A7]</EDID>
@@ -3755,13 +3755,13 @@
       <EDID>[050009B4]</EDID>
       <REC id="2" idMax="3">INFO:NAM1</REC>
       <Source>Anyway, she&apos;s now in the most capable hands I can think of. I doubt there&apos;s much I can do just by hanging around here.</Source>
-      <Dest>总之，她现在在我所能想到的最可靠的人手中。我待在这里恐怕也帮不上什么忙。</Dest>
+      <Dest>总之，她现在落在我能想到的最可靠的人手里。我光在这儿干耗着，也帮不上什么忙吧。</Dest>
     </String>
     <String List="2">
       <EDID>[050009B4]</EDID>
       <REC id="3" idMax="3">INFO:NAM1</REC>
       <Source>When you&apos;re ready, I would be happy to get back on the road. I could use a little distraction. Shall we?</Source>
-      <Dest>当你准备好了，我很乐意重新踏上旅途。我正需要一些让自己分心的事情。我们走吧？</Dest>
+      <Dest>你准备好了，我就乐意重新上路。我也想找点事情分分心。我们走？</Dest>
     </String>
     <String List="2">
       <EDID>[050009BD]</EDID>
@@ -3833,7 +3833,7 @@
       <EDID>[050009E9]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Good, evil, neutrality - they all seem muddy when everyone you know is chanting the same name.</Source>
-      <Dest>当所有你认识的人都在高呼同一个名字时，善良、邪恶、中立——所有这些都变得模糊不清了。</Dest>
+      <Dest>当你认识的人都在高呼同一个名字时，善恶中立——统统变得模糊不清。</Dest>
     </String>
     <String List="2">
       <EDID>[050009EB]</EDID>
@@ -3887,7 +3887,7 @@
       <EDID>[050009F7]</EDID>
       <REC id="2" idMax="3">INFO:NAM1</REC>
       <Source>Accused of &quot;dangerous thoughts&quot; by the Altmer supremacists, they were sent to the labor camps in Elsweyr after quick trials.</Source>
-      <Dest>他们被傲特莫至上主义者指控犯有“危险思想”，经过草率的审判后，被送往艾斯维尔的劳改营。</Dest>
+      <Dest>傲特莫至上主义者给他们扣上“危险思想”的罪名，草草审判之后，就把他们送去了艾斯维尔的劳改营。</Dest>
     </String>
     <String List="2">
       <EDID>[050009F7]</EDID>
@@ -3905,7 +3905,7 @@
       <EDID>[050009FB]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>As do all.</Source>
-      <Dest>所有反抗者都是如此。</Dest>
+      <Dest>所有人都是如此。</Dest>
     </String>
     <String List="2">
       <EDID>[050009FD]</EDID>
@@ -3959,7 +3959,7 @@
       <EDID>[05000A06]</EDID>
       <REC id="0" idMax="1">INFO:NAM1</REC>
       <Source>Her family and mine used to be close friends. But after what she&apos;s done...</Source>
-      <Dest>她的家族和我家曾经是亲密的朋友。可如今她做出那些事……</Dest>
+      <Dest>她家和我们家曾是至交。可自从她做出那种事……</Dest>
     </String>
     <String List="2">
       <EDID>[05000A06]</EDID>
@@ -3971,7 +3971,7 @@
       <EDID>[05000A07]</EDID>
       <REC id="0" idMax="3">INFO:NAM1</REC>
       <Source>What do I know about her? For my entire childhood, she pretended to be my friendly, gentle &quot;auntie&quot;.</Source>
-      <Dest>我对她了解多少？整个童年，她都装成那位和蔼温柔的“姑妈”，在我面前笑得比谁都甜。</Dest>
+      <Dest>我了解她什么？整个童年，她都装成一副和蔼温柔的“姑妈”模样。</Dest>
     </String>
     <String List="2">
       <EDID>[05000A07]</EDID>
@@ -4031,7 +4031,7 @@
       <EDID>[05000A0F]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>But even if my parents&apos; ghosts don&apos;t beckon her from the beyond, I believe the thousands who perished in the Great War would.</Source>
-      <Dest>可就算我父母的亡魂不从彼界向她索命，我想那场浩大战争中死去的成千上万冤魂也会。</Dest>
+      <Dest>可就算我父母的亡魂不从那头向她索命，我相信大战中死去的成千上万冤魂也会。</Dest>
     </String>
     <String List="2">
       <EDID>[05000A12]</EDID>
@@ -4151,13 +4151,13 @@
       <EDID>[05000A36]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Anyway, a strange fellow delivered you a letter from Morrowind.</Source>
-      <Dest>总之，有个行迹古怪的家伙给你送来了一封来自晨风的信件。</Dest>
+      <Dest>总之，有个怪人给你送来了封来自晨风的信。</Dest>
     </String>
     <String List="2">
       <EDID>[05000A38]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Seriously, why haven&apos;t we started to use magical means to communicate?</Source>
-      <Dest>说真的，我们为什么还没开始使用魔法来通讯呢？</Dest>
+      <Dest>说真的，我们怎么还没用上魔法通讯？</Dest>
     </String>
     <String List="2">
       <EDID>[05000A3A]</EDID>
@@ -4247,7 +4247,7 @@
       <EDID>[05000A63]</EDID>
       <REC id="0" idMax="1">INFO:NAM1</REC>
       <Source>By the gods! Not only is my brother still alive, he and my aunt are in great peril!</Source>
-      <Dest>诸神在上！我哥哥不但还活着，他和姑妈现在还陷在极度危险之中！</Dest>
+      <Dest>诸神在上！我哥哥不仅还活着，他和姑妈现在还身处险境！</Dest>
     </String>
     <String List="2">
       <EDID>[05000A63]</EDID>
@@ -4271,7 +4271,7 @@
       <EDID>[05000A6E]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Oh, my dear sweet niece! How long I&apos;ve waited to see you again!</Source>
-      <Dest>哎呀，我亲爱的乖侄女！我等了多久才等到再次见到你！</Dest>
+      <Dest>哦，我亲爱的乖侄女！盼了这么久，终于又见到你了！</Dest>
     </String>
     <String List="2">
       <EDID>[05000A70]</EDID>
@@ -4283,7 +4283,7 @@
       <EDID>[05000A72]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Oh, yes child. He&apos;s very much alive and has so been waiting for the chance to see you! We&apos;re all coming home, back to Alinor&apos;s embrace!</Source>
-      <Dest>哦，没错，孩子。他活得好好的，也一直在等着见你！我们就要回家了，回到艾琳诺的怀抱！</Dest>
+      <Dest>哦，是的，孩子。他活得好好的，一直等着见你呢！我们都要回家了——回到艾琳诺的怀抱！</Dest>
     </String>
     <String List="2">
       <EDID>[05000A74]</EDID>
@@ -4295,7 +4295,7 @@
       <EDID>[05000A7D]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Nelya - or what do you call yourself now? Faralda? It matters not. You can&apos;t imagine... how long I&apos;ve waited for this moment.</Source>
-      <Dest>娜莉娅——或者说，你现在用什么名字？法劳达？那都无所谓。你无法想象……我等这一刻等了多久。</Dest>
+      <Dest>娜莉娅——又或者你现在叫什么？法劳达？无所谓。你无法想象……我等这一刻等了多久。</Dest>
     </String>
     <String List="2">
       <EDID>[05000A7F]</EDID>
@@ -4337,7 +4337,7 @@
       <EDID>[05000A8C]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>I thought you were dead... But a Thalmor? You&apos;ve joined the evil that destroyed our family!</Source>
-      <Dest>我一直以为你死了……可你居然投靠了梭默？！你竟加入了那个毁了我们全家的邪恶政权！</Dest>
+      <Dest>我以为你已经死了……可你竟然投靠了梭默？！你加入了那个毁了我们全家的邪恶势力！</Dest>
     </String>
     <String List="2">
       <EDID>[05000A8E]</EDID>
@@ -4349,13 +4349,13 @@
       <EDID>[05000A90]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>When our father sent you to Eilonwy, he also sent me to someone he trusted. One whom he foolishly believed had the same traitorous thoughts as his.</Source>
-      <Dest>当年父亲把你送到艾伦薇那里时，也把我托付给了一个他信任的人——一个他愚蠢地以为怀有同样反叛思想的人。</Dest>
+      <Dest>当年父亲把你送去艾伦薇那儿，也把我托付给了一个他信任的人——他愚蠢地以为，那人和他一样怀着叛逆之心。</Dest>
     </String>
     <String List="2">
       <EDID>[05000A92]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>But Comrade Elenwen remained true to the Eagle all along. She sheltered me, taught me true Altmeri honor. I am better because of her.</Source>
-      <Dest>爱琳温同志始终忠于“雄鹰”。她庇护了我，教导我何为真正的傲特莫荣耀。我因她而变得更好。</Dest>
+      <Dest>可爱琳温同志自始至终都忠于“雄鹰”。是她庇护了我，教会我真正的傲特莫荣耀。多亏了她，我才能成为更好的人。</Dest>
     </String>
     <String List="2">
       <EDID>[05000A94]</EDID>
@@ -4367,7 +4367,7 @@
       <EDID>[05000A96]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>I could have made Commissar, helping our Leader design the Great Machine of States and ensure our kind&apos;s prosperity.</Source>
-      <Dest>我本可以成为执政官，协助我们的领袖设计国家这台庞大机器，确保我们族群的千秋昌盛。</Dest>
+      <Dest>我本可以成为执政官，协助领袖构筑国家这台宏大的机器，确保我们族群永世昌盛。</Dest>
     </String>
     <String List="2">
       <EDID>[05000A98]</EDID>
@@ -4397,7 +4397,7 @@
       <EDID>[05000A9F]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Failing that, then I will just repeat what methods I used on our aunt. More crude, but much more effective in a pinch.</Source>
-      <Dest>若是还改不过来……那我就只好对她重施一次当年用在我们姑妈身上的手段。或许更粗暴些，但在紧要关头，却比什么都管用。</Dest>
+      <Dest>要是还改不过来……那我就只好把对付我们姑妈的那套手段在你身上再用一遍。是粗暴了些，但危急关头，比什么都管用。</Dest>
     </String>
     <String List="2">
       <EDID>[05000AA1]</EDID>
@@ -4409,13 +4409,13 @@
       <EDID>[05000AA3]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>And suffer the shame that our parents forced upon my name? I almost admire your naivety.</Source>
-      <Dest>然后承受我们父母强加在我名号上的耻辱吗？我简直要佩服你的天真了。</Dest>
+      <Dest>然后背负父母强加在我名字上的耻辱吗？我倒几乎要佩服你的天真了。</Dest>
     </String>
     <String List="2">
       <EDID>[05000AA5]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>How sweet - that&apos;s the answer I hoped for. Maybe I&apos;ll spare your life then make you a thrall, just to remind myself this victory!</Source>
-      <Dest>多么动听——这正是我想要的答案。也许我会饶你一命，把你变成奴仆，好让我时时记得这场胜利！</Dest>
+      <Dest>说得多好听——这正是我想听到的答案。也许我会饶你一命，把你收作奴仆，好让我永远记着这场胜利！</Dest>
     </String>
     <String List="2">
       <EDID>[05000AA7]</EDID>
@@ -4427,7 +4427,7 @@
       <EDID>[05000AAC]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>So it&apos;s done. My brother is gone... just as I once thought he was.</Source>
-      <Dest>结束了。我哥哥走了……就像我当年以为的那样。</Dest>
+      <Dest>就这么结束了。我哥哥不在了……就像我当初以为的那样。</Dest>
     </String>
     <String List="2">
       <EDID>[05000AB0]</EDID>
@@ -4463,19 +4463,19 @@
       <EDID>[05000ABA]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>A good read? The plot has more holes than mouldy cheese, you could smell the rot one chapter in; still, it entertains. That&apos;s good enough for me.</Source>
-      <Dest>好书？剧情漏洞比发霉的奶酪还多，读一章就能闻到腐味；不过它确实有趣。对我来说这就够了。</Dest>
+      <Dest>算得上好书？剧情漏洞比发霉的奶酪还多，才读了一章就能闻到馊味；不过确实挺有意思。对我来说这就够了。</Dest>
     </String>
     <String List="2">
       <EDID>[05000ABC]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>A few years ago, me neither. But after confiscating a romance novel from a student and glancing at the first page... well, I was hooked.</Source>
-      <Dest>几年前我也没兴趣。可自从没收了一个学生的小说，顺手看了一眼第一页……哎，我就上钩了。</Dest>
+      <Dest>几年前的我也不看这个。可自打从学生手里没收了一本爱情小说，随手翻了下第一页……唉，我就陷进去了。</Dest>
     </String>
     <String List="2">
       <EDID>[05000ABE]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Well, he shouldn&apos;t have read it during my class. Besides, I did give him a chance to take it back - if he&apos;d only finish his assignment on time.</Source>
-      <Dest>嗯，他本来就不该在课上读。再说，我也给过他把书要回去的机会——只要他按时完成作业。</Dest>
+      <Dest>嗯，他本来就不该在课上读。再说，只要他按时交作业，我也给过他拿回书的机会。</Dest>
     </String>
     <String List="2">
       <EDID>aaiappreciatewhat</EDID>
@@ -4487,7 +4487,7 @@
       <EDID>aaiappreciatewhat</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>I know you&apos;re strong, but no lone man can stand against a nation.</Source>
-      <Dest>我知道你很强，但再厉害的一个人也敌不过一个国家。</Dest>
+      <Dest>我知道你很强，但孤身一人再强，也敌不过一个国家。</Dest>
     </String>
     <String List="2">
       <EDID>aahowveryreassuring</EDID>
@@ -4499,7 +4499,7 @@
       <EDID>aayeswellshall</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Yes, well... shall we continue on? One more thought of her, and I might do something foolish.</Source>
-      <Dest>是的，好吧……我们继续走吗？再多想她一会儿，我怕是会做出蠢事。</Dest>
+      <Dest>好吧……我们继续走吧？再想她下去，我怕是会做出什么蠢事。</Dest>
     </String>
     <String List="2">
       <EDID>aawithallthe</EDID>
@@ -4511,7 +4511,7 @@
       <EDID>aawithallthe</EDID>
       <REC id="1" idMax="3">INFO:NAM1</REC>
       <Source>If I don&apos;t allow myself to risk losing you, then I&apos;ve already lost you.</Source>
-      <Dest>如果我不敢冒失去你的风险，那其实我已经失去你了。</Dest>
+      <Dest>如果连失去你的风险都不敢冒，那其实我已经失去你了。</Dest>
     </String>
     <String List="2">
       <EDID>aawithallthe</EDID>
@@ -4547,7 +4547,7 @@
       <EDID>aaitsnotthat</EDID>
       <REC id="0" idMax="2">INFO:NAM1</REC>
       <Source>It&apos;s not that. It&apos;s just... I&apos;ve spent years building this safe room, rejecting any notion of romance so that I could focus on my work.</Source>
-      <Dest>不是那样。只是……我花了好几年筑起这间安全的屋子，拒绝任何关于恋爱的念头，好让自己专心研究。</Dest>
+      <Dest>不是那样。只是……我花了好些年筑起一间安全屋，把恋爱的念头一律拒之门外，好让自己专心于研究。</Dest>
     </String>
     <String List="2">
       <EDID>aaitsnotthat</EDID>
@@ -4565,13 +4565,13 @@
       <EDID>aaiwontlie</EDID>
       <REC id="0" idMax="1">INFO:NAM1</REC>
       <Source>I won&apos;t lie and say there&apos;s nothing between us. After all we&apos;ve done together... you mean more to me than I can put into words.</Source>
-      <Dest>我不会撒谎说我们之间什么都没有。毕竟我们一起经历了那么多……你对我意义重大，言语都无法表达。</Dest>
+      <Dest>我不会骗你说我们之间什么都没有。毕竟我们一起经历了那么多……你对我而言的分量，言语难以形容。</Dest>
     </String>
     <String List="2">
       <EDID>aaiwontlie</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>But I just... I don&apos;t think I can do it all again. To risk breaking my heart for someone, like I did for Faraldan and Sergius.</Source>
-      <Dest>可是我……我大概没办法再来一次了。不能再为了一个人冒心碎的风险，就像当初对法拉尔丹和瑟吉尔斯那样。</Dest>
+      <Dest>可我……我恐怕没法再经历一回了。没法再为了谁冒心碎的风险，就像当初为法拉尔丹和瑟吉尔斯那样。</Dest>
     </String>
     <String List="2">
       <EDID>aaherewego</EDID>
@@ -4583,7 +4583,7 @@
       <EDID>aaregardlessjustbe</EDID>
       <REC id="0" idMax="1">INFO:NAM1</REC>
       <Source>Regardless, just be ready for anything. If I know powerful men, then neither will back down easily.</Source>
-      <Dest>不管怎样，做好万全准备。我了解那些位高权重的人，他们谁都不会轻易退让。</Dest>
+      <Dest>不管怎样，做好万全准备。我太了解那些有权有势的人了，他们谁都不会轻易退让。</Dest>
     </String>
     <String List="2">
       <EDID>aaregardlessjustbe</EDID>
@@ -4595,19 +4595,19 @@
       <EDID>aayoullhavethe</EDID>
       <REC id="0" idMax="1">INFO:NAM1</REC>
       <Source>You&apos;ll have the attention of the most important individuals in Skyrim, so make your words count.</Source>
-      <Dest>天际最重要的人物都会听着你说话，所以措辞要慎重。</Dest>
+      <Dest>天际所有举足轻重的人物都会听你说话，所以一字一句都要斟酌。</Dest>
     </String>
     <String List="2">
       <EDID>aayoullhavethe</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>I just hope both sides come to the table with an open mind, though I have my reservations.</Source>
-      <Dest>我只希望双方都能开诚布公地谈判，虽然我对此持保留态度。</Dest>
+      <Dest>我只希望双方都能放下成见坐到谈判桌前，虽然我对此并不乐观。</Dest>
     </String>
     <String List="2">
       <EDID>aatherestheoptimism</EDID>
       <REC>INFO:NAM1</REC>
       <Source>There&apos;s the optimism. If that&apos;s what you want, then I hope you&apos;ll find it.</Source>
-      <Dest>这份乐观劲头又来了。如果你想要这样，那我希望你能如愿。</Dest>
+      <Dest>瞧，你这股乐观劲儿又上来了。既然你想要这样，那我希望你能如愿。</Dest>
     </String>
     <String List="2">
       <EDID>aaisupposei</EDID>
@@ -4625,13 +4625,13 @@
       <EDID>aaourlittlemisadventure</EDID>
       <REC id="1" idMax="3">INFO:NAM1</REC>
       <Source>Sergius&apos;s tongue was always quicker than his wit. Too often, he&apos;d make a &apos;clever&apos; remark just to prove his intellect.</Source>
-      <Dest>瑟吉尔斯的嘴总比脑子快。他常常为了证明自己聪明，说些“机灵”话。</Dest>
+      <Dest>瑟吉尔斯的嘴总比脑子快。他常常为了证明自己聪明，说些自以为“机灵”的话。</Dest>
     </String>
     <String List="2">
       <EDID>aaourlittlemisadventure</EDID>
       <REC id="2" idMax="3">INFO:NAM1</REC>
       <Source>I knew he meant no harm, so I let it slide - each time only feeding his ego. Soon, we were bickering over everything.</Source>
-      <Dest>我知道他没有恶意，所以每次都放过他——结果只是助长了他的自负。很快，我们什么事都要吵。</Dest>
+      <Dest>我知道他没有恶意，所以每次都睁一只眼闭一只眼——结果反倒助长了他的自负。很快，我们什么事都要吵。</Dest>
     </String>
     <String List="2">
       <EDID>aaourlittlemisadventure</EDID>
@@ -4655,7 +4655,7 @@
       <EDID>aaandiwont</EDID>
       <REC id="2" idMax="3">INFO:NAM1</REC>
       <Source>We were both figuring out who we were, and Winterhold&apos;s nights are bitterly cold. Our quarters were adjacent... you can imagine the rest.</Source>
-      <Dest>我们那时都在摸索自己是谁，而冬堡的夜晚冷得刺骨。我们的住处相邻……接下来如何，你可以想象。</Dest>
+      <Dest>那时我们都在摸索自己究竟是谁，冬堡的夜晚又冷得刺骨。我们的住处相邻……剩下的，你想象得到。</Dest>
     </String>
     <String List="2">
       <EDID>aaandiwont</EDID>
@@ -4691,7 +4691,7 @@
       <EDID>aawheniheard</EDID>
       <REC id="2" idMax="2">INFO:NAM1</REC>
       <Source>For the grave, unforgivable sin of delivering letters among &apos;traitors&apos;, they had his being... erased.</Source>
-      <Dest>因为犯下了在“叛徒”之间传递书信这种不可饶恕的重罪，他们把他的存在……抹除了。</Dest>
+      <Dest>只因在“叛徒”之间传递书信这一不可饶恕的弥天大罪，他们把他的存在……抹去了。</Dest>
     </String>
     <String List="2">
       <EDID>aaihavelong</EDID>
@@ -4703,7 +4703,7 @@
       <EDID>aamyapologiesi</EDID>
       <REC>INFO:NAM1</REC>
       <Source>My apologies, I was simply curious. Forget I asked.</Source>
-      <Dest>抱歉，我只是好奇。忘了我的问题吧。</Dest>
+      <Dest>抱歉，我只是好奇。就当我没问过。</Dest>
     </String>
     <String List="2">
       <EDID>aareallyhowinteresting</EDID>
@@ -4715,7 +4715,7 @@
       <EDID>aaweallneed</EDID>
       <REC id="0" idMax="1">INFO:NAM1</REC>
       <Source>We all need an escape every now and then, even if it&apos;s what one would call... &apos;guilty pleasure&apos;.</Source>
-      <Dest>我们都需要偶尔逃离一下现实，哪怕那是所谓的……“罪恶的享受”。</Dest>
+      <Dest>我们都需要偶尔逃离一下，哪怕那只是所谓的……“罪恶快感”。</Dest>
     </String>
     <String List="2">
       <EDID>aaweallneed</EDID>
@@ -4787,19 +4787,19 @@
       <EDID>[05000AE6]</EDID>
       <REC id="0" idMax="1">INFO:NAM1</REC>
       <Source>His fate was unknown to me until my parents sent me to Cheydinhal. There, my aunt revealed that he&apos;d been my mother&apos;s ally from the start.</Source>
-      <Dest>直到父母把我送到夏丁赫尔，我才知道他的遭遇。在那里，姑妈告诉我，他从一开始就站在我母亲这边。</Dest>
+      <Dest>直到父母把我送到夏丁赫尔，我才得知他的下落。姑妈在那里告诉我，他从一开始就是我母亲的盟友。</Dest>
     </String>
     <String List="2">
       <EDID>[05000AE6]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>All those missives he gave her? Never from the Thalmor. They were messages from its victims, seeking our family&apos;s help.</Source>
-      <Dest>他送来的那些信？根本不是梭默的公文。那是受害者写给我们的求助信。</Dest>
+      <Dest>他送来的那些信？根本不是梭默的公文。那是受害者向我们家族求助的信。</Dest>
     </String>
     <String List="2">
       <EDID>[05000AED]</EDID>
       <REC id="0" idMax="1">INFO:NAM1</REC>
       <Source>He was a young man with a healthy body and a rebellious soul. The latter, the regime could do without.</Source>
-      <Dest>他是个身体健全、灵魂叛逆的年轻人。后者，正是政权无法容忍的。</Dest>
+      <Dest>他是个身体健全、灵魂叛逆的年轻人。而后者，正是这个政权容不下的。</Dest>
     </String>
     <String List="2">
       <EDID>[05000AED]</EDID>
@@ -4817,13 +4817,13 @@
       <EDID>[05000AF6]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Believe what you must, but do not disparage his memory in my presence.</Source>
-      <Dest>你信什么都可以，但别在我面前诋毁他的名声。</Dest>
+      <Dest>你要怎么想随你，但别在我面前诋毁他的名声。</Dest>
     </String>
     <String List="2">
       <EDID>[05000AF8]</EDID>
       <REC id="0" idMax="1">INFO:NAM1</REC>
       <Source>I chose his name to wash away the Thalmor&apos;s stench.</Source>
-      <Dest>我选了他的名字，是为了洗去梭默留下的臭味。</Dest>
+      <Dest>我选了他的名字，是为了洗掉梭默留下的那股恶臭。</Dest>
     </String>
     <String List="2">
       <EDID>[05000AF8]</EDID>
@@ -4871,7 +4871,7 @@
       <EDID>[05000B04]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>I suppose I&apos;ve earned the judgment. Believe you me, I do understand.</Source>
-      <Dest>我想这是我应得的评价。相信我，我明白。</Dest>
+      <Dest>我想这个评价我认了。相信我，我完全明白。</Dest>
     </String>
     <String List="2">
       <EDID>[05000B12]</EDID>
@@ -4895,7 +4895,7 @@
       <EDID>[05000B18]</EDID>
       <REC id="0" idMax="3">INFO:NAM1</REC>
       <Source>There was never true malice between us. He fancies himself a smart-mouth, and that&apos;s what he remains.</Source>
-      <Dest>我们之间从来没有真正的恶意。他自以为嘴皮子厉害，到现在也还是那样。</Dest>
+      <Dest>我们之间从来没有真正的恶意。他总爱自诩嘴皮子利索，如今也还是那副样子。</Dest>
     </String>
     <String List="2">
       <EDID>[05000B18]</EDID>
@@ -4907,7 +4907,7 @@
       <EDID>[05000B18]</EDID>
       <REC id="2" idMax="3">INFO:NAM1</REC>
       <Source>I grew wiser for it, and so did he. Now we get along well enough, as colleagues do.</Source>
-      <Dest>我因此变得更成熟，他也是。现在我们相处得还算融洽，就像同事那样。</Dest>
+      <Dest>我因此长了记性，他也一样。现在我们相处得还算融洽，就像同事那样。</Dest>
     </String>
     <String List="2">
       <EDID>[05000B18]</EDID>
@@ -4955,7 +4955,7 @@
       <EDID>[05000B22]</EDID>
       <REC id="0" idMax="1">INFO:NAM1</REC>
       <Source>My first love died for my family&apos;s cause, while my second - if it can be considered so - hasn&apos;t exactly been... a great experience.</Source>
-      <Dest>我的初恋为家族的事业而死，而我的第二段感情——如果那也算爱情的话——算不上是什么愉快的经历。</Dest>
+      <Dest>我的初恋为家族的事业而死，而第二段——如果那也能算感情的话——就谈不上有多愉快了。</Dest>
     </String>
     <String List="2">
       <EDID>[05000B22]</EDID>
@@ -4967,7 +4967,7 @@
       <EDID>[05000B2E]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Ah! How exciting. I do hope it works out for you.</Source>
-      <Dest>啊！真让人激动。我真心希望你能成。</Dest>
+      <Dest>啊！真让人激动。我真希望你们能修成正果。</Dest>
     </String>
     <String List="2">
       <EDID>[05000B30]</EDID>
@@ -5033,7 +5033,7 @@
       <EDID>[05000B50]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>I... just promise to come back to me, okay?</Source>
-      <Dest>我……只求你答应我，会回到我身边，好吗？</Dest>
+      <Dest>我……答应我，一定要回到我身边，好吗？</Dest>
     </String>
     <String List="2">
       <EDID>[05000B54]</EDID>
@@ -5045,7 +5045,7 @@
       <EDID>[05000C3E]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>For a Thalmor spy, &apos;Captain&apos; Valmir is certainly losing his touch.</Source>
-      <Dest>作为一名梭默间谍，“队长”瓦尔米尔显然手生了不少。</Dest>
+      <Dest>作为梭默间谍，“队长”瓦尔米尔的本事显然大不如前了。</Dest>
     </String>
     <String List="2">
       <EDID>[05000C3F]</EDID>
@@ -5075,7 +5075,7 @@
       <EDID>[05000B5E]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Considering our surrounding isn&apos;t a dragon&apos;s stomach, I assume you were victorious?</Source>
-      <Dest>既然我们没被龙吞进肚子，那我猜你赢了？</Dest>
+      <Dest>既然我们没待在龙的肚子里，我猜你赢了？</Dest>
     </String>
     <String List="2">
       <EDID>[05000B60]</EDID>
@@ -5087,7 +5087,7 @@
       <EDID>[05000B60]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>You&apos;ll have to tell me all about it someday, I imagine it&apos;s a tale for the ages.</Source>
-      <Dest>改天你得把经过全讲给我听，我想那一定能流传后世。</Dest>
+      <Dest>改天你得把经过全讲给我听，我想那肯定是个能流传千古的故事。</Dest>
     </String>
     <String List="2">
       <EDID>[05000B62]</EDID>
@@ -5147,7 +5147,7 @@
       <EDID>[05000B83]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>No, you should have. It needed to be said.</Source>
-      <Dest>不，你本来就该说。那话必须说出口。</Dest>
+      <Dest>不，你本该说的。那些话非说不可。</Dest>
     </String>
     <String List="2">
       <EDID>[05000B85]</EDID>
@@ -5159,7 +5159,7 @@
       <EDID>[05000B87]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Please know that this isn&apos;t on you. It&apos;s my issue, and I really am... sorry.</Source>
-      <Dest>请明白，这不是你的错。是我的问题，我真的很……抱歉。</Dest>
+      <Dest>你要知道，这不是你的错。是我的问题，我真的很……抱歉。</Dest>
     </String>
     <String List="2">
       <EDID>[05000B8A]</EDID>
@@ -5201,7 +5201,7 @@
       <EDID>[05000B98]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>But it was impossible. I&apos;ve botched experiments and misspoken in lectures - all because my thoughts were too full of you.</Source>
-      <Dest>但那不可能。我做砸了实验，在课上说错话——全是因为脑子里全是你的影子。</Dest>
+      <Dest>可我做不到。实验搞砸了，讲课也说错了话——只因满脑子都是你。</Dest>
     </String>
     <String List="2">
       <EDID>[05000BA4]</EDID>
@@ -5225,7 +5225,7 @@
       <EDID>[05000BAB]</EDID>
       <REC id="0" idMax="1">INFO:NAM1</REC>
       <Source>Hmm, someone&apos;s getting a few chapters ahead in our romance.</Source>
-      <Dest>嗯，看来有人在我们这本爱情小说里抢先写了几章。</Dest>
+      <Dest>嗯，有人在我们的爱情故事里抢先翻了好几章呢。</Dest>
     </String>
     <String List="2">
       <EDID>[05000BAB]</EDID>
@@ -5255,7 +5255,7 @@
       <EDID>[05000BB0]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>But still, we&apos;ll both have to bear it one day.</Source>
-      <Dest>但即便如此，总有一天我们都得承受。</Dest>
+      <Dest>但即便如此，总有一天我们俩都得面对。</Dest>
     </String>
     <String List="2">
       <EDID>[05000BB2]</EDID>
@@ -5303,7 +5303,7 @@
       <EDID>aaasfaras</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Is that so?</Source>
-      <Dest>这样吗？</Dest>
+      <Dest>是吗？</Dest>
     </String>
     <String List="2">
       <EDID>aaiwantedto</EDID>
@@ -5315,7 +5315,7 @@
       <EDID>aaiwantedto</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>Faralda and I... well it is what it is. I wasn&apos;t good to her, I&apos;m sure you know, but do a kindness for an old man and treat her well, will you?</Source>
-      <Dest>法劳达和我……唉，事情就是这样。我待她不好，你肯定知道。但看在老夫的份上，善待她，好吗？</Dest>
+      <Dest>法劳达和我……唉，也就那样了。我没善待过她，你肯定清楚。不过，看在一个老头子的份上，好好待她，行吗？</Dest>
     </String>
     <String List="2">
       <EDID>aafinefinenow</EDID>
@@ -5345,7 +5345,7 @@
       <EDID>[05000BD1]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>It warms my heart that you and Faralda were able to find each-other in such trying times. Congratulations!</Source>
-      <Dest>看到你和法劳达在这样艰难的时期还能找到彼此，我心里感到温暖。恭喜！</Dest>
+      <Dest>看到你和法劳达在这样的艰难时期还能找到彼此，我很欣慰。恭喜！</Dest>
     </String>
     <String List="2">
       <EDID>[05000BD2]</EDID>
@@ -5369,7 +5369,7 @@
       <EDID>[05000C51]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>I do hope you don&apos;t intend to play favoritism for your wife when it comes to promotion in the College.</Source>
-      <Dest>我真心希望你不会在学院晋升时对妻子徇私。</Dest>
+      <Dest>我真心希望你在学院晋升这件事上，不会偏袒自己的妻子。</Dest>
     </String>
     <String List="2">
       <EDID>[05000C3A]</EDID>
@@ -5435,7 +5435,7 @@
       <EDID>[05000BE9]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Traitors&apos; ends for traitors&apos; deeds. They should have considered carefully when they betrayed the Eagle.</Source>
-      <Dest>叛徒的行径，自然落得叛徒的下场。他们背叛“雄鹰”时，就该三思。</Dest>
+      <Dest>叛徒的行径，就该落得叛徒的下场。他们背叛“雄鹰”时，就该三思。</Dest>
     </String>
     <String List="2">
       <EDID>[05000BED]</EDID>
@@ -5465,7 +5465,7 @@
       <EDID>[05000BFF]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>All things considered, you and &apos;Faralda&apos; need not be the Dominion&apos;s enemies. Our cause is far higher than your little mage.</Source>
-      <Dest>总体而言，你和“法劳达”不必成为先祖神洲的敌人。我们的事业远比你那个小法师崇高。</Dest>
+      <Dest>说到底，你和“法劳达”不必成为先祖神洲的敌人。我们的事业，远比你身边那个小法师重要得多。</Dest>
     </String>
     <String List="2">
       <EDID>[05000C02]</EDID>
@@ -5483,13 +5483,13 @@
       <EDID>[05000C06]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>I almost feel sorry for you, &apos;Ambassador&apos;. Your presence in Skyrim so far has amounted to nothing but failures.</Source>
-      <Dest>我几乎要同情你了，“大使”。你来到天际以来，除了失败还是失败。</Dest>
+      <Dest>我几乎要同情你了，“大使”。你来天际这么久，除了失败还是一事无成。</Dest>
     </String>
     <String List="2">
       <EDID>[05000C08]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>You failed to prolong the Civil War and weaken humanity.</Source>
-      <Dest>你没能延长内战，也没能削弱人类。</Dest>
+      <Dest>你没能拖长内战，也没能削弱人类。</Dest>
     </String>
     <String List="2">
       <EDID>[05000C0A]</EDID>
@@ -5501,7 +5501,7 @@
       <EDID>[05000C0C]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>So much for being a useful cog. If even I can see your failure, it&apos;s only a matter of time before your superior does, too.</Source>
-      <Dest>还说什么有用的齿轮。连我都看出了你的失败，你的上司看出来也只是时间问题。</Dest>
+      <Dest>什么“有用的齿轮”，也不过如此。连我都看得出你的失败，你的上司发现也只是迟早的事。</Dest>
     </String>
     <String List="2">
       <EDID>[05000C0E]</EDID>
@@ -5549,7 +5549,7 @@
       <EDID>[05000C19]</EDID>
       <REC id="0" idMax="1">INFO:NAM1</REC>
       <Source>My mother had been friends with her since before I was born. Called her my &apos;Auntie Elenwen&apos;, even.</Source>
-      <Dest>我母亲在我出生前就和她相识。甚至还让我叫她“爱琳温阿姨”。</Dest>
+      <Dest>我母亲在我出生前就和她相识。甚至还让我管她叫“爱琳温阿姨”。</Dest>
     </String>
     <String List="2">
       <EDID>[05000C19]</EDID>
@@ -5561,25 +5561,25 @@
       <EDID>[05000C29]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>You killed Elenwen! What in Oblivion was that for?!</Source>
-      <Dest>你杀了爱琳温！这到底是为什么？！</Dest>
+      <Dest>你杀了爱琳温！你到底搞什么鬼？！</Dest>
     </String>
     <String List="2">
       <EDID>[05000C34]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Oh, so now you&apos;re thinking with your head instead of your arm?</Source>
-      <Dest>哦，所以你现在会用脑子思考，而不是动手了？</Dest>
+      <Dest>哦，现在知道动脑子，不只知道动拳头了？</Dest>
     </String>
     <String List="2">
       <EDID>[05000C36]</EDID>
       <REC id="0" idMax="3">INFO:NAM1</REC>
       <Source>We&apos;ll need to lay low for now. Destroy any evidence implicating us, if we can.</Source>
-      <Dest>我们现在得先低调行事。能销毁多少指向我们的证据就销毁多少。</Dest>
+      <Dest>我们现在得先避避风头。凡是能牵连到我们的证据，都尽量销毁。</Dest>
     </String>
     <String List="2">
       <EDID>[05000C36]</EDID>
       <REC id="1" idMax="3">INFO:NAM1</REC>
       <Source>The College is home to ancient magicks. We must rally the professors to bolster them should the Thalmor come for vengeance.</Source>
-      <Dest>学院里藏着古老魔法。万一梭默前来复仇，我们必须召集教授强化这些古老魔法。</Dest>
+      <Dest>学院里蕴藏着古老的魔法。若梭默前来报复，我们必须召集教授们加固这些古老魔法。</Dest>
     </String>
     <String List="2">
       <EDID>[05000C36]</EDID>
