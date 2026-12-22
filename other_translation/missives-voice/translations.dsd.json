@@ -37,7 +37,7 @@
   },
   {
     "original": "Missive: Find Common Book",
-    "string": "委托公文：寻找普通书籍",
+    "string": "委托：寻找普通书籍",
     "status": "TranslationComplete",
     "form_id": "0700000C|MissivesExpansion.esp",
     "type": "BOOK FULL",
@@ -46,7 +46,7 @@
   },
   {
     "original": "<font face=\"$HandwrittenFont\">\r\nI've heard interesting things about the book <Alias=Book>. Unfortunately, I haven't been able to find it in any local store.\r\n\r\nIf you come upon this book in your travels, please bring it to me. I will reward you for your time.\r\n\r\n--<Alias=QuestGiver>",
-    "string": "<font face=\"$HandwrittenFont\">\r\n我听闻<Alias=Book>这本书很有意思。可惜，我在本地的任何店铺都没能找到它。\r\n\r\n如果你在旅途中碰巧遇到这本书，请务必带给我。我会为你的付出给予报酬。\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n我听说<Alias=Book>这本书很有意思，可我在附近的店铺里怎么也找不到它。\r\n\r\n你要是旅途中碰巧遇上这本书，请带给我，我不会亏待你的。\r\n\r\n--<Alias=QuestGiver>",
     "status": "TranslationComplete",
     "form_id": "0700000C|MissivesExpansion.esp",
     "type": "BOOK DESC",
@@ -55,7 +55,7 @@
   },
   {
     "original": "Missive: Find Uncommon Book",
-    "string": "委托公文：寻找不常见书籍",
+    "string": "委托：寻找少见书籍",
     "status": "TranslationComplete",
     "form_id": "07000011|MissivesExpansion.esp",
     "type": "BOOK FULL",
@@ -64,7 +64,7 @@
   },
   {
     "original": "<font face=\"$HandwrittenFont\">\r\nIt's been weeks since I started looking for a copy of <Alias=Book>. \r\n\r\nIf you come upon this book in your travels, please bring it to me. I will reward you for your time.\r\n\r\n--<Alias=QuestGiver>",
-    "string": "<font face=\"$HandwrittenFont\">\r\n我寻找<Alias=Book>的副本已经好几周了。\r\n\r\n如果你在旅途中碰巧遇到这本书，请务必带给我。我会为你的付出给予报酬。\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n我寻<Alias=Book>已经寻了好几周了。\r\n\r\n你要是旅途中碰巧遇上这本书，请带给我，我不会亏待你的。\r\n\r\n--<Alias=QuestGiver>",
     "status": "TranslationComplete",
     "form_id": "07000011|MissivesExpansion.esp",
     "type": "BOOK DESC",
@@ -73,7 +73,7 @@
   },
   {
     "original": "Missive: Find Rare Book",
-    "string": "委托公文：寻找稀有书籍",
+    "string": "委托：寻找稀有书籍",
     "status": "TranslationComplete",
     "form_id": "07000012|MissivesExpansion.esp",
     "type": "BOOK FULL",
@@ -82,7 +82,7 @@
   },
   {
     "original": "<font face=\"$HandwrittenFont\">\r\nI've been looking for a copy of <Alias=Book> for the longest time, but it seems it's pretty hard to come by. \r\n\r\nIf you find this book in your travels, please bring it to me. I will reward you for your time.\r\n\r\n--<Alias=QuestGiver>",
-    "string": "<font face=\"$HandwrittenFont\">\r\n我寻找<Alias=Book>的副本已经有很长一段时间了，但它似乎相当稀有，很难找到。\r\n\r\n如果你在旅途中找到这本书，请务必带给我。我会为你的付出给予报酬。\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n我找<Alias=Book>找了很久了，可这书实在难寻。\r\n\r\n你要是旅途中找到了这本书，请带给我，我不会亏待你的。\r\n\r\n--<Alias=QuestGiver>",
     "status": "TranslationComplete",
     "form_id": "07000012|MissivesExpansion.esp",
     "type": "BOOK DESC",
@@ -91,7 +91,7 @@
   },
   {
     "original": "Missive: Find Apprentice Spell Tome",
-    "string": "委托公文：寻找学徒级法术书",
+    "string": "委托：寻找学徒级法术书",
     "status": "TranslationComplete",
     "form_id": "07000013|MissivesExpansion.esp",
     "type": "BOOK FULL",
@@ -100,7 +100,7 @@
   },
   {
     "original": "<font face=\"$HandwrittenFont\">\r\nI'm looking for the Apprentice <Alias=Book>. It's a popular spell among magic apprentices, so it tends to sell fast. If you come upon this tome in your travels, please bring it to me. I will reward you for your time.\r\n\r\n--<Alias=QuestGiver>",
-    "string": "<font face=\"$HandwrittenFont\">\r\n我在寻找学徒级<Alias=Book>。这是魔法学生中很受欢迎的法术，所以总是卖得很快。如果你在旅途中碰巧遇到这本法术书，请务必带给我。我会为你的付出给予报酬。\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n我在找一本学徒级的<Alias=Book>。这法术在魔法学徒中很吃香，一向卖得很快。你要是旅途中碰巧遇上这本法术书，请带给我，我不会亏待你的。\r\n\r\n--<Alias=QuestGiver>",
     "status": "TranslationComplete",
     "form_id": "07000013|MissivesExpansion.esp",
     "type": "BOOK DESC",
@@ -109,7 +109,7 @@
   },
   {
     "original": "Missive: Find Adept Spell Tome",
-    "string": "委托公文：寻找老手级法术书",
+    "string": "委托：寻找老手级法术书",
     "status": "TranslationComplete",
     "form_id": "07000014|MissivesExpansion.esp",
     "type": "BOOK FULL",
@@ -118,7 +118,7 @@
   },
   {
     "original": "<font face=\"$HandwrittenFont\">\r\nI'm looking for the Adept <Alias=Book>. It's a popular spell among those that are adept with magic, so it tends to sell fast. If you come upon this tome in your travels, please bring it to me. I will reward you for your time.\r\n\r\n--<Alias=QuestGiver>\r\n",
-    "string": "<font face=\"$HandwrittenFont\">\r\n我在寻找老手级<Alias=Book>。这是精通魔法之人中很受欢迎的法术，所以总是卖得很快。如果你在旅途中碰巧遇到这本法术书，请务必带给我。我会为你的付出给予报酬。\r\n\r\n--<Alias=QuestGiver>\r\n",
+    "string": "<font face=\"$HandwrittenFont\">\r\n我在找一本老手级的<Alias=Book>。这法术在精通魔法的人当中很受欢迎，一向卖得很快。你要是旅途中碰巧遇上这本法术书，请带给我，我不会亏待你的。\r\n\r\n--<Alias=QuestGiver>\r\n",
     "status": "TranslationComplete",
     "form_id": "07000014|MissivesExpansion.esp",
     "type": "BOOK DESC",
@@ -127,7 +127,7 @@
   },
   {
     "original": "Missive: Find Expert Spell Tome",
-    "string": "委托公文：寻找专家级法术书",
+    "string": "委托：寻找专家级法术书",
     "status": "TranslationComplete",
     "form_id": "07000015|MissivesExpansion.esp",
     "type": "BOOK FULL",
@@ -136,7 +136,7 @@
   },
   {
     "original": "<font face=\"$HandwrittenFont\">\r\nI'm looking for the Expert <Alias=Book>. This tome is advanced and pretty hard to come by, so it tends to sell fast among mages. If you come upon this tome in your travels, please bring it to me. I will reward you for your time.\r\n\r\n--<Alias=QuestGiver>",
-    "string": "<font face=\"$HandwrittenFont\">\r\n我在寻找专家级<Alias=Book>。这本法术书属于高阶内容，相当稀有，因此在法师之间总是卖得很快。如果你在旅途中碰巧遇到这本法术书，请务必带给我。我会为你的付出给予报酬。\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n我在找一本专家级的<Alias=Book>。这本法术书颇为高深，十分难寻，在法师当中一向卖得很快。你要是旅途中碰巧遇上这本法术书，请带给我，我不会亏待你的。\r\n\r\n--<Alias=QuestGiver>",
     "status": "TranslationComplete",
     "form_id": "07000015|MissivesExpansion.esp",
     "type": "BOOK DESC",
@@ -145,7 +145,7 @@
   },
   {
     "original": "Missive: Find Common Accessory",
-    "string": "委托公文：寻找普通饰品",
+    "string": "委托：寻找普通饰品",
     "status": "TranslationComplete",
     "form_id": "07000016|MissivesExpansion.esp",
     "type": "BOOK FULL",
@@ -154,7 +154,7 @@
   },
   {
     "original": "<font face=\"$HandwrittenFont\">\r\nI've been looking for a certain item, but I haven't had any luck at the local stores. I'm willing to pay a reward to anyone who brings me one <Alias=Book>.\r\n\r\nYour help is much appreciated. I will reward you for your time.\r\n--<Alias=QuestGiver>",
-    "string": "<font face=\"$HandwrittenFont\">\r\n我一直在寻找某件物品，但在本地店铺里始终一无所获。任何人只要能带给我一件<Alias=Book>，我愿意支付报酬。\r\n\r\n非常感谢你的帮助。我会为你的付出给予报酬。\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n我一直在找一样东西，可附近的店铺里始终一无所获。谁要是能送给我一件<Alias=Book>，我愿支付报酬。\r\n\r\n多谢你肯帮忙，我不会亏待你的。\r\n--<Alias=QuestGiver>",
     "status": "TranslationComplete",
     "form_id": "07000016|MissivesExpansion.esp",
     "type": "BOOK DESC",
@@ -163,7 +163,7 @@
   },
   {
     "original": "Missive: Find Rare Accessory",
-    "string": "委托公文：寻找稀有饰品",
+    "string": "委托：寻找稀有饰品",
     "status": "TranslationComplete",
     "form_id": "07000019|MissivesExpansion.esp",
     "type": "BOOK FULL",
@@ -172,7 +172,7 @@
   },
   {
     "original": "<font face=\"$HandwrittenFont\">\r\nI have a big occasion coming up, and I want to look my best. I'm willing to pay a reward to anyone who brings me what I need to complete my look. I'm looking for a <Alias=Book>.\r\n\r\nPlease, bring it to me. I will reward you for your time.\r\n\r\n--<Alias=QuestGiver>",
-    "string": "<font face=\"$HandwrittenFont\">\r\n我即将参加一个重要场合，希望能以最佳状态示人。任何人只要能带给我完成造型所需的物品，我愿意支付报酬。我正在寻找一件<Alias=Book>。\r\n\r\n拜托了，把它带给我。我会为你的付出给予报酬。\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n我马上要出席一个重要场合，想打扮得体面些。谁要是能给我弄来凑齐这身打扮的物件，我愿意出钱酬谢。我要找的是一件<Alias=Book>。\r\n\r\n拜托了，请给我带来，我不会亏待你的。\r\n\r\n--<Alias=QuestGiver>",
     "status": "TranslationComplete",
     "form_id": "07000019|MissivesExpansion.esp",
     "type": "BOOK DESC",
@@ -181,7 +181,7 @@
   },
   {
     "original": "Missive: Catch Fish",
-    "string": "委托公文：捕鱼",
+    "string": "委托：捕鱼",
     "status": "TranslationComplete",
     "form_id": "0700001A|MissivesExpansion.esp",
     "type": "BOOK FULL",
@@ -199,7 +199,7 @@
   },
   {
     "original": "Missive: Find Toy",
-    "string": "委托公文：寻找玩具",
+    "string": "委托：寻找玩具",
     "status": "TranslationComplete",
     "form_id": "0700001B|MissivesExpansion.esp",
     "type": "BOOK FULL",
@@ -217,7 +217,7 @@
   },
   {
     "original": "Missive: Find a Dunmer Delicacy",
-    "string": "委托公文：寻找暗精灵美食",
+    "string": "委托：寻找丹莫美食",
     "status": "TranslationComplete",
     "form_id": "0700001C|MissivesExpansion.esp",
     "type": "BOOK FULL",
@@ -226,7 +226,7 @@
   },
   {
     "original": "<font face=\"$HandwrittenFont\">\r\nIt has been many years since I last tasted <Alias=Book>, and I find myself longing for it more with each passing day. Skyrim has its own fare of delicacies to be sure, but nothing warms the heart like the flavors of home.\r\n\r\nIf anyone is able to bring me <Alias.BaseName=Item> from Morrowind or even Solstheim, I would be most grateful. I am willing to offer a fair reward to anyone who can satisfy my craving.\r\n\r\n--<Alias=QuestGiver>",
-    "string": "<font face=\"$HandwrittenFont\">\r\n距离我上次品尝<Alias=Book>已经过去许多年了，如今我对它的渴望与日俱增。天际固然有自己的美味佳肴，但没有什么能比得上家乡的味道更温暖人心。\r\n\r\n任何人如果能从晨风甚至索瑟海姆带给我<Alias.BaseName=Item>，我将不胜感激。只要能满足我的口腹之欲，我愿意支付丰厚的报酬。\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n我有很多年没尝过<Alias=Book>了，如今一天比一天想念。天际的美味佳肴自然不少，可什么也比不上家乡的味道暖心。\r\n\r\n谁能从晨风，甚至从索瑟海姆给我带来<Alias.BaseName=Item>，我都感激不尽，并愿以丰厚的报酬相谢。\r\n\r\n--<Alias=QuestGiver>",
     "status": "TranslationComplete",
     "form_id": "0700001C|MissivesExpansion.esp",
     "type": "BOOK DESC",
@@ -235,7 +235,7 @@
   },
   {
     "original": "Missive: Gather Firewood",
-    "string": "委托公文：收集柴火",
+    "string": "委托：收集柴火",
     "status": "TranslationComplete",
     "form_id": "0700001D|MissivesExpansion.esp",
     "type": "BOOK FULL",
@@ -244,7 +244,7 @@
   },
   {
     "original": "<font face=\"$HandwrittenFont\">\r\nTo all patrons and travelers,\r\n\r\nAs the nights grow colder, our hearth devours firewood faster than we can keep it stacked. Should you bring enough logs of firewood to <Alias=Inn>, I'll see you well paid for your trouble. I'll even throw in a warm meal as a thanks.\r\n\r\n--<Alias=QuestGiver>",
-    "string": "<font face=\"$HandwrittenFont\">\r\n致所有顾客与旅人：\r\n\r\n夜色渐寒，壁炉消耗柴火的速度已远超我们的补给能力。若你能为<Alias=Inn>带来足量柴火，我必为你的辛劳给予丰厚报酬。作为感谢，我还会额外奉上一顿热餐。\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n致各位客人与旅人：\r\n\r\n天越来越冷，壁炉烧柴的速度快得我们根本供不上。谁能把足够的柴火送到<Alias=Inn>，我一定厚谢，还会另送一顿热饭聊表谢意。\r\n\r\n--<Alias=QuestGiver>",
     "status": "TranslationComplete",
     "form_id": "0700001D|MissivesExpansion.esp",
     "type": "BOOK DESC",
@@ -253,7 +253,7 @@
   },
   {
     "original": "Missive: Gather Nord Mead",
-    "string": "委托公文：收集诺德蜜酒",
+    "string": "委托：收集诺德蜜酒",
     "status": "TranslationComplete",
     "form_id": "0700001E|MissivesExpansion.esp",
     "type": "BOOK FULL",
@@ -262,7 +262,7 @@
   },
   {
     "original": "<font face=\"$HandwrittenFont\">\r\nTo all patrons and travelers,\r\n\r\nA grand celebration is soon upon us, and I've no wish to see my storeroom run dry before the toasts are done. I'll pay well for anyone who can bring me enough bottles of Nord Mead to <Alias=Inn>. I'll also make sure you get a warm meal for your troubles too.\r\n\r\n--<Alias=QuestGiver>",
-    "string": "<font face=\"$HandwrittenFont\">\r\n致所有顾客与旅人：\r\n\r\n一场盛大庆典即将举行，我可不愿祝酒尚未尽兴，酒窖便已告罄。若你能为<Alias=Inn>带来足量诺德蜜酒，我必给予丰厚报酬。为感谢你的辛劳，我还会为你准备一顿热餐。\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n致各位客人与旅人：\r\n\r\n一场盛大的庆典就要到了，我可不想祝酒还没尽兴，酒窖就见了底。谁能把足够的诺德蜜酒送到<Alias=Inn>，我一定厚谢，还会另送一顿热饭聊表谢意。\r\n\r\n--<Alias=QuestGiver>",
     "status": "TranslationComplete",
     "form_id": "0700001E|MissivesExpansion.esp",
     "type": "BOOK DESC",
@@ -271,7 +271,7 @@
   },
   {
     "original": "Missive: Find Dwemer Rarity",
-    "string": "委托公文：寻找锻莫稀有物品",
+    "string": "委托：寻找锻莫稀有物品",
     "status": "TranslationComplete",
     "form_id": "07000184|MissivesExpansion.esp",
     "type": "BOOK FULL",
@@ -280,7 +280,7 @@
   },
   {
     "original": "<font face=\"$HandwrittenFont\">\r\nI keep a small collection of Dwemer related objects, but there's a certain item I haven't been able to find. If anyone happens to come upon a <Alias=Book>, I'll be happy to give you a small reward for it.\r\n\r\n--<Alias=QuestGiver>",
-    "string": "<font face=\"$HandwrittenFont\">\r\n我收藏了一些与锻莫相关的物品，但有一件特定的物品始终没能找到。任何人若碰巧遇到<Alias=Book>，我很乐意给予小额报酬。\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n我收藏着一些小件的锻莫器物，唯独有一样怎么也寻不着。谁要是碰巧遇上<Alias=Book>，我乐意出点小钱酬谢。\r\n\r\n--<Alias=QuestGiver>",
     "status": "TranslationComplete",
     "form_id": "07000184|MissivesExpansion.esp",
     "type": "BOOK DESC",
@@ -289,7 +289,7 @@
   },
   {
     "original": "Missive: Gather Steel Swords",
-    "string": "委托公文：收集钢剑",
+    "string": "委托：收集钢剑",
     "status": "TranslationComplete",
     "form_id": "07000185|MissivesExpansion.esp",
     "type": "BOOK FULL",
@@ -298,7 +298,7 @@
   },
   {
     "original": "<font face=\"$HandwrittenFont\"> To all citizens,\r\n\r\nThe city guard requires additional steel swords. Our recruits stand ready to protect the city, but we are running low on weapons, and local smiths are stretched thin\r\n\r\nAny adventurer or blacksmith willing to provide steel swords, please do so. A fair reward will be given for your support.\r\n\r\n--<Alias=QuestGiver></font>",
-    "string": "<font face=\"$HandwrittenFont\"> 致所有市民：\r\n\r\n城市卫兵需要补充钢剑。我们的新兵已整装待发，随时准备保卫城市，但武器库存即将告急，本地铁匠的产能也已不堪重负。\r\n\r\n任何愿意提供钢剑的冒险家或铁匠，恳请伸出援手。你的支持将获得丰厚报酬。\r\n\r\n--<Alias=QuestGiver></font>",
+    "string": "<font face=\"$HandwrittenFont\"> 致全体市民：\r\n\r\n城里的卫兵急需补充钢剑。新兵们已准备好保卫城市，可我们的武器所剩无几，本地铁匠也已忙不过来\r\n\r\n凡愿意提供钢剑的冒险者或铁匠，还请出手相助。这份支持必会得到应有的报酬。\r\n\r\n--<Alias=QuestGiver></font>",
     "status": "TranslationComplete",
     "form_id": "07000185|MissivesExpansion.esp",
     "type": "BOOK DESC",
@@ -307,7 +307,7 @@
   },
   {
     "original": "Missive: Clear out <Alias=Dungeon>",
-    "string": "委托公文：清理<Alias=Dungeon>",
+    "string": "委托：清理<Alias=Dungeon>",
     "status": "TranslationComplete",
     "form_id": "0700019B|MissivesExpansion.esp",
     "type": "BOOK FULL",
@@ -316,7 +316,7 @@
   },
   {
     "original": "<font face=\"$HandwrittenFont\">\r\nBy order of <Alias=Jarl>:\r\n\r\nCitizens of <Alias=Hold>, beware! The crypt of <Alias=Dungeon> stirs with the undead. Travelers and townsfolk alike have fallen prey to their attacks.\r\n\r\nA reward is promised to any who dare to cleanse the crypt and put the undead to rest.",
-    "string": "<font face=\"$HandwrittenFont\">\r\n奉<Alias=Jarl>之命：\r\n\r\n<Alias=Hold>的市民们，警惕！<Alias=Dungeon>的墓穴中亡灵作祟，旅人与乡邻皆遭其毒手。\r\n\r\n凡敢深入墓穴、净化邪秽、令亡灵安息者，必有重赏。",
+    "string": "<font face=\"$HandwrittenFont\">\r\n奉<Alias=Jarl>之命：\r\n\r\n<Alias=Hold>的市民们，请务必当心！<Alias=Dungeon>的墓穴中亡灵作祟，已有旅人和乡民惨遭袭击。\r\n\r\n凡有胆量清除墓中亡灵、令其安息者，必有重赏。",
     "status": "TranslationComplete",
     "form_id": "0700019B|MissivesExpansion.esp",
     "type": "BOOK DESC",
@@ -325,7 +325,7 @@
   },
   {
     "original": "Missive: Find the Missing Dog",
-    "string": "委托公文：寻找失踪的狗",
+    "string": "委托：寻找失踪的狗",
     "status": "TranslationComplete",
     "form_id": "070001A0|MissivesExpansion.esp",
     "type": "BOOK FULL",
@@ -343,7 +343,7 @@
   },
   {
     "original": "Missive: Exterminate the pests in <Alias=Den>",
-    "string": "委托公文：消灭<Alias=Den>中的害虫",
+    "string": "委托：消灭<Alias=Den>中的害虫",
     "status": "TranslationComplete",
     "form_id": "070001A6|MissivesExpansion.esp",
     "type": "BOOK FULL",
@@ -352,7 +352,7 @@
   },
   {
     "original": "<font face=\"$HandwrittenFont\">\r\n<font size=\"40\">Bounty</font>\r\n\r\nBy order of <Alias=Jarl>:\r\n\r\n<Alias=Den> has been infested by pests. A reward will be granted to anyone who clears the place",
-    "string": "<font face=\"$HandwrittenFont\">\r\n<font size=\"40\">悬赏令</font>\r\n\r\n奉<Alias=Jarl>之命：\r\n\r\n<Alias=Den>已遭害虫侵扰。凡能清理此地者，必有重赏。",
+    "string": "<font face=\"$HandwrittenFont\">\r\n<font size=\"40\">悬赏令</font>\r\n\r\n奉<Alias=Jarl>之命：\r\n\r\n<Alias=Den>害虫成患。凡能将其清除者，必有重赏。",
     "status": "TranslationComplete",
     "form_id": "070001A6|MissivesExpansion.esp",
     "type": "BOOK DESC",
@@ -361,7 +361,7 @@
   },
   {
     "original": "Missive: Provide Cure Disease Potion",
-    "string": "委托公文：提供治病药水",
+    "string": "委托：提供治病药水",
     "status": "TranslationComplete",
     "form_id": "070001AA|MissivesExpansion.esp",
     "type": "BOOK FULL",
@@ -370,7 +370,7 @@
   },
   {
     "original": "<font face=\"$HandwrittenFont\">\r\nIf any healer reads this, I beg your aid. A skeever sank its filthy teeth into my leg two nights past, and I've felt terrible ever since. It may be the rattles or brain rot... Everything hurts...\r\n\r\nIf you carry a potion of Cure Disease, or possess the art to cleanse sickness, seek me at once. I will pay what coin I can spare.\r\n\r\n--<Alias=Recipient>",
-    "string": "<font face=\"$HandwrittenFont\">\r\n若有医者读到这封信，恳请施以援手。两晚前，一只肮脏的恶鼠咬了我的腿，从那以后我便一直痛苦不堪——或许是得了颤抖症，又或是脑腐症……浑身都在疼……\r\n\r\n如果你携带治病药水，或身怀驱病之术，烦请即刻寻我。我会倾尽所有余钱作为报酬。\r\n\r\n--<Alias=Recipient>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n若有医者读到这封信，请务必施以援手。两晚前，一只肮脏的恶鼠咬了我的腿，从那以后我便难受得要命——兴许是得了颤抖症，又或是脑腐症……浑身都在疼……\r\n\r\n你要是身上带着治病药水，或者懂得驱病之术，请立刻来找我。我手头有多少钱，就都付给你。\r\n\r\n--<Alias=Recipient>",
     "status": "TranslationComplete",
     "form_id": "070001AA|MissivesExpansion.esp",
     "type": "BOOK DESC",
@@ -379,7 +379,7 @@
   },
   {
     "original": "Missive: Find the Missing Goat",
-    "string": "委托公文：寻找失踪的山羊",
+    "string": "委托：寻找失踪的山羊",
     "status": "TranslationComplete",
     "form_id": "070001B8|MissivesExpansion.esp",
     "type": "BOOK FULL",
@@ -424,7 +424,7 @@
   },
   {
     "original": "I have your <Alias.BaseName=Item>.",
-    "string": "我取回了你的<Alias.BaseName=Item>。",
+    "string": "你的<Alias.BaseName=Item>我给你带来了。",
     "status": "TranslationComplete",
     "form_id": "06006E77|MissivesExpansion.esp",
     "type": "DIAL FULL",
@@ -433,7 +433,7 @@
   },
   {
     "original": "I recovered your <Alias.BaseName=Item>.",
-    "string": "我找回了你的<Alias.BaseName=Item>。",
+    "string": "我把你的<Alias.BaseName=Item>找回来了。",
     "status": "TranslationComplete",
     "form_id": "070002A0|MissivesExpansion.esp",
     "type": "INFO RNAM",
@@ -442,7 +442,7 @@
   },
   {
     "original": "I'm here for the delivery job you posted.",
-    "string": "我是来接手你发布的递送工作的。",
+    "string": "我是来接你贴的那份送货委托的。",
     "status": "TranslationComplete",
     "form_id": "0600BAAA|MissivesExpansion.esp",
     "type": "DIAL FULL",
@@ -451,7 +451,7 @@
   },
   {
     "original": "I have a letter for you from <Alias=QuestGiver> of <Alias=City>.",
-    "string": "我这里有一封来自<Alias=City>的<Alias=QuestGiver>的信件。",
+    "string": "<Alias=City>的<Alias=QuestGiver>托我给你带了封信。",
     "status": "TranslationComplete",
     "form_id": "0600C00E|MissivesExpansion.esp",
     "type": "DIAL FULL",
@@ -460,7 +460,7 @@
   },
   {
     "original": "I'm here for the delivery job you posted.",
-    "string": "我是来接手你发布的递送工作的。",
+    "string": "我是来接你贴的那份送货委托的。",
     "status": "TranslationComplete",
     "form_id": "0600D5A3|MissivesExpansion.esp",
     "type": "DIAL FULL",
@@ -469,7 +469,7 @@
   },
   {
     "original": "I have a weapon for you from <Alias=QuestGiver> of <Alias=City>.",
-    "string": "我有一把<Alias=City>的<Alias=QuestGiver>托我送来的武器。",
+    "string": "<Alias=City>的<Alias=QuestGiver>托我给你带了件武器。",
     "status": "TranslationComplete",
     "form_id": "0600D5A6|MissivesExpansion.esp",
     "type": "DIAL FULL",
@@ -478,7 +478,7 @@
   },
   {
     "original": "I'm here for the delivery job you posted.",
-    "string": "我是来接手你发布的递送工作的。",
+    "string": "我是来接你贴的那份送货委托的。",
     "status": "TranslationComplete",
     "form_id": "0600E082|MissivesExpansion.esp",
     "type": "DIAL FULL",
@@ -487,7 +487,7 @@
   },
   {
     "original": "I have a letter for you from <Alias=QuestGiver> of <Alias=City>.",
-    "string": "我这里有一封来自<Alias=City>的<Alias=QuestGiver>的信件。",
+    "string": "<Alias=City>的<Alias=QuestGiver>托我给你带了封信。",
     "status": "TranslationComplete",
     "form_id": "0600E086|MissivesExpansion.esp",
     "type": "DIAL FULL",
@@ -496,7 +496,7 @@
   },
   {
     "original": "I'm here for the delivery job you posted.",
-    "string": "我是来接手你发布的递送工作的。",
+    "string": "我是来接你贴的那份送货委托的。",
     "status": "TranslationComplete",
     "form_id": "0600E5ED|MissivesExpansion.esp",
     "type": "DIAL FULL",
@@ -505,7 +505,7 @@
   },
   {
     "original": "I have a letter for you from <Alias=QuestGiver> of <Alias=City>.",
-    "string": "我这里有一封来自<Alias=City>的<Alias=QuestGiver>的信件。",
+    "string": "<Alias=City>的<Alias=QuestGiver>托我给你带了封信。",
     "status": "TranslationComplete",
     "form_id": "0600E5F1|MissivesExpansion.esp",
     "type": "DIAL FULL",
@@ -514,7 +514,7 @@
   },
   {
     "original": "I'm here for the delivery job you posted.",
-    "string": "我是来接手你发布的递送工作的。",
+    "string": "我是来接你贴的那份送货委托的。",
     "status": "TranslationComplete",
     "form_id": "0600EB57|MissivesExpansion.esp",
     "type": "DIAL FULL",
@@ -523,7 +523,7 @@
   },
   {
     "original": "I have a weapon for you from <Alias=QuestGiver> of <Alias=City>.",
-    "string": "我有一把<Alias=City>的<Alias=QuestGiver>托我送来的武器。",
+    "string": "<Alias=City>的<Alias=QuestGiver>托我给你带了件武器。",
     "status": "TranslationComplete",
     "form_id": "0600EB5A|MissivesExpansion.esp",
     "type": "DIAL FULL",
@@ -532,7 +532,7 @@
   },
   {
     "original": "I'm here for the delivery job you posted.",
-    "string": "我是来接手你发布的递送工作的。",
+    "string": "我是来接你贴的那份送货委托的。",
     "status": "TranslationComplete",
     "form_id": "0600EB5E|MissivesExpansion.esp",
     "type": "DIAL FULL",
@@ -541,7 +541,7 @@
   },
   {
     "original": "I have a weapon for you from <Alias=QuestGiver> of <Alias=City>.",
-    "string": "我有一把<Alias=City>的<Alias=QuestGiver>托我送来的武器。",
+    "string": "<Alias=City>的<Alias=QuestGiver>托我给你带了件武器。",
     "status": "TranslationComplete",
     "form_id": "0600EB61|MissivesExpansion.esp",
     "type": "DIAL FULL",
@@ -550,7 +550,7 @@
   },
   {
     "original": "I have your <Alias.BaseName=Item>.",
-    "string": "我取回了你的<Alias.BaseName=Item>。",
+    "string": "你的<Alias.BaseName=Item>我给你带来了。",
     "status": "TranslationComplete",
     "form_id": "0600F0D9|MissivesExpansion.esp",
     "type": "DIAL FULL",
@@ -559,7 +559,7 @@
   },
   {
     "original": "I recovered your <Alias.BaseName=Item>.",
-    "string": "我找回了你的<Alias.BaseName=Item>。",
+    "string": "我把你的<Alias.BaseName=Item>找回来了。",
     "status": "TranslationComplete",
     "form_id": "0700024F|MissivesExpansion.esp",
     "type": "INFO RNAM",
@@ -568,7 +568,7 @@
   },
   {
     "original": "I recovered your <Alias.BaseName=Item>.",
-    "string": "我找回了你的<Alias.BaseName=Item>。",
+    "string": "我把你的<Alias.BaseName=Item>找回来了。",
     "status": "TranslationComplete",
     "form_id": "0700025A|MissivesExpansion.esp",
     "type": "INFO RNAM",
@@ -577,7 +577,7 @@
   },
   {
     "original": "I recovered your <Alias.BaseName=Item>.",
-    "string": "我找回了你的<Alias.BaseName=Item>。",
+    "string": "我把你的<Alias.BaseName=Item>找回来了。",
     "status": "TranslationComplete",
     "form_id": "0700025B|MissivesExpansion.esp",
     "type": "INFO RNAM",
@@ -595,7 +595,7 @@
   },
   {
     "original": "I'm here for the delivery job you posted.",
-    "string": "我是来接手你发布的递送工作的。",
+    "string": "我是来接你贴的那份送货委托的。",
     "status": "TranslationComplete",
     "form_id": "0600F650|MissivesExpansion.esp",
     "type": "DIAL FULL",
@@ -604,7 +604,7 @@
   },
   {
     "original": "I have a letter for you from <Alias=QuestGiver> of <Alias=City>.",
-    "string": "我这里有一封来自<Alias=City>的<Alias=QuestGiver>的信件。",
+    "string": "<Alias=City>的<Alias=QuestGiver>托我给你带了封信。",
     "status": "TranslationComplete",
     "form_id": "0600F653|MissivesExpansion.esp",
     "type": "DIAL FULL",
@@ -613,7 +613,7 @@
   },
   {
     "original": "I have a letter for you from <Alias=QuestGiver> of <Alias=City>.",
-    "string": "我这里有一封来自<Alias=City>的<Alias=QuestGiver>的信件。",
+    "string": "<Alias=City>的<Alias=QuestGiver>托我给你带了封信。",
     "status": "TranslationComplete",
     "form_id": "0600F65A|MissivesExpansion.esp",
     "type": "DIAL FULL",
@@ -622,7 +622,7 @@
   },
   {
     "original": "I have your <Alias.BaseName=Item>.",
-    "string": "我取回了你的<Alias.BaseName=Item>。",
+    "string": "你的<Alias.BaseName=Item>我给你带来了。",
     "status": "TranslationComplete",
     "form_id": "06011717|MissivesExpansion.esp",
     "type": "DIAL FULL",
@@ -631,7 +631,7 @@
   },
   {
     "original": "I recovered your <Alias.BaseName=Item>.",
-    "string": "我找回了你的<Alias.BaseName=Item>。",
+    "string": "我把你的<Alias.BaseName=Item>找回来了。",
     "status": "TranslationComplete",
     "form_id": "07000083|MissivesExpansion.esp",
     "type": "INFO RNAM",
@@ -640,7 +640,7 @@
   },
   {
     "original": "I recovered your <Alias.BaseName=Item>.",
-    "string": "我找回了你的<Alias.BaseName=Item>。",
+    "string": "我把你的<Alias.BaseName=Item>找回来了。",
     "status": "TranslationComplete",
     "form_id": "0700008F|MissivesExpansion.esp",
     "type": "INFO RNAM",
@@ -649,7 +649,7 @@
   },
   {
     "original": "I have your <Alias.BaseName=Item>.",
-    "string": "我取回了你的<Alias.BaseName=Item>。",
+    "string": "你的<Alias.BaseName=Item>我给你带来了。",
     "status": "TranslationComplete",
     "form_id": "0601761E|MissivesExpansion.esp",
     "type": "DIAL FULL",
@@ -658,7 +658,7 @@
   },
   {
     "original": "I recovered your <Alias.BaseName=Item>.",
-    "string": "我找回了你的<Alias.BaseName=Item>。",
+    "string": "我把你的<Alias.BaseName=Item>找回来了。",
     "status": "TranslationComplete",
     "form_id": "0700026B|MissivesExpansion.esp",
     "type": "INFO RNAM",
@@ -667,7 +667,7 @@
   },
   {
     "original": "I have your <Alias.BaseName=Item>.",
-    "string": "我取回了你的<Alias.BaseName=Item>。",
+    "string": "你的<Alias.BaseName=Item>我给你带来了。",
     "status": "TranslationComplete",
     "form_id": "06017632|MissivesExpansion.esp",
     "type": "DIAL FULL",
@@ -685,7 +685,7 @@
   },
   {
     "original": "I have your <Alias.BaseName=Item>.",
-    "string": "我取回了你的<Alias.BaseName=Item>。",
+    "string": "你的<Alias.BaseName=Item>我给你带来了。",
     "status": "TranslationComplete",
     "form_id": "06017656|MissivesExpansion.esp",
     "type": "DIAL FULL",
@@ -694,7 +694,7 @@
   },
   {
     "original": "I have a potion for you from <Alias=QuestGiver> of <Alias=City>.",
-    "string": "我有一瓶<Alias=City>的<Alias=QuestGiver>托我送来的药水。",
+    "string": "<Alias=City>的<Alias=QuestGiver>托我给你带了瓶药水。",
     "status": "TranslationComplete",
     "form_id": "0603B3D5|MissivesExpansion.esp",
     "type": "DIAL FULL",
@@ -703,7 +703,7 @@
   },
   {
     "original": "I have a potion for you from <Alias=QuestGiver> of <Alias=City>.",
-    "string": "我有一瓶<Alias=City>的<Alias=QuestGiver>托我送来的药水。",
+    "string": "<Alias=City>的<Alias=QuestGiver>托我给你带了瓶药水。",
     "status": "TranslationComplete",
     "form_id": "0603DA3F|MissivesExpansion.esp",
     "type": "DIAL FULL",
@@ -712,7 +712,7 @@
   },
   {
     "original": "I have a potion for you from <Alias=QuestGiver> of <Alias=City>.",
-    "string": "我有一瓶<Alias=City>的<Alias=QuestGiver>托我送来的药水。",
+    "string": "<Alias=City>的<Alias=QuestGiver>托我给你带了瓶药水。",
     "status": "TranslationComplete",
     "form_id": "0603DA45|MissivesExpansion.esp",
     "type": "DIAL FULL",
@@ -757,7 +757,7 @@
   },
   {
     "original": "Thanks a lot! Here... Take this. For all your hard work!",
-    "string": "非常感谢！来……拿着这个。感谢你的辛勤付出！",
+    "string": "太谢谢了！来……拿着这个，算是对你辛苦一趟的酬谢！",
     "status": "TranslationComplete",
     "form_id": "07000040|MissivesExpansion.esp",
     "type": "INFO NAM1",
@@ -928,7 +928,7 @@
   },
   {
     "original": "Much better. Thanks, friend. I wouldn't have lasted much longer without that.",
-    "string": "好多了。谢谢你，朋友。没有这个我撑不了多久了。",
+    "string": "好多了。谢了，朋友。要是没这药，我怕是撑不了多久。",
     "status": "TranslationComplete",
     "form_id": "0700004B|MissivesExpansion.esp",
     "type": "INFO NAM1",
@@ -1054,7 +1054,7 @@
   },
   {
     "original": "Yes, yes... This is it! I don't know how you found this... But you obviously succeeded where I have failed.",
-    "string": "是的，是的……就是这个！我不知道你是怎么找到的……但显然你做到了我没能做到的事。",
+    "string": "是的，是的……就是这个！真不知道你是怎么找到的……不过，我办不成的事，你显然办成了。",
     "status": "TranslationComplete",
     "form_id": "0700005F|MissivesExpansion.esp",
     "type": "INFO NAM1",
@@ -1081,7 +1081,7 @@
   },
   {
     "original": "It's amazing how much you can learn from a book.",
-    "string": "你能从书本里学的东西多到惊人。",
+    "string": "一本书里能学到的东西，真是多得惊人。",
     "status": "TranslationComplete",
     "form_id": "07000051|MissivesExpansion.esp",
     "type": "INFO NAM1",
@@ -1234,7 +1234,7 @@
   },
   {
     "original": "I saw your missive. I caught a <Alias=Book> for you.",
-    "string": "我看到了你的委托。我为你捕到了<Alias=Book>。",
+    "string": "我看到了你的委托，给你捕到一条<Alias=Book>。",
     "status": "TranslationComplete",
     "form_id": "070000B9|MissivesExpansion.esp",
     "type": "DIAL FULL",
@@ -1261,7 +1261,7 @@
   },
   {
     "original": "I saw your missive. Is this the <Alias=Book> you wanted?",
-    "string": "我看到了你的委托。这是你想要的<Alias=Book>吗？",
+    "string": "我看了你的委托。这是你要的<Alias=Book>吗？",
     "status": "TranslationComplete",
     "form_id": "070000EC|MissivesExpansion.esp",
     "type": "DIAL FULL",
@@ -1279,7 +1279,7 @@
   },
   {
     "original": "I saw your missive. Is this the <Alias=Book> you wanted?",
-    "string": "我看到了你的委托。这是你想要的<Alias=Book>吗？",
+    "string": "我看了你的委托。这是你要的<Alias=Book>吗？",
     "status": "TranslationComplete",
     "form_id": "07000109|MissivesExpansion.esp",
     "type": "DIAL FULL",
@@ -1342,7 +1342,7 @@
   },
   {
     "original": "<Alias=Dungeon> has been cleared, I'm here for the bounty.",
-    "string": "<Alias=Dungeon>已经被清理干净了，我是来领取赏金的。",
+    "string": "<Alias=Dungeon>已经清干净了，我来领赏金。",
     "status": "TranslationComplete",
     "form_id": "0700019D|MissivesExpansion.esp",
     "type": "DIAL FULL",
@@ -1351,7 +1351,7 @@
   },
   {
     "original": "The pests in <Alias=Den> have been exterminated, I'm here for the reward.",
-    "string": "<Alias=Den>里的害虫已经被消灭了，我是来领奖励的。",
+    "string": "<Alias=Den>的害虫已经除干净了，我来领赏。",
     "status": "TranslationComplete",
     "form_id": "070001A4|MissivesExpansion.esp",
     "type": "DIAL FULL",
@@ -1360,7 +1360,7 @@
   },
   {
     "original": "I read your missive. How are you feeling?",
-    "string": "我读了你的委托。你感觉怎么样？",
+    "string": "我看了你的委托。你现在感觉怎么样？",
     "status": "TranslationComplete",
     "form_id": "070001AD|MissivesExpansion.esp",
     "type": "DIAL FULL",
@@ -1369,7 +1369,7 @@
   },
   {
     "original": "Hold on, I'll find a way to heal your illness.",
-    "string": "等等，我会想办法治好你的病。",
+    "string": "别急，我会想办法治好你的病。",
     "status": "TranslationComplete",
     "form_id": "070001AF|MissivesExpansion.esp",
     "type": "DIAL FULL",
@@ -1387,7 +1387,7 @@
   },
   {
     "original": "That's it. You should start feeling better soon.",
-    "string": "好了。你应该很快就会感觉好起来的。",
+    "string": "好了，用不了多久你就会好些的。",
     "status": "TranslationComplete",
     "form_id": "070001B5|MissivesExpansion.esp",
     "type": "DIAL FULL",
@@ -1414,7 +1414,7 @@
   },
   {
     "original": "There you are! <Alias=QuestGiver> is worried sick. Come now, let's go.",
-    "string": "你在这里！<Alias=QuestGiver>都快担心死了。来吧，我们走。",
+    "string": "你在这儿啊！<Alias=QuestGiver>都快担心死了。来吧，我们走。",
     "status": "TranslationComplete",
     "form_id": "070001CC|MissivesExpansion.esp",
     "type": "DIAL FULL",
@@ -1486,7 +1486,7 @@
   },
   {
     "original": "Find Uncommon Book",
-    "string": "寻找不常见书籍",
+    "string": "寻找少见书籍",
     "status": "TranslationComplete",
     "form_id": "0700000F|MissivesExpansion.esp",
     "type": "QUST FULL",
@@ -1855,7 +1855,7 @@
   },
   {
     "original": "Collect bounty from <Alias=Steward>",
-    "string": "从<Alias=Steward>处获得赏金",
+    "string": "向<Alias=Steward>领取赏金",
     "status": "TranslationComplete",
     "form_id": "07000199|MissivesExpansion.esp",
     "type": "QUST NNAM",
@@ -1864,7 +1864,7 @@
   },
   {
     "original": "Collect bounty from <Alias=Jarl>",
-    "string": "从<Alias=Jarl>处获得赏金",
+    "string": "向<Alias=Jarl>领取赏金",
     "status": "TranslationComplete",
     "form_id": "07000199|MissivesExpansion.esp",
     "type": "QUST NNAM",
@@ -1981,7 +1981,7 @@
   },
   {
     "original": "Find Rare Book Location",
-    "string": "寻找稀有书籍位置",
+    "string": "寻找稀有书籍的地点",
     "status": "TranslationComplete",
     "form_id": "07000901|MissivesExpansion.esp",
     "type": "QUST FULL",
@@ -1990,7 +1990,7 @@
   },
   {
     "original": "Find Rare Book Board",
-    "string": "寻找稀有书籍公告栏",
+    "string": "寻找稀有书籍（公告栏）",
     "status": "TranslationComplete",
     "form_id": "07000902|MissivesExpansion.esp",
     "type": "QUST FULL",
@@ -2008,7 +2008,7 @@
   },
   {
     "original": "Find Common Book Location",
-    "string": "寻找普通书籍位置",
+    "string": "寻找普通书籍的地点",
     "status": "TranslationComplete",
     "form_id": "07000903|MissivesExpansion.esp",
     "type": "QUST FULL",
@@ -2017,7 +2017,7 @@
   },
   {
     "original": "Find Common Book Board",
-    "string": "寻找普通书籍公告栏",
+    "string": "寻找普通书籍（公告栏）",
     "status": "TranslationComplete",
     "form_id": "07000904|MissivesExpansion.esp",
     "type": "QUST FULL",
@@ -2035,7 +2035,7 @@
   },
   {
     "original": "Find Uncommon Book Location",
-    "string": "寻找不常见书籍位置",
+    "string": "寻找少见书籍的地点",
     "status": "TranslationComplete",
     "form_id": "07000905|MissivesExpansion.esp",
     "type": "QUST FULL",
@@ -2044,7 +2044,7 @@
   },
   {
     "original": "Find Uncommon Book Board",
-    "string": "寻找不常见书籍公告栏",
+    "string": "寻找少见书籍（公告栏）",
     "status": "TranslationComplete",
     "form_id": "07000906|MissivesExpansion.esp",
     "type": "QUST FULL",
@@ -2062,7 +2062,7 @@
   },
   {
     "original": "Find Apprentice Spell Tome Location",
-    "string": "寻找学徒级法术书位置",
+    "string": "寻找学徒级法术书的地点",
     "status": "TranslationComplete",
     "form_id": "07000907|MissivesExpansion.esp",
     "type": "QUST FULL",
@@ -2071,7 +2071,7 @@
   },
   {
     "original": "Find Apprentice Spell Tome Board",
-    "string": "寻找学徒级法术书公告栏",
+    "string": "寻找学徒级法术书（公告栏）",
     "status": "TranslationComplete",
     "form_id": "07000908|MissivesExpansion.esp",
     "type": "QUST FULL",
@@ -2089,7 +2089,7 @@
   },
   {
     "original": "Find Adept Tome Location",
-    "string": "寻找老手级法术书位置",
+    "string": "寻找老手级法术书的地点",
     "status": "TranslationComplete",
     "form_id": "07000909|MissivesExpansion.esp",
     "type": "QUST FULL",
@@ -2098,7 +2098,7 @@
   },
   {
     "original": "Find Adept Spell Tome Board",
-    "string": "寻找老手级法术书公告栏",
+    "string": "寻找老手级法术书（公告栏）",
     "status": "TranslationComplete",
     "form_id": "0700090A|MissivesExpansion.esp",
     "type": "QUST FULL",
@@ -2116,7 +2116,7 @@
   },
   {
     "original": "Find Expert Tome Location",
-    "string": "寻找专家级法术书位置",
+    "string": "寻找专家级法术书的地点",
     "status": "TranslationComplete",
     "form_id": "0700090B|MissivesExpansion.esp",
     "type": "QUST FULL",
@@ -2125,7 +2125,7 @@
   },
   {
     "original": "Find Expert Spell Tome Board",
-    "string": "寻找专家级法术书公告栏",
+    "string": "寻找专家级法术书（公告栏）",
     "status": "TranslationComplete",
     "form_id": "0700090C|MissivesExpansion.esp",
     "type": "QUST FULL",
@@ -2143,7 +2143,7 @@
   },
   {
     "original": "Find Common Accessory Location",
-    "string": "寻找普通饰品位置",
+    "string": "寻找普通饰品的地点",
     "status": "TranslationComplete",
     "form_id": "0700090D|MissivesExpansion.esp",
     "type": "QUST FULL",
@@ -2152,7 +2152,7 @@
   },
   {
     "original": "Find Common Accessory Board",
-    "string": "寻找普通饰品公告栏",
+    "string": "寻找普通饰品（公告栏）",
     "status": "TranslationComplete",
     "form_id": "0700090E|MissivesExpansion.esp",
     "type": "QUST FULL",
@@ -2170,7 +2170,7 @@
   },
   {
     "original": "Find Rare Accessory Location",
-    "string": "寻找稀有饰品位置",
+    "string": "寻找稀有饰品的地点",
     "status": "TranslationComplete",
     "form_id": "0700090F|MissivesExpansion.esp",
     "type": "QUST FULL",
@@ -2179,7 +2179,7 @@
   },
   {
     "original": "Find Rare Accessory Board",
-    "string": "寻找稀有饰品公告栏",
+    "string": "寻找稀有饰品（公告栏）",
     "status": "TranslationComplete",
     "form_id": "07000910|MissivesExpansion.esp",
     "type": "QUST FULL",
@@ -2197,7 +2197,7 @@
   },
   {
     "original": "Catch Fish Location",
-    "string": "捕鱼位置",
+    "string": "捕鱼地点",
     "status": "TranslationComplete",
     "form_id": "07000911|MissivesExpansion.esp",
     "type": "QUST FULL",
@@ -2206,7 +2206,7 @@
   },
   {
     "original": "Catch Fish Board",
-    "string": "捕鱼公告栏",
+    "string": "捕鱼（公告栏）",
     "status": "TranslationComplete",
     "form_id": "07000912|MissivesExpansion.esp",
     "type": "QUST FULL",
@@ -2224,7 +2224,7 @@
   },
   {
     "original": "Find Toy Location",
-    "string": "寻找玩具位置",
+    "string": "寻找玩具的地点",
     "status": "TranslationComplete",
     "form_id": "07000913|MissivesExpansion.esp",
     "type": "QUST FULL",
@@ -2233,7 +2233,7 @@
   },
   {
     "original": "Find Toy Board",
-    "string": "寻找玩具公告栏",
+    "string": "寻找玩具（公告栏）",
     "status": "TranslationComplete",
     "form_id": "07000914|MissivesExpansion.esp",
     "type": "QUST FULL",
@@ -2251,7 +2251,7 @@
   },
   {
     "original": "Find Item From Solstheim Location",
-    "string": "寻找索瑟海姆物品位置",
+    "string": "寻找索瑟海姆物品的地点",
     "status": "TranslationComplete",
     "form_id": "07000915|MissivesExpansion.esp",
     "type": "QUST FULL",
@@ -2260,7 +2260,7 @@
   },
   {
     "original": "Find Item From Solstheim Board",
-    "string": "寻找索瑟海姆物品公告栏",
+    "string": "寻找索瑟海姆物品（公告栏）",
     "status": "TranslationComplete",
     "form_id": "07000916|MissivesExpansion.esp",
     "type": "QUST FULL",
@@ -2278,7 +2278,7 @@
   },
   {
     "original": "Gather Firewood Location",
-    "string": "收集柴火位置",
+    "string": "收集柴火的地点",
     "status": "TranslationComplete",
     "form_id": "07000917|MissivesExpansion.esp",
     "type": "QUST FULL",
@@ -2287,7 +2287,7 @@
   },
   {
     "original": "Gather Firewood Board",
-    "string": "收集柴火公告栏",
+    "string": "收集柴火（公告栏）",
     "status": "TranslationComplete",
     "form_id": "07000918|MissivesExpansion.esp",
     "type": "QUST FULL",
@@ -2305,7 +2305,7 @@
   },
   {
     "original": "Gather Nord Mead Location",
-    "string": "收集诺德蜜酒位置",
+    "string": "收集诺德蜜酒的地点",
     "status": "TranslationComplete",
     "form_id": "07000919|MissivesExpansion.esp",
     "type": "QUST FULL",
@@ -2314,7 +2314,7 @@
   },
   {
     "original": "Gather Nord Mead Board",
-    "string": "收集诺德蜜酒公告栏",
+    "string": "收集诺德蜜酒（公告栏）",
     "status": "TranslationComplete",
     "form_id": "0700091A|MissivesExpansion.esp",
     "type": "QUST FULL",
@@ -2332,7 +2332,7 @@
   },
   {
     "original": "Kill The Draugr Location",
-    "string": "击杀尸鬼位置",
+    "string": "击杀尸鬼的地点",
     "status": "TranslationComplete",
     "form_id": "0700091B|MissivesExpansion.esp",
     "type": "QUST FULL",
@@ -2341,7 +2341,7 @@
   },
   {
     "original": "Kill The Draugr Board",
-    "string": "击杀尸鬼公告栏",
+    "string": "击杀尸鬼（公告栏）",
     "status": "TranslationComplete",
     "form_id": "0700091C|MissivesExpansion.esp",
     "type": "QUST FULL",
@@ -2359,7 +2359,7 @@
   },
   {
     "original": "Gather Steel Swords Location",
-    "string": "收集钢剑位置",
+    "string": "收集钢剑的地点",
     "status": "TranslationComplete",
     "form_id": "0700091D|MissivesExpansion.esp",
     "type": "QUST FULL",
@@ -2368,7 +2368,7 @@
   },
   {
     "original": "Gather Steel Swords Board",
-    "string": "收集钢剑公告栏",
+    "string": "收集钢剑（公告栏）",
     "status": "TranslationComplete",
     "form_id": "0700091E|MissivesExpansion.esp",
     "type": "QUST FULL",
@@ -2386,7 +2386,7 @@
   },
   {
     "original": "Find Dwemer Rarity Location",
-    "string": "寻找锻莫稀有物品位置",
+    "string": "寻找锻莫稀有物品的地点",
     "status": "TranslationComplete",
     "form_id": "0700091F|MissivesExpansion.esp",
     "type": "QUST FULL",
@@ -2395,7 +2395,7 @@
   },
   {
     "original": "Find Dwemer Rarity Board",
-    "string": "寻找锻莫稀有物品公告栏",
+    "string": "寻找锻莫稀有物品（公告栏）",
     "status": "TranslationComplete",
     "form_id": "07000920|MissivesExpansion.esp",
     "type": "QUST FULL",
@@ -2413,7 +2413,7 @@
   },
   {
     "original": "Find The Missing Dog Location",
-    "string": "寻找失踪的狗位置",
+    "string": "寻找失踪的狗的地点",
     "status": "TranslationComplete",
     "form_id": "07000921|MissivesExpansion.esp",
     "type": "QUST FULL",
@@ -2422,7 +2422,7 @@
   },
   {
     "original": "Find The Missing Dog Board",
-    "string": "寻找失踪的狗公告栏",
+    "string": "寻找失踪的狗（公告栏）",
     "status": "TranslationComplete",
     "form_id": "07000922|MissivesExpansion.esp",
     "type": "QUST FULL",
@@ -2440,7 +2440,7 @@
   },
   {
     "original": "Kill Pests Location",
-    "string": "消灭害虫位置",
+    "string": "消灭害虫的地点",
     "status": "TranslationComplete",
     "form_id": "07000923|MissivesExpansion.esp",
     "type": "QUST FULL",
@@ -2449,7 +2449,7 @@
   },
   {
     "original": "Kill Pests Board",
-    "string": "消灭害虫公告栏",
+    "string": "消灭害虫（公告栏）",
     "status": "TranslationComplete",
     "form_id": "07000924|MissivesExpansion.esp",
     "type": "QUST FULL",
@@ -2467,7 +2467,7 @@
   },
   {
     "original": "Heal The Sick Location",
-    "string": "治愈病人位置",
+    "string": "治愈病人的地点",
     "status": "TranslationComplete",
     "form_id": "07000925|MissivesExpansion.esp",
     "type": "QUST FULL",
@@ -2476,7 +2476,7 @@
   },
   {
     "original": "Heal The Sick Board",
-    "string": "治愈病人公告栏",
+    "string": "治愈病人（公告栏）",
     "status": "TranslationComplete",
     "form_id": "07000926|MissivesExpansion.esp",
     "type": "QUST FULL",
@@ -2494,7 +2494,7 @@
   },
   {
     "original": "Find The Missing Goat Location",
-    "string": "寻找失踪的山羊位置",
+    "string": "寻找失踪的山羊的地点",
     "status": "TranslationComplete",
     "form_id": "07000927|MissivesExpansion.esp",
     "type": "QUST FULL",
@@ -2503,7 +2503,7 @@
   },
   {
     "original": "Find The Missing Goat Board",
-    "string": "寻找失踪的山羊公告栏",
+    "string": "寻找失踪的山羊（公告栏）",
     "status": "TranslationComplete",
     "form_id": "07000928|MissivesExpansion.esp",
     "type": "QUST FULL",
