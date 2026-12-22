@@ -23,13 +23,13 @@ uv run package.py <name>                        # dist/ + 部署到 MO2 汉化�
 上游改文案：`--check` → `--changed` 核对 → `--sync` 补新键 → `--accept-source` 接受新英文；
 `--changed` 不能与其他写命令同用。新模组在 `mods.toml` 加 `[[line]]` / `[[json]]` / `[[qt]]`，
 不要在模组目录放脚本，不要在 Python 里维护模组列表，字段白名单见 `translation-io`。
-专有名词查全局表，**优先级：`withlight-bdd.tsv` → `packrat-bdd.jsonl`**：
+专有名词查全局表，**优先级：`bdd-loyi-withlight-1-7.jsonl` → `bdd-packrat.jsonl`**：
 
-- `withlight-bdd.tsv`（原 `bdd.tsv` 改名，TSV `grup / original / traduit`，只读）：
-  `rg -N "\tX\t" withlight-bdd.tsv`；**命中即以其译法为准，即使 packrat 给出不同写法也
+- `bdd-loyi-withlight-1-7.jsonl`（JSONL `term / translation / grup`，只读）：
+  `rg -N '"term":\s*"X"' bdd-loyi-withlight-1-7.jsonl`；**命中即以其译法为准，即使 packrat 给出不同写法也
   不得改用 packrat 的变体**（专名常出现在长句条目里，注意别只按整行精确匹配就误判为“没有”）。
-- `packrat-bdd.jsonl`（JSONL `term / translation / note`，含大量异世界地名）：
-  `rg -N '"term": "X"' packrat-bdd.jsonl`；**仅在 withlight 无命中时使用**，同形多义按 `note` 区分。
+- `bdd-packrat.jsonl`（JSONL `term / translation / note`，含大量异世界地名）：
+  `rg -N '"term":\s*"X"' bdd-packrat.jsonl`；**仅在 withlight 无命中时使用**，同形多义按 `note` 区分。
 两者都无给定译法时按上下文判断。人名、地名、装备、技能、派系属专名；通用 UI 词（Opacity、Ladder 之类）
 按语义自己定，不硬套词典里的整串条目。键名含 `_Title` / `_ConfigTitle`
 且原文就是模组名的，保留英文不译（如 `$QTY_ConfigTitle`）。
@@ -113,5 +113,5 @@ uv run build_dialogue_esp.py <dir> --build          # 写回校验 → output_ar
 | `dialogue_mod_translation/` | 角色理解文档 + `terms.tsv`；带 `manifest.json` 的是可构建对话 ESP 模块 | 每模组一个目录；Tab 分隔四列（原文/译文/类别/备注），别名、全名单独成行 |
 
 三者都不建 `mods.toml` 条目、不跑门禁，但翻完必须提交推送，不能只留工作区；
-`terms.tsv` 与全局表（`withlight-bdd.tsv`、`packrat-bdd.jsonl`）重叠时以全局表为准。类别只用：人名、地名、组织、称号、技能、物品、名词、玩家名；
+`terms.tsv` 与全局表（`bdd-loyi-withlight-1-7.jsonl`、`bdd-packrat.jsonl`）重叠时以全局表为准。类别只用：人名、地名、组织、称号、技能、物品、名词、玩家名；
 查词：`rg -N "^X\t" dialogue_mod_translation/*/terms.tsv`。
