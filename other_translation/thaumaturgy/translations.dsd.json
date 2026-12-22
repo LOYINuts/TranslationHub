@@ -28,7 +28,7 @@
   },
   {
     "original": "You are <mag>% harder to detect while sneaking.",
-    "string": "潜行时被发现的难度提升<mag>%。",
+    "string": "潜行时更难被发现<mag>%。",
     "status": "TranslationComplete",
     "form_id": "0007A103|Thaumaturgy.esp",
     "type": "MGEF DNAM",
@@ -73,7 +73,7 @@
   },
   {
     "original": "Fortify Potion Duration",
-    "string": "强化药水持续",
+    "string": "药水持续时间延长",
     "status": "TranslationComplete",
     "form_id": "0008B65C|Thaumaturgy.esp",
     "type": "MGEF FULL",
@@ -190,7 +190,7 @@
   },
   {
     "original": "Conjured Daedra up to level <mag> have a chance to be sent back to Oblivion.",
-    "string": "等级不超过<mag>的召唤迪德拉有几率被遣回湮灭。",
+    "string": "等级不超过<mag>的被召唤迪德拉有几率被遣回湮灭。",
     "status": "TranslationComplete",
     "form_id": "000ACBB5|Thaumaturgy.esp",
     "type": "MGEF DNAM",
@@ -433,7 +433,7 @@
   },
   {
     "original": "If target dies within <dur> seconds, fills a soul gem.",
-    "string": "如目标在<dur>秒内死亡，可填充一颗灵魂石。",
+    "string": "若目标在<dur>秒内死亡，则填充一颗灵魂石。",
     "status": "TranslationComplete",
     "form_id": "0005B452|Thaumaturgy.esp",
     "type": "MGEF DNAM",
@@ -442,7 +442,7 @@
   },
   {
     "original": "Fortify Alteration Cost",
-    "string": "强化变化系耗魔",
+    "string": "变化系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "0007A0F2|Thaumaturgy.esp",
     "type": "MGEF FULL",
@@ -469,7 +469,7 @@
   },
   {
     "original": "You block <mag>% more damage.",
-    "string": "格挡时多挡下<mag>%的伤害。",
+    "string": "格挡时额外减免<mag>%的伤害。",
     "status": "TranslationComplete",
     "form_id": "0007A0F3|Thaumaturgy.esp",
     "type": "MGEF DNAM",
@@ -496,7 +496,7 @@
   },
   {
     "original": "Fortify Conjuration Cost",
-    "string": "强化召唤系耗魔",
+    "string": "召唤系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "0007A0F5|Thaumaturgy.esp",
     "type": "MGEF FULL",
@@ -514,7 +514,7 @@
   },
   {
     "original": "Fortify Destruction Cost",
-    "string": "强化毁灭系耗魔",
+    "string": "毁灭系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "0007A0F6|Thaumaturgy.esp",
     "type": "MGEF FULL",
@@ -568,7 +568,7 @@
   },
   {
     "original": "Fortify Illusion Cost",
-    "string": "强化幻术系耗魔",
+    "string": "幻术系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "0007A0FA|Thaumaturgy.esp",
     "type": "MGEF FULL",
@@ -667,7 +667,7 @@
   },
   {
     "original": "Fortify Restoration Cost",
-    "string": "强化恢复系耗魔",
+    "string": "恢复系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "0007A101|Thaumaturgy.esp",
     "type": "MGEF FULL",
@@ -937,7 +937,7 @@
   },
   {
     "original": "Fortify Alteration Cost",
-    "string": "强化变化系耗魔",
+    "string": "变化系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "0010962E|Thaumaturgy.esp",
     "type": "MGEF FULL",
@@ -955,7 +955,7 @@
   },
   {
     "original": "Fortify Conjuration Cost",
-    "string": "强化召唤系耗魔",
+    "string": "召唤系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "0010962F|Thaumaturgy.esp",
     "type": "MGEF FULL",
@@ -991,7 +991,7 @@
   },
   {
     "original": "Fortify Destruction Cost",
-    "string": "强化毁灭系耗魔",
+    "string": "毁灭系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "00109631|Thaumaturgy.esp",
     "type": "MGEF FULL",
@@ -1009,7 +1009,7 @@
   },
   {
     "original": "Fortify Illusion Cost",
-    "string": "强化幻术系耗魔",
+    "string": "幻术系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "00109633|Thaumaturgy.esp",
     "type": "MGEF FULL",
@@ -1027,7 +1027,7 @@
   },
   {
     "original": "Fortify Restoration Cost",
-    "string": "强化恢复系耗魔",
+    "string": "恢复系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "00109634|Thaumaturgy.esp",
     "type": "MGEF FULL",
@@ -1243,7 +1243,7 @@
   },
   {
     "original": "Fortify Alteration Duration",
-    "string": "强化变化系持续",
+    "string": "变化系法术持续时间延长",
     "status": "TranslationComplete",
     "form_id": "040BBD83|Thaumaturgy.esp",
     "type": "MGEF FULL",
@@ -1261,7 +1261,7 @@
   },
   {
     "original": "Fortify Conjuration Duration",
-    "string": "强化召唤系持续",
+    "string": "召唤系法术持续时间延长",
     "status": "TranslationComplete",
     "form_id": "040BBD84|Thaumaturgy.esp",
     "type": "MGEF FULL",
@@ -1315,7 +1315,7 @@
   },
   {
     "original": "Fortify Alteration Cost",
-    "string": "强化变化系耗魔",
+    "string": "变化系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "040CA55C|Thaumaturgy.esp",
     "type": "MGEF FULL",
@@ -1324,7 +1324,7 @@
   },
   {
     "original": "Your Novice Alteration spells cost <25>% less.",
-    "string": "你的新手级变化系法术耗魔减少<25>%。",
+    "string": "新手级变化系法术耗魔减少<25>%。",
     "status": "TranslationComplete",
     "form_id": "040CA55C|Thaumaturgy.esp",
     "type": "MGEF DNAM",
@@ -1333,7 +1333,7 @@
   },
   {
     "original": "Fortify Alteration Cost",
-    "string": "强化变化系耗魔",
+    "string": "变化系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "040CA55F|Thaumaturgy.esp",
     "type": "MGEF FULL",
@@ -1342,7 +1342,7 @@
   },
   {
     "original": "Your Novice and Apprentice Alteration spells cost <25>% less.",
-    "string": "你的新手级与学徒级变化系法术耗魔减少<25>%。",
+    "string": "新手级与学徒级变化系法术耗魔减少<25>%。",
     "status": "TranslationComplete",
     "form_id": "040CA55F|Thaumaturgy.esp",
     "type": "MGEF DNAM",
@@ -1351,7 +1351,7 @@
   },
   {
     "original": "Fortify Alteration Cost",
-    "string": "强化变化系耗魔",
+    "string": "变化系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "040CA560|Thaumaturgy.esp",
     "type": "MGEF FULL",
@@ -1360,7 +1360,7 @@
   },
   {
     "original": "Your Novice, Apprentice, and Adept Alteration spells cost <25>% less.",
-    "string": "你的新手级、学徒级与专家级变化系法术耗魔减少<25>%。",
+    "string": "新手级、学徒级与老手级变化系法术耗魔减少<25>%。",
     "status": "TranslationComplete",
     "form_id": "040CA560|Thaumaturgy.esp",
     "type": "MGEF DNAM",
@@ -1369,7 +1369,7 @@
   },
   {
     "original": "Fortify Alteration Cost",
-    "string": "强化变化系耗魔",
+    "string": "变化系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "040CA561|Thaumaturgy.esp",
     "type": "MGEF FULL",
@@ -1378,7 +1378,7 @@
   },
   {
     "original": "Your Novice, Apprentice, Adept, and Expert Alteration spells cost <25>% less.",
-    "string": "你的新手级、学徒级、专家级与大师级变化系法术耗魔减少<25>%。",
+    "string": "新手级、学徒级、老手级与专家级变化系法术耗魔减少<25>%。",
     "status": "TranslationComplete",
     "form_id": "040CA561|Thaumaturgy.esp",
     "type": "MGEF DNAM",
@@ -1387,7 +1387,7 @@
   },
   {
     "original": "Fortify Conjuration Cost",
-    "string": "强化召唤系耗魔",
+    "string": "召唤系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "040CA576|Thaumaturgy.esp",
     "type": "MGEF FULL",
@@ -1396,7 +1396,7 @@
   },
   {
     "original": "Your Novice, Apprentice, and Adept Conjuration spells cost <25>% less.",
-    "string": "你的新手级、学徒级与专家级召唤系法术耗魔减少<25>%。",
+    "string": "新手级、学徒级与老手级召唤系法术耗魔减少<25>%。",
     "status": "TranslationComplete",
     "form_id": "040CA576|Thaumaturgy.esp",
     "type": "MGEF DNAM",
@@ -1405,7 +1405,7 @@
   },
   {
     "original": "Fortify Conjuration Cost",
-    "string": "强化召唤系耗魔",
+    "string": "召唤系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "040CA577|Thaumaturgy.esp",
     "type": "MGEF FULL",
@@ -1414,7 +1414,7 @@
   },
   {
     "original": "Your Novice and Apprentice Conjuration spells cost <25>% less.",
-    "string": "你的新手级与学徒级召唤系法术耗魔减少<25>%。",
+    "string": "新手级与学徒级召唤系法术耗魔减少<25>%。",
     "status": "TranslationComplete",
     "form_id": "040CA577|Thaumaturgy.esp",
     "type": "MGEF DNAM",
@@ -1423,7 +1423,7 @@
   },
   {
     "original": "Fortify Conjuration Cost",
-    "string": "强化召唤系耗魔",
+    "string": "召唤系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "040CA578|Thaumaturgy.esp",
     "type": "MGEF FULL",
@@ -1432,7 +1432,7 @@
   },
   {
     "original": "Your Novice, Apprentice, Adept, and Expert Conjuration spells cost <25>% less.",
-    "string": "你的新手级、学徒级、专家级与大师级召唤系法术耗魔减少<25>%。",
+    "string": "新手级、学徒级、老手级与专家级召唤系法术耗魔减少<25>%。",
     "status": "TranslationComplete",
     "form_id": "040CA578|Thaumaturgy.esp",
     "type": "MGEF DNAM",
@@ -1441,7 +1441,7 @@
   },
   {
     "original": "Fortify Conjuration Cost",
-    "string": "强化召唤系耗魔",
+    "string": "召唤系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "040CA579|Thaumaturgy.esp",
     "type": "MGEF FULL",
@@ -1450,7 +1450,7 @@
   },
   {
     "original": "Your Novice Conjuration spells cost <25>% less.",
-    "string": "你的新手级召唤系法术耗魔减少<25>%。",
+    "string": "新手级召唤系法术耗魔减少<25>%。",
     "status": "TranslationComplete",
     "form_id": "040CA579|Thaumaturgy.esp",
     "type": "MGEF DNAM",
@@ -1459,7 +1459,7 @@
   },
   {
     "original": "Fortify Destruction Cost",
-    "string": "强化毁灭系耗魔",
+    "string": "毁灭系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "040CA57A|Thaumaturgy.esp",
     "type": "MGEF FULL",
@@ -1468,7 +1468,7 @@
   },
   {
     "original": "Your Novice, Apprentice, and Adept Destruction spells cost <25>% less.",
-    "string": "你的新手级、学徒级与专家级毁灭系法术耗魔减少<25>%。",
+    "string": "新手级、学徒级与老手级毁灭系法术耗魔减少<25>%。",
     "status": "TranslationComplete",
     "form_id": "040CA57A|Thaumaturgy.esp",
     "type": "MGEF DNAM",
@@ -1477,7 +1477,7 @@
   },
   {
     "original": "Fortify Destruction Cost",
-    "string": "强化毁灭系耗魔",
+    "string": "毁灭系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "040CA57B|Thaumaturgy.esp",
     "type": "MGEF FULL",
@@ -1486,7 +1486,7 @@
   },
   {
     "original": "Your Novice and Apprentice Destruction spells cost <25>% less.",
-    "string": "你的新手级与学徒级毁灭系法术耗魔减少<25>%。",
+    "string": "新手级与学徒级毁灭系法术耗魔减少<25>%。",
     "status": "TranslationComplete",
     "form_id": "040CA57B|Thaumaturgy.esp",
     "type": "MGEF DNAM",
@@ -1495,7 +1495,7 @@
   },
   {
     "original": "Fortify Destruction Cost",
-    "string": "强化毁灭系耗魔",
+    "string": "毁灭系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "040CA57C|Thaumaturgy.esp",
     "type": "MGEF FULL",
@@ -1504,7 +1504,7 @@
   },
   {
     "original": "Your Novice, Apprentice, Adept, and Expert Destruction spells cost <25>% less.",
-    "string": "你的新手级、学徒级、专家级与大师级毁灭系法术耗魔减少<25>%。",
+    "string": "新手级、学徒级、老手级与专家级毁灭系法术耗魔减少<25>%。",
     "status": "TranslationComplete",
     "form_id": "040CA57C|Thaumaturgy.esp",
     "type": "MGEF DNAM",
@@ -1513,7 +1513,7 @@
   },
   {
     "original": "Fortify Destruction Cost",
-    "string": "强化毁灭系耗魔",
+    "string": "毁灭系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "040CA57D|Thaumaturgy.esp",
     "type": "MGEF FULL",
@@ -1522,7 +1522,7 @@
   },
   {
     "original": "Your Novice Destruction spells cost <25>% less.",
-    "string": "你的新手级毁灭系法术耗魔减少<25>%。",
+    "string": "新手级毁灭系法术耗魔减少<25>%。",
     "status": "TranslationComplete",
     "form_id": "040CA57D|Thaumaturgy.esp",
     "type": "MGEF DNAM",
@@ -1531,7 +1531,7 @@
   },
   {
     "original": "Fortify Illusion Cost",
-    "string": "强化幻术系耗魔",
+    "string": "幻术系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "040CA57E|Thaumaturgy.esp",
     "type": "MGEF FULL",
@@ -1540,7 +1540,7 @@
   },
   {
     "original": "Your Novice, Apprentice, and Adept Illusion spells cost <25>% less.",
-    "string": "你的新手级、学徒级与专家级幻术系法术耗魔减少<25>%。",
+    "string": "新手级、学徒级与老手级幻术系法术耗魔减少<25>%。",
     "status": "TranslationComplete",
     "form_id": "040CA57E|Thaumaturgy.esp",
     "type": "MGEF DNAM",
@@ -1549,7 +1549,7 @@
   },
   {
     "original": "Fortify Illusion Cost",
-    "string": "强化幻术系耗魔",
+    "string": "幻术系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "040CA57F|Thaumaturgy.esp",
     "type": "MGEF FULL",
@@ -1558,7 +1558,7 @@
   },
   {
     "original": "Your Novice and Apprentice Illusion spells cost <25>% less.",
-    "string": "你的新手级与学徒级幻术系法术耗魔减少<25>%。",
+    "string": "新手级与学徒级幻术系法术耗魔减少<25>%。",
     "status": "TranslationComplete",
     "form_id": "040CA57F|Thaumaturgy.esp",
     "type": "MGEF DNAM",
@@ -1567,7 +1567,7 @@
   },
   {
     "original": "Fortify Illusion Cost",
-    "string": "强化幻术系耗魔",
+    "string": "幻术系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "040CA580|Thaumaturgy.esp",
     "type": "MGEF FULL",
@@ -1576,7 +1576,7 @@
   },
   {
     "original": "Your Novice, Apprentice, Adept, and Expert Illusion spells cost <25>% less.",
-    "string": "你的新手级、学徒级、专家级与大师级幻术系法术耗魔减少<25>%。",
+    "string": "新手级、学徒级、老手级与专家级幻术系法术耗魔减少<25>%。",
     "status": "TranslationComplete",
     "form_id": "040CA580|Thaumaturgy.esp",
     "type": "MGEF DNAM",
@@ -1585,7 +1585,7 @@
   },
   {
     "original": "Fortify Illusion Cost",
-    "string": "强化幻术系耗魔",
+    "string": "幻术系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "040CA581|Thaumaturgy.esp",
     "type": "MGEF FULL",
@@ -1594,7 +1594,7 @@
   },
   {
     "original": "Your Novice Illusion spells cost <25>% less.",
-    "string": "你的新手级幻术系法术耗魔减少<25>%。",
+    "string": "新手级幻术系法术耗魔减少<25>%。",
     "status": "TranslationComplete",
     "form_id": "040CA581|Thaumaturgy.esp",
     "type": "MGEF DNAM",
@@ -1603,7 +1603,7 @@
   },
   {
     "original": "Fortify Restoration Cost",
-    "string": "强化恢复系耗魔",
+    "string": "恢复系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "040CA582|Thaumaturgy.esp",
     "type": "MGEF FULL",
@@ -1612,7 +1612,7 @@
   },
   {
     "original": "Your Novice, Apprentice, and Adept Restoration spells cost <25>% less.",
-    "string": "你的新手级、学徒级与专家级恢复系法术耗魔减少<25>%。",
+    "string": "新手级、学徒级与老手级恢复系法术耗魔减少<25>%。",
     "status": "TranslationComplete",
     "form_id": "040CA582|Thaumaturgy.esp",
     "type": "MGEF DNAM",
@@ -1621,7 +1621,7 @@
   },
   {
     "original": "Fortify Restoration Cost",
-    "string": "强化恢复系耗魔",
+    "string": "恢复系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "040CA583|Thaumaturgy.esp",
     "type": "MGEF FULL",
@@ -1630,7 +1630,7 @@
   },
   {
     "original": "Your Novice and Apprentice Restoration spells cost <25>% less.",
-    "string": "你的新手级与学徒级恢复系法术耗魔减少<25>%。",
+    "string": "新手级与学徒级恢复系法术耗魔减少<25>%。",
     "status": "TranslationComplete",
     "form_id": "040CA583|Thaumaturgy.esp",
     "type": "MGEF DNAM",
@@ -1639,7 +1639,7 @@
   },
   {
     "original": "Fortify Restoration Cost",
-    "string": "强化恢复系耗魔",
+    "string": "恢复系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "040CA584|Thaumaturgy.esp",
     "type": "MGEF FULL",
@@ -1648,7 +1648,7 @@
   },
   {
     "original": "Your Novice, Apprentice, Adept, and Expert Restoration spells cost <25>% less.",
-    "string": "你的新手级、学徒级、专家级与大师级恢复系法术耗魔减少<25>%。",
+    "string": "新手级、学徒级、老手级与专家级恢复系法术耗魔减少<25>%。",
     "status": "TranslationComplete",
     "form_id": "040CA584|Thaumaturgy.esp",
     "type": "MGEF DNAM",
@@ -1657,7 +1657,7 @@
   },
   {
     "original": "Fortify Restoration Cost",
-    "string": "强化恢复系耗魔",
+    "string": "恢复系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "040CA585|Thaumaturgy.esp",
     "type": "MGEF FULL",
@@ -1666,7 +1666,7 @@
   },
   {
     "original": "Your Novice Restoration spells cost <25>% less.",
-    "string": "你的新手级恢复系法术耗魔减少<25>%。",
+    "string": "新手级恢复系法术耗魔减少<25>%。",
     "status": "TranslationComplete",
     "form_id": "040CA585|Thaumaturgy.esp",
     "type": "MGEF DNAM",
@@ -1774,7 +1774,7 @@
   },
   {
     "original": "Reduces enemy Fire Resistance by <mag>% for <dur> seconds.",
-    "string": "<dur>秒内使敌人的火焰抗性降低<mag>%。",
+    "string": "使敌人的火焰抗性降低<mag>%，持续<dur>秒。",
     "status": "TranslationComplete",
     "form_id": "0413060D|Thaumaturgy.esp",
     "type": "MGEF DNAM",
@@ -1792,7 +1792,7 @@
   },
   {
     "original": "Reduces enemy Frost Resistance by <mag>% for <dur> seconds.",
-    "string": "<dur>秒内使敌人的寒霜抗性降低<mag>%。",
+    "string": "使敌人的寒霜抗性降低<mag>%，持续<dur>秒。",
     "status": "TranslationComplete",
     "form_id": "04130610|Thaumaturgy.esp",
     "type": "MGEF DNAM",
@@ -1810,7 +1810,7 @@
   },
   {
     "original": "Reduces enemy Shock Resistance by <mag>% for <dur> seconds.",
-    "string": "<dur>秒内使敌人的闪电抗性降低<mag>%。",
+    "string": "使敌人的闪电抗性降低<mag>%，持续<dur>秒。",
     "status": "TranslationComplete",
     "form_id": "04130611|Thaumaturgy.esp",
     "type": "MGEF DNAM",
@@ -1828,7 +1828,7 @@
   },
   {
     "original": "Reduces enemy Poison Resistance by <mag>% for <dur> seconds.",
-    "string": "<dur>秒内使敌人的毒素抗性降低<mag>%。",
+    "string": "使敌人的毒素抗性降低<mag>%，持续<dur>秒。",
     "status": "TranslationComplete",
     "form_id": "04130612|Thaumaturgy.esp",
     "type": "MGEF DNAM",
@@ -1846,7 +1846,7 @@
   },
   {
     "original": "Deals <mag> Sun damage to the undead. Targets on fire take extra damage over time.",
-    "string": "对亡灵造成<mag>点阳光伤害。着火的目标会持续受到额外伤害。",
+    "string": "对亡灵造成<mag>点太阳伤害。着火的目标会持续受到额外伤害。",
     "status": "TranslationComplete",
     "form_id": "04130613|Thaumaturgy.esp",
     "type": "MGEF DNAM",
@@ -1864,7 +1864,7 @@
   },
   {
     "original": "Reduces enemy Armor Rating by <mag> for <dur> seconds.",
-    "string": "<dur>秒内使敌人护甲值降低<mag>点。",
+    "string": "使敌人的护甲值降低<mag>点，持续<dur>秒。",
     "status": "TranslationComplete",
     "form_id": "0413061D|Thaumaturgy.esp",
     "type": "MGEF DNAM",
@@ -1882,7 +1882,7 @@
   },
   {
     "original": "Reduces enemy weapon damage by <mag>% for <dur> seconds.",
-    "string": "<dur>秒内使敌人武器伤害降低<mag>%。",
+    "string": "使敌人的武器伤害降低<mag>%，持续<dur>秒。",
     "status": "TranslationComplete",
     "form_id": "0413061E|Thaumaturgy.esp",
     "type": "MGEF DNAM",
@@ -1981,7 +1981,7 @@
   },
   {
     "original": "Living targets up to level <mag> have a chance to flee from combat for <dur> seconds.",
-    "string": "等级不超过<mag>的活体目标有几率逃离战斗<dur>秒。",
+    "string": "等级不超过<mag>的活体目标有几率逃离战斗，持续<dur>秒。",
     "status": "TranslationComplete",
     "form_id": "041904A2|Thaumaturgy.esp",
     "type": "MGEF DNAM",
@@ -1999,7 +1999,7 @@
   },
   {
     "original": "Undead targets up to level <mag> have a chance to flee for <dur> seconds.",
-    "string": "等级不超过<mag>的亡灵目标有几率逃跑<dur>秒。",
+    "string": "等级不超过<mag>的亡灵目标有几率逃跑，持续<dur>秒。",
     "status": "TranslationComplete",
     "form_id": "041904A3|Thaumaturgy.esp",
     "type": "MGEF DNAM",
@@ -2107,7 +2107,7 @@
   },
   {
     "original": "Reduces enemy Movement and Attack Speed by <mag>% for <dur> seconds.",
-    "string": "<dur>秒内使敌人的移动与攻击速度降低<mag>%。",
+    "string": "使敌人的移动与攻击速度降低<mag>%，持续<dur>秒。",
     "status": "TranslationComplete",
     "form_id": "04204CF2|Thaumaturgy.esp",
     "type": "MGEF DNAM",
@@ -2152,7 +2152,7 @@
   },
   {
     "original": "You resist <mag>% of incoming stagger and take <mag>% less damage while staggered.",
-    "string": "抵抗<mag>%的失衡，且失衡期间受到的伤害减少<mag>%。",
+    "string": "所受失衡效果减弱<mag>%，且失衡期间受到的伤害减少<mag>%。",
     "status": "TranslationComplete",
     "form_id": "04209F6E|Thaumaturgy.esp",
     "type": "MGEF DNAM",
@@ -2170,7 +2170,7 @@
   },
   {
     "original": "When a target dies within <mag> feet, you fill a soul gem.",
-    "string": "目标在<mag>英尺内死亡时，你会填充一颗灵魂石。",
+    "string": "目标在<mag>英尺内死亡时，填充一颗灵魂石。",
     "status": "TranslationComplete",
     "form_id": "04209F7B|Thaumaturgy.esp",
     "type": "MGEF DNAM",
@@ -2179,7 +2179,7 @@
   },
   {
     "original": "Cast Light",
-    "string": "施放光照",
+    "string": "释放光芒",
     "status": "TranslationComplete",
     "form_id": "04209F85|Thaumaturgy.esp",
     "type": "MGEF FULL",
@@ -2188,7 +2188,7 @@
   },
   {
     "original": "You create a light that illuminates nearby objects.",
-    "string": "创造一道光照亮附近的物体。",
+    "string": "创造一道光芒，照亮附近的物体。",
     "status": "TranslationComplete",
     "form_id": "04209F85|Thaumaturgy.esp",
     "type": "MGEF DNAM",
@@ -2206,7 +2206,7 @@
   },
   {
     "original": "Fortify Restoration Duration",
-    "string": "强化恢复系持续",
+    "string": "恢复系法术持续时间延长",
     "status": "TranslationComplete",
     "form_id": "0420F097|Thaumaturgy.esp",
     "type": "MGEF FULL",
@@ -2224,7 +2224,7 @@
   },
   {
     "original": "Fortify Illusion Duration",
-    "string": "强化幻术系持续",
+    "string": "幻术系法术持续时间延长",
     "status": "TranslationComplete",
     "form_id": "0420F098|Thaumaturgy.esp",
     "type": "MGEF FULL",
@@ -2242,7 +2242,7 @@
   },
   {
     "original": "Fortify Shout Duration",
-    "string": "强化龙吼持续",
+    "string": "龙吼持续时间延长",
     "status": "TranslationComplete",
     "form_id": "0420F099|Thaumaturgy.esp",
     "type": "MGEF FULL",
@@ -2278,7 +2278,7 @@
   },
   {
     "original": "Deals <mag> Magic damage per second for <dur> seconds. If the target dies, fills a soul gem.",
-    "string": "每秒造成<mag>点魔法伤害，持续<dur>秒。目标死亡则填充一颗灵魂石。",
+    "string": "每秒造成<mag>点魔法伤害，持续<dur>秒。若目标死亡，则填充一颗灵魂石。",
     "status": "TranslationComplete",
     "form_id": "0425B040|Thaumaturgy.esp",
     "type": "MGEF DNAM",
@@ -2368,7 +2368,7 @@
   },
   {
     "original": "Lingering Sun Damage",
-    "string": "持续阳光伤害",
+    "string": "持续太阳伤害",
     "status": "TranslationComplete",
     "form_id": "043AE54D|Thaumaturgy.esp",
     "type": "MGEF FULL",
@@ -2413,7 +2413,7 @@
   },
   {
     "original": "Deals <mag> Frost damage to Health and Stamina, and leaves behind a hazard that deals extra damage over <10> seconds. ",
-    "string": "造成<mag>点寒霜伤害，同时削减生命与耐力，并留下一片危险区域，在<10>秒内持续造成额外伤害。",
+    "string": "造成<mag>点寒霜伤害，同时削减生命与耐力，并留下一片寒霜区域，在<10>秒内持续造成额外伤害。",
     "status": "TranslationComplete",
     "form_id": "043D6D69|Thaumaturgy.esp",
     "type": "MGEF DNAM",
@@ -2494,7 +2494,7 @@
   },
   {
     "original": "Lingering Sun Damage",
-    "string": "持续阳光伤害",
+    "string": "持续太阳伤害",
     "status": "TranslationComplete",
     "form_id": "042EDEA0|Thaumaturgy.esp",
     "type": "MGEF FULL",
@@ -2503,7 +2503,7 @@
   },
   {
     "original": "Deals <mag> Sun Damage per second for <dur> seconds to the undead.",
-    "string": "每秒对亡灵造成<mag>点阳光伤害，持续<dur>秒。",
+    "string": "每秒对亡灵造成<mag>点太阳伤害，持续<dur>秒。",
     "status": "TranslationComplete",
     "form_id": "042EDEA0|Thaumaturgy.esp",
     "type": "MGEF DNAM",
@@ -2728,7 +2728,7 @@
   },
   {
     "original": "Fortify Poison Use",
-    "string": "强化用毒",
+    "string": "毒药生效次数提升",
     "status": "TranslationComplete",
     "form_id": "043583F3|Thaumaturgy.esp",
     "type": "MGEF FULL",
@@ -3313,7 +3313,7 @@
   },
   {
     "original": "Fortify Alteration Cost",
-    "string": "强化变化系耗魔",
+    "string": "变化系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "0007A107|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -3340,7 +3340,7 @@
   },
   {
     "original": "Fortify Conjuration Cost",
-    "string": "强化召唤系耗魔",
+    "string": "召唤系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "0007A10A|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -3349,7 +3349,7 @@
   },
   {
     "original": "Fortify Destruction Cost",
-    "string": "强化毁灭系耗魔",
+    "string": "毁灭系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "0007A10B|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -3376,7 +3376,7 @@
   },
   {
     "original": "Fortify Illusion Cost",
-    "string": "强化幻术系耗魔",
+    "string": "幻术系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "0007A10F|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -3430,7 +3430,7 @@
   },
   {
     "original": "Fortify Restoration Cost",
-    "string": "强化恢复系耗魔",
+    "string": "恢复系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "0007A116|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -3484,7 +3484,7 @@
   },
   {
     "original": "Fortify Potion Duration",
-    "string": "强化药水持续",
+    "string": "药水持续时间延长",
     "status": "TranslationComplete",
     "form_id": "0008B65B|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -3493,7 +3493,7 @@
   },
   {
     "original": "Fortify Potion Duration",
-    "string": "强化药水持续",
+    "string": "药水持续时间延长",
     "status": "TranslationComplete",
     "form_id": "0008B65D|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -3502,7 +3502,7 @@
   },
   {
     "original": "Fortify Potion Duration",
-    "string": "强化药水持续",
+    "string": "药水持续时间延长",
     "status": "TranslationComplete",
     "form_id": "0008B65E|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -3511,7 +3511,7 @@
   },
   {
     "original": "Fortify Potion Duration",
-    "string": "强化药水持续",
+    "string": "药水持续时间延长",
     "status": "TranslationComplete",
     "form_id": "0008B65F|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -3520,7 +3520,7 @@
   },
   {
     "original": "Fortify Potion Duration",
-    "string": "强化药水持续",
+    "string": "药水持续时间延长",
     "status": "TranslationComplete",
     "form_id": "0008B660|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -3529,7 +3529,7 @@
   },
   {
     "original": "Fortify Potion Duration",
-    "string": "强化药水持续",
+    "string": "药水持续时间延长",
     "status": "TranslationComplete",
     "form_id": "0008B661|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -3790,7 +3790,7 @@
   },
   {
     "original": "Fortify Conjuration Cost",
-    "string": "强化召唤系耗魔",
+    "string": "召唤系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "000AD453|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -3799,7 +3799,7 @@
   },
   {
     "original": "Fortify Conjuration Cost",
-    "string": "强化召唤系耗魔",
+    "string": "召唤系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "000AD454|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -3808,7 +3808,7 @@
   },
   {
     "original": "Fortify Conjuration Cost",
-    "string": "强化召唤系耗魔",
+    "string": "召唤系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "000AD455|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -3817,7 +3817,7 @@
   },
   {
     "original": "Fortify Conjuration Cost",
-    "string": "强化召唤系耗魔",
+    "string": "召唤系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "000AD456|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -3826,7 +3826,7 @@
   },
   {
     "original": "Fortify Conjuration Cost",
-    "string": "强化召唤系耗魔",
+    "string": "召唤系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "000AD457|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -3835,7 +3835,7 @@
   },
   {
     "original": "Fortify Destruction Cost",
-    "string": "强化毁灭系耗魔",
+    "string": "毁灭系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "000AD458|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -3844,7 +3844,7 @@
   },
   {
     "original": "Fortify Destruction Cost",
-    "string": "强化毁灭系耗魔",
+    "string": "毁灭系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "000AD459|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -3853,7 +3853,7 @@
   },
   {
     "original": "Fortify Destruction Cost",
-    "string": "强化毁灭系耗魔",
+    "string": "毁灭系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "000AD45A|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -3862,7 +3862,7 @@
   },
   {
     "original": "Fortify Destruction Cost",
-    "string": "强化毁灭系耗魔",
+    "string": "毁灭系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "000AD45B|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -3871,7 +3871,7 @@
   },
   {
     "original": "Fortify Destruction Cost",
-    "string": "强化毁灭系耗魔",
+    "string": "毁灭系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "000AD45C|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -3934,7 +3934,7 @@
   },
   {
     "original": "Fortify Illusion Cost",
-    "string": "强化幻术系耗魔",
+    "string": "幻术系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "000AD465|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -3943,7 +3943,7 @@
   },
   {
     "original": "Fortify Illusion Cost",
-    "string": "强化幻术系耗魔",
+    "string": "幻术系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "000AD466|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -4060,7 +4060,7 @@
   },
   {
     "original": "Fortify Restoration Cost",
-    "string": "强化恢复系耗魔",
+    "string": "恢复系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "000AD475|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -4069,7 +4069,7 @@
   },
   {
     "original": "Fortify Restoration Cost",
-    "string": "强化恢复系耗魔",
+    "string": "恢复系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "000AD476|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -4249,7 +4249,7 @@
   },
   {
     "original": "Fortify Alteration Cost",
-    "string": "强化变化系耗魔",
+    "string": "变化系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "000AD49F|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -4258,7 +4258,7 @@
   },
   {
     "original": "Fortify Alteration Cost",
-    "string": "强化变化系耗魔",
+    "string": "变化系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "000AD4A0|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -4366,7 +4366,7 @@
   },
   {
     "original": "Fortify Illusion Cost",
-    "string": "强化幻术系耗魔",
+    "string": "幻术系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "000BE002|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -4375,7 +4375,7 @@
   },
   {
     "original": "Fortify Illusion Cost",
-    "string": "强化幻术系耗魔",
+    "string": "幻术系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "000BE003|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -4384,7 +4384,7 @@
   },
   {
     "original": "Fortify Illusion Cost",
-    "string": "强化幻术系耗魔",
+    "string": "幻术系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "000BE004|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -4510,7 +4510,7 @@
   },
   {
     "original": "Fortify Restoration Cost",
-    "string": "强化恢复系耗魔",
+    "string": "恢复系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "000BE015|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -4519,7 +4519,7 @@
   },
   {
     "original": "Fortify Restoration Cost",
-    "string": "强化恢复系耗魔",
+    "string": "恢复系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "000BE016|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -4528,7 +4528,7 @@
   },
   {
     "original": "Fortify Restoration Cost",
-    "string": "强化恢复系耗魔",
+    "string": "恢复系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "000BE017|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -4789,7 +4789,7 @@
   },
   {
     "original": "Fortify Alteration Cost",
-    "string": "强化变化系耗魔",
+    "string": "变化系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "000BE037|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -4798,7 +4798,7 @@
   },
   {
     "original": "Fortify Alteration Cost",
-    "string": "强化变化系耗魔",
+    "string": "变化系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "000BE038|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -4807,7 +4807,7 @@
   },
   {
     "original": "Fortify Alteration Cost",
-    "string": "强化变化系耗魔",
+    "string": "变化系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "000BE039|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -4933,7 +4933,7 @@
   },
   {
     "original": "Fortify Destruction Cost",
-    "string": "强化毁灭系耗魔",
+    "string": "毁灭系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "00104D6B|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -4942,7 +4942,7 @@
   },
   {
     "original": "Fortify Conjuration Cost",
-    "string": "强化召唤系耗魔",
+    "string": "召唤系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "00104D6C|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -4951,7 +4951,7 @@
   },
   {
     "original": "Fortify Alteration Cost",
-    "string": "强化变化系耗魔",
+    "string": "变化系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "00104D6D|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -4960,7 +4960,7 @@
   },
   {
     "original": "Fortify Restoration Cost",
-    "string": "强化恢复系耗魔",
+    "string": "恢复系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "00104D6F|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -4969,7 +4969,7 @@
   },
   {
     "original": "Fortify Restoration Cost",
-    "string": "强化恢复系耗魔",
+    "string": "恢复系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "00104D70|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -4978,7 +4978,7 @@
   },
   {
     "original": "Fortify Restoration Cost",
-    "string": "强化恢复系耗魔",
+    "string": "恢复系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "00104D71|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -4987,7 +4987,7 @@
   },
   {
     "original": "Fortify Restoration Cost",
-    "string": "强化恢复系耗魔",
+    "string": "恢复系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "00104D72|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -4996,7 +4996,7 @@
   },
   {
     "original": "Fortify Restoration Cost",
-    "string": "强化恢复系耗魔",
+    "string": "恢复系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "00104D73|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5005,7 +5005,7 @@
   },
   {
     "original": "Fortify Restoration Cost",
-    "string": "强化恢复系耗魔",
+    "string": "恢复系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "00104D74|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5014,7 +5014,7 @@
   },
   {
     "original": "Fortify Illusion Cost",
-    "string": "强化幻术系耗魔",
+    "string": "幻术系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "00104D75|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5023,7 +5023,7 @@
   },
   {
     "original": "Fortify Alteration Cost",
-    "string": "强化变化系耗魔",
+    "string": "变化系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "00104D76|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5032,7 +5032,7 @@
   },
   {
     "original": "Fortify Alteration Cost",
-    "string": "强化变化系耗魔",
+    "string": "变化系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "00104D77|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5041,7 +5041,7 @@
   },
   {
     "original": "Fortify Alteration Cost",
-    "string": "强化变化系耗魔",
+    "string": "变化系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "00104D78|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5050,7 +5050,7 @@
   },
   {
     "original": "Fortify Alteration Cost",
-    "string": "强化变化系耗魔",
+    "string": "变化系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "00104D79|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5059,7 +5059,7 @@
   },
   {
     "original": "Fortify Alteration Cost",
-    "string": "强化变化系耗魔",
+    "string": "变化系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "00104D7A|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5068,7 +5068,7 @@
   },
   {
     "original": "Fortify Conjuration Cost",
-    "string": "强化召唤系耗魔",
+    "string": "召唤系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "00104D7B|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5077,7 +5077,7 @@
   },
   {
     "original": "Fortify Conjuration Cost",
-    "string": "强化召唤系耗魔",
+    "string": "召唤系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "00104D7C|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5086,7 +5086,7 @@
   },
   {
     "original": "Fortify Conjuration Cost",
-    "string": "强化召唤系耗魔",
+    "string": "召唤系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "00104D7D|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5095,7 +5095,7 @@
   },
   {
     "original": "Fortify Conjuration Cost",
-    "string": "强化召唤系耗魔",
+    "string": "召唤系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "00104D7E|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5104,7 +5104,7 @@
   },
   {
     "original": "Fortify Conjuration Cost",
-    "string": "强化召唤系耗魔",
+    "string": "召唤系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "00104D7F|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5113,7 +5113,7 @@
   },
   {
     "original": "Fortify Destruction Cost",
-    "string": "强化毁灭系耗魔",
+    "string": "毁灭系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "00104D80|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5122,7 +5122,7 @@
   },
   {
     "original": "Fortify Destruction Cost",
-    "string": "强化毁灭系耗魔",
+    "string": "毁灭系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "00104D81|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5131,7 +5131,7 @@
   },
   {
     "original": "Fortify Destruction Cost",
-    "string": "强化毁灭系耗魔",
+    "string": "毁灭系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "00104D82|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5140,7 +5140,7 @@
   },
   {
     "original": "Fortify Destruction Cost",
-    "string": "强化毁灭系耗魔",
+    "string": "毁灭系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "00104D83|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5149,7 +5149,7 @@
   },
   {
     "original": "Fortify Destruction Cost",
-    "string": "强化毁灭系耗魔",
+    "string": "毁灭系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "00104D84|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5158,7 +5158,7 @@
   },
   {
     "original": "Fortify Illusion Cost",
-    "string": "强化幻术系耗魔",
+    "string": "幻术系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "00104D8A|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5167,7 +5167,7 @@
   },
   {
     "original": "Fortify Illusion Cost",
-    "string": "强化幻术系耗魔",
+    "string": "幻术系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "00104D8B|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5176,7 +5176,7 @@
   },
   {
     "original": "Fortify Illusion Cost",
-    "string": "强化幻术系耗魔",
+    "string": "幻术系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "00104D8C|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5185,7 +5185,7 @@
   },
   {
     "original": "Fortify Illusion Cost",
-    "string": "强化幻术系耗魔",
+    "string": "幻术系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "00104D8D|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5194,7 +5194,7 @@
   },
   {
     "original": "Fortify Illusion Cost",
-    "string": "强化幻术系耗魔",
+    "string": "幻术系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "00104D8E|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5266,7 +5266,7 @@
   },
   {
     "original": "Fortify Alteration Cost",
-    "string": "强化变化系耗魔",
+    "string": "变化系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "0010E2FB|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5275,7 +5275,7 @@
   },
   {
     "original": "Fortify Alteration Cost",
-    "string": "强化变化系耗魔",
+    "string": "变化系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "0010E2FC|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5284,7 +5284,7 @@
   },
   {
     "original": "Fortify Alteration Cost",
-    "string": "强化变化系耗魔",
+    "string": "变化系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "0010E2FD|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5293,7 +5293,7 @@
   },
   {
     "original": "Fortify Alteration Cost",
-    "string": "强化变化系耗魔",
+    "string": "变化系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "0010E2FE|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5302,7 +5302,7 @@
   },
   {
     "original": "Fortify Alteration Cost",
-    "string": "强化变化系耗魔",
+    "string": "变化系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "0010E2FF|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5311,7 +5311,7 @@
   },
   {
     "original": "Fortify Conjuration Cost",
-    "string": "强化召唤系耗魔",
+    "string": "召唤系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "0010E300|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5320,7 +5320,7 @@
   },
   {
     "original": "Fortify Conjuration Cost",
-    "string": "强化召唤系耗魔",
+    "string": "召唤系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "0010E301|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5329,7 +5329,7 @@
   },
   {
     "original": "Fortify Conjuration Cost",
-    "string": "强化召唤系耗魔",
+    "string": "召唤系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "0010E302|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5338,7 +5338,7 @@
   },
   {
     "original": "Fortify Conjuration Cost",
-    "string": "强化召唤系耗魔",
+    "string": "召唤系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "0010E303|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5347,7 +5347,7 @@
   },
   {
     "original": "Fortify Conjuration Cost",
-    "string": "强化召唤系耗魔",
+    "string": "召唤系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "0010E304|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5356,7 +5356,7 @@
   },
   {
     "original": "Fortify Destruction Cost",
-    "string": "强化毁灭系耗魔",
+    "string": "毁灭系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "0010E305|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5365,7 +5365,7 @@
   },
   {
     "original": "Fortify Destruction Cost",
-    "string": "强化毁灭系耗魔",
+    "string": "毁灭系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "0010E306|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5374,7 +5374,7 @@
   },
   {
     "original": "Fortify Destruction Cost",
-    "string": "强化毁灭系耗魔",
+    "string": "毁灭系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "0010E307|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5383,7 +5383,7 @@
   },
   {
     "original": "Fortify Destruction Cost",
-    "string": "强化毁灭系耗魔",
+    "string": "毁灭系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "0010E308|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5392,7 +5392,7 @@
   },
   {
     "original": "Fortify Destruction Cost",
-    "string": "强化毁灭系耗魔",
+    "string": "毁灭系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "0010E309|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5401,7 +5401,7 @@
   },
   {
     "original": "Fortify Illusion Cost",
-    "string": "强化幻术系耗魔",
+    "string": "幻术系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "0010E30A|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5419,7 +5419,7 @@
   },
   {
     "original": "Fortify Restoration Cost",
-    "string": "强化恢复系耗魔",
+    "string": "恢复系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "0010E30C|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5428,7 +5428,7 @@
   },
   {
     "original": "Fortify Restoration Cost",
-    "string": "强化恢复系耗魔",
+    "string": "恢复系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "0010E30D|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5437,7 +5437,7 @@
   },
   {
     "original": "Fortify Restoration Cost",
-    "string": "强化恢复系耗魔",
+    "string": "恢复系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "0010E30E|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5446,7 +5446,7 @@
   },
   {
     "original": "Fortify Restoration Cost",
-    "string": "强化恢复系耗魔",
+    "string": "恢复系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "0010E30F|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5455,7 +5455,7 @@
   },
   {
     "original": "Fortify Restoration Cost",
-    "string": "强化恢复系耗魔",
+    "string": "恢复系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "0010E310|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5500,7 +5500,7 @@
   },
   {
     "original": "Fortify Illusion Cost",
-    "string": "强化幻术系耗魔",
+    "string": "幻术系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "0010E315|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5509,7 +5509,7 @@
   },
   {
     "original": "Fortify Illusion Cost",
-    "string": "强化幻术系耗魔",
+    "string": "幻术系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "0010E316|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5518,7 +5518,7 @@
   },
   {
     "original": "Fortify Illusion Cost",
-    "string": "强化幻术系耗魔",
+    "string": "幻术系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "0010E317|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5527,7 +5527,7 @@
   },
   {
     "original": "Fortify Illusion Cost",
-    "string": "强化幻术系耗魔",
+    "string": "幻术系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "0010E318|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5536,7 +5536,7 @@
   },
   {
     "original": "Fortify Potion Duration",
-    "string": "强化药水持续",
+    "string": "药水持续时间延长",
     "status": "TranslationComplete",
     "form_id": "0010FB70|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5545,7 +5545,7 @@
   },
   {
     "original": "Fortify Alteration Cost",
-    "string": "强化变化系耗魔",
+    "string": "变化系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "0010FB71|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5572,7 +5572,7 @@
   },
   {
     "original": "Fortify Conjuration Cost",
-    "string": "强化召唤系耗魔",
+    "string": "召唤系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "0010FB74|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5581,7 +5581,7 @@
   },
   {
     "original": "Fortify Destruction Cost",
-    "string": "强化毁灭系耗魔",
+    "string": "毁灭系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "0010FB75|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5617,7 +5617,7 @@
   },
   {
     "original": "Fortify Illusion Cost",
-    "string": "强化幻术系耗魔",
+    "string": "幻术系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "0010FB79|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -5680,7 +5680,7 @@
   },
   {
     "original": "Fortify Restoration Cost",
-    "string": "强化恢复系耗魔",
+    "string": "恢复系法术耗魔降低",
     "status": "TranslationComplete",
     "form_id": "0010FB81|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -6103,7 +6103,7 @@
   },
   {
     "original": "Fortify Alteration Duration",
-    "string": "强化变化系持续",
+    "string": "变化系法术持续时间延长",
     "status": "TranslationComplete",
     "form_id": "040BBD87|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -6112,7 +6112,7 @@
   },
   {
     "original": "Fortify Alteration Duration",
-    "string": "强化变化系持续",
+    "string": "变化系法术持续时间延长",
     "status": "TranslationComplete",
     "form_id": "040BBD88|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -6121,7 +6121,7 @@
   },
   {
     "original": "Fortify Alteration Duration",
-    "string": "强化变化系持续",
+    "string": "变化系法术持续时间延长",
     "status": "TranslationComplete",
     "form_id": "040BBD89|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -6130,7 +6130,7 @@
   },
   {
     "original": "Fortify Alteration Duration",
-    "string": "强化变化系持续",
+    "string": "变化系法术持续时间延长",
     "status": "TranslationComplete",
     "form_id": "040BBD8A|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -6139,7 +6139,7 @@
   },
   {
     "original": "Fortify Alteration Duration",
-    "string": "强化变化系持续",
+    "string": "变化系法术持续时间延长",
     "status": "TranslationComplete",
     "form_id": "040BBD8B|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -6148,7 +6148,7 @@
   },
   {
     "original": "Fortify Alteration Duration",
-    "string": "强化变化系持续",
+    "string": "变化系法术持续时间延长",
     "status": "TranslationComplete",
     "form_id": "040BBD8C|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -6157,7 +6157,7 @@
   },
   {
     "original": "Fortify Alteration Duration",
-    "string": "强化变化系持续",
+    "string": "变化系法术持续时间延长",
     "status": "TranslationComplete",
     "form_id": "040BBD8D|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -6166,7 +6166,7 @@
   },
   {
     "original": "Fortify Conjuration Duration",
-    "string": "强化召唤系持续",
+    "string": "召唤系法术持续时间延长",
     "status": "TranslationComplete",
     "form_id": "040BBD8E|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -6175,7 +6175,7 @@
   },
   {
     "original": "Fortify Conjuration Duration",
-    "string": "强化召唤系持续",
+    "string": "召唤系法术持续时间延长",
     "status": "TranslationComplete",
     "form_id": "040BBD8F|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -6184,7 +6184,7 @@
   },
   {
     "original": "Fortify Conjuration Duration",
-    "string": "强化召唤系持续",
+    "string": "召唤系法术持续时间延长",
     "status": "TranslationComplete",
     "form_id": "040BBD90|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -6193,7 +6193,7 @@
   },
   {
     "original": "Fortify Conjuration Duration",
-    "string": "强化召唤系持续",
+    "string": "召唤系法术持续时间延长",
     "status": "TranslationComplete",
     "form_id": "040BBD91|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -6202,7 +6202,7 @@
   },
   {
     "original": "Fortify Conjuration Duration",
-    "string": "强化召唤系持续",
+    "string": "召唤系法术持续时间延长",
     "status": "TranslationComplete",
     "form_id": "040BBD92|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -6211,7 +6211,7 @@
   },
   {
     "original": "Fortify Conjuration Duration",
-    "string": "强化召唤系持续",
+    "string": "召唤系法术持续时间延长",
     "status": "TranslationComplete",
     "form_id": "040BBD93|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -6220,7 +6220,7 @@
   },
   {
     "original": "Fortify Conjuration Duration",
-    "string": "强化召唤系持续",
+    "string": "召唤系法术持续时间延长",
     "status": "TranslationComplete",
     "form_id": "040BBD94|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -7255,7 +7255,7 @@
   },
   {
     "original": "Cast Light",
-    "string": "施放光照",
+    "string": "释放光芒",
     "status": "TranslationComplete",
     "form_id": "04209F81|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -7264,7 +7264,7 @@
   },
   {
     "original": "Cast Light",
-    "string": "施放光照",
+    "string": "释放光芒",
     "status": "TranslationComplete",
     "form_id": "04209F86|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -7273,7 +7273,7 @@
   },
   {
     "original": "Fortify Restoration Duration",
-    "string": "强化恢复系持续",
+    "string": "恢复系法术持续时间延长",
     "status": "TranslationComplete",
     "form_id": "0421419F|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -7282,7 +7282,7 @@
   },
   {
     "original": "Fortify Restoration Duration",
-    "string": "强化恢复系持续",
+    "string": "恢复系法术持续时间延长",
     "status": "TranslationComplete",
     "form_id": "042141A3|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -7291,7 +7291,7 @@
   },
   {
     "original": "Fortify Restoration Duration",
-    "string": "强化恢复系持续",
+    "string": "恢复系法术持续时间延长",
     "status": "TranslationComplete",
     "form_id": "042141A4|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -7300,7 +7300,7 @@
   },
   {
     "original": "Fortify Restoration Duration",
-    "string": "强化恢复系持续",
+    "string": "恢复系法术持续时间延长",
     "status": "TranslationComplete",
     "form_id": "042141A6|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -7309,7 +7309,7 @@
   },
   {
     "original": "Fortify Restoration Duration",
-    "string": "强化恢复系持续",
+    "string": "恢复系法术持续时间延长",
     "status": "TranslationComplete",
     "form_id": "042141A8|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -7318,7 +7318,7 @@
   },
   {
     "original": "Fortify Restoration Duration",
-    "string": "强化恢复系持续",
+    "string": "恢复系法术持续时间延长",
     "status": "TranslationComplete",
     "form_id": "042141AA|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -7327,7 +7327,7 @@
   },
   {
     "original": "Fortify Illusion Duration",
-    "string": "强化幻术系持续",
+    "string": "幻术系法术持续时间延长",
     "status": "TranslationComplete",
     "form_id": "042141AE|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -7336,7 +7336,7 @@
   },
   {
     "original": "Fortify Illusion Duration",
-    "string": "强化幻术系持续",
+    "string": "幻术系法术持续时间延长",
     "status": "TranslationComplete",
     "form_id": "042141AF|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -7345,7 +7345,7 @@
   },
   {
     "original": "Fortify Illusion Duration",
-    "string": "强化幻术系持续",
+    "string": "幻术系法术持续时间延长",
     "status": "TranslationComplete",
     "form_id": "042141B1|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -7354,7 +7354,7 @@
   },
   {
     "original": "Fortify Illusion Duration",
-    "string": "强化幻术系持续",
+    "string": "幻术系法术持续时间延长",
     "status": "TranslationComplete",
     "form_id": "042141B3|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -7363,7 +7363,7 @@
   },
   {
     "original": "Fortify Illusion Duration",
-    "string": "强化幻术系持续",
+    "string": "幻术系法术持续时间延长",
     "status": "TranslationComplete",
     "form_id": "042141B5|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -7372,7 +7372,7 @@
   },
   {
     "original": "Fortify Shout Duration",
-    "string": "强化龙吼持续",
+    "string": "龙吼持续时间延长",
     "status": "TranslationComplete",
     "form_id": "042141B9|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -7381,7 +7381,7 @@
   },
   {
     "original": "Fortify Shout Duration",
-    "string": "强化龙吼持续",
+    "string": "龙吼持续时间延长",
     "status": "TranslationComplete",
     "form_id": "042141BA|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -7390,7 +7390,7 @@
   },
   {
     "original": "Fortify Shout Duration",
-    "string": "强化龙吼持续",
+    "string": "龙吼持续时间延长",
     "status": "TranslationComplete",
     "form_id": "042141BC|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -7399,7 +7399,7 @@
   },
   {
     "original": "Fortify Shout Duration",
-    "string": "强化龙吼持续",
+    "string": "龙吼持续时间延长",
     "status": "TranslationComplete",
     "form_id": "042141BE|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -7408,7 +7408,7 @@
   },
   {
     "original": "Fortify Shout Duration",
-    "string": "强化龙吼持续",
+    "string": "龙吼持续时间延长",
     "status": "TranslationComplete",
     "form_id": "042141C0|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -7714,7 +7714,7 @@
   },
   {
     "original": "Fortify Poison Use",
-    "string": "强化用毒",
+    "string": "毒药生效次数提升",
     "status": "TranslationComplete",
     "form_id": "043583F4|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -7723,7 +7723,7 @@
   },
   {
     "original": "Fortify Poison Use",
-    "string": "强化用毒",
+    "string": "毒药生效次数提升",
     "status": "TranslationComplete",
     "form_id": "043583F5|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -7732,7 +7732,7 @@
   },
   {
     "original": "Fortify Poison Use",
-    "string": "强化用毒",
+    "string": "毒药生效次数提升",
     "status": "TranslationComplete",
     "form_id": "043583F9|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -7741,7 +7741,7 @@
   },
   {
     "original": "Fortify Poison Use",
-    "string": "强化用毒",
+    "string": "毒药生效次数提升",
     "status": "TranslationComplete",
     "form_id": "043583FA|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -7750,7 +7750,7 @@
   },
   {
     "original": "Fortify Poison Use",
-    "string": "强化用毒",
+    "string": "毒药生效次数提升",
     "status": "TranslationComplete",
     "form_id": "043583FC|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -95032,7 +95032,7 @@
   },
   {
     "original": "Unified perk for applying skill benefits from perks",
-    "string": "统一应用各技能增益的通用技能。",
+    "string": "用于统一应用技能增益的通用技能。",
     "status": "TranslationComplete",
     "form_id": "000CF788|Thaumaturgy.esp",
     "type": "PERK DESC",
@@ -95095,7 +95095,7 @@
   },
   {
     "original": "Destruction Adept Perk",
-    "string": "毁灭系专家技能",
+    "string": "毁灭系老手技能",
     "status": "TranslationComplete",
     "form_id": "040CA55E|Thaumaturgy.esp",
     "type": "PERK FULL",
@@ -95131,7 +95131,7 @@
   },
   {
     "original": "Alteration Expert Perk",
-    "string": "变化系大师技能",
+    "string": "变化系专家技能",
     "status": "TranslationComplete",
     "form_id": "040CA566|Thaumaturgy.esp",
     "type": "PERK FULL",
@@ -95149,7 +95149,7 @@
   },
   {
     "original": "Destruction Expert Perk",
-    "string": "毁灭系大师技能",
+    "string": "毁灭系专家技能",
     "status": "TranslationComplete",
     "form_id": "040CA568|Thaumaturgy.esp",
     "type": "PERK FULL",
@@ -95167,7 +95167,7 @@
   },
   {
     "original": "Illusion Adept Perk",
-    "string": "幻术系专家技能",
+    "string": "幻术系老手技能",
     "status": "TranslationComplete",
     "form_id": "040CA56A|Thaumaturgy.esp",
     "type": "PERK FULL",
@@ -95185,7 +95185,7 @@
   },
   {
     "original": "Illusion Expert Perk",
-    "string": "幻术系大师技能",
+    "string": "幻术系专家技能",
     "status": "TranslationComplete",
     "form_id": "040CA56C|Thaumaturgy.esp",
     "type": "PERK FULL",
@@ -95203,7 +95203,7 @@
   },
   {
     "original": "Conjuration Adept Perk",
-    "string": "召唤系专家技能",
+    "string": "召唤系老手技能",
     "status": "TranslationComplete",
     "form_id": "040CA56E|Thaumaturgy.esp",
     "type": "PERK FULL",
@@ -95221,7 +95221,7 @@
   },
   {
     "original": "Conjuration Expert Perk",
-    "string": "召唤系大师技能",
+    "string": "召唤系专家技能",
     "status": "TranslationComplete",
     "form_id": "040CA570|Thaumaturgy.esp",
     "type": "PERK FULL",
@@ -95239,7 +95239,7 @@
   },
   {
     "original": "Restoration Adept Perk",
-    "string": "恢复系专家技能",
+    "string": "恢复系老手技能",
     "status": "TranslationComplete",
     "form_id": "040CA572|Thaumaturgy.esp",
     "type": "PERK FULL",
@@ -95257,7 +95257,7 @@
   },
   {
     "original": "Restoration Expert Perk",
-    "string": "恢复系大师技能",
+    "string": "恢复系专家技能",
     "status": "TranslationComplete",
     "form_id": "040CA574|Thaumaturgy.esp",
     "type": "PERK FULL",
@@ -95275,7 +95275,7 @@
   },
   {
     "original": "Alteration Adept Perk",
-    "string": "变化系专家技能",
+    "string": "变化系老手技能",
     "status": "TranslationComplete",
     "form_id": "0429CE28|Thaumaturgy.esp",
     "type": "PERK FULL",
