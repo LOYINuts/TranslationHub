@@ -1,0 +1,8 @@
+{
+  "module": "Valerica Diabologue Add-On",
+  "version": "1.0.0.7",
+  "plugins": {
+    "ValericaDAO.esp": "F:/games/MO2data/MYSSE/mods/Valerica Diabologue Add-On - Follower - ESPFE (Dialogue Expansion)/ValericaDAO.esp"
+  },
+  "output_archive": "F:/汉化发布/valerica-dao.7z"
+}
