@@ -388,7 +388,7 @@
   },
   {
     "original": "<font face=\"$HandwrittenFont\">\r\nMy goat has wandered off again. She's such a spirited creature... always too curious for her own good. Last time I saw her, she was investigating some passing giants.\r\n\r\nIf you happen upon her, I'll gladly pay for her safe return. She's no prize beast, but she's mine, and the farm feels empty without her.\r\n\r\n--<Alias=QuestGiver>",
-    "string": "<font face=\"$HandwrittenFont\">\r\n我的山羊又跑丢了。她性子可野了...好奇心总害她闯祸。我最后见她时，她正凑上去打量路过的巨人呢。\r\n\r\n要是你碰巧见到她，能把她平安送回来，我一定好好答谢你。她算不上什么名贵的牲畜，但终究是我的家人——没了她，这农场都显得空落落的。\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n我的山羊又跑丢了。她性子可野了……好奇心总害她闯祸。我最后见她时，她正凑上去打量路过的巨人呢。\r\n\r\n要是你碰巧见到她，能把她平安送回来，我一定好好答谢你。她算不上什么名贵的牲畜，但终究是我的家人——没了她，这农场都显得空落落的。\r\n\r\n--<Alias=QuestGiver>",
     "status": "TranslationComplete",
     "form_id": "070001B8|MissivesExpansion.esp",
     "type": "BOOK DESC",
@@ -757,7 +757,7 @@
   },
   {
     "original": "Thanks a lot! Here... Take this. For all your hard work!",
-    "string": "非常感谢！来...拿着这个。感谢你的辛勤付出！",
+    "string": "非常感谢！来……拿着这个。感谢你的辛勤付出！",
     "status": "TranslationComplete",
     "form_id": "07000040|MissivesExpansion.esp",
     "type": "INFO NAM1",
@@ -910,7 +910,7 @@
   },
   {
     "original": "My thanks. I feel... better.",
-    "string": "谢谢。我感觉...好多了。",
+    "string": "谢谢。我感觉……好多了。",
     "status": "TranslationComplete",
     "form_id": "07000049|MissivesExpansion.esp",
     "type": "INFO NAM1",
@@ -1036,7 +1036,7 @@
   },
   {
     "original": "There it is! Ahhh... Good job!",
-    "string": "找到了！啊...干得好！",
+    "string": "找到了！啊……干得好！",
     "status": "TranslationComplete",
     "form_id": "07000068|MissivesExpansion.esp",
     "type": "INFO NAM1",
@@ -1054,7 +1054,7 @@
   },
   {
     "original": "Yes, yes... This is it! I don't know how you found this... But you obviously succeeded where I have failed.",
-    "string": "是的，是的...就是这个！我不知道你是怎么找到的...但显然你做到了我没能做到的事。",
+    "string": "是的，是的……就是这个！我不知道你是怎么找到的……但显然你做到了我没能做到的事。",
     "status": "TranslationComplete",
     "form_id": "0700005F|MissivesExpansion.esp",
     "type": "INFO NAM1",
@@ -1135,7 +1135,7 @@
   },
   {
     "original": "Well... here you go.",
-    "string": "嗯...给你。",
+    "string": "嗯……给你。",
     "status": "TranslationComplete",
     "form_id": "07000065|MissivesExpansion.esp",
     "type": "INFO NAM1",
@@ -1189,7 +1189,7 @@
   },
   {
     "original": "Well now... Would you look at that!",
-    "string": "哦...看看这个！",
+    "string": "哦……看看这个！",
     "status": "TranslationComplete",
     "form_id": "0700006F|MissivesExpansion.esp",
     "type": "INFO NAM1",
@@ -1711,7 +1711,7 @@
   },
   {
     "original": "Find a <Alias=Book>",
-    "string": "寻找一份<Alias=Book>",
+    "string": "寻找一件<Alias=Book>",
     "status": "TranslationComplete",
     "form_id": "0700002A|MissivesExpansion.esp",
     "type": "QUST NNAM",
