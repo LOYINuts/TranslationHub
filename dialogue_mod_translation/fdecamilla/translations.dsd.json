@@ -217,7 +217,7 @@
   },
   {
     "original": "Remind me not to eat anything you cook... \"Gourmet\".",
-    "string": "以后可别让我吃你做的任何……“美食”。",
+    "string": "以后别让我吃你做的任何东西……“美食家”。",
     "status": "TranslationComplete",
     "form_id": "05000805|FDE Camilla.esp",
     "type": "INFO NAM1",
@@ -298,7 +298,7 @@
   },
   {
     "original": "Whoever this Miraak is, he has messed with the wrong Dragonborn.",
-    "string": "不管这个米拉克是何方神圣，他这回想找茬，可找错了对象。",
+    "string": "不管这个米拉克是何方神圣，他这回可惹错了龙裔。",
     "status": "TranslationComplete",
     "form_id": "05000859|FDE Camilla.esp",
     "type": "INFO NAM1",
@@ -676,7 +676,7 @@
   },
   {
     "original": "I hate ash. Its texture, its color... and the fact that it's everywhere.",
-    "string": "我讨厌灰。那手感，那颜色……还有它简直无处不在这一点。",
+    "string": "我讨厌灰。那质感，那颜色……还有它简直无处不在这一点。",
     "status": "TranslationComplete",
     "form_id": "0500088D|FDE Camilla.esp",
     "type": "INFO NAM1",
@@ -829,7 +829,7 @@
   },
   {
     "original": "I hope I hadn't been a burden to you.",
-    "string": "我希望我没有成为你的负担。",
+    "string": "但愿我这一路没拖累你。",
     "status": "TranslationComplete",
     "form_id": "050008AD|FDE Camilla.esp",
     "type": "INFO NAM1",
@@ -901,7 +901,7 @@
   },
   {
     "original": "I should be careful not to slip. Snow tends to make that happen...",
-    "string": "我得当心别滑倒。这雪一落地，就容易摔跤……",
+    "string": "我得当心别滑倒。雪最容易让人滑倒了……",
     "status": "TranslationComplete",
     "form_id": "05000811|FDE Camilla.esp",
     "type": "INFO NAM1",
@@ -946,7 +946,7 @@
   },
   {
     "original": "Camilla, how do you feel about the Golden Claw's return?",
-    "string": "凯米拉，黄金龙爪回来了，你开心吗？",
+    "string": "卡米拉，黄金龙爪找回来了，你感觉怎么样？",
     "status": "TranslationComplete",
     "form_id": "05000819|FDE Camilla.esp",
     "type": "DIAL FULL",
@@ -964,7 +964,7 @@
   },
   {
     "original": "Camilla, would you like to join me in my adventures?",
-    "string": "凯米拉，你愿意和我一起去冒险吗？",
+    "string": "卡米拉，你愿意和我一起去冒险吗？",
     "status": "TranslationComplete",
     "form_id": "05000824|FDE Camilla.esp",
     "type": "INFO RNAM",
@@ -1027,7 +1027,7 @@
   },
   {
     "original": "It's not like this is the worst place on Nirn. I mean, I could name a few towns in Cyrodiil that are much filthier than Riverwood.",
-    "string": "这儿又不算奈恩上最糟的地方。希罗帝尔随便哪个镇子，我都能数出比河木镇脏得多的。",
+    "string": "这儿又不算奈恩上最糟的地方。我能给你数出好几座比河木镇脏得多的希罗帝尔城镇。",
     "status": "TranslationComplete",
     "form_id": "0500081F|FDE Camilla.esp",
     "type": "INFO NAM1",
@@ -1144,7 +1144,7 @@
   },
   {
     "original": "Lucan, I think you should let Camilla join me.",
-    "string": "卢坎，我看你就让凯米拉跟我一起去吧。",
+    "string": "卢坎，我看你就让卡米拉跟我一起去吧。",
     "status": "TranslationComplete",
     "form_id": "0500082E|FDE Camilla.esp",
     "type": "DIAL FULL",
@@ -1225,7 +1225,7 @@
   },
   {
     "original": "Now go. Tell Camilla she has her wish at last!",
-    "string": "去吧。告诉凯米拉，她总算如愿以偿了！",
+    "string": "去吧。告诉卡米拉，她总算如愿以偿了！",
     "status": "TranslationComplete",
     "form_id": "05000834|FDE Camilla.esp",
     "type": "INFO NAM1",
@@ -1297,7 +1297,7 @@
   },
   {
     "original": "Tell me more about yourself, Camilla.",
-    "string": "告诉我更多关于你自己的事吧，凯米拉。",
+    "string": "告诉我更多关于你自己的事吧，卡米拉。",
     "status": "TranslationComplete",
     "form_id": "05000849|FDE Camilla.esp",
     "type": "DIAL FULL",
@@ -1414,7 +1414,7 @@
   },
   {
     "original": "I'm not sure if it was pity, or simply that they didn't want to wait around and find out; but they didn't bother to come get Lucan and I.",
-    "string": "我不知道是他们动了恻隐之心，还是懒得留下来多查；总之他们没费心来找卢坎和我。",
+    "string": "我不知道是他们动了恻隐之心，还是不想留下来看个究竟；总之他们没费心来找卢坎和我。",
     "status": "TranslationComplete",
     "form_id": "05000867|FDE Camilla.esp",
     "type": "INFO NAM1",
@@ -1693,7 +1693,7 @@
   },
   {
     "original": "I trusted you with Camilla's safety, and now she's dead. If I had never let her go with you, I would still have my sister!",
-    "string": "我当初把凯米拉的安全托付给你，可她却死了。要是我没让她跟你走，我妹妹现在还活得好好的！",
+    "string": "我当初把卡米拉的安全托付给你，可她却死了。要是我没让她跟你走，我妹妹现在还活得好好的！",
     "status": "TranslationComplete",
     "form_id": "05000894|FDE Camilla.esp",
     "type": "INFO NAM1",
@@ -1720,7 +1720,7 @@
   },
   {
     "original": "Well, I like you the most. Is this answer fair enough to you?",
-    "string": "嗯~我最喜欢你了~这么说你开心了吧？",
+    "string": "嗯，我最喜欢你了。这个回答你满意吗？",
     "status": "TranslationComplete",
     "form_id": "050008A0|FDE Camilla.esp",
     "type": "INFO NAM1",
@@ -2026,7 +2026,7 @@
   },
   {
     "original": "Why is it so bad?",
-    "string": "这到底是有多糟？",
+    "string": "为什么会这么糟？",
     "status": "TranslationComplete",
     "form_id": "050008C9|FDE Camilla.esp",
     "type": "DIAL FULL",
@@ -2278,7 +2278,7 @@
   },
   {
     "original": "What of the corruption in Cyrodiil?",
-    "string": "希罗帝尔到底乱在哪儿？",
+    "string": "希罗帝尔的腐败又是怎么回事？",
     "status": "TranslationComplete",
     "form_id": "050008DE|FDE Camilla.esp",
     "type": "DIAL FULL",
@@ -2341,7 +2341,7 @@
   },
   {
     "original": "Criminals get out of jail?",
-    "string": "罪犯能逃出监狱？",
+    "string": "罪犯还能出狱？",
     "status": "TranslationComplete",
     "form_id": "050008E2|FDE Camilla.esp",
     "type": "DIAL FULL",
@@ -2710,7 +2710,7 @@
   },
   {
     "original": "With the sewers near bursting, many just took to dumping their refuse on the roads when no one's looking. That's why most wear black shoes nowadays.",
-    "string": "下水道堵得都快炸了，好些人就趁没人瞧见，把垃圾顺手倒在路边。所以如今大伙儿都爱穿黑鞋。",
+    "string": "下水道堵得都快炸了，好些人就趁没人瞧见，把垃圾顺手倒在路边。所以如今大多数人出门都穿黑鞋。",
     "status": "TranslationComplete",
     "form_id": "05000901|FDE Camilla.esp",
     "type": "INFO NAM1",
@@ -3016,7 +3016,7 @@
   },
   {
     "original": "Spreading the good word of the Lady of Love, yes? I can respect that. Skyrim needs more love.",
-    "string": "传播爱之女神的福音，是吧？这我能敬重。天际确实需要更多爱意。",
+    "string": "传播爱之女神的福音，是吧？这我挺佩服的。天际确实需要更多爱意。",
     "status": "TranslationComplete",
     "form_id": "05000A92|FDE Camilla.esp",
     "type": "INFO NAM1",
@@ -3115,7 +3115,7 @@
   },
   {
     "original": "I've heard of the Eldergleam before I came to Skyrim. It seems to be a popular site of pilgrimage.",
-    "string": "我来天际之前就听闻过古光树了。它似乎是一处备受尊崇的朝圣之地。",
+    "string": "我来天际之前就听闻过古光树了。它似乎是一处很受欢迎的朝圣地。",
     "status": "TranslationComplete",
     "form_id": "05000A9D|FDE Camilla.esp",
     "type": "INFO NAM1",
@@ -3322,7 +3322,7 @@
   },
   {
     "original": "Whiterun is a great place to settle in. So many people to talk to, and the city seems prosperous enough.",
-    "string": "白漫城是个定居的好地方。有那么多人可以交流，整座城市看起来也足够繁荣。",
+    "string": "白漫城是个定居的好地方。能说上话的人多，城里看着也够兴旺。",
     "status": "TranslationComplete",
     "form_id": "05000A01|FDE Camilla.esp",
     "type": "INFO NAM1",
@@ -3385,7 +3385,7 @@
   },
   {
     "original": "The Pale may be a frozen land, but this house can withstand any storm.",
-    "string": "苍原是个冰天雪地的地方，不过这房子再大的风暴也扛得住。",
+    "string": "苍原领是个冰天雪地的地方，不过这房子再大的风暴也扛得住。",
     "status": "TranslationComplete",
     "form_id": "05000A0A|FDE Camilla.esp",
     "type": "INFO NAM1",
@@ -4105,7 +4105,7 @@
   },
   {
     "original": "That's not precisely what a parent is like, but not far.",
-    "string": "这么说虽然不完全算为人父母，但也差不离了。",
+    "string": "虽然这不完全就是父母的样子，但也差不离了。",
     "status": "TranslationComplete",
     "form_id": "05000953|FDE Camilla.esp",
     "type": "DIAL FULL",
@@ -4213,7 +4213,7 @@
   },
   {
     "original": "It's a learning process, but you'll manage.",
-    "string": "这得慢慢学，你会的。",
+    "string": "这是个慢慢学的活儿，不过你能应付得来的。",
     "status": "TranslationComplete",
     "form_id": "05000962|FDE Camilla.esp",
     "type": "DIAL FULL",
@@ -4249,7 +4249,7 @@
   },
   {
     "original": "The little one is our responsibility now.",
-    "string": "这个小家伙现在归我们负责了。",
+    "string": "这个小家伙如今就是咱们的责任了。",
     "status": "TranslationComplete",
     "form_id": "05000967|FDE Camilla.esp",
     "type": "INFO NAM1",
@@ -4258,7 +4258,7 @@
   },
   {
     "original": "The little ones are our responsibility now.",
-    "string": "这些小家伙现在归我们负责了。",
+    "string": "这些小家伙如今就是咱们的责任了。",
     "status": "TranslationComplete",
     "form_id": "05000968|FDE Camilla.esp",
     "type": "INFO NAM1",
@@ -4276,7 +4276,7 @@
   },
   {
     "original": "I suppose I've helped Lucan somewhat with the chores and the book-keeping - but out here, facing all the things that are trying to kill you?",
-    "string": "我想我确实帮卢坎做了些家务、记了记帐——可到了外面，面对那些恨不得要你命的危险？",
+    "string": "我想我确实帮卢坎做了些家务、记记账——可到了外面，面对那些恨不得要你命的危险？",
     "status": "TranslationComplete",
     "form_id": "0500096A|FDE Camilla.esp",
     "type": "INFO NAM1",
@@ -4429,7 +4429,7 @@
   },
   {
     "original": "But I want to be truly sure. A life together... This is going to change both of us for good. Are you sure this is what you want?",
-    "string": "但我想你真正确定。相伴一生……这会把我们两个人都彻底改变。你确定这就是你想要的吗？",
+    "string": "不过我想先问清楚。相伴一生……这会把我们两个人都彻底改变。你确定这就是你想要的吗？",
     "status": "TranslationComplete",
     "form_id": "0500096E|FDE Camilla.esp",
     "type": "INFO NAM1",
@@ -4438,7 +4438,7 @@
   },
   {
     "original": "Even if not, I still like you the way you are. (Romance)",
-    "string": "就算不是，我也还是喜欢你本来的样子。（浪漫）",
+    "string": "就算不是这样，我也还是喜欢你本来的样子。（浪漫）",
     "status": "TranslationComplete",
     "form_id": "0500096F|FDE Camilla.esp",
     "type": "DIAL FULL",
@@ -4942,7 +4942,7 @@
   },
   {
     "original": "But legends and songs aside, you are the best hero I've known personally. Martin Septim is a legend of the past, and you are right here, with me.",
-    "string": "但抛开传说和歌谣不谈，你是我亲眼认识的最好的英雄。马丁·塞普汀是过去的传奇，而你就在这儿，就在我身边。",
+    "string": "但抛开传说和歌谣不谈，你是我认识的最了不起的英雄。马丁·塞普汀是过去的传奇，而你就在这儿，就在我身边。",
     "status": "TranslationComplete",
     "form_id": "050009B9|FDE Camilla.esp",
     "type": "INFO NAM1",
@@ -5653,7 +5653,7 @@
   },
   {
     "original": "Folks in Cyrodiil have much more to worry about than border disputes and religious schisms, you see.",
-    "string": "要知道，希罗帝尔人操心的事，比边境争端和宗教分裂要实际得多。",
+    "string": "要知道，希罗帝尔人要操心的事，可比边境争端和宗教分裂多得多。",
     "status": "TranslationComplete",
     "form_id": "05000A1D|FDE Camilla.esp",
     "type": "INFO NAM1",
@@ -5680,7 +5680,7 @@
   },
   {
     "original": "Most don't see him as a hero, that's for sure.",
-    "string": "肯定的是，大多数人都不把他当英雄。",
+    "string": "大多数人都不把他当英雄，这点可以肯定。",
     "status": "TranslationComplete",
     "form_id": "05000A21|FDE Camilla.esp",
     "type": "INFO NAM1",
@@ -5869,7 +5869,7 @@
   },
   {
     "original": "So, Lucan - how do you feel about your new sister-in-law?",
-    "string": "那么，卢坎——你觉得你的新妹媳怎么样？",
+    "string": "那么，卢坎——你觉得你的新嫂子怎么样？",
     "status": "TranslationComplete",
     "form_id": "05000A45|FDE Camilla.esp",
     "type": "INFO NAM1",
@@ -6328,7 +6328,7 @@
   },
   {
     "original": "Now, only time will tell us whether Skyrim will thrive under its new leadership.",
-    "string": "现在，只能让时间来告诉我们，天际在新主子的治理下能不能兴旺起来了。",
+    "string": "现在，只能让时间来告诉我们，天际在新的治理下能不能兴旺起来了。",
     "status": "TranslationComplete",
     "form_id": "05000A91|FDE Camilla.esp",
     "type": "INFO NAM1",

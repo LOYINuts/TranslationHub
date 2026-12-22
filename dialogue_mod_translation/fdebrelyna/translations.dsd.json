@@ -82,7 +82,7 @@
   },
   {
     "original": "Sometimes I daydream about that. Being free from their expectations, studying at my own pace, maybe even pursuing my passion for singing.",
-    "string": "有时我会幻想那样的日子：摆脱他们的期望，按自己的节奏学习，甚至去追求我喜欢的唱歌。",
+    "string": "有时我会幻想那样的日子：摆脱他们的期望，按自己的节奏学习，甚至去追求我热爱的歌唱。",
     "status": "TranslationComplete",
     "form_id": "05000807|FDE Brelyna.esp",
     "type": "INFO NAM1",
@@ -253,7 +253,7 @@
   },
   {
     "original": "The Telvanni wizards are more interested in politics than magical education. My parents didn't expect me to learn any real magic from them.",
-    "string": "泰瓦尼的法师们对政治比对教魔法更上心。我父母本来就没指望能从他们那儿学到真本事。",
+    "string": "泰瓦尼的法师们对政治的兴趣远大于魔法教育。我父母本来就没指望能从他们那儿学到真本事。",
     "status": "TranslationComplete",
     "form_id": "05000817|FDE Brelyna.esp",
     "type": "INFO NAM1",
@@ -262,7 +262,7 @@
   },
   {
     "original": "But at least the Telvanni know what they're doing. The Synods, on the other hand, barely even do magical studies.",
-    "string": "但至少泰瓦尼还清楚自己在干什么。至于希诺，几乎连魔法研究都谈不上。",
+    "string": "但至少泰瓦尼还清楚自己在干什么。至于希诺学会，几乎连魔法研究都不怎么做。",
     "status": "TranslationComplete",
     "form_id": "05000817|FDE Brelyna.esp",
     "type": "INFO NAM1",
@@ -271,7 +271,7 @@
   },
   {
     "original": "Of course, there's also the Thalmor in Alinor, where they apparently teach advanced magic... But it's not worth being branded a \"second-class elf\".",
-    "string": "当然，艾琳诺的梭默据说也教高深的魔法……但被贴上“二等精灵”的标签，可不值得。",
+    "string": "当然，艾琳诺的梭默据说也教高深的魔法……但为此被贴上“二等精灵”的标签，可不划算。",
     "status": "TranslationComplete",
     "form_id": "05000817|FDE Brelyna.esp",
     "type": "INFO NAM1",
@@ -298,7 +298,7 @@
   },
   {
     "original": "Maybe they would have, had they been able to find the time amidst their schemes against the other Telvanni and Great Houses.",
-    "string": "也许他们本来会教的——可惜他们忙着算计别的泰瓦尼和各大氏族，抽不出时间。",
+    "string": "也许他们本来会教的——可惜他们忙着算计其他泰瓦尼和各大贵族家族，抽不出时间。",
     "status": "TranslationComplete",
     "form_id": "05000819|FDE Brelyna.esp",
     "type": "INFO NAM1",
@@ -406,7 +406,7 @@
   },
   {
     "original": "Just because I come from House Telvanni, doesn't automatically make me a prodigy. I wish my parents understood that.",
-    "string": "光凭出身泰瓦尼家族，我可不会自动变成神童。真希望我父母能明白这一点。",
+    "string": "出身泰瓦尼家族，可不代表我就自动成了神童。真希望我父母能明白这一点。",
     "status": "TranslationComplete",
     "form_id": "05000823|FDE Brelyna.esp",
     "type": "INFO NAM1",
@@ -415,7 +415,7 @@
   },
   {
     "original": "What would I have done with my life without you?",
-    "string": "要是没有你，我的人生会变成什么样？",
+    "string": "要是没有你，我这辈子可怎么办？",
     "status": "TranslationComplete",
     "form_id": "0500083B|FDE Brelyna.esp",
     "type": "INFO NAM1",
@@ -460,7 +460,7 @@
   },
   {
     "original": "Solstheim has a good blend of Dunmer and Nordic sceneries.",
-    "string": "索瑟海姆的景色，融汇了丹莫与诺德两家的风味。",
+    "string": "索瑟海姆的景色，融合了丹莫与诺德两种风格。",
     "status": "TranslationComplete",
     "form_id": "0500087D|FDE Brelyna.esp",
     "type": "INFO NAM1",
@@ -505,7 +505,7 @@
   },
   {
     "original": "Even if I'm desperate to become a conjuration master, I'll never become like these rogue mages.",
-    "string": "就算我再渴望成为召唤系大师，也绝不会变得像这些堕落法师一样。",
+    "string": "就算我再渴望成为召唤系大师，也绝不会变得像这些流浪法师一样。",
     "status": "TranslationComplete",
     "form_id": "05000885|FDE Brelyna.esp",
     "type": "INFO NAM1",
@@ -595,7 +595,7 @@
   },
   {
     "original": "It's a great privilege to be named Azura's chosen. I'm happy for you.",
-    "string": "能被选为阿祖拉的选民是何等的荣幸。我为你感到高兴。",
+    "string": "能被选为阿祖拉的神选者，是何等的荣幸。我为你感到高兴。",
     "status": "TranslationComplete",
     "form_id": "0500088F|FDE Brelyna.esp",
     "type": "INFO NAM1",
@@ -604,7 +604,7 @@
   },
   {
     "original": "Are you sure it was wise to corrupt Azura's Star?",
-    "string": "你确定腐蚀阿祖拉之星是明智的吗？",
+    "string": "你确定腐化阿祖拉之星是明智的吗？",
     "status": "TranslationComplete",
     "form_id": "05000890|FDE Brelyna.esp",
     "type": "INFO NAM1",
@@ -685,7 +685,7 @@
   },
   {
     "original": "For all their glory, the Dwemer still fell anyway. A lesson we Telvanni will never learn from.",
-    "string": "锻莫再怎么辉煌，终究还是覆灭了。这种教训，我们泰瓦尼怕是永远学不会。",
+    "string": "锻莫再怎么辉煌，终究还是覆灭了。可这教训，我们泰瓦尼怕是永远也吸取不了。",
     "status": "TranslationComplete",
     "form_id": "0500084D|FDE Brelyna.esp",
     "type": "INFO NAM1",
@@ -712,7 +712,7 @@
   },
   {
     "original": "The Falmer are sick creatures.",
-    "string": "伐莫是病态的生物。",
+    "string": "伐莫是些令人作呕的生物。",
     "status": "TranslationComplete",
     "form_id": "05000850|FDE Brelyna.esp",
     "type": "INFO NAM1",
@@ -775,7 +775,7 @@
   },
   {
     "original": "Glad to be back in Morrowind, for better or for worse.",
-    "string": "不管怎么说，能回到晨风真好。",
+    "string": "不管好坏，能回到晨风总是好的。",
     "status": "TranslationComplete",
     "form_id": "05000854|FDE Brelyna.esp",
     "type": "INFO NAM1",
@@ -784,7 +784,7 @@
   },
   {
     "original": "Believe it or not, Raven Rock is one of the more diverse settlements of Morrowind.",
-    "string": "信不信由你，鸦石镇算是晨风数一数二的多元定居点了。",
+    "string": "信不信由你，鸦石镇算是晨风比较多元的定居点之一。",
     "status": "TranslationComplete",
     "form_id": "05000855|FDE Brelyna.esp",
     "type": "INFO NAM1",
@@ -1090,7 +1090,7 @@
   },
   {
     "original": "I hope the College can help me reach the level of skills expected of me.",
-    "string": "希望学院能帮我练出大家期望我达到的水平。",
+    "string": "希望学院能帮我达到家人期望的水平。",
     "status": "TranslationComplete",
     "form_id": "05000867|FDE Brelyna.esp",
     "type": "INFO NAM1",
@@ -1270,7 +1270,7 @@
   },
   {
     "original": "I don't see how some books could help us understand the orb from Saarthal.",
-    "string": "我不明白几本书能怎么帮我们弄懂萨瑟尔来的那个球体。",
+    "string": "我不明白几本书能怎么帮我们弄懂萨瑟尔出土的那个球体。",
     "status": "TranslationComplete",
     "form_id": "0500082F|FDE Brelyna.esp",
     "type": "INFO NAM1",
@@ -1603,7 +1603,7 @@
   },
   {
     "original": "It's kind of funny when you think about it. We had to take a god's own weapon just to stop a crazy Altmer.",
-    "string": "想想还挺好笑的。我们居然得动用一位神自己的武器，才拦得住一个疯狂的傲特莫。",
+    "string": "想想还挺好笑的。我们居然得动用神的武器，才拦得住一个疯狂的傲特莫。",
     "status": "TranslationComplete",
     "form_id": "050008AF|FDE Brelyna.esp",
     "type": "INFO NAM1",
@@ -1972,7 +1972,7 @@
   },
   {
     "original": "They did. And I am never going to burden you with that knowledge.",
-    "string": "传了。但我绝不会用那些知识来给你添麻烦。",
+    "string": "传了。但我绝不会让你也背上这份知识的负担。",
     "status": "TranslationComplete",
     "form_id": "050008D3|FDE Brelyna.esp",
     "type": "INFO NAM1",
@@ -2089,7 +2089,7 @@
   },
   {
     "original": "Well, he was always intimidated by Master Neloth's accomplishments. Now I finally see why!",
-    "string": "他一直都对内洛斯大师的成就心存敬畏。现在我总算明白为什么了！",
+    "string": "我父亲一直都对内洛斯大师的成就心存敬畏。现在我总算明白为什么了！",
     "status": "TranslationComplete",
     "form_id": "050008F4|FDE Brelyna.esp",
     "type": "INFO NAM1",
@@ -2377,7 +2377,7 @@
   },
   {
     "original": "We had a rough start... But I think Jenassa is beginning to trust me. At least she isn't looking at me as if I conjured those Argonians to hurt her.",
-    "string": "我们起初相处得不太顺……不过我觉得简拉萨开始信任我了。至少她现在看我的眼神，不再像是在看一个召唤阿尔贡来害她的人了。",
+    "string": "我们起初相处得不太顺……不过我觉得简拉萨开始信任我了。至少她现在看我的眼神，不再像是我召唤了那些阿尔贡人去害她似的。",
     "status": "TranslationComplete",
     "form_id": "05000974|FDE Brelyna.esp",
     "type": "INFO NAM1",
@@ -2629,7 +2629,7 @@
   },
   {
     "original": "By Azura... That explains those times my parents took me to the north for the social gatherings. I thought I'd seen the fire at the south, but...",
-    "string": "阿祖拉在上……这下全解释得通了，难怪以前我爸妈总带我去北方参加那些社交聚会。我当时还以为自己见识过南方的那场大火了，但是……",
+    "string": "阿祖拉在上……这下全解释得通了，难怪以前我爸妈总带我去北方参加那些社交聚会。我当时还以为自己见识过南方的战火了，但是……",
     "status": "TranslationComplete",
     "form_id": "05000941|FDE Brelyna.esp",
     "type": "INFO NAM1",
@@ -2647,7 +2647,7 @@
   },
   {
     "original": "Look... I'm sorry, Jenassa, for what my family did to you.",
-    "string": "听着……简拉萨，我为我的家人对你所做的一切道歉。",
+    "string": "听着……简拉萨，为我家人对你做过的事，我向你道歉。",
     "status": "TranslationComplete",
     "form_id": "05000947|FDE Brelyna.esp",
     "type": "INFO NAM1",
@@ -2656,7 +2656,7 @@
   },
   {
     "original": "Or more specifically, what they didn't do for you.",
-    "string": "更确切地说，是为他们没能为你做的事。",
+    "string": "更确切地说，是为他们没能为你做的事道歉。",
     "status": "TranslationComplete",
     "form_id": "05000949|FDE Brelyna.esp",
     "type": "INFO NAM1",
@@ -2692,7 +2692,7 @@
   },
   {
     "original": "\"I'm a Telvanni, and I'm not sorry!\" - Is that what you want to hear?",
-    "string": "“我是泰瓦尼，我不会道歉！”——那就是你想听的吗？",
+    "string": "“我是泰瓦尼，我可没什么好抱歉的！”——那就是你想听的吗？",
     "status": "TranslationComplete",
     "form_id": "05000951|FDE Brelyna.esp",
     "type": "INFO NAM1",
@@ -2818,7 +2818,7 @@
   },
   {
     "original": "All in due time, young one. But for now, you have an adventure ahead with us.",
-    "string": "凡事都有个过程，孩子。不过眼下，我们面前还有一场冒险在等着呢。",
+    "string": "到时候你自然会知道，孩子。不过眼下，我们面前还有一场冒险在等着呢。",
     "status": "TranslationComplete",
     "form_id": "05000972|FDE Brelyna.esp",
     "type": "INFO NAM1",
@@ -3214,7 +3214,7 @@
   },
   {
     "original": "Besides, why learn from some professors who have more passion in publishing papers than a master who actually knows what he's doing?",
-    "string": "再说了，干嘛要跟那些心思全花在发论文上的教授学习呢？还不如跟一位真正懂行的实战大师学本事啊。",
+    "string": "再说了，干嘛要跟那些心思全花在发论文上的教授学，而不去跟一位真正懂行的大师学呢？",
     "status": "TranslationComplete",
     "form_id": "050009AC|FDE Brelyna.esp",
     "type": "INFO NAM1",
@@ -3232,7 +3232,7 @@
   },
   {
     "original": "Well - at least you don't have to worry about healing your ears every few years, what with Master Neloth's constant nagging and loud spells.",
-    "string": "嗯——至少你不用每隔几年就得治一回耳朵，谁受得了内洛斯大师整天唠叨加上震天响的法术呢。",
+    "string": "嗯——至少你不用像我们这样，被内洛斯大师整天的唠叨和震天响的法术折腾得每隔几年就得治一回耳朵。",
     "status": "TranslationComplete",
     "form_id": "050009B0|FDE Brelyna.esp",
     "type": "INFO NAM1",
@@ -3241,7 +3241,7 @@
   },
   {
     "original": "Twice the gain, twice the pain, am I right?",
-    "string": "高风险高回报嘛，对吧？",
+    "string": "收获翻倍，痛苦也翻倍，对吧？",
     "status": "TranslationComplete",
     "form_id": "050009B2|FDE Brelyna.esp",
     "type": "INFO NAM1",
@@ -3322,7 +3322,7 @@
   },
   {
     "original": "You mean after how Master Neloth just refused to write me even a reference letter? I'm doing as fine as can be, I suppose.",
-    "string": "你是说，在内洛斯大师连封推荐信都不肯给我写之后？我想，我还算好吧。",
+    "string": "你是说，在内洛斯大师连封推荐信都不肯给我写之后？我想，我好得不能再好了吧。",
     "status": "TranslationComplete",
     "form_id": "050009C6|FDE Brelyna.esp",
     "type": "INFO NAM1",
@@ -3331,7 +3331,7 @@
   },
   {
     "original": "To be fair, he was right. You should defend your paper, not use his influence.",
-    "string": "平心而论，他说的没错。你应该去为自己的论文辩护，而不是借助他的影响力。",
+    "string": "平心而论，他说的没错。你应该靠自己去通过论文答辩，而不是借助他的影响力。",
     "status": "TranslationComplete",
     "form_id": "050009C7|FDE Brelyna.esp",
     "type": "DIAL FULL",
@@ -3421,7 +3421,7 @@
   },
   {
     "original": "Thank you for helping me realize that. I promise, I will finish my paper like a worthy academic, then defend it before the professors like a true scholar.",
-    "string": "谢谢你让我想通了这一点。我保证，我会像个体面的学者那样写完论文，再像真正的学者那样在教授们面前答辩。",
+    "string": "谢谢你让我想通了这一点。我保证，我会像一位合格的学者那样写完论文，再像真正的学者那样在教授们面前答辩。",
     "status": "TranslationComplete",
     "form_id": "050009CC|FDE Brelyna.esp",
     "type": "INFO NAM1",

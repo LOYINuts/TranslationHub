@@ -95,7 +95,7 @@
       <EDID>aaFaraldaMG011ai3</EDID>
       <REC>DIAL:FULL</REC>
       <Source>What did the Arch-Mage say about the Great Collapse?</Source>
-      <Dest>大法师是怎么说大坍陷的？</Dest>
+      <Dest>大法师对这场大坍陷是怎么说的？</Dest>
     </String>
     <String List="0">
       <EDID>aaFaraldaMG011aii</EDID>
@@ -329,7 +329,7 @@
       <EDID>aaFaraldaArniel0</EDID>
       <REC>DIAL:FULL</REC>
       <Source>What do you think about Professor Arniel Gane?</Source>
-      <Dest>那你觉得阿内尔·甘教授怎么样？</Dest>
+      <Dest>那你觉得阿尼埃尔·甘教授怎么样？</Dest>
     </String>
     <String List="0">
       <EDID>aaFaraldaTolfdir0</EDID>
@@ -587,7 +587,7 @@
       <EDID>aaFaralda2Q2401</EDID>
       <REC>DIAL:FULL</REC>
       <Source>I&apos;m sorry for your loss. He didn&apos;t give us a choice.</Source>
-      <Dest>很遗憾。但他没给我们选择的余地。</Dest>
+      <Dest>请节哀。但他没给我们选择的余地。</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda2Q2402</EDID>
@@ -1109,7 +1109,7 @@
       <EDID>aaFaralda3Sergius1</EDID>
       <REC>DIAL:FULL</REC>
       <Source>Sergius? You mean... the enchantment professor?</Source>
-      <Dest>瑟吉尔斯？你是说……那位附魔教授？</Dest>
+      <Dest>塞尔吉乌斯？你是说……那位附魔教授？</Dest>
     </String>
     <String List="0">
       <EDID>aaFaralda3Sergius1b</EDID>
@@ -1607,7 +1607,7 @@
       <EDID>FreeformWinterholdCollegeA</EDID>
       <REC>QUST:FULL</REC>
       <Source>Research Thief</Source>
-      <Dest>研究小偷</Dest>
+      <Dest>窃取研究</Dest>
     </String>
     <String List="0">
       <EDID>FreeformWinterholdCollegeA</EDID>
@@ -1793,7 +1793,7 @@
       <EDID>[05000840]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Some &quot;friend&quot; this horn thief is. They could have chosen not to waste our time.</Source>
-      <Dest>这个偷角贼可真是个“好朋友”。他们大可以不浪费我们的时间。</Dest>
+      <Dest>这个偷角贼可真是个“好朋友”。他们本可以不浪费我们的时间。</Dest>
     </String>
     <String List="2">
       <EDID>[05000841]</EDID>
@@ -1823,7 +1823,7 @@
       <EDID>[05000949]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>I don&apos;t know what I expected... but Esbern smells worse than one would expect from a scholar. I suppose spending time in the sewer has its drawbacks.</Source>
-      <Dest>真不知道我原本在期待什么……但那个伊思本，简直比一个学者应有的体味还要糟糕。我猜，在污水沟里待久了，总会留下些痕迹。</Dest>
+      <Dest>真不知道我原本在期待什么……但伊思本身上的气味，比一个学者该有的难闻多了。我猜，在污水沟里待久了，总归有些坏处。</Dest>
     </String>
     <String List="2">
       <EDID>[05000845]</EDID>
@@ -1847,7 +1847,7 @@
       <EDID>[0500094E]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Septimus is just as mad as ever. The College was right to expel him.</Source>
-      <Dest>赛普蒂莫斯还是疯疯癫癫的。学院把他逐出，倒是做对了。</Dest>
+      <Dest>学院把他逐出去，倒是做对了。</Dest>
     </String>
     <String List="2">
       <EDID>[0500084E]</EDID>
@@ -1967,7 +1967,7 @@
       <EDID>[05000954]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>I admit, the Dwemer did create marvelous things. Flood control and steam engines... You know, Arniel&apos;s fascination with them seems to make sense now.</Source>
-      <Dest>我承认，锻莫确实造出了了不起的东西。治水工程、蒸汽机……说起来，阿内尔这么痴迷他们也就不奇怪了。</Dest>
+      <Dest>我承认，锻莫确实造出了了不起的东西。治水工程、蒸汽机……说起来，阿尼埃尔这么痴迷他们也就不奇怪了。</Dest>
     </String>
     <String List="2">
       <EDID>[05000955]</EDID>
@@ -2297,7 +2297,7 @@
       <EDID>[0500089B]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>I can see why Arniel is so enthralled with these machines. They really are out of this world, wouldn&apos;t you say?</Source>
-      <Dest>我明白阿内尔为何对这些机器如此着迷了。它们确实超凡脱俗，你说呢？</Dest>
+      <Dest>我明白阿尼埃尔为何对这些机器如此着迷了。它们确实超凡脱俗，你说呢？</Dest>
     </String>
     <String List="2">
       <EDID>[0500089E]</EDID>
@@ -2309,7 +2309,7 @@
       <EDID>[0500089F]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Even if I pity the Falmer for their history, their hatred and venom make it difficult to sympathize.</Source>
-      <Dest>即便我同情伐莫的过往遭遇，可他们的仇恨与毒液却让我难以心生怜悯。</Dest>
+      <Dest>即便我同情伐莫的过往遭遇，可他们的仇恨与恶毒却让我难以心生怜悯。</Dest>
     </String>
     <String List="2">
       <EDID>[050008A2]</EDID>
@@ -2363,7 +2363,7 @@
       <EDID>[05000963]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Colette insists that giant toes have remarkable healing properties. Personally, I&apos;d rather die than drink... giant toe juice.</Source>
-      <Dest>柯莱特坚称巨人的脚趾有非凡的疗效。不过要我说，我宁愿死，也不想喝……巨人脚趾榨的汁。</Dest>
+      <Dest>科莱特坚称巨人的脚趾有非凡的疗效。不过要我说，我宁愿死，也不想喝……巨人脚趾榨的汁。</Dest>
     </String>
     <String List="2">
       <EDID>[05000801]</EDID>
@@ -2435,7 +2435,7 @@
       <EDID>[05000816]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>I was.</Source>
-      <Dest>我在。</Dest>
+      <Dest>我那时在。</Dest>
     </String>
     <String List="2">
       <EDID>[05000818]</EDID>
@@ -2561,7 +2561,7 @@
       <EDID>[0500082E]</EDID>
       <REC id="0" idMax="1">INFO:NAM1</REC>
       <Source>I&apos;m not sure. Arch-Mage Savos isn&apos;t exactly communicative with his staff... but it was not long after Ancano made himself comfortable in the College.</Source>
-      <Dest>我不清楚。大法师萨沃斯向来不怎么跟手下交底……不过，那是在安卡诺在学院安顿下来之后不久的事。</Dest>
+      <Dest>我不清楚。大法师萨沃斯向来不怎么跟手下交底……不过，那是在安卡诺于学院安顿下来之后不久。</Dest>
     </String>
     <String List="2">
       <EDID>[0500082E]</EDID>
@@ -2837,13 +2837,13 @@
       <EDID>[050008A5]</EDID>
       <REC id="2" idMax="3">INFO:NAM1</REC>
       <Source>Whether he left by choice or by necessity, no one knows. What we do know, though, is that the sun is the hole through which he departed.</Source>
-      <Dest>他究竟是自愿离去，还是迫不得已，无人知晓。但我们知道，太阳就是他离去时留下的那个空洞。</Dest>
+      <Dest>他究竟是自愿离去，还是迫不得已，无人知晓。但我们知道的是，太阳正是他离去时穿过的那个洞。</Dest>
     </String>
     <String List="2">
       <EDID>[050008A5]</EDID>
       <REC id="3" idMax="3">INFO:NAM1</REC>
       <Source>As for the Eye - your guess is as good as mine. Obviously, I don&apos;t quite believe the orb to be the actual eye of a god.</Source>
-      <Dest>至于“玛格努斯之眼”……你我的猜测半斤八两。显然，我不太相信那圆球真是神的眼睛。</Dest>
+      <Dest>至于“玛格努斯之眼”……我也拿不准，和你一样。显然，我并不认为那圆球真是什么神的眼睛。</Dest>
     </String>
     <String List="2">
       <EDID>[050008A9]</EDID>
@@ -2969,13 +2969,13 @@
       <EDID>[050008CE]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Well, I don&apos;t mean to drag myself to her level, but there&apos;s a reason why I&apos;m a professor, and she&apos;s still a research assistant after all these years.</Source>
-      <Dest>我可不想拉低身段跟她计较——但话说回来，我是教授，她这么多年还是研究助理，总有原因的。</Dest>
+      <Dest>我无意把自己降到和她一个层次——但话说回来，我是教授，她这么多年还只是个研究助理，总归是有原因的。</Dest>
     </String>
     <String List="2">
       <EDID>[050008D1]</EDID>
       <REC id="0" idMax="2">INFO:NAM1</REC>
       <Source>Arniel? He&apos;s a capable enough wizard, came to us from the College of Whispers some time back.</Source>
-      <Dest>阿内尔？他是个颇有本事的法师，前些时候从低语学院过来的。</Dest>
+      <Dest>阿尼埃尔？他是个颇有本事的法师，前些时候从低语学院过来的。</Dest>
     </String>
     <String List="2">
       <EDID>[050008D1]</EDID>
@@ -3359,7 +3359,7 @@
       <EDID>[0500094C]</EDID>
       <REC id="0" idMax="1">INFO:NAM1</REC>
       <Source>Oh, no. Spending more time in yet another crumbling castle, battling fire-breathing monsters, is hardly on my list of priorities.</Source>
-      <Dest>哦，算了吧。又在另一座摇摇欲坠的城堡里耗着，跟喷火的怪物打架？这可不在我的优先名单上。</Dest>
+      <Dest>哦，算了吧。又在另一座摇摇欲坠的城堡里耗着，跟喷火的怪物厮杀？这可不在我的考虑范围内。</Dest>
     </String>
     <String List="2">
       <EDID>[0500094C]</EDID>
@@ -3401,7 +3401,7 @@
       <EDID>aaweneedto</EDID>
       <REC>INFO:NAM1</REC>
       <Source>We need to get there soon... I fear the worst.</Source>
-      <Dest>我们必须尽快赶到那里……我担心会出最坏的事。</Dest>
+      <Dest>我们必须尽快赶到那里……我担心的是最坏的结果。</Dest>
     </String>
     <String List="2">
       <EDID>aaisuppose</EDID>
@@ -3611,7 +3611,7 @@
       <EDID>[05000984]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>A code word of sorts. I suppose the &quot;man&quot; finds that funny. But after that, it should be fairly straightforward.</Source>
-      <Dest>算是一种暗号吧。我想那位“勇士”觉得这么说很有趣。之后的事就应该相当简单了。</Dest>
+      <Dest>算是一种暗号吧。我想那位“大丈夫”觉得这话挺逗。之后的事应该就简单多了。</Dest>
     </String>
     <String List="2">
       <EDID>[05000988]</EDID>
@@ -3731,7 +3731,7 @@
       <EDID>[050009AF]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Thank you, Colette.</Source>
-      <Dest>谢谢你，柯莱特。</Dest>
+      <Dest>谢谢你，科莱特。</Dest>
     </String>
     <String List="2">
       <EDID>[050009B1]</EDID>
@@ -4139,13 +4139,13 @@
       <EDID>[05000A32]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Ah, Colette. If it&apos;s about the peer evaluation again, I think I&apos;ve made myself pretty clear.</Source>
-      <Dest>啊，柯莱特。如果又是为了同行评议那件事，我想我的态度已经非常明确了。</Dest>
+      <Dest>啊，科莱特。如果又是为了同行评议那件事，我想我的态度已经非常明确了。</Dest>
     </String>
     <String List="2">
       <EDID>[05000A34]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>No, not that. Although it would do my School wonders if you were a bit more lenient on my sources...</Source>
-      <Dest>不，不是那件事。不过，要是你对我的资料来源能宽容一些，那对我的恢复系将大有好处……</Dest>
+      <Dest>不，不是那件事。不过，要是你对我的资料来源能宽容一些，那对我的学系将大有裨益……</Dest>
     </String>
     <String List="2">
       <EDID>[05000A36]</EDID>
@@ -4163,7 +4163,7 @@
       <EDID>[05000A3A]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Thank you, Colette. Now, I&apos;m sure Urag will be delighted to find you sources that assist your research - or, you know, prove what you believe.</Source>
-      <Dest>谢谢你，柯莱特。我相信乌拉格一定会非常乐意为你找到能辅助你的研究的资料——或者，你知道的，证明你所相信的那些东西。</Dest>
+      <Dest>谢谢你，科莱特。我相信乌拉格一定会非常乐意为你找到能辅助你研究的资料——或者，你知道的，证明你所相信的那些东西。</Dest>
     </String>
     <String List="2">
       <EDID>[05000A3F]</EDID>
@@ -4235,7 +4235,7 @@
       <EDID>[05000A55]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>My Bosmeri legs are faster than theirs, so they sent me ahead for you. Please, hurry - they need us now!</Source>
-      <Dest>我们波斯莫的腿脚比他们快，所以他们让我先来找你。请快点——他们现在就需要我们！</Dest>
+      <Dest>我波斯莫的腿脚比他们快，所以他们让我先来找你。请快点——他们现在就需要我们！</Dest>
     </String>
     <String List="2">
       <EDID>[05000A60]</EDID>
@@ -4571,7 +4571,7 @@
       <EDID>aaiwontlie</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>But I just... I don&apos;t think I can do it all again. To risk breaking my heart for someone, like I did for Faraldan and Sergius.</Source>
-      <Dest>可我……我恐怕没法再经历一回了。没法再为了谁冒心碎的风险，就像当初为法拉尔丹和瑟吉尔斯那样。</Dest>
+      <Dest>可我……我恐怕没法再经历一回了。没法再为了谁冒心碎的风险，就像当初为法拉尔丹和塞尔吉乌斯那样。</Dest>
     </String>
     <String List="2">
       <EDID>aaherewego</EDID>
@@ -4625,7 +4625,7 @@
       <EDID>aaourlittlemisadventure</EDID>
       <REC id="1" idMax="3">INFO:NAM1</REC>
       <Source>Sergius&apos;s tongue was always quicker than his wit. Too often, he&apos;d make a &apos;clever&apos; remark just to prove his intellect.</Source>
-      <Dest>瑟吉尔斯的嘴总比脑子快。他常常为了证明自己聪明，说些自以为“机灵”的话。</Dest>
+      <Dest>塞尔吉乌斯的嘴总比脑子快。他常常为了证明自己聪明，说些自以为“机灵”的话。</Dest>
     </String>
     <String List="2">
       <EDID>aaourlittlemisadventure</EDID>
@@ -4865,7 +4865,7 @@
       <EDID>[05000B02]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>That being said - Sergius and I did have our sweet moments.</Source>
-      <Dest>话虽如此——我和瑟吉尔斯确实有过甜蜜的时刻。</Dest>
+      <Dest>话虽如此——我和塞尔吉乌斯确实有过甜蜜的时刻。</Dest>
     </String>
     <String List="2">
       <EDID>[05000B04]</EDID>
@@ -4919,7 +4919,7 @@
       <EDID>[05000B1A]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>After I broke things off with Sergius, he started a new flame with that harlot. Why he chose Nirya escapes me.</Source>
-      <Dest>我和瑟吉尔斯分手后，他就和那个荡妇好上了。我实在想不通他为什么会选尼尔雅。</Dest>
+      <Dest>我和塞尔吉乌斯分手后，他就和那个荡妇好上了。我实在想不通他为什么会选尼尔雅。</Dest>
     </String>
     <String List="2">
       <EDID>[05000B1C]</EDID>
@@ -4931,7 +4931,7 @@
       <EDID>[05000B1C]</EDID>
       <REC id="1" idMax="1">INFO:NAM1</REC>
       <Source>We&apos;re both Altmer, both mages - that&apos;s where the resemblance ends. Sergius may be a fool sometimes, but he isn&apos;t shallow.</Source>
-      <Dest>我们都是傲特莫，都是法师——相似之处仅此而已。瑟吉尔斯有时也许很蠢，但他不肤浅。</Dest>
+      <Dest>我们都是傲特莫，都是法师——相似之处仅此而已。塞尔吉乌斯有时也许很蠢，但他不肤浅。</Dest>
     </String>
     <String List="2">
       <EDID>[05000B1E]</EDID>
@@ -4943,7 +4943,7 @@
       <EDID>[05000B20]</EDID>
       <REC id="0" idMax="1">INFO:NAM1</REC>
       <Source>Hardly. We hadn&apos;t seen eye to eye long before Sergius picked her.</Source>
-      <Dest>才没有呢。早在瑟吉尔斯选她之前，我们就合不来了。</Dest>
+      <Dest>才没有呢。早在塞尔吉乌斯选她之前，我们就合不来了。</Dest>
     </String>
     <String List="2">
       <EDID>[05000B20]</EDID>
@@ -5333,7 +5333,7 @@
       <EDID>[05000BCD]</EDID>
       <REC>INFO:NAM1</REC>
       <Source>Thank you, Sergius... I think.</Source>
-      <Dest>谢谢你，瑟吉尔斯……大概吧。</Dest>
+      <Dest>谢谢你，塞尔吉乌斯……大概吧。</Dest>
     </String>
     <String List="2">
       <EDID>[05000BD0]</EDID>
