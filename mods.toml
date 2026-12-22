@@ -895,3 +895,11 @@ upstream = "Auto Track Nearby Quests/SKSE/Plugins/AutoNearbyQuestTracker_Transla
 output = "SKSE/Plugins/AutoNearbyQuestTracker_Translation_zh.ini"
 sep = "="
 encoding = "utf-8"
+
+[[line]]
+dir = "menu_translation/svimex"
+source = "Interface/Translations/SwimmingExtensions_English.txt"
+upstream = "Swimming Extensions - Swimming Overhaul (Svimex)/Interface/Translations/SwimmingExtensions_English.txt"
+output = "Interface/Translations/SwimmingExtensions_CHINESE.txt"
+sep = "\t"
+encoding = "utf16-le-bom"

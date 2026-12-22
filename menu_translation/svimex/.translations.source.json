@@ -1,0 +1,10 @@
+{
+  "_comment": "由 sync_translation.py 维护，请勿手改。记录上次确认时每个已翻译键的英文原文。",
+  "sources": {
+    "line:menu_translation/svimex:Interface/Translations/SwimmingExtensions_English.txt": {
+      "$SubmergeTutorialDesc": "Press [Sneak] to dive beneath the surface. Swim upward to rise back and tread water.",
+      "$SubmergeTutorialTitle": "Submerge Tutorial"
+    }
+  },
+  "version": 1
+}
