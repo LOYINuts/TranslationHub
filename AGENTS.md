@@ -1,6 +1,6 @@
 # TranslationHub 项目规范
 
-英文源文件是全部输入，`translations.json` 是唯一可编辑源；产物与英文源只读，
+英文源文件是全部输入，`translations.json`（ESP 模组为 `translations.dsd.json`）是唯一可编辑源；产物与英文源只读，
 `.translations.source.json` 由 `sync_translation.py` 维护。风格见 `game-translation`，
 字段、编码与 `upstream` 见 `translation-io`。ESP/ESL 的 bethkit 字符串读写见 `esp-bethkit`。
 

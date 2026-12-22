@@ -382,6 +382,7 @@ def accept_source_dsd(stored: list[dict], live: list[dict]) -> tuple[list[dict],
     changed: list[tuple[str, str, int | None]] = []
     for entry in stored:
         key = dsd_key(entry)
+        entry["status"] = entry_status(entry)
         live_entry = live_map.get(key)
         if live_entry is None:
             continue
@@ -389,7 +390,6 @@ def accept_source_dsd(stored: list[dict], live: list[dict]) -> tuple[list[dict],
             entry["original"] = live_entry["original"]
             changed.append(key)
         entry["editor_id"] = live_entry.get("editor_id", "")
-        entry["status"] = entry_status(entry)
     return stored, changed
 
 

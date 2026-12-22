@@ -180,7 +180,7 @@ def cmd_build(module_dir: Path, manifest: dict, module: str) -> int:
         seen = matched = mismatch = 0
         expected = 0
         for plugin, path in plugin_sources(manifest).items():
-            plugin_expected = sum(1 for entry in entries if dsd_plugin(entry) == plugin)
+            plugin_expected = sum(1 for entry in live if dsd_plugin(entry) == plugin)
             expected += plugin_expected
             result = write_translated_plugin(plugin, path, out_dir, entries)
             check_import_result(result, plugin_expected)
