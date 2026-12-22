@@ -3547,7 +3547,7 @@
   },
   {
     "original": "Even if you had good reasons, you were still a murderer.",
-    "string": "即使你有充分的理由，你仍是杀人犯。",
+    "string": "就算你有再充分的理由，你也还是个杀人犯。",
     "status": "TranslationComplete",
     "form_id": "0500093B|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -3556,7 +3556,7 @@
   },
   {
     "original": "I did what I had to do to avenge the one I loved. And I would do it all over again in a heartbeat.",
-    "string": "我做了我必须做的事，为我所爱的人报仇。如果重来一遍，我仍会这么做",
+    "string": "我做了必须做的事，为心爱的人报了仇。就算再来一次，我也不会犹豫。",
     "status": "TranslationComplete",
     "form_id": "0500093C|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -3565,7 +3565,7 @@
   },
   {
     "original": "I know it was reckless. But if I hadn't done it, then they would still walk in the daylight today.",
-    "string": "我知道这很鲁莽。但如果我不这么做的话，他们如今仍会逍遥法外。",
+    "string": "我知道这很鲁莽。可要是我什么都不做，他们到今天还能在光天化日之下逍遥自在。",
     "status": "TranslationComplete",
     "form_id": "0500093C|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -3574,7 +3574,7 @@
   },
   {
     "original": "Revenge is sweet.",
-    "string": "复仇值得付出一切。",
+    "string": "复仇是甜的。",
     "status": "TranslationComplete",
     "form_id": "0500093D|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -3583,7 +3583,7 @@
   },
   {
     "original": "Heh, revenge may be sweet, but the aftertaste is always bitter.",
-    "string": "呵，复仇那瞬间也许快乐，但回首往昔，痛苦也会随之而来。",
+    "string": "呵，复仇那一刻是甜的，可回味起来，永远是苦的。",
     "status": "TranslationComplete",
     "form_id": "05000940|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -3592,7 +3592,7 @@
   },
   {
     "original": "When my beloved was taken from me, I was consumed by a thirst for vengeance. I wanted to make those Nords pay for their cruelty, for their hatred.",
-    "string": "当挚爱被夺走的那一刻，复仇的渴望便将我彻底吞噬。我誓要让那些诺德人付出代价，为他们的残忍，为他们的仇恨。",
+    "string": "挚爱被夺走的那刻，我就被复仇的渴念吞没了。我要让那些诺德人血债血偿，为他们的残忍，为他们的仇恨。",
     "status": "TranslationComplete",
     "form_id": "05000940|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -3601,7 +3601,7 @@
   },
   {
     "original": "While it may have brought me a fleeting sense of satisfaction,  it could never fill the void left by her absence.",
-    "string": "复仇那一瞬或许短暂地满足，但自她离去，前方只剩一片黑暗。",
+    "string": "复仇或许给了我片刻的满足，却永远填不满她离开之后留下的空洞。",
     "status": "TranslationComplete",
     "form_id": "05000940|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -3610,7 +3610,7 @@
   },
   {
     "original": "The guards, the Nords I killed - they're all gone now. And my lover... she's still gone.",
-    "string": "警卫也好、诺德人也罢，他们都倒在了我的刀下，但她也不可能再回来了，我的爱人，我的最爱……",
+    "string": "守卫也好，被我杀死的诺德人也好，如今都不在了。可我的爱人……她还是没能回来。",
     "status": "TranslationComplete",
     "form_id": "05000940|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -3619,7 +3619,7 @@
   },
   {
     "original": "No matter how much blood I shed, I couldn't bring her back.",
-    "string": "最大的悲剧就是眼看着悲剧发生却无能为力",
+    "string": "无论我流多少血，都换不回她。",
     "status": "TranslationComplete",
     "form_id": "05000940|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -3628,7 +3628,7 @@
   },
   {
     "original": "What about the girl who made you stay in Windhelm?",
-    "string": "那个让你决定留在风舵城的女孩怎么样了？",
+    "string": "那个让你留在风舵城的女孩，后来怎么样了？",
     "status": "TranslationComplete",
     "form_id": "0500093E|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -3637,7 +3637,7 @@
   },
   {
     "original": "For a time, she was the only light in that oppressive, hateful city. We had something special, something real.",
-    "string": "她的双眼，笑意中的温柔，映出一整个令我平和欢喜的世界……",
+    "string": "有一阵子，她是那座压抑而仇视的城里唯一的光。我们之间有过真实而特别的东西。",
     "status": "TranslationComplete",
     "form_id": "0500093F|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -3646,7 +3646,7 @@
   },
   {
     "original": "But the local Nords, they couldn't stand to see one of their own fraternizing with a Dunmer.",
-    "string": "但当地的诺德人不愿看到一个诺德人与丹莫交好。",
+    "string": "可当地的诺德人看不惯——自家人居然跟一个丹莫人混在一起。",
     "status": "TranslationComplete",
     "form_id": "0500093F|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -3655,7 +3655,7 @@
   },
   {
     "original": "They... they took her from me. Murdered her in cold blood, right in the streets.",
-    "string": "在一个冷雨夜的街上，他们……将她从我身边永远地夺走了。",
+    "string": "他们……把她从我身边夺走了，就在街头，冷血地杀了她。",
     "status": "TranslationComplete",
     "form_id": "0500093F|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -3673,7 +3673,7 @@
   },
   {
     "original": "They brought me before the court to answer for my crimes.",
-    "string": "他们把我带到法庭，审判我的罪行。",
+    "string": "他们把我押上法庭，要我为自己的罪行受审。",
     "status": "TranslationComplete",
     "form_id": "05000942|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -3682,7 +3682,7 @@
   },
   {
     "original": "The Jarl didn't even have time for \"a lowlife like me\". He told the Steward to be the judge, while he was out hunting.",
-    "string": "领主甚至没有时间审判“像我这样的下等人”。他出去打猎了，总管来做法官。",
+    "string": "领主连审“我这种下等人”的功夫都没有。他出门打猎，把审判的事丢给了总管。",
     "status": "TranslationComplete",
     "form_id": "05000942|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -3691,7 +3691,7 @@
   },
   {
     "original": "I should consider myself fortunate. The Steward was a corrupt man, and his faith purchasable by gold.",
-    "string": "幸运的是。总管是个腐败之人，他的信仰可以用金钱购买。",
+    "string": "算我走运。那总管是个贪腐之徒，他的信仰，给钱就卖。",
     "status": "TranslationComplete",
     "form_id": "05000942|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -3700,7 +3700,7 @@
   },
   {
     "original": "The only thing was - I had none.",
-    "string": "可惜，我没有钱。",
+    "string": "可惜，我一个金币都没有。",
     "status": "TranslationComplete",
     "form_id": "05000942|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -3709,7 +3709,7 @@
   },
   {
     "original": "What happened when the Steward judged you?",
-    "string": "当总管审判你时发生了什么？",
+    "string": "总管审你的时候，出了什么事？",
     "status": "TranslationComplete",
     "form_id": "05000943|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -3718,7 +3718,7 @@
   },
   {
     "original": "I told the Steward that my relatives would muster a few thousand coins to pay off my fine.",
-    "string": "我告诉总管，我的亲戚会筹集几千个金币来支付我的罚款。",
+    "string": "我告诉总管，我的亲戚会凑出几千金币，替我缴清罚款。",
     "status": "TranslationComplete",
     "form_id": "05000944|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -3727,7 +3727,7 @@
   },
   {
     "original": "In truth, my lover was all the family I had. No one was coming for me.",
-    "string": "然而，我唯一的家人便是我的爱人，没有人会来的……",
+    "string": "可实际上，爱人就是我全部的家人。根本不会有人来管我。",
     "status": "TranslationComplete",
     "form_id": "05000944|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -3736,7 +3736,7 @@
   },
   {
     "original": "But here you stand.",
-    "string": "但你现在还完好无损。",
+    "string": "可你现在，好端端地站在这里。",
     "status": "TranslationComplete",
     "form_id": "05000945|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -3745,7 +3745,7 @@
   },
   {
     "original": "They put me in jail, while my supposed relatives \"make the long, difficult trip from Morrowind to Windhelm\".",
-    "string": "他们把我关进了监狱，而我所谓的亲戚“要从晨风省赶到风舵城要很长时间”。",
+    "string": "他们把我关进牢里，等着我那“亲戚”从晨风长途跋涉赶到风舵城。",
     "status": "TranslationComplete",
     "form_id": "05000946|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -3754,7 +3754,7 @@
   },
   {
     "original": "Months had passed, and the Steward grew impatient. He wanted to get his cut out of my fine as quickly as he could.",
-    "string": "几个月过去了，总管变得不耐烦了。他只想快点捞到这份油水。",
+    "string": "几个月过去，总管等得不耐烦了，只想快点从这笔罚款里捞走自己那一份。",
     "status": "TranslationComplete",
     "form_id": "05000946|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -3763,7 +3763,7 @@
   },
   {
     "original": "It was then - the East Empire Company reached their hand into the abyss.",
-    "string": "就在那时——东帝国公司干涉了此事。",
+    "string": "就在那时，东帝国公司向这深渊伸出了手。",
     "status": "TranslationComplete",
     "form_id": "05000946|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -3772,7 +3772,7 @@
   },
   {
     "original": "What did the East Empire Company have to do with this?",
-    "string": "东帝国公司跟这件事有什么关系？",
+    "string": "东帝国公司跟这件事有什么干系？",
     "status": "TranslationComplete",
     "form_id": "05000947|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -3781,7 +3781,7 @@
   },
   {
     "original": "They were recruiting able hands to secure their business.",
-    "string": "他们当时正在招募有能力的人来保护他们的生意。",
+    "string": "他们在招人，要护住自己的生意。",
     "status": "TranslationComplete",
     "form_id": "05000948|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -3790,7 +3790,7 @@
   },
   {
     "original": "At the time, their ships faced many difficulties sailing between Skyrim and Morrowind; pirates numbered among the top of their list.",
-    "string": "他们的船只在天际和晨风之间往返遇到了许多困难。海盗是其中最大的威胁。",
+    "string": "那时候，他们的船在天际与晨风之间往来处处受阻，头号麻烦就是海盗。",
     "status": "TranslationComplete",
     "form_id": "05000948|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -3799,7 +3799,7 @@
   },
   {
     "original": "As a veteran fighter who's familiar with the underworld of both lands, they saw the value in my service.",
-    "string": "作为一名熟悉两地黑市的资深佣兵，他们看到了我的价值。",
+    "string": "我是个久经沙场的战士，又熟稔两地的地下世界，他们看中了我这身本事。",
     "status": "TranslationComplete",
     "form_id": "05000948|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -3808,7 +3808,7 @@
   },
   {
     "original": "So they paid off my fine and purchased my freedom. Although to be more precise, I had merely exchanged the executioner's axe for a golden shackle.",
-    "string": "所以他们付清了我的罚款并给予我自由。更准确的说，我不过换了种方式服刑。",
+    "string": "于是他们替我缴清罚款，买走了我的自由。说得准确些，我不过是把刽子手的斧头，换成了一副金色的枷锁。",
     "status": "TranslationComplete",
     "form_id": "05000948|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -3817,7 +3817,7 @@
   },
   {
     "original": "An improvement, nonetheless.",
-    "string": "尽管如此，也比在监狱待着好。",
+    "string": "不过，总归是好过一些。",
     "status": "TranslationComplete",
     "form_id": "05000948|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -3835,7 +3835,7 @@
   },
   {
     "original": "It was no matter of gratitude or sentiment.",
-    "string": "这无关悲喜。",
+    "string": "谈不上感激，也无所谓情分。",
     "status": "TranslationComplete",
     "form_id": "0500094A|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -3844,7 +3844,7 @@
   },
   {
     "original": "They required a service, and I provided it in exchange of my freedom.",
-    "string": "他们需要战士，我提供佣兵服务以换取我的自由。",
+    "string": "他们需要有人办事，我便拿服务换自由。",
     "status": "TranslationComplete",
     "form_id": "0500094A|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -3853,7 +3853,7 @@
   },
   {
     "original": "Not unlike what you and I have, my patron.",
-    "string": "这和你我之间的关系并无不同，我的雇主。",
+    "string": "这和你我之间的约定并无分别，我的雇主。",
     "status": "TranslationComplete",
     "form_id": "0500094A|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -3862,7 +3862,7 @@
   },
   {
     "original": "Did you resolve the pirate matter for them?",
-    "string": "你帮他们解决了海盗问题吗？",
+    "string": "你替他们把海盗的事了结了吗？",
     "status": "TranslationComplete",
     "form_id": "0500094B|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -3871,7 +3871,7 @@
   },
   {
     "original": "You know how it's like when it comes to pirates, bandits, Forsworn and the like.",
-    "string": "你清楚海盗、土匪、弃誓者之类的人是什么样子。",
+    "string": "海盗、土匪、弃誓者那一类人，你是知道的。",
     "status": "TranslationComplete",
     "form_id": "0500094C|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -3880,7 +3880,7 @@
   },
   {
     "original": "Wipe out one group, and ten more will rise to fill the void.",
-    "string": "就算消灭的了一批，也会有十倍多的人如雨后春笋一般填补空缺。",
+    "string": "灭掉一批，立刻会有十倍的人冒出来填补空缺。",
     "status": "TranslationComplete",
     "form_id": "0500094C|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -3889,7 +3889,7 @@
   },
   {
     "original": "I killed a pirate captain for them, and things went calm for their ships for awhile. Though I was summoned again not long after.",
-    "string": "我为他们杀了一名海盗船长，他们的船暂时安全了。虽然不久之后我又被传唤过去了。",
+    "string": "我替他们杀了一个海盗船长，他们的船安生了一阵。可没过多久，我又被人叫去了。",
     "status": "TranslationComplete",
     "form_id": "0500094C|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -3898,7 +3898,7 @@
   },
   {
     "original": "I suppose you've already fulfilled your end of the bargain.",
-    "string": "你已经履行了你的义务。",
+    "string": "我猜，你已经履行了你那一份契约。",
     "status": "TranslationComplete",
     "form_id": "0500094D|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -3907,7 +3907,7 @@
   },
   {
     "original": "As if it's ever so easy to shake off those goldmongers.",
-    "string": "那些商人可没这么容易甩掉。",
+    "string": "那些唯利是图的商人，可没那么好打发。",
     "status": "TranslationComplete",
     "form_id": "0500094E|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -3916,7 +3916,7 @@
   },
   {
     "original": "My service is still required from time to time. Usually when they need someone to get their hands dirty.",
-    "string": "当他们需要有人来干脏活时，总会第一个想到我。",
+    "string": "他们时不时还是需要我出手，多半是需要有人去干弄脏手的活。",
     "status": "TranslationComplete",
     "form_id": "0500094E|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -3925,7 +3925,7 @@
   },
   {
     "original": "I do get paid, of course, but it's little more than pocket money.",
-    "string": "虽然我也有受到酬金，但这都不够塞牙缝的。",
+    "string": "钱倒是照付，不过也就够塞个牙缝。",
     "status": "TranslationComplete",
     "form_id": "0500094E|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -3934,7 +3934,7 @@
   },
   {
     "original": "\"To offset the fine they've helped me pay,\" they say. Hmph.",
-    "string": "“为了抵消他们帮我支付的保释金”他们是这么说的。哼。",
+    "string": "“为了抵掉他们替我缴的罚款，”他们是这么说的。哼。",
     "status": "TranslationComplete",
     "form_id": "0500094E|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -3943,7 +3943,7 @@
   },
   {
     "original": "Why do you still work for them then?",
-    "string": "那你为什么还坚持为他们干活？",
+    "string": "那你为何还为他们卖命？",
     "status": "TranslationComplete",
     "form_id": "0500094F|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -3952,7 +3952,7 @@
   },
   {
     "original": "A deal is a deal. Once an oath is made, a Dunmer shall never break it.",
-    "string": "契约不可随意忤逆。一旦立下誓言，丹莫就永远不会违背它。",
+    "string": "契约就是契约。立下的誓言，丹莫人绝不会背弃。",
     "status": "TranslationComplete",
     "form_id": "05000950|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -3961,7 +3961,7 @@
   },
   {
     "original": "I promised to pay off my debt to the East Empire Company, and pay off this debt, I will.",
-    "string": "我答应过还清东帝国公司为我缴纳的保释金，这笔债我会偿还的。",
+    "string": "我应过要还清东帝国公司替我缴的罚款，这笔债，我一定会还。",
     "status": "TranslationComplete",
     "form_id": "05000950|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -3970,7 +3970,7 @@
   },
   {
     "original": "They did help you, so it's only fair that you work for them.",
-    "string": "他们帮助了你，你理应助他们一臂之力。",
+    "string": "他们确实帮过你，你替他们做事，也是理所应当。",
     "status": "TranslationComplete",
     "form_id": "05000951|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -3979,7 +3979,7 @@
   },
   {
     "original": "Correct. Some might even say they were generous to offer payment for my tasks.",
-    "string": "没错。有些人甚至觉得我为他们工作是我的荣幸。",
+    "string": "没错。甚至有人觉得，他们还肯为我的差事付钱，算得上慷慨了。",
     "status": "TranslationComplete",
     "form_id": "05000952|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -3988,7 +3988,7 @@
   },
   {
     "original": "Does that interfere with your mercenary work with me?",
-    "string": "这会妨碍你和我间的契约吗？",
+    "string": "这会影响你跟我之间的雇佣吗？",
     "status": "TranslationComplete",
     "form_id": "05000953|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -3997,7 +3997,7 @@
   },
   {
     "original": "I am well-versed in the art of multi-tasking.",
-    "string": "我可是多线程处理器。",
+    "string": "几桩事一起办，我向来游刃有余。",
     "status": "TranslationComplete",
     "form_id": "05000954|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4006,7 +4006,7 @@
   },
   {
     "original": "In truth, some of the bandit camps you come across just might number among my targets.",
-    "string": "说不定你路上遇到的某个强盗营地就是我的契约目标之一。",
+    "string": "说实话，你路上撞见的某些强盗营地，说不定正好是我的目标。",
     "status": "TranslationComplete",
     "form_id": "05000954|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4015,7 +4015,7 @@
   },
   {
     "original": "A goldmonger has no lack of enemies, after all. A bandit here, a Forsworn there... A mercenary's work is never done.",
-    "string": "毕竟，商人可不缺敌人。又是强盗又是弃誓者的……佣兵的工作永无止境。",
+    "string": "毕竟，唯利是图的商人从来不缺仇家。这边是强盗，那边是弃誓者……佣兵的活计，永远干不完。",
     "status": "TranslationComplete",
     "form_id": "05000954|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4024,7 +4024,7 @@
   },
   {
     "original": "Let's talk about something else.",
-    "string": "我们聊点别的吧。",
+    "string": "换个话题吧。",
     "status": "TranslationComplete",
     "form_id": "05000956|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -4033,7 +4033,7 @@
   },
   {
     "original": "Have you ever thought about settling down with someone?",
-    "string": "你有没有想过和某人共度一生？",
+    "string": "你有没有想过，找个人安顿下来？",
     "status": "TranslationComplete",
     "form_id": "0500095C|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -4042,7 +4042,7 @@
   },
   {
     "original": "Of course. I had someone whom I wanted to settle down with... But no more.",
-    "string": "当然。我也想要一所安身之处……但仅此而已。",
+    "string": "想过。我曾有过一个想与之安顿下来的人……如今没有了。",
     "status": "TranslationComplete",
     "form_id": "0500095D|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4051,7 +4051,7 @@
   },
   {
     "original": "At times, my heart still yearn for romance and affection.",
-    "string": "我的内心仍然渴望浪漫和亲情。",
+    "string": "偶尔，我心里也还是向往温情与爱意。",
     "status": "TranslationComplete",
     "form_id": "0500095D|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4060,7 +4060,7 @@
   },
   {
     "original": "Skyrim is a cold land, and I have neglected my pursuit for warmth for so long.",
-    "string": "只是天际的寒冷深入骨髓，直至熄灭所有温暖……",
+    "string": "可天际是片寒地，我太久没去追寻过暖意了。",
     "status": "TranslationComplete",
     "form_id": "0500095D|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4069,7 +4069,7 @@
   },
   {
     "original": "Are you ready to live with someone new?",
-    "string": "你准备好和新朋友住在一起了吗？",
+    "string": "你准备好和别人一起生活了吗？",
     "status": "TranslationComplete",
     "form_id": "0500095E|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -4078,7 +4078,7 @@
   },
   {
     "original": "In my heart, I think I am.",
-    "string": "我觉得还行吧。",
+    "string": "心里已经准备好了。",
     "status": "TranslationComplete",
     "form_id": "0500095F|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4087,7 +4087,7 @@
   },
   {
     "original": "I will never forget the Nord girl who first showed me Skyrim's warmth. But I believe... this warmth may yet exist with another soul.",
-    "string": "我永远不会忘记第一个让我看到天际温暖的诺德女孩。但我相信……这种温暖可能存于我更深处的灵魂。",
+    "string": "我不会忘记那个第一个让我感受到天际暖意的诺德姑娘。但我相信……这份暖意，或许还能在另一个灵魂身上找到。",
     "status": "TranslationComplete",
     "form_id": "0500095F|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4096,7 +4096,7 @@
   },
   {
     "original": "I want to give you that warmth, Jenassa. (Romance)",
-    "string": "我会给予你温暖的，简拉萨。（表白）",
+    "string": "简拉萨，我愿把这份暖意给你。（浪漫）",
     "status": "TranslationComplete",
     "form_id": "05000960|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -4105,7 +4105,7 @@
   },
   {
     "original": "I must confess... I am not surprised. All this time, you have been understanding and trusting to me.",
-    "string": "一直以来你对我的理解和信任让我也有这种感觉。",
+    "string": "老实说，这并不意外。一直以来，你都理解我、信任我。",
     "status": "TranslationComplete",
     "form_id": "05000961|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4114,7 +4114,7 @@
   },
   {
     "original": "But are you truly willing to be with someone like me? With all my... broken past?",
-    "string": "但你真的愿意和我这样的人在一起吗？带着我……支离破碎的过往？",
+    "string": "可你真的愿意和我这样的人在一起？带着我那……支离破碎的过去？",
     "status": "TranslationComplete",
     "form_id": "05000961|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4123,7 +4123,7 @@
   },
   {
     "original": "Good luck. (Block romance)",
-    "string": "祝你好运吧。（结束浪漫路线）",
+    "string": "那就祝你好运。（阻断浪漫对话）",
     "status": "TranslationComplete",
     "form_id": "05000962|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -4132,7 +4132,7 @@
   },
   {
     "original": "Thank you. I hope I'll find it one day, too.",
-    "string": "谢谢。但愿如此。",
+    "string": "谢谢。但愿有一天，我也能找到。",
     "status": "TranslationComplete",
     "form_id": "05000963|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4141,7 +4141,7 @@
   },
   {
     "original": "Will you tell me more about your Nord lover?",
-    "string": "你能告诉我更多关于你诺德爱人的事吗？",
+    "string": "能跟我多讲讲你那位诺德爱人吗？",
     "status": "TranslationComplete",
     "form_id": "05000966|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -4150,7 +4150,7 @@
   },
   {
     "original": "After what you've done to help me pay off my debt, I suppose you've earned that knowledge.",
-    "string": "在你帮我还清债务之后，我想你已经知道了。",
+    "string": "你帮我还清了债务，想必有资格知道这些。",
     "status": "TranslationComplete",
     "form_id": "05000967|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4168,7 +4168,7 @@
   },
   {
     "original": "Adara. She was... she was everything to me.",
-    "string": "阿达拉。她曾是……我的一切。",
+    "string": "艾达拉。她曾是……我的一切。",
     "status": "TranslationComplete",
     "form_id": "05000969|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4177,7 +4177,7 @@
   },
   {
     "original": "She was a bard, you see - with a voice that could captivate any audience.",
-    "string": "她是一名吟游诗人——她的声音婉转动听，令人如沐春光。",
+    "string": "她是个吟游诗人，嗓音清亮，能迷住所有听她歌唱的人。",
     "status": "TranslationComplete",
     "form_id": "05000969|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4186,7 +4186,7 @@
   },
   {
     "original": "And she had such a deep appreciation for art - for the beauty that could be found in the world.",
-    "string": "她的双眼——可以发现世界上所有的美。",
+    "string": "而且她极懂艺术，懂得如何在这世间的万事万物中发现美。",
     "status": "TranslationComplete",
     "form_id": "05000969|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4204,7 +4204,7 @@
   },
   {
     "original": "The bard saw the art in everything, even in my work as a mercenary.",
-    "string": "吟游诗人在一切事物中都能发现艺术，即便是在佣兵的工作中。",
+    "string": "那吟游诗人能在万事万物里看见艺术，连我这个佣兵的活计也不例外。",
     "status": "TranslationComplete",
     "form_id": "0500096B|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4213,7 +4213,7 @@
   },
   {
     "original": "She would say that each well-placed strike, each calculated movement, was a form of artistic expression -",
-    "string": "她曾说过，如鹰击般的刺击，如流水般的动作，所见即为艺术。",
+    "string": "她说，每一次落刀的时机、每一个算好的动作，都是艺术的表达——",
     "status": "TranslationComplete",
     "form_id": "0500096B|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4222,7 +4222,7 @@
   },
   {
     "original": "A dance of blade and shadow.",
-    "string": "剑与影之舞。",
+    "string": "刀锋与暗影之舞。",
     "status": "TranslationComplete",
     "form_id": "0500096B|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4231,7 +4231,7 @@
   },
   {
     "original": "Sounds like she changed your life.",
-    "string": "看来她改变了你的生活。",
+    "string": "看来她改变了你的人生。",
     "status": "TranslationComplete",
     "form_id": "0500096C|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -4240,7 +4240,7 @@
   },
   {
     "original": "She made me see the world differently, Adara did.",
-    "string": "她让我以不同的方式看待世界，阿达拉做到了。",
+    "string": "艾达拉让我看见了不一样的世界。",
     "status": "TranslationComplete",
     "form_id": "0500096D|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4249,7 +4249,7 @@
   },
   {
     "original": "She taught me to find beauty in the unexpected, to appreciate the art in even the most... violent of tasks.",
-    "string": "她教会我艺术无处不在，即使要有相当程度的残忍……",
+    "string": "她教会我在意料之外发现美，教会我即便在最……暴力的行当里，也能品出艺术。",
     "status": "TranslationComplete",
     "form_id": "0500096D|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4258,7 +4258,7 @@
   },
   {
     "original": "And that, I did. I found solace in her vision, in the way she could transform the harshness of my life into something... meaningful.",
-    "string": "我在她的双眼中找到了灵魂的安宁，她让我残酷的生活得以改变。",
+    "string": "我照做了。我在她的目光里找到了慰藉——她能把我坎坷的生活，一点点化作……有意义的事。",
     "status": "TranslationComplete",
     "form_id": "0500096D|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4267,7 +4267,7 @@
   },
   {
     "original": "I don't like that you keep thinking of your past love.",
-    "string": "我不喜欢你老是想着你以前的爱人。",
+    "string": "我不喜欢你总惦记着从前的恋人。",
     "status": "TranslationComplete",
     "form_id": "0500096E|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -4276,7 +4276,7 @@
   },
   {
     "original": "That is your problem. I can never bring myself to forget the woman who taught me how to love.",
-    "string": "那是你的事。我永远无法忘记那个教会我如何去爱的女孩。",
+    "string": "那是你的事。我永远忘不了那个教我学会去爱的女人。",
     "status": "TranslationComplete",
     "form_id": "0500096F|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4285,7 +4285,7 @@
   },
   {
     "original": "True, I may feel for you the same way I felt for her, but that's only because she showed me how I could do it in the first place.",
-    "string": "虽然我对你和她有同样的感觉，但这是因为她教会我如何去爱这个世界。",
+    "string": "我对你的感情，或许与对她并无二致，但那正是她先教会了我如何去爱。",
     "status": "TranslationComplete",
     "form_id": "0500096F|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4294,7 +4294,7 @@
   },
   {
     "original": "But rest assured... You don't need to feel jealous over Adara. It's not like she would return from Sovngarde to steal me from you.",
-    "string": "你放心吧……不需要嫉妒阿达拉。她不会从松加德回来把我从你身边带走。",
+    "string": "你放心……不必为艾达拉吃醋。她总不会从松加德回来，把你身边的位置夺走。",
     "status": "TranslationComplete",
     "form_id": "0500096F|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4303,7 +4303,7 @@
   },
   {
     "original": "Do you still miss her often?",
-    "string": "你还经常想念她吗？",
+    "string": "你还时常想起她吗？",
     "status": "TranslationComplete",
     "form_id": "05000970|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -4312,7 +4312,7 @@
   },
   {
     "original": "I'll never forget the way she sang, the way her fingers danced across the strings of her lute.",
-    "string": "她的歌喉，她在琴弦上纷飞的双手……令人难以忘怀。",
+    "string": "她唱歌的模样，指尖在鲁特琴弦上翻飞的情态……我永远记得。",
     "status": "TranslationComplete",
     "form_id": "05000971|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4321,7 +4321,7 @@
   },
   {
     "original": "The way she looked at me, as if I were the most precious thing in her world.",
-    "string": "她望向我的眼神，仿佛我是她世界里最珍贵的宝物。",
+    "string": "她望我的目光，仿佛我是她世界中最珍贵的宝物。",
     "status": "TranslationComplete",
     "form_id": "05000971|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4330,7 +4330,7 @@
   },
   {
     "original": "She taught me how to feel.",
-    "string": "她教我如何去感受时间的一切。",
+    "string": "她教会了我如何感知这个世界。",
     "status": "TranslationComplete",
     "form_id": "05000971|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4339,7 +4339,7 @@
   },
   {
     "original": "You still have me.",
-    "string": "我与你同在。",
+    "string": "至少，我还留在你身边。",
     "status": "TranslationComplete",
     "form_id": "05000972|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -4348,7 +4348,7 @@
   },
   {
     "original": "Thank you. For being here.",
-    "string": "感谢有你还在这里。",
+    "string": "谢谢你，还陪着我。",
     "status": "TranslationComplete",
     "form_id": "05000973|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4357,7 +4357,7 @@
   },
   {
     "original": "Not often did my past patrons care to understand me. Gold paid, contracts completed. There was nothing in between.",
-    "string": "我过去的雇主很少愿意搭理我。交钱办事。无其他多余之言。",
+    "string": "从前的雇主，没人愿意费心去懂我。给钱，办事，完事，再无别的交集。",
     "status": "TranslationComplete",
     "form_id": "05000973|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4366,7 +4366,7 @@
   },
   {
     "original": "What we have may be transactional in nature, but it brings me joy that I've found someone I can trust... again.",
-    "string": "或许我们之间只存在交易关系，但它给我带来了快乐，因为我再次找到了我可以信任的人。",
+    "string": "我们之间或许只是交易，但能再次找到一个可信赖的人，让我由衷欢喜。",
     "status": "TranslationComplete",
     "form_id": "05000975|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4375,7 +4375,7 @@
   },
   {
     "original": "Thank you... for proving I am still capable of love.",
-    "string": "谢谢你……证明我还有能力去爱。",
+    "string": "谢谢你……让我知道，我仍能去爱。",
     "status": "TranslationComplete",
     "form_id": "05000976|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4384,7 +4384,7 @@
   },
   {
     "original": "Any thoughts about these pirates the East Empire Company is against?",
-    "string": "你怎么看与东帝国公司作对的海盗？",
+    "string": "你对东帝国公司要对付的这些海盗，有什么看法？",
     "status": "TranslationComplete",
     "form_id": "05000978|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -4393,7 +4393,7 @@
   },
   {
     "original": "I do have a stake in this, you know...",
-    "string": "你知道……这确实让我有所收益。",
+    "string": "你要知道……这事与我利益相关。",
     "status": "TranslationComplete",
     "form_id": "0500097C|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4402,7 +4402,7 @@
   },
   {
     "original": "Killing these pirates may yet be good sport for me. Besides, I do owe the East Empire Company a debt I cannot ignore.",
-    "string": "杀死海盗也算是锻炼了。再说，我确实欠东帝国公司一笔不少的保释金。",
+    "string": "拿这些海盗练练手，倒也痛快。再说，我确实欠东帝国公司一笔债，那是躲不开的。",
     "status": "TranslationComplete",
     "form_id": "0500097C|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4411,7 +4411,7 @@
   },
   {
     "original": "If we finish off these pirates, I will finally pay off my debt to the East Empire Company.",
-    "string": "如果干掉这些海盗，我就可以偿还一部分东帝国公司的债了。",
+    "string": "只要把这些海盗清了，我就能彻底还清欠东帝国公司的债。",
     "status": "TranslationComplete",
     "form_id": "0500097B|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4420,7 +4420,7 @@
   },
   {
     "original": "So these pirates were hired by a clan in Windhelm? Not entirely surprising. Whenever they can't outsmart their opponents, they'll resort to war.",
-    "string": "那么这些海盗是被风舵城的一个氏族雇佣的？意料之中。当贵族无法靠权力战胜对手时，他们就会诉诸战争。",
+    "string": "这么说，这些海盗是风舵城某个氏族雇来的？倒不意外。这些人斗不过对手时，就只会动刀动枪。",
     "status": "TranslationComplete",
     "form_id": "0500098B|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4429,7 +4429,7 @@
   },
   {
     "original": "Japhet's Folly... I've been there before. It's a dreadful island inhabited by nothing but lowlife, criminals, and mudcrabs.",
-    "string": "贾菲特之愚...我以前去过那里。那是一座可怕的岛屿，岛上除了下等人、罪犯和泥沼蟹外什么都没有。",
+    "string": "贾菲特之愚……我去过。一座要命的岛，除了下三滥、罪犯和泥沼蟹，什么都没有。",
     "status": "TranslationComplete",
     "form_id": "0500098C|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4438,7 +4438,7 @@
   },
   {
     "original": "With the pirates' leader slain... so ends my contract with the East Empire Company.",
-    "string": "海盗首领被杀……我与东帝国公司的契约就结束了。",
+    "string": "海盗头子一死……我与东帝国公司的契约，就算到此为止了。",
     "status": "TranslationComplete",
     "form_id": "0500098D|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4447,7 +4447,7 @@
   },
   {
     "original": "You've done me a great favor, killing those pirates at Japhet's Folly. I won't forget it.",
-    "string": "你帮了我一个大忙，杀死了贾菲特愚行的那些海盗。我会永远感激。",
+    "string": "你在贾菲特之愚干掉了那些海盗，算是帮了我大忙。这份情，我记着。",
     "status": "TranslationComplete",
     "form_id": "0500098E|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4456,7 +4456,7 @@
   },
   {
     "original": "You've been a great partner to me... My friend.",
-    "string": "你是我此生不可多得的挚友。",
+    "string": "能有你这样的搭档……我很庆幸，朋友。",
     "status": "TranslationComplete",
     "form_id": "0500098F|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4465,7 +4465,7 @@
   },
   {
     "original": "I'm glad I finally found someone I can trust, after all this time.",
-    "string": "我很高兴，经历了这么多，我终于找到了一个可以信任的人。",
+    "string": "兜兜转转这么久，我总算找到了一个能信的人。",
     "status": "TranslationComplete",
     "form_id": "05000990|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4474,7 +4474,7 @@
   },
   {
     "original": "I've had many employers, but never have I developed a bond with them. You are my first, and perhaps only exception.",
-    "string": "我有过很多雇主，但我从未与他们相谈甚欢。你是第一个，也许也是最后一个。",
+    "string": "我替过不少雇主卖命，却从没跟谁交过心。你是头一个，恐怕也是唯一一个。",
     "status": "TranslationComplete",
     "form_id": "05000991|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4483,7 +4483,7 @@
   },
   {
     "original": "I never thought I'd get out of the East Empire Company's debt so soon.",
-    "string": "我没想到这么快就还清了东帝国公司的债务。",
+    "string": "没想到东帝国公司的这笔债，我竟能这么快就还清。",
     "status": "TranslationComplete",
     "form_id": "05000992|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4492,7 +4492,7 @@
   },
   {
     "original": "Adara's murderers are in Oblivion, yet here I still stand, free, breathing... and happy.",
-    "string": "杀害阿达拉的凶手已经身处湮灭，我仍在此感受微风拂动。",
+    "string": "害死艾达拉的凶手早已堕入湮灭，而我依旧站在这里，自由地呼吸着，而且……很幸福。",
     "status": "TranslationComplete",
     "form_id": "05000993|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4501,7 +4501,7 @@
   },
   {
     "original": "What exactly did these pirates do?",
-    "string": "这些海盗做了什么？",
+    "string": "这些海盗到底干了什么？",
     "status": "TranslationComplete",
     "form_id": "0500097D|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -4510,7 +4510,7 @@
   },
   {
     "original": "These so-called \"pirates\" have been a thorn in the side of the East Empire Company for too long.",
-    "string": "这些所谓的“海盗”，可是东帝国公司的眼中钉肉中刺。",
+    "string": "这些所谓的“海盗”，早就成了东帝国公司的一块心病。",
     "status": "TranslationComplete",
     "form_id": "0500097E|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4519,7 +4519,7 @@
   },
   {
     "original": "They've been raiding their merchant ships, stealing valuable cargo, and disrupting the company's trade routes.",
-    "string": "他们一直在袭击他们的商船，抢夺有价值的货物，大大扰乱了贸易路线。",
+    "string": "他们劫掠商船，抢夺货物，把公司的贸易航线搅得一团糟。",
     "status": "TranslationComplete",
     "form_id": "0500097E|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4528,7 +4528,7 @@
   },
   {
     "original": "You seem eager to kill these pirates.",
-    "string": "你看起来很想杀死这些海盗。",
+    "string": "你看上去，很想把这群海盗赶尽杀绝。",
     "status": "TranslationComplete",
     "form_id": "0500097F|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -4537,7 +4537,7 @@
   },
   {
     "original": "To be honest, I have little love for the East Empire Company and their endless pursuit of profit.",
-    "string": "说实话，我对东帝国公司对金钱的无止追求没什么好感。",
+    "string": "说实话，我对东帝国公司没好感，更看不惯他们没完没了地逐利。",
     "status": "TranslationComplete",
     "form_id": "05000980|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4546,7 +4546,7 @@
   },
   {
     "original": "But a debt is a debt, and I mean to pay it off.",
-    "string": "但欠债还钱，这是我的义务。",
+    "string": "但欠债就是欠债，我一定会还。",
     "status": "TranslationComplete",
     "form_id": "05000980|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4555,7 +4555,7 @@
   },
   {
     "original": "Besides, if there is anything I loathe more than the gold mongers, it is those who leech off others' hard work through theft and murder.",
-    "string": "如果说还有什么比商人更令我厌恶的话，那就是那些通过盗窃和谋杀来榨取他人劳动成果的人了。",
+    "string": "要说有什么比那些逐利的商人更让我恶心的，就是靠偷窃和杀戮榨取他人血汗的人。",
     "status": "TranslationComplete",
     "form_id": "05000980|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4564,7 +4564,7 @@
   },
   {
     "original": "Your debt?",
-    "string": "你的债务？",
+    "string": "你的债？",
     "status": "TranslationComplete",
     "form_id": "05000981|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -4573,7 +4573,7 @@
   },
   {
     "original": "They paid off my bounty for a crime I've committed, but never regretted.",
-    "string": "他们为我犯下的罪行支付了保释金。",
+    "string": "他们替我付了悬赏，了结了我犯下的一桩罪，而那件事，我从不后悔。",
     "status": "TranslationComplete",
     "form_id": "05000982|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4582,7 +4582,7 @@
   },
   {
     "original": "But that may be a story for another time.",
-    "string": "这就是另一个故事了。",
+    "string": "不过，这恐怕要留到以后再说了。",
     "status": "TranslationComplete",
     "form_id": "05000982|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4591,7 +4591,7 @@
   },
   {
     "original": "As I said before, they paid off my bounty for murder, in exchange for my service.",
-    "string": "正如我之前所说，他们付清了我的谋杀保释金，以换取我的佣兵服务。",
+    "string": "就像我先前说的，他们替我付了杀人案的悬赏，换我替他们卖命。",
     "status": "TranslationComplete",
     "form_id": "05000984|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4600,7 +4600,7 @@
   },
   {
     "original": "You seem experienced in dealing with pirates.",
-    "string": "看来你在对付海盗很在行。",
+    "string": "看来你对付海盗，很有一手。",
     "status": "TranslationComplete",
     "form_id": "05000985|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -4609,7 +4609,7 @@
   },
   {
     "original": "Ah yes, I've had my fair share of dealings with pirates over the years. Mostly, it's to protect the East Empire Company's trade routes.",
-    "string": "是的，这些年来我和海盗打过不少交道。主要是为了保护东帝国公司的贸易路线。",
+    "string": "是的，这些年我跟海盗打过不少交道，多半是替东帝国公司护着贸易航线。",
     "status": "TranslationComplete",
     "form_id": "05000986|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4618,7 +4618,7 @@
   },
   {
     "original": "One particular encounter stands out in my memory, though it was certainly not one of my finer moments.",
-    "string": "有件事令我特别印象深刻，尽管那肯定不是我最美好的时刻之一。",
+    "string": "有一件事我一直记着，尽管那算不上什么光彩的时刻。",
     "status": "TranslationComplete",
     "form_id": "05000986|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4627,7 +4627,7 @@
   },
   {
     "original": "Tell me more about it.",
-    "string": "说来听听。",
+    "string": "那就细说说。",
     "status": "TranslationComplete",
     "form_id": "05000987|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -4636,7 +4636,7 @@
   },
   {
     "original": "There was a group of pirates at the Sea of Ghosts that's been plaguing the Company's ships, not unlike the one we're facing.",
-    "string": "一群幽灵海的海盗一直困扰着公司的船只，这和其他海盗也并无不同。",
+    "string": "幽灵海上有一伙海盗，常年袭扰公司的船只，和我们眼下对付的这群如出一辙。",
     "status": "TranslationComplete",
     "form_id": "05000988|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4645,7 +4645,7 @@
   },
   {
     "original": "They had been evading the authorities for years, leaving a trail of devastation in their wake.",
-    "string": "多年来，他们一直在逃避当局的追捕，留下了一堆烂摊子。",
+    "string": "他们逃避追捕多年，一路留下的尽是疮痍。",
     "status": "TranslationComplete",
     "form_id": "05000988|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4654,7 +4654,7 @@
   },
   {
     "original": "I tracked them for weeks, shadowing their movements, learning their patterns and weaknesses.",
-    "string": "我跟踪了他们几个星期，了解了他们的行动模式以及弱点。",
+    "string": "我跟踪了他们好几个星期，摸透了他们的行踪，也找出了他们的弱点。",
     "status": "TranslationComplete",
     "form_id": "05000988|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4663,7 +4663,7 @@
   },
   {
     "original": "And then, one moonless night, I struck, slipping aboard their flagship with nothing but my blades and my wits.",
-    "string": "在一个无月之夜，我悄无声息地潜入了他们的舰桥，归来的只有我和我的刀刃。",
+    "string": "直到一个无月之夜，我孤身摸上他们的旗舰，只凭两把刀和一点心计。",
     "status": "TranslationComplete",
     "form_id": "05000988|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4672,7 +4672,7 @@
   },
   {
     "original": "What happened next?",
-    "string": "然后发生了什么？",
+    "string": "后来呢？",
     "status": "TranslationComplete",
     "form_id": "05000989|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -4681,7 +4681,7 @@
   },
   {
     "original": "Now, I'll spare you the gory details, but let's just say that I made quite the impression on those scurvy dogs.",
-    "string": "事到如今，我就不详细讲血腥的情节了，我只能说，我让那些得了坏血病的畜生永生难忘。",
+    "string": "血腥的细节就免了，只说结果——我让那群烂透了的海盗，记我一辈子。",
     "status": "TranslationComplete",
     "form_id": "0500098A|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4690,7 +4690,7 @@
   },
   {
     "original": "Any thoughts about Windhelm's murders?",
-    "string": "关于风舵的谋杀案你有什么想法吗？",
+    "string": "关于风舵城的命案，你怎么看？",
     "status": "TranslationComplete",
     "form_id": "05000995|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -4699,7 +4699,7 @@
   },
   {
     "original": "It is no work of common brigands. Whoever committed these crimes have a highly specific goal in mind.",
-    "string": "这并非普通强盗所为。罪犯有动机地针对了某些人。",
+    "string": "这不是一般劫匪的手笔。下手的人，目标十分明确。",
     "status": "TranslationComplete",
     "form_id": "05000996|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4708,7 +4708,7 @@
   },
   {
     "original": "Why do you think the murderer is doing it?",
-    "string": "你认为凶手的动机是什么？",
+    "string": "你觉得凶手这么做，图什么？",
     "status": "TranslationComplete",
     "form_id": "05000997|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -4717,7 +4717,7 @@
   },
   {
     "original": "For vengeance? Sadistic satisfaction? Or just because they're bored?",
-    "string": "为了报仇？虐待狂的满足感？或者只是因为他们的无聊？",
+    "string": "为复仇？为虐杀的快感？还是纯粹无聊？",
     "status": "TranslationComplete",
     "form_id": "05000998|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4726,7 +4726,7 @@
   },
   {
     "original": "People have all sorts of reasons to commit evil deeds.",
-    "string": "人们做坏事的理由总是千奇百怪。",
+    "string": "人干起恶事来，理由总是五花八门。",
     "status": "TranslationComplete",
     "form_id": "05000998|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4735,7 +4735,7 @@
   },
   {
     "original": "Who do you think might be responsible?",
-    "string": "你觉得谁嫌疑最大？",
+    "string": "你觉得谁最有可能干的？",
     "status": "TranslationComplete",
     "form_id": "05000999|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -4744,7 +4744,7 @@
   },
   {
     "original": "I can't rightly say, considering many Nord men in Windhelm are hateful, murderous, and violent.",
-    "string": "我不好说，风舵城的许多诺德男人都是满脸怨恨、凶残且暴力的。",
+    "string": "这我不敢打包票。风舵城里的诺德男人，大多心胸狭隘、好勇斗狠。",
     "status": "TranslationComplete",
     "form_id": "0500099A|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4753,7 +4753,7 @@
   },
   {
     "original": "Then there are the Dunmer in the Gray Quarter. They may be meek against their Nord overlords, but are they not capable of death?",
-    "string": "然后是灰区的丹莫。他们或许对他们的诺德领主很温顺，但他们也有杀人的动机。",
+    "string": "灰区里还住着丹莫。他们面对诺德领主时唯唯诺诺，可谁又能说他们不会杀人？",
     "status": "TranslationComplete",
     "form_id": "0500099A|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4762,7 +4762,7 @@
   },
   {
     "original": "Of course, there may also be Imperial spies who seek to wreck havoc in the Stormcloaks' capital.",
-    "string": "当然，也可能有帝国间谍试图破坏风暴斗篷首都。",
+    "string": "当然，也可能是有帝国间谍，想在风暴斗篷的首都搞破坏。",
     "status": "TranslationComplete",
     "form_id": "0500099C|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4771,7 +4771,7 @@
   },
   {
     "original": "Of course, there may also be Stormcloak remnants who seek to wreck havoc and create an opening for them to retake their city.",
-    "string": "当然，也可能有风暴斗篷残党试图搞点破坏，为他们夺回城市创造机会。",
+    "string": "也可能有风暴斗篷的残部，想借作乱撕开缺口，好夺回自己的城池。",
     "status": "TranslationComplete",
     "form_id": "0500099D|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4780,7 +4780,7 @@
   },
   {
     "original": "Not unthinkable for savages like them.",
-    "string": "他们这样的野蛮人，做出什么我都不觉得意外。",
+    "string": "他们那副野蛮样，什么事做不出来。",
     "status": "TranslationComplete",
     "form_id": "0500099D|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4798,7 +4798,7 @@
   },
   {
     "original": "Stop this murderer, of course. Make them pay for these innocent women's deaths.",
-    "string": "阻止凶手。让他为这些无辜女性的死亡付出代价。",
+    "string": "当然是把凶手拦下来，让他为那些无辜女人的死付出代价。",
     "status": "TranslationComplete",
     "form_id": "0500099F|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4807,7 +4807,7 @@
   },
   {
     "original": "What's your stake in this?",
-    "string": "你为何对这个凶手如此上心？",
+    "string": "你为什么这么在意这个凶手？",
     "status": "TranslationComplete",
     "form_id": "050009A0|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -4816,7 +4816,7 @@
   },
   {
     "original": "The murder of innocent Nord women - in Windhelm, no less... It reminds me of my past love's demise.",
-    "string": "无辜的诺德少女在风舵城被谋杀——如此熟悉，如此让人心痛……",
+    "string": "无辜的诺德女子在风舵城遇害——这情形，让我想起我昔日爱人的结局。",
     "status": "TranslationComplete",
     "form_id": "050009A1|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4825,7 +4825,7 @@
   },
   {
     "original": "Stopping these murders may not bring her back, but it will give me solace, knowing I'll spare another the pain of losing their loved one.",
-    "string": "阻止这些谋杀无法让无辜者复活，但这会让我好受些，因为我知道我会让另一个人免受失去亲人的痛苦。",
+    "string": "就算止住这些命案也换不回她，但至少能让我知道，又有人不必再承受痛失所爱之苦，我也好受些。",
     "status": "TranslationComplete",
     "form_id": "050009A1|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4834,7 +4834,7 @@
   },
   {
     "original": "Let's do this then.",
-    "string": "行动吧。",
+    "string": "那就动手吧。",
     "status": "TranslationComplete",
     "form_id": "050009A2|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -4843,7 +4843,7 @@
   },
   {
     "original": "Thank you. For doing this.",
-    "string": "谢谢你能为此做到这地步。",
+    "string": "谢谢你肯为此事出手。",
     "status": "TranslationComplete",
     "form_id": "050009A3|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4852,7 +4852,7 @@
   },
   {
     "original": "We can't spare time for that now.",
-    "string": "我们现在或许抽不出时间来做这件事。",
+    "string": "眼下我们抽不出空来管这个。",
     "status": "TranslationComplete",
     "form_id": "050009A4|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -4861,7 +4861,7 @@
   },
   {
     "original": "It's your call, my patron.",
-    "string": "遵循旨意，我的雇主。",
+    "string": "听您的安排，我的雇主。",
     "status": "TranslationComplete",
     "form_id": "050009A5|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4870,7 +4870,7 @@
   },
   {
     "original": "It's your call, my love.",
-    "string": "遵循旨意，我的挚爱。",
+    "string": "听你的，我的挚爱。",
     "status": "TranslationComplete",
     "form_id": "05000DF2|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4879,7 +4879,7 @@
   },
   {
     "original": "Tell me about your past in Morrowind.",
-    "string": "说说你以前在晨风省的事吧。",
+    "string": "讲讲你在晨风省的过往吧。",
     "status": "TranslationComplete",
     "form_id": "050009A8|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -4888,7 +4888,7 @@
   },
   {
     "original": "My past is not one I'm proud of, but I suppose it's only fair that you know the truth.",
-    "string": "我的过去没什么值得夸耀的，但告诉你也无妨。",
+    "string": "我的过去并不光彩，不过，让你知道真相也是应该的。",
     "status": "TranslationComplete",
     "form_id": "050009A9|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4906,7 +4906,7 @@
   },
   {
     "original": "My parents were killed by Argonians when I was just a child. Raiding parties sent by those vile An-Xileel.",
-    "string": "在我很小的时候，我的父母就被阿尔贡杀害了。是那群卑鄙的安-希雷尔派来的劫掠小队干的。",
+    "string": "我年幼时，父母就被阿尔贡人杀害了——是那卑鄙的安-兹利尔派出的劫掠队干的。",
     "status": "TranslationComplete",
     "form_id": "050009AB|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4915,7 +4915,7 @@
   },
   {
     "original": "I was left alone, with nowhere to turn, and I... I fell in with the wrong crowd.",
-    "string": "我孤身一人，无处可去，我只能……加入那些街头劫道团体。",
+    "string": "我孤身一人，走投无路，只能……混进了一群不三不四的人中间。",
     "status": "TranslationComplete",
     "form_id": "050009AB|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4924,7 +4924,7 @@
   },
   {
     "original": "Thieves and scoundrel in the outlaws' refuge. They became my family... made me who I am.",
-    "string": "我住进了强盗和小偷那些亡命之徒的避难所。他们成为了我的家人……造就了现在的我。",
+    "string": "亡命之徒的窝里，全是盗贼与恶棍。他们成了我的家人……也把我养成了现在这副模样。",
     "status": "TranslationComplete",
     "form_id": "050009AB|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4933,7 +4933,7 @@
   },
   {
     "original": "So I grew up on the streets, navigating the treachery of Dunmer politics, the thieves' schemes, and the An-Xileel's brutality.",
-    "string": "我在街头长大，经历着丹莫政治的背叛、盗贼的阴谋和安-希雷尔政党的残暴。",
+    "string": "我就这么在街头长大，见惯了丹莫政治的险恶、盗贼的算计，还有安-兹利尔的残暴。",
     "status": "TranslationComplete",
     "form_id": "050009AB|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4951,7 +4951,7 @@
   },
   {
     "original": "Who are the An-Xileel?",
-    "string": "什么是安-希雷尔?",
+    "string": "安-兹利尔是什么人？",
     "status": "TranslationComplete",
     "form_id": "050009AE|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -4960,7 +4960,7 @@
   },
   {
     "original": "They're the Argonian's regime who rebelled against the Empire centuries ago, and declared a bloody war against the Dunmer.",
-    "string": "他们是几个世纪前反抗帝国并向丹莫宣战的阿尔贡政权。",
+    "string": "他们是阿尔贡人的政权，几百年前反叛帝国，随后向丹莫发动了一场血战。",
     "status": "TranslationComplete",
     "form_id": "050009AF|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4969,7 +4969,7 @@
   },
   {
     "original": "They claim to be the Hist's representatives. But who knows if they weren't just some bloodthirsty monsters who killed in their trees' name?",
-    "string": "他们自称是大自然的使者。但谁知道他们是不是一些以自然之名杀人的嗜血怪物呢？",
+    "string": "他们自称是希斯特的代表。可谁知道，他们会不会只是一群以那些树之名杀人的嗜血怪物？",
     "status": "TranslationComplete",
     "form_id": "050009AF|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4978,7 +4978,7 @@
   },
   {
     "original": "Dunmer politics? How did that affect you?",
-    "string": "丹莫的政治？这对你有何影响？",
+    "string": "丹莫政治？那怎么会影响到你？",
     "status": "TranslationComplete",
     "form_id": "050009B0|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -4987,7 +4987,7 @@
   },
   {
     "original": "You see, I was little more than a street urchin, scraping by to survive day-to-day.",
-    "string": "我只不过是一个街头混混，日复一日地勉强生存。",
+    "string": "我不过是个街头小混混，每天拼死拼活才勉强糊口。",
     "status": "TranslationComplete",
     "form_id": "050009B1|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -4996,7 +4996,7 @@
   },
   {
     "original": "The grand schemes of the Great Houses seemed distant and alien to one in my position.",
-    "string": "对于身处我这种地位的人来说，那些大家族的宏伟计谋似乎既遥远又陌生。",
+    "string": "像我这种出身的人，大家族的宏伟算计显得既遥远又格格不入。",
     "status": "TranslationComplete",
     "form_id": "050009B1|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5005,7 +5005,7 @@
   },
   {
     "original": "But as it is with the Dunmer way of life - the treachery, the coups, the violence - those sent ripples through the streets I called home.",
-    "string": "但正如丹莫人的生活方式一样——背叛、政变、暴力——这些在我称之为家的街道上激起了涟漪。",
+    "string": "但丹莫人的日子就是这样——背叛、政变、暴力——总会波及到我赖以为家的那些街巷。",
     "status": "TranslationComplete",
     "form_id": "050009B1|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5014,7 +5014,7 @@
   },
   {
     "original": "Riots orchestrated by a rival House, schemes that required a convenient urchin at the right places - those became my daily life.",
-    "string": "敌对家族策划的骚乱，需要在适当的地方安排一些街头混混作为眼线——这些都成了我的日常生活。",
+    "string": "敌对家族策划的骚乱，需要在恰当的时候、恰当的地方有个街头小子跑腿——这些都成了我的日常。",
     "status": "TranslationComplete",
     "form_id": "050009B1|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5023,7 +5023,7 @@
   },
   {
     "original": "I wonder who you would've grown up to be if your parents lived.",
-    "string": "要是你的父母能陪你长大，你现在会是什么样的呢。",
+    "string": "要是你父母还在，你会长成什么样的人呢？",
     "status": "TranslationComplete",
     "form_id": "050009B2|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -5032,7 +5032,7 @@
   },
   {
     "original": "We may never have met then.",
-    "string": "我们可能就不会见面了。",
+    "string": "那我们或许就不会相遇了。",
     "status": "TranslationComplete",
     "form_id": "050009B3|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5041,7 +5041,7 @@
   },
   {
     "original": "Maybe I would've become a tavern wench who loathed the smell of sujamma. Or a merchant who got ridiculously rich by dealing in arms.",
-    "string": "也许我会成为一个讨厌苏贾玛酒味的酒馆女仆。或是一个富有的军火商。",
+    "string": "也许我会变成个讨厌苏贾玛酒味的酒馆女招待。要么就是倒卖武器、富得不像话的商人。",
     "status": "TranslationComplete",
     "form_id": "050009B3|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5050,7 +5050,7 @@
   },
   {
     "original": "But what point is in wondering about what could have been? I am here now... A sellsword who fights by your side.",
-    "string": "但现在想这些有什么意义呢？我就是我……一名与你并肩作战的佣兵。",
+    "string": "可琢磨这些又有什么用？如今我就在这儿……一个与你并肩作战的佣兵。",
     "status": "TranslationComplete",
     "form_id": "050009B3|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5059,7 +5059,7 @@
   },
   {
     "original": "Tell me about what happened before you came to Skyrim.",
-    "string": "告诉我你来天际之前发生了什么。",
+    "string": "跟我说说，你来天际之前都经历了什么。",
     "status": "TranslationComplete",
     "form_id": "050009B4|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -5068,7 +5068,7 @@
   },
   {
     "original": "At one point, I heard about a rich mine owner - rumored to have amassed a fortune from a timely inheritance.",
-    "string": "有一次，我听说一位富有的矿主——据传他收到了一大笔遗产。",
+    "string": "有一回，我听说有个矿主很有钱——传闻他是靠一笔来得正是时候的遗产发的家。",
     "status": "TranslationComplete",
     "form_id": "050009B5|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5077,7 +5077,7 @@
   },
   {
     "original": "So I did as my nature told me to do. I infiltrated the mine, pretending to be just another worker...",
-    "string": "所以我按照我一贯的作风去做。我潜入矿井，假装自己只是一名工人……",
+    "string": "于是我按本性行事。我混进矿场，装成又一名矿工……",
     "status": "TranslationComplete",
     "form_id": "050009B5|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5086,7 +5086,7 @@
   },
   {
     "original": "While searching for the best opportunity to take what could be mine.",
-    "string": "并且找机会大赚特赚。",
+    "string": "一边伺机下手，把能弄到手的都据为己有。",
     "status": "TranslationComplete",
     "form_id": "050009B5|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5095,7 +5095,7 @@
   },
   {
     "original": "Did you mean to murder that mine owner?",
-    "string": "你是想杀了那个矿主吗？",
+    "string": "你是打算杀了那个矿主？",
     "status": "TranslationComplete",
     "form_id": "050009B6|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -5104,7 +5104,7 @@
   },
   {
     "original": "No, you misunderstood me. I was not a killer back then... not even for gold.",
-    "string": "并没有。那时我还不是杀手……甚至都不是为了钱。",
+    "string": "没有，你误会了。那时我还没杀过人……哪怕为了钱也没有。",
     "status": "TranslationComplete",
     "form_id": "050009B7|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5113,7 +5113,7 @@
   },
   {
     "original": "I won't deny that the lure of wealth and power can be tempting, especially for one who has known hardship and deprivation.",
-    "string": "我不否认财富和权力很诱人，尤其是对于一个经历过苦难和贫穷的人来说。",
+    "string": "我不否认，财富和权势确实诱人，尤其是对吃过苦、受过穷的人来说。",
     "status": "TranslationComplete",
     "form_id": "050009B7|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5122,7 +5122,7 @@
   },
   {
     "original": "But whatever I've become now... That girl in Morrowind had no blood on her hands.",
-    "string": "但无论我现在是什么样子……那个曾在晨风的少女都不曾沾染鲜血。",
+    "string": "可不管我现在成了什么样……晨风那个姑娘，手上没沾过血。",
     "status": "TranslationComplete",
     "form_id": "050009B7|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5131,7 +5131,7 @@
   },
   {
     "original": "What happened in the mine?",
-    "string": "矿井里发生了什么？",
+    "string": "矿井里出了什么事？",
     "status": "TranslationComplete",
     "form_id": "050009B8|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -5140,7 +5140,7 @@
   },
   {
     "original": "That's where I met a man who had the same idea.",
-    "string": "在那里我遇到了一个和我有同样想法的人。",
+    "string": "就在那儿，我遇上了一个打着同样算盘的人。",
     "status": "TranslationComplete",
     "form_id": "050009B9|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5149,7 +5149,7 @@
   },
   {
     "original": "How I cherish... and curse the day which I met him.",
-    "string": "我永远不会忘记……并记恨我遇见他的那一天。",
+    "string": "我有多珍视……就有多诅咒遇见他的那一天。",
     "status": "TranslationComplete",
     "form_id": "050009B9|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5158,7 +5158,7 @@
   },
   {
     "original": "Who was that man?",
-    "string": "那个人是谁？",
+    "string": "那人是谁？",
     "status": "TranslationComplete",
     "form_id": "050009BA|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -5167,7 +5167,7 @@
   },
   {
     "original": "He was a stranger to me, and I thought I had known every face in my city.",
-    "string": "我以为我认识这座城市的每一张面孔，我却没见过他。",
+    "string": "对我来说他是个生面孔，我还以为自己认得城里每一张脸。",
     "status": "TranslationComplete",
     "form_id": "050009BB|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5176,7 +5176,7 @@
   },
   {
     "original": "Naturally, I became intrigued... Despite how we started as rivals, each trying to one-up the other.",
-    "string": "自然，我开始对他有所关注……我们一开始是竞争对手，试图在工作上超越对方。",
+    "string": "自然，我起了兴趣……虽说我们一开始是对头，处处都想压对方一头。",
     "status": "TranslationComplete",
     "form_id": "050009BB|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5185,7 +5185,7 @@
   },
   {
     "original": "But, over time, we grew to respect each other, and even became... friends, of a sort.",
-    "string": "但是，随着时间的推移，我们逐渐互相尊重，甚至成为了……某种意义上的朋友。",
+    "string": "可日子久了，我们渐渐互相敬重，甚至成了……某种意义上的朋友。",
     "status": "TranslationComplete",
     "form_id": "050009BB|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5194,7 +5194,7 @@
   },
   {
     "original": "Was he your lover?",
-    "string": "他成为了你的爱人？",
+    "string": "他是你的爱人？",
     "status": "TranslationComplete",
     "form_id": "050009BC|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -5203,7 +5203,7 @@
   },
   {
     "original": "That might have happened had he not shown his true face.",
-    "string": "如果他没有露出真面目的话，可能我们就真的在一起了。",
+    "string": "若不是他露出了真面目，也许真会走到那一步。",
     "status": "TranslationComplete",
     "form_id": "050009BD|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5212,7 +5212,7 @@
   },
   {
     "original": "So you are capable of friendship, huh?",
-    "string": "所以你也会想去交个朋友，对吧？",
+    "string": "这么说，你也能交朋友？",
     "status": "TranslationComplete",
     "form_id": "050009BE|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -5221,7 +5221,7 @@
   },
   {
     "original": "Not as capable as I am in making rivals... But yes.",
-    "string": "我不否认，但我更善于结交仇人就是了。",
+    "string": "交朋友的本事，可没结仇那么大……不过，是。",
     "status": "TranslationComplete",
     "form_id": "050009BF|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5230,7 +5230,7 @@
   },
   {
     "original": "What happened between you and the strange miner back in Morrowind?",
-    "string": "你和晨风那个奇怪的矿工之间发生了什么？",
+    "string": "你和晨风那个奇怪的矿工，到底发生了什么？",
     "status": "TranslationComplete",
     "form_id": "050009C0|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -5239,7 +5239,7 @@
   },
   {
     "original": "I caught a glimpse of his abilities with the blade, training with the dummy while no one was watching.",
-    "string": "我瞥见了他一个人偷偷拿着武器对着假人训练。",
+    "string": "我无意间看见他趁没人时对着假人练剑，才看出他的本事。",
     "status": "TranslationComplete",
     "form_id": "050009C1|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5248,7 +5248,7 @@
   },
   {
     "original": "He was once a mercenary who served different Great Houses, but now he worked in the mine to hide from the rival houses' wrath.",
-    "string": "他曾是一名佣兵，服务于各种大家族，但现在他在矿井工作，以躲避敌对家族的追杀。",
+    "string": "他曾是替各家大家族卖命的佣兵，如今躲在矿里，避开敌对家族的报复。",
     "status": "TranslationComplete",
     "form_id": "050009C1|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5257,7 +5257,7 @@
   },
   {
     "original": "If you had ratted him out, the Great Houses might've rewarded you.",
-    "string": "如果你把他的消息卖出去，那些大家族可能会给你报酬。",
+    "string": "你要是告发他，大家族说不定会赏你。",
     "status": "TranslationComplete",
     "form_id": "050009C2|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -5266,7 +5266,7 @@
   },
   {
     "original": "Heh. Only if I knew which Great House's tail he had stepped on.",
-    "string": "呵呵。我又不知道他踩到了哪个贵族的尾巴。",
+    "string": "呵。可我得先知道他踩的是哪个大家族的尾巴。",
     "status": "TranslationComplete",
     "form_id": "050009C3|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5275,7 +5275,7 @@
   },
   {
     "original": "He was vague about his past on purpose, and I understood well he wouldn't so easily give away the whole truth.",
-    "string": "他故意对自己的过去含糊其辞，我很清楚他不会轻易透露全部真相。",
+    "string": "他故意对自己的过去含糊其辞，我心里清楚，他不会轻易交出全部真相。",
     "status": "TranslationComplete",
     "form_id": "050009C3|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5284,7 +5284,7 @@
   },
   {
     "original": "He trusted you with his secret.",
-    "string": "他信任你并告诉了你他的秘密。",
+    "string": "他把秘密交给了你，是信得过你。",
     "status": "TranslationComplete",
     "form_id": "050009C4|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -5293,7 +5293,7 @@
   },
   {
     "original": "At the time, I was almost touched by his \"honesty\".",
-    "string": "当时我就差点被他的“真诚”感动了。",
+    "string": "当时我差点就被他那份“坦诚”打动了。",
     "status": "TranslationComplete",
     "form_id": "050009C5|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5302,7 +5302,7 @@
   },
   {
     "original": "I hated how I felt that for him.",
-    "string": "我讨厌我对他的这种感觉。",
+    "string": "我讨厌自己竟会对他生出这种感觉。",
     "status": "TranslationComplete",
     "form_id": "050009C5|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5311,7 +5311,7 @@
   },
   {
     "original": "What happened next?",
-    "string": "然后发生了什么？",
+    "string": "后来呢？",
     "status": "TranslationComplete",
     "form_id": "050009C6|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -5320,7 +5320,7 @@
   },
   {
     "original": "When I saw him with his blade... In that moment, I couldn't help but imagine I was him.",
-    "string": "当我看见他手握长剑之时，我不禁想象我若是能像他一样……",
+    "string": "看见他挥剑的那一刻……我忍不住把自己想成了他。",
     "status": "TranslationComplete",
     "form_id": "050009C7|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5329,7 +5329,7 @@
   },
   {
     "original": "I imagined how I could have defended my parents from the An-Xileel with those skills... If I could turn back time and reverse my greatest sorrow.",
-    "string": "我想象着我手握长剑击退安-希雷尔的入侵者保护我的父母，若是时间能倒转的话……",
+    "string": "我想象着凭这些本事，从安-兹利尔手中护住父母……要是时光能倒流，让我挽回此生最大的伤痛。",
     "status": "TranslationComplete",
     "form_id": "050009C7|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5338,7 +5338,7 @@
   },
   {
     "original": "I had forgotten what happened in between, but I became his apprentice.",
-    "string": "具体我忘了，反正后来我成了他徒弟",
+    "string": "中间的事我记不清了，总之我成了他的徒弟。",
     "status": "TranslationComplete",
     "form_id": "050009C7|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5347,7 +5347,7 @@
   },
   {
     "original": "During the day, we would mine the ore; and at night, he would train me in the art of swords.",
-    "string": "白天，我们开采矿石。晚上，他就训练我的剑术。",
+    "string": "白天我们挖矿，夜里他教我剑术。",
     "status": "TranslationComplete",
     "form_id": "050009C7|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5365,7 +5365,7 @@
   },
   {
     "original": "My patron, if you had swung a pickaxe all day long, it'd be impressive enough that you still had the energy to swing a sword.",
-    "string": "我的雇主，如果你敲了一整天的矿镐，下班还有力气舞刀弄枪的那也是够厉害的。",
+    "string": "我的雇主，你要是抡了一整天镐，晚上还有力气挥剑，那已经够让人佩服了。",
     "status": "TranslationComplete",
     "form_id": "050009C9|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5374,7 +5374,7 @@
   },
   {
     "original": "It seems you've never let go of your parents.",
-    "string": "看来你一直没有放下你的父母。",
+    "string": "看来你始终没能放下父母。",
     "status": "TranslationComplete",
     "form_id": "050009CA|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -5383,7 +5383,7 @@
   },
   {
     "original": "I doubt many could.",
-    "string": "我想没人会放得下。",
+    "string": "我想没几个人放得下。",
     "status": "TranslationComplete",
     "form_id": "050009CB|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5392,7 +5392,7 @@
   },
   {
     "original": "I would've had someone who cared about me. But then the An-Xileel came along and took all that away...",
-    "string": "我本来会有关心我的人。但后来安-希雷尔的出现夺走了这一切……",
+    "string": "我本该还有关心我的人。可后来安-兹利尔来了，把这一切都夺走了……",
     "status": "TranslationComplete",
     "form_id": "050009CB|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5401,7 +5401,7 @@
   },
   {
     "original": "Did you learn all your skills from him?",
-    "string": "你所有的战斗技巧都是跟他学的吗？",
+    "string": "你的本事全是跟他学的？",
     "status": "TranslationComplete",
     "form_id": "050009CC|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -5410,7 +5410,7 @@
   },
   {
     "original": "Evidently not. He might be my first teacher in swordsmanship, but the man only taught me the basic skills.",
-    "string": "当然不是。他或许是第一个教我战斗的人，但他只教给我基本的技巧。",
+    "string": "显然不是。他或许是我剑术上的第一个师父，可也只教了我些基本功。",
     "status": "TranslationComplete",
     "form_id": "050009CD|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5419,7 +5419,7 @@
   },
   {
     "original": "Experience, my friend. That's the only reliable teacher one can ask for.",
-    "string": "“经验”，朋友。这才是人们唯一可靠的老师。",
+    "string": "经验，朋友。那才是唯一靠得住的老师。",
     "status": "TranslationComplete",
     "form_id": "050009CD|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5428,7 +5428,7 @@
   },
   {
     "original": "Do you still hate the An-Xileel?",
-    "string": "你还恨安-希雷尔吗？",
+    "string": "你还恨安-兹利尔吗？",
     "status": "TranslationComplete",
     "form_id": "050009CE|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -5437,7 +5437,7 @@
   },
   {
     "original": "I can hate all I want... But however good I am with swords, I'm still just one woman, and they're the masters of an entire race.",
-    "string": "我可以怨恨一切我讨厌的东西……但无论我战斗技巧有多好，我都只是一个女人，而他们是整个种族的主宰。",
+    "string": "我恨归恨……可剑术再好，我也只是个女人，而他们是一整个种族的主宰。",
     "status": "TranslationComplete",
     "form_id": "050009CF|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5446,7 +5446,7 @@
   },
   {
     "original": "Even if the Three Daedra were to make me their chosen, one does not simply walk into Black Marsh and topple a regime.",
-    "string": "即使三大迪德拉都选择了我，也不可能轻易地走进黑沼泽并推翻一个政权。",
+    "string": "就算三位迪德拉真选我为使者，想大摇大摆走进黑沼泽推翻一个政权，也没那么容易。",
     "status": "TranslationComplete",
     "form_id": "050009CF|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5455,7 +5455,7 @@
   },
   {
     "original": "There are some regrets I wish I could turn back time to fix too.",
-    "string": "我也会有遗憾想要通过时光倒流来弥补。",
+    "string": "我也有遗憾，恨不得能倒转时光去弥补。",
     "status": "TranslationComplete",
     "form_id": "050009D0|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -5491,7 +5491,7 @@
   },
   {
     "original": "My loved ones' death.",
-    "string": "我爱人的离世。",
+    "string": "我爱的人死了。",
     "status": "TranslationComplete",
     "form_id": "050009D4|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -5500,7 +5500,7 @@
   },
   {
     "original": "It seems we're more alike than I thought.",
-    "string": "看来我们的经历比我想象的更相似。",
+    "string": "看来我们比我想的还要像。",
     "status": "TranslationComplete",
     "form_id": "050009D5|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5509,7 +5509,7 @@
   },
   {
     "original": "A mistake I've made.",
-    "string": "我曾犯了一个错。",
+    "string": "我犯过一个错。",
     "status": "TranslationComplete",
     "form_id": "050009D6|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -5518,7 +5518,7 @@
   },
   {
     "original": "Don't we all have those dreadful mistakes we would give anything to rectify.",
-    "string": "人非圣贤孰能无过？重要的是要不顾一切去弥补犯下的错。",
+    "string": "谁没有几个恨不得拿一切去弥补的错呢。",
     "status": "TranslationComplete",
     "form_id": "050009DB|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5527,7 +5527,7 @@
   },
   {
     "original": "What happened between you two?",
-    "string": "你们之间发生了什么？",
+    "string": "你们俩之间发生了什么？",
     "status": "TranslationComplete",
     "form_id": "050009D7|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -5536,7 +5536,7 @@
   },
   {
     "original": "You purchased my fighting skills, not my mind.",
-    "string": "你买的是我的佣兵服务，无权干涉我的想法。",
+    "string": "你买的是我的身手，不是我的心思。",
     "status": "TranslationComplete",
     "form_id": "05000A01|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5545,7 +5545,7 @@
   },
   {
     "original": "If you weren't ready to hear my mind, maybe you shouldn't have asked for it.",
-    "string": "如果你没做好接受我想法的准备，那就别问我。",
+    "string": "要是没准备好听我的想法，当初就不该问。",
     "status": "TranslationComplete",
     "form_id": "05000A01|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5554,7 +5554,7 @@
   },
   {
     "original": "It was a long story. Perhaps I'll tell you more another time.",
-    "string": "故事还很长，下次再说吧。",
+    "string": "说来话长。也许改天再跟你细说。",
     "status": "TranslationComplete",
     "form_id": "050009DA|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5563,7 +5563,7 @@
   },
   {
     "original": "A chance I could've taken.",
-    "string": "曾经有个机会摆在我眼前我却没有珍惜。",
+    "string": "一个我本可以抓住的机会。",
     "status": "TranslationComplete",
     "form_id": "050009DC|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -5572,7 +5572,7 @@
   },
   {
     "original": "You may say this now, but how would you know taking that chance would bring you what you desired?",
-    "string": "话虽如此，但你怎么知道抓住这个机会就能有你想要的结果呢？",
+    "string": "你现在可以这么说，可你怎么知道抓住那个机会，就能得到你想要的？",
     "status": "TranslationComplete",
     "form_id": "050009DD|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5581,7 +5581,7 @@
   },
   {
     "original": "Like hiring you.",
-    "string": "比如雇用了你。",
+    "string": "比如雇了你。",
     "status": "TranslationComplete",
     "form_id": "050009DE|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -5590,7 +5590,7 @@
   },
   {
     "original": "Very funny, my patron. Very funny indeed.",
-    "string": "有趣的玩笑，我的雇主。",
+    "string": "真好笑，我的雇主。真是好笑得很。",
     "status": "TranslationComplete",
     "form_id": "050009DF|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5599,7 +5599,7 @@
   },
   {
     "original": "What happened after you learned swordsmanship from the former mercenary?",
-    "string": "你跟那个前佣兵学习剑术之后发生了什么？",
+    "string": "你跟那个前佣兵学完剑术后，又发生了什么？",
     "status": "TranslationComplete",
     "form_id": "050009E0|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -5608,7 +5608,7 @@
   },
   {
     "original": "Then came the regrets.",
-    "string": "然后让我后悔的事就来了。",
+    "string": "然后，悔恨就开始了。",
     "status": "TranslationComplete",
     "form_id": "050009E1|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5617,7 +5617,7 @@
   },
   {
     "original": "A few days after I completed my training, my teacher suggested that we steal the mine owner's treasure together.",
-    "string": "训练结束没几天，他就建议我们一起去偷矿主的宝藏。",
+    "string": "我学成没几天，老师就提议我们一起去偷矿主的财宝。",
     "status": "TranslationComplete",
     "form_id": "050009E1|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5626,7 +5626,7 @@
   },
   {
     "original": "I should've known better.",
-    "string": "我早该知道的。",
+    "string": "我早该长个心眼的。",
     "status": "TranslationComplete",
     "form_id": "050009E1|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5644,7 +5644,7 @@
   },
   {
     "original": "We had planned for my teacher to strike down the guards before I sneak into the mine owner's vault.",
-    "string": "我们原本计划好，让他先干掉守卫，然后我再潜入矿主的金库。",
+    "string": "我们原计划由他先解决守卫，我再溜进矿主的金库。",
     "status": "TranslationComplete",
     "form_id": "050009E5|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5653,7 +5653,7 @@
   },
   {
     "original": "But when I got there, I only saw the mine owner's bloodied corpse, behind him were tens of empty chests!",
-    "string": "可当我到了那里，却只看到了矿主血淋淋的尸体，还有他身后的几十个空箱子！",
+    "string": "可等我赶到，只见矿主血淋淋的尸体，身后几十个箱子全是空的！",
     "status": "TranslationComplete",
     "form_id": "050009E5|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5662,7 +5662,7 @@
   },
   {
     "original": "In that moment, I realized I had been set up by my teacher.",
-    "string": "那一刻我意识到我被陷害了。",
+    "string": "那一刻我明白，自己是被老师算计了。",
     "status": "TranslationComplete",
     "form_id": "050009E5|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5671,7 +5671,7 @@
   },
   {
     "original": "You coveted what wasn't yours.",
-    "string": "你对不属于你的东西起贼心了。",
+    "string": "你贪了不属于你的东西。",
     "status": "TranslationComplete",
     "form_id": "050009E3|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -5680,7 +5680,7 @@
   },
   {
     "original": "At least I would've used my own skills and cunning to earn my prize.",
-    "string": "我利用我自己的技巧和能力来赢得我的战利品。",
+    "string": "至少我会凭自己的本事和心计去挣这份战利品。",
     "status": "TranslationComplete",
     "form_id": "050009E4|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5689,7 +5689,7 @@
   },
   {
     "original": "That mine owner just sat there and got everything when his relatives died.",
-    "string": "但那个矿主就坐那等亲戚去世就能拿到一大笔遗产。",
+    "string": "可那个矿主什么都没做，亲戚一死，一切就都归他了。",
     "status": "TranslationComplete",
     "form_id": "050009E4|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5707,7 +5707,7 @@
   },
   {
     "original": "I made my run. Obviously, the bastard wanted me to take the blame for the murder while he made off with the gold.",
-    "string": "我逃跑了。显然，这个混蛋想让我当替死鬼，然后他拿着财宝逃之夭夭。",
+    "string": "我跑了。明摆着，那混蛋想让我背杀人的黑锅，自己带着金子远走高飞。",
     "status": "TranslationComplete",
     "form_id": "050009E7|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5716,7 +5716,7 @@
   },
   {
     "original": "My instinct was correct. In a few days' time, every bounty hunter in Morrowind had known my face.",
-    "string": "我的直觉没错。几天后，晨风的每个赏金猎人都要把我抓拿归案。",
+    "string": "我的直觉没错。没过几天，晨风各地的赏金猎人就都认得我的脸了。",
     "status": "TranslationComplete",
     "form_id": "050009E7|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5725,7 +5725,7 @@
   },
   {
     "original": "I thought the only way to clear my name was to find my teacher, then take him to the law alive.",
-    "string": "我以为洗清自己罪名的唯一方法就是找到那个叛徒，然后把他活活带上法律。",
+    "string": "我以为洗清罪名唯一的办法，就是找到老师，把他活着交给官府。",
     "status": "TranslationComplete",
     "form_id": "050009E7|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5734,7 +5734,7 @@
   },
   {
     "original": "Hard to think you trusted the law.",
-    "string": "很难想象你居然会信任法律。",
+    "string": "真难想象你信过法律。",
     "status": "TranslationComplete",
     "form_id": "050009E8|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -5743,7 +5743,7 @@
   },
   {
     "original": "Because I've since learned my lesson from that tragic mistake.",
-    "string": "因为我已经从那个悲惨的错误中吸取了教训。",
+    "string": "因为那次惨痛的教训，我早就学乖了。",
     "status": "TranslationComplete",
     "form_id": "050009E9|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5752,7 +5752,7 @@
   },
   {
     "original": "It was wise of you to think of turning him in.",
-    "string": "你告发他是明智之举。",
+    "string": "你当初想到把他交出去，倒是明智。",
     "status": "TranslationComplete",
     "form_id": "050009EA|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -5761,7 +5761,7 @@
   },
   {
     "original": "The fat lot of good that did me.",
-    "string": "再好不过了。",
+    "string": "结果半点好处没捞着。",
     "status": "TranslationComplete",
     "form_id": "050009EB|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5770,7 +5770,7 @@
   },
   {
     "original": "I was as naive as that fool who got set up by her teacher.",
-    "string": "但我就像那时被背叛一样天真。",
+    "string": "我当初和那个被自己老师算计的蠢货一样天真。",
     "status": "TranslationComplete",
     "form_id": "050009ED|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5779,7 +5779,7 @@
   },
   {
     "original": "That mercenary was the law. He was a Morag Tong assassin hired by the city to kill the mine owner, so that they could confiscate his wealth!",
-    "string": "那个佣兵就是政府派来的。他是城里雇来的莫拉格堂刺客，目的就是杀死矿主，然后卷走他的财产！",
+    "string": "那个佣兵就是官府的人。他是城里雇的莫拉格堂刺客，杀矿主就是为了好没收他的家产！",
     "status": "TranslationComplete",
     "form_id": "050009ED|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5788,7 +5788,7 @@
   },
   {
     "original": "There was no place for me in Morrowind. Not anymore.",
-    "string": "晨风没有我的容身之地。不再。",
+    "string": "晨风已经没有我的容身之处了。再也没有了。",
     "status": "TranslationComplete",
     "form_id": "050009ED|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5797,7 +5797,7 @@
   },
   {
     "original": "And that's why you came to Skyrim.",
-    "string": "这就是你来到天际的原因。",
+    "string": "所以你才来了天际。",
     "status": "TranslationComplete",
     "form_id": "050009EE|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -5815,7 +5815,7 @@
   },
   {
     "original": "I had become a fugitive, a criminal... for a crime I had never committed.",
-    "string": "我因为我从未犯过的罪行已经成为一名逃犯、一名罪犯……",
+    "string": "我成了逃犯，成了罪犯……为了一桩我从未犯下的罪。",
     "status": "TranslationComplete",
     "form_id": "050009EF|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5824,7 +5824,7 @@
   },
   {
     "original": "Once your name had been tainted by blood, it seemed much easier to dye your hands crimson as well.",
-    "string": "当你的名誉被玷污了，也就不会在意自己手上的鲜血了。",
+    "string": "名字一旦沾了血，再让双手染红，好像也就容易多了。",
     "status": "TranslationComplete",
     "form_id": "050009EF|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5833,7 +5833,7 @@
   },
   {
     "original": "So I became a killer for hire to make a living, with the skills I had acquired from the man who taught and betrayed me.",
-    "string": "于是我成为了一名受雇杀手来谋生，我的战斗技巧是从教导我并背叛我的人那里学到的。",
+    "string": "于是我靠那身本事当了雇佣杀手谋生——那本事，正是教我、又出卖我的那人传给我的。",
     "status": "TranslationComplete",
     "form_id": "050009EF|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5842,7 +5842,7 @@
   },
   {
     "original": "Have you ever found out what happened to your teacher?",
-    "string": "你知道那个前佣兵后来怎么样了吗？",
+    "string": "你后来查到你老师怎么样了吗？",
     "status": "TranslationComplete",
     "form_id": "050009F0|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -5851,7 +5851,7 @@
   },
   {
     "original": "Word is, he got killed in one of his writs some years ago.",
-    "string": "据说他几年前因为一次契约被杀了。",
+    "string": "听说几年前，他执行契约时送了命。",
     "status": "TranslationComplete",
     "form_id": "050009F1|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5860,7 +5860,7 @@
   },
   {
     "original": "They contracted him to kill a Thalmor, but the man got captured by her Khajiit spies instead. Long, harsh interrogations ensued.",
-    "string": "有人与他签约去杀死一名梭默，但他却被卡吉特间谍抓获。接下来是漫长而恐怖的审讯。",
+    "string": "有人雇他去杀一名梭默，结果他反被那女的卡吉特间谍逮住。接着就是漫长而严酷的审讯。",
     "status": "TranslationComplete",
     "form_id": "050009F1|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5869,7 +5869,7 @@
   },
   {
     "original": "They say his screams were things of nightmare.",
-    "string": "据说他的尖叫声不绝于耳。",
+    "string": "据说他的惨叫，跟噩梦里没什么两样。",
     "status": "TranslationComplete",
     "form_id": "050009F1|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5878,7 +5878,7 @@
   },
   {
     "original": "You must be rejoiced to learn that.",
-    "string": "你听说了之后心情不错吧。",
+    "string": "听到这个，你该很高兴吧。",
     "status": "TranslationComplete",
     "form_id": "050009F2|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -5887,7 +5887,7 @@
   },
   {
     "original": "I thought I would. But the truth is, I felt nothing about his demise.",
-    "string": "理应如此。但事实是，我对他的死没有任何感觉。",
+    "string": "我本以为会。可事实上，他死了，我什么感觉也没有。",
     "status": "TranslationComplete",
     "form_id": "050009F3|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5896,7 +5896,7 @@
   },
   {
     "original": "Whether he's dead, thriving, or living a fate worse than death... It has nothing to do with me anymore.",
-    "string": "他是死了，还是荣华富贵，还是生不如死……都与我无关了。",
+    "string": "管他是死了、发达了，还是生不如死……都跟我没关系了。",
     "status": "TranslationComplete",
     "form_id": "050009F3|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5905,7 +5905,7 @@
   },
   {
     "original": "No one deserves to be tortured by the Thalmor.",
-    "string": "没有人理应受到梭默的折磨。",
+    "string": "没人活该被梭默折磨。",
     "status": "TranslationComplete",
     "form_id": "050009F4|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -5914,7 +5914,7 @@
   },
   {
     "original": "Some do, my patron. Like those who killed Adara, perhaps also my old teacher.",
-    "string": "有些人就该被折磨，我的雇主。就比如那些杀害阿达拉的人，还有我的第一个剑术老师。",
+    "string": "有些人活该，我的雇主。比如杀艾达拉的那些人，也许还有我那位老师。",
     "status": "TranslationComplete",
     "form_id": "050009F5|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5932,7 +5932,7 @@
   },
   {
     "original": "On one side, you have a dusking Empire that grapples with its lost glory.",
-    "string": "一个正在走向衰落的帝国，正在努力恢复失去的荣耀。",
+    "string": "一边是日薄西山的帝国，还在苦苦挣扎，想找回失去的荣光。",
     "status": "TranslationComplete",
     "form_id": "050009F8|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5941,7 +5941,7 @@
   },
   {
     "original": "On the other side, you have some barbarians wearing bear pelts who seek to humiliate or expel my kind.",
-    "string": "另一边，有一些穿着熊皮的野蛮人，他们正在羞辱和驱逐我的同类。",
+    "string": "另一边，是一群披着熊皮的野蛮人，一心想羞辱我的族人，或者干脆把我们赶走。",
     "status": "TranslationComplete",
     "form_id": "050009F8|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5950,7 +5950,7 @@
   },
   {
     "original": "Whichever side wins the war, my people will not benefit from its victory.",
-    "string": "无论哪一方赢得战争，我的同胞都不会从其胜利中受益。",
+    "string": "不管哪一方赢，我的族人都沾不到一点光。",
     "status": "TranslationComplete",
     "form_id": "050009F8|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5959,7 +5959,7 @@
   },
   {
     "original": "And yet, they'll have everything to lose should the Stormcloaks remain.",
-    "string": "然而，如果是风暴斗篷胜利，我的同胞将毫无容身之地。",
+    "string": "可要是让风暴斗篷留下，我们就要输得精光。",
     "status": "TranslationComplete",
     "form_id": "050009F8|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5968,7 +5968,7 @@
   },
   {
     "original": "Do you think I should help the Empire?",
-    "string": "你认为我应该帮助帝国吗？",
+    "string": "你觉得我该帮帝国吗？",
     "status": "TranslationComplete",
     "form_id": "050009F9|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -5977,7 +5977,7 @@
   },
   {
     "original": "The Empire has no love for my people, nor have we for the occupant of the Ruby Throne.",
-    "string": "帝国对我的同胞没有感情，我们对王座上的人也不关心。",
+    "string": "帝国不疼我的族人，我们对红宝石王座上那位也没什么好感。",
     "status": "TranslationComplete",
     "form_id": "050009FA|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5986,7 +5986,7 @@
   },
   {
     "original": "But even if they would watch us die to the Daedra or the Argonians, at least they wouldn't step on my people like overlords.",
-    "string": "但就算他们会冷眼看着我们死在迪德拉或阿尔贡手中，至少也不会像霸主一样践踏我的同胞。",
+    "string": "可就算他们眼睁睁看着我们死在迪德拉或阿尔贡手里，至少不会像霸主一样踩在我们头上。",
     "status": "TranslationComplete",
     "form_id": "050009FA|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -5995,7 +5995,7 @@
   },
   {
     "original": "I have no interest in helping the regime in Cyrodiil survive. But should they crush the rebels, my people may yet see the light of day in Skyrim.",
-    "string": "我没有兴趣帮助希罗帝尔夺得政权。但如果他们镇压了叛军，我的同胞可能会在天际看到曙光。",
+    "string": "我没兴趣帮希罗帝尔的政权续命。可他们要是能碾碎叛军，我的族人或许还能在天际重见天日。",
     "status": "TranslationComplete",
     "form_id": "050009FA|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6013,7 +6013,7 @@
   },
   {
     "original": "They represent the Nords' hatred for my people, and seek to expel us to the far corners of the world.",
-    "string": "他们代表了诺德人对我同胞的仇恨，并试图将我们驱逐到世界边缘。",
+    "string": "他们就是诺德人对我们仇恨的代表，一心想把我们赶到天涯海角。",
     "status": "TranslationComplete",
     "form_id": "050009FC|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6022,7 +6022,7 @@
   },
   {
     "original": "Should they win, my people will soon lose our place in Skyrim.",
-    "string": "如果他们赢了，我的同胞很快就会失去我们在天际的容身之处。",
+    "string": "他们要是赢了，我的族人很快在天际就无处立足了。",
     "status": "TranslationComplete",
     "form_id": "050009FC|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6031,7 +6031,7 @@
   },
   {
     "original": "Do you think I made the wrong choice, helping the Stormcloaks?",
-    "string": "你认为我帮助风暴斗篷的选择是错误的吗？",
+    "string": "你觉得我帮风暴斗篷，是选错了吗？",
     "status": "TranslationComplete",
     "form_id": "050009FD|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -6049,7 +6049,7 @@
   },
   {
     "original": "But whichever side you're loyal to, I am bound by my contract to fight by your side.",
-    "string": "但无论你选择哪一方，我都会受契约约束，与你并肩作战。",
+    "string": "不过不管你忠于哪一方，契约绑着我，我就得在你身边打到底。",
     "status": "TranslationComplete",
     "form_id": "050009FE|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6058,7 +6058,7 @@
   },
   {
     "original": "Doesn't mean I have to like what my blade is being used for.",
-    "string": "但这不表示我内心就乐意我这么干。",
+    "string": "这不代表我喜欢自己的刀被拿去干什么。",
     "status": "TranslationComplete",
     "form_id": "050009FE|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6067,7 +6067,7 @@
   },
   {
     "original": "I don't like your tone about the Empire.",
-    "string": "我不喜欢你谈论帝国时的语气。",
+    "string": "我不喜欢你提起帝国时的口气。",
     "status": "TranslationComplete",
     "form_id": "050009FF|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -6076,7 +6076,7 @@
   },
   {
     "original": "I don't like your tone about the Stormcloaks.",
-    "string": "我不喜欢你谈论风暴斗篷时的语气。",
+    "string": "我不喜欢你提起风暴斗篷时的口气。",
     "status": "TranslationComplete",
     "form_id": "05000A02|FDE Jenassa.esp",
     "type": "INFO RNAM",
@@ -6085,7 +6085,7 @@
   },
   {
     "original": "Dusking or not, I think the Empire is the best chance to stop the Thalmor.",
-    "string": "无论如何，我认为帝国是阻止梭默的最好办法。",
+    "string": "不管帝国是不是日薄西山，想挡住梭默，它都是最大的指望。",
     "status": "TranslationComplete",
     "form_id": "05000A03|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -6094,7 +6094,7 @@
   },
   {
     "original": "What makes you think the Empire stands a chance even if it reunites Skyrim?",
-    "string": "是什么让你认为帝国即使重新统一天际仍有机会？",
+    "string": "就算帝国重新统一了天际，你凭什么觉得它还有胜算？",
     "status": "TranslationComplete",
     "form_id": "05000A04|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6103,7 +6103,7 @@
   },
   {
     "original": "The Great War is over for almost 30 years now. Dynasties had risen and fallen in shorter time.",
-    "string": "第一次大战已经结束近30年了。王朝的兴衰更迭都好几轮了。",
+    "string": "大战结束快三十年了。王朝兴起又覆灭，都用不了这么久。",
     "status": "TranslationComplete",
     "form_id": "05000A04|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6112,7 +6112,7 @@
   },
   {
     "original": "If the Empire had the will to fight, why hasn't it yet?",
-    "string": "如果帝国有和梭默战斗的意愿，为什么还没有行动呢？",
+    "string": "帝国要真有决心开战，为什么到现在还不动？",
     "status": "TranslationComplete",
     "form_id": "05000A04|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6121,7 +6121,7 @@
   },
   {
     "original": "And you'd replace some Altmer supremacists with some Nord supremacists?",
-    "string": "你认为诺德人的支持率会比高精灵的高吗？",
+    "string": "你想用一群诺德至上主义者，换掉一群高精灵至上主义者？",
     "status": "TranslationComplete",
     "form_id": "05000A05|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6130,7 +6130,7 @@
   },
   {
     "original": "When it comes to cruelty to those they deem lesser, the Nords are no less brutal than their Altmer counterpart.",
-    "string": "当面对弱者时，诺德人的残忍程度不比高精灵低。",
+    "string": "论起怎么虐待他们眼中的下等民族，诺德人一点不比高精灵手软。",
     "status": "TranslationComplete",
     "form_id": "05000A05|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6139,7 +6139,7 @@
   },
   {
     "original": "The Falmer were their first victim. I will not see the Dunmer become their next... When our contract expires, that is.",
-    "string": "伐莫是他们的第一个受害者。我不想看到丹莫成为他们的下一个受害者……当我们的契约到期时。",
+    "string": "伐莫是他们的第一个牺牲品。我可不想看着丹莫成为下一个……当然，得等我们的契约到期再说。",
     "status": "TranslationComplete",
     "form_id": "05000A05|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6148,7 +6148,7 @@
   },
   {
     "original": "The Stormcloaks are our best hope to kick the Thalmor out of Skyrim.",
-    "string": "风暴斗篷是我们将梭默赶出天际的最大希望。",
+    "string": "风暴斗篷是我们把梭默赶出天际的最大指望。",
     "status": "TranslationComplete",
     "form_id": "05000A05|FDE Jenassa.esp",
     "type": "INFO RNAM",
@@ -6175,7 +6175,7 @@
   },
   {
     "original": "If the dragon refuses to cooperate, I'm sure you have a few shouts at your disposal to make him.",
-    "string": "如果巨龙拒绝合作，我觉得你可以用龙吼来威胁它。",
+    "string": "要是那条龙不肯配合，你手里总有几手龙吼能逼它就范。",
     "status": "TranslationComplete",
     "form_id": "05000A79|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6184,7 +6184,7 @@
   },
   {
     "original": "This Horn thief believes they are subtle? They will soon see the folly in stealing our prize.",
-    "string": "偷走号角的人以为自己很聪明？他们很快就能知道偷我们的东西是不明智的。",
+    "string": "这偷号角的小贼还以为自己神不知鬼不觉？他们很快就会明白，动我们的东西有多蠢。",
     "status": "TranslationComplete",
     "form_id": "05000A64|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6193,7 +6193,7 @@
   },
   {
     "original": "I've lived in darkness for too long. Never did I think I would climb to the world's summit, touching the sun.",
-    "string": "在黑暗中生活了太久，我从未想过我会登上世界之巅，触摸太阳。",
+    "string": "我在黑暗里待得太久了。从没想过自己还能登上世界之巅，摸到太阳。",
     "status": "TranslationComplete",
     "form_id": "05000A65|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6202,7 +6202,7 @@
   },
   {
     "original": "And so I see each of Skyrim's leaders. Perhaps some of them may yet become my patrons in the future.",
-    "string": "我看到了天际每个势力的首领。也许他们谁以后可能会成为我的雇主。",
+    "string": "所以天际的每一位首领，我都见识过了。日后他们中的哪位，或许还会成为我的雇主。",
     "status": "TranslationComplete",
     "form_id": "05000A66|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6211,7 +6211,7 @@
   },
   {
     "original": "If Solstheim had not been covered in ash, the Nords would never have given it to the Dunmer.",
-    "string": "如果索瑟海姆没有被火山灰覆盖，诺德人不可能会把它拱手相让给丹莫人。",
+    "string": "要不是索瑟海姆被灰烬埋了，诺德人绝不会把它让给丹莫。",
     "status": "TranslationComplete",
     "form_id": "05000A67|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6220,7 +6220,7 @@
   },
   {
     "original": "My people came a long way from Morrowind to Skyrim. This statue is a testament of our grit.",
-    "string": "我的同胞从晨风长途跋涉来到天际。这座雕像是我们毅力的证明。",
+    "string": "我的族人从晨风一路走到天际，这座雕像就是我们的骨气。",
     "status": "TranslationComplete",
     "form_id": "05000A0D|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6229,7 +6229,7 @@
   },
   {
     "original": "Skyrim may be cold and unforgiving, but Azura's light keeps us warm always.",
-    "string": "天际或许冷酷无情，但阿祖拉的光芒始终温暖我们的心灵。",
+    "string": "天际也许又冷又无情，可阿祖拉的光一直暖着我们。",
     "status": "TranslationComplete",
     "form_id": "05000A0E|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6238,7 +6238,7 @@
   },
   {
     "original": "There used to be more priests here by the Shrine. A shame they've all left Azura in the end.",
-    "string": "以前祭坛还有着其他牧师。可惜他们最终都离开了阿祖拉。",
+    "string": "祭坛这儿从前牧师更多。可惜到头来他们都背弃了阿祖拉。",
     "status": "TranslationComplete",
     "form_id": "05000A0F|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6247,7 +6247,7 @@
   },
   {
     "original": "The Goddess of Dawn and Dusk guided us here for a reason.",
-    "string": "黎明与黄昏女神引导我们前来自有她的道理。",
+    "string": "黎明与黄昏女神把我们引到这里，一定有她的用意。",
     "status": "TranslationComplete",
     "form_id": "05000A10|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6256,7 +6256,7 @@
   },
   {
     "original": "Azura is no different than a divine mother to my people.",
-    "string": "对我的同胞来说，阿祖拉乃是圣母。",
+    "string": "对我的族人来说，阿祖拉就宛如神母。",
     "status": "TranslationComplete",
     "form_id": "05000A11|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6265,7 +6265,7 @@
   },
   {
     "original": "The drinks here aren't terrible, but they're a far cry from genuine Dunmeri beverage back home.",
-    "string": "这的饮料是不错，但和我家乡正宗的丹莫饮品相比差远了。",
+    "string": "这里的酒不算难喝，可跟我家乡地道的丹莫酒比起来，差得远。",
     "status": "TranslationComplete",
     "form_id": "05000A19|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6274,7 +6274,7 @@
   },
   {
     "original": "The people here are good friends to have, if you could stand their nosiness.",
-    "string": "这的人值得交个朋友，如果你能接受他们爱管闲事的话。",
+    "string": "这里的人值得结交——只要你受得了他们爱打听。",
     "status": "TranslationComplete",
     "form_id": "05000A1A|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6283,7 +6283,7 @@
   },
   {
     "original": "When I was at my darkest times... It was the drinks and the people here that kept me going. Mostly the drinks.",
-    "string": "当我在最失落的时候……是这里的饮料和人们让我继续前进。主要还是饮料。",
+    "string": "在我最落魄的时候……是这里的酒和这里的人撑着我走过来的。主要还是酒。",
     "status": "TranslationComplete",
     "form_id": "05000A1B|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6292,7 +6292,7 @@
   },
   {
     "original": "The Cornerclub might not look as tidy as Candlehearth Hall, but at least we're surrounded by friendly faces.",
-    "string": "街角吧可能看起来比不上烛炉堂旅馆整洁，但周围都是友好的面孔。",
+    "string": "街角吧也许不如烛炉堂整洁，但至少身边都是友善的面孔。",
     "status": "TranslationComplete",
     "form_id": "05000A1C|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6301,7 +6301,7 @@
   },
   {
     "original": "Most Dunmer in Windhelm prefer the Cornerclub over Candlehearth. The innkeep's attitude aside, we're simply more used to the sujamma's taste.",
-    "string": "风舵城的大多数丹莫更喜欢去街角吧而不是烛炉堂旅店。店主的态度不谈，我们更习惯苏伽玛烈酒的味道。",
+    "string": "风舵城的大多丹莫都宁可来街角吧，不去烛炉堂。撇开老板的态度不说，我们就是更习惯苏贾玛的味道。",
     "status": "TranslationComplete",
     "form_id": "05000A1D|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6310,7 +6310,7 @@
   },
   {
     "original": "The way those bards' fingers move on their lutes... It does remind me of Adara.",
-    "string": "吟游诗人演奏鲁特琴的方式……让我想起了阿达拉。",
+    "string": "那些吟游诗人拨弄鲁特琴的手指……真让我想起艾达拉。",
     "status": "TranslationComplete",
     "form_id": "05000A1E|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6319,7 +6319,7 @@
   },
   {
     "original": "Not many Dunmer appreciate Nord mead. I count myself different on that regard.",
-    "string": "没多少丹莫欣赏的来诺德蜜酒。这我倒是与众不同。",
+    "string": "没几个丹莫受得了诺德蜜酒。这一点上我算个例外。",
     "status": "TranslationComplete",
     "form_id": "05000A1F|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6328,7 +6328,7 @@
   },
   {
     "original": "Adara taught me how to appreciate Nord mead and ale, like it's some sorts of art.",
-    "string": "阿达拉教我如何品尝诺德蜜酒和麦芽酒，就像在欣赏某种艺术。",
+    "string": "是艾达拉教会我品诺德蜜酒和麦酒的，像品一门艺术那样。",
     "status": "TranslationComplete",
     "form_id": "05000A20|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6337,7 +6337,7 @@
   },
   {
     "original": "I hope the beds here are warm. The last inn I stayed, the blankets had holes in it!",
-    "string": "希望这里的床够暖。我上次住的旅馆，毯子都是破洞的！",
+    "string": "但愿这儿的床够暖和。我上回住的那家旅店，毯子上全是窟窿！",
     "status": "TranslationComplete",
     "form_id": "05000A21|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6355,7 +6355,7 @@
   },
   {
     "original": "The bandits here use pit traps to kill mammoths, like it's some sorts of sick entertainment.",
-    "string": "这的强盗用陷阱来捕杀猛犸象，就像是某种病态的娱乐。",
+    "string": "这里的强盗设陷坑猎杀猛犸，好像这是什么变态的消遣。",
     "status": "TranslationComplete",
     "form_id": "05000A32|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6364,7 +6364,7 @@
   },
   {
     "original": "I'd understand an animal getting trapped in the pit, but how would a man with clear eyesights ever fall for the same trap?",
-    "string": "动物中招我能理解，但一个视力清晰的人怎么会掉进这么大个坑？",
+    "string": "野兽掉进坑里，我还能理解；可一个眼睛好好的大活人，怎么也会栽在同一个坑里？",
     "status": "TranslationComplete",
     "form_id": "05000A36|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6373,7 +6373,7 @@
   },
   {
     "original": "These bandits have always been a nuisance to the East Empire Company, looting carriages and murdering the couriers.",
-    "string": "这些强盗一直是东帝国公司的祸患，抢劫马车，谋杀信使。",
+    "string": "这些强盗一直是东帝国公司的心病，劫马车、杀信使。",
     "status": "TranslationComplete",
     "form_id": "05000A33|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6382,7 +6382,7 @@
   },
   {
     "original": "Ironic that I once thought about resorting to banditry after my escape. Now there are few better sports for me than killing bandits.",
-    "string": "讽刺的是，我逃亡后曾想过去打劫为生。但现在，我乐于斩杀强盗。",
+    "string": "讽刺的是，我逃出来后还曾想过落草为寇。如今对我来说，没什么比杀强盗更痛快的消遣了。",
     "status": "TranslationComplete",
     "form_id": "05000A34|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6391,7 +6391,7 @@
   },
   {
     "original": "Even if I do not owe the Company a debt, I'd still gladly kill these bandits for the sake of it.",
-    "string": "就算现在已经不欠东帝国公司的债了，我也乐意杀了这些强盗。",
+    "string": "就算早就不欠东帝国公司的债，杀这些强盗，我也乐意得很。",
     "status": "TranslationComplete",
     "form_id": "05000A35|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6400,7 +6400,7 @@
   },
   {
     "original": "On a clear day, the view from White River Watch is unparalleled.",
-    "string": "若是天气晴朗，白河监视哨上看到的景色无与伦比。",
+    "string": "天晴的时候，白河监视哨上的风景，别处找不到第二处。",
     "status": "TranslationComplete",
     "form_id": "05000A37|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6409,7 +6409,7 @@
   },
   {
     "original": "It's a shame that White River Watch found itself infested with bandits. This might be a good place to retire to.",
-    "string": "可惜，白河监视哨土匪横行。浪费了这个退休的好去处。",
+    "string": "可惜白河监视哨被土匪占了。这么个养老的地方，算是糟蹋了。",
     "status": "TranslationComplete",
     "form_id": "05000A38|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6418,7 +6418,7 @@
   },
   {
     "original": "White River Watch's location allows the bandits to easily ambush the caravans that travel between Whiterun and Windhelm.",
-    "string": "白河监视哨的位置让强盗能伏击在白漫城和风舵城之间穿梭的商队。",
+    "string": "白河监视哨卡在白漫城和风舵城之间的要道上，强盗想伏击来往商队，再方便不过。",
     "status": "TranslationComplete",
     "form_id": "05000A39|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6427,7 +6427,7 @@
   },
   {
     "original": "These caverns provide many corners to hide in. We may use this to our advantage.",
-    "string": "洞穴里有很多能藏起身形的角落。利用黑暗便能发挥优势。",
+    "string": "洞里到处是能藏身的角落，正好拿来做文章。",
     "status": "TranslationComplete",
     "form_id": "05000A3A|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6436,7 +6436,7 @@
   },
   {
     "original": "The East Empire Company used to run caravans between Whiterun and Windhelm. That ceased to be when the bandits took over the region.",
-    "string": "东帝国公司曾在白漫城和风舵城间经营商队。当强盗在该地区横行时，他们就停止行商了。",
+    "string": "东帝国公司以前在白漫城和风舵城之间跑商队，后来这片地方被强盗占了，买卖也就断了。",
     "status": "TranslationComplete",
     "form_id": "05000A3B|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6445,7 +6445,7 @@
   },
   {
     "original": "Whiterun hides behind its illusion of safety, yet the threats beyond the walls' confines will break this mirage.",
-    "string": "白漫城营造了安全的幻觉，但墙外日益强大的威胁将打破这种幻觉。",
+    "string": "白漫城自以为安枕无忧，可墙外的威胁迟早要戳破这层幻象。",
     "status": "TranslationComplete",
     "form_id": "05000A6E|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6454,7 +6454,7 @@
   },
   {
     "original": "It's said that one can find any of Skyrim's curiosity in Whiterun's market.",
-    "string": "据说在白漫城的市场上可以找到天际任何能满足你好奇心的商品。",
+    "string": "都说白漫城的集市上，天际什么稀罕玩意儿都找得到。",
     "status": "TranslationComplete",
     "form_id": "05000A6F|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6463,7 +6463,7 @@
   },
   {
     "original": "The Thieves Guild fashion themselves as subtle saboteurs, but all they've managed to sabotage is themselves.",
-    "string": "盗贼公会想成为狡猾的地头蛇，但他们终会自食恶果。",
+    "string": "盗贼公会自以为做事高明，可他们毁掉的，从头到尾只有他们自己。",
     "status": "TranslationComplete",
     "form_id": "05000A70|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6472,7 +6472,7 @@
   },
   {
     "original": "The Thieves Guild's methods have little elegance or finesse to speak of.",
-    "string": "盗贼公会的手段毫无优雅和技巧可言。",
+    "string": "盗贼公会那套手段，谈不上什么优雅，更别提精巧。",
     "status": "TranslationComplete",
     "form_id": "05000A71|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6481,7 +6481,7 @@
   },
   {
     "original": "The Forsworn appreciate the cruelty of nature. It makes them more like beasts than men.",
-    "string": "弃誓者体会到了自然的残酷。这让他们更像野兽而不是人。",
+    "string": "弃誓者尝到了自然的残忍，一个个活得更像野兽，不像人。",
     "status": "TranslationComplete",
     "form_id": "05000A72|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6490,7 +6490,7 @@
   },
   {
     "original": "I wonder if the Falmer were able to appreciate beauty before their kind was destroyed.",
-    "string": "我想知道伐莫在他们的种族灭绝之前是否能欣赏艺术。",
+    "string": "我有时想，伐莫的种族被灭之前，他们到底懂不懂欣赏美。",
     "status": "TranslationComplete",
     "form_id": "05000A73|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6499,7 +6499,7 @@
   },
   {
     "original": "The Falmer are one with the shadows that darken this place. Be on your guard.",
-    "string": "伐莫族群让这个地方充满威胁。保持警惕。",
+    "string": "伐莫和这片地方的阴影早已融为一体，小心点。",
     "status": "TranslationComplete",
     "form_id": "05000A78|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6508,7 +6508,7 @@
   },
   {
     "original": "These rogue mages may toy with deadly magic, but that cannot save themselves from my strike.",
-    "string": "这些流浪法师或许精通些伤人的小把戏，但那没法让他们躲过我的攻击。",
+    "string": "这些流浪法师不过会耍些致命的小把戏，可那救不了他们，躲不过我这一刀。",
     "status": "TranslationComplete",
     "form_id": "05000A74|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6517,7 +6517,7 @@
   },
   {
     "original": "The rogue mages cower in the shadows, but I can see through them all the same.",
-    "string": "流浪法师畏缩在阴影中，我则能看穿阴影。",
+    "string": "流浪法师躲在阴影里发抖，可那些阴影，我照样看得一清二楚。",
     "status": "TranslationComplete",
     "form_id": "05000A75|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6526,7 +6526,7 @@
   },
   {
     "original": "The vampires do not live in the dark by choice. The shadow is their prison, not their armor.",
-    "string": "吸血鬼并非自愿生活在黑暗中。阴影是他们的枷锁，不是他们的护甲。",
+    "string": "吸血鬼待在黑暗里，不是自愿的。阴影是他们的牢笼，不是铠甲。",
     "status": "TranslationComplete",
     "form_id": "05000A76|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6535,7 +6535,7 @@
   },
   {
     "original": "A vampire's most lethal weapon is not their fangs or dark magic, but their hatred and cunning.",
-    "string": "吸血鬼最致命的武器不是他们的尖牙或黑暗魔法，而是他们的恶毒和狡猾。",
+    "string": "吸血鬼最毒的武器，不是尖牙，也不是黑魔法，是他们心里的恨和脑子里的算计。",
     "status": "TranslationComplete",
     "form_id": "05000A77|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6544,7 +6544,7 @@
   },
   {
     "original": "Any thoughts about Farengar's assignment?",
-    "string": "对法仁加的任务有什么看法吗？",
+    "string": "对法仁加派的任务，你怎么看？",
     "status": "TranslationComplete",
     "form_id": "05000A13|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -6553,7 +6553,7 @@
   },
   {
     "original": "It's most unwise to disturb the dead for some ancient relics.",
-    "string": "为了一些古文物去惊扰死者是最不明智的。",
+    "string": "为了几件古物去惊动死者，是最不明智的事。",
     "status": "TranslationComplete",
     "form_id": "05000A14|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6562,7 +6562,7 @@
   },
   {
     "original": "But if this is crucial to your earning the Jarl's favor, then I suppose we'll do what we have to.",
-    "string": "但如果这对你赢得领主的青睐至关重要，那么我觉得我们必须去做这件事了。",
+    "string": "但要是这事关你能不能讨得领主青睐，那该做的，我们做就是了。",
     "status": "TranslationComplete",
     "form_id": "05000A14|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6571,7 +6571,7 @@
   },
   {
     "original": "What's so special about the Jarl's favor?",
-    "string": "领主的青睐有什么好处？",
+    "string": "领主的青睐，到底有什么好处？",
     "status": "TranslationComplete",
     "form_id": "05000A15|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -6580,7 +6580,7 @@
   },
   {
     "original": "Having friends in high places can prove beneficial, especially in such a time of turmoil.",
-    "string": "拥有一名身居高位的朋友好处可不少，尤其是在这样一个动荡的时期。",
+    "string": "上面有人照应，好处不少，尤其是这种动荡的时候。",
     "status": "TranslationComplete",
     "form_id": "05000A16|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6598,7 +6598,7 @@
   },
   {
     "original": "There are forces in this world we should not anger.",
-    "string": "这个世界上有一些我们惹不起的东西。",
+    "string": "这世上有些东西，惹不得。",
     "status": "TranslationComplete",
     "form_id": "05000A18|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6607,7 +6607,7 @@
   },
   {
     "original": "But I suppose you've already angered the dragons, one way or another.",
-    "string": "但我想你已经以某种方式激怒了龙。",
+    "string": "不过我看，你已经用别的方式把龙给惹了。",
     "status": "TranslationComplete",
     "form_id": "05000A18|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6616,7 +6616,7 @@
   },
   {
     "original": "Any thoughts about the dragon fight ahead?",
-    "string": "对于接下来和巨龙的战斗有什么想法吗？",
+    "string": "接下来跟龙打，你有什么想法？",
     "status": "TranslationComplete",
     "form_id": "05000A24|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -6625,7 +6625,7 @@
   },
   {
     "original": "I have fought bandits, pirates, rogue mages... And in some cases, Dremora.",
-    "string": "我曾与强盗、海盗、流浪法师战斗过……甚至还有迪德拉。",
+    "string": "我打过强盗、海盗、流浪法师……有几次，还是魔人。",
     "status": "TranslationComplete",
     "form_id": "05000A25|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6634,7 +6634,7 @@
   },
   {
     "original": "But to vanquish a dragon. That's the kind of deed that announces your name to all the lands.",
-    "string": "但如果战胜一条龙。这将是无上荣誉。",
+    "string": "但杀一条龙不一样。干成这一件事，你的名号就能传遍各地。",
     "status": "TranslationComplete",
     "form_id": "05000A25|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6652,7 +6652,7 @@
   },
   {
     "original": "Cautiously so. I was not in Helgen, and have no idea what we're up against.",
-    "string": "小心为妙。我当时不在海尔根，不知道我们将要面临什么。",
+    "string": "兴奋归兴奋，谨慎还是得有。我没在海尔根，不知道这回要面对的是什么。",
     "status": "TranslationComplete",
     "form_id": "05000A27|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6661,7 +6661,7 @@
   },
   {
     "original": "But it'll be a true testament of my skills if I strike down this dragon with you.",
-    "string": "但如果我能和你一起击倒这条龙，那就是对我战斗技巧的证明。",
+    "string": "要是能跟你一起把这头龙砍下来，那才是我本事的真凭据。",
     "status": "TranslationComplete",
     "form_id": "05000A27|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6670,7 +6670,7 @@
   },
   {
     "original": "You'd be less excited if you knew what happened at Helgen.",
-    "string": "如果你知道当时海尔根发生了什么，你就不会那么兴奋了。",
+    "string": "你要是知道海尔根那会儿出了什么事，就不会这么来劲了。",
     "status": "TranslationComplete",
     "form_id": "05000A28|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -6679,7 +6679,7 @@
   },
   {
     "original": "They didn't have me at Helgen, and you've grown much stronger since then.",
-    "string": "在海尔根时他们没我帮忙，而且那次经历能让你变得更强大。",
+    "string": "海尔根那一仗，他们没带上我；而从那之后，你倒是比从前强多了。",
     "status": "TranslationComplete",
     "form_id": "05000A29|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6688,7 +6688,7 @@
   },
   {
     "original": "All of Whiterun is setting its gaze at that watchtower and the battle that'll take place there.",
-    "string": "整个白漫城都将目光投向了那座瞭望塔以及将要发生的战斗。",
+    "string": "整个白漫城的眼睛，都盯着那座瞭望塔，盯着那儿要打的这场仗。",
     "status": "TranslationComplete",
     "form_id": "05000A2B|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6697,7 +6697,7 @@
   },
   {
     "original": "Being at the center of attention does me little good... After all, subtlety is my business.",
-    "string": "成为众人瞩目的焦点对我来说没什么好处……毕竟，我的工作内容要隐蔽。",
+    "string": "被这么多人盯着，对我没半点好处……我这行当，讲究的是藏而不露。",
     "status": "TranslationComplete",
     "form_id": "05000A2B|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6706,7 +6706,7 @@
   },
   {
     "original": "But in no world would I run away from such a battle.",
-    "string": "但我不会逃避这样的战斗。",
+    "string": "可这样的战斗，我绝不会跑。",
     "status": "TranslationComplete",
     "form_id": "05000A2B|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6715,7 +6715,7 @@
   },
   {
     "original": "You should've just killed him and have your revenge.",
-    "string": "你应该直接杀了他来报仇。",
+    "string": "你当时该直接杀了他，把仇报了。",
     "status": "TranslationComplete",
     "form_id": "05000A2C|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -6724,7 +6724,7 @@
   },
   {
     "original": "If I was anymore reckless, maybe I would have.",
-    "string": "如果我是个鲁莽的人，也许我会这么做。",
+    "string": "要是我再鲁莽些，没准儿真就这么做了。",
     "status": "TranslationComplete",
     "form_id": "05000A2D|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6733,7 +6733,7 @@
   },
   {
     "original": "But it wasn't as much about satiating my vengeance as it was about clearing my name.",
-    "string": "但这并不是为了满足我的复仇，而是为了洗清我的罪名。",
+    "string": "可我那回图的不只是报仇，更是要把我的罪名洗清。",
     "status": "TranslationComplete",
     "form_id": "05000A2D|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6742,7 +6742,7 @@
   },
   {
     "original": "What do you think about the Bards College?",
-    "string": "你对吟游诗人学院有何看法？",
+    "string": "你对吟游诗人学院，怎么看？",
     "status": "TranslationComplete",
     "form_id": "05000A3D|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -6751,7 +6751,7 @@
   },
   {
     "original": "Before I came to Skyrim, I've never quite appreciated poetry and music.",
-    "string": "在我来到天际之前，我不太会去欣赏诗歌和音乐。",
+    "string": "来天际之前，我向来不怎么懂得欣赏诗和音乐。",
     "status": "TranslationComplete",
     "form_id": "05000A3E|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6760,7 +6760,7 @@
   },
   {
     "original": "But then I met Adara, who helped me find comfort in the finer beauties of words and tunes.",
-    "string": "但后来我遇到了阿达拉，她让我在优美的歌词和曲调中得以宽慰。",
+    "string": "后来遇上了艾达拉，她让我懂得，那些词句和曲调里的好，是能安抚人的。",
     "status": "TranslationComplete",
     "form_id": "05000A3E|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6769,7 +6769,7 @@
   },
   {
     "original": "Those bards are more annoying than anything.",
-    "string": "那些吟游诗人真是烦人。",
+    "string": "那些吟游诗人，除了烦人，没别的用处。",
     "status": "TranslationComplete",
     "form_id": "05000A3F|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -6778,7 +6778,7 @@
   },
   {
     "original": "Not Adara. She always had a way to make someone fall for her songs.",
-    "string": "他们不像阿达拉。她总有办法让别人爱上她的歌。",
+    "string": "艾达拉不一样。她总有法子让人听她的歌，一听就入迷。",
     "status": "TranslationComplete",
     "form_id": "05000A40|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6787,7 +6787,7 @@
   },
   {
     "original": "The rest of Skyrim's bards though? You'll find no argument from me, knowing the likes of Mikael and Sven and so.",
-    "string": "天际的其他吟游诗人怎么样？我不懂其他诗人的水平，但你认识例如米凯尔和斯万这样的人。",
+    "string": "至于天际其他的吟游诗人？我倒没意见，毕竟像米凯尔、斯万那号人，你也清楚。",
     "status": "TranslationComplete",
     "form_id": "05000A40|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6796,7 +6796,7 @@
   },
   {
     "original": "I've always appreciated Skyrim's music.",
-    "string": "我一直很欣赏天际的音乐。",
+    "string": "我向来喜欢天际的音乐。",
     "status": "TranslationComplete",
     "form_id": "05000A41|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -6805,7 +6805,7 @@
   },
   {
     "original": "It's untamed and passionate, but also cold and bloody, just like the land where it was made.",
-    "string": "它狂野、热情，但也冷酷、血腥，就像天际本身一样。",
+    "string": "那音乐野性、热烈，又冷、又带血，就跟孕育它的这片土地一样。",
     "status": "TranslationComplete",
     "form_id": "05000A42|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6814,7 +6814,7 @@
   },
   {
     "original": "Did Adara go to the Bards College too?",
-    "string": "阿达拉也去了吟游诗人学院吗？",
+    "string": "艾达拉也去了吟游诗人学院吗？",
     "status": "TranslationComplete",
     "form_id": "05000A43|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -6823,7 +6823,7 @@
   },
   {
     "original": "She did. One of their favorite students, no less.",
-    "string": "是的。不出所料，她成了最受欢迎的学生之一。",
+    "string": "去了。而且是他们最看中的学生之一。",
     "status": "TranslationComplete",
     "form_id": "05000A44|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6832,7 +6832,7 @@
   },
   {
     "original": "According to her, each bard must specialize in a school of art, like lute, history and songwriting...",
-    "string": "据她说，每个吟游诗人都必须至少专攻某一门艺术，比如琵琶、历史和歌曲创作……",
+    "string": "按她说的，每个吟游诗人都得专精一门艺术，比如鲁特琴、历史、作曲……",
     "status": "TranslationComplete",
     "form_id": "05000A44|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6841,7 +6841,7 @@
   },
   {
     "original": "She excelled in all of them, except history... Said it's too bloody and painful to read.",
-    "string": "但她样样精通，除了历史……她说那些故事由痛苦和血腥编织而成。",
+    "string": "她样样都出色，唯独历史例外……说那些记载太血腥，读着也痛。",
     "status": "TranslationComplete",
     "form_id": "05000A44|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6850,7 +6850,7 @@
   },
   {
     "original": "Such a shame. That's where history gets interesting.",
-    "string": "可惜了。这才是历史有趣的地方。",
+    "string": "那可真可惜，历史有意思的，恰恰就在那儿。",
     "status": "TranslationComplete",
     "form_id": "05000A45|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -6859,7 +6859,7 @@
   },
   {
     "original": "Let's agree to disagree. Although truth be told... I agree with you more than I do Adara.",
-    "string": "历史无分对错。虽然说实话……我更同意你的观点。",
+    "string": "这个问题，我看还是各持己见吧。不过说实话……比起艾达拉，我更站在你这边。",
     "status": "TranslationComplete",
     "form_id": "05000A46|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6868,7 +6868,7 @@
   },
   {
     "original": "Soft. No wonder she died.",
-    "string": "真懦弱。难怪她死了。",
+    "string": "太软了。她死了，不奇怪。",
     "status": "TranslationComplete",
     "form_id": "05000A47|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -6877,7 +6877,7 @@
   },
   {
     "original": "We'll end this topic right here.",
-    "string": "得了别说了。",
+    "string": "这个话题，到此为止。",
     "status": "TranslationComplete",
     "form_id": "05000A48|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6886,7 +6886,7 @@
   },
   {
     "original": "I think I can agree with that.",
-    "string": "我觉得对。",
+    "string": "这话，我认。",
     "status": "TranslationComplete",
     "form_id": "05000A49|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -6895,7 +6895,7 @@
   },
   {
     "original": "I'm glad I can see a trace of her in you then... However different you are.",
-    "string": "你和她有很多不同之处，但我很高兴在你身上看到她的影子。",
+    "string": "你跟她虽不一样，可在你身上还能见着她的影子，我反倒觉得欣慰。",
     "status": "TranslationComplete",
     "form_id": "05000A4A|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6904,7 +6904,7 @@
   },
   {
     "original": "I'd like to ask you something.",
-    "string": "我想问你点事。",
+    "string": "我想问你件事。",
     "status": "TranslationComplete",
     "form_id": "05000A4D|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -6913,7 +6913,7 @@
   },
   {
     "original": "You must have some thoughts about our other companions.",
-    "string": "你对我们的同伴一定有自己的看法吧。",
+    "string": "对我们其他几个同伴，你肯定心里有数。",
     "status": "TranslationComplete",
     "form_id": "05000A50|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -6922,7 +6922,7 @@
   },
   {
     "original": "That depends on who you're asking about.",
-    "string": "那就要看你说的是谁了。",
+    "string": "那得看你说的是哪一个。",
     "status": "TranslationComplete",
     "form_id": "05000A51|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6940,7 +6940,7 @@
   },
   {
     "original": "Ienith is an old Dunmer bloodline.",
-    "string": "伊恩尼斯身上流淌着古老的丹莫之血。",
+    "string": "伊恩尼斯，是丹莫的古老血脉。",
     "status": "TranslationComplete",
     "form_id": "05000A54|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6949,7 +6949,7 @@
   },
   {
     "original": "They were always known for their devotion to Azura - even during the reign of the three false gods.",
-    "string": "他们因为对阿祖拉的忠诚声明远扬——即使在三位伪神统治的时期也是如此。",
+    "string": "他们素来以对阿祖拉的虔诚闻名——哪怕在三位伪神掌权的年月里，也没变过。",
     "status": "TranslationComplete",
     "form_id": "05000A54|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6958,7 +6958,7 @@
   },
   {
     "original": "She reminds me of the priests back in Morrowind, you know. Except she seems more connected to the Three Daedra than any of them.",
-    "string": "她让我想起了晨风的牧师。但她与三大迪德拉的联系似乎比任何牧师都更为密切。",
+    "string": "她让我想起晨风的那些祭司。只不过她与三大迪德拉的牵连，比他们哪个都深。",
     "status": "TranslationComplete",
     "form_id": "05000A54|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6976,7 +6976,7 @@
   },
   {
     "original": "Vivec, Almalexia and Sotha Sil - the so-called saints who usurped the place of the Three Daedra for over a thousand years.",
-    "string": "维威克、阿玛莱西亚和索萨希尔——这些所谓的圣人篡夺了三大迪德拉的地位一千多年。",
+    "string": "维威克、阿玛莱西亚、索萨希尔——那三位所谓的圣人，占了三大迪德拉的位置，坐了上千年。",
     "status": "TranslationComplete",
     "form_id": "05000A56|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6985,7 +6985,7 @@
   },
   {
     "original": "But they're no longer relevant. Azura has been, and always will be the Dunmer's divine mother.",
-    "string": "但这些都是前尘旧事了。阿祖拉一直是、也永远都会是丹莫的神圣之母。",
+    "string": "不过那些都过去了。阿祖拉过去是、将来也一直是丹莫的神圣之母。",
     "status": "TranslationComplete",
     "form_id": "05000A56|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -6994,7 +6994,7 @@
   },
   {
     "original": "Sounds like you admire Aranea.",
-    "string": "听起来你很欣赏阿兰尼亚。",
+    "string": "听你这口气，是佩服阿兰尼亚。",
     "status": "TranslationComplete",
     "form_id": "05000A57|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -7003,7 +7003,7 @@
   },
   {
     "original": "Even when the rest of the priests had faltered due to these frozen wasts' harshness, Aranea remained by her goddess's side.",
-    "string": "其他祭司因这些冰原的严酷而退缩，但阿兰尼亚仍然站在她女神的身边毫不动摇。",
+    "string": "别的祭司在这片冰原的严酷里都退缩了，阿兰尼亚却始终守在她女神的身边。",
     "status": "TranslationComplete",
     "form_id": "05000A58|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -7012,7 +7012,7 @@
   },
   {
     "original": "Does that not speak volume of her strength and devotion?",
-    "string": "这难道还不足以说明她的意志和奉献精神吗？",
+    "string": "这份心性和虔诚，还不够分量吗？",
     "status": "TranslationComplete",
     "form_id": "05000A58|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -7021,7 +7021,7 @@
   },
   {
     "original": "She seems like a crazy woman to me.",
-    "string": "对我来说她像个疯子。",
+    "string": "在我眼里，她就是个疯女人。",
     "status": "TranslationComplete",
     "form_id": "05000A59|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -7030,7 +7030,7 @@
   },
   {
     "original": "Mind your mouth when near a woman of holy charge.",
-    "string": "面对一位神职女性时，请注意你的言辞。",
+    "string": "面对掌神职的女人，说话最好收起些。",
     "status": "TranslationComplete",
     "form_id": "05000A5A|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -7039,7 +7039,7 @@
   },
   {
     "original": "Brelyna Maryon.",
-    "string": "布莱丽娜·玛约.",
+    "string": "布莱丽娜·玛约",
     "status": "TranslationComplete",
     "form_id": "05000A5C|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -7048,7 +7048,7 @@
   },
   {
     "original": "I've always envied the children of those Great Houses when I was young.",
-    "string": "我小时候一直很羡慕那些大家族的孩子们。",
+    "string": "小时候，我总羡慕那些大家族出来的孩子。",
     "status": "TranslationComplete",
     "form_id": "05000A5D|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -7057,7 +7057,7 @@
   },
   {
     "original": "They always had tens of servants doing their bidding, got served the best food, and never had to worry for a single thing.",
-    "string": "他们总是有几十个仆人听从他们的吩咐，吃最好的食物，从不用担心任何事情。",
+    "string": "他们手底下使唤着几十号仆人，吃最上等的饭菜，样样事都不用自己操心。",
     "status": "TranslationComplete",
     "form_id": "05000A5D|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -7066,7 +7066,7 @@
   },
   {
     "original": "And for the fact that most of them survived the An-Xileel's slaughter, when they left the civilians to the Argonians.",
-    "string": "而且，他们中的大多数人在安-希雷尔的屠杀中幸存下来，当时那些大贵族把平民抛弃，推给了阿尔贡。",
+    "string": "还有，他们大多在安-兹利尔的屠杀里活了下来——那回，贵族们把平民丢给阿尔贡人，自己跑了。",
     "status": "TranslationComplete",
     "form_id": "05000A5D|FDE Jenassa.esp",
     "type": "INFO NAM1",
@@ -7075,7 +7075,7 @@
   },
   {
     "original": "She's under a lot of pressure from her family too.",
-    "string": "她也承受着来自家人的巨大压力。",
+    "string": "她自己家里，也压着不小的担子。",
     "status": "TranslationComplete",
     "form_id": "05000A5E|FDE Jenassa.esp",
     "type": "DIAL FULL",
@@ -7084,7 +7084,7 @@
   },
   {
     "original": "If she fails her parents, the worst she'll face is to fade into obscurity.",
-    "string": "如果她辜负了父母的期望，她最惨的下场就只是默默无闻。",
+    "string": "就算辜负了父母的期望，她最坏的下场，也不过是没人记得罢了。",
     "status": "TranslationComplete",
     "form_id": "05000A5F|FDE Jenassa.esp",
     "type": "INFO NAM1",
