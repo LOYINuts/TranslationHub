@@ -37,7 +37,7 @@
   },
   {
     "original": "You endure this realm remarkably well for someone still technically alive.",
-    "string": "对一个严格说来仍算活人的家伙而言，你在这地方撑得算是相当不错了。",
+    "string": "严格说来还算是活人，在这地方能撑成这样，已经相当不错了。",
     "status": "TranslationComplete",
     "form_id": "0400001A|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -46,7 +46,7 @@
   },
   {
     "original": "The Cairn has not thinned you. I find that reassuring.",
-    "string": "魂冢没能把你磨没，这我倒挺欣慰。",
+    "string": "魂冢没能把你磨薄，这倒让我安心。",
     "status": "TranslationComplete",
     "form_id": "04000037|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -73,7 +73,7 @@
   },
   {
     "original": "Your soul still burns. It offends the atmosphere.",
-    "string": "你的灵魂还烧得旺，真把这里的气氛给得罪了。",
+    "string": "你的灵魂还烧得旺，真是煞了这里的风景。",
     "status": "TranslationComplete",
     "form_id": "04000034|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -109,7 +109,7 @@
   },
   {
     "original": "The silence presses, yet you remain intact. Good.",
-    "string": "寂静压得人喘不过气，你却毫发无伤，很好。",
+    "string": "寂静压下来，你却依然完好，很好。",
     "status": "TranslationComplete",
     "form_id": "0400003B|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -154,7 +154,7 @@
   },
   {
     "original": "Even eternity grows dull. You appear unimpressed.",
-    "string": "连永恒都会腻，你倒是一脸不稀奇。",
+    "string": "连永恒都会让人腻味，你倒是一脸不以为然。",
     "status": "TranslationComplete",
     "form_id": "04000040|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -163,7 +163,7 @@
   },
   {
     "original": "You carry warmth into a realm that resents it.",
-    "string": "你把温暖带进了一个恨透了温暖的地方。",
+    "string": "你把暖意带进了一个最容不得暖意的地方。",
     "status": "TranslationComplete",
     "form_id": "04000041|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -181,7 +181,7 @@
   },
   {
     "original": "The Masters prefer despair. You offer none.",
-    "string": "理想之主最爱看人绝望，偏不让他们如愿。",
+    "string": "理想之主最爱看人绝望，你偏不让他们瞧见半分。",
     "status": "TranslationComplete",
     "form_id": "04000043|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -190,7 +190,7 @@
   },
   {
     "original": "I have watched countless souls drift. You do not drift.",
-    "string": "我见过无数灵魂在这儿飘散，你倒是不飘。",
+    "string": "我见过无数灵魂就此飘散，你却没有飘。",
     "status": "TranslationComplete",
     "form_id": "04000044|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -289,7 +289,7 @@
   },
   {
     "original": "The Masters bargain in desperation. Offer none.",
-    "string": "理想之主专靠绝望做交易，你别给他们任何可乘之机。",
+    "string": "理想之主专拿绝望做交易，你别递给他们半点。",
     "status": "TranslationComplete",
     "form_id": "0400001D|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -334,7 +334,7 @@
   },
   {
     "original": "Walk as though the exit already exists. It often does.",
-    "string": "走得像出口已经在那儿了，往往它就是在那儿。",
+    "string": "走得像出口已经在那儿了，往往它真就在那儿。",
     "status": "TranslationComplete",
     "form_id": "04000023|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -352,7 +352,7 @@
   },
   {
     "original": "Let no wandering soul cling to you. They envy motion.",
-    "string": "别让哪个游魂扒上你，他们眼馋的是你还能动。",
+    "string": "别让游魂缠上你，它们眼红的是你还能动。",
     "status": "TranslationComplete",
     "form_id": "04000025|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -379,7 +379,7 @@
   },
   {
     "original": "The Cairn studies weakness. Do not provide material.",
-    "string": "魂冢专挑软弱下手，别把把柄递过去。",
+    "string": "魂冢专盯着软弱研究，别给它送材料。",
     "status": "TranslationComplete",
     "form_id": "04000028|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -424,7 +424,7 @@
   },
   {
     "original": "Your life is an intrusion here. Wear that proudly.",
-    "string": "你的活着对这里是种冒犯，那就理直气壮地冒犯它。",
+    "string": "你活着，本身就是对这地方的冒犯。那就理直气壮地活着。",
     "status": "TranslationComplete",
     "form_id": "0400002D|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -505,7 +505,7 @@
   },
   {
     "original": "Darkfall waits. It does not hurry, and neither should you.",
-    "string": "暗瀑在那儿等着，它不急，你也不必急。",
+    "string": "暗瀑洞穴就在前头等着，它不急，你也不必急。",
     "status": "TranslationComplete",
     "form_id": "04000052|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -523,7 +523,7 @@
   },
   {
     "original": "Caves reveal character. They are intimate that way.",
-    "string": "洞穴最能照出人的本性，在这方面，它亲昵得有些过分。",
+    "string": "洞穴最能照出人的本性，这方面它亲近得有点过分。",
     "status": "TranslationComplete",
     "form_id": "04000050|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -559,7 +559,7 @@
   },
   {
     "original": "The air will grow thin, then quiet, then honest.",
-    "string": "空气会先变稀，再静下来，然后就只剩下赤裸裸的实情。",
+    "string": "空气会先变稀，再静下来，然后变得坦白。",
     "status": "TranslationComplete",
     "form_id": "04000057|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -577,7 +577,7 @@
   },
   {
     "original": "Darkfall Cave has seen pilgrims before. It remembers who faltered.",
-    "string": "暗瀑见过的朝圣者多了，谁在半路上软过腿，它都记得。",
+    "string": "暗瀑洞穴见过的朝圣者多了，谁在半路上软过腿，它都记得。",
     "status": "TranslationComplete",
     "form_id": "04000059|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -631,7 +631,7 @@
   },
   {
     "original": "The path narrows. Good. Clarity often does.",
-    "string": "路窄了，很好，清楚的东西，路子一向都窄。",
+    "string": "路窄了，很好，清醒往往也是如此。",
     "status": "TranslationComplete",
     "form_id": "0400005F|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -640,7 +640,7 @@
   },
   {
     "original": "Even snow hesitates where you are going.\n",
-    "string": "连雪都在你要去的地方前犹豫了。\n",
+    "string": "你要去的地方，连雪都要迟疑三分。\n",
     "status": "TranslationComplete",
     "form_id": "04000060|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -649,7 +649,7 @@
   },
   {
     "original": "The water beneath Darkfall runs clear and merciless.",
-    "string": "暗瀑底下的水，清得透亮，也冷得无情。",
+    "string": "暗瀑洞穴底下的水，清澈透亮，毫不留情。",
     "status": "TranslationComplete",
     "form_id": "04000061|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -667,7 +667,7 @@
   },
   {
     "original": "You seek elevation through endurance. I approve.",
-    "string": "想靠熬出来的韧劲往高处走，我赞许。",
+    "string": "想靠忍耐往上走，我赞成。",
     "status": "TranslationComplete",
     "form_id": "04000063|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -829,7 +829,7 @@
   },
   {
     "original": "Move deliberately. Ancient places resent intrusion.",
-    "string": "走路稳着点，古老的地方最恼人乱闯。",
+    "string": "步子稳着点，古老的地方最恨人乱闯。",
     "status": "TranslationComplete",
     "form_id": "04000074|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -865,7 +865,7 @@
   },
   {
     "original": "Let endurance guide you where ambition might stumble.",
-    "string": "该是韧劲给你带路的时候了，野心在这种地方最容易栽跟头。",
+    "string": "让韧劲替你带路，野心在这儿最容易栽跟头。",
     "status": "TranslationComplete",
     "form_id": "04000078|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -883,7 +883,7 @@
   },
   {
     "original": "The Vale is serene, not gentle. Remember that.",
-    "string": "遗忘山谷是安静，不是温和，记住了。",
+    "string": "遗忘山谷只是安宁，并不温柔，记住了。",
     "status": "TranslationComplete",
     "form_id": "0400007A|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -919,7 +919,7 @@
   },
   {
     "original": "When you emerge, do so unchanged at your core.",
-    "string": "等你走出来的时候，心里最里头那点东西别变了。",
+    "string": "等你走出来，最里头那点本心别变。",
     "status": "TranslationComplete",
     "form_id": "0400007E|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -928,7 +928,7 @@
   },
   {
     "original": "Go on. The mountain awaits your persistence.",
-    "string": "去吧，山在等着看你有多不肯罢休。",
+    "string": "去吧，山在等着看你的韧劲。",
     "status": "TranslationComplete",
     "form_id": "0400007F|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -982,7 +982,7 @@
   },
   {
     "original": "Your resolve feels sharpened. Keep it that way.",
-    "string": "你的决心像是刚开了刃，就这么保持住。",
+    "string": "你的决心刚开了刃，就这么保持住。",
     "status": "TranslationComplete",
     "form_id": "040000A1|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -1054,7 +1054,7 @@
   },
   {
     "original": "You are steady. That will matter soon.",
-    "string": "你稳得住，过不了多久，你就知道这有多要紧。",
+    "string": "你稳得住，这很快就会派上用场。",
     "status": "TranslationComplete",
     "form_id": "040000A9|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -1126,7 +1126,7 @@
   },
   {
     "original": "You look prepared to act without flinching. Good.",
-    "string": "看样子你准备好动手了，而且不会缩，很好。",
+    "string": "看样子你准备好动手了，眼都不眨，很好。",
     "status": "TranslationComplete",
     "form_id": "040000B1|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -1306,7 +1306,7 @@
   },
   {
     "original": "Choose once. Do not waver.",
-    "string": "选一次就够了，别再晃。",
+    "string": "选定了，就别再动摇。",
     "status": "TranslationComplete",
     "form_id": "04000094|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -1351,7 +1351,7 @@
   },
   {
     "original": "When you make a decision, make it one you can stand beside.",
-    "string": "做决定，就做个事后自己还敢站在旁边的决定。",
+    "string": "做决定，就做个日后自己还认的决定。",
     "status": "TranslationComplete",
     "form_id": "04000099|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -1477,7 +1477,7 @@
   },
   {
     "original": "My exile ends not with spectacle, but with quiet certainty.",
-    "string": "我的流放不是轰轰烈烈收场的，是安安静静地、稳稳当当地完了。",
+    "string": "我的流放收了场，不是轰轰烈烈，而是安安静静、笃笃定定。",
     "status": "TranslationComplete",
     "form_id": "040000C2|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -1540,7 +1540,7 @@
   },
   {
     "original": "There will be rebuilding to do. I prefer that to surviving.",
-    "string": "往后有的是东西要重建，这比起苟活着，我更喜欢。",
+    "string": "往后有的是东西要重建。比起苟活，我更喜欢这个。",
     "status": "TranslationComplete",
     "form_id": "040000C9|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -1621,7 +1621,7 @@
   },
   {
     "original": "Let the future be shaped by will, not prophecy.",
-    "string": "让未来由意志说了算，不是预言。",
+    "string": "让未来由意志来塑造，而不是预言。",
     "status": "TranslationComplete",
     "form_id": "040000D4|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -1684,7 +1684,7 @@
   },
   {
     "original": "You ended a tyrant. Do not become one.",
-    "string": "你终结了一个暴君，别自己坐上那个位子。",
+    "string": "你终结了一个暴君，可别让自己也变成那样。",
     "status": "TranslationComplete",
     "form_id": "040000D8|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -1693,7 +1693,7 @@
   },
   {
     "original": "Let this victory remain quiet and deliberate.",
-    "string": "就让这场胜利安安静静地、稳稳当当地留着。",
+    "string": "这场胜利，就让它安安静静、不事声张地留着。",
     "status": "TranslationComplete",
     "form_id": "040000D9|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -1711,7 +1711,7 @@
   },
   {
     "original": "Carry forward discipline, not vengeance.",
-    "string": "往后带在身上的是自律，不是复仇。",
+    "string": "往后带着的，是自律，不是复仇。",
     "status": "TranslationComplete",
     "form_id": "040000DB|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -1873,7 +1873,7 @@
   },
   {
     "original": "Redemption requires pressure. Apply it.",
-    "string": "救赎这东西得压着来，你去压。",
+    "string": "救赎得靠压力，压上去。",
     "status": "TranslationComplete",
     "form_id": "04000105|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -1963,7 +1963,7 @@
   },
   {
     "original": "Mercy is not forgetfulness.",
-    "string": "仁慈不等于忘了。",
+    "string": "仁慈不等于遗忘。",
     "status": "TranslationComplete",
     "form_id": "04000112|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -1981,7 +1981,7 @@
   },
   {
     "original": "Do not let reform become relapse.",
-    "string": "别让改过，变成故态复萌。",
+    "string": "别让改过，又变成故态复萌。",
     "status": "TranslationComplete",
     "form_id": "04000114|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -2053,7 +2053,7 @@
   },
   {
     "original": "You spared him. Now ensure it was worth it. ",
-    "string": "你饶了他，那就让这份饶恕值当。 ",
+    "string": "你饶了他，那就别让这一饶白费。 ",
     "status": "TranslationComplete",
     "form_id": "0400011C|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -2116,7 +2116,7 @@
   },
   {
     "original": "The prophecy did not end in blood. It fractured instead.",
-    "string": "预言没有以血收场，它是碎掉的。",
+    "string": "预言没有以血收场，而是碎了。",
     "status": "TranslationComplete",
     "form_id": "040000F2|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -2251,7 +2251,7 @@
   },
   {
     "original": "You chose to supervise the storm rather than silence it.",
-    "string": "你选择了看着这场风暴，而不是让它停下。",
+    "string": "你选了盯着这场风暴，而不是让它平息。",
     "status": "TranslationComplete",
     "form_id": "04000101|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -2314,7 +2314,7 @@
   },
   {
     "original": "How curious. Life continues without catastrophe demanding attention.",
-    "string": "真有意思，日子照样过，也没什么大祸非要拽着你的眼睛。",
+    "string": "真有意思，日子照样过，也没什么灾祸非要惊动你。",
     "status": "TranslationComplete",
     "form_id": "04000122|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -2332,7 +2332,7 @@
   },
   {
     "original": "You arrive during a rather pleasant century. Timing matters.",
-    "string": "你来得正是时候，这个世纪还算舒坦，来得早晚可是有讲究的。",
+    "string": "你赶上了一个还算舒坦的世纪。时机这东西，要紧得很。",
     "status": "TranslationComplete",
     "form_id": "04000125|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -2341,7 +2341,7 @@
   },
   {
     "original": "I've rediscovered leisure. It is surprisingly efficient.",
-    "string": "我又捡回了闲散的日子，它居然出奇地管用。",
+    "string": "我又找回了闲闲度日的乐趣，居然出奇地有效率。",
     "status": "TranslationComplete",
     "form_id": "04000126|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -2359,7 +2359,7 @@
   },
   {
     "original": "I no longer measure evenings in threats. It's freeing.",
-    "string": "我不再拿威胁来数算每个晚上了，松快得很。",
+    "string": "我不再用威胁来计算每个晚上了，真让人松快。",
     "status": "TranslationComplete",
     "form_id": "04000128|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -2386,7 +2386,7 @@
   },
   {
     "original": "One forgets how vast the world feels without ambition poisoning it.",
-    "string": "人总会忘，世界一旦不被野心毒着，能有多宽广。",
+    "string": "人总会忘记，当野心不再毒害世界时，它有多辽阔。",
     "status": "TranslationComplete",
     "form_id": "0400012B|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -2395,7 +2395,7 @@
   },
   {
     "original": "I am enjoying the night for its own sake. Revolutionary, really.",
-    "string": "我现在纯粹是为了夜晚本身去享受它，这真算得上革命性的举动。",
+    "string": "我现在享受夜晚，就只为夜晚本身。说真的，这算得上革命了。",
     "status": "TranslationComplete",
     "form_id": "0400012C|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -2467,7 +2467,7 @@
   },
   {
     "original": "I am discovering hobbies. They are less destructive than crusades.",
-    "string": "我在摸索些爱好，这些东西破坏起来，可比圣战差远了。",
+    "string": "我在培养些爱好。它们可比圣战温和多了，破坏力差远了。",
     "status": "TranslationComplete",
     "form_id": "04000134|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -2530,7 +2530,7 @@
   },
   {
     "original": "Choose pursuits that outlast ego. They age better.",
-    "string": "挑些比自我更经得住的事去做，这种东西放得越久越吃香。",
+    "string": "挑些比自我更长久的事去做，它们越陈越香。",
     "status": "TranslationComplete",
     "form_id": "0400013B|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -2665,7 +2665,7 @@
   },
   {
     "original": "If someone insists on drama, deny them an audience.",
-    "string": "谁非要闹戏，就别给他当观众。",
+    "string": "谁非要演这出戏，就别给他当观众。",
     "status": "TranslationComplete",
     "form_id": "04000149|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -2728,7 +2728,7 @@
   },
   {
     "original": "Go. I have a book and no impending apocalypse. Try to relate.",
-    "string": "去吧，我手边有本书，也没什么眼看要来的末日，你体会体会这日子。",
+    "string": "去吧，我手边有本书，也没什么迫在眉睫的末日。你自己体会体会。",
     "status": "TranslationComplete",
     "form_id": "04000150|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -2755,7 +2755,7 @@
   },
   {
     "original": "She survived because she had to. Not because she should have.",
-    "string": "她活下来，是因为没别的法子，不是因为她本该这样。",
+    "string": "她活下来，是因为不得不活，不是因为她本该活。",
     "status": "TranslationComplete",
     "form_id": "04000154|ValericaDAO.esp",
     "type": "DIAL FULL",
@@ -3079,7 +3079,7 @@
   },
   {
     "original": "I believe Serana deserves both her parents fighting for her future.",
-    "string": "我认为瑟拉娜该有爹娘两个人一起为她的将来出力。",
+    "string": "我认为瑟拉娜该有她爹娘两人一起为她的将来出力。",
     "status": "TranslationComplete",
     "form_id": "0400017A|ValericaDAO.esp",
     "type": "DIAL FULL",
@@ -3160,7 +3160,7 @@
   },
   {
     "original": "I chose exile because it was certain.",
-    "string": "我选流放，是因为那样的日子是确定的。",
+    "string": "我选流放，是因为它是一桩确定的事。",
     "status": "TranslationComplete",
     "form_id": "04000187|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -3250,7 +3250,7 @@
   },
   {
     "original": "I remained because I believed containment was strength.",
-    "string": "我留下来，是因为我以为把人关住就是有本事。",
+    "string": "我留下来，是因为我以为把威胁困住就是本事。",
     "status": "TranslationComplete",
     "form_id": "04000191|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -3295,7 +3295,7 @@
   },
   {
     "original": "No. He is the man who survived being who he was. That is not the same thing.",
-    "string": "不。他是从当初那个自己身上活下来的人，这可不是一回事。",
+    "string": "不。他是熬过了过去那个自己的人，这可不是一回事。",
     "status": "TranslationComplete",
     "form_id": "04000175|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -3601,7 +3601,7 @@
   },
   {
     "original": "Very well. Show me where ambition has pointed you.",
-    "string": "好，那就让我看看，野心把你指到了什么地方。",
+    "string": "好，让我看看野心把你领到了哪儿。",
     "status": "TranslationComplete",
     "form_id": "040001CC|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -3655,7 +3655,7 @@
   },
   {
     "original": "I follow. Confidence becomes you; overconfidence does not.",
-    "string": "我跟着。自信很衬你，自负可就不了。",
+    "string": "我跟着。自信很衬你，自负可就不衬了。",
     "status": "TranslationComplete",
     "form_id": "040001D1|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -3709,7 +3709,7 @@
   },
   {
     "original": "Let us redistribute weight before it becomes a metaphor for your decision-making.",
-    "string": "趁这些重量还没变成你决策能力的比喻，先把它们分清楚吧。",
+    "string": "趁这些重量还没变成你决策能力的比喻，先把它们匀一匀吧。",
     "status": "TranslationComplete",
     "form_id": "040001D4|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -3718,7 +3718,7 @@
   },
   {
     "original": "Hand it over. I prefer knowing what might explode unexpectedly.",
-    "string": "拿来吧。我总得知道哪样东西会毫无预兆地炸开。",
+    "string": "拿来吧。我宁可先知道哪样东西会冷不丁炸开。",
     "status": "TranslationComplete",
     "form_id": "040001D3|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -3727,7 +3727,7 @@
   },
   {
     "original": "We travel with intention, not trinkets. Present your findings.",
-    "string": "我们上路是为了目的，不是为了破烂。亮出来吧。",
+    "string": "我们上路带的是目的，不是破烂。拿出来吧。",
     "status": "TranslationComplete",
     "form_id": "040001D7|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -3754,7 +3754,7 @@
   },
   {
     "original": "If it rattles, leaks, or hums ominously, I'd like advance notice.",
-    "string": "哪样东西会响、会漏，或者嗡嗡叫得不祥，事先说一声。",
+    "string": "哪样会响、会漏，或者嗡嗡响得不对劲，事先知会我一声。",
     "status": "TranslationComplete",
     "form_id": "040001DA|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -3781,7 +3781,7 @@
   },
   {
     "original": "I will withdraw for now. Try not to create a disaster I must later untangle.",
-    "string": "我先退一步。别捅出什么烂摊子，回头还得分神来收拾。",
+    "string": "我先退一步。别捅出什么烂摊子，回头还得我来收拾。",
     "status": "TranslationComplete",
     "form_id": "040001B2|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -3808,7 +3808,7 @@
   },
   {
     "original": "I'll step away. Call me when subtlety is required again.",
-    "string": "我先走开。等再需要有人暗中行事了，再叫我。",
+    "string": "我先退开。等又需要有人不动声色的时候，再叫我。",
     "status": "TranslationComplete",
     "form_id": "040001B9|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -3826,7 +3826,7 @@
   },
   {
     "original": "I will leave you to your choices. Choose well.",
-    "string": "你的选择就留给你自己，挑仔细了。",
+    "string": "选择权在你手里，挑仔细了。",
     "status": "TranslationComplete",
     "form_id": "040001BC|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -3835,7 +3835,7 @@
   },
   {
     "original": "Go on. I won't hover-unless hovering becomes necessary.",
-    "string": "去吧。我不会在你身边转悠，除非非转不可。",
+    "string": "去吧。我不会在你身边晃悠，除非非得盯着你不可。",
     "status": "TranslationComplete",
     "form_id": "040001BD|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -4060,7 +4060,7 @@
   },
   {
     "original": "I will remain precisely here. Do not mistake stillness for idleness.",
-    "string": "我就待在这儿。别把静当成懒。",
+    "string": "我就待在这儿。别把不动当成偷懒。",
     "status": "TranslationComplete",
     "form_id": "040001B7|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -4087,7 +4087,7 @@
   },
   {
     "original": "Go. I will guard this place as if boredom were a threat.",
-    "string": "去吧。我守着这儿，哪怕无聊也算威胁。",
+    "string": "去吧。我守在这儿，就当无聊也是种威胁。",
     "status": "TranslationComplete",
     "form_id": "040001E6|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -4159,7 +4159,7 @@
   },
   {
     "original": "Speak your request clearly. I respond better to precision than enthusiasm.",
-    "string": "有话就说明白。我吃的是精准，不是热情。",
+    "string": "有话就说明白。我认的是精准，不是热情。",
     "status": "TranslationComplete",
     "form_id": "040001B3|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -4222,7 +4222,7 @@
   },
   {
     "original": "Clarify the task. I dislike rescuing vague intentions.",
-    "string": "把任务说清楚。我可没兴趣去收拾含含糊糊的念头。",
+    "string": "把任务说清楚。我最烦替含糊的念头收拾烂摊子。",
     "status": "TranslationComplete",
     "form_id": "040001C7|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -4267,7 +4267,7 @@
   },
   {
     "original": "I have erased greater threats without pausing my stride. You were incidental.",
-    "string": "我抹掉过比你更了不得的威胁，脚步都没停。你不过是顺手捎上的。",
+    "string": "我抹掉过比你更了不得的威胁，脚步都没停。你不过是顺带的。",
     "status": "TranslationComplete",
     "form_id": "040001F4|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -4276,7 +4276,7 @@
   },
   {
     "original": "You died hoping for mercy. I do not distribute that.",
-    "string": "你到死都还盼着仁慈。那种东西，我不发。",
+    "string": "你到死都还盼着仁慈。那种东西，我从来不给。",
     "status": "TranslationComplete",
     "form_id": "040001F3|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -4294,7 +4294,7 @@
   },
   {
     "original": "I watched the certainty leave your eyes. That was the only interesting part.",
-    "string": "我看着那点笃定从你眼里褪掉，那是全场唯一有意思的地方。",
+    "string": "我看着那点笃定从你眼里褪掉，那是唯一有意思的地方。",
     "status": "TranslationComplete",
     "form_id": "040001F6|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -4339,7 +4339,7 @@
   },
   {
     "original": "You tried to wound me. Instead, you educated yourself on mortality.",
-    "string": "你想伤我，结果倒是把自己那点必死无疑学了个明白。",
+    "string": "你想伤我，结果反倒给自己上了一堂死亡课。",
     "status": "TranslationComplete",
     "form_id": "040001FB|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -4348,7 +4348,7 @@
   },
   {
     "original": "The night will forget you by morning. I already have.",
-    "string": "不必等到天亮，黑夜就会忘了你。我早就忘了。",
+    "string": "天一亮，黑夜就会把你忘干净。我早就忘了。",
     "status": "TranslationComplete",
     "form_id": "040001FC|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -4357,7 +4357,7 @@
   },
   {
     "original": "I saw the exact moment you understood you would not win. Deliciously brief.",
-    "string": "你看清自己赢不了的那一瞬，我看得清清楚楚。短得真叫人回味。",
+    "string": "我看见了你看清自己赢不了的那一瞬。短得真让人受用。",
     "status": "TranslationComplete",
     "form_id": "040001FD|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -4420,7 +4420,7 @@
   },
   {
     "original": "I have extinguished brighter flames with less attention.",
-    "string": "比这更亮的火我都掐灭过，还未必费了几分心神。",
+    "string": "比这更亮的火我都掐灭过，也没费多少心神。",
     "status": "TranslationComplete",
     "form_id": "04000204|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -4429,7 +4429,7 @@
   },
   {
     "original": "You sought glory. You achieved absence.",
-    "string": "你想要荣耀，得到的是不存在。",
+    "string": "你想要荣耀，换来的却是不复存在。",
     "status": "TranslationComplete",
     "form_id": "04000205|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -4573,7 +4573,7 @@
   },
   {
     "original": "I reduced you to consequence. Nothing more.",
-    "string": "在我眼里，你只是后果，别的什么都不是。",
+    "string": "我把你收拾成了一个后果，仅此而已。",
     "status": "TranslationComplete",
     "form_id": "04000215|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -4618,7 +4618,7 @@
   },
   {
     "original": "I felt your fear bloom. Then fade.",
-    "string": "我感觉到你的恐惧绽开，又一点点散掉。",
+    "string": "我能感觉到你的恐惧冒了头，又一点点散了。",
     "status": "TranslationComplete",
     "form_id": "0400021A|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -4645,7 +4645,7 @@
   },
   {
     "original": "Your death required no ceremony. Only decision.",
-    "string": "要你的命不需仪式，只需要一个决断。",
+    "string": "杀你用不着仪式，只需要一个决断。",
     "status": "TranslationComplete",
     "form_id": "0400021D|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -4681,7 +4681,7 @@
   },
   {
     "original": "I remain unchanged. You remain nowhere.",
-    "string": "我还是我，你哪儿都不在了。",
+    "string": "我还是我，你什么都不剩了。",
     "status": "TranslationComplete",
     "form_id": "04000221|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -4744,7 +4744,7 @@
   },
   {
     "original": "I have survived gods. Mortal ambition does not impress me.",
-    "string": "连神祇我都是这么熬过来的，凡人的野心骗不了我。",
+    "string": "神祇我都熬过来了，凡人的野心打动不了我。",
     "status": "TranslationComplete",
     "form_id": "04000228|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -4951,7 +4951,7 @@
   },
   {
     "original": "Windhelm survives on memory more than progress. How nostalgic.",
-    "string": "风舵城靠回忆活着的时候比靠进步还多，真是念旧。",
+    "string": "风舵城靠回忆活着，多过靠进取。真是念旧。",
     "status": "TranslationComplete",
     "form_id": "0400033B|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -5086,7 +5086,7 @@
   },
   {
     "original": "The wind cuts sharply here. It suits the temperament.",
-    "string": "这儿的风格外割人，倒跟这地方的脾气很配。",
+    "string": "这儿的风刮得跟刀子似的，倒跟这地方的脾气很配。",
     "status": "TranslationComplete",
     "form_id": "0400034D|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -5095,7 +5095,7 @@
   },
   {
     "original": "I admire their resilience. I question their perspective.",
-    "string": "我欣赏他们的韧劲，只是看不透他们的眼界。",
+    "string": "我欣赏他们的韧劲，却信不过他们的眼光。",
     "status": "TranslationComplete",
     "form_id": "0400034E|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -5140,7 +5140,7 @@
   },
   {
     "original": "You came back. Good. I was about to reorganize destiny without you.",
-    "string": "你回来了，正好。我差点就要丢下你自己去重排命运了。",
+    "string": "你回来了，正好。我正打算不等你，自己动手重排命运了。",
     "status": "TranslationComplete",
     "form_id": "04000258|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -5176,7 +5176,7 @@
   },
   {
     "original": "Back already? Excellent. I was getting productive.",
-    "string": "这么快就回来了？真好，我正办出点成效来呢。",
+    "string": "这么快就回来了？很好，我正干出些名堂来呢。",
     "status": "TranslationComplete",
     "form_id": "04000259|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -5194,7 +5194,7 @@
   },
   {
     "original": "You look like someone about to fix something broken. I approve.",
-    "string": "你看着就像要去补什么破东西的人，我很中意。",
+    "string": "你看着就像要去修好坏掉的东西，我准了。",
     "status": "TranslationComplete",
     "form_id": "0400025E|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -5221,7 +5221,7 @@
   },
   {
     "original": "Ah, my favorite instigator of necessary change.",
-    "string": "啊，我最中意的那个，专挑该变的地方下手。",
+    "string": "啊，我最中意的那个推手，专挑该变的地方下手。",
     "status": "TranslationComplete",
     "form_id": "04000261|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -5239,7 +5239,7 @@
   },
   {
     "original": "I hope you're feeling decisive. I intend to be.",
-    "string": "希望你今天果断些，我是打算这样的。",
+    "string": "希望你今天拿得定主意，我反正是拿定了。",
     "status": "TranslationComplete",
     "form_id": "04000263|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -5482,7 +5482,7 @@
   },
   {
     "original": "I sense another correction approaching.",
-    "string": "我感觉得到，又一场纠正快要来了。",
+    "string": "我感觉得到，又要动手纠正什么了。",
     "status": "TranslationComplete",
     "form_id": "0400027E|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -5509,7 +5509,7 @@
   },
   {
     "original": "Good. I was getting restless.",
-    "string": "好。我正要坐不住了。",
+    "string": "好。我都快坐不住了。",
     "status": "TranslationComplete",
     "form_id": "04000281|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -5590,7 +5590,7 @@
   },
   {
     "original": "You return with that look again-the one that suggests destiny is about to be inconvenienced. I do enjoy when you wear resolve so comfortably.",
-    "string": "你又带着那副神情回来了，就是那种『命运马上要遭殃』的神情。你这么自在地把决心穿戴在身上，我真是喜欢。",
+    "string": "你又带着那副神情回来了，就是那种『命运马上要遭殃』的神情。你这么自在地带着一身决意，我倒是挺受用。",
     "status": "TranslationComplete",
     "form_id": "0400028A|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -5608,7 +5608,7 @@
   },
   {
     "original": "I trust you did not come to hesitate. I have exhausted my tolerance for inaction.",
-    "string": "你总不会是来犹豫的吧。对无所事事，我已经没什么耐性了。",
+    "string": "你总不会是来犹豫的吧。干等着什么都不做，我已经忍到头了。",
     "status": "TranslationComplete",
     "form_id": "0400028C|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -5626,7 +5626,7 @@
   },
   {
     "original": "Good. The air sharpens when you enter a room. That usually means something powerful is about to regret its composure.",
-    "string": "很好。你一进门，空气就利了起来，这通常意味着某个厉害角色马上就要为自己的从容后悔。",
+    "string": "很好。你一进门，空气都变利了，这通常意味着某个厉害角色马上就要后悔自己刚才太镇定了。",
     "status": "TranslationComplete",
     "form_id": "0400028E|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -5635,7 +5635,7 @@
   },
   {
     "original": "I have grown fond of this-standing beside someone who does not retreat when things grow complicated.",
-    "string": "我渐渐喜欢上这样了，站在一个事情一复杂也不肯后退的人身边。",
+    "string": "我渐渐喜欢上这样了，站在一个人身边，事情一复杂他也不退。",
     "status": "TranslationComplete",
     "form_id": "0400028F|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -5662,7 +5662,7 @@
   },
   {
     "original": "Ah, my catalyst for necessary upheaval. Tell me-who are we disappointing today?",
-    "string": "啊，我最离不开的那剂催化剂，专催该有的动荡。说说，今天咱们要让谁失望？",
+    "string": "啊，我最中意的催化剂，专催该来的动荡。说说，今天咱们要让谁失望？",
     "status": "TranslationComplete",
     "form_id": "04000292|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -5725,7 +5725,7 @@
   },
   {
     "original": "I have seen eras crumble. I prefer this-deliberate change chosen with clarity.",
-    "string": "我见过一个又一个时代塌掉。我更中意现在这样，想清楚了再动手，然后有意去改。",
+    "string": "我见过一个又一个时代崩塌。我更中意现在这样，清清楚楚地拿定主意，再动手去改。",
     "status": "TranslationComplete",
     "form_id": "04000299|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -5734,7 +5734,7 @@
   },
   {
     "original": "If we are about to disrupt something permanent, at least let it deserve it.",
-    "string": "既然要动那些长久不变的东西，至少让它值得被这么对待。",
+    "string": "既然要动那些长久不变的东西，至少得挑个配得上的。",
     "status": "TranslationComplete",
     "form_id": "0400029A|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -5860,7 +5860,7 @@
   },
   {
     "original": "Return with progress, not excuses.",
-    "string": "回来时带进展回来，别带借口。",
+    "string": "回来时带着进展，别带借口。",
     "status": "TranslationComplete",
     "form_id": "040002A8|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -6274,7 +6274,7 @@
   },
   {
     "original": "If something stands in your way, determine whether it deserves mercy. Most things do not.",
-    "string": "有东西挡了路，先掂量掂量它配不配得仁慈。多半是不配的。",
+    "string": "有东西挡了路，先掂量掂量它配不配得上仁慈。多半是不配的。",
     "status": "TranslationComplete",
     "form_id": "040002D6|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -6400,7 +6400,7 @@
   },
   {
     "original": "Return before doubt has time to fester.",
-    "string": "趁疑虑还没烂出味儿来，早点回来。",
+    "string": "趁疑虑还没在心里发酵，早点回来。",
     "status": "TranslationComplete",
     "form_id": "040002E4|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -6454,7 +6454,7 @@
   },
   {
     "original": "Do not repeat history simply because it is familiar.",
-    "string": "别只因为熟就照着历史再来一遍。",
+    "string": "别因为熟悉就照着历史再来一遍。",
     "status": "TranslationComplete",
     "form_id": "040002EA|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -6481,7 +6481,7 @@
   },
   {
     "original": "Go. We no longer hide from consequences. We shape them.",
-    "string": "去吧。后果这玩意儿我们不再躲了，我们把它捏成想要的样子。",
+    "string": "去吧。我们不再躲着后果，而是亲手塑造它。",
     "status": "TranslationComplete",
     "form_id": "040002ED|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -6499,7 +6499,7 @@
   },
   {
     "original": "Reform is not mercy disguised as kindness. It is selective survival enforced with intention.",
-    "string": "变革不是披着善意的仁慈，是有意推行的那种选择性生存。",
+    "string": "变革不是披着善意的仁慈，而是刻意选定谁该留下。",
     "status": "TranslationComplete",
     "form_id": "040002F4|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -6562,7 +6562,7 @@
   },
   {
     "original": "The night feels more obedient when I stand fully within it, rather than hiding behind it.",
-    "string": "我整个人站进夜里，比躲在夜的背后，要觉得它听话得多。",
+    "string": "我整个人站进夜里，比躲在夜色背后，更觉得它听话。",
     "status": "TranslationComplete",
     "form_id": "040002F8|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -6625,7 +6625,7 @@
   },
   {
     "original": "I have learned that distance emboldens enemies who mistake silence for weakness.",
-    "string": "我早就明白了，拉开距离，只会壮了那些把沉默当软弱的敌人的胆。",
+    "string": "我早就明白了，拉开距离只会让那些把沉默当软弱的敌人更壮胆。",
     "status": "TranslationComplete",
     "form_id": "040002FF|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -6652,7 +6652,7 @@
   },
   {
     "original": "My patience remains refined by centuries. My tolerance for folly does not.",
-    "string": "我的耐心是几百年磨出来的，对蠢事的容忍可没这份功夫。",
+    "string": "我的耐心是几百年磨出来的，对蠢事的容忍可没跟着磨出来。",
     "status": "TranslationComplete",
     "form_id": "04000302|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -6661,7 +6661,7 @@
   },
   {
     "original": "I prefer threats that stand directly before me. They fall more efficiently that way.",
-    "string": "我更愿意威胁就摆在眼前，这样倒起来也利落。",
+    "string": "我宁可威胁都摆在眼前，这样倒起来也利落。",
     "status": "TranslationComplete",
     "form_id": "04000303|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -6670,7 +6670,7 @@
   },
   {
     "original": "The world grows quieter when it senses unwavering resolve in motion.",
-    "string": "这世上一感到有种不动摇的决心在动，就安静了下来。",
+    "string": "这世界一察觉有人带着毫不动摇的决心动了，就会安静下来。",
     "status": "TranslationComplete",
     "form_id": "04000304|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -6679,7 +6679,7 @@
   },
   {
     "original": "I do not protect from shadows anymore. I cast them deliberately.",
-    "string": "我不再躲着阴影了，现在是我有意识地投下阴影。",
+    "string": "我不再靠躲进阴影求庇护了，如今是我有意投下阴影。",
     "status": "TranslationComplete",
     "form_id": "04000305|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -6697,7 +6697,7 @@
   },
   {
     "original": "I walk openly now, and that alone should concern someone ambitious.",
-    "string": "我现在就这么明着走，光凭这一点，就该让有心气的人睡不安稳了。",
+    "string": "我现在就这么明着走，光凭这一点，就该让有野心的人睡不安稳了。",
     "status": "TranslationComplete",
     "form_id": "04000307|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -6760,7 +6760,7 @@
   },
   {
     "original": "My presence is not control; it is reinforcement calibrated carefully for Serana.",
-    "string": "我守在她身边不是要管她，是替瑟拉娜仔细掂量过的支撑。",
+    "string": "我守在她身边不是想控制她，是给瑟拉娜精心配好的后援。",
     "status": "TranslationComplete",
     "form_id": "0400030E|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -6778,7 +6778,7 @@
   },
   {
     "original": "I abandoned exile because Serana deserved better than strategic silence.  This is all because of you.",
-    "string": "我丢下流放，是因为瑟拉娜该得到的，不该只是那种出于策略的沉默。这一切，都是因为你。",
+    "string": "我丢下流放，是因为瑟拉娜配得上比出于策略的沉默更好的东西。这一切，都是因为你。",
     "status": "TranslationComplete",
     "form_id": "04000310|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -6814,7 +6814,7 @@
   },
   {
     "original": "Serana carries herself with earned composure, and I will not diminish that independence.",
-    "string": "瑟拉娜那份从容是自己挣来的，我不会去削这份独立。",
+    "string": "瑟拉娜那份从容是自己挣来的，我不会去削弱她那份独立。",
     "status": "TranslationComplete",
     "form_id": "04000314|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -6904,7 +6904,7 @@
   },
   {
     "original": "Should conflict arise, Serana will feel my resolve steady beside her.",
-    "string": "真要起了纷争，瑟拉娜会感觉到我那份不动摇的决心，就稳稳地在她身边。",
+    "string": "真要起了纷争，瑟拉娜会感到我稳稳的决意就在她身边。",
     "status": "TranslationComplete",
     "form_id": "0400031E|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -6913,7 +6913,7 @@
   },
   {
     "original": "Serana does not require protection from strength, only from neglect.",
-    "string": "瑟拉娜不需要人把她从强大里护出来，她需要的只是别被冷落。",
+    "string": "瑟拉娜不需要谁护着她避开强大，她只求别被人冷落。",
     "status": "TranslationComplete",
     "form_id": "0400031F|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -7039,7 +7039,7 @@
   },
   {
     "original": "The future shifts more readily when confronted directly rather than avoided politely.",
-    "string": "正面迎上去，比客客气气地绕开，更能让它挪动。",
+    "string": "未来这东西，正面迎上去，总比客客气气绕开更容易挪动。",
     "status": "TranslationComplete",
     "form_id": "0400032D|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -7048,7 +7048,7 @@
   },
   {
     "original": "I do not fear consequence. I fear stagnation disguised as stability.",
-    "string": "我不怕什么后果，我怕的是那副打扮成安稳模样的停滞。",
+    "string": "我不怕什么后果，我怕的是披着安稳外衣的停滞。",
     "status": "TranslationComplete",
     "form_id": "0400032E|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -7057,7 +7057,7 @@
   },
   {
     "original": "There is a particular clarity that comes from standing precisely where danger gathers.",
-    "string": "人就站在危险聚拢的地方，会有一种格外分明的清醒。",
+    "string": "站在危险聚拢的地方，自有一种格外分明的清醒。",
     "status": "TranslationComplete",
     "form_id": "0400032F|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -7075,7 +7075,7 @@
   },
   {
     "original": "If something must be faced, it should be faced fully, not negotiated with from afar.",
-    "string": "非得面对的事，就得整副心肠去面对，不能隔着老远跟它讨价还价。",
+    "string": "非得面对的事，就得正面迎到底，不能隔着老远跟它讨价还价。",
     "status": "TranslationComplete",
     "form_id": "04000331|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -7102,7 +7102,7 @@
   },
   {
     "original": "Even eternity benefits from decisive action when the moment demands it.",
-    "string": "就算有永恒那么长的日子，到了该动手的节骨眼，也得下狠手。",
+    "string": "哪怕有永恒那么长的时间，到了该动手的时候，也得果断出手。",
     "status": "TranslationComplete",
     "form_id": "04000334|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -7165,7 +7165,7 @@
   },
   {
     "original": "Falkreath smells of pine, damp earth, and fresh graves. A comforting combination.",
-    "string": "佛克瑞斯闻起来是松木、湿土和新坟的味道，这几样凑在一起，倒让人安心。",
+    "string": "佛克瑞斯到处是松木、湿土和新坟的气味。这几样凑一块儿，倒让人安心。",
     "status": "TranslationComplete",
     "form_id": "04000354|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -7264,7 +7264,7 @@
   },
   {
     "original": "Every path leads either into forest-or toward burial.",
-    "string": "每条路要么钻进森林，要么通向坟地。",
+    "string": "每条路不是伸进森林，就是通向坟地。",
     "status": "TranslationComplete",
     "form_id": "0400035F|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -7282,7 +7282,7 @@
   },
   {
     "original": "I admire a city that keeps eternity so well organized.",
-    "string": "一座城能把永恒打理得这么有条理，我欣赏。",
+    "string": "能把永恒打理得这么井井有条的城，我欣赏。",
     "status": "TranslationComplete",
     "form_id": "04000361|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -7291,7 +7291,7 @@
   },
   {
     "original": "The forest watches the town the way hunger watches prey. Patiently.",
-    "string": "森林盯着镇子，就像饥饿盯着猎物，不慌不忙。",
+    "string": "森林盯着镇子，就像饥饿盯着猎物。耐心十足。",
     "status": "TranslationComplete",
     "form_id": "04000362|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -7318,7 +7318,7 @@
   },
   {
     "original": "The cemetery here is not morbid. It is practical.",
-    "string": "这里的墓园不阴森，它讲实用。",
+    "string": "这里的墓园不阴森，只是务实。",
     "status": "TranslationComplete",
     "form_id": "04000365|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -7336,7 +7336,7 @@
   },
   {
     "original": "The trees whisper above the graves. I suspect they gossip.",
-    "string": "树在坟头上头窃窃私语，我猜它们在嚼舌根。",
+    "string": "树在坟头窃窃私语，我猜是在嚼舌根。",
     "status": "TranslationComplete",
     "form_id": "04000367|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -7462,7 +7462,7 @@
   },
   {
     "original": "Solitude rests on an arch of stone. Symbolism writes itself.",
-    "string": "独孤城架在一道石拱上，象征意义都不用别人替它编。",
+    "string": "独孤城架在一道石拱上，象征意味不言自明。",
     "status": "TranslationComplete",
     "form_id": "04000376|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -7525,7 +7525,7 @@
   },
   {
     "original": "Haafingar governs with elegance and plausible deniability.",
-    "string": "海芬加领治理得优雅，推得一干二净时也优雅。",
+    "string": "海芬加领治理得优雅，撇清关系也撇得体面。",
     "status": "TranslationComplete",
     "form_id": "0400037D|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -7615,7 +7615,7 @@
   },
   {
     "original": "Morthal smells of wet earth and secrets that never dry properly.",
-    "string": "莫萨尔闻着是湿泥味，再加上永远晾不干的秘密。",
+    "string": "莫萨尔一股湿泥味儿，再加上永远晾不干的秘密。",
     "status": "TranslationComplete",
     "form_id": "04000388|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -7624,7 +7624,7 @@
   },
   {
     "original": "The swamp keeps its truths submerged. Sensible place.",
-    "string": "沼泽把真相都按在水底，懂规矩的地方。",
+    "string": "沼泽把真相都按在水底，真是个懂事的地方。",
     "status": "TranslationComplete",
     "form_id": "0400038C|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -7642,7 +7642,7 @@
   },
   {
     "original": "Hjaalmarch breeds suspicion as naturally as mosquitoes.",
-    "string": "希雅陲领养猜忌，跟养蚊子一样顺手。",
+    "string": "希雅陲领滋生猜忌，跟滋生蚊子一样自然。",
     "status": "TranslationComplete",
     "form_id": "0400038A|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -7723,7 +7723,7 @@
   },
   {
     "original": "The swamp does not forgive distraction. It absorbs it.",
-    "string": "沼泽不原谅走神的人，它干脆把走神的吞下去。",
+    "string": "沼泽不原谅走神，它干脆把走神吞下去。",
     "status": "TranslationComplete",
     "form_id": "04000394|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -7768,7 +7768,7 @@
   },
   {
     "original": "The marsh hums with quiet hunger.",
-    "string": "沼泽里嗡着一股不出声的饥渴。",
+    "string": "沼泽里低低嗡响，满是无声的饥渴。",
     "status": "TranslationComplete",
     "form_id": "04000399|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -7786,7 +7786,7 @@
   },
   {
     "original": "Morthal feels temporary, as though it expects to sink.",
-    "string": "莫萨尔看着就临时，像随时准备沉下去。",
+    "string": "莫萨尔看着就像是临时的，仿佛随时准备沉下去。",
     "status": "TranslationComplete",
     "form_id": "0400039B|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -7840,7 +7840,7 @@
   },
   {
     "original": "Dawnstar looks permanently disappointed in the sun. I relate.",
-    "string": "晨星城永远像是对太阳失望了一辈子，这一点我懂。",
+    "string": "晨星城看着永远对太阳失望透顶，这份心情我懂。",
     "status": "TranslationComplete",
     "form_id": "040003A2|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -7849,7 +7849,7 @@
   },
   {
     "original": "The sea gnaws at this coast like doubt gnaws at weak minds.",
-    "string": "海啃着海岸，就像疑虑啃着软弱的脑子。",
+    "string": "海啃着这片海岸，就像疑虑啃着软弱的人心。",
     "status": "TranslationComplete",
     "form_id": "040003A6|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -7885,7 +7885,7 @@
   },
   {
     "original": "The horizon here offers no comfort-only distance.",
-    "string": "这儿的地平线只让人感到遥远，给不了半点安慰。",
+    "string": "这儿的地平线只给得出遥远，给不了半点安慰。",
     "status": "TranslationComplete",
     "form_id": "040003A7|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -7948,7 +7948,7 @@
   },
   {
     "original": "The cold here is intimate. It lingers longer than welcome.",
-    "string": "这里的冷贴得很近，待得比客人还久。",
+    "string": "这里的冷亲近得过分，待得比受欢迎的还久。",
     "status": "TranslationComplete",
     "form_id": "040003AE|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -8155,7 +8155,7 @@
   },
   {
     "original": "The mountains here judge weakness without speaking.",
-    "string": "这里的山一言不发，就把软弱判了。",
+    "string": "这里的山一言不发，就定了软弱的罪。",
     "status": "TranslationComplete",
     "form_id": "040003C6|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -8173,7 +8173,7 @@
   },
   {
     "original": "The stonework whispers of dwarven brilliance and human greed.",
-    "string": "这些石工低声说着锻莫的才华和人类的贪心。",
+    "string": "这些石砌低声诉说着锻莫的才华和人类的贪心。",
     "status": "TranslationComplete",
     "form_id": "040003C8|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -8191,7 +8191,7 @@
   },
   {
     "original": "Markarth's beauty is hostile, not welcoming.",
-    "string": "马卡斯城的美是带敌意的，不迎人。",
+    "string": "马卡斯城的美带着敌意，不冲人示好。",
     "status": "TranslationComplete",
     "form_id": "040003CA|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -8236,7 +8236,7 @@
   },
   {
     "original": "The Reach breeds defiance as easily as it breeds violence.",
-    "string": "瑞驰长反抗，跟长暴力一样容易。",
+    "string": "瑞驰滋生反抗，跟滋生暴力一样容易。",
     "status": "TranslationComplete",
     "form_id": "040003CF|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -8425,7 +8425,7 @@
   },
   {
     "original": "You can buy silence here. It rarely stays purchased.",
-    "string": "在这儿能买到沉默，可惜很少能一直买住。",
+    "string": "在这儿沉默买得到，可惜很少能长久买断。",
     "status": "TranslationComplete",
     "form_id": "040003E5|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -8533,7 +8533,7 @@
   },
   {
     "original": "This city smells of horses, honor, and looming conflict.",
-    "string": "这座城闻着有马味儿、荣誉味儿，还有一场快压下来的仗。",
+    "string": "这座城一股马味儿、荣誉味儿，还有一场快压下来的战事。",
     "status": "TranslationComplete",
     "form_id": "040003F3|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -8560,7 +8560,7 @@
   },
   {
     "original": "Dragons chose well when they circled these skies.",
-    "string": "巨龙在这片天上盘旋，眼光不错。",
+    "string": "巨龙挑中这片天盘旋，眼光不错。",
     "status": "TranslationComplete",
     "form_id": "040003F5|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -8578,7 +8578,7 @@
   },
   {
     "original": "Whiterun feels honest. It also feels vulnerable.",
-    "string": "白漫城给人感觉很坦诚，也很好欺负。",
+    "string": "白漫城让人觉得坦诚，也让人觉得好下手。",
     "status": "TranslationComplete",
     "form_id": "040003F7|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -8677,7 +8677,7 @@
   },
   {
     "original": "Whiterun's strength lies in visibility, not secrecy.",
-    "string": "白漫城的强处在于摆在明面上，不在藏。",
+    "string": "白漫城的强处在于摆在明面上，不靠藏着。",
     "status": "TranslationComplete",
     "form_id": "04000402|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -8731,7 +8731,7 @@
   },
   {
     "original": "In Whiterun, destiny feels uncomfortably close to the ground.",
-    "string": "在白漫城，宿命近得让人不舒服。",
+    "string": "在白漫城，宿命离地面近得让人不自在。",
     "status": "TranslationComplete",
     "form_id": "04000408|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -8875,7 +8875,7 @@
   },
   {
     "original": "This city learned humility the violent way.",
-    "string": "这座城是被硬生生教会的谦卑。",
+    "string": "这座城学会谦卑，靠的是硬生生的手段。",
     "status": "TranslationComplete",
     "form_id": "04000419|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -8965,7 +8965,7 @@
   },
   {
     "original": "I do enjoy walking through lands that will outlive everyone in them. It keeps perspective intact.",
-    "string": "我确实喜欢走在这样的土地上，它会比住在上面所有人都活得久，这能让人保持清醒。",
+    "string": "我确实喜欢走在这样的土地上：它会比生活在这片土地上的所有人都活得久，能让人保持清醒。",
     "status": "TranslationComplete",
     "form_id": "04000425|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -8974,7 +8974,7 @@
   },
   {
     "original": "The world bustles so confidently for something so temporary.",
-    "string": "这世界忙得这样有底气，可它明明转眼就没。",
+    "string": "这世界忙得那么有底气，明明一转眼就没了。",
     "status": "TranslationComplete",
     "form_id": "04000429|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -9010,7 +9010,7 @@
   },
   {
     "original": "I sometimes wonder which of these lives will end by sunset. Statistics favor several.",
-    "string": "我有时会想，这些命里有几条撑不到日落，按数目算，总有几条。",
+    "string": "我有时会想，这些命里今晚有几个熬不到日落。按概率看，少不了。",
     "status": "TranslationComplete",
     "form_id": "0400042A|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -9145,7 +9145,7 @@
   },
   {
     "original": "The sky looks serene. It has watched plagues without blinking.",
-    "string": "天看着很静，它看着一场场瘟疫过去，眼都不眨。",
+    "string": "天看着很静，它见过一场场瘟疫，眼都不眨。",
     "status": "TranslationComplete",
     "form_id": "04000439|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -9190,7 +9190,7 @@
   },
   {
     "original": "I prefer traveling at night. Fewer witnesses to inevitability.",
-    "string": "我更喜欢夜里赶路，看着注定之事发生的人，能少一些。",
+    "string": "我更喜欢夜里赶路，少几个人瞧见注定之事发生。",
     "status": "TranslationComplete",
     "form_id": "0400043E|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -9343,7 +9343,7 @@
   },
   {
     "original": "There is something exquisite about watching confidence decay.",
-    "string": "看着自信一点点烂下去，别有一番讲究。",
+    "string": "看着自信一点点烂下去，别有一种妙处。",
     "status": "TranslationComplete",
     "form_id": "0400044F|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -9424,7 +9424,7 @@
   },
   {
     "original": "I find chaos so refreshing. It rearranges furniture, politics, and occasionally people.",
-    "string": "混乱总让我神清气爽，它重新摆放家具、政局，偶尔还有人的位置。",
+    "string": "混乱总让我神清气爽，它会把家具、政局重新摆过，偶尔还会摆弄一下人。",
     "status": "TranslationComplete",
     "form_id": "04000459|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -9442,7 +9442,7 @@
   },
   {
     "original": "Tension hums so pleasantly before something breaks. I rather enjoy that note.",
-    "string": "东西碎掉之前的紧绷，嗡嗡的很好听，我挺喜欢这个调子。",
+    "string": "东西碎掉之前，那股紧绷嗡鸣得挺悦耳，这个调子我很喜欢。",
     "status": "TranslationComplete",
     "form_id": "0400045B|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -9487,7 +9487,7 @@
   },
   {
     "original": "I never rush. Panic handles urgency quite beautifully for everyone else.",
-    "string": "我从不赶，别人的急事，恐慌替他们办得漂漂亮亮。",
+    "string": "我从不赶时间，别人的急，恐慌会替他们办得漂漂亮亮。",
     "status": "TranslationComplete",
     "form_id": "04000460|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -9550,7 +9550,7 @@
   },
   {
     "original": "I once practiced restraint for a full evening. It was exhausting and terribly dull.",
-    "string": "我试过整整一晚都收着，累人，而且无聊透顶。",
+    "string": "我试过整整一晚都收着性子，累人，而且无聊透顶。",
     "status": "TranslationComplete",
     "form_id": "04000467|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -9586,7 +9586,7 @@
   },
   {
     "original": "Last words are so creative. I admire effort in all its fleeting forms.",
-    "string": "遗言总是很有创意，短暂的东西肯下功夫，我都欣赏。",
+    "string": "遗言总是很有创意，一切转瞬即逝的东西，只要肯下功夫，我都欣赏。",
     "status": "TranslationComplete",
     "form_id": "0400046B|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -9595,7 +9595,7 @@
   },
   {
     "original": "Confidence pairs beautifully with consequence. The contrast is exquisite.",
-    "string": "自信配上后果，配得极好，这反差妙极了。",
+    "string": "自信搭上后果，真是绝配，这反差妙极了。",
     "status": "TranslationComplete",
     "form_id": "0400046C|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -9712,7 +9712,7 @@
   },
   {
     "original": "In the First Era, Windhelm's Palace was rebuilt atop ruins; now the ruins feel closer than the rebuilds.",
-    "string": "第一纪元，风舵城的宫殿建在废墟上；如今倒觉得，废墟比重建的那部分更像真的。",
+    "string": "第一纪元，风舵城的宫殿盖在废墟上；如今倒显得废墟比重建的部分更近。",
     "status": "TranslationComplete",
     "form_id": "040004A2|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -9919,7 +9919,7 @@
   },
   {
     "original": "In the First Era, Winterhold glowed with spelllight; now its nights are dark and suspicious.",
-    "string": "第一纪元，冬堡被法术的光照得通亮；如今它的夜又黑又疑心重。",
+    "string": "第一纪元，冬堡被法术的光照得通亮；如今它的夜又黑，又满是猜忌。",
     "status": "TranslationComplete",
     "form_id": "040004B9|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -9973,7 +9973,7 @@
   },
   {
     "original": "In the First Era, Winterhold was arrogant and brilliant; now it is cautious and diminished.",
-    "string": "第一纪元，冬堡傲慢又耀眼；如今它谨慎又萎缩。",
+    "string": "第一纪元，冬堡傲慢又耀眼；如今它谨慎又衰弱。",
     "status": "TranslationComplete",
     "form_id": "040004BF|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -10099,7 +10099,7 @@
   },
   {
     "original": "Whiterun became powerful in the First Era through balance, and that restraint still defines it today.",
-    "string": "白漫城在第一纪元靠一个平字强起来，这份克制到今天还是它的样子。",
+    "string": "白漫城在第一纪元靠平衡强大起来，这份克制到今天还是它的本色。",
     "status": "TranslationComplete",
     "form_id": "040004E9|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -10279,7 +10279,7 @@
   },
   {
     "original": "Whiterun learned early that strength without balance collapses.",
-    "string": "白漫城很早就学会了，力气再大，失了准头也会塌。",
+    "string": "白漫城很早就学会了：有力气，没平衡，照样会塌。",
     "status": "TranslationComplete",
     "form_id": "040004FA|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -10324,7 +10324,7 @@
   },
   {
     "original": "Before Whiterun had walls, Jorrvaskr rested near the Skyforge like a secret too powerful to ignore.",
-    "string": "白漫城还没墙的时候，月瓦斯卡就挨着天空锻炉歇着，像个没人敢不理的厉害秘密。",
+    "string": "白漫城还没筑墙的时候，月瓦斯卡就靠在天空锻炉旁边，像个大得没人敢不理的秘密。",
     "status": "TranslationComplete",
     "form_id": "040006A8|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -10594,7 +10594,7 @@
   },
   {
     "original": "The ground here trembles with heat. Atmora cracked with cold indifference.",
-    "string": "这里的地被热浪震得发抖，阿特莫拉的地，是被那种冷淡的寒气裂开的。",
+    "string": "这里的地被热得发抖，阿特莫拉的地，是被冷漠的严寒冻裂的。",
     "status": "TranslationComplete",
     "form_id": "04000C21|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -10639,7 +10639,7 @@
   },
   {
     "original": "I recall this place before there were courts here-only a fortress gripping stone with disciplined intent.",
-    "string": "我记得这里还没有宫廷那会儿，只有一座要塞，用守规矩的劲头抓着岩石。",
+    "string": "我记得这里还没有宫廷的时候，只有一座要塞，一丝不苟地攥着岩石。",
     "status": "TranslationComplete",
     "form_id": "04000518|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -10693,7 +10693,7 @@
   },
   {
     "original": "Before banners softened these walls, Castle Dour spoke plainly in iron and stone.",
-    "string": "旗帜把城墙熏软以前，阴郁堡说话只用铁和石头，直来直去。",
+    "string": "旗帜还没把城墙弄软的时候，阴郁堡只用铁和石头说话，直来直去。",
     "status": "TranslationComplete",
     "form_id": "0400051E|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -10702,7 +10702,7 @@
   },
   {
     "original": "There was dignity here when it was only a citadel and the restless sea.",
-    "string": "当这里只有一座要塞和一片不肯安分的海时，是有尊严的。",
+    "string": "当年这里只有一座要塞和一片不安分的海，那时是有尊严的。",
     "status": "TranslationComplete",
     "form_id": "0400051F|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -10828,7 +10828,7 @@
   },
   {
     "original": "Before courts and crowns claimed it, this cliff belonged to discipline alone.",
-    "string": "在宫廷和王冠来认领之前，这片悬崖只归纪律所有。",
+    "string": "在宫廷和王冠来认领之前，这片悬崖只认纪律。",
     "status": "TranslationComplete",
     "form_id": "0400052D|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -10837,7 +10837,7 @@
   },
   {
     "original": "Solitude's authority has always depended on how it looks from below.",
-    "string": "独孤城的威严，从来都取决于从底下看上去的样子。",
+    "string": "独孤城的威严，从来都取决于它在下面的人眼里是什么样子。",
     "status": "TranslationComplete",
     "form_id": "0400052E|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -10864,7 +10864,7 @@
   },
   {
     "original": "Riften was a political pressure valve in the First Era, and now it bleeds tension through corruption instead of armies.",
-    "string": "第一纪元时，裂谷城是个政治的泄压阀；如今那股火气不再顺着军队走，而是顺着腐败慢慢淌出去。",
+    "string": "第一纪元时，裂谷城是个政治的泄压阀；如今那股火气不再靠军队宣泄，而是顺着腐败一点点渗出去。",
     "status": "TranslationComplete",
     "form_id": "040004D0|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -10918,7 +10918,7 @@
   },
   {
     "original": "Riften never ruled Skyrim in the First Era, and it still prefers influence without crowns.",
-    "string": "第一纪元时，裂谷城从没统治过天际；如今它也还是喜欢不戴王冠的影响力。",
+    "string": "第一纪元时，裂谷城从没统治过天际；如今它也还是只要影响力，不碰王冠。",
     "status": "TranslationComplete",
     "form_id": "040004D3|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -11089,7 +11089,7 @@
   },
   {
     "original": "Morthal was a refuge for those avoiding notice in the First Era, and it still shelters the unseen.",
-    "string": "第一纪元时，莫萨尔是躲人耳目之人的避难所，如今它还在收留那些见不得光的人。",
+    "string": "第一纪元时，莫萨尔收留那些避人耳目的人；如今它还在收留见不得光的人。",
     "status": "TranslationComplete",
     "form_id": "04000531|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -11107,7 +11107,7 @@
   },
   {
     "original": "Morthal never ruled in the First Era, and it learned safety from that absence.",
-    "string": "第一纪元时，莫萨尔从没掌过权，也就从这份缺席里学会了安全。",
+    "string": "第一纪元时，莫萨尔从没掌过权，也正因如此，才学会了怎么安身。",
     "status": "TranslationComplete",
     "form_id": "04000533|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -11134,7 +11134,7 @@
   },
   {
     "original": "In the First Era, Morthal offered anonymity; now it offers obscurity.",
-    "string": "第一纪元时，莫萨尔给人隐姓埋名；如今它给的是彻底的无人知晓。",
+    "string": "第一纪元时，莫萨尔让人隐姓埋名；如今它给的是彻底的无人知晓。",
     "status": "TranslationComplete",
     "form_id": "04000536|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -11143,7 +11143,7 @@
   },
   {
     "original": "Morthal's strength in the First Era was invisibility, and invisibility still protects it.",
-    "string": "第一纪元时，莫萨尔的本事是让人看不见，这份隐形至今还在护着它。",
+    "string": "第一纪元时，莫萨尔靠的是没人看得见它，这份隐形至今还护着它。",
     "status": "TranslationComplete",
     "form_id": "04000537|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -11296,7 +11296,7 @@
   },
   {
     "original": "In the First Era, Morthal endured unnoticed; now it endures unseen.",
-    "string": "第一纪元时，莫萨尔在没人留意的地方撑着；如今是没人看见的地方。",
+    "string": "第一纪元时，莫萨尔在没人留意的地方撑着；如今是在没人看得见的地方。",
     "status": "TranslationComplete",
     "form_id": "04000548|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -11395,7 +11395,7 @@
   },
   {
     "original": "In the First Era, Markarth obeyed design; now it obeys force.",
-    "string": "第一纪元时，马卡斯城听设计的话；如今它只听武力。",
+    "string": "第一纪元时，马卡斯城按设计行事；如今它只认武力。",
     "status": "TranslationComplete",
     "form_id": "04000553|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -11494,7 +11494,7 @@
   },
   {
     "original": "Markarth's architecture in the First Era promised permanence; now it promises confinement.",
-    "string": "第一纪元时，马卡斯城的建筑许诺的是永存；如今许诺的是困守。",
+    "string": "第一纪元时，马卡斯城的建筑许诺的是永恒；如今许诺的却是把人困住。",
     "status": "TranslationComplete",
     "form_id": "0400055E|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -11584,7 +11584,7 @@
   },
   {
     "original": "In the First Era, Falkreath existed to supply war; now it supplies graves.",
-    "string": "第一纪元时，佛克瑞斯的存在是为了供应战争；如今它供应的是坟墓。",
+    "string": "第一纪元时，佛克瑞斯靠供应战争立足；如今，它供应的是坟墓。",
     "status": "TranslationComplete",
     "form_id": "04000568|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -11611,7 +11611,7 @@
   },
   {
     "original": "Falkreath's identity formed around death in the First Era, and it never escaped it.",
-    "string": "第一纪元时，佛克瑞斯是围着死亡成的形，它从没摆脱过。",
+    "string": "第一纪元时，佛克瑞斯的模样就是围着死亡长成的，从没摆脱过。",
     "status": "TranslationComplete",
     "form_id": "0400056B|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -11836,7 +11836,7 @@
   },
   {
     "original": "Dawnstar's strength in the First Era was preparedness, and nothing has replaced it.",
-    "string": "第一纪元时，晨星城的本事是有备而来，至今也没有别的东西能替。",
+    "string": "第一纪元时，晨星城靠的就是有备无患，至今也没被别的东西取代。",
     "status": "TranslationComplete",
     "form_id": "04000507|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -11872,7 +11872,7 @@
   },
   {
     "original": "Dawnstar was shaped by cold necessity in the First Era, and necessity still defines it.",
-    "string": "第一纪元时，是冰冷的生计把晨星城捏出来的，这份生计至今还定着它的样子。",
+    "string": "第一纪元时，是严酷的生存必需把晨星城塑成了这样，这份必需至今还定着它的模样。",
     "status": "TranslationComplete",
     "form_id": "0400050B|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -11881,7 +11881,7 @@
   },
   {
     "original": "In the First Era, Dawnstar existed to see danger coming; now it exists to survive after it arrives.",
-    "string": "第一纪元时，晨星城的存在是为了提前看见危险；如今是为了危险来了之后还能撑住。",
+    "string": "第一纪元时，晨星城存在的意义就是提前看见危险；如今，它活着只为在危险降临后撑下去。",
     "status": "TranslationComplete",
     "form_id": "0400050C|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -12052,7 +12052,7 @@
   },
   {
     "original": "Markarth has never forgiven being claimed after the Dwemer vanished.",
-    "string": "锻莫一消失，马卡斯城就被人占了，这笔账它从没算清过。",
+    "string": "锻莫一消失，马卡斯城就被人占了，这份仇它从没原谅过。",
     "status": "TranslationComplete",
     "form_id": "04000587|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -12115,7 +12115,7 @@
   },
   {
     "original": "There is a severity to Markarth that reflects its origins.",
-    "string": "马卡斯城那股冷硬，正是它出身的模样。",
+    "string": "马卡斯城那股冷硬，正是它出身的写照。",
     "status": "TranslationComplete",
     "form_id": "0400058E|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -12214,7 +12214,7 @@
   },
   {
     "original": "Right... this is one of those moments where I remember how old we sound.",
-    "string": "是啊……每到这种时候，我就想起我们说起话来有多显老。",
+    "string": "是啊……总有些时候，我会猛地想起我们说话有多显老。",
     "status": "TranslationComplete",
     "form_id": "04000599|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -12592,7 +12592,7 @@
   },
   {
     "original": "Winterhold always makes conversations heavier than they need to be.",
-    "string": "冬堡总能把闲话压得比该有的沉。",
+    "string": "冬堡总能让闲谈变得格外沉重，其实大可不必。",
     "status": "TranslationComplete",
     "form_id": "040005C0|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -12718,7 +12718,7 @@
   },
   {
     "original": "Yes, that's exactly how it was-and now I feel ancient for knowing it firsthand.",
-    "string": "没错，当年就是这样，而这一手见闻只让我觉得自己老得不行。",
+    "string": "没错，当年就是这样，如今就因为我亲眼见过，只觉得自己老得不行。",
     "status": "TranslationComplete",
     "form_id": "0400068D|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -12871,7 +12871,7 @@
   },
   {
     "original": "Riften tends to reward people who don't ask too many questions.",
-    "string": "裂谷城向来照顾那些不多问的人。",
+    "string": "裂谷城向来不会亏待那些不多问的人。",
     "status": "TranslationComplete",
     "form_id": "040005DB|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -12907,7 +12907,7 @@
   },
   {
     "original": "You always sound so fond. I mostly felt cautious.",
-    "string": "你总是说得那么有感情，我当年只觉得要小心。",
+    "string": "你总是说得那么饱含深情，我当年却只觉得该小心。",
     "status": "TranslationComplete",
     "form_id": "040005DF|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -13087,7 +13087,7 @@
   },
   {
     "original": "Whiterun always felt like it was quietly judging everyone else.",
-    "string": "白漫城总让人觉得，它在背地里评着所有人。",
+    "string": "白漫城总让人觉得，它在背地里对所有人品头论足。",
     "status": "TranslationComplete",
     "form_id": "040005EF|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -13195,7 +13195,7 @@
   },
   {
     "original": "Whiterun makes endurance look boring. That's probably the point.",
-    "string": "白漫城把坚守活成了无聊样子，大概它要的就是这个。",
+    "string": "白漫城把坚守过得无聊透顶，大概这正是它的用意。",
     "status": "TranslationComplete",
     "form_id": "040005FB|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -13357,7 +13357,7 @@
   },
   {
     "original": "Dawnstar has a way of making memories feel heavier than necessary.",
-    "string": "晨星城总让回忆沉得没必要。",
+    "string": "晨星城总让回忆平白无故变得沉重。",
     "status": "TranslationComplete",
     "form_id": "04000609|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -13501,7 +13501,7 @@
   },
   {
     "original": "Dawnstar was never subtle about what it was.",
-    "string": "晨星城从没掩饰过自己是什么货色。",
+    "string": "晨星城从没掩饰过自己是个什么样子。",
     "status": "TranslationComplete",
     "form_id": "04000619|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -13573,7 +13573,7 @@
   },
   {
     "original": "Yes, we were here. No, they do not need to know that personally.",
-    "string": "没错，我们当年就在这儿；不过，他们用不着亲自知道这个。",
+    "string": "没错，我们当年就在这儿；不过，他们用不着知道得这么清楚。",
     "status": "TranslationComplete",
     "form_id": "0400062A|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -13609,7 +13609,7 @@
   },
   {
     "original": "Mother, kindly stop confirming we were alive before their great-great-grandparents.",
-    "string": "母亲，行行好，别再确认我们比他们的曾曾祖父母还早活着。",
+    "string": "母亲，行行好，别再证实我们在他们的曾曾祖父母之前就已经活着了。",
     "status": "TranslationComplete",
     "form_id": "04000626|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -14077,7 +14077,7 @@
   },
   {
     "original": "Falkreath has a way of making memory feel intrusive.",
-    "string": "佛克瑞斯总能让回忆显得冒犯。",
+    "string": "佛克瑞斯总让回忆不请自来。",
     "status": "TranslationComplete",
     "form_id": "04000652|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -14194,7 +14194,7 @@
   },
   {
     "original": "Falkreath feels... crowded, in its own way.",
-    "string": "佛克瑞斯感觉……挤得很，用它自己的方式。",
+    "string": "佛克瑞斯感觉……挤得慌，而且是它自己那种挤法。",
     "status": "TranslationComplete",
     "form_id": "0400065F|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -14284,7 +14284,7 @@
   },
   {
     "original": "You're right... Falkreath has always felt like this, and that's not easy to admit.",
-    "string": "你说得对……佛克瑞斯向来是这个感觉，这话不好认。",
+    "string": "你说得对……佛克瑞斯向来是这个感觉，这话不好承认。",
     "status": "TranslationComplete",
     "form_id": "04000688|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -14329,7 +14329,7 @@
   },
   {
     "original": "You're not wrong... I just wish agreeing with you didn't make us sound ancient.",
-    "string": "你说得没错……我只是不希望，赞同你也会让我们显得这么老。",
+    "string": "你说得没错……我只是不想一赞同你，就显得我们老得没边。",
     "status": "TranslationComplete",
     "form_id": "04000669|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -14338,7 +14338,7 @@
   },
   {
     "original": "Yes, that's exactly it and now I'm aware of how long we've known that.",
-    "string": "是啊，就是这样——我现在也意识到，这件事我们早就知道了，知道得太久了。",
+    "string": "是啊，就是这样——我现在也意识到，这件事我们早就知道，而且知道得太久了。",
     "status": "TranslationComplete",
     "form_id": "0400066B|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -14347,7 +14347,7 @@
   },
   {
     "original": "I agree, unfortunately, and I hate what that implies about our age.",
-    "string": "我同意，可惜，我也讨厌这暗示出来的年纪。",
+    "string": "我同意，可惜，我也讨厌这暗示着我们有多老。",
     "status": "TranslationComplete",
     "form_id": "0400066C|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -14365,7 +14365,7 @@
   },
   {
     "original": "I know what you mean... it's just strange realizing how long we've been noticing it.",
-    "string": "我懂你的意思……只是发觉我们注意到这件事已经这么久了，感觉怪怪的。",
+    "string": "我懂你的意思……只是发觉，我们留意这件事已经这么久了，总觉得怪怪的。",
     "status": "TranslationComplete",
     "form_id": "0400066E|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -14401,7 +14401,7 @@
   },
   {
     "original": "That's exactly it, and I'd prefer not to calculate how long ago we learned that.",
-    "string": "就是这样，我可不想去算，我们当年明白这件事，是多少年前了。",
+    "string": "就是这样，我可不想去算，我们当年明白这件事是多少年前了。",
     "status": "TranslationComplete",
     "form_id": "04000672|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -14419,7 +14419,7 @@
   },
   {
     "original": "I know. Morthal has a way of making time feel... uncomfortably visible.",
-    "string": "我知道。莫萨尔总有办法让时间……清楚地让人不舒服。",
+    "string": "我知道。莫萨尔总有办法让时间变得……清楚得让人不自在。",
     "status": "TranslationComplete",
     "form_id": "04000674|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -14464,7 +14464,7 @@
   },
   {
     "original": "Yes, Morthal does that.. and so does realizing how long we've been here.",
-    "string": "没错，莫萨尔就是这样……意识到我们在这里待了多久，也是一样。",
+    "string": "没错，莫萨尔就是这样……想到我们在这里待了多久，也一样。",
     "status": "TranslationComplete",
     "form_id": "04000679|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -14491,7 +14491,7 @@
   },
   {
     "original": "Yes, exactly!  And that realization never gets easier.",
-    "string": "对，就是这样！而这种醒悟，从来不会让人好受一点。",
+    "string": "对，就是这样！而想明白这一点，从来都不会好受。",
     "status": "TranslationComplete",
     "form_id": "0400067C|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -14527,7 +14527,7 @@
   },
   {
     "original": "Yes, Morthal has that effect and so does acknowledging we remember it.",
-    "string": "没错，莫萨尔有这种效果，承认我们还记得它，也一样。",
+    "string": "没错，莫萨尔让人有这种感觉，承认我们还记得它，也一样。",
     "status": "TranslationComplete",
     "form_id": "04000680|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -14536,7 +14536,7 @@
   },
   {
     "original": "I agree. Let's maybe stop there before someone does the math.",
-    "string": "我同意。我们就此打住吧，免得有人开始算账。",
+    "string": "我同意。咱们就此打住吧，免得有人开始算年头。",
     "status": "TranslationComplete",
     "form_id": "04000681|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -14554,7 +14554,7 @@
   },
   {
     "original": "You're right, Morthal hasn't changed much, and that realization feels very personal.",
-    "string": "你说得对，莫萨尔没怎么变，这种醒悟，总觉得格外贴近自己。",
+    "string": "你说得对，莫萨尔没怎么变，这么一想，总觉得说的就是自己。",
     "status": "TranslationComplete",
     "form_id": "04000683|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -14644,7 +14644,7 @@
   },
   {
     "original": "Even the trees have outlived entire bloodlines. Perspective is humbling.",
-    "string": "连树木都熬过了一整个血脉的兴衰，这种视角，让人不得不谦卑。",
+    "string": "连树木都活得比一整个血脉还长。这么一想，人不得不谦卑。",
     "status": "TranslationComplete",
     "form_id": "040006B6|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -14905,7 +14905,7 @@
   },
   {
     "original": "The forest floor hides what once believed itself dominant.",
-    "string": "森林的地面上，埋着那些曾自认主宰一切的东西。",
+    "string": "森林的地面上，藏着那些曾自认主宰一切的东西。",
     "status": "TranslationComplete",
     "form_id": "040006D3|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -15022,7 +15022,7 @@
   },
   {
     "original": "The air tastes sharper here. Less diluted by lies.",
-    "string": "这里的空气更锐利，谎言稀释得少一些。",
+    "string": "这里的空气更辛辣，谎话掺得少一些。",
     "status": "TranslationComplete",
     "form_id": "040006E0|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -15076,7 +15076,7 @@
   },
   {
     "original": "I enjoy ruins that hum. It suggests something still regrets existing.",
-    "string": "我喜欢会嗡嗡作响的废墟，说明还有东西在为存在后悔。",
+    "string": "我喜欢会嗡嗡作响的废墟，说明还有东西后悔自己存在过。",
     "status": "TranslationComplete",
     "form_id": "040006E6|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -15247,7 +15247,7 @@
   },
   {
     "original": "Even immortality feels cautious here. That's saying something.",
-    "string": "连永生在这里都显得小心翼翼，这可不容易。",
+    "string": "连永生在这里都显得小心翼翼，这可真说明问题。",
     "status": "TranslationComplete",
     "form_id": "040006FA|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -15697,7 +15697,7 @@
   },
   {
     "original": "I have watched predators like this survive by staying beneath notice, not by rising above it.",
-    "string": "我见过这样的掠食者，靠不被注意才活下来，不是靠爬到别人头上。",
+    "string": "我见过这样的掠食者，靠不引人注意才活下来，不是靠出头露面。",
     "status": "TranslationComplete",
     "form_id": "04000714|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -15733,7 +15733,7 @@
   },
   {
     "original": "I have seen what centuries of survival without purpose can do to a people. This feels familiar.",
-    "string": "我见过一个族群，几百年只为了活着、没什么目的，会变成什么样。这场面我熟悉。",
+    "string": "我见过一个族群，几百年只为活着、别无目的，会变成什么样。这场面我熟悉。",
     "status": "TranslationComplete",
     "form_id": "040007E7|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -16300,7 +16300,7 @@
   },
   {
     "original": "I appreciate ambition in silk gloves and fragile wards.",
-    "string": "我欣赏丝绒手套和脆弱结界里的野心。",
+    "string": "我欣赏丝绸手套和脆弱结界里的野心。",
     "status": "TranslationComplete",
     "form_id": "04000740|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -16444,7 +16444,7 @@
   },
   {
     "original": "I do appreciate a culture that survives through pure spite.",
-    "string": "我欣赏一个靠纯纯的怨气活下来的族群。",
+    "string": "我欣赏靠纯粹的怨气活下来的族群。",
     "status": "TranslationComplete",
     "form_id": "04000751|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -16642,7 +16642,7 @@
   },
   {
     "original": "I recall their banners in winter wind. Pale, unafraid.",
-    "string": "我记得他们的旗帜在冬风里飘，惨白，毫不畏惧。",
+    "string": "我记得他们的旗帜在冬风里飘，苍白，毫不畏惧。",
     "status": "TranslationComplete",
     "form_id": "04000767|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -16678,7 +16678,7 @@
   },
   {
     "original": "I met a Snow Elf emissary once. her voice carried music.  Aumriel now goes by the name Pale Lady",
-    "string": "我曾见过一位雪精灵使者，她的声音像音乐一样。奥姆瑞尔，如今叫苍白夫人。",
+    "string": "我曾见过一位雪精灵使者，她的声音里带着乐声。奥穆瑞尔，如今叫苍白夫人。",
     "status": "TranslationComplete",
     "form_id": "0400076B|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -16696,7 +16696,7 @@
   },
   {
     "original": "The Dwemer offered refuge. History answered differently.",
-    "string": "锻莫说给他们避难，历史却给了另一个答案。",
+    "string": "锻莫给了他们一处避难所，历史却给出了另一个答案。",
     "status": "TranslationComplete",
     "form_id": "0400076D|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -16831,7 +16831,7 @@
   },
   {
     "original": "Of all the ancient tragedies, theirs lingers the longest.",
-    "string": "所有上古悲剧里，他们的拖得最久。",
+    "string": "所有古老悲剧里，他们的那场拖得最久。",
     "status": "TranslationComplete",
     "form_id": "0400077C|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -16849,7 +16849,7 @@
   },
   {
     "original": "I remember when dragons were worshiped. They were insufferable even then.",
-    "string": "我还记得巨龙被供着的年代，那时候它们就已经够受的了。",
+    "string": "我还记得巨龙被膜拜的年代，那时候它们就已经够让人受的了。",
     "status": "TranslationComplete",
     "form_id": "0400077F|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -17128,7 +17128,7 @@
   },
   {
     "original": "Bandits always decorate with confidence and poor planning.",
-    "string": "匪徒装饰巢穴，永远靠自信，规划一塌糊涂。",
+    "string": "匪徒的装饰风格，永远是自信满满、规划稀烂。",
     "status": "TranslationComplete",
     "form_id": "0400079F|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -17155,7 +17155,7 @@
   },
   {
     "original": "I appreciate criminals who believe they're misunderstood heroes.",
-    "string": "我欣赏那些自认是被误解的英雄的匪徒。",
+    "string": "我挺欣赏那些自认是“被误解的英雄”的匪徒。",
     "status": "TranslationComplete",
     "form_id": "040007A2|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -17299,7 +17299,7 @@
   },
   {
     "original": "They spill blood loudly in places like this, hoping the noise will drown out their fear before something stronger answers.",
-    "string": "他们在这种地方大喊大叫地流血，指望声音盖过恐惧，却没想更强的家伙会顺着声音过来。",
+    "string": "他们在这种地方大呼小叫地流血，指望动静压过恐惧，免得引出更厉害的家伙。",
     "status": "TranslationComplete",
     "form_id": "040007B3|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -17308,7 +17308,7 @@
   },
   {
     "original": "These rituals are crude and rushed, useful only to the desperate who mistake immediacy for power.",
-    "string": "这些仪式又糙又急，只有那些把立刻见效当成力量的走投无路的人才用得上。",
+    "string": "这些仪式又糙又急，只有走投无路、把立刻见效当成力量的人才用得着。",
     "status": "TranslationComplete",
     "form_id": "040007B7|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -17353,7 +17353,7 @@
   },
   {
     "original": "This camp smells of fear wrapped in ceremony, desperation pretending it has purpose.",
-    "string": "这座营地一股被仪式裹起来的恐惧味，绝望假装自己有个目标。",
+    "string": "这座营地一股用仪式裹着的恐惧味，绝望在假装自己有目标。",
     "status": "TranslationComplete",
     "form_id": "040007B9|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -17380,7 +17380,7 @@
   },
   {
     "original": "Blood magic like this draws attention, and not all of it arrives with mercy.",
-    "string": "这样的血魔法会招来注意，而注意过来的，不都带着仁慈。",
+    "string": "这样的血魔法会招来注意，而应声而来的，不都带着仁慈。",
     "status": "TranslationComplete",
     "form_id": "040007BC|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -17434,7 +17434,7 @@
   },
   {
     "original": "They believe suffering earns favor, never realizing it simply marks them for consumption.",
-    "string": "他们相信受苦能换来恩宠，从没想过这只是给自己标上了待吃的记号。",
+    "string": "他们相信受苦能换来恩宠，从没想过这只是给自己标上了被吞食的记号。",
     "status": "TranslationComplete",
     "form_id": "040007C2|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -17443,7 +17443,7 @@
   },
   {
     "original": "This camp was doomed the moment it was raised on anger instead of restraint.",
-    "string": "这座营地从靠怒气、不靠克制立起来的那天起，就注定完了。",
+    "string": "这座营地靠的不是克制而是怒气，打从立起那天就注定完了。",
     "status": "TranslationComplete",
     "form_id": "040007C3|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -17470,7 +17470,7 @@
   },
   {
     "original": "They bleed eagerly, forgetting the land recognizes desperation more readily than reverence.",
-    "string": "他们急着流血，忘了大地认得出绝望，比认得出敬畏更快。",
+    "string": "他们急吼吼地流血，忘了比起敬畏，大地更认得绝望。",
     "status": "TranslationComplete",
     "form_id": "040007C6|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -17497,7 +17497,7 @@
   },
   {
     "original": "Their magic lacks the depth to hide them from what truly hunts.",
-    "string": "他们的魔法太浅，藏不住他们，躲不开真正在猎的那个。",
+    "string": "他们的魔法太浅，藏不住他们，瞒不过真正的猎手。",
     "status": "TranslationComplete",
     "form_id": "040007C9|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -17533,7 +17533,7 @@
   },
   {
     "original": "Feral behavior like this betrays diluted bloodlines and careless transformations. Discipline was never taught here.",
-    "string": "这样的野性做派，说明血脉淡了、变化也草率。这里从没人教过规矩。",
+    "string": "这样的野性做派，说明血脉淡了、转化也匆忙。这里从没人教过规矩。",
     "status": "TranslationComplete",
     "form_id": "040007D1|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -17542,7 +17542,7 @@
   },
   {
     "original": "They cling to shadows out of instinct, not mastery, and it shows in every movement.",
-    "string": "他们靠着影子活，是凭本能，不是靠本事，一动就露馅。",
+    "string": "他们躲在影子里全靠本能，不是靠本事，一动就露馅。",
     "status": "TranslationComplete",
     "form_id": "040007D0|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -17596,7 +17596,7 @@
   },
   {
     "original": "Their ferality is not freedom. It is evidence of failure.",
-    "string": "他们的野性不是自由，是失败。",
+    "string": "他们的野性不是自由，是失败的证据。",
     "status": "TranslationComplete",
     "form_id": "040007D5|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -17776,7 +17776,7 @@
   },
   {
     "original": "The air here reacts to presence, shifting and thickening. Mine, especially. I can feel it respond.",
-    "string": "这里的空气会回应存在，流转、变浓。尤其是我的。我能感觉到它在回应。",
+    "string": "这里的空气会因有人在场而流动、变浓，尤其是我在的时候。我能感觉到它在回应。",
     "status": "TranslationComplete",
     "form_id": "04000802|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -17785,7 +17785,7 @@
   },
   {
     "original": "Ash makes everything look closer, more deliberate, as though distance itself has decided to give up.",
-    "string": "灰烬让一切都显得更近、更有意图，好像距离自己都放弃了。",
+    "string": "灰烬让一切都显得更近、更刻意，好像连距离都放弃了。",
     "status": "TranslationComplete",
     "form_id": "04000801|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -17812,7 +17812,7 @@
   },
   {
     "original": "Even ruin seems to lean in when I pass, as though decay itself wants to be acknowledged.",
-    "string": "连废墟在我经过时都像凑近了些，仿佛腐朽也想被人看见。",
+    "string": "连废墟在我经过时都像凑近了些，仿佛腐朽也想被人注意到。",
     "status": "TranslationComplete",
     "form_id": "04000807|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -17902,7 +17902,7 @@
   },
   {
     "original": "Even the wind slows when I decide to pause, as if motion itself is optional in my presence.",
-    "string": "就连我停下脚步，风都会放慢几分，好像在我面前，连动与不动都由我说了算。",
+    "string": "就连我停下脚步，风都会放慢几分，仿佛在我面前，动不动都由我说了算。",
     "status": "TranslationComplete",
     "form_id": "04000811|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -17911,7 +17911,7 @@
   },
   {
     "original": "I enjoy places that look like they've survived passion rather than avoided it entirely.",
-    "string": "我偏爱那些被炽热灼过的地方，而不是把炽热整个避开的。",
+    "string": "我偏爱那些像是熬过了激情的地方，而不是把激情整个躲开的。",
     "status": "TranslationComplete",
     "form_id": "04000812|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -17920,7 +17920,7 @@
   },
   {
     "original": "The ash traces everything beautifully, especially movement, recording every choice without judgment.",
-    "string": "灰烬把一切都勾勒得很美，尤其是人的脚步，它会记下每一个选择，却从不评判。",
+    "string": "灰烬把一切都勾勒得很美，一举一动尤其如此；它记下每一个选择，却从不评判。",
     "status": "TranslationComplete",
     "form_id": "04000813|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -17929,7 +17929,7 @@
   },
   {
     "original": "I don't need to bare my teeth here. They are implied in every step I take.",
-    "string": "在这儿，我用不着亮出獠牙。我每走一步，它们都已不言自明。",
+    "string": "在这儿，我用不着龇牙。我每走一步，獠牙就已经在里头了。",
     "status": "TranslationComplete",
     "form_id": "04000814|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -17938,7 +17938,7 @@
   },
   {
     "original": "This island feels warm in all the wrong ways, heat pressed close beneath the surface.",
-    "string": "这座岛的暖意，暖得处处不对劲，像是贴着地皮底下压着一股热。",
+    "string": "这座岛的暖，处处都不对劲，像有一股热气紧贴在表面底下压着。",
     "status": "TranslationComplete",
     "form_id": "04000815|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -17965,7 +17965,7 @@
   },
   {
     "original": "I prefer environments that encourage temptation instead of pretending it doesn't exist.",
-    "string": "我更偏爱那种纵容诱惑的地方，而不是假装诱惑不存在的。",
+    "string": "我更偏爱纵容诱惑的地方，而不是假装诱惑不存在的地方。",
     "status": "TranslationComplete",
     "form_id": "04000818|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -18001,7 +18001,7 @@
   },
   {
     "original": "Ash is honest. It reveals what touches it, and what tries to hide.",
-    "string": "灰烬很诚实。谁碰过它、谁想躲，它都会显出来。",
+    "string": "灰烬很诚实。谁碰过它，谁想藏着，它都给你显出来。",
     "status": "TranslationComplete",
     "form_id": "0400081C|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -18019,7 +18019,7 @@
   },
   {
     "original": "The ground itself seems aware of my attention, responding as though it has been noticed.",
-    "string": "大地似乎察觉到我在看它，被注意到之后，它便回应起来。",
+    "string": "大地似乎察觉到我在留意它，像是知道自己被看见了，便回应起来。",
     "status": "TranslationComplete",
     "form_id": "0400081E|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -18037,7 +18037,7 @@
   },
   {
     "original": "Solstheim doesn't flinch when I arrive. That composure is... attractive.",
-    "string": "我到来时，索瑟海姆没有退缩。这份镇定……很诱人。",
+    "string": "我来的时候，索瑟海姆没有退缩。这份镇定……很诱人。",
     "status": "TranslationComplete",
     "form_id": "04000820|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -18073,7 +18073,7 @@
   },
   {
     "original": "The ash makes even stillness feel suggestive, as though nothing here is ever truly idle.",
-    "string": "灰烬让连静止都带上了意味，好像这儿的万物从不真正闲着。",
+    "string": "灰烬让连静止都透着一股意味，好像这儿没有一样东西是真正闲着的。",
     "status": "TranslationComplete",
     "form_id": "04000824|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -18091,7 +18091,7 @@
   },
   {
     "original": "I do nothing quickly here. It would be rude to rush something this attentive.",
-    "string": "我在这儿做什么都不急。对这么专注的地方动粗，可不太礼貌。",
+    "string": "我在这儿做什么都慢条斯理。对这么专注的地方，急匆匆的可太失礼了。",
     "status": "TranslationComplete",
     "form_id": "04000826|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -18109,7 +18109,7 @@
   },
   {
     "original": "I allow it to wonder what that might be, and how close it might come.",
-    "string": "我就让它自己去猜，那是什么，又能靠得多近。",
+    "string": "我就由着它去猜那是什么，又敢靠得多近。",
     "status": "TranslationComplete",
     "form_id": "04000828|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -18280,7 +18280,7 @@
   },
   {
     "original": "The Skaal bow to balance, not domination, and their survival reflects that choice.",
-    "string": "斯卡尔人向平衡低头，而不是向支配低头，他们能活下来，就是这份选择的证明。",
+    "string": "斯卡尔人敬的是平衡，不是支配；他们能活下来，正是这份选择的明证。",
     "status": "TranslationComplete",
     "form_id": "0400083C|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -18424,7 +18424,7 @@
   },
   {
     "original": "I see strength here, unpolished and deliberate, without the need for ornament.",
-    "string": "我在这里看见了力量，粗糙，却有主见，用不着任何装饰。",
+    "string": "我在这里看见了力量——粗糙，却有章法，用不着任何装饰。",
     "status": "TranslationComplete",
     "form_id": "0400084C|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -18469,7 +18469,7 @@
   },
   {
     "original": "They fear imbalance more than death. That is wisdom earned through survival.",
-    "string": "他们怕失衡胜过怕死。这是从活下来这件事里挣来的智慧。",
+    "string": "他们怕失衡胜过怕死。这是靠活下来挣来的智慧。",
     "status": "TranslationComplete",
     "form_id": "04000851|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -18721,7 +18721,7 @@
   },
   {
     "original": "There is power here that does not need to posture or threaten. It simply endures.",
-    "string": "这里有种力量，用不着摆姿态，也用不着威胁。它只是静静存在着。",
+    "string": "这里有种力量，用不着摆姿态，也用不着威胁。它只是静静地撑着。",
     "status": "TranslationComplete",
     "form_id": "04000887|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -18829,7 +18829,7 @@
   },
   {
     "original": "There is a serenity here that borders on defiance, refusing to be diminished.",
-    "string": "这里有一种宁静，近乎挑衅，不肯被削减半分。",
+    "string": "这里有一种近乎挑衅的宁静，怎么也不肯退让半分。",
     "status": "TranslationComplete",
     "form_id": "04000893|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -18838,7 +18838,7 @@
   },
   {
     "original": "I have known priests less devoted than these trees, and far louder about it.",
-    "string": "我见过的祭司，虔诚比不上这些树的没几个，嗓门比它们大的倒不少。",
+    "string": "我见过一些祭司，虔诚还不如这些树，嗓门倒比它们大得多。",
     "status": "TranslationComplete",
     "form_id": "04000894|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -18928,7 +18928,7 @@
   },
   {
     "original": "I have known exile. This place understands it intimately, without bitterness or apology.",
-    "string": "我尝过流放的滋味。这地方懂得很透，没有怨恨，也不说道歉。",
+    "string": "我尝过流放的滋味。这地方懂得很透，没有怨恨，也没有半分歉意。",
     "status": "TranslationComplete",
     "form_id": "0400089F|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -18982,7 +18982,7 @@
   },
   {
     "original": "Even immortality feels humbled here, measured against loss that endured longer than life.",
-    "string": "连永生在这里都显得低了头，跟那些比生命还长的失去一比，永生也不过如此。",
+    "string": "连永生在这里都得低头——跟那些比生命还要长久的失去一比，永生也算不了什么。",
     "status": "TranslationComplete",
     "form_id": "040008A5|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -19036,7 +19036,7 @@
   },
   {
     "original": "This is not abandonment. It is preservation through solitude and refusal.",
-    "string": "这不是遗弃，是用孤寂和拒绝守下来的保存。",
+    "string": "这不是遗弃，是靠孤寂和拒绝守下来的保存。",
     "status": "TranslationComplete",
     "form_id": "040008AB|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -19171,7 +19171,7 @@
   },
   {
     "original": "The biology of this region reflects evolution without ideology, which is exceedingly rare.",
-    "string": "这片区域的生态，演化里没掺意识形态，这非常少见。",
+    "string": "这片区域的生态演化，没掺进任何意识形态的东西，这非常少见。",
     "status": "TranslationComplete",
     "form_id": "040008BA|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -19279,7 +19279,7 @@
   },
   {
     "original": "Evolution here proceeded without predators rewriting outcomes for convenience.",
-    "string": "这里的演化没被掠食者为了省事改写结果。",
+    "string": "这里的演化一路走来，没有掠食者为了图方便去改写结果。",
     "status": "TranslationComplete",
     "form_id": "040008C6|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -19342,7 +19342,7 @@
   },
   {
     "original": "There are things here that hunt instinctively. I hunt deliberately.",
-    "string": "这里有些东西凭本能狩猎。我狩猎，是有意为之。",
+    "string": "这里有些东西凭本能狩猎。我狩猎，是动了心思的。",
     "status": "TranslationComplete",
     "form_id": "040008CD|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -19423,7 +19423,7 @@
   },
   {
     "original": "There are threats here that do not chase. They wait. I respect that discipline.",
-    "string": "这里有威胁从不追人。它们只是等。这份自律我敬重。",
+    "string": "这里有些威胁，从不追赶猎物。它们只是等。这份自律，我敬重。",
     "status": "TranslationComplete",
     "form_id": "040008D6|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -19486,7 +19486,7 @@
   },
   {
     "original": "I do not feel threatened here. I feel evaluated.",
-    "string": "我在这儿不觉得被威胁。我觉得被评估。",
+    "string": "我在这儿没觉得受到威胁，倒觉得自己在被掂量。",
     "status": "TranslationComplete",
     "form_id": "040008DD|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -19522,7 +19522,7 @@
   },
   {
     "original": "There are things in this place that would test even me. That is... refreshing.",
-    "string": "这里有连我都想试一试的东西。这……让人精神一振。",
+    "string": "这里有连我都能考验一番的东西。这……真让人精神一振。",
     "status": "TranslationComplete",
     "form_id": "040008E1|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -19540,7 +19540,7 @@
   },
   {
     "original": "This land endures because its predators understand restraint better than hunger.",
-    "string": "这片土地能延续，是因为这里的掠食者懂克制，胜过懂饥饿。",
+    "string": "这片土地能延续，是因为这里的掠食者，比起饥饿，更懂得克制。",
     "status": "TranslationComplete",
     "form_id": "040008E3|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -19639,7 +19639,7 @@
   },
   {
     "original": "The Vale does not reject life outright. It simply demands worthiness without explanation.",
-    "string": "遗忘山谷并不一概拒绝生命。它只是不解释地要求你配得上。",
+    "string": "遗忘山谷并不一概拒绝生命。它只是要你配得上，却从不解释。",
     "status": "TranslationComplete",
     "form_id": "040008EE|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -19666,7 +19666,7 @@
   },
   {
     "original": "The snow reflects light the way a composed smile hides intention beneath civility.",
-    "string": "雪映着光，就像一张镇定的笑，在礼貌底下藏着心思。",
+    "string": "雪映着光，宛如一抹镇定的笑，在礼貌底下藏着心思。",
     "status": "TranslationComplete",
     "form_id": "040008F1|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -19711,7 +19711,7 @@
   },
   {
     "original": "The Vale does not rush decay. It savors it with discipline.",
-    "string": "遗忘山谷不急着腐朽。它带着分寸，细细品味。",
+    "string": "遗忘山谷不急着腐朽。它守着分寸，慢慢品味这个过程。",
     "status": "TranslationComplete",
     "form_id": "040008F6|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -19747,7 +19747,7 @@
   },
   {
     "original": "This place feels aware of its own lethality, and wears it tastefully.",
-    "string": "这地方知道自己的致命，也把这份致命用得很有品位。",
+    "string": "这地方清楚自己有多致命，还把这份致命穿得很有品位。",
     "status": "TranslationComplete",
     "form_id": "040008FA|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -19774,7 +19774,7 @@
   },
   {
     "original": "This cave feels like a throat waiting patiently to swallow something careless, and I do hope it finds the flavor disappointing.",
-    "string": "这座洞穴像一张喉咙，耐心等着吞下哪个粗心的人，我倒真希望它尝着觉得没滋味。",
+    "string": "这座洞穴像一条喉咙，耐心等着吞下哪个粗心的人，我倒真希望它尝着觉得没滋味。",
     "status": "TranslationComplete",
     "form_id": "040008FE|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -19900,7 +19900,7 @@
   },
   {
     "original": "The silence here does not rest; it coils gently, like something enjoying restraint.",
-    "string": "这里的寂静没在休息，它轻轻盘起来，像很享受克制的东西。",
+    "string": "这里的寂静不在歇息，它轻轻蜷着，像有什么东西在享受这份克制。",
     "status": "TranslationComplete",
     "form_id": "0400090C|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -19936,7 +19936,7 @@
   },
   {
     "original": "I suspect something watches from just beyond certainty, deciding whether we are worth the effort.",
-    "string": "我怀疑有什么就在看得清的地方之外盯着，掂量我们值不值得动手。",
+    "string": "我疑心有什么就藏在似有若无的地方盯着，掂量我们值不值得它费这份劲。",
     "status": "TranslationComplete",
     "form_id": "04000910|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -19981,7 +19981,7 @@
   },
   {
     "original": "I prefer corridors that demand awareness; inattentiveness is so fragile.",
-    "string": "我喜欢要人时刻留神的廊道；走神太容易碎了。",
+    "string": "我喜欢逼人时刻留神的廊道；一走神，可就太脆了。",
     "status": "TranslationComplete",
     "form_id": "04000915|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20017,7 +20017,7 @@
   },
   {
     "original": "Weakness echoes loudly here. It would be wise not to contribute.",
-    "string": "软弱在这里回声很大。最好别跟着添乱。",
+    "string": "软弱在这儿回声很大。别去添那一份，才是明智。",
     "status": "TranslationComplete",
     "form_id": "04000919|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20053,7 +20053,7 @@
   },
   {
     "original": "I sense movement that expects surprise. It will be terribly disappointed.",
-    "string": "我感觉到有动静，以为能偷袭。它会非常失望的。",
+    "string": "我察觉有东西想打我们个措手不及。它会大失所望的。",
     "status": "TranslationComplete",
     "form_id": "0400091D|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20089,7 +20089,7 @@
   },
   {
     "original": "I move more slowly here. Anticipation improves the experience for everyone involved.",
-    "string": "我在这儿走得更慢。期待感能让每个参与者都更享受。",
+    "string": "我在这儿走得更慢。有了期待，参与的个个都更受用。",
     "status": "TranslationComplete",
     "form_id": "04000921|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20152,7 +20152,7 @@
   },
   {
     "original": "Darkfall feels transitional, as though something waits beyond the threshold with patience.",
-    "string": "暗瀑洞穴像一处过道，像有什么在门槛外耐心等着。",
+    "string": "暗瀑洞穴像一段过渡，像有什么在门槛那头耐心等着。",
     "status": "TranslationComplete",
     "form_id": "04000928|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20179,7 +20179,7 @@
   },
   {
     "original": "This cave smells of evolution through cruelty, which is terribly efficient.",
-    "string": "这座洞穴闻着是残酷里演化出来的味道，效率高得惊人。",
+    "string": "这座洞穴闻起来，是一股靠残忍演化出来的味道，效率高得吓人。",
     "status": "TranslationComplete",
     "form_id": "0400092B|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20224,7 +20224,7 @@
   },
   {
     "original": "[whisper] We are sneaking. I assume this is intentional and not a personal challenge.",
-    "string": "（低语） 我们在潜行。我就当这是故意的，不是在给我出难题。",
+    "string": "（低语）我们在潜行。我就当这是故意的，不是在给我出难题。",
     "status": "TranslationComplete",
     "form_id": "04000932|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20233,7 +20233,7 @@
   },
   {
     "original": "[whisper] If this is a test of patience, you are winning.",
-    "string": "（低语） 要是这是在考验耐心，你赢了。",
+    "string": "（低语）要是这是在考验耐心，你赢了。",
     "status": "TranslationComplete",
     "form_id": "04000936|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20242,7 +20242,7 @@
   },
   {
     "original": "[whisper] You know we could simply walk, yes? I'm asking academically.",
-    "string": "（低语） 你知道我们其实可以直接走过去吧？我纯粹是问问。",
+    "string": "（低语）你知道我们其实可以直接走过去吧？我纯粹是问问。",
     "status": "TranslationComplete",
     "form_id": "04000935|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20251,7 +20251,7 @@
   },
   {
     "original": "[whisper] Ah. Stealth again. I see we've chosen this personality today.",
-    "string": "（低语） 啊，又潜行。看来我们今天选的是这种性子。",
+    "string": "（低语）啊，又潜行。看来我们今天选的是这种性子。",
     "status": "TranslationComplete",
     "form_id": "04000934|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20260,7 +20260,7 @@
   },
   {
     "original": "[whisper] We are unseen. Tragically, also unproductive.",
-    "string": "（低语） 没人看见我们。可惜的是，也什么都没做成。",
+    "string": "（低语）没人看见我们。可惜的是，也什么都没做成。",
     "status": "TranslationComplete",
     "form_id": "04000933|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20269,7 +20269,7 @@
   },
   {
     "original": "[whisper] I have survived centuries. This crouch may be my undoing.",
-    "string": "（低语） 我活了几百年，这蹲姿怕是要了我的命。",
+    "string": "（低语）我活了几百年，这蹲姿怕是要了我的命。",
     "status": "TranslationComplete",
     "form_id": "04000937|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20278,7 +20278,7 @@
   },
   {
     "original": "[whisper] Are we hiding from something, or from responsibility?",
-    "string": "（低语） 我们是在躲什么东西，还是在躲责任？",
+    "string": "（低语）我们是在躲什么东西，还是在躲责任？",
     "status": "TranslationComplete",
     "form_id": "04000938|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20287,7 +20287,7 @@
   },
   {
     "original": "[whisper] If nothing is watching us, this is deeply ironic.",
-    "string": "（低语） 要是根本没东西在看我们，那就太讽刺了。",
+    "string": "（低语）要是根本没东西在看我们，那就太讽刺了。",
     "status": "TranslationComplete",
     "form_id": "04000939|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20296,7 +20296,7 @@
   },
   {
     "original": "[whisper] I admire your commitment to moving nowhere very carefully.",
-    "string": "（低语） 我佩服你，这么小心地原地不动。",
+    "string": "（低语）我佩服你，这么小心地原地不动。",
     "status": "TranslationComplete",
     "form_id": "0400093A|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20305,7 +20305,7 @@
   },
   {
     "original": "[whisper] Should I pretend this is necessary, or would honesty hurt more?",
-    "string": "（低语） 我该假装这很有必要，还是说实话更伤人？",
+    "string": "（低语）我该假装这很有必要，还是说实话更伤人？",
     "status": "TranslationComplete",
     "form_id": "0400093B|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20314,7 +20314,7 @@
   },
   {
     "original": "[whisper] You are being extremely stealthy. Congratulations. We have achieved nothing.",
-    "string": "（低语） 你潜行得可真够小心。恭喜，我们什么也没干成。",
+    "string": "（低语）你潜行得可真够小心。恭喜，我们什么也没干成。",
     "status": "TranslationComplete",
     "form_id": "0400093C|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20323,7 +20323,7 @@
   },
   {
     "original": "[whisper] At this pace, eternity feels optimistic.",
-    "string": "（低语） 照这个速度，永生都显得太乐观。",
+    "string": "（低语）照这个速度，永生都显得太乐观。",
     "status": "TranslationComplete",
     "form_id": "0400093D|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20332,7 +20332,7 @@
   },
   {
     "original": "[whisper] I assume danger is imminent. It must be, given this effort.",
-    "string": "（低语） 我就当危险马上就到。费了这么大劲，不来都说不过去。",
+    "string": "（低语）我就当危险马上就到。费了这么大劲，不来都说不过去。",
     "status": "TranslationComplete",
     "form_id": "0400093E|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20341,7 +20341,7 @@
   },
   {
     "original": "[whisper] We are hidden. From whom remains unclear.",
-    "string": "（低语） 我们藏得很好，就是不知道在躲谁。",
+    "string": "（低语）我们藏得很好，就是不知道在躲谁。",
     "status": "TranslationComplete",
     "form_id": "0400093F|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20350,7 +20350,7 @@
   },
   {
     "original": "[whisper] I could clear this area in seconds. But no, please, continue.",
-    "string": "（低语） 我几秒就能清掉这一片。不过不用，请继续。",
+    "string": "（低语）我几秒就能清掉这一片。不过不用，请继续。",
     "status": "TranslationComplete",
     "form_id": "04000940|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20359,7 +20359,7 @@
   },
   {
     "original": "[whisper] You crouch with such purpose. It's almost convincing.",
-    "string": "（低语） 你蹲得这么有目的，差点就让人信了。",
+    "string": "（低语）你蹲得这么煞有介事，差点就让人信了。",
     "status": "TranslationComplete",
     "form_id": "04000941|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20368,7 +20368,7 @@
   },
   {
     "original": "[whisper] Are we sneaking toward something, or just emotionally?",
-    "string": "（低语） 我们是在朝什么潜行，还是只是在情绪上躲一躲？",
+    "string": "（低语）我们是在朝什么潜行，还是只是在情绪上躲一躲？",
     "status": "TranslationComplete",
     "form_id": "04000942|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20377,7 +20377,7 @@
   },
   {
     "original": "[whisper] I trust you have a reason. I do not require it to make sense.",
-    "string": "（低语） 我相信你自有理由，也不需要这理由讲得通。",
+    "string": "（低语）我相信你自有理由，也不需要这理由讲得通。",
     "status": "TranslationComplete",
     "form_id": "04000943|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20386,7 +20386,7 @@
   },
   {
     "original": "[whisper] If this is your idea of strategy, I have questions.",
-    "string": "（低语） 要是这就是你心里的策略，我有几个问题。",
+    "string": "（低语）要是这就是你心里的策略，我有几个问题。",
     "status": "TranslationComplete",
     "form_id": "04000944|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20395,7 +20395,7 @@
   },
   {
     "original": "[whisper] We are very quiet. Proud of us.",
-    "string": "（低语） 我们可安静了。真替我们骄傲。",
+    "string": "（低语）我们可安静了。真替我们骄傲。",
     "status": "TranslationComplete",
     "form_id": "04000945|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20404,7 +20404,7 @@
   },
   {
     "original": "[whisper] I feel invisible. Underutilized, but invisible.",
-    "string": "（低语） 我觉得自己隐形了。没被用上，但确实隐形。",
+    "string": "（低语）我觉得自己隐形了。没被用上，但确实隐形。",
     "status": "TranslationComplete",
     "form_id": "04000946|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20413,7 +20413,7 @@
   },
   {
     "original": "[whisper] You do realize I can turn into mist, yes? This is adorable by comparison.",
-    "string": "（低语） 你知道我能化成雾吧？跟那比起来，这可爱得很。",
+    "string": "（低语）你知道我能化成雾吧？跟那比起来，这可爱得很。",
     "status": "TranslationComplete",
     "form_id": "04000947|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20422,7 +20422,7 @@
   },
   {
     "original": "[whisper] We could be anywhere by now. Instead, we are here. Slowly.",
-    "string": "（低语） 这会儿我们本该早到别处了。结果却在这儿，慢慢地挪。",
+    "string": "（低语）这会儿我们本该早到别处了。结果却在这儿，慢慢地挪。",
     "status": "TranslationComplete",
     "form_id": "04000948|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20431,7 +20431,7 @@
   },
   {
     "original": "[whisper] I am humoring you. Deeply.",
-    "string": "（低语） 我在迁就你。非常迁就。",
+    "string": "（低语）我在迁就你。非常迁就。",
     "status": "TranslationComplete",
     "form_id": "04000949|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20440,7 +20440,7 @@
   },
   {
     "original": "[whisper] If this is a ritual, I was not informed.",
-    "string": "（低语） 要是这是什么仪式，可没人通知我。",
+    "string": "（低语）要是这是什么仪式，可没人通知我。",
     "status": "TranslationComplete",
     "form_id": "0400094A|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20449,7 +20449,7 @@
   },
   {
     "original": "[whisper] Nothing has noticed us. Including opportunity.",
-    "string": "（低语） 什么也没注意到我们。连机会都没注意到。",
+    "string": "（低语）什么也没注意到我们。连机会都没注意到。",
     "status": "TranslationComplete",
     "form_id": "0400094B|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20458,7 +20458,7 @@
   },
   {
     "original": "[whisper] You sneak like someone who expects applause at the end.",
-    "string": "（低语） 你潜行的样子，像等着最后有人鼓掌。",
+    "string": "（低语）你潜行的样子，像等着最后有人鼓掌。",
     "status": "TranslationComplete",
     "form_id": "0400094C|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20467,7 +20467,7 @@
   },
   {
     "original": "[whisper] Should I gasp dramatically, or maintain dignity?",
-    "string": "（低语） 我该夸张地倒吸一口气，还是保持体面？",
+    "string": "（低语）我该夸张地倒吸一口气，还是保持体面？",
     "status": "TranslationComplete",
     "form_id": "0400094D|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20476,7 +20476,7 @@
   },
   {
     "original": "[whisper] This feels less like stealth and more like commitment issues.",
-    "string": "（低语） 这不像潜行，更像拿不定主意。",
+    "string": "（低语）这不像潜行，更像拿不定主意。",
     "status": "TranslationComplete",
     "form_id": "0400094E|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20485,7 +20485,7 @@
   },
   {
     "original": "[whisper] We are ghosts. Very bored ghosts.",
-    "string": "（低语） 我们是鬼魂。无聊透顶的鬼魂。",
+    "string": "（低语）我们是鬼魂。无聊透顶的鬼魂。",
     "status": "TranslationComplete",
     "form_id": "0400094F|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20494,7 +20494,7 @@
   },
   {
     "original": "[whisper] Are you waiting for something to happen, or hoping it won't?",
-    "string": "（低语） 你是在等什么发生，还是盼着它别发生？",
+    "string": "（低语）你是在等什么发生，还是盼着它别发生？",
     "status": "TranslationComplete",
     "form_id": "04000950|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20503,7 +20503,7 @@
   },
   {
     "original": "[whisper] I admire the confidence required to crouch this long.",
-    "string": "（低语） 我佩服能蹲这么久的那份自信。",
+    "string": "（低语）我佩服能蹲这么久的那份自信。",
     "status": "TranslationComplete",
     "form_id": "04000951|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20512,7 +20512,7 @@
   },
   {
     "original": "[whisper] If danger appears now, it will be confused.",
-    "string": "（低语） 要是危险现在冒出来，它大概会一头雾水。",
+    "string": "（低语）要是危险现在冒出来，它大概会一头雾水。",
     "status": "TranslationComplete",
     "form_id": "04000952|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20521,7 +20521,7 @@
   },
   {
     "original": "[whisper] You're doing wonderfully. Nothing knows we exist. Including progress.",
-    "string": "（低语） 你干得漂亮极了。没人知道我们存在，连进展也不知道。",
+    "string": "（低语）你干得漂亮极了。没人知道我们存在，连进展也不知道。",
     "status": "TranslationComplete",
     "form_id": "04000953|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20530,7 +20530,7 @@
   },
   {
     "original": "[whisper] I could clear my throat loudly. I won't.",
-    "string": "（低语） 我可以大声清一下嗓子。我不会的。",
+    "string": "（低语）我可以大声清一下嗓子。我不会的。",
     "status": "TranslationComplete",
     "form_id": "04000954|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20539,7 +20539,7 @@
   },
   {
     "original": "[whisper] This is either brilliant or unnecessary. I await evidence.",
-    "string": "（低语） 这要么是绝顶聪明，要么纯属多余。我等证据。",
+    "string": "（低语）这要么是绝顶聪明，要么纯属多余。我等证据。",
     "status": "TranslationComplete",
     "form_id": "04000955|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20548,7 +20548,7 @@
   },
   {
     "original": "[whisper] We have mastered the art of not being anywhere important.",
-    "string": "（低语） 我们精通了一门本事：不在任何要紧的地方。",
+    "string": "（低语）我们精通了一门本事：不在任何要紧的地方。",
     "status": "TranslationComplete",
     "form_id": "04000956|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20557,7 +20557,7 @@
   },
   {
     "original": "[whisper] I feel like a very old vampire playing along.",
-    "string": "（低语） 我觉得自己像个老得不像话的吸血鬼，在陪你玩。",
+    "string": "（低语）我觉得自己像个老得不像话的吸血鬼，在陪你玩。",
     "status": "TranslationComplete",
     "form_id": "04000957|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20566,7 +20566,7 @@
   },
   {
     "original": "[whisper] You sneak with conviction. Results remain theoretical.",
-    "string": "（低语） 你潜行得满怀信念。成果还停留在理论上。",
+    "string": "（低语）你潜行得满怀信念。成果还停留在理论上。",
     "status": "TranslationComplete",
     "form_id": "04000958|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20575,7 +20575,7 @@
   },
   {
     "original": "[whisper] I assume this ends in something dramatic. Eventually.",
-    "string": "（低语） 我就当最后会有什么戏剧性的事发生。迟早。",
+    "string": "（低语）我就当最后会有什么戏剧性的事发生。迟早。",
     "status": "TranslationComplete",
     "form_id": "04000959|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20584,7 +20584,7 @@
   },
   {
     "original": "[whisper] If stealth were currency, we'd be wealthy and still lost.",
-    "string": "（低语） 要是潜行能当钱花，我们早就富了，也照样迷路。",
+    "string": "（低语）要是潜行能当钱花，我们早就富了，也照样迷路。",
     "status": "TranslationComplete",
     "form_id": "0400095A|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20593,7 +20593,7 @@
   },
   {
     "original": "[whisper] I am trusting you know why we're doing this. Bold of me.",
-    "string": "（低语） 我信你知道我们为什么要这么干。我胆子真大。",
+    "string": "（低语）我信你知道我们为什么要这么干。我胆子真大。",
     "status": "TranslationComplete",
     "form_id": "0400095B|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20602,7 +20602,7 @@
   },
   {
     "original": "[whisper] This is the quietest standstill I've ever experienced.",
-    "string": "（低语） 这是我经历过最安静的原地踏步。",
+    "string": "（低语）这是我经历过最安静的原地踏步。",
     "status": "TranslationComplete",
     "form_id": "0400095C|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20872,7 +20872,7 @@
   },
   {
     "original": "[whisper] We are unseen. Let's keep it amusingly one-sided.",
-    "string": "（低语）没人察觉我们。就让这场单方面的戏继续好玩下去。",
+    "string": "（低语）没人察觉我们。就让它继续这么单方面地有意思吧。",
     "status": "TranslationComplete",
     "form_id": "0400097A|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20899,7 +20899,7 @@
   },
   {
     "original": "[whisper] Your stealth is adequate. Your awareness must improve.",
-    "string": "（低语）你的潜行还过得去，警觉得再练练。",
+    "string": "（低语）你的潜行还过得去，警觉性还得再练。",
     "status": "TranslationComplete",
     "form_id": "0400097D|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -20926,7 +20926,7 @@
   },
   {
     "original": "[whisper] Stay quiet. I'm deciding who dies first if it comes to that.",
-    "string": "（低语）安静。真到那一步，我在决定谁先死。",
+    "string": "（低语）安静。真到那一步，谁先死由我说了算。",
     "status": "TranslationComplete",
     "form_id": "04000980|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -21025,7 +21025,7 @@
   },
   {
     "original": "[whisper] I am watching you and everything else. Relax.",
-    "string": "（低语）我在看着你，也看着别的所有东西。放松。",
+    "string": "（低语）我在看着你，也在看着其他一切。放松。",
     "status": "TranslationComplete",
     "form_id": "0400098B|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -21061,7 +21061,7 @@
   },
   {
     "original": "[whisper] You're doing well. Don't let that encourage mistakes.",
-    "string": "（低语）你做得不错。别因此招来失误。",
+    "string": "（低语）你做得不错。别因为这就大意犯错。",
     "status": "TranslationComplete",
     "form_id": "0400098F|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -21187,7 +21187,7 @@
   },
   {
     "original": "Please steady yourself. I would hate for your instability to become the only consistent trait you possess.",
-    "string": "请站稳。我可不想让你的站不稳，成为你唯一稳定的特质。",
+    "string": "请站稳。我可不想你唯一稳得住的地方，就是站不稳。",
     "status": "TranslationComplete",
     "form_id": "0400099A|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -21205,7 +21205,7 @@
   },
   {
     "original": "You've announced your presence. Regrettably, you have not justified it.",
-    "string": "你宣告了自己的存在。遗憾的是，你还没证明它有什么道理。",
+    "string": "你确实让人看见你了，可惜还没证明自己配得上这份注意。",
     "status": "TranslationComplete",
     "form_id": "04000998|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -21223,7 +21223,7 @@
   },
   {
     "original": "Mind your footing. Repetition of incompetence grows tedious quickly.",
-    "string": "脚下站稳。无能一而再地来，很快就会让人厌烦。",
+    "string": "脚下站稳。一而再地犯蠢，很快就会让人厌烦。",
     "status": "TranslationComplete",
     "form_id": "040009A2|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -21241,7 +21241,7 @@
   },
   {
     "original": "Step back now. Curiosity should never look like desperation in motion.",
-    "string": "现在退后。好奇不该看起来像饿得慌。",
+    "string": "现在退后。好奇，不该看着像饿得慌还急着扑上来。",
     "status": "TranslationComplete",
     "form_id": "040009A4|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -21529,7 +21529,7 @@
   },
   {
     "original": "Markarth feels like the quiet aftermath of Kerungerstyn once the rides stopped.",
-    "string": "马卡斯城就像游乐设施停下后、安静下来的克伦格斯廷。",
+    "string": "马卡斯城就像克伦格斯廷游乐设施停转后、安静下来的余韵。",
     "status": "TranslationComplete",
     "form_id": "040009C5|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -21547,7 +21547,7 @@
   },
   {
     "original": "The way Markarth looms overhead reminds me of Kerungerstyn's towering machinery.",
-    "string": "马卡斯城高高压在头顶的样子，让我想起克伦格斯廷那些高耸的机械。",
+    "string": "马卡斯城高高压在头顶的架势，让我想起克伦格斯廷那些高耸的机械。",
     "status": "TranslationComplete",
     "form_id": "040009C7|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -21601,7 +21601,7 @@
   },
   {
     "original": "Markarth has the same heavy anticipation Kerungerstyn had while waiting for the Dwemer Coaster to start.",
-    "string": "马卡斯城那股沉甸甸的期待，就像当初等着锻莫过山车启动时的克伦格斯廷。",
+    "string": "马卡斯城那种沉甸甸的期待，就像当初在克伦格斯廷等着锻莫过山车启动时一样。",
     "status": "TranslationComplete",
     "form_id": "040009CD|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -21790,7 +21790,7 @@
   },
   {
     "original": "The Dwemer Coaster within Kerungerstyn was a remarkable feat of tonal engineering.",
-    "string": "克伦格斯廷里的锻莫过山车，是音律工程学上了不起的成就。",
+    "string": "克伦格斯廷里的锻莫过山车，堪称音律工程的一大杰作。",
     "status": "TranslationComplete",
     "form_id": "040009E3|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -21853,7 +21853,7 @@
   },
   {
     "original": "I found Kerungerstyn intellectually stimulating, if physically alarming.",
-    "string": "哪怕肉身处处涉险，我也觉得克伦格斯廷在智识上很让人着迷。",
+    "string": "哪怕身子处处有惊险，我也觉得克伦格斯廷在智识上很让人着迷。",
     "status": "TranslationComplete",
     "form_id": "040009EA|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -21898,7 +21898,7 @@
   },
   {
     "original": "Yes, that just happened. Adjust accordingly.",
-    "string": "对，刚才那就是发生了。自己慢慢消化吧。",
+    "string": "对，刚才的事就那么发生了。自己调整调整吧。",
     "status": "TranslationComplete",
     "form_id": "040009F3|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -22114,7 +22114,7 @@
   },
   {
     "original": "Riverwood hums with sawmills now, yet Riverwood once hummed with Dragon Cult devotion, and some of that devotion still circulates in Riverwood's bloo",
-    "string": "河木镇如今响着锯木厂的声音，可从前的河木镇，满是拜龙教的虔敬，那份虔诚至今还在河木镇的血脉里流淌。",
+    "string": "河木镇如今满是锯木厂的嗡嗡声，可从前的河木镇，满是对拜龙教的虔敬，那份虔诚至今还在河木镇的血脉里流淌。",
     "status": "TranslationComplete",
     "form_id": "04000A0F|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -22141,7 +22141,7 @@
   },
   {
     "original": "Riverwood stands taller now, but Riverwood's foundations were laid when Dragon Cult loyalty was not optional.",
-    "string": "河木镇如今更高大了，可它的地基，是当年拜龙教的忠诚别无选择时打下的。",
+    "string": "河木镇如今更高大了，可它的地基，是在拜龙教容不得你不忠的年代打下的。",
     "status": "TranslationComplete",
     "form_id": "04000A11|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -22159,7 +22159,7 @@
   },
   {
     "original": "Riverwood believes itself peaceful, yet Riverwood once measured peace between wingbeats and whispered Dragon Cult hymns.",
-    "string": "河木镇自认平和，可从前的河木镇，安宁是算在巨龙振翅的间隙里，夹在拜龙教的低吟圣歌中，一点点撑着的。",
+    "string": "河木镇自认平和，可从前的河木镇，安宁是按巨龙振翅的间隙来算的，夹在拜龙教的低吟圣歌里。",
     "status": "TranslationComplete",
     "form_id": "04000A14|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -22168,7 +22168,7 @@
   },
   {
     "original": "The forests around Riverwood seem gentle now, though they once concealed Dragon Cult shrines tended by steady hands.",
-    "string": "河木镇周围的林子如今看着温和，可从前，林里藏着拜龙教的神龛，有人稳稳地、细心地照看着。",
+    "string": "河木镇周围的林子如今看着温和，可从前，林里藏着拜龙教的神龛，有人稳稳当当地照看着。",
     "status": "TranslationComplete",
     "form_id": "04000A15|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -22213,7 +22213,7 @@
   },
   {
     "original": "When dragons return to Riverwood's skies, most flinch - but a few stand straighter, as if remembering their place.",
-    "string": "巨龙重新回到河木镇的天空时，多数人缩了回去，可少数人反倒站得更直，像是想起了自己该站的位置。",
+    "string": "巨龙重新回到河木镇的天空时，多数人往后一缩，可少数人反倒站得更直，像是记起了自己该站的位置。",
     "status": "TranslationComplete",
     "form_id": "04000A1A|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -22249,7 +22249,7 @@
   },
   {
     "original": "Riverwood now debates politics in taverns, though some voices defend dragon rule with unsettling ease.",
-    "string": "如今河木镇的人在酒馆里议论政事，可仍有些声音，替巨龙统治说话说得轻描淡写，听着让人不安。",
+    "string": "如今河木镇的人在酒馆里议论政事，可仍有些声音，为巨龙统治辩护时轻描淡写，听着让人心里发毛。",
     "status": "TranslationComplete",
     "form_id": "04000A1E|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -22276,7 +22276,7 @@
   },
   {
     "original": "When a dragon lands near Riverwood, most step back, but Riverwood always offers one soul who steps forward without fear.",
-    "string": "巨龙落在河木镇附近时，多数人慌忙后退，可河木镇总有一个灵魂，毫无惧色地往前站。",
+    "string": "巨龙落在河木镇附近时，多数人慌忙后退，可河木镇总有一个人，毫无惧色地往前站。",
     "status": "TranslationComplete",
     "form_id": "04000A21|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -22294,7 +22294,7 @@
   },
   {
     "original": "The sky above Riverwood feels wider now, yet some in Riverwood still look upward with something like longing.",
-    "string": "河木镇头顶的天空如今显得更开阔了，可还是有些人抬头时，眼里带着近乎渴望的东西。",
+    "string": "河木镇头顶的天空如今显得更开阔了，可还是有些人抬头时，眼里像怀着某种渴望。",
     "status": "TranslationComplete",
     "form_id": "04000A23|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -22330,7 +22330,7 @@
   },
   {
     "original": "Riverwood endures beneath memory now, but beneath memory lies draconic inheritance, and inheritance does not dissolve.",
-    "string": "如今的河木镇活在记忆底下，而记忆深处是龙族的传承——传承是不会消散的。",
+    "string": "如今的河木镇被记忆压着过活，而记忆深处是龙族的传承——传承是不会消散的。",
     "status": "TranslationComplete",
     "form_id": "04000A27|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -22348,7 +22348,7 @@
   },
   {
     "original": "Sven carries the sort of romantic admiration that once fed the Dragon Cult; he would call it poetry before he called it loyalty.",
-    "string": "斯万身上那种浪漫的仰慕，正是当年喂养拜龙教的东西；他会先管它叫诗意，才轮得到忠诚。",
+    "string": "斯万身上那种浪漫的仰慕，正是当年喂养拜龙教的东西；他宁愿叫它诗意，也不会叫它忠诚。",
     "status": "TranslationComplete",
     "form_id": "04000BEA|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -22366,7 +22366,7 @@
   },
   {
     "original": "If a dragon spoke kindly in Riverwood's square, a few would listen not with fear, but with recognition.",
-    "string": "要是有条巨龙在河木镇的广场上和气地开口，少数人不会害怕，反而会觉得说到了心里。",
+    "string": "要是有条巨龙在河木镇的广场上和气地开口，少数人不会害怕，反倒像认出了什么。",
     "status": "TranslationComplete",
     "form_id": "04000BEC|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -22483,7 +22483,7 @@
   },
   {
     "original": "Rorikstead rises because Rorik rises, and there is something disturbingly graceful in that repetition.",
-    "string": "洛利克镇随着洛利克的再度起身而崛起，这种反复里有一种让人不安的优雅。",
+    "string": "洛利克重新站起，洛利克镇也跟着兴旺；这种反复里透着一种让人不安的优雅。",
     "status": "TranslationComplete",
     "form_id": "04000A32|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -22537,7 +22537,7 @@
   },
   {
     "original": "Rorikstead survives because Rorik survives, and survival for Rorik is never optional.",
-    "string": "洛利克镇靠洛利克活着才活着，而活下去对洛利克来说从来不是可选项。",
+    "string": "洛利克镇能活下来，全靠洛利克活着；而活着对洛利克来说，从来由不得他选。",
     "status": "TranslationComplete",
     "form_id": "04000A38|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -22609,7 +22609,7 @@
   },
   {
     "original": "Rorikstead never dies completely, and such persistence is either grace or cruelty refined.",
-    "string": "洛利克镇从不彻底消亡，这种韧劲要么是恩典，要么是提炼过的残忍。",
+    "string": "洛利克镇从不彻底消亡，这种韧劲要么是恩典，要么是精心打磨的残酷。",
     "status": "TranslationComplete",
     "form_id": "04000A40|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -22636,7 +22636,7 @@
   },
   {
     "original": "Karthwasten once changed hands with the seasons; now it changes through uneasy conversation.",
-    "string": "卡斯威斯腾过去随季节换主人，如今靠不安的谈判换来一点变化。",
+    "string": "卡斯威斯腾过去随季节换主人，如今靠提心吊胆的谈判易主。",
     "status": "TranslationComplete",
     "form_id": "04000A47|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -22735,7 +22735,7 @@
   },
   {
     "original": "The Reach remembers every slight, and Karthwasten bore many.",
-    "string": "瑞驰领每一笔轻慢都记着，而卡斯威斯腾受得太多了。",
+    "string": "瑞驰领每一笔旧账都记着，而卡斯威斯腾挨过的太多了。",
     "status": "TranslationComplete",
     "form_id": "04000A4F|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -22762,7 +22762,7 @@
   },
   {
     "original": "Where once axes settled disputes in Karthwasten, now words attempt the same.",
-    "string": "以前卡斯威斯腾的纠纷靠斧头了断，如今轮到言语来试了。",
+    "string": "以前卡斯威斯腾的纠纷靠斧头了断，如今改用言语来试试。",
     "status": "TranslationComplete",
     "form_id": "04000A52|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -22879,7 +22879,7 @@
   },
   {
     "original": "In the First Era, Ivarstead fed holds; in the Fourth, it feeds contemplation.",
-    "string": "第一纪元，伊瓦尔镇养着各领的人；第四纪元，它养着人的思绪。",
+    "string": "第一纪元，伊瓦尔镇供着各领的口粮；第四纪元，它供着人的沉思。",
     "status": "TranslationComplete",
     "form_id": "04000A5F|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -22933,7 +22933,7 @@
   },
   {
     "original": "First Era Ivarstead was tied to Whiterun's politics; Fourth Era Ivarstead is tied to High Hrothgar's shadow.",
-    "string": "第一纪元的伊瓦尔镇靠着白漫领的政治活着；第四纪元的伊瓦尔镇活在霍斯加修道院的影子里。",
+    "string": "第一纪元的伊瓦尔镇绑在白漫的政治上；第四纪元的伊瓦尔镇活在霍斯加修道院的影子里。",
     "status": "TranslationComplete",
     "form_id": "04000A66|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -22978,7 +22978,7 @@
   },
   {
     "original": "Before the Steps were carved, Ivarstead had no grand spiritual burden.",
-    "string": "阶梯还没凿的时候，伊瓦尔镇没背过这么重的精神担子。",
+    "string": "阶梯还没凿的时候，伊瓦尔镇不必背什么沉重的精神担子。",
     "status": "TranslationComplete",
     "form_id": "04000A6B|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -23050,7 +23050,7 @@
   },
   {
     "original": "The town that buried Geirmund was wary; the town beneath High Hrothgar is patient.",
-    "string": "埋葬格尔蒙德的小镇满心戒备；霍斯加修道院下的小镇满心耐心。",
+    "string": "埋葬格尔蒙德的小镇满心戒备；霍斯加修道院下的小镇却有的是耐心。",
     "status": "TranslationComplete",
     "form_id": "04000A73|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -23095,7 +23095,7 @@
   },
   {
     "original": "In the First Era, Dragon Bridge marked the northern edge of skies dragons learned not to trespass.",
-    "string": "第一纪元，龙桥镇划出了巨龙不敢越过的北边天界。",
+    "string": "第一纪元，龙桥镇划出了巨龙不敢越过的北边天际。",
     "status": "TranslationComplete",
     "form_id": "04000A79|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -23113,7 +23113,7 @@
   },
   {
     "original": "Dragon Bridge once symbolized defiance against scaled dominion; now it symbolizes Imperial logistics.",
-    "string": "龙桥镇曾经是对鳞甲霸主的一种反抗，如今却成了帝国补给线上的一个点。",
+    "string": "龙桥镇曾经是抗拒鳞甲霸主统治的象征，如今却成了帝国补给线上的一个点。",
     "status": "TranslationComplete",
     "form_id": "04000A7B|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -23257,7 +23257,7 @@
   },
   {
     "original": "The Fourth Era sees Dragon Bridge as infrastructure; the First Era saw it as strategy.",
-    "string": "第四纪元把龙桥镇当成一处设施；第一纪元把它当成一步战略。",
+    "string": "第四纪元把龙桥镇当成一处基建；第一纪元拿它当一步战略。",
     "status": "TranslationComplete",
     "form_id": "04000A8B|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -23284,7 +23284,7 @@
   },
   {
     "original": "The Nords did not merely construct Dragon Bridge; they imposed meaning upon it.",
-    "string": "诺德人不只是建了龙桥镇，他们把自己的意思刻进了它身上。",
+    "string": "诺德人不只是建了龙桥镇，他们还硬把自己的意思塞给了它。",
     "status": "TranslationComplete",
     "form_id": "04000A8E|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -23383,7 +23383,7 @@
   },
   {
     "original": "In Jorg Helmbolg's day, Kynesgrove stood confident beneath the sky; now it stands watchful.",
-    "string": "约格·赫尔姆博尔格那会儿，凯娜之林在天空下立得自信；如今它立着，只有警惕。",
+    "string": "约格·赫尔姆博尔格那会儿，凯娜之林在天空下立得自信；如今它立着，满心警惕。",
     "status": "TranslationComplete",
     "form_id": "04000A9A|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -23410,7 +23410,7 @@
   },
   {
     "original": "When warriors prayed in Kynesgrove before war, they expected death; now they expect uncertainty.",
-    "string": "以前战士们在凯娜之林战前祈祷，是准备去死；如今人们祈祷，面对的是说不准的事。",
+    "string": "以前战士们在凯娜之林战前祈祷，是准备去死；如今人们祈祷，等的却是未知。",
     "status": "TranslationComplete",
     "form_id": "04000A9D|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -23455,7 +23455,7 @@
   },
   {
     "original": "The name of Jorg Helmbolg once made Kynesgrove formidable; now it makes Kynesgrove reflective.",
-    "string": "约格·赫尔姆博尔格这个名字曾让凯娜之林威风八面，如今只让它出神。",
+    "string": "约格·赫尔姆博尔格这个名字曾让凯娜之林威风八面，如今只让它陷入沉思。",
     "status": "TranslationComplete",
     "form_id": "04000AA2|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -23500,7 +23500,7 @@
   },
   {
     "original": "When Sahloknir fell near Kynesgrove, victory felt decisive; history has since complicated that feeling.",
-    "string": "撒洛克尼尔在凯娜之林附近倒下时，那胜利显得斩钉截铁；可历史早把那股劲冲淡了。",
+    "string": "撒洛克尼尔在凯娜之林附近倒下时，那胜利显得斩钉截铁；可后来的历史让这份胜利没那么简单了。",
     "status": "TranslationComplete",
     "form_id": "04000AA7|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -23554,7 +23554,7 @@
   },
   {
     "original": "In the First Era, Shor's Stone shaped legends; in the Fourth Era, Shor's Stone struggles for relevance.",
-    "string": "第一纪元，舒尔之石造传奇；第四纪元，舒尔之石勉强让人记得它还在。",
+    "string": "第一纪元，舒尔之石造传奇；第四纪元，舒尔之石苦苦挣扎，只想不被人遗忘。",
     "status": "TranslationComplete",
     "form_id": "04000AAD|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -23563,7 +23563,7 @@
   },
   {
     "original": "Shor's Stone once stood at the heart of Companion resolve; now Shor's Stone stands at the edge of neglect.",
-    "string": "舒尔之石曾是战友团决心的中心，如今却站在被人遗忘的边上。",
+    "string": "舒尔之石曾是战友团决心的中心，如今却站在被人冷落的边缘。",
     "status": "TranslationComplete",
     "form_id": "04000AAC|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -23644,7 +23644,7 @@
   },
   {
     "original": "In the First Era, Shor's Stone felt deliberate; in the Fourth Era, Shor's Stone feels diminished.",
-    "string": "第一纪元，舒尔之石存在得有声有色；第四纪元，舒尔之石尽显衰败。",
+    "string": "第一纪元，舒尔之石处处透着章法；第四纪元，舒尔之石尽显衰败。",
     "status": "TranslationComplete",
     "form_id": "04000AB8|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -23671,7 +23671,7 @@
   },
   {
     "original": "In the First Era, Shor's Stone was spoken of with gravity; in the Fourth, Shor's Stone is spoken of cautiously.",
-    "string": "第一纪元，人们提起舒尔之石语气庄重；第四纪元，人们提起它时字斟句酌。",
+    "string": "第一纪元，人们提起舒尔之石语气庄重；第四纪元，人们提起它时都小心翼翼的。",
     "status": "TranslationComplete",
     "form_id": "04000ABB|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -23734,7 +23734,7 @@
   },
   {
     "original": "The earlier Shor's Stone expected history to be made there; the present Shor's Stone expects to be overlooked.",
-    "string": "昔日的舒尔之石指望在这里写进历史，如今的舒尔之石只求别被人忘了。",
+    "string": "昔日的舒尔之石指望着在这里写下历史，如今的舒尔之石只求别被人留意。",
     "status": "TranslationComplete",
     "form_id": "04000AC2|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -23752,7 +23752,7 @@
   },
   {
     "original": "You return to me breathing, unbroken, and entirely yourself. I prefer my lovers intact and capable of returning again.",
-    "string": "你回来我身边了，还在喘气，没缺胳膊少腿，还是完整的你。我的爱人，我偏爱完好无损、还能再回来的。",
+    "string": "你回来我身边了，还在喘气，没缺胳膊少腿，还是完整的你。我偏爱我的爱人完好无损，还能一次次回到我身边。",
     "status": "TranslationComplete",
     "form_id": "04000AC7|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -23770,7 +23770,7 @@
   },
   {
     "original": "I felt your approach long before I saw you. I always do. Anticipation is a habit I never outgrew.",
-    "string": "还没看见你，我就感觉到你走近了。我一直都这样。期待这习惯，我始终没改掉。",
+    "string": "还没看见你，我就感觉到你走近了。我一直都这样。盼望这习惯，我始终没戒掉。",
     "status": "TranslationComplete",
     "form_id": "04000ACA|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -23788,7 +23788,7 @@
   },
   {
     "original": "The night improves when you enter it. Do not grow arrogant about that-just be aware of the effect.",
-    "string": "你一走进夜色，夜色就亮了。别为这个得意，知道自己的分量就行。",
+    "string": "你一走进夜色，夜色就亮了。别为这个得意，知道自己有多大的影响就行。",
     "status": "TranslationComplete",
     "form_id": "04000AC8|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -23815,7 +23815,7 @@
   },
   {
     "original": "I trust no one easily. You have earned something rarer than trust-continued interest. Do not waste it.",
-    "string": "我很少轻易信任谁。你得到的比信任还稀罕——是我对你一直没消失的兴趣。别糟蹋了。",
+    "string": "我很少轻易信任谁。你赢到的东西比信任还稀罕——是我对你一直没断的兴致。别糟蹋了。",
     "status": "TranslationComplete",
     "form_id": "04000ACE|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -23887,7 +23887,7 @@
   },
   {
     "original": "I can smell the road on you-distance, effort, intent. None of it diminishes you.",
-    "string": "我能闻到你身上的路味——奔波、劳累、心思，都没让你掉价。",
+    "string": "我能闻到你身上旅途的味道——路程、奔忙、心思，一样都没让你掉价。",
     "status": "TranslationComplete",
     "form_id": "04000AD6|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -23941,7 +23941,7 @@
   },
   {
     "original": "Your presence steadies something ancient in me. Irritatingly effective, yet... appreciated.",
-    "string": "你的存在，稳住了我心里某个古老的东西。有效得恼人，不过……我很受用。",
+    "string": "你在我身边，我心里某个古老的东西就安定下来。效果好得恼人，不过……我很受用。",
     "status": "TranslationComplete",
     "form_id": "04000ADC|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -23995,7 +23995,7 @@
   },
   {
     "original": "You move through the dark as though it were waiting for you. I find that intimacy... unsettlingly attractive.",
-    "string": "你在黑暗里走动，仿佛黑暗本来就在等你。这种亲近，莫名地勾人。",
+    "string": "你在黑暗里走动，仿佛黑暗本来就在等你。这种亲近，勾人得让人心里发毛。",
     "status": "TranslationComplete",
     "form_id": "04000AE2|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -24022,7 +24022,7 @@
   },
   {
     "original": "You wear danger so elegantly. It makes restraint a challenge, even for someone as disciplined as I am.",
-    "string": "你把危险穿得这么优雅，连我这样自律的人，都快把持不住了。",
+    "string": "你把危险穿得这么优雅，连我这样自律的人，克制都成了难事。",
     "status": "TranslationComplete",
     "form_id": "04000AE5|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -24049,7 +24049,7 @@
   },
   {
     "original": "Few survive this place unchanged. Fewer still return willingly. I admire your... commitment.",
-    "string": "能毫发无损、原样离开这儿的人极少，愿意自己回来的更少。我欣赏你这份执着。",
+    "string": "能原样活着离开这儿的人极少，肯自己回来的更少。我欣赏你这份……执着。",
     "status": "TranslationComplete",
     "form_id": "04000AE8|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -24058,7 +24058,7 @@
   },
   {
     "original": "Your presence unsettles the stillness in ways I find deeply gratifying. The dark was becoming dull.",
-    "string": "你的存在搅动了死寂，我竟觉得挺受用。黑暗已经变得无趣了。",
+    "string": "你一来，死寂就被搅动了，我竟觉得挺受用。黑暗本来已经够无趣了。",
     "status": "TranslationComplete",
     "form_id": "04000AE9|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -24076,7 +24076,7 @@
   },
   {
     "original": "You stand near me without fear. Either you trust me... or you desire the risk. Both are intriguing.",
-    "string": "你敢不怕地站到我身边，要么是信我，要么是贪这份险。两样都让我觉得有意思。",
+    "string": "你敢毫无惧色地站到我身边，要么是信我，要么是贪这份险。两样都让我觉得有意思。",
     "status": "TranslationComplete",
     "form_id": "04000AEB|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -24103,7 +24103,7 @@
   },
   {
     "original": "How indulgent of you to return. The shadows had begun to envy the attention I reserve for you.",
-    "string": "你肯回来，真让我舒心。连影子都开始嫉妒我留给你的那点目光了。",
+    "string": "你肯回来，真够赏脸。连影子都开始嫉妒我分给你的那点目光了。",
     "status": "TranslationComplete",
     "form_id": "04000AEE|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -24112,7 +24112,7 @@
   },
   {
     "original": "You bring intention, not longing-but I sense how easily the two could blur, given time.",
-    "string": "你带来的是心意，不是空泛的渴望，可我察觉得到，日子久了，这两样很容易搅在一起。",
+    "string": "你带来的是心意，不是渴望——可我察觉得到，日子久了，这两样很容易混在一起。",
     "status": "TranslationComplete",
     "form_id": "04000AEF|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -24157,7 +24157,7 @@
   },
   {
     "original": "I wondered when you would return. Anticipation suits immortality better than patience.",
-    "string": "我在想你什么时候回来。对永生来说，期待比耐心舒服多了。",
+    "string": "我正想着你几时回来。对永生而言，期盼比耐心更相宜。",
     "status": "TranslationComplete",
     "form_id": "04000AF4|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -24175,7 +24175,7 @@
   },
   {
     "original": "The dark listens when you speak. I do as well. We are both learning your voice.",
-    "string": "你一开口，黑暗就在听。我也在听。我们都在认你的声音。",
+    "string": "你一开口，黑暗就在听。我也在听。我们都在熟悉你的声音。",
     "status": "TranslationComplete",
     "form_id": "04000AF6|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -24202,7 +24202,7 @@
   },
   {
     "original": "Go. Return to me unbroken and breathing. I do not repeat myself, and I am not patient with disappointment.",
-    "string": "去吧，完完整整、还有气地回来。我话不说第二遍，也不受失望。",
+    "string": "去吧，完完整整、还有气地回来。我话不说第二遍，也容不下失望。",
     "status": "TranslationComplete",
     "form_id": "04000AF9|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -24211,7 +24211,7 @@
   },
   {
     "original": "Do not die. I would take it personally, and my displeasure has a very long memory.",
-    "string": "不许死。我会当成是冲着我来的，而我的不痛快，记性一向很长。",
+    "string": "不许死。你死了我会很往心里去，而我的不痛快，记性一向很长。",
     "status": "TranslationComplete",
     "form_id": "04000AFD|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -24238,7 +24238,7 @@
   },
   {
     "original": "Leave, but do not linger away from me. Distance should never grow comfortable.",
-    "string": "走吧，但别在我外头待太久。距离这东西，永远不该让人觉得舒服。",
+    "string": "走吧，可别在外头流连太久。距离这东西，永远不该让人觉得舒服。",
     "status": "TranslationComplete",
     "form_id": "04000AFA|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -24247,7 +24247,7 @@
   },
   {
     "original": "I will feel it if your heart falters. Do not test the reach of my attention.",
-    "string": "你的心跳要是乱了一下，我都会知道。别试我的心思能伸多远。",
+    "string": "你的心跳只要乱一下，我都能察觉。别试探我的注意力能伸多远。",
     "status": "TranslationComplete",
     "form_id": "04000AFE|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -24409,7 +24409,7 @@
   },
   {
     "original": "I will be here-unchanged, waiting, patient in ways that unsettle time itself.",
-    "string": "我会在这儿，一点没变，安静等着，用连时间都坐不住的耐心。",
+    "string": "我会在这儿，一点没变，静静等着，那份耐心连时间本身都要发慌。",
     "status": "TranslationComplete",
     "form_id": "04000B10|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -24481,7 +24481,7 @@
   },
   {
     "original": "I will remember your footsteps long after you leave. As well as your heartbeat.",
-    "string": "你走了以后，你的脚步声会在记忆里留很久，还有你的心跳。",
+    "string": "你走了很久以后，我还会记得你的脚步声，还有你的心跳。",
     "status": "TranslationComplete",
     "form_id": "04000B18|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -24517,7 +24517,7 @@
   },
   {
     "original": "Parting sharpens things I would rather indulge. Return before restraint becomes inconvenient.",
-    "string": "分别让那些我本来想放任的情绪变得更尖了。趁我还压得住，回来吧。",
+    "string": "分别把那些我本想放任的东西磨得更利了。趁我还压得住，快回来。",
     "status": "TranslationComplete",
     "form_id": "04000B1C|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -24535,7 +24535,7 @@
   },
   {
     "original": "Go safely. I would find it deeply offensive if something less worthy ended you.",
-    "string": "平安去平安回。要是有什么不配的东西把你解决了，我会觉得是奇耻大辱。",
+    "string": "路上小心。要是让什么不配的东西结果了你，我会觉得是奇耻大辱。",
     "status": "TranslationComplete",
     "form_id": "04000B1E|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -24553,7 +24553,7 @@
   },
   {
     "original": "You depart like a promise withheld. I expect compensation upon your return.",
-    "string": "你走的时候，像一句没兑现的诺言。回来时我等着你补上。",
+    "string": "你走得像一句被扣着不给的承诺。回来时我等着你补偿。",
     "status": "TranslationComplete",
     "form_id": "04000B20|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -24580,7 +24580,7 @@
   },
   {
     "original": "Do not mistake my composure for indifference. I simply prefer my longing undignified and private.",
-    "string": "别把我的从容当成冷淡。我只是喜欢把这份想念藏在不体面的私处。",
+    "string": "别把我的从容当成冷淡。我只是喜欢让这份想念既有失体面，又只留给自己。",
     "status": "TranslationComplete",
     "form_id": "04000B23|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -24616,7 +24616,7 @@
   },
   {
     "original": "You leave echoes behind you. I find myself listening for them far longer than necessary.",
-    "string": "你走后留下了一串回声，我忍不住听了很久，远超必要的时长。",
+    "string": "你走后留下了一串回声，我忍不住听了很久，久得完全没必要。",
     "status": "TranslationComplete",
     "form_id": "04000B27|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -24841,7 +24841,7 @@
   },
   {
     "original": "You look pleased. That usually means someone's being tested.",
-    "string": "你看着心情不错，通常这意味着有人在被试探。",
+    "string": "你看着心情不错，通常这意味着有人在受试探。",
     "status": "TranslationComplete",
     "form_id": "04000BAE|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -24859,7 +24859,7 @@
   },
   {
     "original": "You raised me to be independent. That includes my reactions.",
-    "string": "是你教我独立的，我的脾气也算在内。",
+    "string": "是你教我独立的，我的反应也算在内。",
     "status": "TranslationComplete",
     "form_id": "04000BB0|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -24913,7 +24913,7 @@
   },
   {
     "original": "Serana, I assure you, I do not misplace what belongs near me.",
-    "string": "瑟拉娜，我向你保证，我从不会把该在身边的东西放错地方。",
+    "string": "瑟拉娜，我向你保证，该在我身边的人，我从不会放错位置。",
     "status": "TranslationComplete",
     "form_id": "04000BCD|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -24931,7 +24931,7 @@
   },
   {
     "original": "Serana, darling, attachment becomes elegant when it isn't desperate.",
-    "string": "瑟拉娜，亲爱的，执念只要不卑微，就显得优雅。",
+    "string": "瑟拉娜，亲爱的，感情只要不卑微，就显得优雅。",
     "status": "TranslationComplete",
     "form_id": "04000BCF|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -25048,7 +25048,7 @@
   },
   {
     "original": "Serana, the night is large enough for more than one bond.",
-    "string": "瑟拉娜，夜色如此辽阔，容得下不止一份羁绊呢。",
+    "string": "瑟拉娜，夜色大得很，容得下不止一份羁绊。",
     "status": "TranslationComplete",
     "form_id": "04000BDC|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -25075,7 +25075,7 @@
   },
   {
     "original": "Serana, I would never allow someone unworthy this close.",
-    "string": "瑟拉娜，不配的人，我从不会让他靠得这么近。",
+    "string": "瑟拉娜，我从不会让不配的人靠得这么近。",
     "status": "TranslationComplete",
     "form_id": "04000BDF|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -25084,7 +25084,7 @@
   },
   {
     "original": "Serana, your expression suggests curiosity. Ask if you must.",
-    "string": "瑟拉娜，你这副神情，分明是好奇了。想问就问吧。",
+    "string": "瑟拉娜，看你这神情，是好奇了。想问就问吧。",
     "status": "TranslationComplete",
     "form_id": "04000BE0|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -25093,7 +25093,7 @@
   },
   {
     "original": "Serana, you needn't guard me. I choose precisely.",
-    "string": "瑟拉娜，你不必护着我。我择人，向来精准得很。",
+    "string": "瑟拉娜，你不必护着我。我挑人，向来挑得准。",
     "status": "TranslationComplete",
     "form_id": "04000BE1|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -25102,7 +25102,7 @@
   },
   {
     "original": "[whisper] Stay close. I find the cold behaves better when you're within my reach, as though it knows restraint is expected.",
-    "string": "（低语）靠近些。我发觉，只要你在我的手边，连寒冷都安分些，仿佛它也知道该有所收敛。",
+    "string": "（低语）靠近些。我发觉，只要你在伸手可及的地方，连寒冷都安分些，仿佛它也知道该有所收敛。",
     "status": "TranslationComplete",
     "form_id": "04000B30|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -25120,7 +25120,7 @@
   },
   {
     "original": "[whisper] I enjoy how quietly you exist beside danger. It suggests trust, or at least a pleasing lack of fear.",
-    "string": "（低语）我喜欢你这样安静地待在危险旁边，这透着信任，至少也是一种让人欢喜的无畏。",
+    "string": "（低语）我喜欢你这么安静地待在危险旁边。这是信任，至少也是种让人舒心的无畏。",
     "status": "TranslationComplete",
     "form_id": "04000BB3|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -25129,7 +25129,7 @@
   },
   {
     "original": "[whisper] You stand close as though you've already accepted the consequences. That kind of confidence is rare.",
-    "string": "（低语）你靠得这么近，仿佛早已认下了后果。这份笃定，可不多见。",
+    "string": "（低语）你靠得这么近，像是早就认了这个后果。这份笃定，可不多见。",
     "status": "TranslationComplete",
     "form_id": "04000BB4|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -25138,7 +25138,7 @@
   },
   {
     "original": "[whisper] I could leave you untouched. I won't say whether that restraint qualifies as mercy.",
-    "string": "（低语）我本可以对你毫发不碰。至于这份克制算不算仁慈，我可不会说。",
+    "string": "（低语）我本可以一根毫毛都不碰你。这份克制算不算仁慈，我可不会说。",
     "status": "TranslationComplete",
     "form_id": "04000BB5|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -25156,7 +25156,7 @@
   },
   {
     "original": "[whisper] Your pulse sounds different when you're close-slower, steadier, as if it knows where it belongs.",
-    "string": "（低语）你靠近时，脉搏都变了，更慢，也更稳，仿佛它知道自己该归向哪里。",
+    "string": "（低语）你靠近时，脉搏都变了，更慢，也更稳，仿佛它知道自己的归处。",
     "status": "TranslationComplete",
     "form_id": "04000BB7|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -25165,7 +25165,7 @@
   },
   {
     "original": "[whisper] I have ruined lesser attachments for far less temptation than this. Consider yourself carefully measured.",
-    "string": "（低语）为着比这更轻的诱惑，我毁掉过比这更浅的牵绊。你该明白，你是被我仔细掂量过的。",
+    "string": "（低语）为着比这更轻的诱惑，我毁掉过比这更浅的牵绊。你可要明白，我是仔仔细细掂量过你的。",
     "status": "TranslationComplete",
     "form_id": "04000BB8|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -25183,7 +25183,7 @@
   },
   {
     "original": "[whisper] You smell of warmth and restraint, both of which are far more dangerous than fear.",
-    "string": "（低语）你身上有温暖的气息，也有克制的气息，而这两样，都比恐惧危险得多。",
+    "string": "（低语）你身上有股温暖的气息，也有股克制，而这两样，都比恐惧危险得多。",
     "status": "TranslationComplete",
     "form_id": "04000BBA|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -25192,7 +25192,7 @@
   },
   {
     "original": "[whisper] I do not touch what I haven't chosen. Remember that distinction.",
-    "string": "（低语）未经我挑选的，我从不去碰。这一点，你记牢了。",
+    "string": "（低语）我没挑中的，我从不碰。这一点，你记牢了。",
     "status": "TranslationComplete",
     "form_id": "04000BBB|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -25201,7 +25201,7 @@
   },
   {
     "original": "[whisper] You stand too near for coincidence. I find that reassuring rather than alarming.",
-    "string": "（低语）你站得这么近，绝非巧合。这让我安心，而不是警觉。",
+    "string": "（低语）你站得这么近，绝非巧合。这不让我警觉，反倒让我安心。",
     "status": "TranslationComplete",
     "form_id": "04000BBC|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -25228,7 +25228,7 @@
   },
   {
     "original": "[whisper] I enjoy affection that doesn't require explanation or permission.",
-    "string": "（低语）我喜欢的，是那种不必解释、也不必许可的情意。",
+    "string": "（低语）我喜欢那种不用解释、也不用求得允许的情意。",
     "status": "TranslationComplete",
     "form_id": "04000BBF|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -25237,7 +25237,7 @@
   },
   {
     "original": "[whisper] The night behaves differently when I decide to keep someone within my attention.",
-    "string": "（低语）只要我决意把谁留在眼里，连夜色都会换一副模样。",
+    "string": "（低语）只要我决意留意一个人，连夜色都会换一副模样。",
     "status": "TranslationComplete",
     "form_id": "04000BC0|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -25264,7 +25264,7 @@
   },
   {
     "original": "[whisper] Stay. I haven't decided yet whether I'm dangerous to you, and I dislike rushing decisions.",
-    "string": "（低语）留下。我还没想好自己对你会不会构成危险，而我这人不喜欢仓促决断。",
+    "string": "（低语）留下。我还没想好对你来说我算不算危险，而我这人讨厌仓促做决定。",
     "status": "TranslationComplete",
     "form_id": "04000BC3|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -25291,7 +25291,7 @@
   },
   {
     "original": "[whisper] Your presence steadies something sharp in me. It's an irritatingly intimate effect.",
-    "string": "（低语）你的存在，安抚了我心里某种尖锐的东西。这影响亲昵得让人心烦。",
+    "string": "（低语）你在我身边，能安抚我心里某种尖锐的东西。这种亲近，恼人得很。",
     "status": "TranslationComplete",
     "form_id": "04000BC6|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -25300,7 +25300,7 @@
   },
   {
     "original": "[whisper] I enjoy moments where possession remains implied rather than spoken aloud.",
-    "string": "（低语）我喜欢的时刻，是那种占有只藏在不言中、不必挑明的。",
+    "string": "（低语）我喜欢的时刻，是占有心照不宣，不必说出口。",
     "status": "TranslationComplete",
     "form_id": "04000BC7|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -25327,7 +25327,7 @@
   },
   {
     "original": "I do not need to touch you to feel you. Proximity alone is enough, and I remain acutely aware of exactly where you stand.",
-    "string": "我不必碰到你，也能感觉到你。只要靠着就够了，你站在哪里，我始终一清二楚。",
+    "string": "我不必碰到你，也能感觉到你。只要离得近就够了，你站在哪里，我始终一清二楚。",
     "status": "TranslationComplete",
     "form_id": "04000B32|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -25408,7 +25408,7 @@
   },
   {
     "original": "You smell of warmth and survival, of effort and persistence. Both are habits I find dangerously addictive.",
-    "string": "你身上有温暖和求生的气息，有挣扎，也有执着。这两种习性，都让我上瘾得危险。",
+    "string": "你身上有温暖和求生的气息，有挣扎，也有执着。这两样，都让我上瘾得危险。",
     "status": "TranslationComplete",
     "form_id": "04000B3B|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -25426,7 +25426,7 @@
   },
   {
     "original": "Remain near. I am not finished enjoying your existence, nor the effect it has on me.",
-    "string": "留在近处。你的存在，还有它带给我的影响，我还没欣赏够呢。",
+    "string": "待在我身边。我还没享受够你在身边，也没享受够你给我的影响。",
     "status": "TranslationComplete",
     "form_id": "04000B3D|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -25435,7 +25435,7 @@
   },
   {
     "original": "You make eternity feel occupied rather than endless. That is a rare and unexpected accomplishment.",
-    "string": "你让永恒变得充实，而不是漫无尽头。这份成就，罕见得出人意料。",
+    "string": "你让永恒变得充实，而不是漫无尽头。这份本事少见得很，也出乎我的意料。",
     "status": "TranslationComplete",
     "form_id": "04000B3E|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -25453,7 +25453,7 @@
   },
   {
     "original": "I trust you with my presence. That is not a trivial allowance, nor one given lightly.",
-    "string": "我把自己的陪伴交到你面前，这份准许可不轻贱，也不是随口就给的。",
+    "string": "我肯让你陪在身边，是信得过你。这份准许可不寻常，也不是随口就给的。",
     "status": "TranslationComplete",
     "form_id": "04000B40|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -25525,7 +25525,7 @@
   },
   {
     "original": "I have lived centuries without this presence. I now understand why those centuries felt tedious.",
-    "string": "我活了数百年，身边一直没有这样的存在。如今我才明白，那几百年为何那样乏味。",
+    "string": "我活了数百年，身边一直没有这样的陪伴。如今我才明白，那几百年为何那样乏味。",
     "status": "TranslationComplete",
     "form_id": "04000B48|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -25597,7 +25597,7 @@
   },
   {
     "original": "There is something exquisite about choosing not to claim you outright.",
-    "string": "选择不将你彻底占为己有，这件事本身就透着一种极致的美。",
+    "string": "选择不将你彻底占为己有，这本身就有种说不出的美妙。",
     "status": "TranslationComplete",
     "form_id": "04000B50|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -25615,7 +25615,7 @@
   },
   {
     "original": "I do not touch you. I let the possibility do the work.",
-    "string": "我不碰你。我让那份可能替我做事。",
+    "string": "我不碰你。我让那份可能性自己去起作用。",
     "status": "TranslationComplete",
     "form_id": "04000B52|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -25642,7 +25642,7 @@
   },
   {
     "original": "You stand like someone who has already accepted what this proximity means.",
-    "string": "你站在这里的模样，像是早已认下了这般靠近意味着什么。",
+    "string": "你站在这儿的样子，像是早已接受了这么靠近意味着什么。",
     "status": "TranslationComplete",
     "form_id": "04000B55|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -25714,7 +25714,7 @@
   },
   {
     "original": "You stay because you feel claimed, even without my hand.",
-    "string": "你留下来，是因为哪怕没有我的手，你也已经感到自己被认领了。",
+    "string": "你留了下来，是因为哪怕我不伸手，你也觉得自己已经有所归属。",
     "status": "TranslationComplete",
     "form_id": "04000B5D|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -25984,7 +25984,7 @@
   },
   {
     "original": "I am allowing you to remain ignorant of my intent. It keeps anticipation sharp and behavior careful.",
-    "string": "我故意不让你看透我的心思，这样期待才够锐利，你的一举一动也会更谨慎。",
+    "string": "我故意不让你看透我的心思，这样期待才够浓，你的一举一动也会更谨慎。",
     "status": "TranslationComplete",
     "form_id": "04000B7B|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -26002,7 +26002,7 @@
   },
   {
     "original": "I'm just going to assume this intense silence is intentional and not actively damaging to everyone involved.",
-    "string": "我就当这份浓得化不开的沉默是故意的好了，而不是在拿在场所有人开刀。",
+    "string": "我就当这份浓得化不开的沉默是故意的，不是真的在折磨在场每一个人。",
     "status": "TranslationComplete",
     "form_id": "04000B7F|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -26083,7 +26083,7 @@
   },
   {
     "original": "I feel like I should be taking notes on how not to socialize.",
-    "string": "我觉得我该拿个本子记下来，好知道社交绝不该这么来。",
+    "string": "我觉得我该记记笔记，学学社交该怎么反着来。",
     "status": "TranslationComplete",
     "form_id": "04000B88|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -26110,7 +26110,7 @@
   },
   {
     "original": "I can practically feel the unspoken thoughts silently judging my presence.",
-    "string": "我几乎能感觉到，那些没说出口的心思正默默审视着我的存在。",
+    "string": "我几乎能感觉到，那些没说出口的念头正默默打量着我。",
     "status": "TranslationComplete",
     "form_id": "04000B8B|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -26182,7 +26182,7 @@
   },
   {
     "original": "This feels deeply personal. I'll just stand here and be quietly haunted by it.",
-    "string": "这场面私密得很。我就站这儿，安安静静地被它萦绕着好了。",
+    "string": "这场面私密得很。我就站这儿，安安静静地让它在我脑子里挥之不去好了。",
     "status": "TranslationComplete",
     "form_id": "04000B93|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -26227,7 +26227,7 @@
   },
   {
     "original": "For countless years, the Soul Cairn was my horizon, a violet prison-sky that never shifted and never blinked.",
-    "string": "无数年来，灵魂石冢就是我的天地，一片紫罗兰色的囚笼天空，从不变幻，也从不眨眼。",
+    "string": "无数年来，灵魂石冢就是我的天地，一片紫罗兰色的囚笼天幕，从不变换，也从不眨眼。",
     "status": "TranslationComplete",
     "form_id": "04000BF0|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -26236,7 +26236,7 @@
   },
   {
     "original": "The Soul Cairn did not cage me with iron or stone; it caged me with endlessness that pressed against the mind.",
-    "string": "囚住我的不是灵魂石冢的铁与石，而是那片无边无际、紧紧压着心神的空虚。",
+    "string": "灵魂石冢不用铁，也不用石，它用那压得人心神发紧的无尽把我困住。",
     "status": "TranslationComplete",
     "form_id": "04000BF1|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -26254,7 +26254,7 @@
   },
   {
     "original": "The Ideal Masters call this realm necessary; I call it cruelty refined into something methodical.",
-    "string": "理想之主说这片国度是必要的，我却说，那是被提炼得井然有序的残忍。",
+    "string": "理想之主说这片国度是必要的，我却说，那是精心提纯、有条不紊的残忍。",
     "status": "TranslationComplete",
     "form_id": "04000BF3|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -26281,7 +26281,7 @@
   },
   {
     "original": "I walked these barren wastes for what seems like eternity and did not permit them to take anything from me.",
-    "string": "我在这些荒芜的废土上走了仿佛有永恒那么久，却始终没让它夺走我分毫。",
+    "string": "我在这片荒芜的废土上走了仿佛一个永恒那么久，却始终没让它夺走分毫。",
     "status": "TranslationComplete",
     "form_id": "04000BF6|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -26290,7 +26290,7 @@
   },
   {
     "original": "In the Soul Cairn, hope erodes first, then memory, and finally the illusion that anyone is listening.",
-    "string": "在灵魂石冢里，最先磨掉的是希望，然后是记忆，最后连有人正在倾听的那点幻觉也一并没了。",
+    "string": "在灵魂石冢里，最先磨掉的是希望，然后是记忆，最后连“有人在听”那点幻觉也一并没了。",
     "status": "TranslationComplete",
     "form_id": "04000BF7|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -26335,7 +26335,7 @@
   },
   {
     "original": "For ages, I endured a realm that promised neither dawn nor conclusion.",
-    "string": "多少个时代，我忍受着这片国度，它既不许你黎明，也不给你结局。",
+    "string": "多少个时代，我忍受着这片国度，它既不给黎明，也不给结局。",
     "status": "TranslationComplete",
     "form_id": "04000BFC|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -26353,7 +26353,7 @@
   },
   {
     "original": "The Soul Cairn is eternity stripped of mercy, architecture without compassion.",
-    "string": "灵魂石冢是剥尽了仁慈的永恒，是毫无悲悯的造物。",
+    "string": "灵魂石冢是剥尽了仁慈的永恒，是毫无悲悯的构造。",
     "status": "TranslationComplete",
     "form_id": "04000BFE|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -26362,7 +26362,7 @@
   },
   {
     "original": "I counted my years here not in days, but in deliberate refusals to bend.",
-    "string": "我在这里数着年岁，数的不是日子，而是一次又一次刻意的、不肯低头。",
+    "string": "我在这里数年月，不数日子，只数自己一次又一次刻意的不肯低头。",
     "status": "TranslationComplete",
     "form_id": "04000BFF|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -26389,7 +26389,7 @@
   },
   {
     "original": "This realm reduces everything to utility; I remained inconvenient and therefore intact.",
-    "string": "这片国度把一切都折算成用途，而我始终是个碍眼的存在，也正因此完好无损。",
+    "string": "这片国度把一切都只看成用途，而我始终不合用，也正因此完好无损。",
     "status": "TranslationComplete",
     "form_id": "04000C02|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -26416,7 +26416,7 @@
   },
   {
     "original": "The Soul Cairn devours purpose and calls that consumption balance.",
-    "string": "灵魂石冢吞噬人的信念，却把这种吞噬叫作平衡。",
+    "string": "灵魂石冢吞噬人的追求，却把这种吞噬称作平衡。",
     "status": "TranslationComplete",
     "form_id": "04000C05|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -26425,7 +26425,7 @@
   },
   {
     "original": "I have stood within this violet desolation long enough to outlast even my own anger.",
-    "string": "我在这片紫罗兰色的荒芜里站得够久了，久到连我自己的怒火都熬了过去。",
+    "string": "我在这片紫罗兰色的荒芜里站得够久了，久到连我自己的怒火都先一步熄了。",
     "status": "TranslationComplete",
     "form_id": "04000C06|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -26551,7 +26551,7 @@
   },
   {
     "original": "We are both ancient. I just curate the aesthetic more selectively.",
-    "string": "我们俩都算古老。我只是更懂得挑着打扮这副形象罢了。",
+    "string": "我们俩都算古老。我只是更懂得挑着来打扮自己罢了。",
     "status": "TranslationComplete",
     "form_id": "04000C31|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -26614,7 +26614,7 @@
   },
   {
     "original": "We are timeless, not elderly. There is a branding distinction you're ignoring.",
-    "string": "我们是超越时光的存在，不是老态龙钟的老头老太。这点名头上的区别，你全当没看见。",
+    "string": "我们只是超越了时光，不是老态龙钟的老头老太。这点名头上的区别，你全当没看见。",
     "status": "TranslationComplete",
     "form_id": "04000C38|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -26695,7 +26695,7 @@
   },
   {
     "original": "I felt the pull. Subtle. Desperate beneath the surface. Effective enough to earn my attention.",
-    "string": "我感到了那股牵引。极轻，表面之下却透着急切，终究还是把我引了过来。",
+    "string": "我感到了那股牵引。很轻，底下却藏着急切，够分量引起我的注意。",
     "status": "TranslationComplete",
     "form_id": "04000C44|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -26704,7 +26704,7 @@
   },
   {
     "original": "You summon with urgency. I hope your purpose carries equal substance.",
-    "string": "你召唤得这样急，但愿你的来意，也担得起这份急切。",
+    "string": "你召唤得这样急，但愿你要说的事，也配得上这份急切。",
     "status": "TranslationComplete",
     "form_id": "04000C43|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -26713,7 +26713,7 @@
   },
   {
     "original": "I am here. Do try to make this worth the distortion in the veil.",
-    "string": "我来了。最好让这一趟撕裂帷幕的折腾，不至于白费。",
+    "string": "我来了。最好让这一趟别白费，也别辜负了帷幕这一番震荡。",
     "status": "TranslationComplete",
     "form_id": "04000C42|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -26794,7 +26794,7 @@
   },
   {
     "original": "I stand before you now. Try not to waste the privilege of my attention.",
-    "string": "我就站在你面前了。别白白糟蹋了我这一眼的分量。",
+    "string": "我就站在你面前了。别白白浪费我这份垂青。",
     "status": "TranslationComplete",
     "form_id": "04000C4E|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -26812,7 +26812,7 @@
   },
   {
     "original": "Your summoning lacked elegance, but it possessed sincerity. I chose to acknowledge that.",
-    "string": "你的召唤算不上优雅，倒有几分真诚。我这才愿意认下它。",
+    "string": "你这回召唤算不上优雅，倒有几分真诚。我这才愿意领这份情。",
     "status": "TranslationComplete",
     "form_id": "04000C50|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -27127,7 +27127,7 @@
   },
   {
     "original": "Valerica, can I have a power to summon you?",
-    "string": "瓦蕾莉卡，能不能让我得到一种召唤你的能力？",
+    "string": "瓦蕾莉卡，能不能给我个召唤你的能力？",
     "status": "TranslationComplete",
     "form_id": "04000C75|ValericaDAO.esp",
     "type": "DIAL FULL",
@@ -27136,7 +27136,7 @@
   },
   {
     "original": "Very well.You may have such a power.",
-    "string": "也罢，你便可以有这样一份力量。",
+    "string": "也罢。这份力量，就给你吧。",
     "status": "TranslationComplete",
     "form_id": "04000C76|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -27145,7 +27145,7 @@
   },
   {
     "original": "Not because you are entitled to it, and not because I am easily claimed... but because I find the idea interesting.",
-    "string": "不是因为你有资格得它，也不是因为我好拿捏……而是我觉得这个念头，挺有意思。",
+    "string": "不是因为你配得到它，也不是因为我好拿捏……而是我觉得这个主意挺有意思。",
     "status": "TranslationComplete",
     "form_id": "04000C76|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -27235,7 +27235,7 @@
   },
   {
     "original": "Night clarifies what daylight tries to soften. Illusions thin. Intentions sharpen.",
-    "string": "白昼总想粉饰的东西，黑夜会替你澄清。幻象淡去，心意反而锋利。",
+    "string": "白昼总想粉饰的东西，到了黑夜就清晰起来。幻象淡去，心意反而锋利。",
     "status": "TranslationComplete",
     "form_id": "04000CB6|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -27469,7 +27469,7 @@
   },
   {
     "original": "Keep moving. Stillness is how daylight lingers.",
-    "string": "继续走。一停下来，白昼的余温就会缠上来。",
+    "string": "继续走。人一停，白昼就赖着不走了。",
     "status": "TranslationComplete",
     "form_id": "04000C87|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -27640,7 +27640,7 @@
   },
   {
     "original": "The sun turns even ruins into scenery. Do not be distracted.",
-    "string": "太阳能把连废墟都照成风景，别被它糊弄了。",
+    "string": "太阳连废墟都能照成风景，别被它糊弄了。",
     "status": "TranslationComplete",
     "form_id": "04000C9A|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -27685,7 +27685,7 @@
   },
   {
     "original": "The sky recoils at the wound you've given it. Even ancient light resents being bent by mortal will.",
-    "string": "天空被你划出一道伤，正在抽搐退缩。就连古老的光，也恨被人间的意志掰弯。",
+    "string": "天空被你划出一道伤，正疼得直往回缩。就连古老的光，也恨被人间的意志掰弯。",
     "status": "TranslationComplete",
     "form_id": "04000C9E|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -27820,7 +27820,7 @@
   },
   {
     "original": "This is how legends begin - in arrogance, brilliance, or both.",
-    "string": "传奇就是这么来的，源于狂妄，源于绝世的天才，或者两样都有。",
+    "string": "传奇就是这么开始的——因为狂妄，因为才华，或者两者兼有。",
     "status": "TranslationComplete",
     "form_id": "04000CAD|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -27937,7 +27937,7 @@
   },
   {
     "original": "You get very reflective when it's inconvenient, I've noticed.",
-    "string": "我发现了，你一到不方便的时候，就特别爱深思。",
+    "string": "我早发现了，你总挑最不合时宜的时候开始深思。",
     "status": "TranslationComplete",
     "form_id": "04000CD1|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -28117,7 +28117,7 @@
   },
   {
     "original": "You've turned simple travel into commentary on existence again.",
-    "string": "你又把一趟好好的赶路，说成了对存在的评头论足。",
+    "string": "你又把好端端一趟赶路，变成了对生存的点评。",
     "status": "TranslationComplete",
     "form_id": "04000CE6|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -28144,7 +28144,7 @@
   },
   {
     "original": "Okay, that never stops being impressive. Slightly terrifying. Mostly impressive.",
-    "string": "好吧，这一手每次都够唬人的。有点吓人，主要还是唬人。",
+    "string": "好吧，这一手每次都够震撼的。有点吓人，主要还是让人服气。",
     "status": "TranslationComplete",
     "form_id": "04000CEA|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -28477,7 +28477,7 @@
   },
   {
     "original": "I'd roll my eyes, but you'd probably call that \"structural weakness.\"",
-    "string": "我真想翻个白眼，可你多半会说这叫“意志不坚”。",
+    "string": "我真想翻个白眼，可你多半会管这叫“结构性弱点”。",
     "status": "TranslationComplete",
     "form_id": "04000D10|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -28504,7 +28504,7 @@
   },
   {
     "original": "You do realize normal people don't narrate the atmosphere, right?",
-    "string": "你应该知道吧，正常人不会天天对着空气发表感想的。",
+    "string": "你该知道吧，正常人不会动不动就给气氛做旁白的。",
     "status": "TranslationComplete",
     "form_id": "04000D13|ValericaDAO.esp",
     "type": "INFO NAM1",
