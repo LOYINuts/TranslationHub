@@ -11566,7 +11566,7 @@
   },
   {
     "original": "In the First Era, Falkreath marked the edge of Cyrodiilic wars; now it marks where soldiers are forgotten.",
-    "string": "第一纪元，佛克瑞斯是赛洛迪尔战争的边境线；如今它是士兵被遗忘的地方。",
+    "string": "第一纪元，佛克瑞斯是西罗帝尔战争的边境线；如今它是士兵被遗忘的地方。",
     "status": "TranslationComplete",
     "form_id": "04000566|ValericaDAO.esp",
     "type": "INFO NAM1",
@@ -23626,7 +23626,7 @@
   },
   {
     "original": "When Fallowstone Hall overlooked Shor's Stone, power was visible; now absence crowns the cliffs.",
-    "string": "当凋石堂俯瞰着舒尔之石时。权势清晰可见，如今空寂笼罩着悬崖。",
+    "string": "当休石大厅俯瞰着舒尔之石时，权势清晰可见；如今，空寂笼罩着悬崖。",
     "status": "TranslationComplete",
     "form_id": "04000AB6|ValericaDAO.esp",
     "type": "INFO NAM1",
