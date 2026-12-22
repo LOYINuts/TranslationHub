@@ -25,6 +25,8 @@ only to chat.
   translate from context.
 - Mod names, framework names, and tool names stay English (SimpleIME, Frostfall,
   AddItemMenu); translate their descriptions instead.
+- Never leave an English sentence as the Chinese value; `sync_translation.py --check`
+  treats translations identical to the source as untranslated.
 
 ## Do not translate
 

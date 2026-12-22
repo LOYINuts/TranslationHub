@@ -33,6 +33,7 @@ masters、staging、load order 或游戏 Data 目录。
   schema 文本枚举里，无需处理）。
 - 原文保留原始尾部空白（尾部空格可能有语义，如 Provenance 的 MGEF 文本）；查译文先精确
   匹配，再回退 `rstrip()`（旧 xEdit units 去掉过尾部空白）；units 对齐比较也按 `rstrip()`。
+  空串/纯空白一律视为未译（回读会跳过空串，提前报「缺少译文」而非「回读不一致」）。
 - 写回中文必须 `inline_encoding="utf-8"`：bethkit 把内联字符串按 Windows-1252 解码，
   直接 `replace` 中文会抛 `UnsupportedEditError`（对齐旧流程 `-cp-trans:utf-8`）。
 - `units` 键：`插件|记录|ident|字段|n`。`INFO` 的 ident 用 bethkit `form_id:08X`，其余用
@@ -78,11 +79,12 @@ uv run build_dialogue_esp.py <dir>             # refresh 后 build
   另写 `translated`（插件→输出目录）。不再需要 `xedit_exe` / `game_data` / masters /
   `load_order` / `untranslated_expected`。
 - 导出原文：解压上游后调用
-  `extract_units({p: extracted / folder / p for p, folder in manifest["plugins"].items()})`
-  写 `units.json`。
-- 构建：`write_translated_plugin` 写回每个插件，`check_import_result` 校验后按 FOMOD
-  布局复制；`write_info` / `write_module_config` 生成 XML；7z 放到
-  `config.fomod_archive_path(manifest["output_fomod"])`（`<archive_root>/<name>.7z`）。
+  `extract_units({p: extracted / folder / p for p, folder in manifest["plugins"].items()})`，
+  写成 `{"module", "version", "strings_total", "units"}` 结构。
+- 构建：`write_translated_plugin` 写回每个插件，`check_import_result` 校验后复制到暂存目录；
+  `write_info` / `write_module_config` 生成 XML；`pack_7z` 压到
+  `config.fomod_archive_path(manifest["output_fomod"])`（`<archive_root>/<name>.7z`），
+  最后 `publish_dir` 才替换 `output_fomod`。
 - 合并参考译文（ESP/DSD 只按原文取 `value`，同原文多译文取多数，并以
   `withlight-bdd.tsv` / `packrat-bdd.jsonl` 为准）。
 

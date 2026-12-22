@@ -59,9 +59,10 @@ Edit only `translations.json`, then build. `descriptionmods` uses
    to make parsing succeed.
 6. Register the mod in `mods.toml` (fields above). Run
    `uv run sync_translation.py <mod> --sync --yes` to create `translations.json`
-   with English placeholders and translate every value. A run
-   with untranslated keys leaves the baseline unwritten on purpose: finish the
-   keys and rerun, then build, verify, and package per the `AGENTS.md` gate.
+   with English placeholders and translate every value. A run with untranslated keys
+   (including sentences whose translation still equals the English source) leaves the
+   baseline unwritten on purpose: finish the keys and rerun, then build, verify, and
+   package per the `AGENTS.md` gate.
 
 ## Format
 
@@ -69,3 +70,5 @@ Use the separator and encoding in `mods.toml`; do not assume all files use `=`.
 The generated output keeps the configured encoding; line outputs are written
 with CRLF. For `descriptionmods`, preserve every `key|description|metadata...` record.
 Preserve keys, sections, order, comments, placeholders, tags, and escaped `\n`.
+Line `translations.json` keys may carry a section prefix (`Section.key`); a legacy
+bare key (`key`) is still matched when the section name contains dots.

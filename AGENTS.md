@@ -9,7 +9,7 @@
 `<name>` = `mods.toml` 的 `dir` 或目录 basename；类型只由 `mods.toml` 条目决定。
 
 ```bash
-uv run sync_translation.py <name> --check       # 已有：缺键 / 原文变更 / 无基线，命中非零
+uv run sync_translation.py <name> --check       # 已有：缺键 / 原文变更 / 无基线 / 译文仍等于原文，命中非零
 uv run sync_translation.py <name> --sync --yes  # 新模组：生成英文骨架（缺键未补齐不写基线）
 uv run build_all.py <name> && uv run verify_translation.py <name>
 uv run package.py <name>                        # dist/ + 部署到 MO2 汉化目录
@@ -78,9 +78,10 @@ import，不要再复制。新模组 ESP 汉化 + 翻译 FOMOD：数据放 `othe
 另写 `translated`（插件→输出目录）；键用 `插件|记录|ident|字段|n`（INFO 的 ident 用
 bethkit FormID，其余用 EDID）；译文库 `{"values": {原文: 译文}, "overrides": {插件: {原文: 译文}}}`；
 写回必须显式 `inline_encoding="utf-8"`（插件内联串默认按 Windows-1252 解码）；
-原文保留尾部空白，查译文精确匹配失败再回退 `rstrip()`（兼容旧 units）；`HDPT`/`CLAS` 不翻
-（VMAD 不在 bethkit 文本枚举内）；
-只打包有译文的 ESP；FOMOD 工作目录在 `F:/archive/FOMOD/<name>`，发布用 7z 统一放
+原文保留尾部空白，查译文精确匹配失败再回退 `rstrip()`（兼容旧 units）；空串/纯空白视为缺译；
+`HDPT`/`CLAS` 不翻（VMAD 不在 bethkit 文本枚举内）；
+只打包有译文的 ESP；构建先写暂存目录，成功后 `pack_7z` / `publish_dir` 落位（失败不毁旧产物）；
+FOMOD 工作目录在 `F:/archive/FOMOD/<name>`，发布用 7z 统一放
 `<archive_root>/<name>.7z`（`archive_root` 只取 `[upstream] archive_root`）；完成后
 `uv run ruff format .` → `uv run check_all.py` → 实跑构建脚本 → 提交并 `git push`。
 
