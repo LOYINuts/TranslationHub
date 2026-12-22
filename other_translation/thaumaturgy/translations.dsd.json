@@ -7426,7 +7426,7 @@
   },
   {
     "original": "Silent Moons",
-    "string": "静谧之月",
+    "string": "静月",
     "status": "TranslationComplete",
     "form_id": "04246C31|Thaumaturgy.esp",
     "type": "ENCH FULL",
@@ -8011,7 +8011,7 @@
   },
   {
     "original": "Thaumaturgy Controller Ability",
-    "string": "Thaumaturgy 控制器能力",
+    "string": "奇巧系控制器能力",
     "status": "TranslationComplete",
     "form_id": "041A49AA|Thaumaturgy.esp",
     "type": "SPEL FULL",
@@ -95077,7 +95077,7 @@
   },
   {
     "original": "Apothecary and Thaumaturgy Controller",
-    "string": "Apothecary 与 Thaumaturgy 控制器",
+    "string": "药剂师与奇巧系控制器",
     "status": "TranslationComplete",
     "form_id": "01ADA501|Thaumaturgy.esp",
     "type": "PERK FULL",
