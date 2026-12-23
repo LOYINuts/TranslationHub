@@ -1,17 +1,17 @@
 #!/usr/bin/env python3
-"""Build the Missives - Worldspace Additions zh_CN ESP translation FOMOD.
+"""Build the Missives zh_CN ESP translation FOMOD.
 
-The upstream FOMOD layout and per-patch dependency flags are mirrored, but every
-folder contains only the translated ESP payload. Install the original mod first,
-then this translation package on top.
+The translated ESP and Settings Loader MCM text are overlaid on the original
+mod. Install the original Missives mod first, then this translation package on
+top.
 
 Run ``uv run build_missives_fomod.py --build``. The builder:
   1. Extracts the upstream archive into a temporary directory.
   2. Writes the translations from ``translations.dsd.json`` directly into the
-     extracted ESPs with bethkit (``esp_io.write_translated_plugin``) and
+     extracted ESP with bethkit (``esp_io.write_translated_plugin``) and
      verifies the readback counts and plugin headers.
-  3. Copies the translated ESPs into the FOMOD output tree, writes fomod XML,
-     and creates the final 7z archive.
+  3. Copies the translated ESP and MCM text into the FOMOD output tree, writes
+     fomod XML, and creates the final 7z archive.
 
 Also supports ``--check`` / ``--changed`` / ``--sync --yes`` / ``--accept-source``
 for the DSD translation store.
@@ -53,58 +53,10 @@ HERE = Path(__file__).resolve().parent
 PROJECT = HERE / "other_translation" / "missives"
 MANIFEST = PROJECT / "manifest.json"
 DSD = PROJECT / DSD_FILENAME
-
-# (display name, output folder, plugin file, worldspace master it needs)
-MISSIVE_PLUGINS = [
-    (
-        "Missives - Solstheim Patch",
-        "Missives - Solstheim Patch",
-        "Missives - Solstheim.esp",
-        "Dragonborn.esm",
-    ),
-    (
-        "Missives - Bruma Patch",
-        "Missives - Bruma Patch",
-        "Missives - Heartland.esp",
-        "BSHeartland.esm",
-    ),
-    (
-        "Missives - Falskaar Patch",
-        "Missives - Falskaar Patch",
-        "Missives - Falskaar Patch.esp",
-        "Falskaar.esm",
-    ),
-    (
-        "Missives - Wyrmstooth Patch",
-        "Missives - Wyrmstooth Patch",
-        "Missives - Wyrmstooth.esp",
-        "Wyrmstooth.esp",
-    ),
-    (
-        "Missives - Beyond Reach",
-        "Missives - Beyond Reach",
-        "Missives - Beyond Reach.esp",
-        "arnima.esm",
-    ),
-    (
-        "Missives - Midwood Isle Patch",
-        "Missives - Midwood Isle Patch",
-        "Missives - Midwood Isle.esp",
-        "Midwood Isle.esp",
-    ),
-    (
-        "Missives - Northpoint Patch",
-        "Missives - Northpoint Patch",
-        "Missives - Northpoint Patch.esp",
-        "Northpoint.esp",
-    ),
-    (
-        "Missives - Gray Cowl Patch",
-        "Missives - Gray Cowl Patch",
-        "Missives - Gray Cowl Patch.esp",
-        "Gray Fox Cowl.esm",
-    ),
-]
+MCM_TEXT = PROJECT / "missives_english.txt"
+MCM_REL = Path("interface") / "translations" / "missives_english.txt"
+MOD_TITLE = "Missives"
+MOD_URL = "https://www.nexusmods.com/skyrimspecialedition/mods/17576"
 
 
 def attr(text: str) -> str:
@@ -117,46 +69,6 @@ def type_required(name: str) -> str:
         f'\t\t\t\t\t\t\t\t<type name="{attr(name)}"/>\n'
         "\t\t\t\t\t\t\t</typeDescriptor>"
     )
-
-
-def type_dependency(
-    default: str, patterns: list[tuple[str, list[tuple[str, str]], str]]
-) -> str:
-    lines = [
-        "\t\t\t\t\t\t\t<typeDescriptor>",
-        "\t\t\t\t\t\t\t\t<dependencyType>",
-        f'\t\t\t\t\t\t\t\t\t<defaultType name="{attr(default)}"/>',
-        "\t\t\t\t\t\t\t\t\t<patterns>",
-    ]
-    for operator, deps, result in patterns:
-        lines.append("\t\t\t\t\t\t\t\t\t\t<pattern>")
-        lines.append(
-            f'\t\t\t\t\t\t\t\t\t\t\t<dependencies operator="{attr(operator)}">'
-        )
-        for kind, value in deps:
-            if kind == "file":
-                lines.append(
-                    f'\t\t\t\t\t\t\t\t\t\t\t\t<fileDependency file="{attr(value)}" state="Active"/>'
-                )
-            elif kind == "file_missing":
-                lines.append(
-                    f'\t\t\t\t\t\t\t\t\t\t\t\t<fileDependency file="{attr(value)}" state="Missing"/>'
-                )
-            else:
-                lines.append(
-                    f'\t\t\t\t\t\t\t\t\t\t\t\t<flagDependency flag="{attr(value)}" value="{attr(kind)}"/>'
-                )
-        lines.append("\t\t\t\t\t\t\t\t\t\t\t</dependencies>")
-        lines.append(f'\t\t\t\t\t\t\t\t\t\t\t<type name="{attr(result)}"/>')
-        lines.append("\t\t\t\t\t\t\t\t\t\t</pattern>")
-    lines.extend(
-        [
-            "\t\t\t\t\t\t\t\t\t</patterns>",
-            "\t\t\t\t\t\t\t\t</dependencyType>",
-            "\t\t\t\t\t\t\t</typeDescriptor>",
-        ]
-    )
-    return "\n".join(lines)
 
 
 def render_plugin(
@@ -191,26 +103,24 @@ def render_group(name: str, group_type: str, plugins: list[str]) -> str:
 
 
 def write_module_config(root: Path, manifest: dict) -> None:
-    plugins = []
-    for display, folder, esp, dep in MISSIVE_PLUGINS:
-        plugins.append(
-            render_plugin(
-                display,
-                f"包含对应世界空间委托任务的汉化 ESP（{esp}）。需要 {dep}。",
-                folder,
-                type_dependency("Optional", [("And", [("file", dep)], "Recommended")]),
-            )
+    plugins = [
+        render_plugin(
+            f"核心插件（{plugin}）与 MCM 文本",
+            f"汉化版核心插件与 MCM 文本。请先安装原版 {MOD_TITLE}，再用本汉化覆盖对应文件。",
+            folder,
+            type_required("Required"),
         )
-
+        for plugin, folder in manifest["translated"].items()
+    ]
     config = (
         '<?xml version="1.0" encoding="utf-8"?>\n'
         '<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" '
-        'xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">\n'
+        'xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/Cutleast/FOMOD-Creation-Kit/master/res/schemas/ModConfig5.0.xsd">\n'
         f"\t<moduleName>{escape(manifest['module_name'])}</moduleName>\n"
         '\t<installSteps order="Explicit">\n'
-        '\t\t<installStep name="Custom">\n'
+        '\t\t<installStep name="安装汉化文件">\n'
         '\t\t\t<optionalFileGroups order="Explicit">\n'
-        + render_group("Missives - Worldspace Additions 汉化", "SelectAny", plugins)
+        + render_group("核心文件", "SelectAll", plugins)
         + "\n\t\t\t</optionalFileGroups>\n"
         "\t\t</installStep>\n"
         "\t</installSteps>\n"
@@ -222,14 +132,14 @@ def write_module_config(root: Path, manifest: dict) -> None:
 
 def write_info(root: Path, manifest: dict) -> None:
     info = (
-        "<fomod>\n"
+        '<?xml version="1.0" encoding="utf-8"?>\n'
+        '<fomod xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" '
+        'xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/Cutleast/FOMOD-Creation-Kit/master/res/schemas/info.xsd">\n'
         f"\t<Name>{escape(manifest['display_name'])}</Name>\n"
         "\t<Author>LOYINuts</Author>\n"
         f"\t<Version>{escape(manifest['version'])}</Version>\n"
-        "\t<Description>Missives - Worldspace Additions 汉化</Description>\n"
-        "\t<Groups>\n"
-        "\t\t<element>https://www.nexusmods.com/games/skyrimspecialedition/mods/183305/</element>\n"
-        "\t</Groups>\n"
+        f"\t<Website>{MOD_URL}</Website>\n"
+        f"\t<Description>{MOD_TITLE} 简体中文 ESP 与 Settings Loader MCM 文本汉化。请先安装原版模组，再用本汉化覆盖对应文件。</Description>\n"
         "</fomod>\n"
     )
     (root / "fomod").mkdir(parents=True, exist_ok=True)
@@ -239,8 +149,8 @@ def write_info(root: Path, manifest: dict) -> None:
 def cmd_build(manifest: dict) -> int:
     entries = load_dsd(DSD)
     seven = find_seven_zip()
-    extracted = Path(tempfile.mkdtemp(prefix="missives_src_"))
-    work_dir = Path(tempfile.mkdtemp(prefix="missives_out_"))
+    extracted = Path(tempfile.mkdtemp(prefix="missives_base_src_"))
+    work_dir = Path(tempfile.mkdtemp(prefix="missives_base_out_"))
     out_dir = work_dir / "out"
     out_dir.mkdir()
     stage = work_dir / "stage"
@@ -281,6 +191,9 @@ def cmd_build(manifest: dict) -> int:
             dst = stage / folder / plugin
             dst.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(out_dir / plugin, dst)
+            mcm_dst = stage / folder / MCM_REL
+            mcm_dst.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(MCM_TEXT, mcm_dst)
 
         log.info(
             "bethkit: seen=%d matched=%d mismatch=%d expected=%d",

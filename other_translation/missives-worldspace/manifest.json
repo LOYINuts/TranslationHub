@@ -1,0 +1,27 @@
+{
+  "module_name": "Missives - Worldspace Additions - LOYI CHS",
+  "display_name": "Missives - Worldspace Additions - LOYI CHS",
+  "version": "2.14",
+  "archive": "F:/games/MO2data/MYSSE/downloads/Missives - Worldspace Additions FOMOD_26788 26788 2.14 2026-11-29T00-03Z zYsEpAhXG.7z",
+  "output_fomod": "F:/archive/FOMOD/Missives - Worldspace Additions - LOYI CHS",
+  "plugins": {
+    "Missives - Solstheim.esp": "1. Missives - Solstheim Patch",
+    "Missives - Heartland.esp": "2. Missives - Bruma Patch",
+    "Missives - Falskaar Patch.esp": "3. Missives - Falskaar Patch",
+    "Missives - Wyrmstooth.esp": "4. Missives - Wyrmstooth Patch",
+    "Missives - Beyond Reach.esp": "5. Missives - Beyond Reach",
+    "Missives - Midwood Isle.esp": "6. Missives - Midwood Isle Patch",
+    "Missives - Northpoint Patch.esp": "7. Missives - Northpoint Patch",
+    "Missives - Gray Cowl Patch.esp": "8. Missives - Gray Cowl Patch"
+  },
+  "translated": {
+    "Missives - Solstheim.esp": "Missives - Solstheim Patch",
+    "Missives - Heartland.esp": "Missives - Bruma Patch",
+    "Missives - Falskaar Patch.esp": "Missives - Falskaar Patch",
+    "Missives - Wyrmstooth.esp": "Missives - Wyrmstooth Patch",
+    "Missives - Beyond Reach.esp": "Missives - Beyond Reach",
+    "Missives - Midwood Isle.esp": "Missives - Midwood Isle Patch",
+    "Missives - Northpoint Patch.esp": "Missives - Northpoint Patch",
+    "Missives - Gray Cowl Patch.esp": "Missives - Gray Cowl Patch"
+  }
+}
