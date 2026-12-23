@@ -10,7 +10,7 @@
   },
   {
     "original": "<font face=\"$HandwrittenFont\">\r\n\r\nDear Ulla,\r\n\r\nIt's been weeks since your last letter and my heart is heavy with worry. \r\n\r\nThe news you heard about Brurid is true. He managed to escape prison and I fear he might seek vengeance by attacking you or Erik. The man is a sick bastard. I know your brother is staying at the fort, but he's no warrior and I cannot stand not knowing if you're okay. I will come back home.\r\n\r\nStalleo",
-    "string": "<font face=\"$HandwrittenFont\">\r\n\r\n亲爱的乌拉，\r\n\r\n距离你上次来信已经好几个星期了，我的心情非常沉重。\r\n\r\n你听到的关于布瑞德的传言是真的——他已经成功越狱了。我担心他会找你或艾瑞克报仇。他是个变态、残忍的混蛋。我知道你兄弟守在要塞里，可他不是战士，我实在受不了这种不知道你是否平安的煎熬。我会回家的。\r\n\r\n斯塔莱奥",
+    "string": "<font face=\"$HandwrittenFont\">\r\n\r\n亲爱的乌拉，\r\n\r\n距离你上次来信已经好几个星期了，我的心情非常沉重。\r\n\r\n你听到的关于布瑞德的传言是真的——他已经成功越狱了。我担心他会找你或艾瑞克报仇。他是个变态、残忍的混蛋。我知道你兄弟还留在要塞里，可他不是战士，我实在受不了这种不知道你是否平安的煎熬。我会回家的。\r\n\r\n斯塔莱奥",
     "status": "TranslationComplete",
     "form_id": "01000887|Infiltration - Quest Expansion.esp",
     "type": "BOOK DESC",
@@ -127,7 +127,7 @@
   },
   {
     "original": "I wish we could offer more help, but our last attack went sour and we are all that is left.",
-    "string": "我希望我们能提供更多帮助，但上次我们进攻要塞失败，现在只剩下我们这点人了。",
+    "string": "我也希望我们能多出些力，可上次进攻失败了，如今就剩我们这些人了。",
     "status": "TranslationComplete",
     "form_id": "0004BD97|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
@@ -271,7 +271,7 @@
   },
   {
     "original": "But to invade my home, kidnap my family...",
-    "string": "但侵入我家绑架我的家人……",
+    "string": "可他们竟闯进我家，绑架了我的家人……",
     "status": "TranslationComplete",
     "form_id": "00093A6C|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
@@ -532,7 +532,7 @@
   },
   {
     "original": "Finally. One less traitor in the world. It's a pleasure to see the work of someone so competent.",
-    "string": "终于，世界上又少了一个可耻的叛徒，我很高兴看到做事如此利索的人。",
+    "string": "终于。世上又少了一个叛徒。能看到能力如此出众的人办成此事，真是件快事。",
     "status": "TranslationComplete",
     "form_id": "01000806|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
@@ -595,7 +595,7 @@
   },
   {
     "original": "Bandit filth...",
-    "string": "肮脏的强盗……",
+    "string": "强盗渣滓……",
     "status": "TranslationComplete",
     "form_id": "0100080E|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
@@ -658,7 +658,7 @@
   },
   {
     "original": "What?! Fine, have it your way. A fight it is!",
-    "string": "什么？好吧，随你的便……来吧！",
+    "string": "什么？好吧，随你的便。那就打吧！",
     "status": "TranslationComplete",
     "form_id": "01000814|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
@@ -802,7 +802,7 @@
   },
   {
     "original": "My son is dead. Damn them all to Oblivion!",
-    "string": "我儿子也死了……这些混蛋统统都下湮灭去吧！",
+    "string": "我儿子死了。诅咒他们全都下湮灭去吧！",
     "status": "TranslationComplete",
     "form_id": "01000828|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
@@ -892,7 +892,7 @@
   },
   {
     "original": "I need time to honor the fallen... and reflect on my own life.",
-    "string": "我需要时间来纪念逝去的人……并反思我自己的生活。",
+    "string": "我需要时间来悼念逝者……并反思自己的人生。",
     "status": "TranslationComplete",
     "form_id": "01000833|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
@@ -946,7 +946,7 @@
   },
   {
     "original": "Thank you. Ysmir's blessing on you.",
-    "string": "谢谢……伊斯米尔祝福你。",
+    "string": "谢谢。愿伊斯米尔祝福你。",
     "status": "TranslationComplete",
     "form_id": "0100083C|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
@@ -964,7 +964,7 @@
   },
   {
     "original": "Hmm, an unfortunate bit of business, that. These bandits pushed them to their breaking point, I'm afraid.",
-    "string": "嗯，真是不幸的事情，恐怕是这些强盗把他们逼到了这种绝境。",
+    "string": "嗯，这事确实不幸。恐怕是这些强盗把他们逼到了绝境。",
     "status": "TranslationComplete",
     "form_id": "0100083F|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
@@ -973,7 +973,7 @@
   },
   {
     "original": "Played a little too rough, if you catch my meaning. I never intended for them to die.",
-    "string": "玩得有点过火了，你懂我的意思。我可没打算让他们死。",
+    "string": "下手重了点，你懂我的意思。我可没打算要他们的命。",
     "status": "TranslationComplete",
     "form_id": "0100083F|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
@@ -1018,7 +1018,7 @@
   },
   {
     "original": "I'm a wizard. They'll find any excuse to lock us up. It's jealousy. I'm sure of it.",
-    "string": "我是个巫师，他们会找任何借口把我们关起来。这是出于对我的嫉妒，我对此很确定。",
+    "string": "我是个巫师，他们会找任何借口把我们关起来。纯粹是嫉妒，我敢肯定。",
     "status": "TranslationComplete",
     "form_id": "0100084B|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
@@ -1108,7 +1108,7 @@
   },
   {
     "original": "Well, I can only assume you had something to do with it. Obviously he had wronged you too.",
-    "string": "好吧，我只能假设你也和这事有关系，显然他也做了对不起你的事情。",
+    "string": "好吧，我只能猜想这事和你有关。显然他也得罪过你。",
     "status": "TranslationComplete",
     "form_id": "01000863|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
@@ -1135,7 +1135,7 @@
   },
   {
     "original": "We were good friends before the war. But after the fighting broke out, we didn't exactly see eye to eye.",
-    "string": "在战争前我们是好朋友，但战争爆发后，我们的看法并不一致。",
+    "string": "战前我们是好朋友，可战事爆发后，我们的意见就没一致过。",
     "status": "TranslationComplete",
     "form_id": "01000866|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
@@ -1171,7 +1171,7 @@
   },
   {
     "original": "Come on, you monster!",
-    "string": "来吧，怪物！",
+    "string": "来啊，怪物！",
     "status": "TranslationComplete",
     "form_id": "01000882|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
@@ -1189,7 +1189,7 @@
   },
   {
     "original": "Come on, you monster!",
-    "string": "来吧，怪物！",
+    "string": "来啊，怪物！",
     "status": "TranslationComplete",
     "form_id": "01000886|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
@@ -1234,7 +1234,7 @@
   },
   {
     "original": "Stalleo... You miserable wretch.",
-    "string": "斯塔莱奥，你这个可怜虫……",
+    "string": "斯塔莱奥……你这个可悲的窝囊废。",
     "status": "TranslationComplete",
     "form_id": "01000D6A|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
@@ -1324,7 +1324,7 @@
   },
   {
     "original": "Then you are of no use to me.",
-    "string": "那你对我就没啥用了……",
+    "string": "那你就对我没用了。",
     "status": "TranslationComplete",
     "form_id": "01000D70|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
@@ -1360,7 +1360,7 @@
   },
   {
     "original": "Oh, the miserable wretch Stalleo has finally found someone competent enough to stick the final dagger in my back.",
-    "string": "哦，斯塔莱奥那个脓包软蛋终于找到了一个有能力的人，可以在我的背后狠狠地再捅上一刀。",
+    "string": "哦，斯塔莱奥那个可悲的窝囊废终于找到了一个够本事的人，能往我背后捅上最后一刀。",
     "status": "TranslationComplete",
     "form_id": "01000D74|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
@@ -1369,7 +1369,7 @@
   },
   {
     "original": "The man is a traitor, as far as I am concerned. What kind of person has their friend sent to an extended stay in prison?",
-    "string": "在我看来，他就是个叛徒。什么样的混蛋会把亲朋挚友亲手送进监狱服刑？",
+    "string": "在我看来，他就是个叛徒。什么样的人会把朋友送进监狱长期服刑？",
     "status": "TranslationComplete",
     "form_id": "01000D74|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
@@ -1378,7 +1378,7 @@
   },
   {
     "original": "Perhaps you could do me a service... You seem honourable enough. Stalleo is a double-crossing bastard. He must pay the ultimate price.",
-    "string": "不过……也许你可以帮我个忙。你看起来是个有荣誉感的人。斯塔莱奥是个两面三刀的混蛋，他必须拿命来偿。",
+    "string": "不过……也许你可以帮我个忙。你看起来是个光明磊落的人。斯塔莱奥是个两面三刀的混蛋，他必须拿命来偿。",
     "status": "TranslationComplete",
     "form_id": "01000D74|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
@@ -1459,7 +1459,7 @@
   },
   {
     "original": "He should be just outside of the main gate. My men have been keeping an eye on him. He still thinks he has some sort of claim to this fort... Fool.",
-    "string": "他这会儿应该就驻扎在大门外面，我的手下一直在监视着他。他似乎仍然认为自己对这座要塞拥有某种所有权，真是个蠢货……",
+    "string": "他现在应该就在大门外。我的手下一直盯着他。他还以为自己有权拥有这座要塞……蠢货。",
     "status": "TranslationComplete",
     "form_id": "01000D79|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
@@ -1468,7 +1468,7 @@
   },
   {
     "original": "I am glad that you have seen the right way forward. Return to me once the task is completed.",
-    "string": "我很高兴你在这件事上看到了正确的方向，完成这件事后再来找我吧。",
+    "string": "我很高兴你选对了路。事情办完后回来找我。",
     "status": "TranslationComplete",
     "form_id": "01000D7A|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
@@ -1477,7 +1477,7 @@
   },
   {
     "original": "I'm working for Stalleo now.",
-    "string": "我现在为斯塔莱奥工作了。",
+    "string": "我现在替斯塔莱奥办事了。",
     "status": "TranslationComplete",
     "form_id": "01000D7D|Infiltration - Quest Expansion.esp",
     "type": "DIAL FULL",
@@ -1522,7 +1522,7 @@
   },
   {
     "original": "I do not fear Stalleo! Nor do I fear you! This situation obviously requires my intervention. I will put Stalleo down myself.",
-    "string": "我不怕斯塔莱奥，更不怕你！这种情况显然需要我的介入，我会亲自去取斯塔莱奥的狗命！",
+    "string": "我不怕斯塔莱奥，也不怕你！眼下的局面显然需要我出手干预。我会亲手解决斯塔莱奥。",
     "status": "TranslationComplete",
     "form_id": "01000800|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
@@ -1585,7 +1585,7 @@
   },
   {
     "original": "I have entered Treva's Watch and spoken to a wizard called Brurid. He has asked me to take care of his old friend Stalleo who is outside of the fort. I can kill Stalleo, convince him to leave, or get his side of the story.",
-    "string": "我潜入了翠瓦警戒堡，与一位名叫布瑞德的巫师交谈。他让我“照顾”他在要塞外的老朋友斯塔莱奥。我可以杀死斯塔莱奥，说服他离开，或者听听他的说法。",
+    "string": "我进入了翠瓦警戒堡，与一位名叫布瑞德的巫师交谈。他让我“照顾”他在要塞外的老朋友斯塔莱奥。我可以杀死斯塔莱奥，说服他离开，或者听听他的说法。",
     "status": "TranslationComplete",
     "form_id": "0004B2A1|Infiltration - Quest Expansion.esp",
     "type": "QUST CNAM",
@@ -1621,7 +1621,7 @@
   },
   {
     "original": "After Stalleo confronted Brurid, Brurid asked me for my help in killing Stalleo. I can side with either of them.",
-    "string": "在斯塔莱奥与布瑞德对峙后，布瑞德请求我帮助杀死斯塔莱奥。我可以选择站在他们任何一方。",
+    "string": "在斯塔莱奥与布瑞德对峙后，布瑞德请求我帮助杀死斯塔莱奥。我可以选择支持他们中的任何一方。",
     "status": "TranslationComplete",
     "form_id": "0004B2A1|Infiltration - Quest Expansion.esp",
     "type": "QUST CNAM",
@@ -1729,7 +1729,7 @@
   },
   {
     "original": "Deal with Stalleo or deal with Brurid",
-    "string": "选择对付斯塔莱奥，或是对付布瑞德",
+    "string": "解决斯塔莱奥，或解决布瑞德",
     "status": "TranslationComplete",
     "form_id": "0004B2A1|Infiltration - Quest Expansion.esp",
     "type": "QUST NNAM",
