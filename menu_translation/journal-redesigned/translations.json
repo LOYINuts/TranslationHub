@@ -169,5 +169,10 @@
   "$QJUI_ORG_SPACE": "空格",
   "$QJUI_ORG_STORAGE_UNAVAILABLE": "整理任务需要 JContainers。请确认已安装的 JContainers 版本与游戏版本兼容。",
   "$QJUI_ORG_TITLE": "整理任务",
-  "$QJUI_ORG_UNREADABLE": "无法读取已保存的任务整理设置。为避免覆盖原有设置，已禁用编辑功能。"
+  "$QJUI_ORG_UNREADABLE": "无法读取已保存的任务整理设置。为避免覆盖原有设置，已禁用编辑功能。",
+  "$QJUI_LIST_LAYOUT": "列表布局",
+  "$QJUI_QUEST_ROW_GAP": "任务行间距",
+  "$QJUI_QUEST_ROW_GAP_HELP": "调整主列表中任务之间的间距。数值越小，任务排列越紧凑。默认值为 10。",
+  "$QJUI_SYSTEM_VISIBLE_ROWS": "可见系统行数",
+  "$QJUI_SYSTEM_VISIBLE_ROWS_HELP": "设置同时显示的系统条目上限。默认值为 8。"
 }
