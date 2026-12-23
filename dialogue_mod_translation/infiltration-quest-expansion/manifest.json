@@ -1,0 +1,8 @@
+{
+  "module": "Infiltration - Quest Expansion",
+  "version": "f1.03",
+  "plugins": {
+    "Infiltration - Quest Expansion.esp": "F:/games/MO2data/MYSSE/mods/Infiltration - Quest Expansion/Infiltration - Quest Expansion.esp"
+  },
+  "output_archive": "F:/汉化发布/infiltration-quest-expansion.7z"
+}

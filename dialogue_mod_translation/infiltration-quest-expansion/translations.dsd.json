@@ -1,0 +1,1793 @@
+[
+  {
+    "original": "To My Wife",
+    "string": "致我的妻子",
+    "status": "TranslationComplete",
+    "form_id": "01000887|Infiltration - Quest Expansion.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "StalleoWifeLetter"
+  },
+  {
+    "original": "<font face=\"$HandwrittenFont\">\r\n\r\nDear Ulla,\r\n\r\nIt's been weeks since your last letter and my heart is heavy with worry. \r\n\r\nThe news you heard about Brurid is true. He managed to escape prison and I fear he might seek vengeance by attacking you or Erik. The man is a sick bastard. I know your brother is staying at the fort, but he's no warrior and I cannot stand not knowing if you're okay. I will come back home.\r\n\r\nStalleo",
+    "string": "<font face=\"$HandwrittenFont\">\r\n\r\n亲爱的乌拉，\r\n\r\n距离你上次来信已经好几个星期了，我的心情非常沉重。\r\n\r\n你听到的关于布瑞德的传言是真的——他已经成功越狱了。我担心他会找你或艾瑞克报仇。他是个变态、残忍的混蛋。我知道你兄弟守在要塞里，可他不是战士，我实在受不了这种不知道你是否平安的煎熬。我会回家的。\r\n\r\n斯塔莱奥",
+    "status": "TranslationComplete",
+    "form_id": "01000887|Infiltration - Quest Expansion.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "StalleoWifeLetter"
+  },
+  {
+    "original": "Stalleo",
+    "string": "斯塔莱奥",
+    "status": "TranslationComplete",
+    "form_id": "0004B4AF|Infiltration - Quest Expansion.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "stalleo"
+  },
+  {
+    "original": "Stalleo's Bodyguard",
+    "string": "斯塔莱奥的侍卫",
+    "status": "TranslationComplete",
+    "form_id": "0004B4B1|Infiltration - Quest Expansion.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "dunTrevasWatchStalleosVanguardMale"
+  },
+  {
+    "original": "Stalleo's Bodyguard",
+    "string": "斯塔莱奥的侍卫",
+    "status": "TranslationComplete",
+    "form_id": "00093A76|Infiltration - Quest Expansion.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "dunTrevasWatchStalleosVanguardFemale"
+  },
+  {
+    "original": "Brurid",
+    "string": "布瑞德",
+    "status": "TranslationComplete",
+    "form_id": "01000D62|Infiltration - Quest Expansion.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "dunTrevasWatchBrurid"
+  },
+  {
+    "original": "Key to Trevas Watch Gate",
+    "string": "翠瓦警戒堡大门钥匙",
+    "status": "TranslationComplete",
+    "form_id": "01000869|Infiltration - Quest Expansion.esp",
+    "type": "KEYM FULL",
+    "index": null,
+    "editor_id": "DunTrevasWatchExtKey"
+  },
+  {
+    "original": "Treva's Watch",
+    "string": "翠瓦警戒堡",
+    "status": "TranslationComplete",
+    "form_id": "00015200|Infiltration - Quest Expansion.esp",
+    "type": "CELL FULL",
+    "index": null,
+    "editor_id": "TrevasWatch01"
+  },
+  {
+    "original": "Treva's Watch Escape Tunnel",
+    "string": "翠瓦警戒堡逃生通道",
+    "status": "TranslationComplete",
+    "form_id": "0004761B|Infiltration - Quest Expansion.esp",
+    "type": "CELL FULL",
+    "index": null,
+    "editor_id": "TrevasWatch02"
+  },
+  {
+    "original": "Skyrim",
+    "string": "天际",
+    "status": "TranslationComplete",
+    "form_id": "0000003C|Infiltration - Quest Expansion.esp",
+    "type": "WRLD FULL",
+    "index": null,
+    "editor_id": "Tamriel"
+  },
+  {
+    "original": "What's going on here?",
+    "string": "这里出什么事了？",
+    "status": "TranslationComplete",
+    "form_id": "0004B4B4|Infiltration - Quest Expansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "stalleoGiveQuestTopic"
+  },
+  {
+    "original": "Finally, reinforcements have arrived.",
+    "string": "援军终于到了。",
+    "status": "TranslationComplete",
+    "form_id": "0004BD98|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "I was expecting more, though. You'd better be good.",
+    "string": "不过我原本指望来更多人。你最好有点本事。",
+    "status": "TranslationComplete",
+    "form_id": "0004BD98|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I'll do it.",
+    "string": "交给我。",
+    "status": "TranslationComplete",
+    "form_id": "0004BD94|Infiltration - Quest Expansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "dunTrevasWatchStalleoAccept"
+  },
+  {
+    "original": "I wish we could offer more help, but our last attack went sour and we are all that is left.",
+    "string": "我希望我们能提供更多帮助，但上次我们进攻要塞失败，现在只剩下我们这点人了。",
+    "status": "TranslationComplete",
+    "form_id": "0004BD97|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "Good luck.",
+    "string": "祝你好运。",
+    "status": "TranslationComplete",
+    "form_id": "0004BD97|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I don't have time for this.",
+    "string": "我没时间管这些。",
+    "status": "TranslationComplete",
+    "form_id": "0004BD95|Infiltration - Quest Expansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "dunTrevasWatchQSTGoodbye"
+  },
+  {
+    "original": "Fine, then. The blood of my family is on your hands, as well as Brurid's.",
+    "string": "很好。你和布瑞德的手上都沾满我家族的血。",
+    "status": "TranslationComplete",
+    "form_id": "0004BD99|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "The fort is yours.",
+    "string": "要塞是你的了。",
+    "status": "TranslationComplete",
+    "form_id": "0004CDB0|Infiltration - Quest Expansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "dunTrevasWatchCompleteTopic"
+  },
+  {
+    "original": "This is a great service you've done for me. I will not soon forget.",
+    "string": "你帮了我一件大忙，我不会忘记这份恩情的。",
+    "status": "TranslationComplete",
+    "form_id": "01000835|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "My family... I... I need time to honor the fallen, and reflect on my own life.",
+    "string": "我的家人……我……我需要时间缅怀逝者，反思自己的人生。",
+    "status": "TranslationComplete",
+    "form_id": "01000835|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Thank you for your help. Did you see my family inside?",
+    "string": "谢谢你的帮助。你在里面看到我的家人了吗？",
+    "status": "TranslationComplete",
+    "form_id": "0004CDB2|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Who is Brurid?",
+    "string": "谁是布瑞德？",
+    "status": "TranslationComplete",
+    "form_id": "0004CDB1|Infiltration - Quest Expansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "dunTrevasWatchQuestRunningTopic"
+  },
+  {
+    "original": "What can I expect in return for my help?",
+    "string": "我出手能得到什么？",
+    "status": "TranslationComplete",
+    "form_id": "00093A62|Infiltration - Quest Expansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "dunTrevasWatchQSTRewardHelp"
+  },
+  {
+    "original": "My family is everything to me. Clear the fort and on top of the posted reward, you can have whatever items you'd like.",
+    "string": "家人就是我的一切。清剿要塞吧，除了悬赏的报酬之外，里面的物品你想要什么就拿什么。",
+    "status": "TranslationComplete",
+    "form_id": "00093A72|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Do you have a plan?",
+    "string": "你有什么计划吗？",
+    "status": "TranslationComplete",
+    "form_id": "00093A63|Infiltration - Quest Expansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "dunTrevasWatchQSTHaveAPlan"
+  },
+  {
+    "original": "The front gate is locked, so you'll need to use the mine entrance behind us. Open the front gate and we'll try and give you some support.",
+    "string": "要塞前门锁着，你得从我们身后的矿坑入口进去。打开前门，我们会设法支援你。",
+    "status": "TranslationComplete",
+    "form_id": "00093A6A|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Sounds like more than just \"bad blood.\"",
+    "string": "听起来可不只是“积怨”那么简单。",
+    "status": "TranslationComplete",
+    "form_id": "00093A64|Infiltration - Quest Expansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "dunTrevasWatchQSTBadBlood"
+  },
+  {
+    "original": "You ask a lot of questions for a mercenary. Just get in there and open the gate. We'll try and provide help once that's done.",
+    "string": "作为佣兵，你问的问题也太多了。进去把门打开，门一开我们就设法支援你。",
+    "status": "TranslationComplete",
+    "form_id": "00093A6B|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "I suspect Brurid planned this. There's been bad blood between us since the king's death.",
+    "string": "我怀疑是布瑞德策划的。自从至高王死后，我们之间就一直不和。",
+    "status": "TranslationComplete",
+    "form_id": "00093A6C|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "But to invade my home, kidnap my family...",
+    "string": "但侵入我家绑架我的家人……",
+    "status": "TranslationComplete",
+    "form_id": "00093A6C|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Are you here to help?",
+    "string": "你是来帮忙的吗？",
+    "status": "TranslationComplete",
+    "form_id": "00093A6E|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "I'm sick of waiting. When are we going to see some action?",
+    "string": "我实在等腻了。什么时候才有行动？",
+    "status": "TranslationComplete",
+    "form_id": "01000877|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Move along. Nothing to see here.",
+    "string": "走开吧。没什么可看的。",
+    "status": "TranslationComplete",
+    "form_id": "01000878|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "I will take back my family's castle.",
+    "string": "我要夺回我家族的城堡。",
+    "status": "TranslationComplete",
+    "form_id": "00093A6F|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Stay sharp.",
+    "string": "保持警惕。",
+    "status": "TranslationComplete",
+    "form_id": "01000843|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Let's teach these bastards a lesson.",
+    "string": "教训教训这群混蛋。",
+    "status": "TranslationComplete",
+    "form_id": "01000851|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Lead the way.",
+    "string": "带路吧。",
+    "status": "TranslationComplete",
+    "form_id": "01000844|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "No time to talk. Let's keep moving!",
+    "string": "没时间聊天了，我们继续前进吧！",
+    "status": "TranslationComplete",
+    "form_id": "0100086F|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "We did it!",
+    "string": "我们成功了！",
+    "status": "TranslationComplete",
+    "form_id": "01000853|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Great, let's go!",
+    "string": "太好了，我们走！",
+    "status": "TranslationComplete",
+    "form_id": "01000852|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Keep your eyes open for ambushes. These forts have too many blind corners.",
+    "string": "睁大眼睛，小心埋伏。这些堡垒死角太多。",
+    "status": "TranslationComplete",
+    "form_id": "0100084C|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "I've got your back, don't worry.",
+    "string": "我会掩护你，别担心。",
+    "status": "TranslationComplete",
+    "form_id": "0100084D|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "If you bring mead, you're welcome here! Even if you don't, you're still welcome!",
+    "string": "带了蜜酒，我们欢迎！没带蜜酒，照样欢迎！",
+    "status": "TranslationComplete",
+    "form_id": "01000845|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "We sure showed them, eh? Thanks for your part in all that.",
+    "string": "我们可好好教训了他们一顿，对吧？也谢谢你出了力。",
+    "status": "TranslationComplete",
+    "form_id": "0100084F|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Thank you for your role in all of this. ",
+    "string": "谢谢你所做的一切。",
+    "status": "TranslationComplete",
+    "form_id": "01000850|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "The hero returns. I suppose you're welcome to stay as long as you'd like. It's only fair.",
+    "string": "英雄回来了啊。你想待多久就待多久吧，这是你应得的。",
+    "status": "TranslationComplete",
+    "form_id": "01000846|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "I hope that you bring me good news. Otherwise please, hold your tongue.",
+    "string": "我希望你能给我带来好消息。否则，请你不要多话。",
+    "status": "TranslationComplete",
+    "form_id": "01000864|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Things are finally looking up, aren't they?",
+    "string": "情况终于好转了，不是吗？",
+    "status": "TranslationComplete",
+    "form_id": "01000876|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "What is it that you need?",
+    "string": "你需要什么？",
+    "status": "TranslationComplete",
+    "form_id": "01000848|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Surely you have other matters to attend to?",
+    "string": "你肯定还有其他事情要做吧？",
+    "status": "TranslationComplete",
+    "form_id": "01000847|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Anyway, here is your reward. Thanks again.",
+    "string": "不管怎样，这是你的报酬。再次谢谢你。",
+    "status": "TranslationComplete",
+    "form_id": "000B3161|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "I've already killed Brurid.",
+    "string": "我已经杀了布瑞德。",
+    "status": "TranslationComplete",
+    "form_id": "000E36B8|Infiltration - Quest Expansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "dunTrevasWatchQSTAllClear"
+  },
+  {
+    "original": "You've already taken care of it? Thank you, friend.",
+    "string": "你已经处理好了？谢谢你，朋友。",
+    "status": "TranslationComplete",
+    "form_id": "000E36BA|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Leave this fort or I'll kill you. You don't stand a chance. (Intimidate)",
+    "string": "离开这座要塞，否则我就杀了你。你毫无胜算。（恐吓）",
+    "status": "TranslationComplete",
+    "form_id": "01000801|Infiltration - Quest Expansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "dunTrevasWatchQSTBrurid11"
+  },
+  {
+    "original": "I see Stalleo has coerced you into doing his bidding... This venture is no longer viable.",
+    "string": "看来是斯塔莱奥胁迫你为他卖命……这笔买卖没法再做下去了。",
+    "status": "TranslationComplete",
+    "form_id": "01000802|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "Run back to your master and tell him the fort is his again. Oh, and perhaps you should tell him to stay out of the basement.",
+    "string": "滚回去告诉你的主人，要塞又归他了。哦，对了，也许你该告诉他别去地下室。",
+    "status": "TranslationComplete",
+    "form_id": "01000802|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Prove your theory!",
+    "string": "证明你的说法啊！",
+    "status": "TranslationComplete",
+    "form_id": "01000803|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Stalleo won't be a problem anymore.",
+    "string": "斯塔莱奥被我解决了。",
+    "status": "TranslationComplete",
+    "form_id": "01000805|Infiltration - Quest Expansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "dunTrevasWatchQSTBruridEnd01Topic"
+  },
+  {
+    "original": "Finally. One less traitor in the world. It's a pleasure to see the work of someone so competent.",
+    "string": "终于，世界上又少了一个可耻的叛徒，我很高兴看到做事如此利索的人。",
+    "status": "TranslationComplete",
+    "form_id": "01000806|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "Here is a reward befitting of the deed. Now, leave me in peace.",
+    "string": "这是与你功劳相称的报酬。现在，让我清静一会儿吧。",
+    "status": "TranslationComplete",
+    "form_id": "01000806|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "You made the right decision. Stalleo has finally gotten what he deserves.",
+    "string": "你做出了正确的决定，斯塔莱奥终于得到了他应得的下场。",
+    "status": "TranslationComplete",
+    "form_id": "01000808|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "Here is your reward. Now, leave me to my fort.",
+    "string": "这是你的报酬。现在，让我独自待在我的要塞里吧。",
+    "status": "TranslationComplete",
+    "form_id": "01000808|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "You don't stand a chance against Brurid. You need to get out of here. (Persuade)",
+    "string": "你根本无法对抗布瑞德，你得离开这里。（劝说）",
+    "status": "TranslationComplete",
+    "form_id": "0100080A|Infiltration - Quest Expansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "dunTrevasWatchQSTStalleo01Topic"
+  },
+  {
+    "original": "Alright, yes, I see your point... But my family... Hopefully they made it to safety before the attack.",
+    "string": "好吧……行，我明白你的意思。但我的家人……真希望他们在袭击前就安全撤离了。",
+    "status": "TranslationComplete",
+    "form_id": "0100080B|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "No. The answer is no, I tell you. You understand me?!",
+    "string": "不，我告诉你，这绝不可能。听懂了吗？",
+    "status": "TranslationComplete",
+    "form_id": "0100080C|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Bandit filth...",
+    "string": "肮脏的强盗……",
+    "status": "TranslationComplete",
+    "form_id": "0100080E|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "We have to keep moving!",
+    "string": "我们必须继续前行！",
+    "status": "TranslationComplete",
+    "form_id": "01000E03|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Die, you dog!",
+    "string": "死吧，狗东西！",
+    "status": "TranslationComplete",
+    "form_id": "01000834|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "The fort is Brurid's. Leave or I'll kill you where you stand. (Intimidate)",
+    "string": "这座要塞属于布瑞德。滚出去，否则我就地宰了你。（恐吓）",
+    "status": "TranslationComplete",
+    "form_id": "01000810|Infiltration - Quest Expansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "dunTrevasWatchQSTStalleo02Topic"
+  },
+  {
+    "original": "Fine then. The blood of my family is on your hands as well as Brurid's.",
+    "string": "很好。你和布瑞德的手上都沾满我家族的血。",
+    "status": "TranslationComplete",
+    "form_id": "01000811|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "What?! My family is everything to me... I'll kill you!",
+    "string": "什么？我的家人就是我的一切……我要杀了你！",
+    "status": "TranslationComplete",
+    "form_id": "01000812|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Actually, I'm here to kill you.",
+    "string": "事实上，我是来杀你的。",
+    "status": "TranslationComplete",
+    "form_id": "01000813|Infiltration - Quest Expansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "dunTrevasWatchQSTStalleo03"
+  },
+  {
+    "original": "What?! Fine, have it your way. A fight it is!",
+    "string": "什么？好吧，随你的便……来吧！",
+    "status": "TranslationComplete",
+    "form_id": "01000814|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "This will be easier if we go together. (Persuade)",
+    "string": "我们一起去的话，事情会好办些。（说服）",
+    "status": "TranslationComplete",
+    "form_id": "01000816|Infiltration - Quest Expansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "dunTrevasWatchQSTStalleoFollow01Topic"
+  },
+  {
+    "original": "Well... Alright, yes. I see your point. Come on.",
+    "string": "嗯……好吧，是的。我明白你的意思，我们走吧。",
+    "status": "TranslationComplete",
+    "form_id": "01000817|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "Lead the way.",
+    "string": "带路吧。",
+    "status": "TranslationComplete",
+    "form_id": "01000817|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Can't do that and keep an eye on things here at the same time.",
+    "string": "我没法一边跟你去，一边盯着这里的情况。",
+    "status": "TranslationComplete",
+    "form_id": "01000818|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "Go on ahead. I'll stand guard.",
+    "string": "去吧。我会保持警戒的。",
+    "status": "TranslationComplete",
+    "form_id": "01000818|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "You don't need to know.",
+    "string": "你没必要知道。",
+    "status": "TranslationComplete",
+    "form_id": "0100081A|Infiltration - Quest Expansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "dunTrevasWatchQSTBrurid12"
+  },
+  {
+    "original": "One of those hero types, are you? Well, let me tell you, I'm not some sort of low-spirited marauder. Killing me will do no good.",
+    "string": "你也是那种英雄人物？好吧，我告诉你，我可不是什么下作的劫匪。杀了我对你没有好处。",
+    "status": "TranslationComplete",
+    "form_id": "01000D77|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "You wish to carry out an honourable deed? I can point you in the right direction... Stalleo.",
+    "string": "你想做一件光荣的事？我可以给你指条明路……斯塔莱奥。",
+    "status": "TranslationComplete",
+    "form_id": "01000D77|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "He is a gutless traitor. We were good friends back in the day, until he turned on me and had me thrown in prison.",
+    "string": "他是个没种的叛徒。当年我们是好朋友，直到他背叛我，把我送进监狱。",
+    "status": "TranslationComplete",
+    "form_id": "01000D77|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "He needs to pay for his treachery. Do this for me and you shall be richly rewarded.",
+    "string": "他得为他的背叛付出代价。替我办成这事，我保证你会得到丰厚的回报。",
+    "status": "TranslationComplete",
+    "form_id": "01000D77|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 3,
+    "editor_id": ""
+  },
+  {
+    "original": "Not yet.",
+    "string": "还没有。",
+    "status": "TranslationComplete",
+    "form_id": "0100081F|Infiltration - Quest Expansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "dunTrevasWatchQSTBrurid13"
+  },
+  {
+    "original": "Then please, get to it.",
+    "string": "那就请动手吧。",
+    "status": "TranslationComplete",
+    "form_id": "01000820|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "You brought this on us! You!",
+    "string": "这都是你害的！你！",
+    "status": "TranslationComplete",
+    "form_id": "01000823|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Now you know how it feels to experience such treachery! You have gotten exactly what you deserve!",
+    "string": "现在你知道经历这种背叛是什么感觉了吧，你罪有应得！",
+    "status": "TranslationComplete",
+    "form_id": "01000825|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Gods, no! My wife... She's dead!",
+    "string": "天啊，不！我的妻子……她死了！",
+    "status": "TranslationComplete",
+    "form_id": "01000828|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "My son is dead. Damn them all to Oblivion!",
+    "string": "我儿子也死了……这些混蛋统统都下湮灭去吧！",
+    "status": "TranslationComplete",
+    "form_id": "01000828|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I want vengeance!",
+    "string": "报仇……我要报仇！",
+    "status": "TranslationComplete",
+    "form_id": "01000828|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "I'm going to track down that monster... and murder him!",
+    "string": "我要找到那个禽兽……亲手宰了他！",
+    "status": "TranslationComplete",
+    "form_id": "01000828|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 3,
+    "editor_id": ""
+  },
+  {
+    "original": "You there! This man does not deserve your allegiance. He'll stab you in the back just as he did to me.",
+    "string": "喂，你！这个人不值得你效忠。他会在背后捅你一刀，就像他对我做的那样。",
+    "status": "TranslationComplete",
+    "form_id": "0100082A|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "Kill him, and I will reward you greatly!",
+    "string": "杀了他，我会给你丰厚的奖赏！",
+    "status": "TranslationComplete",
+    "form_id": "0100082A|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I'll kill you!",
+    "string": "我要杀了你！",
+    "status": "TranslationComplete",
+    "form_id": "0100082C|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Good...",
+    "string": "很好……",
+    "status": "TranslationComplete",
+    "form_id": "0100082F|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "Now... Let's go on ahead, see if the way is clear.",
+    "string": "现在……我们继续前行吧，看看前面通不通。",
+    "status": "TranslationComplete",
+    "form_id": "0100082F|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I'm sorry, they're dead.",
+    "string": "对不起，他们都死了。",
+    "status": "TranslationComplete",
+    "form_id": "01000832|Infiltration - Quest Expansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "dunTrevasWatchQSTFamilySeen01"
+  },
+  {
+    "original": "Oh gods... My family... I...",
+    "string": "天哪……我的家人……我……",
+    "status": "TranslationComplete",
+    "form_id": "01000833|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "I need time to honor the fallen... and reflect on my own life.",
+    "string": "我需要时间来纪念逝去的人……并反思我自己的生活。",
+    "status": "TranslationComplete",
+    "form_id": "01000833|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "What will you do now?",
+    "string": "你现在要做什么？",
+    "status": "TranslationComplete",
+    "form_id": "01000838|Infiltration - Quest Expansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "dunTrevasWatchQSTMiscStalleo01Topic"
+  },
+  {
+    "original": "All we can do now is rebuild.",
+    "string": "我们现在能做的也只有重建了。",
+    "status": "TranslationComplete",
+    "form_id": "01000839|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "What is that stench? Rotting wood, perhaps? That can't be good.",
+    "string": "这股臭味是什么？烂木头？这可不妙。",
+    "status": "TranslationComplete",
+    "form_id": "01000839|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "It'll take time to rebuild, but the Nords are no strangers to hard work.",
+    "string": "重建需要时间，但诺德人早已习惯了艰苦的工作。",
+    "status": "TranslationComplete",
+    "form_id": "01000839|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "I'm sorry about your family.",
+    "string": "对你家人的遭遇，我很遗憾。",
+    "status": "TranslationComplete",
+    "form_id": "0100083B|Infiltration - Quest Expansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "dunTrevasWatchQSTMiscStalleo02Topic"
+  },
+  {
+    "original": "Thank you. Ysmir's blessing on you.",
+    "string": "谢谢……伊斯米尔祝福你。",
+    "status": "TranslationComplete",
+    "form_id": "0100083C|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Did you kill the family downstairs?",
+    "string": "楼下的一家人都是你杀的吗？",
+    "status": "TranslationComplete",
+    "form_id": "0100083E|Infiltration - Quest Expansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "dunTrevasWatchQSTMiscBrurid01Topic"
+  },
+  {
+    "original": "Hmm, an unfortunate bit of business, that. These bandits pushed them to their breaking point, I'm afraid.",
+    "string": "嗯，真是不幸的事情，恐怕是这些强盗把他们逼到了这种绝境。",
+    "status": "TranslationComplete",
+    "form_id": "0100083F|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "Played a little too rough, if you catch my meaning. I never intended for them to die.",
+    "string": "玩得有点过火了，你懂我的意思。我可没打算让他们死。",
+    "status": "TranslationComplete",
+    "form_id": "0100083F|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "What will you do now?",
+    "string": "你现在要做什么？",
+    "status": "TranslationComplete",
+    "form_id": "01000841|Infiltration - Quest Expansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "dunTrevasWatchQSTMiscBrurid02Topic"
+  },
+  {
+    "original": "Live comfortably in this unnecessarily large castle. Plenty of room for experiments and such.",
+    "string": "在这座大得离谱的城堡里舒舒服服地住下。有充足的空间做实验什么的。",
+    "status": "TranslationComplete",
+    "form_id": "01000842|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Why were you sent to prison?",
+    "string": "你为什么被送进监狱？",
+    "status": "TranslationComplete",
+    "form_id": "0100084A|Infiltration - Quest Expansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "dunTrevasWatchQSTMiscBrurid03Topic"
+  },
+  {
+    "original": "Oh, come now... What an impertinent question. Surely you know better than to ask such things?",
+    "string": "哦，得了吧……真是个无礼的问题。你肯定知道不该随便问这种事情吧？",
+    "status": "TranslationComplete",
+    "form_id": "0100084B|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "I'm a wizard. They'll find any excuse to lock us up. It's jealousy. I'm sure of it.",
+    "string": "我是个巫师，他们会找任何借口把我们关起来。这是出于对我的嫉妒，我对此很确定。",
+    "status": "TranslationComplete",
+    "form_id": "0100084B|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "So, what will it be? Together we can teach this traitor a lesson!",
+    "string": "那么，你选哪边？我们可以一起教训这个叛徒！",
+    "status": "TranslationComplete",
+    "form_id": "01000857|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "I'm with Stalleo. Prepare to die.",
+    "string": "我站在斯塔莱奥这边，准备受死吧。",
+    "status": "TranslationComplete",
+    "form_id": "01000858|Infiltration - Quest Expansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "dunTrevasWatchQSTBruridChoice02"
+  },
+  {
+    "original": "So be it.",
+    "string": "就这样吧。",
+    "status": "TranslationComplete",
+    "form_id": "01000859|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "A reward you say? Fine. I'm with you, Brurid.",
+    "string": "你说有报酬？好，我跟你干，布瑞德。",
+    "status": "TranslationComplete",
+    "form_id": "0100085A|Infiltration - Quest Expansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "dunTrevasWatchQSTBruridChoice03"
+  },
+  {
+    "original": "A wise choice, indeed.",
+    "string": "确实是明智的选择。",
+    "status": "TranslationComplete",
+    "form_id": "0100085B|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Now you will get a taste of your own foul medicine, Stalleo!",
+    "string": "现在你要自食其果了，斯塔莱奥！",
+    "status": "TranslationComplete",
+    "form_id": "0100085E|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "I'd thought better of you. Have it your way. A fight it is!",
+    "string": "我还以为你是个明白人。随你的便，那就打吧！",
+    "status": "TranslationComplete",
+    "form_id": "01000860|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Stalleo is already dead.",
+    "string": "斯塔莱奥已经死了。",
+    "status": "TranslationComplete",
+    "form_id": "01000862|Infiltration - Quest Expansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "dunTrevasWatchQSTStalleoDead"
+  },
+  {
+    "original": "Really?... Now, that is interesting.",
+    "string": "真的吗？这下子就有趣了……",
+    "status": "TranslationComplete",
+    "form_id": "01000863|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "Well, I can only assume you had something to do with it. Obviously he had wronged you too.",
+    "string": "好吧，我只能假设你也和这事有关系，显然他也做了对不起你的事情。",
+    "status": "TranslationComplete",
+    "form_id": "01000863|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Take this as a reward befitting of your good deed.",
+    "string": "拿着这些吧，作为对你善举的奖励。",
+    "status": "TranslationComplete",
+    "form_id": "01000863|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "Why is Stalleo a traitor?",
+    "string": "为什么斯塔莱奥是叛徒？",
+    "status": "TranslationComplete",
+    "form_id": "01000865|Infiltration - Quest Expansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "dunTrevasWatchQSTBruridChoice04"
+  },
+  {
+    "original": "We were good friends before the war. But after the fighting broke out, we didn't exactly see eye to eye.",
+    "string": "在战争前我们是好朋友，但战争爆发后，我们的看法并不一致。",
+    "status": "TranslationComplete",
+    "form_id": "01000866|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "He had me thrown in prison! Now he deserves a traitor's end. Will you assist me?",
+    "string": "他居然把我送进了监狱！现在该让他落得叛徒的下场了……怎样，你会帮我吗？",
+    "status": "TranslationComplete",
+    "form_id": "01000866|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "What are you doing that for?! Come on, there's no time to lose!",
+    "string": "你为什么要这么做？！快点，没时间了！",
+    "status": "TranslationComplete",
+    "form_id": "01000872|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "That's the storeroom. Grab anything you can, but let's keep moving.",
+    "string": "那里是储藏室，能拿什么就拿什么，然后继续前进吧。",
+    "status": "TranslationComplete",
+    "form_id": "01000875|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Come on, you monster!",
+    "string": "来吧，怪物！",
+    "status": "TranslationComplete",
+    "form_id": "01000882|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "I'll have your head!",
+    "string": "我要砍下你的脑袋！",
+    "status": "TranslationComplete",
+    "form_id": "01000884|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Come on, you monster!",
+    "string": "来吧，怪物！",
+    "status": "TranslationComplete",
+    "form_id": "01000886|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Who are you? What are you doing here?",
+    "string": "你是谁，在这儿做什么？",
+    "status": "TranslationComplete",
+    "form_id": "01000D67|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Who are you? What are you doing here?",
+    "string": "你是谁，在这儿做什么？",
+    "status": "TranslationComplete",
+    "form_id": "01000D68|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Is it done?",
+    "string": "办成了吗？",
+    "status": "TranslationComplete",
+    "form_id": "01000D7C|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "What are you doing here?",
+    "string": "你在这里做什么？",
+    "status": "TranslationComplete",
+    "form_id": "01000D6A|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "Stalleo... You miserable wretch.",
+    "string": "斯塔莱奥，你这个可怜虫……",
+    "status": "TranslationComplete",
+    "form_id": "01000D6A|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I was just having a look around.",
+    "string": "我只是随处看看。",
+    "status": "TranslationComplete",
+    "form_id": "01000D6B|Infiltration - Quest Expansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "dunTrevasWatchQSTBrurid02"
+  },
+  {
+    "original": "Is that so? You've made it awfully far for someone who is just \"looking around\". I sense an element of... tenacity about you.",
+    "string": "是吗？对一个只是“四处看看”的人来说，你走得可够远的。我感觉到你身上有种……执着的劲头。",
+    "status": "TranslationComplete",
+    "form_id": "01000D6C|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "Perhaps you can solve a slight... complication for me.",
+    "string": "也许你可以帮我解决一点点……麻烦。",
+    "status": "TranslationComplete",
+    "form_id": "01000D6C|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Complication?",
+    "string": "什么样的麻烦？",
+    "status": "TranslationComplete",
+    "form_id": "01000D6D|Infiltration - Quest Expansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "dunTrevasWatchQSTBrurid03"
+  },
+  {
+    "original": "Yes. You see, this fort initially belonged to a man named Stalleo. A wicked wretch of an individual. But he wasn't always such a miserable creature.",
+    "string": "是的。你看，这座要塞最初属于一个叫斯塔莱奥的人，一个邪恶的卑鄙小人。但他并非一直如此不堪。",
+    "status": "TranslationComplete",
+    "form_id": "01000D6E|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "We were good friends, in fact. That was until he betrayed me and had me sentenced to an extended stay in prison.",
+    "string": "事实上，我们曾是好朋友。直到他背叛了我，让我被判长期监禁。",
+    "status": "TranslationComplete",
+    "form_id": "01000D6E|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I digress. Stalleo has returned. He wants his fort back. I want him dead.",
+    "string": "扯远了。斯塔莱奥回来了，他想要回他的要塞。我要他死。",
+    "status": "TranslationComplete",
+    "form_id": "01000D6E|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "Do me this service, and I shall reward you.",
+    "string": "帮我这个忙，我会给你报酬的。",
+    "status": "TranslationComplete",
+    "form_id": "01000D6E|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 3,
+    "editor_id": ""
+  },
+  {
+    "original": "I'm not interested in helping you.",
+    "string": "我没兴趣帮你。",
+    "status": "TranslationComplete",
+    "form_id": "01000D6F|Infiltration - Quest Expansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "dunTrevasWatchQSTBrurid04"
+  },
+  {
+    "original": "Then you are of no use to me.",
+    "string": "那你对我就没啥用了……",
+    "status": "TranslationComplete",
+    "form_id": "01000D70|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "I'm here to kill you.",
+    "string": "我是来杀你的。",
+    "status": "TranslationComplete",
+    "form_id": "01000D71|Infiltration - Quest Expansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "dunTrevasWatchQSTBrurid05"
+  },
+  {
+    "original": "Are you, indeed? By order of whom, may I ask?",
+    "string": "是吗？那么请问，是奉谁之命呢？",
+    "status": "TranslationComplete",
+    "form_id": "01000D72|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Stalleo.",
+    "string": "斯塔莱奥",
+    "status": "TranslationComplete",
+    "form_id": "01000D73|Infiltration - Quest Expansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "dunTrevasWatchQSTBrurid06"
+  },
+  {
+    "original": "Oh, the miserable wretch Stalleo has finally found someone competent enough to stick the final dagger in my back.",
+    "string": "哦，斯塔莱奥那个脓包软蛋终于找到了一个有能力的人，可以在我的背后狠狠地再捅上一刀。",
+    "status": "TranslationComplete",
+    "form_id": "01000D74|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "The man is a traitor, as far as I am concerned. What kind of person has their friend sent to an extended stay in prison?",
+    "string": "在我看来，他就是个叛徒。什么样的混蛋会把亲朋挚友亲手送进监狱服刑？",
+    "status": "TranslationComplete",
+    "form_id": "01000D74|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Perhaps you could do me a service... You seem honourable enough. Stalleo is a double-crossing bastard. He must pay the ultimate price.",
+    "string": "不过……也许你可以帮我个忙。你看起来是个有荣誉感的人。斯塔莱奥是个两面三刀的混蛋，他必须拿命来偿。",
+    "status": "TranslationComplete",
+    "form_id": "01000D74|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "Kill him for me. I assure you, you will be richly rewarded.",
+    "string": "替我杀了他，我向你保证你将得到丰厚的回报。",
+    "status": "TranslationComplete",
+    "form_id": "01000D74|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 3,
+    "editor_id": ""
+  },
+  {
+    "original": "My own.",
+    "string": "我自己的命令。",
+    "status": "TranslationComplete",
+    "form_id": "01000D75|Infiltration - Quest Expansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "dunTrevasWatchQSTBrurid07"
+  },
+  {
+    "original": "One of those hero types, are you? Well, let me tell you, I'm not some sort of low-spirited marauder. Killing me will do no good.",
+    "string": "你也是那种英雄人物？好吧，我告诉你，我可不是什么下作的劫匪。杀了我对你没有好处。",
+    "status": "TranslationComplete",
+    "form_id": "01000D76|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "You wish to carry out an honourable deed? I can point you in the right direction... Stalleo.",
+    "string": "你想做一件光荣的事？我可以给你指条明路……斯塔莱奥。",
+    "status": "TranslationComplete",
+    "form_id": "01000D76|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "He is a gutless traitor. We were good friends back in the day, until he turned on me and had me thrown in prison.",
+    "string": "他是个没种的叛徒。当年我们是好朋友，直到他背叛我，把我送进监狱。",
+    "status": "TranslationComplete",
+    "form_id": "01000D76|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "He needs to pay for his treachery. Do this for me and you shall be richly rewarded.",
+    "string": "他得为他的背叛付出代价。替我办成这事，我保证你会得到丰厚的回报。",
+    "status": "TranslationComplete",
+    "form_id": "01000D76|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 3,
+    "editor_id": ""
+  },
+  {
+    "original": "I'll get rid of him for you.",
+    "string": "我会替你除掉他。",
+    "status": "TranslationComplete",
+    "form_id": "01000D78|Infiltration - Quest Expansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "dunTrevasWatchQSTBrurid08"
+  },
+  {
+    "original": "Excellent. Return to me once it is done and I shall reward you.",
+    "string": "很好。办成之后回来找我，我会给你报酬。",
+    "status": "TranslationComplete",
+    "form_id": "01000D79|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "He should be just outside of the main gate. My men have been keeping an eye on him. He still thinks he has some sort of claim to this fort... Fool.",
+    "string": "他这会儿应该就驻扎在大门外面，我的手下一直在监视着他。他似乎仍然认为自己对这座要塞拥有某种所有权，真是个蠢货……",
+    "status": "TranslationComplete",
+    "form_id": "01000D79|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I am glad that you have seen the right way forward. Return to me once the task is completed.",
+    "string": "我很高兴你在这件事上看到了正确的方向，完成这件事后再来找我吧。",
+    "status": "TranslationComplete",
+    "form_id": "01000D7A|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "I'm working for Stalleo now.",
+    "string": "我现在为斯塔莱奥工作了。",
+    "status": "TranslationComplete",
+    "form_id": "01000D7D|Infiltration - Quest Expansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "dunTrevasWatchQSTBrurid09"
+  },
+  {
+    "original": "Impossible to find good help these days. The world is full of treachery.",
+    "string": "如今想找个靠谱的帮手可真难。这世道充满了背叛。",
+    "status": "TranslationComplete",
+    "form_id": "01000D7E|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Stalleo wants your blood. You need to get out of here. (Persuade)",
+    "string": "斯塔莱奥要你血债血偿。你得离开这里。（劝说）",
+    "status": "TranslationComplete",
+    "form_id": "01000D7F|Infiltration - Quest Expansion.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "dunTrevasWatchQSTBrurid10"
+  },
+  {
+    "original": "He is persistent, I'll give him that. But this fort... So much planning wasted.",
+    "string": "他确实有毅力，这点我承认。但这座要塞……浪费了我那么多筹划。",
+    "status": "TranslationComplete",
+    "form_id": "01000D80|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "Fine, perhaps this is more trouble than it's worth. But I'll get Stalleo back one day, you can promise him that!",
+    "string": "好吧，也许这一切都不值得这么麻烦。但我总有一天会让斯塔莱奥付出代价，你可以向他保证！",
+    "status": "TranslationComplete",
+    "form_id": "01000D80|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I do not fear Stalleo! Nor do I fear you! This situation obviously requires my intervention. I will put Stalleo down myself.",
+    "string": "我不怕斯塔莱奥，更不怕你！这种情况显然需要我的介入，我会亲自去取斯塔莱奥的狗命！",
+    "status": "TranslationComplete",
+    "form_id": "01000800|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "But before I do, perhaps I can practice turning you outside out first!",
+    "string": "不过在此之前，我要先把你活剥了来练练手！",
+    "status": "TranslationComplete",
+    "form_id": "01000800|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Careful with the trap!",
+    "string": "小心陷阱！",
+    "status": "TranslationComplete",
+    "form_id": "01000DF0|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Hey, that's mine! Hmm... Fine. Take whatever you want... So long as you help me get rid of Brurid.",
+    "string": "喂，那是我的东西！嗯……算了，随你拿什么吧，只要你帮我解决布瑞德就好。",
+    "status": "TranslationComplete",
+    "form_id": "01000DF3|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Careful, there's a pressure plate around here.",
+    "string": "小心，这附近有一块压力板。",
+    "status": "TranslationComplete",
+    "form_id": "01000DF6|Infiltration - Quest Expansion.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Infiltration",
+    "string": "渗透",
+    "status": "TranslationComplete",
+    "form_id": "0004B2A1|Infiltration - Quest Expansion.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "dunTrevasWatchQST"
+  },
+  {
+    "original": "Speak with Stalleo or Brurid.",
+    "string": "和斯塔莱奥或布瑞德交谈。",
+    "status": "TranslationComplete",
+    "form_id": "0004B2A1|Infiltration - Quest Expansion.esp",
+    "type": "QUST CNAM",
+    "index": 0,
+    "editor_id": "dunTrevasWatchQST"
+  },
+  {
+    "original": "I have entered Treva's Watch and spoken to a wizard called Brurid. He has asked me to take care of his old friend Stalleo who is outside of the fort. I can kill Stalleo, convince him to leave, or get his side of the story.",
+    "string": "我潜入了翠瓦警戒堡，与一位名叫布瑞德的巫师交谈。他让我“照顾”他在要塞外的老朋友斯塔莱奥。我可以杀死斯塔莱奥，说服他离开，或者听听他的说法。",
+    "status": "TranslationComplete",
+    "form_id": "0004B2A1|Infiltration - Quest Expansion.esp",
+    "type": "QUST CNAM",
+    "index": 1,
+    "editor_id": "dunTrevasWatchQST"
+  },
+  {
+    "original": "I entered Treva's Watch and spoke to a wizard called Brurid. He asked me to take care of his old friend Stalleo who was outside of the fort. Stalleo is no longer a problem. I should report this to Brurid.",
+    "string": "我进入翠瓦警戒堡，与一位名叫布瑞德的巫师交谈。他让我“照顾”他在要塞外面的老朋友斯塔莱奥。斯塔莱奥不会再碍事了，我该向布瑞德报告。",
+    "status": "TranslationComplete",
+    "form_id": "0004B2A1|Infiltration - Quest Expansion.esp",
+    "type": "QUST CNAM",
+    "index": 2,
+    "editor_id": "dunTrevasWatchQST"
+  },
+  {
+    "original": "I have spoken to a man called Stalleo who has been camped outside of his old family home. Stalleo says a man called Brurid has taken over the fort and has kidnapped his family. Stalleo has asked me to take care of Brurid and secure the fort. I can infiltrate the fort through the tunnel next to Stalleo's camp.",
+    "string": "我和一个名叫斯塔莱奥的人谈过，他一直在他家族的老宅外扎营。他说一个名叫布瑞德的人占领了他的要塞，还绑架了他的家人。斯塔莱奥让我解决布瑞德并夺回要塞。我可以从斯塔莱奥营地旁的隧道潜入要塞。",
+    "status": "TranslationComplete",
+    "form_id": "0004B2A1|Infiltration - Quest Expansion.esp",
+    "type": "QUST CNAM",
+    "index": 3,
+    "editor_id": "dunTrevasWatchQST"
+  },
+  {
+    "original": "I have spoken to a man called Stalleo who has been camped outside of his old family home. Stalleo says a man called Brurid has taken over the fort and has kidnapped his family. Stalleo has asked me to take care of Brurid and secure the fort. I can either kill Brurid, convince him to leave, or get his side of the story.",
+    "string": "我和一个名叫斯塔莱奥的人谈过，他一直在他家族的老宅外扎营。他说一个名叫布瑞德的人占领了他的要塞，还绑架了他的家人。斯塔莱奥让我解决布瑞德并夺回要塞。我可以杀了布瑞德，说服他离开，或者听听他的说法。",
+    "status": "TranslationComplete",
+    "form_id": "0004B2A1|Infiltration - Quest Expansion.esp",
+    "type": "QUST CNAM",
+    "index": 4,
+    "editor_id": "dunTrevasWatchQST"
+  },
+  {
+    "original": "After Stalleo confronted Brurid, Brurid asked me for my help in killing Stalleo. I can side with either of them.",
+    "string": "在斯塔莱奥与布瑞德对峙后，布瑞德请求我帮助杀死斯塔莱奥。我可以选择站在他们任何一方。",
+    "status": "TranslationComplete",
+    "form_id": "0004B2A1|Infiltration - Quest Expansion.esp",
+    "type": "QUST CNAM",
+    "index": 5,
+    "editor_id": "dunTrevasWatchQST"
+  },
+  {
+    "original": "Stalleo is no longer a problem. I should report this to Brurid.",
+    "string": "斯塔莱奥不会再碍事了，我该向布瑞德报告。",
+    "status": "TranslationComplete",
+    "form_id": "0004B2A1|Infiltration - Quest Expansion.esp",
+    "type": "QUST CNAM",
+    "index": 6,
+    "editor_id": "dunTrevasWatchQST"
+  },
+  {
+    "original": "Stalleo is no longer a problem. I should report this to Brurid.",
+    "string": "斯塔莱奥不会再碍事了，我该向布瑞德报告。",
+    "status": "TranslationComplete",
+    "form_id": "0004B2A1|Infiltration - Quest Expansion.esp",
+    "type": "QUST CNAM",
+    "index": 7,
+    "editor_id": "dunTrevasWatchQST"
+  },
+  {
+    "original": "After dealing with Brurid, I must now find a way to reach the gate lever on the inside of Treva's Watch.",
+    "string": "解决了布瑞德之后，我现在必须想办法够到翠瓦警戒堡内侧的大门拉杆。",
+    "status": "TranslationComplete",
+    "form_id": "0004B2A1|Infiltration - Quest Expansion.esp",
+    "type": "QUST CNAM",
+    "index": 8,
+    "editor_id": "dunTrevasWatchQST"
+  },
+  {
+    "original": "I've opened the front gate. I should return to Stalleo for my reward.",
+    "string": "我已经打开了大门，该回去找斯塔莱奥领报酬了。",
+    "status": "TranslationComplete",
+    "form_id": "0004B2A1|Infiltration - Quest Expansion.esp",
+    "type": "QUST CNAM",
+    "index": 9,
+    "editor_id": "dunTrevasWatchQST"
+  },
+  {
+    "original": "Stalleo is no longer a problem and the fort now belongs to Brurid.",
+    "string": "斯塔莱奥不会再碍事了，要塞现在归布瑞德所有。",
+    "status": "TranslationComplete",
+    "form_id": "0004B2A1|Infiltration - Quest Expansion.esp",
+    "type": "QUST CNAM",
+    "index": 10,
+    "editor_id": "dunTrevasWatchQST"
+  },
+  {
+    "original": "Both Brurid and Stalleo are dead. I am unable to collect a reward for my efforts.",
+    "string": "布瑞德和斯塔莱奥都死了。我付出了这么多，却无法领取任何报酬。",
+    "status": "TranslationComplete",
+    "form_id": "0004B2A1|Infiltration - Quest Expansion.esp",
+    "type": "QUST CNAM",
+    "index": 11,
+    "editor_id": "dunTrevasWatchQST"
+  },
+  {
+    "original": "I have secured Treva's Watch by taking care of Brurid. Stalleo is now able to return to his family home.",
+    "string": "我已经解决了布瑞德，夺回了翠瓦警戒堡。斯塔莱奥现在可以重返家族宅邸了。",
+    "status": "TranslationComplete",
+    "form_id": "0004B2A1|Infiltration - Quest Expansion.esp",
+    "type": "QUST CNAM",
+    "index": 12,
+    "editor_id": "dunTrevasWatchQST"
+  },
+  {
+    "original": "Join with Stalleo or deal with him",
+    "string": "与斯塔莱奥联手，或者对付他",
+    "status": "TranslationComplete",
+    "form_id": "0004B2A1|Infiltration - Quest Expansion.esp",
+    "type": "QUST NNAM",
+    "index": 0,
+    "editor_id": "dunTrevasWatchQST"
+  },
+  {
+    "original": "Return to Brurid",
+    "string": "回到布瑞德处",
+    "status": "TranslationComplete",
+    "form_id": "0004B2A1|Infiltration - Quest Expansion.esp",
+    "type": "QUST NNAM",
+    "index": 1,
+    "editor_id": "dunTrevasWatchQST"
+  },
+  {
+    "original": "Use the backdoor to gain access to Treva's Watch",
+    "string": "从后门进入翠瓦警戒堡",
+    "status": "TranslationComplete",
+    "form_id": "0004B2A1|Infiltration - Quest Expansion.esp",
+    "type": "QUST NNAM",
+    "index": 2,
+    "editor_id": "dunTrevasWatchQST"
+  },
+  {
+    "original": "Kill Brurid or convince him to leave",
+    "string": "杀死布瑞德，或说服他离开",
+    "status": "TranslationComplete",
+    "form_id": "0004B2A1|Infiltration - Quest Expansion.esp",
+    "type": "QUST NNAM",
+    "index": 3,
+    "editor_id": "dunTrevasWatchQST"
+  },
+  {
+    "original": "Deal with Stalleo or deal with Brurid",
+    "string": "选择对付斯塔莱奥，或是对付布瑞德",
+    "status": "TranslationComplete",
+    "form_id": "0004B2A1|Infiltration - Quest Expansion.esp",
+    "type": "QUST NNAM",
+    "index": 4,
+    "editor_id": "dunTrevasWatchQST"
+  },
+  {
+    "original": "Speak to Brurid",
+    "string": "与布瑞德交谈",
+    "status": "TranslationComplete",
+    "form_id": "0004B2A1|Infiltration - Quest Expansion.esp",
+    "type": "QUST NNAM",
+    "index": 5,
+    "editor_id": "dunTrevasWatchQST"
+  },
+  {
+    "original": "Speak to Brurid",
+    "string": "与布瑞德交谈",
+    "status": "TranslationComplete",
+    "form_id": "0004B2A1|Infiltration - Quest Expansion.esp",
+    "type": "QUST NNAM",
+    "index": 6,
+    "editor_id": "dunTrevasWatchQST"
+  },
+  {
+    "original": "Use the lever to open the gate to Treva's Watch",
+    "string": "使用拉杆打开翠瓦警戒堡的大门",
+    "status": "TranslationComplete",
+    "form_id": "0004B2A1|Infiltration - Quest Expansion.esp",
+    "type": "QUST NNAM",
+    "index": 7,
+    "editor_id": "dunTrevasWatchQST"
+  },
+  {
+    "original": "Speak to Stalleo",
+    "string": "与斯塔莱奥交谈",
+    "status": "TranslationComplete",
+    "form_id": "0004B2A1|Infiltration - Quest Expansion.esp",
+    "type": "QUST NNAM",
+    "index": 8,
+    "editor_id": "dunTrevasWatchQST"
+  },
+  {
+    "original": "Follow",
+    "string": "跟随",
+    "status": "TranslationComplete",
+    "form_id": "01000D69|Infiltration - Quest Expansion.esp",
+    "type": "QUST CNAM",
+    "index": 0,
+    "editor_id": "dunTrevasWatchStalleoTracker"
+  },
+  {
+    "original": "End",
+    "string": "结束",
+    "status": "TranslationComplete",
+    "form_id": "01000D69|Infiltration - Quest Expansion.esp",
+    "type": "QUST CNAM",
+    "index": 1,
+    "editor_id": "dunTrevasWatchStalleoTracker"
+  }
+]
