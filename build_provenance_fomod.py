@@ -2,7 +2,9 @@
 """Build the Provenance - A Race Overhaul zh_CN ESP translation FOMOD.
 
 The original FOMOD layout and dependency flags are mirrored, but every folder
-contains only the translated ESP payload. Install the original mod first, then
+contains only the translated ESP payload. The Apprentice ``app_traits.json``
+(特性名/描述) is intentionally left original — an Apprentice plugin may read it
+directly, so only the ESP is translated. Install the original mod first, then
 this translation package on top.
 
 Run ``uv run build_provenance_fomod.py --build``. The builder:
@@ -10,8 +12,8 @@ Run ``uv run build_provenance_fomod.py --build``. The builder:
   2. Writes the translations from ``translations.dsd.json`` directly into the
      extracted ESPs with bethkit (``esp_io.write_translated_plugin``) and
      verifies the readback counts and plugin headers.
-  3. Copies the translated ESPs and Apprentice trait text into the FOMOD output
-     tree, writes fomod XML, and creates the final 7z archive.
+  3. Copies the translated ESPs into the FOMOD output tree (``app_traits.json``
+     is not touched), writes fomod XML, and creates the final 7z archive.
 
 Also supports ``--check`` / ``--changed`` / ``--sync --yes`` / ``--accept-source``
 for the DSD translation store.
@@ -20,7 +22,6 @@ for the DSD translation store.
 from __future__ import annotations
 
 import argparse
-import json
 import logging
 import shutil
 import subprocess
@@ -54,38 +55,10 @@ HERE = Path(__file__).resolve().parent
 PROJECT = HERE / "other_translation" / "provenance"
 MANIFEST = PROJECT / "manifest.json"
 DSD = PROJECT / DSD_FILENAME
-APP_TRAITS = PROJECT / "app_traits.zh.json"
 
 
 def attr(text: str) -> str:
     return escape(text, {'"': "&quot;"})
-
-
-def write_app_traits(extracted: Path, root: Path, app_traits: dict) -> None:
-    mapping = app_traits.get("values", {})
-    used: set[str] = set()
-    for variant in ("apprentice-simons-cut", "apprentice-standard"):
-        src = extracted / "patches" / variant / "SKSE" / "Plugins" / "app_traits.json"
-        if not src.exists():
-            raise SystemExit(f"解压目录缺少 {src}")
-        items = json.loads(src.read_text(encoding="utf-8-sig"))
-        for item in items:
-            key = item["UniqueKey"]
-            translated = mapping.get(key)
-            if translated is None:
-                raise SystemExit(f"app_traits.zh.json 缺少 {key}")
-            item["Name"] = translated["Name"]
-            item["Description"] = translated["Description"]
-            used.add(key)
-        dst = root / "patches" / variant / "SKSE" / "Plugins" / "app_traits.json"
-        dst.parent.mkdir(parents=True, exist_ok=True)
-        dst.write_text(
-            json.dumps(items, ensure_ascii=False, indent=2) + "\n",
-            encoding="utf-8",
-        )
-    unused = sorted(set(mapping) - used)
-    if unused:
-        raise SystemExit(f"app_traits.zh.json 存在未使用的键：{unused}")
 
 
 def type_required(name: str) -> str:
@@ -128,41 +101,6 @@ def type_dependency(
         lines.append("\t\t\t\t\t\t\t\t\t\t</pattern>")
     lines.extend(
         [
-            "\t\t\t\t\t\t\t\t\t</patterns>",
-            "\t\t\t\t\t\t\t\t</dependencyType>",
-            "\t\t\t\t\t\t\t</typeDescriptor>",
-        ]
-    )
-    return "\n".join(lines)
-
-
-def apprentice_dependency(simons_cut: bool) -> str:
-    lines = [
-        "\t\t\t\t\t\t\t<typeDescriptor>",
-        "\t\t\t\t\t\t\t\t<dependencyType>",
-        '\t\t\t\t\t\t\t\t\t<defaultType name="Optional"/>',
-        "\t\t\t\t\t\t\t\t\t<patterns>",
-        "\t\t\t\t\t\t\t\t\t\t<pattern>",
-        '\t\t\t\t\t\t\t\t\t\t\t<dependencies operator="And">',
-        '\t\t\t\t\t\t\t\t\t\t\t\t<fileDependency file="Apprentice.esp" state="Active"/>',
-    ]
-    if simons_cut:
-        lines.append('\t\t\t\t\t\t\t\t\t\t\t\t<dependencies operator="Or">')
-        for name in ("BladeAndBlunt.esp", "Pilgrim.esp", "Gourmet.esp"):
-            lines.append(
-                f'\t\t\t\t\t\t\t\t\t\t\t\t\t<fileDependency file="{name}" state="Active"/>'
-            )
-        lines.append("\t\t\t\t\t\t\t\t\t\t\t\t</dependencies>")
-    else:
-        for name in ("BladeAndBlunt.esp", "Pilgrim.esp", "Gourmet.esp"):
-            lines.append(
-                f'\t\t\t\t\t\t\t\t\t\t\t\t<fileDependency file="{name}" state="Missing"/>'
-            )
-    lines.extend(
-        [
-            "\t\t\t\t\t\t\t\t\t\t\t</dependencies>",
-            '\t\t\t\t\t\t\t\t\t\t\t<type name="Recommended"/>',
-            "\t\t\t\t\t\t\t\t\t\t</pattern>",
             "\t\t\t\t\t\t\t\t\t</patterns>",
             "\t\t\t\t\t\t\t\t</dependencyType>",
             "\t\t\t\t\t\t\t</typeDescriptor>",
@@ -275,7 +213,7 @@ def write_module_config(root: Path, manifest: dict) -> None:
     group_apprentice = [
         render_plugin(
             "None（不安装）",
-            "不安装 Apprentice - A Class Overhaul 整合补丁的 ESP 与特性文本汉化。",
+            "不安装 Apprentice - A Class Overhaul 整合补丁的 ESP 汉化。",
             [],
             type_dependency(
                 "Recommended",
@@ -284,17 +222,15 @@ def write_module_config(root: Path, manifest: dict) -> None:
             {"opt_apprentice": "Off"},
         ),
         render_plugin(
-            "Apprentice 补丁（Simon's Cut）",
-            "Apprentice - A Class Overhaul 整合汉化（Provenance - Apprentice.esp + Simon's Cut 版 app_traits.json，32 项特性）。若安装 Apprentice 时启用了 Simon's Cut（Simonrim 套件），请选此项。",
-            [("patches/apprentice", 3), ("patches/apprentice-simons-cut", 4)],
-            apprentice_dependency(True),
-            {"opt_apprentice": "On"},
-        ),
-        render_plugin(
-            "Apprentice 补丁（Standard）",
-            "Apprentice - A Class Overhaul 整合汉化（Provenance - Apprentice.esp + Standard 版 app_traits.json，27 项特性）。若安装 Apprentice 时未勾选 Simon's Cut，请选此项。",
-            [("patches/apprentice", 3), ("patches/apprentice-standard", 4)],
-            apprentice_dependency(False),
+            "Apprentice 补丁",
+            "Apprentice - A Class Overhaul 整合汉化：安装汉化版 Provenance - Apprentice.esp。"
+            "app_traits.json（特性名/描述）保持原版不汉化，因为它可能被 Apprentice 插件直接读取。"
+            "需要 Apprentice.esp。",
+            [("patches/apprentice", 3)],
+            type_dependency(
+                "Optional",
+                [("And", [("file", "Apprentice.esp")], "Recommended")],
+            ),
             {"opt_apprentice": "On"},
         ),
     ]
@@ -443,7 +379,7 @@ def write_info(root: Path, manifest: dict) -> None:
         "\t<Author>LOYINuts</Author>\n"
         f"\t<Version>{escape(manifest['version'])}</Version>\n"
         "\t<Website>https://github.com/Akryllic/Provenance</Website>\n"
-        "\t<Description>Provenance - A Race Overhaul 简体中文 ESP 与 Apprentice 特性文本汉化。请先安装原版模组，再用本汉化覆盖对应文件。</Description>\n"
+        "\t<Description>Provenance - A Race Overhaul 简体中文 ESP 汉化（Apprentice 特性文本 app_traits.json 保持原版）。请先安装原版模组，再用本汉化覆盖对应 ESP。</Description>\n"
         "</fomod>\n"
     )
     (root / "fomod").mkdir(parents=True, exist_ok=True)
@@ -452,7 +388,6 @@ def write_info(root: Path, manifest: dict) -> None:
 
 def cmd_build(manifest: dict) -> int:
     entries = load_dsd(DSD)
-    app_traits = load_json(APP_TRAITS)
 
     seven = find_seven_zip()
     extracted = Path(tempfile.mkdtemp(prefix="provenance_src_"))
@@ -512,7 +447,6 @@ def cmd_build(manifest: dict) -> int:
             expected,
         )
 
-        write_app_traits(extracted, stage, app_traits)
         write_info(stage, manifest)
         write_module_config(stage, manifest)
 
