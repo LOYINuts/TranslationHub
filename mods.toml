@@ -903,3 +903,11 @@ upstream = "Swimming Extensions - Swimming Overhaul (Svimex)/Interface/Translati
 output = "Interface/Translations/SwimmingExtensions_CHINESE.txt"
 sep = "\t"
 encoding = "utf16-le-bom"
+
+[[line]]
+dir = "menu_translation/open-racemenu"
+source = "interface/translations/openracemenu_english.txt"
+upstream = "Open RaceMenu/interface/translations/openracemenu_english.txt"
+output = "interface/translations/openracemenu_chinese.txt"
+sep = "\t"
+encoding = "utf16-le-bom"
