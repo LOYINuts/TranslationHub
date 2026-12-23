@@ -118,7 +118,7 @@
   },
   {
     "original": "<font face=\"$HandwrittenFont\" size=\"16\">Dear <alias=player>,\r\n\r\nThank you again for the rescue. I got a plan brewing to put Belethor in his place, but I need a partner. Meet me at the Bannered Mare in Whiterun, we'll discuss further in person.\r\n\r\nLove,\r\n<alias=waifu></font>",
-    "string": "<font face=\"$HandwrittenFont\" size=\"16\">亲爱的 <alias=player>：\r\n\r\n再次感谢你的营救。我正在盘算一个让贝莱托尔认清自己位置的办法，但我需要一个搭档。到白漫城的悬旗母马来见我，我们当面详谈。\r\n\r\n爱你的，\r\n<alias=waifu></font>",
+    "string": "<font face=\"$HandwrittenFont\" size=\"16\">亲爱的 <alias=player>：\r\n\r\n再次感谢你的营救。我正在酝酿一个计划，要让贝莱托尔摆正自己的位置，但我需要一个搭档。到白漫城的悬旗母马来见我，我们当面详谈。\r\n\r\n爱你的，\r\n<alias=waifu></font>",
     "status": "TranslationComplete",
     "form_id": "03000866|Belethor's Sister.esp",
     "type": "BOOK DESC",
@@ -2089,7 +2089,7 @@
   },
   {
     "original": "That's a lot of magic mumble jumbo I don't understand. Only half of those words meant anything to me.",
-    "string": "你说的那一大堆魔法术语我根本听不懂。那些话里也就一半我能明白。",
+    "string": "你说的那一大堆魔法胡话我听不懂。那些话我顶多明白一半。",
     "status": "TranslationComplete",
     "form_id": "0300096A|Belethor's Sister.esp",
     "type": "INFO NAM1",
@@ -2566,7 +2566,7 @@
   },
   {
     "original": "Deliver <alias=item1>.",
-    "string": "送达 <alias=item1>。",
+    "string": "交付 <alias=item1>。",
     "status": "TranslationComplete",
     "form_id": "030008E6|Belethor's Sister.esp",
     "type": "QUST NNAM",
@@ -2575,7 +2575,7 @@
   },
   {
     "original": "Deliver <alias=item2>.",
-    "string": "送达 <alias=item2>。",
+    "string": "交付 <alias=item2>。",
     "status": "TranslationComplete",
     "form_id": "030008E6|Belethor's Sister.esp",
     "type": "QUST NNAM",
@@ -2584,7 +2584,7 @@
   },
   {
     "original": "Deliver <alias=item3>.",
-    "string": "送达 <alias=item3>。",
+    "string": "交付 <alias=item3>。",
     "status": "TranslationComplete",
     "form_id": "030008E6|Belethor's Sister.esp",
     "type": "QUST NNAM",
