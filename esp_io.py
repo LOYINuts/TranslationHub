@@ -13,9 +13,11 @@
     "editor_id": "..."
   }
 
-``index`` 是记录内同字段的出现序号：只出现一次为 ``null``，重复时从 0 起编号。
-``(form_id, type, index)`` 唯一确定一条字符串。``status`` 只按译文是否为空推导，
-不参与构建判断；空串/纯空白视为未译。``HDPT`` / ``CLAS`` 不翻。
+``index`` 对齐 DSD：``QUST NNAM`` / ``MESG ITXT`` / ``PERK EPF2`` / ``PERK EPFD`` /
+``INFO NAM1`` 取记录内派生值（目标编号 / 按钮序号 / 响应号等），其余类型沿用出现序号
+（单值 ``null``，重复从 0 起；DSD 本就会忽略这些 index）。``(form_id, type, index)``
+唯一确定一条字符串，因此译文库本身就是 DSD 可直接读取的格式。``status`` 只按译文是否
+为空推导，不参与构建判断；空串/纯空白视为未译。``HDPT`` / ``CLAS`` 不翻。
 
 构建时实时枚举插件原文，不再维护 ``units.json`` / ``pending.json`` 快照。
 上游原文变化用 ``--changed`` 核对、``--accept-source`` 接受；新条目用 ``--sync``
@@ -25,6 +27,7 @@ Windows-1252 解码）。
 
 from __future__ import annotations
 
+import hashlib
 import json
 import logging
 import os
@@ -61,6 +64,127 @@ DSD_FIELD_ORDER = (
     "index",
     "editor_id",
 )
+
+DSD_INDEX_TYPES = frozenset(
+    {"QUST NNAM", "MESG ITXT", "PERK EPF2", "PERK EPFD", "INFO NAM1"}
+)
+"""DSD 运行时按 ``index`` 取串的类型。
+
+这些类型 index 必须是记录内派生值（目标编号 / 按钮序号 / 响应号），否则 DSD 会串位或
+跳过。``QUST CNAM`` 虽也要求 index，但 DSD 在带 ``original`` 时按原文匹配、忽略 index，
+故仍沿用出现序号（更稳定，不易因条件变化抖动）。其余类型 DSD 会把 index 强制清空。
+"""
+
+
+class StringIndexes:
+    """计算 DSD 需要的记录内索引（从 SSE Auto Translator 移植，bethkit 实现）。
+
+    目标编号、响应号、按钮/条件片段序号沿用历史含义；任务日志 ``QUST CNAM`` 用
+    stage+条件+出现次数的 blake2b 哈希，重排也稳定。返回 ``None`` 表示该子记录
+    不需要索引（对应类型 DSD 会忽略 index）。
+    """
+
+    INDEXED_SIGNATURES = frozenset({b"INFO", b"QUST", b"PERK", b"MESG"})
+
+    def __init__(self) -> None:
+        self.__form_id: int | None = None
+        self.__indexes: dict[int, int] = {}
+
+    def get(self, record, subrecord_index: int) -> int | None:
+        form_id = int(record.form_id)
+        if self.__form_id != form_id:
+            signature = bytes(record.signature)
+            self.__indexes = (
+                self.__scan(record, signature)
+                if signature in self.INDEXED_SIGNATURES
+                else {}
+            )
+            self.__form_id = form_id
+        return self.__indexes.get(subrecord_index)
+
+    @staticmethod
+    def __scan(record, record_signature: bytes) -> dict[int, int]:
+        indexes: dict[int, int] = {}
+        response = 0
+        objective = 0
+        message = 0
+        perk_type: int | None = None
+        perk_text = 0
+        pending_button: int | None = None
+        stage = b""
+        conditions: list[bytes] = []
+        occurrences: dict[bytes, int] = {}
+
+        for position, signature in enumerate(record.subrecord_signatures()):
+            signature = bytes(signature)
+            match record_signature:
+                case b"INFO":
+                    if signature == b"TRDT":
+                        response = int.from_bytes(
+                            record.subrecord_at(position).raw_bytes[12:13], "little"
+                        )
+                    elif signature == b"NAM1":
+                        indexes[position] = response
+
+                case b"QUST":
+                    if signature == b"INDX":
+                        stage = record.subrecord_at(position).raw_bytes[:2]
+                        conditions = []
+                    elif signature == b"QSDT":
+                        conditions = []
+                    elif signature == b"CTDA":
+                        conditions.append(record.subrecord_at(position).raw_bytes)
+                    elif signature in (b"CIS1", b"CIS2") and conditions:
+                        data = record.subrecord_at(position).raw_bytes
+                        conditions[-1] += (
+                            signature + len(data).to_bytes(4, "little") + data
+                        )
+                    elif signature == b"CNAM":
+                        entry = stage + b"".join(
+                            len(condition).to_bytes(4, "little") + condition
+                            for condition in sorted(conditions)
+                        )
+                        occurrence = occurrences.get(entry, 0)
+                        occurrences[entry] = occurrence + 1
+                        indexes[position] = int.from_bytes(
+                            hashlib.blake2b(
+                                entry + occurrence.to_bytes(4, "little"),
+                                digest_size=4,
+                            ).digest(),
+                            "big",
+                        )
+                    elif signature == b"QOBJ":
+                        objective = int.from_bytes(
+                            record.subrecord_at(position).raw_bytes[:2],
+                            "little",
+                            signed=True,
+                        )
+                    elif signature == b"NNAM":
+                        indexes[position] = objective
+
+                case b"PERK":
+                    if pending_button is not None and signature == b"EPF3":
+                        indexes[pending_button] = int.from_bytes(
+                            record.subrecord_at(position).raw_bytes[2:], "little"
+                        )
+                    pending_button = None
+                    if signature == b"EPFT":
+                        perk_type = int.from_bytes(
+                            record.subrecord_at(position).raw_bytes[:1], "little"
+                        )
+                    elif signature == b"EPFD":
+                        indexes[position] = perk_text
+                        if perk_type == 7:
+                            perk_text += 1
+                    elif signature == b"EPF2":
+                        pending_button = position
+
+                case _:
+                    if signature == b"ITXT":
+                        indexes[position] = message
+                        message += 1
+
+        return indexes
 
 
 def load_json(path: Path):
@@ -206,7 +330,10 @@ def _iter_plugin_strings(plugin, context) -> Iterator[tuple]:
 def _record_rows(plugin, context, plugin_name: str) -> list[dict]:
     """枚举插件全部非空字符串，并算出 DSD 的 ``type`` / ``index``。
 
-    ``index`` 只按同一记录内同字段的出现次数决定：单值为 ``None``，重复为 0 起序号。
+    ``type`` 为 ``"记录 字段"``。``index`` 对齐 DSD：``DSD_INDEX_TYPES`` 里的类型取
+    记录内派生值（目标编号 / 按钮序号 / 响应号，经 :class:`StringIndexes` 计算），
+    其余类型 DSD 会清空 index，故沿用出现序号（单值 ``None``，重复从 0 起）以保证
+    ``(form_id, type, index)`` 唯一、可回写。
     """
     rows: list[dict] = []
     for ref, rec, edid, field, source, ignored in _iter_plugin_strings(plugin, context):
@@ -226,15 +353,24 @@ def _record_rows(plugin, context, plugin_name: str) -> list[dict]:
         (row["form_id"], row["field"]) for row in rows if not row["ignored"]
     )
     seen: Counter = Counter()
+    indexer = StringIndexes()
+    record_cache: dict[int, object] = {}
     for row in rows:
         if row["ignored"]:
             continue
         base = (row["form_id"], row["field"])
         n = seen[base]
         seen[base] += 1
-        row["index"] = None if counts[base] == 1 else n
         row["type"] = f"{row['rec']} {row['field']}"
         row["form_id_text"] = f"{row['form_id']:08X}|{plugin_name}"
+        if row["type"] in DSD_INDEX_TYPES:
+            record = record_cache.get(row["form_id"])
+            if record is None:
+                record = plugin.find_record(row["form_id"])
+                record_cache[row["form_id"]] = record
+            row["index"] = indexer.get(record, row["ref"].identity.subrecord_index)
+        else:
+            row["index"] = None if counts[base] == 1 else n
     return rows
 
 

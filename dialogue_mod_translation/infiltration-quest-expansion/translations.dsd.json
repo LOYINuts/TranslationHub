@@ -104,7 +104,7 @@
     "status": "TranslationComplete",
     "form_id": "0004BD98|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -113,7 +113,7 @@
     "status": "TranslationComplete",
     "form_id": "0004BD98|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -131,7 +131,7 @@
     "status": "TranslationComplete",
     "form_id": "0004BD97|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -140,7 +140,7 @@
     "status": "TranslationComplete",
     "form_id": "0004BD97|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -158,7 +158,7 @@
     "status": "TranslationComplete",
     "form_id": "0004BD99|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -176,7 +176,7 @@
     "status": "TranslationComplete",
     "form_id": "01000835|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -185,7 +185,7 @@
     "status": "TranslationComplete",
     "form_id": "01000835|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -194,7 +194,7 @@
     "status": "TranslationComplete",
     "form_id": "0004CDB2|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -221,7 +221,7 @@
     "status": "TranslationComplete",
     "form_id": "00093A72|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -239,7 +239,7 @@
     "status": "TranslationComplete",
     "form_id": "00093A6A|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -257,7 +257,7 @@
     "status": "TranslationComplete",
     "form_id": "00093A6B|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -266,7 +266,7 @@
     "status": "TranslationComplete",
     "form_id": "00093A6C|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -275,7 +275,7 @@
     "status": "TranslationComplete",
     "form_id": "00093A6C|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -284,7 +284,7 @@
     "status": "TranslationComplete",
     "form_id": "00093A6E|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -293,7 +293,7 @@
     "status": "TranslationComplete",
     "form_id": "01000877|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -302,7 +302,7 @@
     "status": "TranslationComplete",
     "form_id": "01000878|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -311,7 +311,7 @@
     "status": "TranslationComplete",
     "form_id": "00093A6F|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -320,7 +320,7 @@
     "status": "TranslationComplete",
     "form_id": "01000843|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -329,7 +329,7 @@
     "status": "TranslationComplete",
     "form_id": "01000851|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -338,7 +338,7 @@
     "status": "TranslationComplete",
     "form_id": "01000844|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -347,7 +347,7 @@
     "status": "TranslationComplete",
     "form_id": "0100086F|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -356,7 +356,7 @@
     "status": "TranslationComplete",
     "form_id": "01000853|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -365,7 +365,7 @@
     "status": "TranslationComplete",
     "form_id": "01000852|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -374,7 +374,7 @@
     "status": "TranslationComplete",
     "form_id": "0100084C|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -383,7 +383,7 @@
     "status": "TranslationComplete",
     "form_id": "0100084D|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -392,7 +392,7 @@
     "status": "TranslationComplete",
     "form_id": "01000845|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -401,7 +401,7 @@
     "status": "TranslationComplete",
     "form_id": "0100084F|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -410,7 +410,7 @@
     "status": "TranslationComplete",
     "form_id": "01000850|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -419,7 +419,7 @@
     "status": "TranslationComplete",
     "form_id": "01000846|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -428,7 +428,7 @@
     "status": "TranslationComplete",
     "form_id": "01000864|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -437,7 +437,7 @@
     "status": "TranslationComplete",
     "form_id": "01000876|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -446,7 +446,7 @@
     "status": "TranslationComplete",
     "form_id": "01000848|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -455,7 +455,7 @@
     "status": "TranslationComplete",
     "form_id": "01000847|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -464,7 +464,7 @@
     "status": "TranslationComplete",
     "form_id": "000B3161|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -482,7 +482,7 @@
     "status": "TranslationComplete",
     "form_id": "000E36BA|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -500,7 +500,7 @@
     "status": "TranslationComplete",
     "form_id": "01000802|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -509,7 +509,7 @@
     "status": "TranslationComplete",
     "form_id": "01000802|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -518,7 +518,7 @@
     "status": "TranslationComplete",
     "form_id": "01000803|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -536,7 +536,7 @@
     "status": "TranslationComplete",
     "form_id": "01000806|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -545,7 +545,7 @@
     "status": "TranslationComplete",
     "form_id": "01000806|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -554,7 +554,7 @@
     "status": "TranslationComplete",
     "form_id": "01000808|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -563,7 +563,7 @@
     "status": "TranslationComplete",
     "form_id": "01000808|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -581,7 +581,7 @@
     "status": "TranslationComplete",
     "form_id": "0100080B|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -590,7 +590,7 @@
     "status": "TranslationComplete",
     "form_id": "0100080C|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -599,7 +599,7 @@
     "status": "TranslationComplete",
     "form_id": "0100080E|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -608,7 +608,7 @@
     "status": "TranslationComplete",
     "form_id": "01000E03|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -617,7 +617,7 @@
     "status": "TranslationComplete",
     "form_id": "01000834|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -635,7 +635,7 @@
     "status": "TranslationComplete",
     "form_id": "01000811|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -644,7 +644,7 @@
     "status": "TranslationComplete",
     "form_id": "01000812|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -662,7 +662,7 @@
     "status": "TranslationComplete",
     "form_id": "01000814|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -680,7 +680,7 @@
     "status": "TranslationComplete",
     "form_id": "01000817|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -689,7 +689,7 @@
     "status": "TranslationComplete",
     "form_id": "01000817|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -698,7 +698,7 @@
     "status": "TranslationComplete",
     "form_id": "01000818|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -707,7 +707,7 @@
     "status": "TranslationComplete",
     "form_id": "01000818|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -725,7 +725,7 @@
     "status": "TranslationComplete",
     "form_id": "01000D77|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -734,7 +734,7 @@
     "status": "TranslationComplete",
     "form_id": "01000D77|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -743,7 +743,7 @@
     "status": "TranslationComplete",
     "form_id": "01000D77|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 2,
+    "index": 3,
     "editor_id": ""
   },
   {
@@ -752,7 +752,7 @@
     "status": "TranslationComplete",
     "form_id": "01000D77|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 3,
+    "index": 4,
     "editor_id": ""
   },
   {
@@ -770,7 +770,7 @@
     "status": "TranslationComplete",
     "form_id": "01000820|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -779,7 +779,7 @@
     "status": "TranslationComplete",
     "form_id": "01000823|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -788,7 +788,7 @@
     "status": "TranslationComplete",
     "form_id": "01000825|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -797,7 +797,7 @@
     "status": "TranslationComplete",
     "form_id": "01000828|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -806,7 +806,7 @@
     "status": "TranslationComplete",
     "form_id": "01000828|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -815,7 +815,7 @@
     "status": "TranslationComplete",
     "form_id": "01000828|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 2,
+    "index": 3,
     "editor_id": ""
   },
   {
@@ -824,7 +824,7 @@
     "status": "TranslationComplete",
     "form_id": "01000828|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 3,
+    "index": 4,
     "editor_id": ""
   },
   {
@@ -833,7 +833,7 @@
     "status": "TranslationComplete",
     "form_id": "0100082A|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -842,7 +842,7 @@
     "status": "TranslationComplete",
     "form_id": "0100082A|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -851,7 +851,7 @@
     "status": "TranslationComplete",
     "form_id": "0100082C|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -860,7 +860,7 @@
     "status": "TranslationComplete",
     "form_id": "0100082F|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -869,7 +869,7 @@
     "status": "TranslationComplete",
     "form_id": "0100082F|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -887,7 +887,7 @@
     "status": "TranslationComplete",
     "form_id": "01000833|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -896,7 +896,7 @@
     "status": "TranslationComplete",
     "form_id": "01000833|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -914,7 +914,7 @@
     "status": "TranslationComplete",
     "form_id": "01000839|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -923,7 +923,7 @@
     "status": "TranslationComplete",
     "form_id": "01000839|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -932,7 +932,7 @@
     "status": "TranslationComplete",
     "form_id": "01000839|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 2,
+    "index": 3,
     "editor_id": ""
   },
   {
@@ -950,7 +950,7 @@
     "status": "TranslationComplete",
     "form_id": "0100083C|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -968,7 +968,7 @@
     "status": "TranslationComplete",
     "form_id": "0100083F|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -977,7 +977,7 @@
     "status": "TranslationComplete",
     "form_id": "0100083F|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -995,7 +995,7 @@
     "status": "TranslationComplete",
     "form_id": "01000842|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1013,7 +1013,7 @@
     "status": "TranslationComplete",
     "form_id": "0100084B|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1022,7 +1022,7 @@
     "status": "TranslationComplete",
     "form_id": "0100084B|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -1031,7 +1031,7 @@
     "status": "TranslationComplete",
     "form_id": "01000857|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1049,7 +1049,7 @@
     "status": "TranslationComplete",
     "form_id": "01000859|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1067,7 +1067,7 @@
     "status": "TranslationComplete",
     "form_id": "0100085B|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1076,7 +1076,7 @@
     "status": "TranslationComplete",
     "form_id": "0100085E|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1085,7 +1085,7 @@
     "status": "TranslationComplete",
     "form_id": "01000860|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1103,7 +1103,7 @@
     "status": "TranslationComplete",
     "form_id": "01000863|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1112,7 +1112,7 @@
     "status": "TranslationComplete",
     "form_id": "01000863|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -1121,7 +1121,7 @@
     "status": "TranslationComplete",
     "form_id": "01000863|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 2,
+    "index": 3,
     "editor_id": ""
   },
   {
@@ -1139,7 +1139,7 @@
     "status": "TranslationComplete",
     "form_id": "01000866|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1148,7 +1148,7 @@
     "status": "TranslationComplete",
     "form_id": "01000866|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -1157,7 +1157,7 @@
     "status": "TranslationComplete",
     "form_id": "01000872|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1166,7 +1166,7 @@
     "status": "TranslationComplete",
     "form_id": "01000875|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1175,7 +1175,7 @@
     "status": "TranslationComplete",
     "form_id": "01000882|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1184,7 +1184,7 @@
     "status": "TranslationComplete",
     "form_id": "01000884|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1193,7 +1193,7 @@
     "status": "TranslationComplete",
     "form_id": "01000886|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1202,7 +1202,7 @@
     "status": "TranslationComplete",
     "form_id": "01000D67|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1211,7 +1211,7 @@
     "status": "TranslationComplete",
     "form_id": "01000D68|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1220,7 +1220,7 @@
     "status": "TranslationComplete",
     "form_id": "01000D7C|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1229,7 +1229,7 @@
     "status": "TranslationComplete",
     "form_id": "01000D6A|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1238,7 +1238,7 @@
     "status": "TranslationComplete",
     "form_id": "01000D6A|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -1256,7 +1256,7 @@
     "status": "TranslationComplete",
     "form_id": "01000D6C|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1265,7 +1265,7 @@
     "status": "TranslationComplete",
     "form_id": "01000D6C|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -1283,7 +1283,7 @@
     "status": "TranslationComplete",
     "form_id": "01000D6E|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1292,7 +1292,7 @@
     "status": "TranslationComplete",
     "form_id": "01000D6E|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -1301,7 +1301,7 @@
     "status": "TranslationComplete",
     "form_id": "01000D6E|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 2,
+    "index": 3,
     "editor_id": ""
   },
   {
@@ -1310,7 +1310,7 @@
     "status": "TranslationComplete",
     "form_id": "01000D6E|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 3,
+    "index": 4,
     "editor_id": ""
   },
   {
@@ -1328,7 +1328,7 @@
     "status": "TranslationComplete",
     "form_id": "01000D70|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1346,7 +1346,7 @@
     "status": "TranslationComplete",
     "form_id": "01000D72|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1364,7 +1364,7 @@
     "status": "TranslationComplete",
     "form_id": "01000D74|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1373,7 +1373,7 @@
     "status": "TranslationComplete",
     "form_id": "01000D74|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -1382,7 +1382,7 @@
     "status": "TranslationComplete",
     "form_id": "01000D74|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 2,
+    "index": 3,
     "editor_id": ""
   },
   {
@@ -1391,7 +1391,7 @@
     "status": "TranslationComplete",
     "form_id": "01000D74|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 3,
+    "index": 4,
     "editor_id": ""
   },
   {
@@ -1409,7 +1409,7 @@
     "status": "TranslationComplete",
     "form_id": "01000D76|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1418,7 +1418,7 @@
     "status": "TranslationComplete",
     "form_id": "01000D76|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -1427,7 +1427,7 @@
     "status": "TranslationComplete",
     "form_id": "01000D76|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 2,
+    "index": 3,
     "editor_id": ""
   },
   {
@@ -1436,7 +1436,7 @@
     "status": "TranslationComplete",
     "form_id": "01000D76|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 3,
+    "index": 4,
     "editor_id": ""
   },
   {
@@ -1454,7 +1454,7 @@
     "status": "TranslationComplete",
     "form_id": "01000D79|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1463,7 +1463,7 @@
     "status": "TranslationComplete",
     "form_id": "01000D79|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -1472,7 +1472,7 @@
     "status": "TranslationComplete",
     "form_id": "01000D7A|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1490,7 +1490,7 @@
     "status": "TranslationComplete",
     "form_id": "01000D7E|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1508,7 +1508,7 @@
     "status": "TranslationComplete",
     "form_id": "01000D80|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1517,7 +1517,7 @@
     "status": "TranslationComplete",
     "form_id": "01000D80|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -1526,7 +1526,7 @@
     "status": "TranslationComplete",
     "form_id": "01000800|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1535,7 +1535,7 @@
     "status": "TranslationComplete",
     "form_id": "01000800|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -1544,7 +1544,7 @@
     "status": "TranslationComplete",
     "form_id": "01000DF0|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1553,7 +1553,7 @@
     "status": "TranslationComplete",
     "form_id": "01000DF3|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1562,7 +1562,7 @@
     "status": "TranslationComplete",
     "form_id": "01000DF6|Infiltration - Quest Expansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1697,7 +1697,7 @@
     "status": "TranslationComplete",
     "form_id": "0004B2A1|Infiltration - Quest Expansion.esp",
     "type": "QUST NNAM",
-    "index": 0,
+    "index": 5,
     "editor_id": "dunTrevasWatchQST"
   },
   {
@@ -1706,7 +1706,7 @@
     "status": "TranslationComplete",
     "form_id": "0004B2A1|Infiltration - Quest Expansion.esp",
     "type": "QUST NNAM",
-    "index": 1,
+    "index": 7,
     "editor_id": "dunTrevasWatchQST"
   },
   {
@@ -1715,7 +1715,7 @@
     "status": "TranslationComplete",
     "form_id": "0004B2A1|Infiltration - Quest Expansion.esp",
     "type": "QUST NNAM",
-    "index": 2,
+    "index": 10,
     "editor_id": "dunTrevasWatchQST"
   },
   {
@@ -1724,7 +1724,7 @@
     "status": "TranslationComplete",
     "form_id": "0004B2A1|Infiltration - Quest Expansion.esp",
     "type": "QUST NNAM",
-    "index": 3,
+    "index": 15,
     "editor_id": "dunTrevasWatchQST"
   },
   {
@@ -1733,7 +1733,7 @@
     "status": "TranslationComplete",
     "form_id": "0004B2A1|Infiltration - Quest Expansion.esp",
     "type": "QUST NNAM",
-    "index": 4,
+    "index": 16,
     "editor_id": "dunTrevasWatchQST"
   },
   {
@@ -1742,7 +1742,7 @@
     "status": "TranslationComplete",
     "form_id": "0004B2A1|Infiltration - Quest Expansion.esp",
     "type": "QUST NNAM",
-    "index": 5,
+    "index": 17,
     "editor_id": "dunTrevasWatchQST"
   },
   {
@@ -1751,7 +1751,7 @@
     "status": "TranslationComplete",
     "form_id": "0004B2A1|Infiltration - Quest Expansion.esp",
     "type": "QUST NNAM",
-    "index": 6,
+    "index": 18,
     "editor_id": "dunTrevasWatchQST"
   },
   {
@@ -1760,7 +1760,7 @@
     "status": "TranslationComplete",
     "form_id": "0004B2A1|Infiltration - Quest Expansion.esp",
     "type": "QUST NNAM",
-    "index": 7,
+    "index": 20,
     "editor_id": "dunTrevasWatchQST"
   },
   {
@@ -1769,7 +1769,7 @@
     "status": "TranslationComplete",
     "form_id": "0004B2A1|Infiltration - Quest Expansion.esp",
     "type": "QUST NNAM",
-    "index": 8,
+    "index": 60,
     "editor_id": "dunTrevasWatchQST"
   },
   {

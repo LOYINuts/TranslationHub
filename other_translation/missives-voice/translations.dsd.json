@@ -743,7 +743,7 @@
     "status": "TranslationComplete",
     "form_id": "0700003D|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_WellDone_DLC2FemDarkElf"
   },
   {
@@ -752,7 +752,7 @@
     "status": "TranslationComplete",
     "form_id": "0700003E|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_ChildrenThanks_FemaleChild"
   },
   {
@@ -761,7 +761,7 @@
     "status": "TranslationComplete",
     "form_id": "07000040|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_ChildrenThanks_MaleChild"
   },
   {
@@ -770,7 +770,7 @@
     "status": "TranslationComplete",
     "form_id": "0700003F|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_Children_Reaction"
   },
   {
@@ -779,7 +779,7 @@
     "status": "TranslationComplete",
     "form_id": "07000041|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_MasterfulWorkOfArt"
   },
   {
@@ -788,7 +788,7 @@
     "status": "TranslationComplete",
     "form_id": "07000047|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_NotManyEnchanters"
   },
   {
@@ -797,7 +797,7 @@
     "status": "TranslationComplete",
     "form_id": "0700006C|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_AcceptLetter_FoundIt_MaleOldKindly"
   },
   {
@@ -806,7 +806,7 @@
     "status": "TranslationComplete",
     "form_id": "07000042|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_AcceptLetter_FemaleCommoner"
   },
   {
@@ -815,7 +815,7 @@
     "status": "TranslationComplete",
     "form_id": "07000070|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_AcceptLetter_MaleSlyCynical"
   },
   {
@@ -824,7 +824,7 @@
     "status": "TranslationComplete",
     "form_id": "07000044|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_AcceptLetter_FemaleDarkElf"
   },
   {
@@ -833,7 +833,7 @@
     "status": "TranslationComplete",
     "form_id": "0700004E|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_FoundIt_FemaleNord"
   },
   {
@@ -842,7 +842,7 @@
     "status": "TranslationComplete",
     "form_id": "07000062|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_FoundIt_MaleEvenToned"
   },
   {
@@ -851,7 +851,7 @@
     "status": "TranslationComplete",
     "form_id": "07000045|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_FoundIt_FemaleDarkElf"
   },
   {
@@ -860,7 +860,7 @@
     "status": "TranslationComplete",
     "form_id": "07000050|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_AcceptLetter_FemaleNord"
   },
   {
@@ -869,7 +869,7 @@
     "status": "TranslationComplete",
     "form_id": "07000046|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_DarkElfSpecial_FemaleDarkElf"
   },
   {
@@ -878,7 +878,7 @@
     "status": "TranslationComplete",
     "form_id": "07000043|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_Reading_Saffir"
   },
   {
@@ -887,7 +887,7 @@
     "status": "TranslationComplete",
     "form_id": "0700005A|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_Reading_MaleCondescending"
   },
   {
@@ -896,7 +896,7 @@
     "status": "TranslationComplete",
     "form_id": "0700005B|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_Reading_MaleCoward"
   },
   {
@@ -905,7 +905,7 @@
     "status": "TranslationComplete",
     "form_id": "07000048|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_Healed_Argonian"
   },
   {
@@ -914,7 +914,7 @@
     "status": "TranslationComplete",
     "form_id": "07000049|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_Healed_FemaleCommander"
   },
   {
@@ -923,7 +923,7 @@
     "status": "TranslationComplete",
     "form_id": "0700004A|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_Healed_FemaleEvenToned"
   },
   {
@@ -932,7 +932,7 @@
     "status": "TranslationComplete",
     "form_id": "0700004B|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_Healed_MaleEvenToned"
   },
   {
@@ -941,7 +941,7 @@
     "status": "TranslationComplete",
     "form_id": "0700004C|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_Healed_MaleNord"
   },
   {
@@ -950,7 +950,7 @@
     "status": "TranslationComplete",
     "form_id": "0700004D|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_Healed_MaleOldGrumpy"
   },
   {
@@ -959,7 +959,7 @@
     "status": "TranslationComplete",
     "form_id": "07000063|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_Reading_MaleEvenToned"
   },
   {
@@ -968,7 +968,7 @@
     "status": "TranslationComplete",
     "form_id": "07000064|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_WellDone_MaleNordEvenToned"
   },
   {
@@ -977,7 +977,7 @@
     "status": "TranslationComplete",
     "form_id": "07000066|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_WellDone_MaleEvenToned"
   },
   {
@@ -986,7 +986,7 @@
     "status": "TranslationComplete",
     "form_id": "07000052|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_FoundIt_FemaleNord2"
   },
   {
@@ -995,7 +995,7 @@
     "status": "TranslationComplete",
     "form_id": "07000067|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_FoundIt_MaleEvenTonedAcc"
   },
   {
@@ -1004,7 +1004,7 @@
     "status": "TranslationComplete",
     "form_id": "0700006D|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_FoundIt_MaleOldKindly2"
   },
   {
@@ -1013,7 +1013,7 @@
     "status": "TranslationComplete",
     "form_id": "07000053|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_WellDone_FemaleNord"
   },
   {
@@ -1022,7 +1022,7 @@
     "status": "TranslationComplete",
     "form_id": "0700005C|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_WellDone_MaleDarkElf"
   },
   {
@@ -1031,7 +1031,7 @@
     "status": "TranslationComplete",
     "form_id": "0700005E|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_FoundIt_MaleDarkElf"
   },
   {
@@ -1040,7 +1040,7 @@
     "status": "TranslationComplete",
     "form_id": "07000068|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_FoundIt_MaleKhajiit"
   },
   {
@@ -1049,7 +1049,7 @@
     "status": "TranslationComplete",
     "form_id": "07000071|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_FoundIt_MaleSlyCynical"
   },
   {
@@ -1058,7 +1058,7 @@
     "status": "TranslationComplete",
     "form_id": "0700005F|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_DarkElfSpecial_MaleDarkElf"
   },
   {
@@ -1067,7 +1067,7 @@
     "status": "TranslationComplete",
     "form_id": "07000054|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_FoundIt_FemaleOldGrumpy"
   },
   {
@@ -1076,7 +1076,7 @@
     "status": "TranslationComplete",
     "form_id": "07000055|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_WellDone_FemaleOldKindly"
   },
   {
@@ -1085,7 +1085,7 @@
     "status": "TranslationComplete",
     "form_id": "07000051|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_Reading_FemaleNord"
   },
   {
@@ -1094,7 +1094,7 @@
     "status": "TranslationComplete",
     "form_id": "0700004F|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_HereYouGo_FemaleNord"
   },
   {
@@ -1103,7 +1103,7 @@
     "status": "TranslationComplete",
     "form_id": "07000059|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_HereYouGo_MaleCommonerAccented"
   },
   {
@@ -1112,7 +1112,7 @@
     "status": "TranslationComplete",
     "form_id": "07000069|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_HereYouGo_MaleNord"
   },
   {
@@ -1121,7 +1121,7 @@
     "status": "TranslationComplete",
     "form_id": "0700006E|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_HereYouGo_MaleOldKindly"
   },
   {
@@ -1130,7 +1130,7 @@
     "status": "TranslationComplete",
     "form_id": "0700005D|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_HereYouGo_MaleDarkElf"
   },
   {
@@ -1139,7 +1139,7 @@
     "status": "TranslationComplete",
     "form_id": "07000065|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_HereYouGo_MaleEvenToned"
   },
   {
@@ -1148,7 +1148,7 @@
     "status": "TranslationComplete",
     "form_id": "07000056|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_FoundIt_MaleNord2"
   },
   {
@@ -1157,7 +1157,7 @@
     "status": "TranslationComplete",
     "form_id": "0700006B|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_FoundIt_MaleNord"
   },
   {
@@ -1166,7 +1166,7 @@
     "status": "TranslationComplete",
     "form_id": "0700006A|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_FoundIt_FemaleYoungEager"
   },
   {
@@ -1175,7 +1175,7 @@
     "status": "TranslationComplete",
     "form_id": "07000061|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_FoundIt_MaleElfHaughty"
   },
   {
@@ -1184,7 +1184,7 @@
     "status": "TranslationComplete",
     "form_id": "07000060|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_FoundIt_MaleDrunk"
   },
   {
@@ -1193,7 +1193,7 @@
     "status": "TranslationComplete",
     "form_id": "0700006F|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_FoundIt_MaleOldKindly"
   },
   {
@@ -1202,7 +1202,7 @@
     "status": "TranslationComplete",
     "form_id": "07000057|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_WellDone_MaleBrute"
   },
   {
@@ -1211,7 +1211,7 @@
     "status": "TranslationComplete",
     "form_id": "07000058|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_WaitingForJarlToClear_MaleComm"
   },
   {
@@ -1220,7 +1220,7 @@
     "status": "TranslationComplete",
     "form_id": "070001CA|MissivesExpansion.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "_ME_ThereYouAreGoatDog"
   },
   {
@@ -1445,7 +1445,7 @@
     "status": "TranslationComplete",
     "form_id": "07000001|MissivesExpansion.esp",
     "type": "QUST NNAM",
-    "index": 0,
+    "index": 20,
     "editor_id": "_ME_QuestWhiterunFindBookRare"
   },
   {
@@ -1454,7 +1454,7 @@
     "status": "TranslationComplete",
     "form_id": "07000001|MissivesExpansion.esp",
     "type": "QUST NNAM",
-    "index": 1,
+    "index": 40,
     "editor_id": "_ME_QuestWhiterunFindBookRare"
   },
   {
@@ -1472,7 +1472,7 @@
     "status": "TranslationComplete",
     "form_id": "0700000E|MissivesExpansion.esp",
     "type": "QUST NNAM",
-    "index": 0,
+    "index": 20,
     "editor_id": "_ME_QuestWhiterunFindBookCommon"
   },
   {
@@ -1481,7 +1481,7 @@
     "status": "TranslationComplete",
     "form_id": "0700000E|MissivesExpansion.esp",
     "type": "QUST NNAM",
-    "index": 1,
+    "index": 40,
     "editor_id": "_ME_QuestWhiterunFindBookCommon"
   },
   {
@@ -1499,7 +1499,7 @@
     "status": "TranslationComplete",
     "form_id": "0700000F|MissivesExpansion.esp",
     "type": "QUST NNAM",
-    "index": 0,
+    "index": 20,
     "editor_id": "_ME_QuestWhiterunFindBookUncommon"
   },
   {
@@ -1508,7 +1508,7 @@
     "status": "TranslationComplete",
     "form_id": "0700000F|MissivesExpansion.esp",
     "type": "QUST NNAM",
-    "index": 1,
+    "index": 40,
     "editor_id": "_ME_QuestWhiterunFindBookUncommon"
   },
   {
@@ -1526,7 +1526,7 @@
     "status": "TranslationComplete",
     "form_id": "0700001F|MissivesExpansion.esp",
     "type": "QUST NNAM",
-    "index": 0,
+    "index": 20,
     "editor_id": "_ME_QuestWhiterunFindApprenticeTome"
   },
   {
@@ -1535,7 +1535,7 @@
     "status": "TranslationComplete",
     "form_id": "0700001F|MissivesExpansion.esp",
     "type": "QUST NNAM",
-    "index": 1,
+    "index": 40,
     "editor_id": "_ME_QuestWhiterunFindApprenticeTome"
   },
   {
@@ -1553,7 +1553,7 @@
     "status": "TranslationComplete",
     "form_id": "07000020|MissivesExpansion.esp",
     "type": "QUST NNAM",
-    "index": 0,
+    "index": 20,
     "editor_id": "_ME_QuestWhiterunFindAdeptTome"
   },
   {
@@ -1562,7 +1562,7 @@
     "status": "TranslationComplete",
     "form_id": "07000020|MissivesExpansion.esp",
     "type": "QUST NNAM",
-    "index": 1,
+    "index": 40,
     "editor_id": "_ME_QuestWhiterunFindAdeptTome"
   },
   {
@@ -1580,7 +1580,7 @@
     "status": "TranslationComplete",
     "form_id": "07000021|MissivesExpansion.esp",
     "type": "QUST NNAM",
-    "index": 0,
+    "index": 20,
     "editor_id": "_ME_QuestWhiterunFindExpertTome"
   },
   {
@@ -1589,7 +1589,7 @@
     "status": "TranslationComplete",
     "form_id": "07000021|MissivesExpansion.esp",
     "type": "QUST NNAM",
-    "index": 1,
+    "index": 40,
     "editor_id": "_ME_QuestWhiterunFindExpertTome"
   },
   {
@@ -1607,7 +1607,7 @@
     "status": "TranslationComplete",
     "form_id": "07000026|MissivesExpansion.esp",
     "type": "QUST NNAM",
-    "index": 0,
+    "index": 20,
     "editor_id": "_ME_QuestWhiterunFindCommonAccessory"
   },
   {
@@ -1616,7 +1616,7 @@
     "status": "TranslationComplete",
     "form_id": "07000026|MissivesExpansion.esp",
     "type": "QUST NNAM",
-    "index": 1,
+    "index": 40,
     "editor_id": "_ME_QuestWhiterunFindCommonAccessory"
   },
   {
@@ -1634,7 +1634,7 @@
     "status": "TranslationComplete",
     "form_id": "07000027|MissivesExpansion.esp",
     "type": "QUST NNAM",
-    "index": 0,
+    "index": 20,
     "editor_id": "_ME_QuestWhiterunFindRareAccessory"
   },
   {
@@ -1643,7 +1643,7 @@
     "status": "TranslationComplete",
     "form_id": "07000027|MissivesExpansion.esp",
     "type": "QUST NNAM",
-    "index": 1,
+    "index": 40,
     "editor_id": "_ME_QuestWhiterunFindRareAccessory"
   },
   {
@@ -1661,7 +1661,7 @@
     "status": "TranslationComplete",
     "form_id": "07000028|MissivesExpansion.esp",
     "type": "QUST NNAM",
-    "index": 0,
+    "index": 20,
     "editor_id": "_ME_QuestWhiterunCatchFish"
   },
   {
@@ -1670,7 +1670,7 @@
     "status": "TranslationComplete",
     "form_id": "07000028|MissivesExpansion.esp",
     "type": "QUST NNAM",
-    "index": 1,
+    "index": 40,
     "editor_id": "_ME_QuestWhiterunCatchFish"
   },
   {
@@ -1688,7 +1688,7 @@
     "status": "TranslationComplete",
     "form_id": "07000029|MissivesExpansion.esp",
     "type": "QUST NNAM",
-    "index": 0,
+    "index": 20,
     "editor_id": "_ME_QuestWhiterunFindToy"
   },
   {
@@ -1697,7 +1697,7 @@
     "status": "TranslationComplete",
     "form_id": "07000029|MissivesExpansion.esp",
     "type": "QUST NNAM",
-    "index": 1,
+    "index": 40,
     "editor_id": "_ME_QuestWhiterunFindToy"
   },
   {
@@ -1715,7 +1715,7 @@
     "status": "TranslationComplete",
     "form_id": "0700002A|MissivesExpansion.esp",
     "type": "QUST NNAM",
-    "index": 0,
+    "index": 20,
     "editor_id": "_ME_QuestWhiterunSolstheimItem"
   },
   {
@@ -1724,7 +1724,7 @@
     "status": "TranslationComplete",
     "form_id": "0700002A|MissivesExpansion.esp",
     "type": "QUST NNAM",
-    "index": 1,
+    "index": 40,
     "editor_id": "_ME_QuestWhiterunSolstheimItem"
   },
   {
@@ -1742,7 +1742,7 @@
     "status": "TranslationComplete",
     "form_id": "0700002E|MissivesExpansion.esp",
     "type": "QUST NNAM",
-    "index": 0,
+    "index": 20,
     "editor_id": "_ME_QuestWhiterunGatherFirewood"
   },
   {
@@ -1751,7 +1751,7 @@
     "status": "TranslationComplete",
     "form_id": "0700002E|MissivesExpansion.esp",
     "type": "QUST NNAM",
-    "index": 1,
+    "index": 40,
     "editor_id": "_ME_QuestWhiterunGatherFirewood"
   },
   {
@@ -1769,7 +1769,7 @@
     "status": "TranslationComplete",
     "form_id": "0700002F|MissivesExpansion.esp",
     "type": "QUST NNAM",
-    "index": 0,
+    "index": 20,
     "editor_id": "_ME_QuestWhiterunGatherNordMead"
   },
   {
@@ -1778,7 +1778,7 @@
     "status": "TranslationComplete",
     "form_id": "0700002F|MissivesExpansion.esp",
     "type": "QUST NNAM",
-    "index": 1,
+    "index": 40,
     "editor_id": "_ME_QuestWhiterunGatherNordMead"
   },
   {
@@ -1796,7 +1796,7 @@
     "status": "TranslationComplete",
     "form_id": "07000188|MissivesExpansion.esp",
     "type": "QUST NNAM",
-    "index": 0,
+    "index": 20,
     "editor_id": "_ME_QuestWhiterunGatherSteelSwords"
   },
   {
@@ -1805,7 +1805,7 @@
     "status": "TranslationComplete",
     "form_id": "07000188|MissivesExpansion.esp",
     "type": "QUST NNAM",
-    "index": 1,
+    "index": 40,
     "editor_id": "_ME_QuestWhiterunGatherSteelSwords"
   },
   {
@@ -1823,7 +1823,7 @@
     "status": "TranslationComplete",
     "form_id": "07000189|MissivesExpansion.esp",
     "type": "QUST NNAM",
-    "index": 0,
+    "index": 20,
     "editor_id": "_ME_QuestWhiterunFindDwemerRarity"
   },
   {
@@ -1832,7 +1832,7 @@
     "status": "TranslationComplete",
     "form_id": "07000189|MissivesExpansion.esp",
     "type": "QUST NNAM",
-    "index": 1,
+    "index": 40,
     "editor_id": "_ME_QuestWhiterunFindDwemerRarity"
   },
   {
@@ -1850,7 +1850,7 @@
     "status": "TranslationComplete",
     "form_id": "07000199|MissivesExpansion.esp",
     "type": "QUST NNAM",
-    "index": 0,
+    "index": 20,
     "editor_id": "_ME_QuestWhiterunKillUndead"
   },
   {
@@ -1859,7 +1859,7 @@
     "status": "TranslationComplete",
     "form_id": "07000199|MissivesExpansion.esp",
     "type": "QUST NNAM",
-    "index": 1,
+    "index": 40,
     "editor_id": "_ME_QuestWhiterunKillUndead"
   },
   {
@@ -1868,7 +1868,7 @@
     "status": "TranslationComplete",
     "form_id": "07000199|MissivesExpansion.esp",
     "type": "QUST NNAM",
-    "index": 2,
+    "index": 41,
     "editor_id": "_ME_QuestWhiterunKillUndead"
   },
   {
@@ -1886,7 +1886,7 @@
     "status": "TranslationComplete",
     "form_id": "0700019F|MissivesExpansion.esp",
     "type": "QUST NNAM",
-    "index": 0,
+    "index": 20,
     "editor_id": "_ME_QuestWhiterunFindTheDog"
   },
   {
@@ -1895,7 +1895,7 @@
     "status": "TranslationComplete",
     "form_id": "0700019F|MissivesExpansion.esp",
     "type": "QUST NNAM",
-    "index": 1,
+    "index": 30,
     "editor_id": "_ME_QuestWhiterunFindTheDog"
   },
   {
@@ -1913,7 +1913,7 @@
     "status": "TranslationComplete",
     "form_id": "070001A1|MissivesExpansion.esp",
     "type": "QUST NNAM",
-    "index": 0,
+    "index": 20,
     "editor_id": "_ME_QuestWhiterunKillPests"
   },
   {
@@ -1922,7 +1922,7 @@
     "status": "TranslationComplete",
     "form_id": "070001A1|MissivesExpansion.esp",
     "type": "QUST NNAM",
-    "index": 1,
+    "index": 40,
     "editor_id": "_ME_QuestWhiterunKillPests"
   },
   {
@@ -1940,7 +1940,7 @@
     "status": "TranslationComplete",
     "form_id": "070001AB|MissivesExpansion.esp",
     "type": "QUST NNAM",
-    "index": 0,
+    "index": 20,
     "editor_id": "_ME_QuestWhiterunHealTheSick"
   },
   {
@@ -1949,7 +1949,7 @@
     "status": "TranslationComplete",
     "form_id": "070001AB|MissivesExpansion.esp",
     "type": "QUST NNAM",
-    "index": 1,
+    "index": 25,
     "editor_id": "_ME_QuestWhiterunHealTheSick"
   },
   {
@@ -1967,7 +1967,7 @@
     "status": "TranslationComplete",
     "form_id": "070001B9|MissivesExpansion.esp",
     "type": "QUST NNAM",
-    "index": 0,
+    "index": 20,
     "editor_id": "_ME_QuestWhiterunFindTheGoat"
   },
   {
@@ -1976,7 +1976,7 @@
     "status": "TranslationComplete",
     "form_id": "070001B9|MissivesExpansion.esp",
     "type": "QUST NNAM",
-    "index": 1,
+    "index": 30,
     "editor_id": "_ME_QuestWhiterunFindTheGoat"
   },
   {

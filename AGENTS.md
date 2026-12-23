@@ -73,8 +73,10 @@ Python 代码统一用 `uv run ruff format .` 格式化，门禁会检查格式�
 ESP 读写与校验只在 `esp_io.py`（bethkit，无 xEdit/masters/load order），构建脚本直接 import；
 新模组照抄 `vagrants`，数据放 `other_translation/<mod>/`，脚本 `build_<mod>_fomod.py`，细节见
 skill `esp-bethkit`。唯一可编辑源 `translations.dsd.json`（DSD 数组，只改 `string`）：键
-`(form_id, type, index)`，`form_id` 为 `FormID|插件`，`type` 为 `记录 字段`，`index` 仅同记录同字段
-重复时按 bethkit 枚举顺序 0 起编号、否则 null；`status` 按 `string` 空否推导。manifest 只需
+`(form_id, type, index)`，`form_id` 为 `FormID|插件`，`type` 为 `记录 字段`；`index` 对齐 DSD：
+`QUST NNAM`/`MESG ITXT`/`PERK EPF2`/`PERK EPFD`/`INFO NAM1` 取记录内派生值（目标编号/按钮序号/
+响应号），其余类型按同字段出现序号 0 起、单值 null（DSD 本就忽略这些 index），因此译文库可直接
+被 DSD 读取；`QUST CNAM` 靠 `original` 匹配仍用序号；`status` 按 `string` 空否推导。manifest 只需
 `archive`、`output_fomod`、`plugins`（插件→解压子目录），部分打包另写 `translated`（插件→输出目录）。
 命令：`--check` / `--changed` / `--sync --yes` / `--accept-source` / `--build`。写回必须
 `inline_encoding="utf-8"`；保留原文尾部空白；空串/纯空白为缺译；译文等于原文视为保留英文（仅警告）；

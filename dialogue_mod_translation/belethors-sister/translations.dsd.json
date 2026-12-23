@@ -185,7 +185,7 @@
     "status": "TranslationComplete",
     "form_id": "000E14E1|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -194,7 +194,7 @@
     "status": "TranslationComplete",
     "form_id": "030008D1|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -203,7 +203,7 @@
     "status": "TranslationComplete",
     "form_id": "030008D1|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -221,7 +221,7 @@
     "status": "TranslationComplete",
     "form_id": "03000811|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -257,7 +257,7 @@
     "status": "TranslationComplete",
     "form_id": "03000817|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -266,7 +266,7 @@
     "status": "TranslationComplete",
     "form_id": "03000817|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -284,7 +284,7 @@
     "status": "TranslationComplete",
     "form_id": "03000819|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -293,7 +293,7 @@
     "status": "TranslationComplete",
     "form_id": "03000819|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -302,7 +302,7 @@
     "status": "TranslationComplete",
     "form_id": "03000819|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 2,
+    "index": 3,
     "editor_id": ""
   },
   {
@@ -320,7 +320,7 @@
     "status": "TranslationComplete",
     "form_id": "0300081D|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -338,7 +338,7 @@
     "status": "TranslationComplete",
     "form_id": "0300081C|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -365,7 +365,7 @@
     "status": "TranslationComplete",
     "form_id": "03000823|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -383,7 +383,7 @@
     "status": "TranslationComplete",
     "form_id": "03000825|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -401,7 +401,7 @@
     "status": "TranslationComplete",
     "form_id": "03000827|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -455,7 +455,7 @@
     "status": "TranslationComplete",
     "form_id": "03000836|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -464,7 +464,7 @@
     "status": "TranslationComplete",
     "form_id": "03000836|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -482,7 +482,7 @@
     "status": "TranslationComplete",
     "form_id": "03000839|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -500,7 +500,7 @@
     "status": "TranslationComplete",
     "form_id": "0300083B|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -509,7 +509,7 @@
     "status": "TranslationComplete",
     "form_id": "0300083B|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -527,7 +527,7 @@
     "status": "TranslationComplete",
     "form_id": "0300083D|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -545,7 +545,7 @@
     "status": "TranslationComplete",
     "form_id": "0300083F|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -563,7 +563,7 @@
     "status": "TranslationComplete",
     "form_id": "03000842|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -581,7 +581,7 @@
     "status": "TranslationComplete",
     "form_id": "03000849|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -590,7 +590,7 @@
     "status": "TranslationComplete",
     "form_id": "03000849|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -599,7 +599,7 @@
     "status": "TranslationComplete",
     "form_id": "03000849|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 2,
+    "index": 3,
     "editor_id": ""
   },
   {
@@ -608,7 +608,7 @@
     "status": "TranslationComplete",
     "form_id": "03000849|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 3,
+    "index": 4,
     "editor_id": ""
   },
   {
@@ -626,7 +626,7 @@
     "status": "TranslationComplete",
     "form_id": "0300084D|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -644,7 +644,7 @@
     "status": "TranslationComplete",
     "form_id": "03000850|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -680,7 +680,7 @@
     "status": "TranslationComplete",
     "form_id": "03000858|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -698,7 +698,7 @@
     "status": "TranslationComplete",
     "form_id": "0300085B|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -707,7 +707,7 @@
     "status": "TranslationComplete",
     "form_id": "0300085B|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -734,7 +734,7 @@
     "status": "TranslationComplete",
     "form_id": "0300086A|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -752,7 +752,7 @@
     "status": "TranslationComplete",
     "form_id": "0300086C|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -761,7 +761,7 @@
     "status": "TranslationComplete",
     "form_id": "0300086C|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -779,7 +779,7 @@
     "status": "TranslationComplete",
     "form_id": "0300086E|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -788,7 +788,7 @@
     "status": "TranslationComplete",
     "form_id": "0300086E|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -797,7 +797,7 @@
     "status": "TranslationComplete",
     "form_id": "0300086E|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 2,
+    "index": 3,
     "editor_id": ""
   },
   {
@@ -815,7 +815,7 @@
     "status": "TranslationComplete",
     "form_id": "03000870|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -833,7 +833,7 @@
     "status": "TranslationComplete",
     "form_id": "03000872|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -842,7 +842,7 @@
     "status": "TranslationComplete",
     "form_id": "03000872|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -851,7 +851,7 @@
     "status": "TranslationComplete",
     "form_id": "03000872|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 2,
+    "index": 3,
     "editor_id": ""
   },
   {
@@ -869,7 +869,7 @@
     "status": "TranslationComplete",
     "form_id": "03000874|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -878,7 +878,7 @@
     "status": "TranslationComplete",
     "form_id": "03000874|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -896,7 +896,7 @@
     "status": "TranslationComplete",
     "form_id": "03000876|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -905,7 +905,7 @@
     "status": "TranslationComplete",
     "form_id": "03000876|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -914,7 +914,7 @@
     "status": "TranslationComplete",
     "form_id": "03000876|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 2,
+    "index": 3,
     "editor_id": ""
   },
   {
@@ -932,7 +932,7 @@
     "status": "TranslationComplete",
     "form_id": "03000879|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -950,7 +950,7 @@
     "status": "TranslationComplete",
     "form_id": "0300087C|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -968,7 +968,7 @@
     "status": "TranslationComplete",
     "form_id": "0300087E|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1058,7 +1058,7 @@
     "status": "TranslationComplete",
     "form_id": "03000897|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1067,7 +1067,7 @@
     "status": "TranslationComplete",
     "form_id": "03000897|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -1076,7 +1076,7 @@
     "status": "TranslationComplete",
     "form_id": "03000897|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 2,
+    "index": 3,
     "editor_id": ""
   },
   {
@@ -1085,7 +1085,7 @@
     "status": "TranslationComplete",
     "form_id": "0300089C|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1094,7 +1094,7 @@
     "status": "TranslationComplete",
     "form_id": "0300089E|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1103,7 +1103,7 @@
     "status": "TranslationComplete",
     "form_id": "030008A0|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1112,7 +1112,7 @@
     "status": "TranslationComplete",
     "form_id": "030008A2|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1121,7 +1121,7 @@
     "status": "TranslationComplete",
     "form_id": "030008A4|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1139,7 +1139,7 @@
     "status": "TranslationComplete",
     "form_id": "030008A8|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1148,7 +1148,7 @@
     "status": "TranslationComplete",
     "form_id": "030008AB|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1157,7 +1157,7 @@
     "status": "TranslationComplete",
     "form_id": "030008AD|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1175,7 +1175,7 @@
     "status": "TranslationComplete",
     "form_id": "030008B0|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1193,7 +1193,7 @@
     "status": "TranslationComplete",
     "form_id": "030008B4|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1211,7 +1211,7 @@
     "status": "TranslationComplete",
     "form_id": "030008B3|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1220,7 +1220,7 @@
     "status": "TranslationComplete",
     "form_id": "030008B3|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -1229,7 +1229,7 @@
     "status": "TranslationComplete",
     "form_id": "030008B3|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 2,
+    "index": 3,
     "editor_id": ""
   },
   {
@@ -1238,7 +1238,7 @@
     "status": "TranslationComplete",
     "form_id": "030008B8|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1247,7 +1247,7 @@
     "status": "TranslationComplete",
     "form_id": "030008B8|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -1256,7 +1256,7 @@
     "status": "TranslationComplete",
     "form_id": "030008BA|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1274,7 +1274,7 @@
     "status": "TranslationComplete",
     "form_id": "030008BD|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1283,7 +1283,7 @@
     "status": "TranslationComplete",
     "form_id": "030008BD|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -1292,7 +1292,7 @@
     "status": "TranslationComplete",
     "form_id": "03000801|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1301,7 +1301,7 @@
     "status": "TranslationComplete",
     "form_id": "03000801|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -1310,7 +1310,7 @@
     "status": "TranslationComplete",
     "form_id": "03000801|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 2,
+    "index": 3,
     "editor_id": ""
   },
   {
@@ -1319,7 +1319,7 @@
     "status": "TranslationComplete",
     "form_id": "03000801|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 3,
+    "index": 4,
     "editor_id": ""
   },
   {
@@ -1328,7 +1328,7 @@
     "status": "TranslationComplete",
     "form_id": "03000801|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 4,
+    "index": 5,
     "editor_id": ""
   },
   {
@@ -1346,7 +1346,7 @@
     "status": "TranslationComplete",
     "form_id": "030008C3|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1355,7 +1355,7 @@
     "status": "TranslationComplete",
     "form_id": "030008C4|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1373,7 +1373,7 @@
     "status": "TranslationComplete",
     "form_id": "0300096F|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1391,7 +1391,7 @@
     "status": "TranslationComplete",
     "form_id": "030008CD|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1409,7 +1409,7 @@
     "status": "TranslationComplete",
     "form_id": "030008DB|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1418,7 +1418,7 @@
     "status": "TranslationComplete",
     "form_id": "030008DB|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -1427,7 +1427,7 @@
     "status": "TranslationComplete",
     "form_id": "030008DC|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1436,7 +1436,7 @@
     "status": "TranslationComplete",
     "form_id": "030008DC|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -1445,7 +1445,7 @@
     "status": "TranslationComplete",
     "form_id": "030008DD|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1454,7 +1454,7 @@
     "status": "TranslationComplete",
     "form_id": "030008DD|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -1463,7 +1463,7 @@
     "status": "TranslationComplete",
     "form_id": "030008DE|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1472,7 +1472,7 @@
     "status": "TranslationComplete",
     "form_id": "030008DE|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -1481,7 +1481,7 @@
     "status": "TranslationComplete",
     "form_id": "030008DF|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1490,7 +1490,7 @@
     "status": "TranslationComplete",
     "form_id": "030008DF|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -1499,7 +1499,7 @@
     "status": "TranslationComplete",
     "form_id": "030008DF|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 2,
+    "index": 3,
     "editor_id": ""
   },
   {
@@ -1517,7 +1517,7 @@
     "status": "TranslationComplete",
     "form_id": "030008D7|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1526,7 +1526,7 @@
     "status": "TranslationComplete",
     "form_id": "030008D8|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1535,7 +1535,7 @@
     "status": "TranslationComplete",
     "form_id": "030008D9|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1544,7 +1544,7 @@
     "status": "TranslationComplete",
     "form_id": "030008DA|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1553,7 +1553,7 @@
     "status": "TranslationComplete",
     "form_id": "03000973|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1562,7 +1562,7 @@
     "status": "TranslationComplete",
     "form_id": "03000974|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1571,7 +1571,7 @@
     "status": "TranslationComplete",
     "form_id": "03000975|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1580,7 +1580,7 @@
     "status": "TranslationComplete",
     "form_id": "03000976|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1598,7 +1598,7 @@
     "status": "TranslationComplete",
     "form_id": "030008EC|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1607,7 +1607,7 @@
     "status": "TranslationComplete",
     "form_id": "0300090C|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1634,7 +1634,7 @@
     "status": "TranslationComplete",
     "form_id": "030008F1|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "belethorSisterStoreQuestSharedInfoYes01"
   },
   {
@@ -1643,7 +1643,7 @@
     "status": "TranslationComplete",
     "form_id": "030008F2|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "belethorSisterStoreQuestSharedInfoYes02"
   },
   {
@@ -1652,7 +1652,7 @@
     "status": "TranslationComplete",
     "form_id": "030008F3|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "belethorSisterStoreQuestSharedInfoYes03"
   },
   {
@@ -1661,7 +1661,7 @@
     "status": "TranslationComplete",
     "form_id": "030008F7|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "belethorSisterStoreQuestSharedInfoNo01"
   },
   {
@@ -1670,7 +1670,7 @@
     "status": "TranslationComplete",
     "form_id": "030008F8|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "belethorSisterStoreQuestSharedInfoNo02"
   },
   {
@@ -1679,7 +1679,7 @@
     "status": "TranslationComplete",
     "form_id": "030008F9|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "belethorSisterStoreQuestSharedInfoNo03"
   },
   {
@@ -1688,7 +1688,7 @@
     "status": "TranslationComplete",
     "form_id": "03000901|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "belethorSisterStoreQuestSharedInfoDone01"
   },
   {
@@ -1697,7 +1697,7 @@
     "status": "TranslationComplete",
     "form_id": "03000902|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "belethorSisterStoreQuestSharedInfoDone02"
   },
   {
@@ -1706,7 +1706,7 @@
     "status": "TranslationComplete",
     "form_id": "03000903|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": "belethorSisterStoreQuestSharedInfoDone03"
   },
   {
@@ -1760,7 +1760,7 @@
     "status": "TranslationComplete",
     "form_id": "03000923|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1769,7 +1769,7 @@
     "status": "TranslationComplete",
     "form_id": "03000926|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1778,7 +1778,7 @@
     "status": "TranslationComplete",
     "form_id": "03000929|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1787,7 +1787,7 @@
     "status": "TranslationComplete",
     "form_id": "0300092A|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1796,7 +1796,7 @@
     "status": "TranslationComplete",
     "form_id": "0300092B|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1805,7 +1805,7 @@
     "status": "TranslationComplete",
     "form_id": "0300092C|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1814,7 +1814,7 @@
     "status": "TranslationComplete",
     "form_id": "0300092D|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1823,7 +1823,7 @@
     "status": "TranslationComplete",
     "form_id": "0300092E|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1859,7 +1859,7 @@
     "status": "TranslationComplete",
     "form_id": "03000928|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1895,7 +1895,7 @@
     "status": "TranslationComplete",
     "form_id": "03000945|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -1904,7 +1904,7 @@
     "status": "TranslationComplete",
     "form_id": "03000964|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1913,7 +1913,7 @@
     "status": "TranslationComplete",
     "form_id": "03000964|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -1922,7 +1922,7 @@
     "status": "TranslationComplete",
     "form_id": "03000946|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1940,7 +1940,7 @@
     "status": "TranslationComplete",
     "form_id": "0300094C|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -1949,7 +1949,7 @@
     "status": "TranslationComplete",
     "form_id": "0300094F|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -1958,7 +1958,7 @@
     "status": "TranslationComplete",
     "form_id": "03000950|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -1967,7 +1967,7 @@
     "status": "TranslationComplete",
     "form_id": "03000951|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -1976,7 +1976,7 @@
     "status": "TranslationComplete",
     "form_id": "03000951|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 1,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -1994,7 +1994,7 @@
     "status": "TranslationComplete",
     "form_id": "03000953|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 0,
+    "index": 2,
     "editor_id": ""
   },
   {
@@ -2012,7 +2012,7 @@
     "status": "TranslationComplete",
     "form_id": "03000953|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 2,
+    "index": 3,
     "editor_id": ""
   },
   {
@@ -2021,7 +2021,7 @@
     "status": "TranslationComplete",
     "form_id": "03000953|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": 3,
+    "index": 4,
     "editor_id": ""
   },
   {
@@ -2075,7 +2075,7 @@
     "status": "TranslationComplete",
     "form_id": "03000968|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -2093,7 +2093,7 @@
     "status": "TranslationComplete",
     "form_id": "0300096A|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -2111,7 +2111,7 @@
     "status": "TranslationComplete",
     "form_id": "03000970|Belethor's Sister.esp",
     "type": "INFO NAM1",
-    "index": null,
+    "index": 1,
     "editor_id": ""
   },
   {
@@ -2228,7 +2228,7 @@
     "status": "TranslationComplete",
     "form_id": "03000804|Belethor's Sister.esp",
     "type": "QUST NNAM",
-    "index": 0,
+    "index": 100,
     "editor_id": "belethorSisterQuest01"
   },
   {
@@ -2237,7 +2237,7 @@
     "status": "TranslationComplete",
     "form_id": "03000804|Belethor's Sister.esp",
     "type": "QUST NNAM",
-    "index": 1,
+    "index": 200,
     "editor_id": "belethorSisterQuest01"
   },
   {
@@ -2246,7 +2246,7 @@
     "status": "TranslationComplete",
     "form_id": "03000804|Belethor's Sister.esp",
     "type": "QUST NNAM",
-    "index": 2,
+    "index": 250,
     "editor_id": "belethorSisterQuest01"
   },
   {
@@ -2255,7 +2255,7 @@
     "status": "TranslationComplete",
     "form_id": "03000804|Belethor's Sister.esp",
     "type": "QUST NNAM",
-    "index": 3,
+    "index": 300,
     "editor_id": "belethorSisterQuest01"
   },
   {
@@ -2264,7 +2264,7 @@
     "status": "TranslationComplete",
     "form_id": "03000804|Belethor's Sister.esp",
     "type": "QUST NNAM",
-    "index": 4,
+    "index": 400,
     "editor_id": "belethorSisterQuest01"
   },
   {
@@ -2273,7 +2273,7 @@
     "status": "TranslationComplete",
     "form_id": "03000804|Belethor's Sister.esp",
     "type": "QUST NNAM",
-    "index": 5,
+    "index": 500,
     "editor_id": "belethorSisterQuest01"
   },
   {
@@ -2282,7 +2282,7 @@
     "status": "TranslationComplete",
     "form_id": "03000804|Belethor's Sister.esp",
     "type": "QUST NNAM",
-    "index": 6,
+    "index": 550,
     "editor_id": "belethorSisterQuest01"
   },
   {
@@ -2291,7 +2291,7 @@
     "status": "TranslationComplete",
     "form_id": "03000804|Belethor's Sister.esp",
     "type": "QUST NNAM",
-    "index": 7,
+    "index": 600,
     "editor_id": "belethorSisterQuest01"
   },
   {
@@ -2300,7 +2300,7 @@
     "status": "TranslationComplete",
     "form_id": "03000804|Belethor's Sister.esp",
     "type": "QUST NNAM",
-    "index": 8,
+    "index": 610,
     "editor_id": "belethorSisterQuest01"
   },
   {
@@ -2309,7 +2309,7 @@
     "status": "TranslationComplete",
     "form_id": "03000804|Belethor's Sister.esp",
     "type": "QUST NNAM",
-    "index": 9,
+    "index": 700,
     "editor_id": "belethorSisterQuest01"
   },
   {
@@ -2318,7 +2318,7 @@
     "status": "TranslationComplete",
     "form_id": "03000804|Belethor's Sister.esp",
     "type": "QUST NNAM",
-    "index": 10,
+    "index": 750,
     "editor_id": "belethorSisterQuest01"
   },
   {
@@ -2327,7 +2327,7 @@
     "status": "TranslationComplete",
     "form_id": "03000804|Belethor's Sister.esp",
     "type": "QUST NNAM",
-    "index": 11,
+    "index": 850,
     "editor_id": "belethorSisterQuest01"
   },
   {
@@ -2399,7 +2399,7 @@
     "status": "TranslationComplete",
     "form_id": "0300085E|Belethor's Sister.esp",
     "type": "QUST NNAM",
-    "index": 0,
+    "index": 100,
     "editor_id": "belethorSisterQuest02"
   },
   {
@@ -2408,7 +2408,7 @@
     "status": "TranslationComplete",
     "form_id": "0300085E|Belethor's Sister.esp",
     "type": "QUST NNAM",
-    "index": 1,
+    "index": 201,
     "editor_id": "belethorSisterQuest02"
   },
   {
@@ -2417,7 +2417,7 @@
     "status": "TranslationComplete",
     "form_id": "0300085E|Belethor's Sister.esp",
     "type": "QUST NNAM",
-    "index": 2,
+    "index": 202,
     "editor_id": "belethorSisterQuest02"
   },
   {
@@ -2426,7 +2426,7 @@
     "status": "TranslationComplete",
     "form_id": "0300085E|Belethor's Sister.esp",
     "type": "QUST NNAM",
-    "index": 3,
+    "index": 203,
     "editor_id": "belethorSisterQuest02"
   },
   {
@@ -2435,7 +2435,7 @@
     "status": "TranslationComplete",
     "form_id": "0300085E|Belethor's Sister.esp",
     "type": "QUST NNAM",
-    "index": 4,
+    "index": 300,
     "editor_id": "belethorSisterQuest02"
   },
   {
@@ -2444,7 +2444,7 @@
     "status": "TranslationComplete",
     "form_id": "0300085E|Belethor's Sister.esp",
     "type": "QUST NNAM",
-    "index": 5,
+    "index": 400,
     "editor_id": "belethorSisterQuest02"
   },
   {
@@ -2453,7 +2453,7 @@
     "status": "TranslationComplete",
     "form_id": "0300085E|Belethor's Sister.esp",
     "type": "QUST NNAM",
-    "index": 6,
+    "index": 500,
     "editor_id": "belethorSisterQuest02"
   },
   {
@@ -2507,7 +2507,7 @@
     "status": "TranslationComplete",
     "form_id": "030008E0|Belethor's Sister.esp",
     "type": "QUST NNAM",
-    "index": 0,
+    "index": 100,
     "editor_id": "belethorSisterQuestFetch"
   },
   {
@@ -2516,7 +2516,7 @@
     "status": "TranslationComplete",
     "form_id": "030008E0|Belethor's Sister.esp",
     "type": "QUST NNAM",
-    "index": 1,
+    "index": 200,
     "editor_id": "belethorSisterQuestFetch"
   },
   {
@@ -2570,7 +2570,7 @@
     "status": "TranslationComplete",
     "form_id": "030008E6|Belethor's Sister.esp",
     "type": "QUST NNAM",
-    "index": 0,
+    "index": 101,
     "editor_id": "belethorSisterQuestDelivery"
   },
   {
@@ -2579,7 +2579,7 @@
     "status": "TranslationComplete",
     "form_id": "030008E6|Belethor's Sister.esp",
     "type": "QUST NNAM",
-    "index": 1,
+    "index": 102,
     "editor_id": "belethorSisterQuestDelivery"
   },
   {
@@ -2588,7 +2588,7 @@
     "status": "TranslationComplete",
     "form_id": "030008E6|Belethor's Sister.esp",
     "type": "QUST NNAM",
-    "index": 2,
+    "index": 103,
     "editor_id": "belethorSisterQuestDelivery"
   },
   {
@@ -2597,7 +2597,7 @@
     "status": "TranslationComplete",
     "form_id": "030008E6|Belethor's Sister.esp",
     "type": "QUST NNAM",
-    "index": 3,
+    "index": 200,
     "editor_id": "belethorSisterQuestDelivery"
   },
   {
@@ -2651,7 +2651,7 @@
     "status": "TranslationComplete",
     "form_id": "03000947|Belethor's Sister.esp",
     "type": "QUST NNAM",
-    "index": 0,
+    "index": 100,
     "editor_id": "belethorSisterQuestBandit"
   },
   {
@@ -2660,7 +2660,7 @@
     "status": "TranslationComplete",
     "form_id": "03000947|Belethor's Sister.esp",
     "type": "QUST NNAM",
-    "index": 1,
+    "index": 200,
     "editor_id": "belethorSisterQuestBandit"
   },
   {
