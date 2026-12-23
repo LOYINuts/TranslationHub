@@ -10,8 +10,9 @@ Run ``uv run build_missives_fomod.py --build``. The builder:
   2. Writes the translations from ``translations.dsd.json`` directly into the
      extracted ESP with bethkit (``esp_io.write_translated_plugin``) and
      verifies the readback counts and plugin headers.
-  3. Copies the translated ESP and MCM text into the FOMOD output tree, writes
-     fomod XML, and creates the final 7z archive.
+  3. Mirrors the module's ``interface/`` tree (same layout as the game) into the
+     FOMOD output tree, emitting both ``_english.txt`` and ``_chinese.txt`` for
+     each MCM text, then writes fomod XML and creates the final 7z archive.
 
 Also supports ``--check`` / ``--changed`` / ``--sync --yes`` / ``--accept-source``
 for the DSD translation store.
@@ -53,8 +54,7 @@ HERE = Path(__file__).resolve().parent
 PROJECT = HERE / "other_translation" / "missives"
 MANIFEST = PROJECT / "manifest.json"
 DSD = PROJECT / DSD_FILENAME
-MCM_TEXT = PROJECT / "missives_english.txt"
-MCM_REL = Path("interface") / "translations" / "missives_english.txt"
+INTERFACE_DIR = PROJECT / "interface"
 MOD_TITLE = "Missives"
 MOD_URL = "https://www.nexusmods.com/skyrimspecialedition/mods/17576"
 
@@ -146,6 +146,36 @@ def write_info(root: Path, manifest: dict) -> None:
     (root / "fomod" / "info.xml").write_text(info, encoding="utf-8")
 
 
+def mirror_static_tree(folder: str, stage: Path) -> None:
+    """把模块里镜像游戏树（``interface/`` 等）的静态文件拷进 ``stage/<folder>``。
+
+    ``interface/translations`` 下游戏按 sLanguage 挑文件，英文名、中文名各要一份，
+    内容都是中文：每个 ``*_english.txt`` 额外落一份同名 ``*_chinese.txt``（反之亦然）。
+    """
+    if not INTERFACE_DIR.is_dir():
+        return
+    dest_root = stage / folder
+    for src in INTERFACE_DIR.rglob("*"):
+        if not src.is_file():
+            continue
+        dest = dest_root / src.relative_to(PROJECT)
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(src, dest)
+    translations = dest_root / "interface" / "translations"
+    if not translations.is_dir():
+        return
+    for text in translations.iterdir():
+        for suffix, other_suffix in (
+            ("_english.txt", "_chinese.txt"),
+            ("_chinese.txt", "_english.txt"),
+        ):
+            if text.name.endswith(suffix):
+                pair = text.with_name(text.name[: -len(suffix)] + other_suffix)
+                if not pair.exists():
+                    shutil.copy2(text, pair)
+                break
+
+
 def cmd_build(manifest: dict) -> int:
     entries = load_dsd(DSD)
     seven = find_seven_zip()
@@ -179,6 +209,7 @@ def cmd_build(manifest: dict) -> int:
 
         seen = matched = mismatch = 0
         expected = 0
+        mirrored: set[str] = set()
         for plugin, folder in manifest["translated"].items():
             src_orig = sources[plugin]
             plugin_expected = sum(1 for entry in live if dsd_plugin(entry) == plugin)
@@ -191,9 +222,9 @@ def cmd_build(manifest: dict) -> int:
             dst = stage / folder / plugin
             dst.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(out_dir / plugin, dst)
-            mcm_dst = stage / folder / MCM_REL
-            mcm_dst.parent.mkdir(parents=True, exist_ok=True)
-            shutil.copy2(MCM_TEXT, mcm_dst)
+            if folder not in mirrored:
+                mirror_static_tree(folder, stage)
+                mirrored.add(folder)
 
         log.info(
             "bethkit: seen=%d matched=%d mismatch=%d expected=%d",
