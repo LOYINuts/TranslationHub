@@ -1,0 +1,2693 @@
+[
+  {
+    "original": "Ma'dran's Sales Contract",
+    "string": "玛'德兰的销售契约",
+    "status": "TranslationComplete",
+    "form_id": "03000809|Belethor's Sister.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "belethorSisterNote01"
+  },
+  {
+    "original": "\r\n\r\n\r\n<font size=\"15\">Date: 17th of Last Seed, 4E 201\r\n\r\nThis Sales Contract (hereinafter referred to as the \"Agreement\") is entered into between:\r\n\r\nThe Bandits of <alias=banditLocation>\r\n\r\nAND\r\n\r\nMa'dran's Khajiit Caravan\r\n\r\nCollectively referred to as the \"Parties.\"\r\n[pagebreak]\r\nProperty Details:\r\nMa'dran's Khajiit Caravan agrees to sell their housekeeper, <alias=waifu>, to The Bandits of <alias=banditLocation>, in exchange for the freedom of Ma'dran's Khajiit caravan, as previously agreed upon by both Parties.\r\n\r\nConsideration:\r\nThe Bandits of <alias=banditLocation>, in consideration for the sale of <alias=waifu>, hereby release Ma'dran's Khajiit Caravan and grant them their freedom from any claims, liabilities, or obligations.\r\n\r\nPurchase Price:\r\nThe agreed purchase price for <alias=waifu> is the freedom of Ma'dran's Khajiit caravan, as previously discussed and agreed upon by the Parties.\r\n\r\nDelivery:\r\n<alias=waifu>, the housekeeper, shall be transferred to The Bandits of <alias=banditLocation> upon the execution of this Agreement. The Bandits of <alias=banditLocation> assume full responsibility for <alias=waifu>'s well-being and employment.\r\n\r\nRepresentations and Warranties:\r\nMa'dran's Khajiit Caravan represents and warrants that they have the lawful authority to sell <alias=waifu> and that she is fit for employment as a housekeeper, as per the terms discussed and agreed upon by the Parties.\r\n\r\nEntire Agreement:\r\nThis Agreement constitutes the entire understanding between the Parties and supersedes any prior discussions or agreements, whether written or oral.\r\n[pagebreak]\r\n\r\n\r\n\r\n\r\nIN WITNESS WHEREOF, the Parties have executed this Sales Contract or Receipt as of the date first written above.\r\n\r\nThe Bandits of <alias=banditLocation>:\r\n<font face=\"$HandwrittenFont\" size=\"20\">Ragnar</font>\r\n\r\nMa'dran's Khajiit Caravan:\r\n<font face=\"$HandwrittenFont\" size=\"20\">Ma'dran</font>",
+    "string": "\r\n\r\n\r\n\r\n\r\n\r\n<font size=\"15\">日期：第四纪元 201 年，末种月 17 日\r\n\r\n\r\n\r\n本销售契约（下称“本协议”）由以下双方订立：\r\n\r\n\r\n\r\n<alias=banditLocation> 的强盗团\r\n\r\n\r\n\r\n与\r\n\r\n\r\n\r\n玛'德兰的卡吉特商队\r\n\r\n\r\n\r\n以下合称“双方”。\r\n\r\n[pagebreak]\r\n\r\n财产详情：\r\n\r\n玛'德兰的卡吉特商队同意将其管家 <alias=waifu> 卖给 <alias=banditLocation> 的强盗团，以换取玛'德兰的卡吉特商队的自由，此安排已为双方事先商定。\r\n\r\n\r\n\r\n对价：\r\n\r\n<alias=banditLocation> 的强盗团作为购买 <alias=waifu> 的对价，特此释放玛'德兰的卡吉特商队，并免除其一切索赔、责任与义务，给予其自由。\r\n\r\n\r\n\r\n购买价格：\r\n\r\n<alias=waifu> 的约定购买价格为玛'德兰的卡吉特商队的自由，具体已由双方事先讨论并商定。\r\n\r\n\r\n\r\n交付：\r\n\r\n本协议生效后，管家 <alias=waifu> 即移交给 <alias=banditLocation> 的强盗团。<alias=banditLocation> 的强盗团对 <alias=waifu> 的安危与雇佣承担全部责任。\r\n\r\n\r\n\r\n陈述与保证：\r\n\r\n玛'德兰的卡吉特商队陈述并保证，其拥有出售 <alias=waifu> 的合法权力，且她适合受雇担任管家，符合双方讨论并商定的条款。\r\n\r\n\r\n\r\n完整协议：\r\n\r\n本协议构成双方之间的完整合意，并取代此前一切书面或口头的讨论或协议。\r\n\r\n[pagebreak]\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n兹证明，双方已于文首所载日期签署本销售契约或收据。\r\n\r\n\r\n\r\n<alias=banditLocation> 的强盗团：\r\n\r\n<font face=\"$HandwrittenFont\" size=\"20\">拉格纳</font>\r\n\r\n\r\n\r\n玛'德兰的卡吉特商队：\r\n\r\n<font face=\"$HandwrittenFont\" size=\"20\">玛'德兰</font>",
+    "status": "TranslationComplete",
+    "form_id": "03000809|Belethor's Sister.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "belethorSisterNote01"
+  },
+  {
+    "original": "<alias=necromancerLocation> <alias=necromancerBoss>'s Journal",
+    "string": "<alias=necromancerLocation> <alias=necromancerBoss>的日记",
+    "status": "TranslationComplete",
+    "form_id": "03000807|Belethor's Sister.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "belethorSisterNote03"
+  },
+  {
+    "original": "<font face=\"$HandwrittenFont\" size=\"16\">Loredas\r\nThat blasted gossip Morteva is talking behind my back again. She is always trying to undermine my leadership, calling me a third rate conjurer who can only raise zombies. I'll teach her a lesson about that: I happen to have spent a few years with some necromancers and picked up a few tricks about the Soul Cairn. Just wait and see Morteva. I'll make you eat your words; just you wait.\r\n[pagebreak]\r\nMorndas\r\nI reached out into the Soul Cairn, and a voice whispered back. This must be the Ideal Masters I've researched about. I asked the voice if we are able to bargain, and it replied 'yes'. I offered to sacrifice our newly acquired 'housekeeper', and in exchange, the voice promised me \"a great reward: priceless harvests from the Soul Cairn\". The Ideal Masters must mean souls, for what else other than souls can they be harvesting in the Soul Cairn? After some back and forth, we settled on a final contract: I will deliver the housekeeper in exchange for 20 such 'harvests'. I can't believe what a great deal I've struck.\r\n[pagebreak]\r\nTirdas\r\nI delivered the <alias=waifu> through the portal as the promised sacrifice, but all I got in return was a bunch of spongey plant-like 'Soul Husks'. What use do I have for these? Before I could object, the exchange was completed and the housekeeper was whisked away into the Soul Cairn. Have I been duped? I must keep this a secret from Morteva. If she finds out about this, I'll never hear the end of it.\r\n</font>",
+    "string": "<font face=\"$HandwrittenFont\" size=\"16\">周六\r\n\r\n那个该死的长舌妇莫尔特瓦又在背后说我坏话。她总是想方设法贬低我这个首领，说我是只会复活僵尸的三流召唤法师。我要给她点教训：我恰好跟一些死灵法师混过几年，学了几手关于灵魂石冢的把戏。走着瞧吧，莫尔特瓦。我要让你收回说过的话，你等着。\r\n\r\n[pagebreak]\r\n\r\n周一\r\n\r\n我将意识探入灵魂石冢，一个声音低语着回应了我。这一定是我研究过的理想之主。我问那声音，我们能否做交易，它回答“可以”。我提出献上我们新得的“管家”，作为交换，那声音许诺给我“一份厚礼：灵魂石冢中无价的收获”。理想之主指的想必是灵魂，毕竟在灵魂石冢里，除了灵魂它们还能收获什么？一番讨价还价之后，我们定下了最终契约：我交出管家，换取 20 份这样的“收获”。真不敢相信我谈成了这么划算的买卖。\r\n\r\n[pagebreak]\r\n\r\n周二\r\n\r\n我按约定把 <alias=waifu> 当作祭品从传送门送了过去，可换回来的却只有一堆海绵似的、植物般的“灵魂荚”。这些东西对我有什么用？还没等我提出异议，交易就已完成，管家也被卷入了灵魂石冢。我是不是被骗了？这件事绝不能对莫尔特瓦走漏半点风声。要是让她知道了，我这辈子都别想安生。\r\n\r\n</font>",
+    "status": "TranslationComplete",
+    "form_id": "03000807|Belethor's Sister.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "belethorSisterNote03"
+  },
+  {
+    "original": "<alias=banditLocation> <alias=banditBoss>'s Journal",
+    "string": "<alias=banditLocation> <alias=banditBoss>的日记",
+    "status": "TranslationComplete",
+    "form_id": "03000808|Belethor's Sister.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "belethorSisterNote02"
+  },
+  {
+    "original": "<font face=\"$HandwrittenFont\"  size=\"19\">Day 0\r\nToday, our bandit gang intercepted a Khajiit caravan led by a sly cat named Ma'dran. We demanded their valuables, but Ma'dran proposed a bizarre deal: freedom in exchange for a housekeeper. Why not? Our lair is starting to smell putrid.\r\n[pagebreak]\r\nDay 12\r\nThe housekeeper, <alias=waifu>, has proven to be a nightmare. Her cleanliness demands are relentless. We're forced to scrub every nook and cranny, and she scolds us for the slightest speck of dirt. It's becoming unbearable.\r\n[pagebreak]\r\nDay 23\r\nWe've had enough of <alias=waifu> and her obsessive cleanliness. The bandits unanimously voted for a \"clean break\". We are selling her to passing warlocks from <alias=NecromancerLocation> for gold. We long for the freedom from her constant scrutiny.\r\n[pagebreak]\r\nDay 24\r\nWe bid farewell to <alias=waifu>, our housekeeper-turned-nightmare. The warlocks now have her, and we hope to never cross paths with her again. Our lair will return to its beloved dishevelled state.</font>",
+    "string": "<font face=\"$HandwrittenFont\"  size=\"19\">第 0 天\r\n今天我们这群强盗截住了一支卡吉特商队，领头的是一只名叫玛'德兰的狡猾猫。我们索要他们的财物，玛'德兰却提出了一桩古怪的交易：用一名管家换取他们的自由。有何不可？我们的巢穴已经开始臭气熏天了。\r\n[pagebreak]\r\n第 12 天\r\n那位管家 <alias=waifu> 简直是个噩梦。她对干净的要求没完没了。我们被迫把每个犄角旮旯都擦洗干净，哪怕沾上一点灰尘她也要训斥我们。这日子越来越让人受不了。\r\n[pagebreak]\r\n第 23 天\r\n我们受够了 <alias=waifu> 和她那强迫症般的洁癖。强盗们一致投票，决定“干净利落地一刀两断”。我们要把她卖给路过的、来自 <alias=NecromancerLocation> 的术士，换些金币。我们渴望摆脱她无休止的挑剔，重获自由。\r\n[pagebreak]\r\n第 24 天\r\n我们告别了 <alias=waifu>，这个从管家变成噩梦的女人。术士们现在带走了她，但愿我们再也别碰上她。我们的巢穴终于能恢复它那心爱的邋遢模样了。</font>",
+    "status": "TranslationComplete",
+    "form_id": "03000808|Belethor's Sister.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "belethorSisterNote02"
+  },
+  {
+    "original": "Belethor's General Goods Stock Certificate 3",
+    "string": "贝莱托尔杂货店股票凭证 3",
+    "status": "TranslationComplete",
+    "form_id": "0300085F|Belethor's Sister.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "belethorSisterStock01"
+  },
+  {
+    "original": "\r\n<font size=\"20\"><p align='center'><img src='img://Textures/belethorSister/logo.png' height='200' width='200'>\r\nSTOCK CERTIFICATE</p><font size=\"17\"><p align='left'>\r\nThis certifies that the bearer of this document is the rightful owner of a ten percent (10%) stake in Belethor's General Goods.\r\n\r\nCertificate Number: 0003\r\nIssue Date: 13th of Last Seed, 4E 201\r\n[pagebreak]\r\n<font size=\"13\">\r\nTerms and Conditions:\r\n\r\n1. Ownership: The holder of this stock certificate is entitled to a ten percent (10%) ownership stake in Belethor's General Goods. This ownership stake grants the holder rights to ten percent (10%) of the company's profits and assets.\r\n2. Voting Rights: The holder is entitled to exercise voting rights commensurate with their ownership stake during shareholders' meetings and decision-making processes pertaining to the company's operations.\r\n3. Dividends: The holder shall receive ten percent (10%) of any dividends declared by Belethor's General Goods, to be distributed in accordance with the company's dividend policy.\r\n4. Transferability: This stock certificate is transferable upon proper endorsement and surrender of the physical certificate. The transfer of ownership should be duly recorded by the company's registrar.\r\n5. Redemption: The company reserves the right to redeem this stock certificate at its discretion, subject to applicable laws and regulations.\r\n\r\nBy accepting this stock certificate, the holder acknowledges and agrees to abide by the terms and conditions outlined herein.</font>\r\n[pagebreak]\r\n\r\n\r\n\r\n\r\n\r\n\r\nSignature of Authorized Officer\r\nBelethor's General Goods\r\n<font face=\"$HandwrittenFont\" size=\"20\">Belethor</font>\r\n13th of Last Seed, 4E 201</font></font></p>",
+    "string": "\r\n<font size=\"20\"><p align='center'><img src='img://Textures/belethorSister/logo.png' height='200' width='200'>\r\n股票凭证</p><font size=\"17\"><p align='left'>\r\n兹证明本文件持有人为贝莱托尔杂货店百分之十（10%）股份的合法所有者。\r\n\r\n凭证编号：0003\r\n签发日期：第四纪元 201 年，末种月 13 日\r\n[pagebreak]\r\n<font size=\"13\">\r\n条款与条件：\r\n\r\n1. 所有权：本股票凭证持有人有权享有贝莱托尔杂货店百分之十（10%）的股权。该股权赋予持有人获得公司百分之十（10%）利润与资产的权利。\r\n2. 表决权：持有人有权在股东大会及涉及公司经营决策的过程中，按其持股比例行使表决权。\r\n3. 分红：持有人有权获得贝莱托尔杂货店宣布的任何分红的百分之十（10%），依照公司的分红政策发放。\r\n4. 可转让性：本股票凭证经适当背书并交出实体凭证后即可转让。所有权转让应由公司登记处正式记录。\r\n5. 赎回：公司保留自行决定赎回本股票凭证的权利，但须遵守适用的法律法规。\r\n\r\n持有人接受本股票凭证，即表示其知悉并同意遵守本文件所列的条款与条件。</font>\r\n[pagebreak]\r\n\r\n\r\n\r\n\r\n\r\n\r\n授权人员签名\r\n贝莱托尔杂货店\r\n<font face=\"$HandwrittenFont\" size=\"20\">贝莱托尔</font>\r\n第四纪元 201 年，末种月 13 日</font></font></p>",
+    "status": "TranslationComplete",
+    "form_id": "0300085F|Belethor's Sister.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "belethorSisterStock01"
+  },
+  {
+    "original": "Belethor's General Goods Stock Certificate 4",
+    "string": "贝莱托尔杂货店股票凭证 4",
+    "status": "TranslationComplete",
+    "form_id": "03000860|Belethor's Sister.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "belethorSisterStock02"
+  },
+  {
+    "original": "\r\n<font size=\"20\"><p align='center'><img src='img://Textures/belethorSister/logo.png' height='200' width='200'>\r\nSTOCK CERTIFICATE</p><font size=\"17\"><p align='left'>\r\nThis certifies that the bearer of this document is the rightful owner of a ten percent (10%) stake in Belethor's General Goods.\r\n\r\nCertificate Number: 0004\r\nIssue Date: 15th of Last Seed, 4E 201\r\n[pagebreak]\r\n<font size=\"13\">\r\nTerms and Conditions:\r\n\r\n1. Ownership: The holder of this stock certificate is entitled to a ten percent (10%) ownership stake in Belethor's General Goods. This ownership stake grants the holder rights to ten percent (10%) of the company's profits and assets.\r\n2. Voting Rights: The holder is entitled to exercise voting rights commensurate with their ownership stake during shareholders' meetings and decision-making processes pertaining to the company's operations.\r\n3. Dividends: The holder shall receive ten percent (10%) of any dividends declared by Belethor's General Goods, to be distributed in accordance with the company's dividend policy.\r\n4. Transferability: This stock certificate is transferable upon proper endorsement and surrender of the physical certificate. The transfer of ownership should be duly recorded by the company's registrar.\r\n5. Redemption: The company reserves the right to redeem this stock certificate at its discretion, subject to applicable laws and regulations.\r\n\r\nBy accepting this stock certificate, the holder acknowledges and agrees to abide by the terms and conditions outlined herein.</font>\r\n[pagebreak]\r\n\r\n\r\n\r\n\r\n\r\n\r\nSignature of Authorized Officer\r\nBelethor's General Goods\r\n<font face=\"$HandwrittenFont\" size=\"20\">Belethor</font>\r\n13th of Last Seed, 4E 201</font></font></p>",
+    "string": "\r\n<font size=\"20\"><p align='center'><img src='img://Textures/belethorSister/logo.png' height='200' width='200'>\r\n股票凭证</p><font size=\"17\"><p align='left'>\r\n兹证明本文件持有人为贝莱托尔杂货店百分之十（10%）股份的合法所有者。\r\n\r\n凭证编号：0004\r\n签发日期：第四纪元 201 年，末种月 15 日\r\n[pagebreak]\r\n<font size=\"13\">\r\n条款与条件：\r\n\r\n1. 所有权：本股票凭证持有人有权享有贝莱托尔杂货店百分之十（10%）的股权。该股权赋予持有人获得公司百分之十（10%）利润与资产的权利。\r\n2. 表决权：持有人有权在股东大会及涉及公司经营决策的过程中，按其持股比例行使表决权。\r\n3. 分红：持有人有权获得贝莱托尔杂货店宣布的任何分红的百分之十（10%），依照公司的分红政策发放。\r\n4. 可转让性：本股票凭证经适当背书并交出实体凭证后即可转让。所有权转让应由公司登记处正式记录。\r\n5. 赎回：公司保留自行决定赎回本股票凭证的权利，但须遵守适用的法律法规。\r\n\r\n持有人接受本股票凭证，即表示其知悉并同意遵守本文件所列的条款与条件。</font>\r\n[pagebreak]\r\n\r\n\r\n\r\n\r\n\r\n\r\n授权人员签名\r\n贝莱托尔杂货店\r\n<font face=\"$HandwrittenFont\" size=\"20\">贝莱托尔</font>\r\n第四纪元 201 年，末种月 15 日</font></font></p>",
+    "status": "TranslationComplete",
+    "form_id": "03000860|Belethor's Sister.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "belethorSisterStock02"
+  },
+  {
+    "original": "Belethor's General Goods Stock Certificate 5",
+    "string": "贝莱托尔杂货店股票凭证 5",
+    "status": "TranslationComplete",
+    "form_id": "03000861|Belethor's Sister.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "belethorSisterStock03"
+  },
+  {
+    "original": "\r\n<font size=\"20\"><p align='center'><img src='img://Textures/belethorSister/logo.png' height='200' width='200'>\r\nSTOCK CERTIFICATE</p><font size=\"17\"><p align='left'>\r\nThis certifies that the bearer of this document is the rightful owner of a ten percent (10%) stake in Belethor's General Goods.\r\n\r\nCertificate Number: 0005\r\nIssue Date: 17th of Last Seed, 4E 201\r\n[pagebreak]\r\n<font size=\"13\">\r\nTerms and Conditions:\r\n\r\n1. Ownership: The holder of this stock certificate is entitled to a ten percent (10%) ownership stake in Belethor's General Goods. This ownership stake grants the holder rights to ten percent (10%) of the company's profits and assets.\r\n2. Voting Rights: The holder is entitled to exercise voting rights commensurate with their ownership stake during shareholders' meetings and decision-making processes pertaining to the company's operations.\r\n3. Dividends: The holder shall receive ten percent (10%) of any dividends declared by Belethor's General Goods, to be distributed in accordance with the company's dividend policy.\r\n4. Transferability: This stock certificate is transferable upon proper endorsement and surrender of the physical certificate. The transfer of ownership should be duly recorded by the company's registrar.\r\n5. Redemption: The company reserves the right to redeem this stock certificate at its discretion, subject to applicable laws and regulations.\r\n\r\nBy accepting this stock certificate, the holder acknowledges and agrees to abide by the terms and conditions outlined herein.</font>\r\n[pagebreak]\r\n\r\n\r\n\r\n\r\n\r\n\r\nSignature of Authorized Officer\r\nBelethor's General Goods\r\n<font face=\"$HandwrittenFont\" size=\"20\">Belethor</font>\r\n13th of Last Seed, 4E 201</font></font></p>",
+    "string": "\r\n<font size=\"20\"><p align='center'><img src='img://Textures/belethorSister/logo.png' height='200' width='200'>\r\n股票凭证</p><font size=\"17\"><p align='left'>\r\n兹证明本文件持有人为贝莱托尔杂货店百分之十（10%）股份的合法所有者。\r\n\r\n凭证编号：0005\r\n签发日期：第四纪元 201 年，末种月 17 日\r\n[pagebreak]\r\n<font size=\"13\">\r\n条款与条件：\r\n\r\n1. 所有权：本股票凭证持有人有权享有贝莱托尔杂货店百分之十（10%）的股权。该股权赋予持有人获得公司百分之十（10%）利润与资产的权利。\r\n2. 表决权：持有人有权在股东大会及涉及公司经营决策的过程中，按其持股比例行使表决权。\r\n3. 分红：持有人有权获得贝莱托尔杂货店宣布的任何分红的百分之十（10%），依照公司的分红政策发放。\r\n4. 可转让性：本股票凭证经适当背书并交出实体凭证后即可转让。所有权转让应由公司登记处正式记录。\r\n5. 赎回：公司保留自行决定赎回本股票凭证的权利，但须遵守适用的法律法规。\r\n\r\n持有人接受本股票凭证，即表示其知悉并同意遵守本文件所列的条款与条件。</font>\r\n[pagebreak]\r\n\r\n\r\n\r\n\r\n\r\n\r\n授权人员签名\r\n贝莱托尔杂货店\r\n<font face=\"$HandwrittenFont\" size=\"20\">贝莱托尔</font>\r\n第四纪元 201 年，末种月 17 日</font></font></p>",
+    "status": "TranslationComplete",
+    "form_id": "03000861|Belethor's Sister.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "belethorSisterStock03"
+  },
+  {
+    "original": "Letter from <alias=waifu>",
+    "string": "来自 <alias=waifu> 的信",
+    "status": "TranslationComplete",
+    "form_id": "03000866|Belethor's Sister.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "belethorSisterNote04"
+  },
+  {
+    "original": "<font face=\"$HandwrittenFont\" size=\"16\">Dear <alias=player>,\r\n\r\nThank you again for the rescue. I got a plan brewing to put Belethor in his place, but I need a partner. Meet me at the Bannered Mare in Whiterun, we'll discuss further in person.\r\n\r\nLove,\r\n<alias=waifu></font>",
+    "string": "<font face=\"$HandwrittenFont\" size=\"16\">亲爱的 <alias=player>：\r\n\r\n再次感谢你的营救。我正在盘算一个让贝莱托尔认清自己位置的办法，但我需要一个搭档。到白漫城的悬旗母马来见我，我们当面详谈。\r\n\r\n爱你的，\r\n<alias=waifu></font>",
+    "status": "TranslationComplete",
+    "form_id": "03000866|Belethor's Sister.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "belethorSisterNote04"
+  },
+  {
+    "original": "Shipment",
+    "string": "货物",
+    "status": "TranslationComplete",
+    "form_id": "030008E1|Belethor's Sister.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "belethorSisterCrate01"
+  },
+  {
+    "original": "Shipment",
+    "string": "货物",
+    "status": "TranslationComplete",
+    "form_id": "030008E2|Belethor's Sister.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "belethorSisterCrate02"
+  },
+  {
+    "original": "Shipment",
+    "string": "货物",
+    "status": "TranslationComplete",
+    "form_id": "030008E3|Belethor's Sister.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "belethorSisterCrate03"
+  },
+  {
+    "original": "Shipment",
+    "string": "货物",
+    "status": "TranslationComplete",
+    "form_id": "030008E4|Belethor's Sister.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "belethorSisterCrate04"
+  },
+  {
+    "original": "Alembic",
+    "string": "蒸馏器",
+    "status": "TranslationComplete",
+    "form_id": "030008E7|Belethor's Sister.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "belethorSisterAlembic"
+  },
+  {
+    "original": "Lelaegh",
+    "string": "莱拉格",
+    "status": "TranslationComplete",
+    "form_id": "03000803|Belethor's Sister.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "belethorSisterWaifu"
+  },
+  {
+    "original": "Everything's for sale, my friend. Everything. If I had a sister, I'd sell her in a second.",
+    "string": "什么都卖，朋友，什么都卖。要是我有个妹妹，我立马就把她卖了。",
+    "status": "TranslationComplete",
+    "form_id": "000E14E1|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Everything's for sale, my friend. Everything. If I had a sister, I'd sell her in a second.",
+    "string": "什么都卖，朋友，什么都卖。要是我有个妹妹，我立马就把她卖了。",
+    "status": "TranslationComplete",
+    "form_id": "030008D1|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "No... Wait... She's my boss now.",
+    "string": "不……等等……她现在是我的老板了。",
+    "status": "TranslationComplete",
+    "form_id": "030008D1|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "What is it Belethor?",
+    "string": "什么事，贝莱托尔？",
+    "status": "TranslationComplete",
+    "form_id": "03000810|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest01StartTopic01"
+  },
+  {
+    "original": "Ah! My favorite customer! It is great to see you again!",
+    "string": "啊！我最喜欢的顾客！很高兴再次见到你！",
+    "status": "TranslationComplete",
+    "form_id": "03000811|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "It's nice to see you too, Belethor.",
+    "string": "我也很高兴见到你，贝莱托尔。",
+    "status": "TranslationComplete",
+    "form_id": "03000812|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest01StartTopic02A"
+  },
+  {
+    "original": "What do you want, Belethor?",
+    "string": "你想要什么，贝莱托尔？",
+    "status": "TranslationComplete",
+    "form_id": "03000813|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest01StartTopic02B"
+  },
+  {
+    "original": "...",
+    "string": "……",
+    "status": "TranslationComplete",
+    "form_id": "03000816|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest01StartTopic03"
+  },
+  {
+    "original": "Friend, I am in need of your assistance.",
+    "string": "朋友，我需要你的帮助。",
+    "status": "TranslationComplete",
+    "form_id": "03000817|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "Remember when I said \"if I had a sister, I'd sell her in a second\"?",
+    "string": "还记得我说过“要是我有个妹妹，我立马就把她卖了”吗？",
+    "status": "TranslationComplete",
+    "form_id": "03000817|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Don't tell me...",
+    "string": "别告诉我……",
+    "status": "TranslationComplete",
+    "form_id": "03000818|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest01StartTopic04"
+  },
+  {
+    "original": "Well, I did have a sister... And, I am ashamed to say it, I did sell her.",
+    "string": "唉，我确实有个妹妹……而且，说来惭愧，我真的把她卖了。",
+    "status": "TranslationComplete",
+    "form_id": "03000819|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "It was a mistake! And it was only suppose to be temporary! And now I am starting to miss her...",
+    "string": "那是个错误！本来只是暂时的！可现在我开始想她了……",
+    "status": "TranslationComplete",
+    "form_id": "03000819|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I know you are very capable and heroic, so will you find it in your heart to help a desperate brother reunite with his beloved sister?",
+    "string": "我知道你很有本事，又有一副侠义心肠，能不能发发善心，帮一个走投无路的哥哥和他心爱的妹妹团聚？",
+    "status": "TranslationComplete",
+    "form_id": "03000819|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "How can I say \"no\" to you, Belethor?",
+    "string": "我怎么能对你说“不”呢，贝莱托尔？",
+    "status": "TranslationComplete",
+    "form_id": "0300081A|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest01StartTopic05Yes"
+  },
+  {
+    "original": "Great! You should talk to Ysolda first; that's whom I sold my sister to.",
+    "string": "太好了！你先去和伊索尔达谈谈，我就是把妹妹卖给了她。",
+    "status": "TranslationComplete",
+    "form_id": "0300081D|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "No.",
+    "string": "不。",
+    "status": "TranslationComplete",
+    "form_id": "0300081B|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest01StartTopic05No"
+  },
+  {
+    "original": "Ah, well. It was worth a try. If you ever change your mind, I'll be here.",
+    "string": "唉，好吧。试试也无妨。你要是改变主意，我就在这儿。",
+    "status": "TranslationComplete",
+    "form_id": "0300081C|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "I have decided to help you find your sister.",
+    "string": "我决定帮你找回你的妹妹。",
+    "status": "TranslationComplete",
+    "form_id": "0300081F|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest01RestartTopic"
+  },
+  {
+    "original": "Belethor told me he sold you his sister.",
+    "string": "贝莱托尔告诉我，他把自己的妹妹卖给了你。",
+    "status": "TranslationComplete",
+    "form_id": "03000822|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest01YsoldaTopic01"
+  },
+  {
+    "original": "Ah yes! But that was quite a while ago. She is no longer working for me.",
+    "string": "啊，没错！不过那是很久以前的事了。她早就不在我这儿干活了。",
+    "status": "TranslationComplete",
+    "form_id": "03000823|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Where is she now?",
+    "string": "她现在在哪？",
+    "status": "TranslationComplete",
+    "form_id": "03000824|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest01YsoldaTopic02"
+  },
+  {
+    "original": "I told her she should go see the world, try new things, explore new avenues of career growth, step outside of her comfort zone.",
+    "string": "我跟她说，她该去见见世面、尝试新事物、开拓新的职业道路、走出自己的舒适圈。",
+    "status": "TranslationComplete",
+    "form_id": "03000825|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "So you sold her...",
+    "string": "所以你就把她卖了……",
+    "status": "TranslationComplete",
+    "form_id": "03000826|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest01YsoldaTopic03"
+  },
+  {
+    "original": "Yes... To Ma'dran, one of the Khajiit caravaneers, for valuable business insight regarding the Sleeping Tree Sap.",
+    "string": "对……卖给了一个叫玛'德兰的卡吉特商队商人，换来了关于沉睡之树汁液的宝贵生意情报。",
+    "status": "TranslationComplete",
+    "form_id": "03000827|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Ysolda told me she sold you Belethor's sister.",
+    "string": "伊索尔达告诉我，她把贝莱托尔的妹妹卖给了你。",
+    "status": "TranslationComplete",
+    "form_id": "03000829|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest01MadranTopic01"
+  },
+  {
+    "original": "Perhaps some coin will help you remember. (<BribeCost> gold)",
+    "string": "也许几枚金币能帮你回想起来。（<BribeCost> 金币）",
+    "status": "TranslationComplete",
+    "form_id": "0300082B|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest01MadranTopic02Bribe"
+  },
+  {
+    "original": "Belethor really misses his sister. Can you show some compassion? (Persuade)",
+    "string": "贝莱托尔真的很想念他的妹妹。能不能发发善心？（说服）",
+    "status": "TranslationComplete",
+    "form_id": "0300082D|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest01MadranTopic02Persuade"
+  },
+  {
+    "original": "Tell me where she is... Now! (Intimidate)",
+    "string": "告诉我她在哪……马上！（威吓）",
+    "status": "TranslationComplete",
+    "form_id": "0300082F|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest01MadranTopic02Intimidate"
+  },
+  {
+    "original": "<alias=waifu>! I found you! Your brother wants me to bring you back home.",
+    "string": "<alias=waifu>！找到你了！你哥哥想让我带你回家。",
+    "status": "TranslationComplete",
+    "form_id": "03000835|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest01WaifuFoundTopic"
+  },
+  {
+    "original": "Belethor? Ugh! He just wants me back, so I can help him run the store.",
+    "string": "贝莱托尔？唉！他不过是想让我回去帮他打理店铺罢了。",
+    "status": "TranslationComplete",
+    "form_id": "03000836|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "Either way, I work for Morven now. If you want me to come with you, you'll need to work something out with him.",
+    "string": "不管怎样，我现在替莫尔文做事。你要想让我跟你走，就得和他谈妥。",
+    "status": "TranslationComplete",
+    "form_id": "03000836|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "<alias=waifu> told me to speak to you about her freedom.",
+    "string": "<alias=waifu> 让我来跟你谈谈放她自由的事。",
+    "status": "TranslationComplete",
+    "form_id": "03000838|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest01MorvenStartTopic01"
+  },
+  {
+    "original": "She is a good worker, and I am happy with her performance here. Why should I let her go?",
+    "string": "她是个好帮手，我对她在这里的表现很满意。我凭什么放她走？",
+    "status": "TranslationComplete",
+    "form_id": "03000839|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "You're a ghost! What do you need her to help you with anyways?",
+    "string": "你都是个鬼魂了！再说了，你到底要她帮你做什么？",
+    "status": "TranslationComplete",
+    "form_id": "0300083A|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest01MorvenStartTopic02"
+  },
+  {
+    "original": "I see your point. However, I paid a good deal to the necromancers to get her.",
+    "string": "我明白你的意思。不过，我为了得到她，付给那些死灵法师一大笔钱。",
+    "status": "TranslationComplete",
+    "form_id": "0300083B|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "I am willing make a deal if you can help me recoup my investment.",
+    "string": "只要你能帮我收回这笔投资，我愿意做笔交易。",
+    "status": "TranslationComplete",
+    "form_id": "0300083B|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Let me guess... More Soul Husks.",
+    "string": "让我猜猜……又是灵魂荚吧。",
+    "status": "TranslationComplete",
+    "form_id": "0300083C|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest01MorvenStartTopic03"
+  },
+  {
+    "original": "That's a great idea. Yes! Get me 30 Soul Husks.",
+    "string": "这主意不错。好！给我弄 30 个灵魂荚来。",
+    "status": "TranslationComplete",
+    "form_id": "0300083D|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "30!? You only paid the necromancers 20!",
+    "string": "30 个？！你之前只付给那些死灵法师 20 个！",
+    "status": "TranslationComplete",
+    "form_id": "0300083E|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest01MorvenStartTopic04"
+  },
+  {
+    "original": "Inflation, my friend.",
+    "string": "通货膨胀嘛，朋友。",
+    "status": "TranslationComplete",
+    "form_id": "0300083F|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Here are your 30 Soul Husks.",
+    "string": "这是你要的 30 个灵魂荚。",
+    "status": "TranslationComplete",
+    "form_id": "03000841|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest01MorvenEndTopic"
+  },
+  {
+    "original": "Very well. True to my word, she's now free to go.",
+    "string": "很好。我说到做到，她现在可以自由离开了。",
+    "status": "TranslationComplete",
+    "form_id": "03000842|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "<alias=waifu>, are you ready to go home?",
+    "string": "<alias=waifu>，你准备好回家了吗？",
+    "status": "TranslationComplete",
+    "form_id": "03000848|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest01WaifuLeaveTopic"
+  },
+  {
+    "original": "Despite what Belethor did, I can see that you are here with good intentions.",
+    "string": "不管贝莱托尔做过什么，我看得出你是怀着好意来的。",
+    "status": "TranslationComplete",
+    "form_id": "03000849|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "And I suppose I've had quite enough adventure for the time being.",
+    "string": "而且我想，这段时间的冒险对我来说也够多了。",
+    "status": "TranslationComplete",
+    "form_id": "03000849|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Sure, I'll come with you. If anything, I need to go home and teach Belethor a lesson.",
+    "string": "当然，我跟你走。说到底，我正需要回家好好教训一下贝莱托尔。",
+    "status": "TranslationComplete",
+    "form_id": "03000849|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "The name is Lelaegh, by the way. Nice to meet you.",
+    "string": "顺便说一句，我叫莱拉格。很高兴认识你。",
+    "status": "TranslationComplete",
+    "form_id": "03000849|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 3,
+    "editor_id": ""
+  },
+  {
+    "original": "Belethor, I've brought your sister back.",
+    "string": "贝莱托尔，我把你妹妹带回来了。",
+    "status": "TranslationComplete",
+    "form_id": "0300084C|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest01BelethorEndTopic01"
+  },
+  {
+    "original": "Thank you friend. I owe you a debt that can never be repaid! Here is your reward.",
+    "string": "谢谢你，朋友。我欠你一份永远还不清的恩情！这是给你的报酬。",
+    "status": "TranslationComplete",
+    "form_id": "0300084D|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "This is all you're paying me? 100 gold?",
+    "string": "你就给我这么点？100 金币？",
+    "status": "TranslationComplete",
+    "form_id": "0300084F|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest01BelethorNegotiateTopic"
+  },
+  {
+    "original": "Yes... A most generous reward!",
+    "string": "对……真是份慷慨至极的报酬！",
+    "status": "TranslationComplete",
+    "form_id": "03000850|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "You're paying me less than what I spent on this quest. (Persuade)",
+    "string": "你给我的报酬，还不够我跑这趟任务的花销。（说服）",
+    "status": "TranslationComplete",
+    "form_id": "03000851|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest01BelethorNegotiateTopicP"
+  },
+  {
+    "original": "I just went to Oblivion and back. Is it wise to skimp on me? (Intimidate)",
+    "string": "我可是刚从湮灭走了一遭回来。你确定要克扣我这点报酬？（威吓）",
+    "status": "TranslationComplete",
+    "form_id": "03000853|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest01BelethorNegotiateTopicI"
+  },
+  {
+    "original": "Alright fine. Whatever.",
+    "string": "好吧，算了。随便你。",
+    "status": "TranslationComplete",
+    "form_id": "03000857|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest01BelethorNegotiateTopicN"
+  },
+  {
+    "original": "Once again, thank you so much for your help reuniting me with my sister.",
+    "string": "再次感谢你帮我和妹妹团聚。",
+    "status": "TranslationComplete",
+    "form_id": "03000858|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "So, you're home now.",
+    "string": "这么说，你回到家了。",
+    "status": "TranslationComplete",
+    "form_id": "0300085A|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest01EndTopic01"
+  },
+  {
+    "original": "I am back home again. Thanks to you, of course.",
+    "string": "我又回家了。当然，多亏了你。",
+    "status": "TranslationComplete",
+    "form_id": "0300085B|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "Listen, you're a pretty good person. It was nice meeting you. Maybe we can be friends in the future.",
+    "string": "听我说，你是个很不错的人。很高兴认识你。也许将来我们能成为朋友。",
+    "status": "TranslationComplete",
+    "form_id": "0300085B|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "That's right.",
+    "string": "没错。",
+    "status": "TranslationComplete",
+    "form_id": "03000862|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest02Scene01Topic02"
+  },
+  {
+    "original": "Hi <alias=waifu>, I got your note.",
+    "string": "嗨，<alias=waifu>，我收到你的字条了。",
+    "status": "TranslationComplete",
+    "form_id": "03000869|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest02StartTopic01"
+  },
+  {
+    "original": "Hello again! It's good to see you!",
+    "string": "又见面了！很高兴见到你！",
+    "status": "TranslationComplete",
+    "form_id": "0300086A|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "What's this about Belethor?",
+    "string": "贝莱托尔那边是怎么回事？",
+    "status": "TranslationComplete",
+    "form_id": "0300086B|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest02StartTopic02"
+  },
+  {
+    "original": "Remember how Belethor sold me like some worthless trinket?",
+    "string": "还记得贝莱托尔把我像件不值钱的玩意儿一样卖了吗？",
+    "status": "TranslationComplete",
+    "form_id": "0300086C|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "Well, I found a way to turn the tables on him. You see, while going over Belethor's ledger, I discovered something interesting.",
+    "string": "嗯，我找到了反将他一军的办法。你知道吗，我在翻看贝莱托尔的账簿时，发现了一件有趣的事。",
+    "status": "TranslationComplete",
+    "form_id": "0300086C|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "What did you find in the ledger?",
+    "string": "你在账簿里发现了什么？",
+    "status": "TranslationComplete",
+    "form_id": "0300086D|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest02StartTopic03"
+  },
+  {
+    "original": "Belethor has been selling stakes in the store to a few key individuals in Whiterun.",
+    "string": "贝莱托尔一直在把店里的股份卖给白漫城几个关键人物。",
+    "status": "TranslationComplete",
+    "form_id": "0300086E|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "Here's the breakdown: I already have a 30% stake in Belethor's General Goods, and Ysolda, Hulda, and Nazeem each hold 10%.",
+    "string": "情况是这样：我已经持有贝莱托尔杂货店 30% 的股份，而伊索尔达、胡尔达和纳奇姆各持有 10%。",
+    "status": "TranslationComplete",
+    "form_id": "0300086E|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "If we can acquire their stakes, we'll gain the majority control we need to vote Belethor out.",
+    "string": "只要我们能买下他们的股份，就能取得多数控制权，投票把贝莱托尔赶下台。",
+    "status": "TranslationComplete",
+    "form_id": "0300086E|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "So, you want me to buy the remaining stakes from Ysolda, Hulda, and Nazeem?",
+    "string": "所以，你是想让我从伊索尔达、胡尔达和纳奇姆手里买下剩余的股份？",
+    "status": "TranslationComplete",
+    "form_id": "0300086F|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest02StartTopic04Smart"
+  },
+  {
+    "original": "Precisely.",
+    "string": "正是如此。",
+    "status": "TranslationComplete",
+    "form_id": "03000870|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "So what do you need me to do?",
+    "string": "所以你要我去做什么？",
+    "status": "TranslationComplete",
+    "form_id": "03000871|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest02StartTopic04Dumb"
+  },
+  {
+    "original": "Here's the catch: I don't have all the necessary funds, and if I attempt to purchase the stakes myself, it might raise Belethor's suspicions.",
+    "string": "问题是：我没有足够的资金，而且如果我亲自去买这些股份，可能会引起贝莱托尔的怀疑。",
+    "status": "TranslationComplete",
+    "form_id": "03000872|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "That's where you come in. I need you as a partner and trust you to handle these acquisitions discreetly.",
+    "string": "这就需要你出面了。我需要你做我的搭档，也相信你能悄悄地办妥这些收购。",
+    "status": "TranslationComplete",
+    "form_id": "03000872|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I can provide you with some funds to get started. But be prepared, you may have to spend some of your own gold to secure the remaining stakes.",
+    "string": "我可以给你一些启动资金。但要有准备，为了拿下剩下的股份，你可能得自己贴一些金币。",
+    "status": "TranslationComplete",
+    "form_id": "03000872|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "I'll help you.",
+    "string": "我来帮你。",
+    "status": "TranslationComplete",
+    "form_id": "03000873|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest02StartTopic05Yes"
+  },
+  {
+    "original": "I knew I could rely on you. Here's the gold I can spare, to get you started.",
+    "string": "我就知道能指望你。这是我拿得出的一些金币，给你做启动资金。",
+    "status": "TranslationComplete",
+    "form_id": "03000874|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "Once we have the majority control, we'll show Belethor that his reign is over, and he can no longer treat family as commodity.",
+    "string": "一旦我们掌握多数控制权，就要让贝莱托尔明白他的统治结束了，他再也不能把家人当成货物来买卖。",
+    "status": "TranslationComplete",
+    "form_id": "03000874|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I'm sorry, <alias=waifu>, but I don't think I can help with this.",
+    "string": "抱歉，<alias=waifu>，我觉得这件事我帮不上忙。",
+    "status": "TranslationComplete",
+    "form_id": "03000875|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest02StartTopic05No"
+  },
+  {
+    "original": "No problem. I understand if it's not something you're interested in.",
+    "string": "没问题。如果你对这事没兴趣，我理解。",
+    "status": "TranslationComplete",
+    "form_id": "03000876|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "Just know that if you change your mind or see an opportunity to shake things up a bit, I'd be happy to have you as a partner.",
+    "string": "只是你要知道，如果你改变主意，或者看到能搅动局面的机会，我很乐意与你合作。",
+    "status": "TranslationComplete",
+    "form_id": "03000876|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I'll be around if you ever want to give it a shot.",
+    "string": "你要是想试一试，我一直都在。",
+    "status": "TranslationComplete",
+    "form_id": "03000876|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "<alias=waifu>, I've been thinking about your plan. Count me in.",
+    "string": "<alias=waifu>，我一直在考虑你的计划。算我一个。",
+    "status": "TranslationComplete",
+    "form_id": "03000878|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest02ReStartTopic"
+  },
+  {
+    "original": "Great! I knew you'd come around.",
+    "string": "太好了！我就知道你会回心转意。",
+    "status": "TranslationComplete",
+    "form_id": "03000879|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Do you own shares in Belethor's General Goods?",
+    "string": "你持有贝莱托尔杂货店的股份吗？",
+    "status": "TranslationComplete",
+    "form_id": "0300087B|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest02YsoldaTopic01"
+  },
+  {
+    "original": "I happen to hold some stake in Belethor's store, yes. Why do you ask?",
+    "string": "我确实持有贝莱托尔店铺的一些股份。你问这个做什么？",
+    "status": "TranslationComplete",
+    "form_id": "0300087C|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "I would like to purchase your stake.",
+    "string": "我想买下你手里的股份。",
+    "status": "TranslationComplete",
+    "form_id": "0300087D|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest02YsoldaTopic02"
+  },
+  {
+    "original": "Okay. What is your offer?",
+    "string": "好吧。你出什么价？",
+    "status": "TranslationComplete",
+    "form_id": "0300087E|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Fair market value. 1000 gold.",
+    "string": "公道价，1000 金币。",
+    "status": "TranslationComplete",
+    "form_id": "0300087F|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest02YsoldaTopic03N"
+  },
+  {
+    "original": "Belethor barely pays dividends. these shares are worthless. 500 gold. (Persuade)",
+    "string": "贝莱托尔分红少得可怜，这些股份根本不值钱。500 金币。（说服）",
+    "status": "TranslationComplete",
+    "form_id": "03000881|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest02YsoldaTopic03P"
+  },
+  {
+    "original": "Want me to keep quiet about your human trafficking? 500 gold. (Intimidate)",
+    "string": "你想让我对你贩卖人口的事守口如瓶吗？500 金币。（威吓）",
+    "status": "TranslationComplete",
+    "form_id": "03000884|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest02YsoldaTopic03I"
+  },
+  {
+    "original": "Do you own shares in Belethor's General Goods?",
+    "string": "你持有贝莱托尔杂货店的股份吗？",
+    "status": "TranslationComplete",
+    "form_id": "03000888|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest02OthersTopic01"
+  },
+  {
+    "original": "I would like to purchase your stake.",
+    "string": "我想买下你手里的股份。",
+    "status": "TranslationComplete",
+    "form_id": "0300088A|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest02OthersTopic02"
+  },
+  {
+    "original": "Fair market value. 1000 gold.",
+    "string": "公道价，1000 金币。",
+    "status": "TranslationComplete",
+    "form_id": "0300088C|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest02OthersTopic03N"
+  },
+  {
+    "original": "Sell me your share for 500 gold or else. (Intimidate)",
+    "string": "500 金币把你的股份卖给我，不然有你好看。（威吓）",
+    "status": "TranslationComplete",
+    "form_id": "0300088E|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest02OthersTopic03I"
+  },
+  {
+    "original": "Belethor barely pays dividends. these shares are worthless. 500 gold. (Persuade)",
+    "string": "贝莱托尔分红少得可怜，这些股份根本不值钱。500 金币。（说服）",
+    "status": "TranslationComplete",
+    "form_id": "03000890|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest02OthersTopic03P"
+  },
+  {
+    "original": "Alright. I now own 30% stake in Belethor's General Goods.",
+    "string": "很好。我现在持有贝莱托尔杂货店 30% 的股份了。",
+    "status": "TranslationComplete",
+    "form_id": "03000896|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest02MiddleTopic"
+  },
+  {
+    "original": "Great! I knew you could do it. You've surpassed my expectations, partner.",
+    "string": "太好了！我就知道你能办到。你真是让我刮目相看，搭档。",
+    "status": "TranslationComplete",
+    "form_id": "03000897|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "With these stakes in our hands, we now hold the majority control of Belethor's General Goods.",
+    "string": "有了这些股份，我们现在掌握了贝莱托尔杂货店的多数控制权。",
+    "status": "TranslationComplete",
+    "form_id": "03000897|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "It's time to move on to the next stage of our plans. Follow me.",
+    "string": "该进行我们计划的下一步了。跟我来。",
+    "status": "TranslationComplete",
+    "form_id": "03000897|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "Belethor, we need to talk.",
+    "string": "贝莱托尔，我们得谈谈。",
+    "status": "TranslationComplete",
+    "form_id": "0300089C|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "What's going on here?",
+    "string": "这里出什么事了？",
+    "status": "TranslationComplete",
+    "form_id": "0300089E|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "We are having a shareholders' meeting. We're electing a new manager for the store.",
+    "string": "我们正在召开股东大会。我们要为店铺选出一位新店长。",
+    "status": "TranslationComplete",
+    "form_id": "030008A0|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "That's ridiculous! You don't have enough shares to make this decision.",
+    "string": "荒唐！你们的股份根本不足以做这个决定。",
+    "status": "TranslationComplete",
+    "form_id": "030008A2|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "I don't, but with my friend here, we do. I have 30%. They have 30%. Together, we have majority.",
+    "string": "我是不够，但加上我这位朋友就够了。我有 30%，他们有 30%，合起来我们就占多数。",
+    "status": "TranslationComplete",
+    "form_id": "030008A4|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Yo",
+    "string": "哟",
+    "status": "TranslationComplete",
+    "form_id": "030008A7|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest02Scene01Topic01"
+  },
+  {
+    "original": "Isn't that right, partner?",
+    "string": "对吧，搭档？",
+    "status": "TranslationComplete",
+    "form_id": "030008A8|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "If that's the case, I vote for myself. I should retain my position as store manager.",
+    "string": "既然如此，我投我自己一票。我应该保住我店长的位子。",
+    "status": "TranslationComplete",
+    "form_id": "030008AB|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "And I think the store manager should be me.",
+    "string": "而我认为店长应该由我来当。",
+    "status": "TranslationComplete",
+    "form_id": "030008AD|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Yo",
+    "string": "哟",
+    "status": "TranslationComplete",
+    "form_id": "030008AF|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest02Scene02Topic"
+  },
+  {
+    "original": "So... It's up to you. What will you decide? Who are you going to vote for?",
+    "string": "那么……就看你的了。你打算怎么决定？你要把票投给谁？",
+    "status": "TranslationComplete",
+    "form_id": "030008B0|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "I vote for you, <alias=waifu>.",
+    "string": "我投你一票，<alias=waifu>。",
+    "status": "TranslationComplete",
+    "form_id": "030008B1|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest02Scene02TopicWaifu"
+  },
+  {
+    "original": "I knew I could count on you!",
+    "string": "我就知道能指望你！",
+    "status": "TranslationComplete",
+    "form_id": "030008B4|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "I vote for Belethor.",
+    "string": "我投贝莱托尔一票。",
+    "status": "TranslationComplete",
+    "form_id": "030008B2|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest02Scene02TopicBelethor"
+  },
+  {
+    "original": "What!? How could you do this to me?",
+    "string": "什么？！你怎么能这样对我？",
+    "status": "TranslationComplete",
+    "form_id": "030008B3|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "I trusted you, yet you betrayed me!",
+    "string": "我那么信任你，你却背叛了我！",
+    "status": "TranslationComplete",
+    "form_id": "030008B3|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I don't want to speak to you ever again.",
+    "string": "我再也不想和你说话了。",
+    "status": "TranslationComplete",
+    "form_id": "030008B3|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "It's done, Belethor. We own the store now.",
+    "string": "结束了，贝莱托尔。现在店铺归我们了。",
+    "status": "TranslationComplete",
+    "form_id": "030008B8|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "But since I am not completely heartless to my family like you, you can still work here, at the store, as my employee.",
+    "string": "但我不像你那样对家人毫无心肝，你还是可以留在店里，做我的雇员。",
+    "status": "TranslationComplete",
+    "form_id": "030008B8|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Ugh. You win this time.",
+    "string": "唉。这次算你赢了。",
+    "status": "TranslationComplete",
+    "form_id": "030008BA|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Yo.",
+    "string": "哟。",
+    "status": "TranslationComplete",
+    "form_id": "030008BC|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest02EndTopic01"
+  },
+  {
+    "original": "I don't know what madness has gotten into my sister's head, but thank you for stopping it.",
+    "string": "我不知道我妹妹脑子里进了什么邪，但谢谢你阻止了这一切。",
+    "status": "TranslationComplete",
+    "form_id": "030008BD|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "I can't ever repay you for your kindness, so here is something for your troubles.",
+    "string": "你的好意我永远报答不完，这点东西聊表谢意。",
+    "status": "TranslationComplete",
+    "form_id": "030008BD|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I knew my trust in you wasn't misplaced. Thank you for seeing this through with me, partner.",
+    "string": "我就知道没有信错你。谢谢你陪我走完这一切，搭档。",
+    "status": "TranslationComplete",
+    "form_id": "03000801|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "The store is mine now, but it is also yours. As shareholder, you're entitled to a portion of its earnings.",
+    "string": "店铺现在是我的，也是你的。作为股东，你有权分得一部分收益。",
+    "status": "TranslationComplete",
+    "form_id": "03000801|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Check in at the store from time to time, and I'll make sure you get your fair share.",
+    "string": "有空常来店里看看，我会确保你拿到应得的那一份。",
+    "status": "TranslationComplete",
+    "form_id": "03000801|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "And as my first official act as store manager of Belethor's General Goods, I'm giving you your first dividend payment, from this week's earnings.",
+    "string": "作为我出任贝莱托尔杂货店店长后的第一项正式举措，我把本周收益里的第一笔分红发给你。",
+    "status": "TranslationComplete",
+    "form_id": "03000801|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 3,
+    "editor_id": ""
+  },
+  {
+    "original": "You have more than earned it.",
+    "string": "这全是你应得的。",
+    "status": "TranslationComplete",
+    "form_id": "03000801|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 4,
+    "editor_id": ""
+  },
+  {
+    "original": "Any new earnings from the store?",
+    "string": "店里有什么新的进账吗？",
+    "status": "TranslationComplete",
+    "form_id": "030008C2|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterStoreQuestDividendTopic"
+  },
+  {
+    "original": "Yes. Here is your share of the profits for the week.",
+    "string": "好的。这是你本周应得的那份利润。",
+    "status": "TranslationComplete",
+    "form_id": "030008C3|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "No. Not yet. you'll have to wait a few more days for your weekly dividend payment.",
+    "string": "还不行。你还得再等几天，才能领到每周的分红。",
+    "status": "TranslationComplete",
+    "form_id": "030008C4|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Can you hold on to my stock certificates for me for safekeeping?",
+    "string": "你能帮我把股票凭证保管起来吗？",
+    "status": "TranslationComplete",
+    "form_id": "030008C8|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterStoreQuestStoreTopic"
+  },
+  {
+    "original": "Sure. Just let me know when you want them back again.",
+    "string": "没问题。你想取回去的时候，告诉我一声就行。",
+    "status": "TranslationComplete",
+    "form_id": "0300096F|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Of course.",
+    "string": "当然。",
+    "status": "TranslationComplete",
+    "form_id": "030008CC|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest01EndTopic02"
+  },
+  {
+    "original": "Sorry about my brother. I don't have much to reward you with, but here are a few things I picked up as a merchant.",
+    "string": "我哥哥的事，真是抱歉。我没什么能好好报答你的，这些是我做商人时收罗的一些东西，请收下。",
+    "status": "TranslationComplete",
+    "form_id": "030008CD|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "How's the business doing?",
+    "string": "生意怎么样了？",
+    "status": "TranslationComplete",
+    "form_id": "030008D4|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterStoreQuestBusinessTopic"
+  },
+  {
+    "original": "We're just getting started, but we've laid a solid foundation. I'm working on attracting more customers and improving our services.",
+    "string": "我们才刚起步，但已经打下了扎实的基础。我正在招揽更多顾客、改进我们的服务。",
+    "status": "TranslationComplete",
+    "form_id": "030008DB|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "It's a modest beginning, but I'm determined to make a mark in Whiterun.",
+    "string": "起步虽小，但我下定决心要在白漫城闯出一片天地。",
+    "status": "TranslationComplete",
+    "form_id": "030008DB|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Thanks to your assistance, we're seeing positive changes. Locals are noticing our store, and we're gaining a steady flow of customers.",
+    "string": "多亏你的帮助，我们看到了好的变化。本地人开始注意到我们的店，客流也稳定增长。",
+    "status": "TranslationComplete",
+    "form_id": "030008DC|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "We've established connections with suppliers in Solitude and Windhelm, expanding our product range.",
+    "string": "我们和独孤城、风舵城的供货商建立了联系，扩充了商品种类。",
+    "status": "TranslationComplete",
+    "form_id": "030008DC|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Business is on the rise, thanks to your support. Our store is becoming a trusted name in Whiterun.",
+    "string": "有你的支持，生意蒸蒸日上。我们的店正成为白漫城信得过的招牌。",
+    "status": "TranslationComplete",
+    "form_id": "030008DD|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "Better supplier deals ensure a consistent product supply. We're attracting more customers and experiencing a noticeable increase in sales.",
+    "string": "更优的供货条件保证了货源稳定。我们吸引了更多顾客，销量也明显上升。",
+    "status": "TranslationComplete",
+    "form_id": "030008DD|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Our store is thriving, thanks to your dedication. Customers trust us in Whiterun, and our supplier connections have grown stronger.",
+    "string": "多亏你的付出，我们的店欣欣向荣。白漫城的顾客信任我们，供货渠道也越来越稳固。",
+    "status": "TranslationComplete",
+    "form_id": "030008DE|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "We offer a diverse range of quality products. Word of mouth spreads, attracting customers from neighboring towns.",
+    "string": "我们提供种类丰富的优质商品。口碑传开后，邻近城镇的顾客也慕名而来。",
+    "status": "TranslationComplete",
+    "form_id": "030008DE|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Together, we've achieved remarkable success! Our store is a cornerstone of Whiterun's commerce. Customers flock to us for quality and service.",
+    "string": "我们一起取得了不起的成功！我们的店已成为白漫城商业的支柱，顾客为了品质与服务纷至沓来。",
+    "status": "TranslationComplete",
+    "form_id": "030008DF|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "Our reputation extends beyond Whiterun, reaching other Skyrim cities.",
+    "string": "我们的名声已传出白漫城，传遍天际的其他城市。",
+    "status": "TranslationComplete",
+    "form_id": "030008DF|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Suppliers are eager to work with us, ensuring a consistent supply of high-demand goods.",
+    "string": "供货商争相与我们合作，保证了紧俏商品的稳定供应。",
+    "status": "TranslationComplete",
+    "form_id": "030008DF|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "What do you have for sale?",
+    "string": "你卖些什么？",
+    "status": "TranslationComplete",
+    "form_id": "030008D6|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterStoreQuestVendorTopic"
+  },
+  {
+    "original": "Why don't you take a look at some of my merchandise, and we'll see what kind of a deal we can make.",
+    "string": "不如看看我这儿的货，咱们再谈笔买卖。",
+    "status": "TranslationComplete",
+    "form_id": "030008D7|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "I've got coin, and I've got merchandise. Let's see what we can do.",
+    "string": "我有钱，也有货。看看咱们能做点什么生意。",
+    "status": "TranslationComplete",
+    "form_id": "030008D8|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Take a look at the goods I've gathered for you, and if there's something specific you're after, I'll do my best to assist you.",
+    "string": "看看我为你备下的货，要是你有特别想要的东西，我会尽力帮你。",
+    "status": "TranslationComplete",
+    "form_id": "030008D9|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "This and that, knicks and knacks, odds and ends, bits and bobs. All for you. Take a look.",
+    "string": "杂七杂八、零零碎碎、大大小小，应有尽有。全是给你备的，看看吧。",
+    "status": "TranslationComplete",
+    "form_id": "030008DA|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Why don't you ask your friend Belethor instead? I don't want to speak to you.",
+    "string": "你还是去问你那位朋友贝莱托尔吧。我不想跟你说话。",
+    "status": "TranslationComplete",
+    "form_id": "03000973|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Honestly, I hope you die in a ditch!",
+    "string": "老实说，我希望你死在臭水沟里！",
+    "status": "TranslationComplete",
+    "form_id": "03000974|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Seeing your face makes me want to throw up!",
+    "string": "一看到你的脸我就想吐！",
+    "status": "TranslationComplete",
+    "form_id": "03000975|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "I’m busy right now, can I ignore you another time?",
+    "string": "我现在很忙，能不能改天再无视你？",
+    "status": "TranslationComplete",
+    "form_id": "03000976|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Tell me about the shipment job.",
+    "string": "跟我说说取货的活儿吧。",
+    "status": "TranslationComplete",
+    "form_id": "030008EB|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuestFetchStartTopic"
+  },
+  {
+    "original": "I purchased a shipment of goods from the East Empire Company. Can you retrieve it for me from Vittoria Vici in Solitude?",
+    "string": "我从东帝国公司订购了一批货物。你能帮我去独孤城找维托利亚·维齐取回来吗？",
+    "status": "TranslationComplete",
+    "form_id": "030008EC|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "I ordered some supplies from the East Empire Company. They are currently with Orthus Endario in Windhelm, can you retrieve them for me?",
+    "string": "我从东帝国公司订了一些补给，目前存放在风舵城的奥苏斯·恩达里奥那里。你能帮我去取吗？",
+    "status": "TranslationComplete",
+    "form_id": "0300090C|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "No.",
+    "string": "不。",
+    "status": "TranslationComplete",
+    "form_id": "030008ED|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuestFetchStartTopicNo"
+  },
+  {
+    "original": "Of course.",
+    "string": "当然。",
+    "status": "TranslationComplete",
+    "form_id": "030008EE|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuestFetchStartTopicYes"
+  },
+  {
+    "original": "Great! Talk to me when you're back.",
+    "string": "太好了！回来后再跟我说。",
+    "status": "TranslationComplete",
+    "form_id": "030008F1|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "belethorSisterStoreQuestSharedInfoYes01"
+  },
+  {
+    "original": "Thanks! I'll keep an eye on the store while you're gone.",
+    "string": "谢谢！你不在的时候我会照看好店铺。",
+    "status": "TranslationComplete",
+    "form_id": "030008F2|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "belethorSisterStoreQuestSharedInfoYes02"
+  },
+  {
+    "original": "Good luck! I'll be here when you return.",
+    "string": "祝你好运！你回来时我会在这儿。",
+    "status": "TranslationComplete",
+    "form_id": "030008F3|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "belethorSisterStoreQuestSharedInfoYes03"
+  },
+  {
+    "original": "I understand. We're all busy from time to time. I'll hire someone else to take care of it.",
+    "string": "我理解。谁都有忙的时候。我另找个人来处理吧。",
+    "status": "TranslationComplete",
+    "form_id": "030008F7|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "belethorSisterStoreQuestSharedInfoNo01"
+  },
+  {
+    "original": "No problem. I'll hire someone else. Let me know if you still want to help out with another task.",
+    "string": "没问题，我另找个人。如果你还想帮忙做别的活儿，再告诉我。",
+    "status": "TranslationComplete",
+    "form_id": "030008F8|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "belethorSisterStoreQuestSharedInfoNo02"
+  },
+  {
+    "original": "Ah well. Thanks for asking anyways. I'll hire someone else for this one.",
+    "string": "唉，好吧。还是谢谢你开口。这件事我另找人做。",
+    "status": "TranslationComplete",
+    "form_id": "030008F9|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "belethorSisterStoreQuestSharedInfoNo03"
+  },
+  {
+    "original": "Great job, I can always count on you. Here, this is for you.",
+    "string": "干得漂亮，你总是靠得住。来，这是给你的。",
+    "status": "TranslationComplete",
+    "form_id": "03000901|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "belethorSisterStoreQuestSharedInfoDone01"
+  },
+  {
+    "original": "You're the best partner I can ask for. Here is your reward.",
+    "string": "你是我求之不得的好搭档。这是你的报酬。",
+    "status": "TranslationComplete",
+    "form_id": "03000902|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "belethorSisterStoreQuestSharedInfoDone02"
+  },
+  {
+    "original": "You never disappoint. Take this for all your hard work.",
+    "string": "你从不让我失望。这份辛苦费请收下。",
+    "status": "TranslationComplete",
+    "form_id": "03000903|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": "belethorSisterStoreQuestSharedInfoDone03"
+  },
+  {
+    "original": "I'm here to pick up a shipment for Belethor's General Goods.",
+    "string": "我来为贝莱托尔杂货店取一批货。",
+    "status": "TranslationComplete",
+    "form_id": "030008FD|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuestFetchMiddleTopic"
+  },
+  {
+    "original": "Here is the <alias=item>.",
+    "string": "这是 <alias=item>。",
+    "status": "TranslationComplete",
+    "form_id": "03000905|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuestFetchEndTopic"
+  },
+  {
+    "original": "I was unable to get the <alias=item>.",
+    "string": "我没能拿到 <alias=item>。",
+    "status": "TranslationComplete",
+    "form_id": "0300090A|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuestFetchCantTopic"
+  },
+  {
+    "original": "I was unable to make the delivery to <alias=npc>.",
+    "string": "我没能把这批货送到 <alias=npc> 那里。",
+    "status": "TranslationComplete",
+    "form_id": "0300091F|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuestDeliveryCantTopic"
+  },
+  {
+    "original": "Tell me about the delivery job.",
+    "string": "跟我说说送货的活儿吧。",
+    "status": "TranslationComplete",
+    "form_id": "03000922|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuestDeliveryStartTopic"
+  },
+  {
+    "original": "Hulda has asked us to deliver some kitchen supplies to the Bannered Mare. Can you help me take care of it?",
+    "string": "胡尔达让我们送一批厨房用品到悬旗母马。你能帮我去办吗？",
+    "status": "TranslationComplete",
+    "form_id": "03000923|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Ysolda has requested yet another assortment of Horker and Mammoth Tusks. Can you deliver them to her?",
+    "string": "伊索尔达又订了一批海象牙和猛犸牙。你能给她送过去吗？",
+    "status": "TranslationComplete",
+    "form_id": "03000926|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Can you help me deliver this iron ore shipment to Adrianne Avenicci at the Warmaiden's? Thank you!",
+    "string": "你能帮我把这批铁矿石送到战争少女的阿德里安·阿文尼奇那儿吗？谢谢！",
+    "status": "TranslationComplete",
+    "form_id": "03000929|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Arcadia, the alchemist, recently ordered an alembic from us. Can you deliver it to her at Arcadia's Cauldron?",
+    "string": "炼金术士阿尔凯迪雅最近从我们这儿订了一台蒸馏器。你能送到阿尔凯迪雅之釜交给她吗？",
+    "status": "TranslationComplete",
+    "form_id": "0300092A|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Carlotta, the vegetable merchant, wants us to deliver her some baskets. Can you take these to her?",
+    "string": "蔬菜商卡萝塔让我们送几个篮子给她。你能把这些送过去吗？",
+    "status": "TranslationComplete",
+    "form_id": "0300092B|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Mikael, the bard, has ordered a new lute from us. Can you make sure he gets it? Thank you!",
+    "string": "吟游诗人米凯尔从我们这儿订了一把新鲁特琴。你能确保送到他手上吗？谢谢！",
+    "status": "TranslationComplete",
+    "form_id": "0300092C|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Dragonreach has ordered a shipment of inkwells and quills from us. Can you deliver them to the Steward?",
+    "string": "龙临宫从我们这儿订了一批墨水瓶和羽毛笔。你能送到总管那儿吗？",
+    "status": "TranslationComplete",
+    "form_id": "0300092D|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Jarl Elisif, from all the way in Solitude, has ordered a piece of jewellery from us. Can you make sure it gets there safely?",
+    "string": "独孤城的艾利西弗领主远道向我们订了一件首饰。你能确保它安全送到吗？",
+    "status": "TranslationComplete",
+    "form_id": "0300092E|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "No.",
+    "string": "不。",
+    "status": "TranslationComplete",
+    "form_id": "03000924|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuestDeliveryStartTopicNo"
+  },
+  {
+    "original": "Of course.",
+    "string": "当然。",
+    "status": "TranslationComplete",
+    "form_id": "03000925|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuestDeliveryStartTopicYes"
+  },
+  {
+    "original": "Tusks? Why does Ysolda need tusks?",
+    "string": "兽牙？伊索尔达要兽牙做什么？",
+    "status": "TranslationComplete",
+    "form_id": "03000927|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuestDeliveryStartTopicYsolda"
+  },
+  {
+    "original": "Your guess is as good as mine, but business is business. Just make sure she gets these.",
+    "string": "我也猜不透，但生意就是生意。只要确保她能收到这些就好。",
+    "status": "TranslationComplete",
+    "form_id": "03000928|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "I am here with a delivery from Belethor's General Goods.",
+    "string": "我来送贝莱托尔杂货店的一批货。",
+    "status": "TranslationComplete",
+    "form_id": "03000936|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuestDeliveryMiddleTopic"
+  },
+  {
+    "original": "I made the delivery to <alias=npc>.",
+    "string": "我已经把货送到 <alias=npc> 那里了。",
+    "status": "TranslationComplete",
+    "form_id": "0300093F|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuestDeliveryEndTopic"
+  },
+  {
+    "original": "Do you need any help around the store?",
+    "string": "店里需要帮忙吗？",
+    "status": "TranslationComplete",
+    "form_id": "03000944|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterStoreQuestHelpTopic"
+  },
+  {
+    "original": "I'm glad you asked. There are a few things you can help me with.",
+    "string": "很高兴你问起。有几件事想请你帮忙。",
+    "status": "TranslationComplete",
+    "form_id": "03000945|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "No. Thank you, but I don't need anymore help for now. Wait... Aren't you already working on something for me?",
+    "string": "不用了，谢谢。暂时不需要帮忙了。等等……你不是已经在帮我做一件事了吗？",
+    "status": "TranslationComplete",
+    "form_id": "03000964|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "You've been a great help to me already. You don't always have to work so hard.",
+    "string": "你已经帮了我大忙了。不用总是这么拼命。",
+    "status": "TranslationComplete",
+    "form_id": "03000964|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "No. I don't have any tasks for you right now. Why don't you take the rest of the day off? You deserve the break.",
+    "string": "没有。我现在没有任务交给你。今天剩下的时间你就休息吧。你该歇歇了。",
+    "status": "TranslationComplete",
+    "form_id": "03000946|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "...",
+    "string": "……",
+    "status": "TranslationComplete",
+    "form_id": "03000948|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterStoreQuestHelpTopicDescription"
+  },
+  {
+    "original": "We're having a bit of a bandit problem, and there are always deliveries to make. Which one would you like to help me with?",
+    "string": "我们遇上了一点强盗的麻烦，而且总有货要送。你想帮我做哪一件？",
+    "status": "TranslationComplete",
+    "form_id": "0300094C|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "We need to deal with some bandits, and I need some help procuring shipment. What interests you more?",
+    "string": "我们得处理一批强盗，还需要人帮忙去取货。你对哪个更感兴趣？",
+    "status": "TranslationComplete",
+    "form_id": "0300094F|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "We have a shipment ready for pickup, and there are customers waiting for deliveries. What do you want to work on today?",
+    "string": "我们有一批货等着去取，还有顾客在等送货。你今天想干哪样？",
+    "status": "TranslationComplete",
+    "form_id": "03000950|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Busy day today: bandits are causing problems, we need to pickup shipments, and, as always, there are deliveries to make.",
+    "string": "今天很忙：强盗在惹麻烦，我们得去取货，而且照例还有货要送。",
+    "status": "TranslationComplete",
+    "form_id": "03000951|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "Which one of these would you rather tackle first?",
+    "string": "你想先处理哪一件？",
+    "status": "TranslationComplete",
+    "form_id": "03000951|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Tell me about the bandit problem.",
+    "string": "跟我说说强盗的问题吧。",
+    "status": "TranslationComplete",
+    "form_id": "0300094E|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuestBanditStartTopic"
+  },
+  {
+    "original": "Our business is doing well, and the store is attracting a lot of attention. However, not all of that attention is good I'm afraid.",
+    "string": "我们的生意不错，店铺也引来了不少关注。不过，恐怕不是所有的关注都是好事。",
+    "status": "TranslationComplete",
+    "form_id": "03000953|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 0,
+    "editor_id": ""
+  },
+  {
+    "original": "Local bandits learned of our supply routes, ambushed one of our convoys, and stole our last shipment.",
+    "string": "当地的强盗摸清了我们的供货路线，伏击了我们的一支运输队，抢走了上一批货。",
+    "status": "TranslationComplete",
+    "form_id": "03000953|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Can you retrieve that stolen shipment for us and teach those bandits a lesson?",
+    "string": "你能帮我们把被抢的货取回来，顺便教训一下那些强盗吗？",
+    "status": "TranslationComplete",
+    "form_id": "03000953|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "If you're interested, I'll mark the location on your map.",
+    "string": "如果你有兴趣，我会在地图上标出位置。",
+    "status": "TranslationComplete",
+    "form_id": "03000953|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": 3,
+    "editor_id": ""
+  },
+  {
+    "original": "No.",
+    "string": "不。",
+    "status": "TranslationComplete",
+    "form_id": "03000954|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuestBanditStartTopicNo"
+  },
+  {
+    "original": "Of course.",
+    "string": "当然。",
+    "status": "TranslationComplete",
+    "form_id": "03000955|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuestBanditStartTopicYes"
+  },
+  {
+    "original": "I was unable to retrieve the <alias=item>.",
+    "string": "我没能取回 <alias=item>。",
+    "status": "TranslationComplete",
+    "form_id": "0300095D|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuestBanditCantTopic"
+  },
+  {
+    "original": "Here is the <alias=item>.",
+    "string": "这是 <alias=item>。",
+    "status": "TranslationComplete",
+    "form_id": "03000960|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuestBanditEndTopic"
+  },
+  {
+    "original": "How you were able to enter the Soul Cairn while still alive?",
+    "string": "你到底是怎么活着进入灵魂石冢的？",
+    "status": "TranslationComplete",
+    "form_id": "03000967|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest01SoulCairnTopic02"
+  },
+  {
+    "original": "I guess I am already dead on the inside from having to deal with Belethor all these years.",
+    "string": "大概是因为这些年应付贝莱托尔，我内心早就已经死了吧。",
+    "status": "TranslationComplete",
+    "form_id": "03000968|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "I thought only the dead or partially soul trapped can enter the Soul Cairn.",
+    "string": "我以为只有死人或灵魂被部分困住的人才能进入灵魂石冢。",
+    "status": "TranslationComplete",
+    "form_id": "03000969|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest01SoulCairnTopic01"
+  },
+  {
+    "original": "That's a lot of magic mumble jumbo I don't understand. Only half of those words meant anything to me.",
+    "string": "你说的那一大堆魔法术语我根本听不懂。那些话里也就一半我能明白。",
+    "status": "TranslationComplete",
+    "form_id": "0300096A|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Can you return my stock certificates to me?",
+    "string": "你能把我的股票凭证还给我吗？",
+    "status": "TranslationComplete",
+    "form_id": "0300096E|Belethor's Sister.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "belethorSisterStoreQuestUnstoreTopic"
+  },
+  {
+    "original": "Of course. Here you are.",
+    "string": "当然。给你。",
+    "status": "TranslationComplete",
+    "form_id": "03000970|Belethor's Sister.esp",
+    "type": "INFO NAM1",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Belethor's Sister",
+    "string": "贝莱托尔的妹妹",
+    "status": "TranslationComplete",
+    "form_id": "03000804|Belethor's Sister.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest01"
+  },
+  {
+    "original": "Belethor told me he sold his sister <alias=waifu> for money and has asked me to get her back. Belethor told me he sold <alias=waifu> to Ysolda.",
+    "string": "贝莱托尔告诉我，他为了钱把自己的妹妹 <alias=waifu> 卖了，并请我把她找回来。贝莱托尔告诉我，他把 <alias=waifu> 卖给了伊索尔达。",
+    "status": "TranslationComplete",
+    "form_id": "03000804|Belethor's Sister.esp",
+    "type": "QUST CNAM",
+    "index": 0,
+    "editor_id": "belethorSisterQuest01"
+  },
+  {
+    "original": "Belethor told me he sold his sister <alias=waifu> for money and has asked me to get her back. Belethor told me he sold <alias=waifu> to Ysolda. Ysolda told me she sold <alias=waifu> to Ma'dran.",
+    "string": "贝莱托尔告诉我，他为了钱把自己的妹妹 <alias=waifu> 卖了，并请我把她找回来。贝莱托尔告诉我，他把 <alias=waifu> 卖给了伊索尔达。伊索尔达告诉我，她把 <alias=waifu> 卖给了玛'德兰。",
+    "status": "TranslationComplete",
+    "form_id": "03000804|Belethor's Sister.esp",
+    "type": "QUST CNAM",
+    "index": 1,
+    "editor_id": "belethorSisterQuest01"
+  },
+  {
+    "original": "Belethor told me he sold his sister <alias=waifu> for money and has asked me to get her back. Belethor told me he sold <alias=waifu> to Ysolda. Ysolda told me she sold <alias=waifu> to Ma'dran. Ma'dran gave me a contract, I should read it.",
+    "string": "贝莱托尔告诉我，他为了钱把自己的妹妹 <alias=waifu> 卖了，并请我把她找回来。贝莱托尔告诉我，他把 <alias=waifu> 卖给了伊索尔达。伊索尔达告诉我，她把 <alias=waifu> 卖给了玛'德兰。玛'德兰给了我一份契约，我应该读一读。",
+    "status": "TranslationComplete",
+    "form_id": "03000804|Belethor's Sister.esp",
+    "type": "QUST CNAM",
+    "index": 2,
+    "editor_id": "belethorSisterQuest01"
+  },
+  {
+    "original": "Belethor told me he sold his sister <alias=waifu> for money and has asked me to get her back. Belethor told me he sold <alias=waifu> to Ysolda. Ysolda told me she sold <alias=waifu> to Ma'dran. Ma'dran told me he sold <alias=waifu> to the bandits of <alias=BanditLocation>.",
+    "string": "贝莱托尔告诉我，他为了钱把自己的妹妹 <alias=waifu> 卖了，并请我把她找回来。贝莱托尔告诉我，他把 <alias=waifu> 卖给了伊索尔达。伊索尔达告诉我，她把 <alias=waifu> 卖给了玛'德兰。玛'德兰告诉我，他把 <alias=waifu> 卖给了 <alias=BanditLocation> 的强盗。",
+    "status": "TranslationComplete",
+    "form_id": "03000804|Belethor's Sister.esp",
+    "type": "QUST CNAM",
+    "index": 3,
+    "editor_id": "belethorSisterQuest01"
+  },
+  {
+    "original": "Belethor told me he sold his sister <alias=waifu> for money and has asked me to get her back. Belethor told me he sold <alias=waifu> to Ysolda. Ysolda told me she sold <alias=waifu> to Ma'dran. Ma'dran told me he sold <alias=waifu> to the bandits of <alias=BanditLocation>. I learned the bandits' journal that they sold <alias=waifu> to the necromancers of <alias=NecromancerLocation>.",
+    "string": "贝莱托尔告诉我，他为了钱把自己的妹妹 <alias=waifu> 卖了，并请我把她找回来。贝莱托尔告诉我，他把 <alias=waifu> 卖给了伊索尔达。伊索尔达告诉我，她把 <alias=waifu> 卖给了玛'德兰。玛'德兰告诉我，他把 <alias=waifu> 卖给了 <alias=BanditLocation> 的强盗。我从强盗的日记中得知，他们把 <alias=waifu> 卖给了 <alias=NecromancerLocation> 的死灵法师。",
+    "status": "TranslationComplete",
+    "form_id": "03000804|Belethor's Sister.esp",
+    "type": "QUST CNAM",
+    "index": 4,
+    "editor_id": "belethorSisterQuest01"
+  },
+  {
+    "original": "Belethor told me he sold his sister <alias=waifu> for money and has asked me to get her back. Belethor told me he sold <alias=waifu> to Ysolda. Ysolda told me she sold <alias=waifu> to Ma'dran. Ma'dran told me he sold <alias=waifu> to the bandits of <alias=BanditLocation>. I learned the bandits' journal that they sold <alias=waifu> to the necromancers of <alias=NecromancerLocation>. I learned the necromancers' journal that they sacrificed <alias=waifu> to the Ideal Masters.",
+    "string": "贝莱托尔告诉我，他为了钱把自己的妹妹 <alias=waifu> 卖了，并请我把她找回来。贝莱托尔告诉我，他把 <alias=waifu> 卖给了伊索尔达。伊索尔达告诉我，她把 <alias=waifu> 卖给了玛'德兰。玛'德兰告诉我，他把 <alias=waifu> 卖给了 <alias=BanditLocation> 的强盗。我从强盗的日记中得知，他们把 <alias=waifu> 卖给了 <alias=NecromancerLocation> 的死灵法师。我从死灵法师的日记中得知，他们已把 <alias=waifu> 献祭给了理想之主。",
+    "status": "TranslationComplete",
+    "form_id": "03000804|Belethor's Sister.esp",
+    "type": "QUST CNAM",
+    "index": 5,
+    "editor_id": "belethorSisterQuest01"
+  },
+  {
+    "original": "Belethor told me he sold his sister <alias=waifu> for money and has asked me to get her back. Belethor told me he sold <alias=waifu> to Ysolda. Ysolda told me she sold <alias=waifu> to Ma'dran. Ma'dran told me he sold <alias=waifu> to the bandits of <alias=BanditLocation>. I learned the bandits' journal that they sold <alias=waifu> to the necromancers of <alias=NecromancerLocation>. I learned the necromancers' journal that they sacrificed <alias=waifu> to the Ideal Masters. I found <alias=waifu> in the Soul Cairn; she told me to speak to Morven Stroud.",
+    "string": "贝莱托尔告诉我，他为了钱把自己的妹妹 <alias=waifu> 卖了，并请我把她找回来。贝莱托尔告诉我，他把 <alias=waifu> 卖给了伊索尔达。伊索尔达告诉我，她把 <alias=waifu> 卖给了玛'德兰。玛'德兰告诉我，他把 <alias=waifu> 卖给了 <alias=BanditLocation> 的强盗。我从强盗的日记中得知，他们把 <alias=waifu> 卖给了 <alias=NecromancerLocation> 的死灵法师。我从死灵法师的日记中得知，他们已把 <alias=waifu> 献祭给了理想之主。我在灵魂石冢找到了 <alias=waifu>；她让我去和莫尔文·斯特劳德谈谈。",
+    "status": "TranslationComplete",
+    "form_id": "03000804|Belethor's Sister.esp",
+    "type": "QUST CNAM",
+    "index": 6,
+    "editor_id": "belethorSisterQuest01"
+  },
+  {
+    "original": "Belethor told me he sold his sister <alias=waifu> for money and has asked me to get her back. Belethor told me he sold <alias=waifu> to Ysolda. Ysolda told me she sold <alias=waifu> to Ma'dran. Ma'dran told me he sold <alias=waifu> to the bandits of <alias=BanditLocation>. I learned the bandits' journal that they sold <alias=waifu> to the necromancers of <alias=NecromancerLocation>. I learned the necromancers' journal that they accidentally sacrificed <alias=waifu> to Morven Stroud, who asked me for 30 Soul Husks for her freedom.",
+    "string": "贝莱托尔告诉我，他为了钱把自己的妹妹 <alias=waifu> 卖了，并请我把她找回来。贝莱托尔告诉我，他把 <alias=waifu> 卖给了伊索尔达。伊索尔达告诉我，她把 <alias=waifu> 卖给了玛'德兰。玛'德兰告诉我，他把 <alias=waifu> 卖给了 <alias=BanditLocation> 的强盗。我从强盗的日记中得知，他们把 <alias=waifu> 卖给了 <alias=NecromancerLocation> 的死灵法师。我从死灵法师的日记中得知，他们意外地把 <alias=waifu> 献祭给了莫尔文·斯特劳德，他向我索要 30 个灵魂荚才肯放她自由。",
+    "status": "TranslationComplete",
+    "form_id": "03000804|Belethor's Sister.esp",
+    "type": "QUST CNAM",
+    "index": 7,
+    "editor_id": "belethorSisterQuest01"
+  },
+  {
+    "original": "Belethor told me he sold his sister <alias=waifu> for money and has asked me to get her back. Belethor told me he sold <alias=waifu> to Ysolda. Ysolda told me she sold <alias=waifu> to Ma'dran. Ma'dran told me he sold <alias=waifu> to the bandits of <alias=BanditLocation>. I learned the bandits' journal that they sold <alias=waifu> to the necromancers of <alias=NecromancerLocation>. I learned the necromancers' journal that they accidentally sacrificed <alias=waifu> to Morven Stroud, from whom I bought <alias=waifu>'s freedom with 30 Soul Husks.",
+    "string": "贝莱托尔告诉我，他为了钱把自己的妹妹 <alias=waifu> 卖了，并请我把她找回来。贝莱托尔告诉我，他把 <alias=waifu> 卖给了伊索尔达。伊索尔达告诉我，她把 <alias=waifu> 卖给了玛'德兰。玛'德兰告诉我，他把 <alias=waifu> 卖给了 <alias=BanditLocation> 的强盗。我从强盗的日记中得知，他们把 <alias=waifu> 卖给了 <alias=NecromancerLocation> 的死灵法师。我从死灵法师的日记中得知，他们意外地把 <alias=waifu> 献祭给了莫尔文·斯特劳德，我从他那里用 30 个灵魂荚买回了 <alias=waifu> 的自由。",
+    "status": "TranslationComplete",
+    "form_id": "03000804|Belethor's Sister.esp",
+    "type": "QUST CNAM",
+    "index": 8,
+    "editor_id": "belethorSisterQuest01"
+  },
+  {
+    "original": "Belethor told me he sold his sister <alias=waifu> for money and has asked me to get her back. Belethor told me he sold <alias=waifu> to Ysolda. Ysolda told me she sold <alias=waifu> to Ma'dran. Ma'dran told me he sold <alias=waifu> to the bandits of <alias=BanditLocation>. I learned the bandits' journal that they sold <alias=waifu> to the necromancers of <alias=NecromancerLocation>. I learned the necromancers' journal that they accidentally sacrificed <alias=waifu> to Morven Stroud, from whom I bought <alias=waifu>'s freedom with 30 Soul Husks.",
+    "string": "贝莱托尔告诉我，他为了钱把自己的妹妹 <alias=waifu> 卖了，并请我把她找回来。贝莱托尔告诉我，他把 <alias=waifu> 卖给了伊索尔达。伊索尔达告诉我，她把 <alias=waifu> 卖给了玛'德兰。玛'德兰告诉我，他把 <alias=waifu> 卖给了 <alias=BanditLocation> 的强盗。我从强盗的日记中得知，他们把 <alias=waifu> 卖给了 <alias=NecromancerLocation> 的死灵法师。我从死灵法师的日记中得知，他们意外地把 <alias=waifu> 献祭给了莫尔文·斯特劳德，我从他那里用 30 个灵魂荚买回了 <alias=waifu> 的自由。",
+    "status": "TranslationComplete",
+    "form_id": "03000804|Belethor's Sister.esp",
+    "type": "QUST CNAM",
+    "index": 9,
+    "editor_id": "belethorSisterQuest01"
+  },
+  {
+    "original": "Belethor told me he sold his sister <alias=waifu> for money and has asked me to get her back. Belethor told me he sold <alias=waifu> to Ysolda. Ysolda told me she sold <alias=waifu> to Ma'dran. Ma'dran told me he sold <alias=waifu> to the bandits of <alias=BanditLocation>. I learned the bandits' journal that they sold <alias=waifu> to the necromancers of <alias=NecromancerLocation>. I learned the necromancers' journal that they accidentally sacrificed <alias=waifu> to Morven Stroud, from whom I bought <alias=waifu>'s freedom with 30 Soul Husks. I returned <alias=waifu> to Belethor.",
+    "string": "贝莱托尔告诉我，他为了钱把自己的妹妹 <alias=waifu> 卖了，并请我把她找回来。贝莱托尔告诉我，他把 <alias=waifu> 卖给了伊索尔达。伊索尔达告诉我，她把 <alias=waifu> 卖给了玛'德兰。玛'德兰告诉我，他把 <alias=waifu> 卖给了 <alias=BanditLocation> 的强盗。我从强盗的日记中得知，他们把 <alias=waifu> 卖给了 <alias=NecromancerLocation> 的死灵法师。我从死灵法师的日记中得知，他们意外地把 <alias=waifu> 献祭给了莫尔文·斯特劳德，我从他那里用 30 个灵魂荚买回了 <alias=waifu> 的自由。我把 <alias=waifu> 送回了贝莱托尔身边。",
+    "status": "TranslationComplete",
+    "form_id": "03000804|Belethor's Sister.esp",
+    "type": "QUST CNAM",
+    "index": 10,
+    "editor_id": "belethorSisterQuest01"
+  },
+  {
+    "original": "Ask Ysolda about <alias=waifu>.",
+    "string": "向伊索尔达打听 <alias=waifu>。",
+    "status": "TranslationComplete",
+    "form_id": "03000804|Belethor's Sister.esp",
+    "type": "QUST NNAM",
+    "index": 0,
+    "editor_id": "belethorSisterQuest01"
+  },
+  {
+    "original": "Ask Ma'dran about <alias=waifu>.",
+    "string": "向玛'德兰打听 <alias=waifu>。",
+    "status": "TranslationComplete",
+    "form_id": "03000804|Belethor's Sister.esp",
+    "type": "QUST NNAM",
+    "index": 1,
+    "editor_id": "belethorSisterQuest01"
+  },
+  {
+    "original": "Read <alias=note01>.",
+    "string": "阅读 <alias=note01>。",
+    "status": "TranslationComplete",
+    "form_id": "03000804|Belethor's Sister.esp",
+    "type": "QUST NNAM",
+    "index": 2,
+    "editor_id": "belethorSisterQuest01"
+  },
+  {
+    "original": "Search for <alias=waifu> at <alias=banditLocation>.",
+    "string": "到 <alias=banditLocation> 寻找 <alias=waifu>。",
+    "status": "TranslationComplete",
+    "form_id": "03000804|Belethor's Sister.esp",
+    "type": "QUST NNAM",
+    "index": 3,
+    "editor_id": "belethorSisterQuest01"
+  },
+  {
+    "original": "Search for <alias=waifu> at <alias=necromancerLocation>.",
+    "string": "到 <alias=necromancerLocation> 寻找 <alias=waifu>。",
+    "status": "TranslationComplete",
+    "form_id": "03000804|Belethor's Sister.esp",
+    "type": "QUST NNAM",
+    "index": 4,
+    "editor_id": "belethorSisterQuest01"
+  },
+  {
+    "original": "Search for <alias=waifu> in the Soul Cairn.",
+    "string": "到灵魂石冢寻找 <alias=waifu>。",
+    "status": "TranslationComplete",
+    "form_id": "03000804|Belethor's Sister.esp",
+    "type": "QUST NNAM",
+    "index": 5,
+    "editor_id": "belethorSisterQuest01"
+  },
+  {
+    "original": "Ask Morven Stroud about <alias=waifu>.",
+    "string": "向莫尔文·斯特劳德打听 <alias=waifu>。",
+    "status": "TranslationComplete",
+    "form_id": "03000804|Belethor's Sister.esp",
+    "type": "QUST NNAM",
+    "index": 6,
+    "editor_id": "belethorSisterQuest01"
+  },
+  {
+    "original": "Collect Soul Husks for Morven Stroud (<global=belethorSisterSoulHuskCount>/<global=belethorSisterSoulHuskTotal>)",
+    "string": "为莫尔文·斯特劳德收集灵魂荚（<global=belethorSisterSoulHuskCount>/<global=belethorSisterSoulHuskTotal>）",
+    "status": "TranslationComplete",
+    "form_id": "03000804|Belethor's Sister.esp",
+    "type": "QUST NNAM",
+    "index": 7,
+    "editor_id": "belethorSisterQuest01"
+  },
+  {
+    "original": "Return to Morven Stroud.",
+    "string": "回去找莫尔文·斯特劳德。",
+    "status": "TranslationComplete",
+    "form_id": "03000804|Belethor's Sister.esp",
+    "type": "QUST NNAM",
+    "index": 8,
+    "editor_id": "belethorSisterQuest01"
+  },
+  {
+    "original": "Speak to <alias=waifu>.",
+    "string": "和 <alias=waifu> 谈谈。",
+    "status": "TranslationComplete",
+    "form_id": "03000804|Belethor's Sister.esp",
+    "type": "QUST NNAM",
+    "index": 9,
+    "editor_id": "belethorSisterQuest01"
+  },
+  {
+    "original": "Return to Belethor.",
+    "string": "回去找贝莱托尔。",
+    "status": "TranslationComplete",
+    "form_id": "03000804|Belethor's Sister.esp",
+    "type": "QUST NNAM",
+    "index": 10,
+    "editor_id": "belethorSisterQuest01"
+  },
+  {
+    "original": "Speak to <alias=waifu>.",
+    "string": "和 <alias=waifu> 谈谈。",
+    "status": "TranslationComplete",
+    "form_id": "03000804|Belethor's Sister.esp",
+    "type": "QUST NNAM",
+    "index": 11,
+    "editor_id": "belethorSisterQuest01"
+  },
+  {
+    "original": "Hostile Takeover",
+    "string": "敌意收购",
+    "status": "TranslationComplete",
+    "form_id": "0300085E|Belethor's Sister.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuest02"
+  },
+  {
+    "original": "I got a note from <alias=waifu> asking me to meet at the Bannered Mare.",
+    "string": "我收到 <alias=waifu> 的字条，让我去悬旗母马见她。",
+    "status": "TranslationComplete",
+    "form_id": "0300085E|Belethor's Sister.esp",
+    "type": "QUST CNAM",
+    "index": 0,
+    "editor_id": "belethorSisterQuest02"
+  },
+  {
+    "original": "<alias=waifu> has a plan to gain majority ownership of Belethor's General Goods. She asked me to buy shares from Ysolda, Hulda, and Nazeem.",
+    "string": "<alias=waifu> 有一个计划，想取得贝莱托尔杂货店的多数股权。她让我从伊索尔达、胡尔达和纳奇姆手中买下股份。",
+    "status": "TranslationComplete",
+    "form_id": "0300085E|Belethor's Sister.esp",
+    "type": "QUST CNAM",
+    "index": 1,
+    "editor_id": "belethorSisterQuest02"
+  },
+  {
+    "original": "<alias=waifu> has a plan to gain majority ownership of Belethor's General Goods. I bought shares from Ysolda, Hulda, and Nazeem like <alias=waifu> requested. I should returning to <alias=waifu> at the Bannered Mare.",
+    "string": "<alias=waifu> 有一个计划，想取得贝莱托尔杂货店的多数股权。我已按 <alias=waifu> 的要求，从伊索尔达、胡尔达和纳奇姆手中买下了股份。我应该回悬旗母马找 <alias=waifu>。",
+    "status": "TranslationComplete",
+    "form_id": "0300085E|Belethor's Sister.esp",
+    "type": "QUST CNAM",
+    "index": 2,
+    "editor_id": "belethorSisterQuest02"
+  },
+  {
+    "original": "<alias=waifu> has a plan to gain majority ownership of Belethor's General Goods. I bought shares from Ysolda, Hulda, and Nazeem like <alias=waifu> requested. I informed <alias=waifu> of these purchases.",
+    "string": "<alias=waifu> 有一个计划，想取得贝莱托尔杂货店的多数股权。我已按 <alias=waifu> 的要求，从伊索尔达、胡尔达和纳奇姆手中买下了股份。我已把这些收购告知了 <alias=waifu>。",
+    "status": "TranslationComplete",
+    "form_id": "0300085E|Belethor's Sister.esp",
+    "type": "QUST CNAM",
+    "index": 3,
+    "editor_id": "belethorSisterQuest02"
+  },
+  {
+    "original": "<alias=waifu> has a plan to gain majority ownership of Belethor's General Goods. I bought shares from Ysolda, Hulda, and Nazeem like <alias=waifu> requested. After holding a shareholders' meeting between Belethor, <alias=waifu>, and me, we elected <alias=waifu> as the new store manager of Belethor's General Goods.",
+    "string": "<alias=waifu> 有一个计划，想取得贝莱托尔杂货店的多数股权。我已按 <alias=waifu> 的要求，从伊索尔达、胡尔达和纳奇姆手中买下了股份。贝莱托尔、<alias=waifu> 和我召开股东大会后，我们推选 <alias=waifu> 成为贝莱托尔杂货店的新任店长。",
+    "status": "TranslationComplete",
+    "form_id": "0300085E|Belethor's Sister.esp",
+    "type": "QUST CNAM",
+    "index": 4,
+    "editor_id": "belethorSisterQuest02"
+  },
+  {
+    "original": "<alias=waifu> has a plan to gain majority ownership of Belethor's General Goods. I bought shares from Ysolda, Hulda, and Nazeem like <alias=waifu> requested. After holding a shareholders' meeting between Belethor, <alias=waifu>, and me, we elected for Belethor to remain as the store manager of Belethor's General Goods.",
+    "string": "<alias=waifu> 有一个计划，想取得贝莱托尔杂货店的多数股权。我已按 <alias=waifu> 的要求，从伊索尔达、胡尔达和纳奇姆手中买下了股份。贝莱托尔、<alias=waifu> 和我召开股东大会后，我们推选贝莱托尔继续担任贝莱托尔杂货店的店长。",
+    "status": "TranslationComplete",
+    "form_id": "0300085E|Belethor's Sister.esp",
+    "type": "QUST CNAM",
+    "index": 5,
+    "editor_id": "belethorSisterQuest02"
+  },
+  {
+    "original": "Meet with <alias=waifu> at the Bannered Mare.",
+    "string": "到悬旗母马与 <alias=waifu> 碰面。",
+    "status": "TranslationComplete",
+    "form_id": "0300085E|Belethor's Sister.esp",
+    "type": "QUST NNAM",
+    "index": 0,
+    "editor_id": "belethorSisterQuest02"
+  },
+  {
+    "original": "Acquire Ysolda's share of Belethor's General Store.",
+    "string": "取得伊索尔达持有的贝莱托尔杂货店股份。",
+    "status": "TranslationComplete",
+    "form_id": "0300085E|Belethor's Sister.esp",
+    "type": "QUST NNAM",
+    "index": 1,
+    "editor_id": "belethorSisterQuest02"
+  },
+  {
+    "original": "Acquire Nazeem's share of Belethor's General Store.",
+    "string": "取得纳奇姆持有的贝莱托尔杂货店股份。",
+    "status": "TranslationComplete",
+    "form_id": "0300085E|Belethor's Sister.esp",
+    "type": "QUST NNAM",
+    "index": 2,
+    "editor_id": "belethorSisterQuest02"
+  },
+  {
+    "original": "Acquire Hulda's share of Belethor's General Store.",
+    "string": "取得胡尔达持有的贝莱托尔杂货店股份。",
+    "status": "TranslationComplete",
+    "form_id": "0300085E|Belethor's Sister.esp",
+    "type": "QUST NNAM",
+    "index": 3,
+    "editor_id": "belethorSisterQuest02"
+  },
+  {
+    "original": "Return to <alias=waifu> at the Bannered Mare.",
+    "string": "回到悬旗母马找 <alias=waifu>。",
+    "status": "TranslationComplete",
+    "form_id": "0300085E|Belethor's Sister.esp",
+    "type": "QUST NNAM",
+    "index": 4,
+    "editor_id": "belethorSisterQuest02"
+  },
+  {
+    "original": "Follow <alias=waifu>.",
+    "string": "跟上 <alias=waifu>。",
+    "status": "TranslationComplete",
+    "form_id": "0300085E|Belethor's Sister.esp",
+    "type": "QUST NNAM",
+    "index": 5,
+    "editor_id": "belethorSisterQuest02"
+  },
+  {
+    "original": "Speak to <alias=waifu>.",
+    "string": "和 <alias=waifu> 谈谈。",
+    "status": "TranslationComplete",
+    "form_id": "0300085E|Belethor's Sister.esp",
+    "type": "QUST NNAM",
+    "index": 6,
+    "editor_id": "belethorSisterQuest02"
+  },
+  {
+    "original": "<alias=item>",
+    "string": "<alias=item>",
+    "status": "TranslationComplete",
+    "form_id": "030008E0|Belethor's Sister.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuestFetch"
+  },
+  {
+    "original": "<alias=waifu> asked me to retrieve a shipment from <alias=npc>.",
+    "string": "<alias=waifu> 让我去 <alias=npc> 那里取一批货。",
+    "status": "TranslationComplete",
+    "form_id": "030008E0|Belethor's Sister.esp",
+    "type": "QUST CNAM",
+    "index": 0,
+    "editor_id": "belethorSisterQuestFetch"
+  },
+  {
+    "original": "<alias=waifu> asked me to retrieve a shipment from <alias=npc>, but I was unable to do it.",
+    "string": "<alias=waifu> 让我去 <alias=npc> 那里取一批货，但我没能办到。",
+    "status": "TranslationComplete",
+    "form_id": "030008E0|Belethor's Sister.esp",
+    "type": "QUST CNAM",
+    "index": 1,
+    "editor_id": "belethorSisterQuestFetch"
+  },
+  {
+    "original": "<alias=waifu> asked me to retrieve a shipment from <alias=npc>. I have retrieved the shipment. I should return to <alias=waifu>.",
+    "string": "<alias=waifu> 让我去 <alias=npc> 那里取一批货。我已经取回了货物。我应该回去找 <alias=waifu>。",
+    "status": "TranslationComplete",
+    "form_id": "030008E0|Belethor's Sister.esp",
+    "type": "QUST CNAM",
+    "index": 2,
+    "editor_id": "belethorSisterQuestFetch"
+  },
+  {
+    "original": "<alias=waifu> asked me to retrieve a shipment from <alias=npc>. I have retrieved the shipment and delivered it to <alias=waifu>.",
+    "string": "<alias=waifu> 让我去 <alias=npc> 那里取一批货。我已取回货物并交给了 <alias=waifu>。",
+    "status": "TranslationComplete",
+    "form_id": "030008E0|Belethor's Sister.esp",
+    "type": "QUST CNAM",
+    "index": 3,
+    "editor_id": "belethorSisterQuestFetch"
+  },
+  {
+    "original": "Retrieve the shipment from <alias=npc>.",
+    "string": "从 <alias=npc> 那里取回货物。",
+    "status": "TranslationComplete",
+    "form_id": "030008E0|Belethor's Sister.esp",
+    "type": "QUST NNAM",
+    "index": 0,
+    "editor_id": "belethorSisterQuestFetch"
+  },
+  {
+    "original": "Return <alias=waifu>.",
+    "string": "回到 <alias=waifu> 身边。",
+    "status": "TranslationComplete",
+    "form_id": "030008E0|Belethor's Sister.esp",
+    "type": "QUST NNAM",
+    "index": 1,
+    "editor_id": "belethorSisterQuestFetch"
+  },
+  {
+    "original": "Delivery for <alias=npc>",
+    "string": "送往 <alias=npc> 的货物",
+    "status": "TranslationComplete",
+    "form_id": "030008E6|Belethor's Sister.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuestDelivery"
+  },
+  {
+    "original": "<alias=waifu> asked me to make a delivery to <alias=npc>.",
+    "string": "<alias=waifu> 让我送一批货给 <alias=npc>。",
+    "status": "TranslationComplete",
+    "form_id": "030008E6|Belethor's Sister.esp",
+    "type": "QUST CNAM",
+    "index": 0,
+    "editor_id": "belethorSisterQuestDelivery"
+  },
+  {
+    "original": "<alias=waifu> asked me to make a delivery to <alias=npc>, but I was unable to do it.",
+    "string": "<alias=waifu> 让我送一批货给 <alias=npc>，但我没能办到。",
+    "status": "TranslationComplete",
+    "form_id": "030008E6|Belethor's Sister.esp",
+    "type": "QUST CNAM",
+    "index": 1,
+    "editor_id": "belethorSisterQuestDelivery"
+  },
+  {
+    "original": "<alias=waifu> asked me to make a delivery to <alias=npc>. I completed the delivery. I should return to <alias=waifu>.",
+    "string": "<alias=waifu> 让我送一批货给 <alias=npc>。货已经送到了。我应该回去找 <alias=waifu>。",
+    "status": "TranslationComplete",
+    "form_id": "030008E6|Belethor's Sister.esp",
+    "type": "QUST CNAM",
+    "index": 2,
+    "editor_id": "belethorSisterQuestDelivery"
+  },
+  {
+    "original": "<alias=waifu> asked me to make a delivery to <alias=npc>. I completed the delivery and reported back to <alias=waifu>.",
+    "string": "<alias=waifu> 让我送一批货给 <alias=npc>。我完成了送货并向 <alias=waifu> 复命。",
+    "status": "TranslationComplete",
+    "form_id": "030008E6|Belethor's Sister.esp",
+    "type": "QUST CNAM",
+    "index": 3,
+    "editor_id": "belethorSisterQuestDelivery"
+  },
+  {
+    "original": "Deliver <alias=item1>.",
+    "string": "送达 <alias=item1>。",
+    "status": "TranslationComplete",
+    "form_id": "030008E6|Belethor's Sister.esp",
+    "type": "QUST NNAM",
+    "index": 0,
+    "editor_id": "belethorSisterQuestDelivery"
+  },
+  {
+    "original": "Deliver <alias=item2>.",
+    "string": "送达 <alias=item2>。",
+    "status": "TranslationComplete",
+    "form_id": "030008E6|Belethor's Sister.esp",
+    "type": "QUST NNAM",
+    "index": 1,
+    "editor_id": "belethorSisterQuestDelivery"
+  },
+  {
+    "original": "Deliver <alias=item3>.",
+    "string": "送达 <alias=item3>。",
+    "status": "TranslationComplete",
+    "form_id": "030008E6|Belethor's Sister.esp",
+    "type": "QUST NNAM",
+    "index": 2,
+    "editor_id": "belethorSisterQuestDelivery"
+  },
+  {
+    "original": "Return to <alias=waifu>.",
+    "string": "回去找 <alias=waifu>。",
+    "status": "TranslationComplete",
+    "form_id": "030008E6|Belethor's Sister.esp",
+    "type": "QUST NNAM",
+    "index": 3,
+    "editor_id": "belethorSisterQuestDelivery"
+  },
+  {
+    "original": "<alias=item>",
+    "string": "<alias=item>",
+    "status": "TranslationComplete",
+    "form_id": "03000947|Belethor's Sister.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuestBandit"
+  },
+  {
+    "original": "<alias=waifu> asked me to retrieve a <alias=item>.",
+    "string": "<alias=waifu> 让我去取回 <alias=item>。",
+    "status": "TranslationComplete",
+    "form_id": "03000947|Belethor's Sister.esp",
+    "type": "QUST CNAM",
+    "index": 0,
+    "editor_id": "belethorSisterQuestBandit"
+  },
+  {
+    "original": "<alias=waifu> asked me to retrieve a <alias=item>, but I was unable to do it.",
+    "string": "<alias=waifu> 让我去取回 <alias=item>，但我没能办到。",
+    "status": "TranslationComplete",
+    "form_id": "03000947|Belethor's Sister.esp",
+    "type": "QUST CNAM",
+    "index": 1,
+    "editor_id": "belethorSisterQuestBandit"
+  },
+  {
+    "original": "<alias=waifu> asked me to retrieve a <alias=item>. I retrieved the shipment. I should return to <alias=waifu>.",
+    "string": "<alias=waifu> 让我去取回 <alias=item>。我已取回货物。我应该回去找 <alias=waifu>。",
+    "status": "TranslationComplete",
+    "form_id": "03000947|Belethor's Sister.esp",
+    "type": "QUST CNAM",
+    "index": 2,
+    "editor_id": "belethorSisterQuestBandit"
+  },
+  {
+    "original": "<alias=waifu> asked me to retrieve a <alias=item>. I retrieved the shipment and reported back to <alias=waifu>.",
+    "string": "<alias=waifu> 让我去取回 <alias=item>。我已取回货物并向 <alias=waifu> 复命。",
+    "status": "TranslationComplete",
+    "form_id": "03000947|Belethor's Sister.esp",
+    "type": "QUST CNAM",
+    "index": 3,
+    "editor_id": "belethorSisterQuestBandit"
+  },
+  {
+    "original": "Retrieve the <alias=item>.",
+    "string": "取回 <alias=item>。",
+    "status": "TranslationComplete",
+    "form_id": "03000947|Belethor's Sister.esp",
+    "type": "QUST NNAM",
+    "index": 0,
+    "editor_id": "belethorSisterQuestBandit"
+  },
+  {
+    "original": "Return the <alias=item> to <alias=waifu>.",
+    "string": "把 <alias=item> 还给 <alias=waifu>。",
+    "status": "TranslationComplete",
+    "form_id": "03000947|Belethor's Sister.esp",
+    "type": "QUST NNAM",
+    "index": 1,
+    "editor_id": "belethorSisterQuestBandit"
+  },
+  {
+    "original": "<baseName> for <alias=npc>",
+    "string": "给 <alias=npc> 的 <baseName>",
+    "status": "TranslationComplete",
+    "form_id": "0300091D|Belethor's Sister.esp",
+    "type": "MESG FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuestDeliveryItemName"
+  },
+  {
+    "original": "<baseName> from <alias=npc>",
+    "string": "来自 <alias=npc> 的 <baseName>",
+    "status": "TranslationComplete",
+    "form_id": "030008E9|Belethor's Sister.esp",
+    "type": "MESG FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuestFetchItemName"
+  },
+  {
+    "original": "Stolen <baseName> from <alias=banditLocation>",
+    "string": "从 <alias=banditLocation> 偷来的 <baseName>",
+    "status": "TranslationComplete",
+    "form_id": "03000952|Belethor's Sister.esp",
+    "type": "MESG FULL",
+    "index": null,
+    "editor_id": "belethorSisterQuestBanditItemName"
+  }
+]

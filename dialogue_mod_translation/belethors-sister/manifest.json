@@ -1,0 +1,8 @@
+{
+  "module": "Belethor's Sister - Quest",
+  "version": "0.4.2.0",
+  "plugins": {
+    "Belethor's Sister.esp": "F:/games/MO2data/MYSSE/mods/Belethor's Sister - Quest/Belethor's Sister.esp"
+  },
+  "output_archive": "F:/汉化发布/belethors-sister.7z"
+}
