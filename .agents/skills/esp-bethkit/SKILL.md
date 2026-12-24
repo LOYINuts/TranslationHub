@@ -44,7 +44,7 @@ DSD 数组，每模块一份，只改 `string`：
 - 原文保留尾部空白并精确匹配；空串/纯空白为缺译；译文等于原文视为保留英文，构建允许、`--check` 仅警告。
 - 写回必须 `inline_encoding="utf-8"`（否则 Windows-1252 解码抛 `UnsupportedEditError`）。
 - 构建实时枚举原文；`write_translated_plugin` 在写回前拦截缺条目/原文变更/空译文并 `SystemExit`。
-- 专名：`bdd-loyi-withlight-1-7.jsonl`（命中即用，即使 packrat 不同）→ `bdd-packrat.jsonl` → 模组 `terms.tsv`。
+- 专名：`bdd-loyi-withlight-1-7.jsonl`（命中即用，即使 packrat 不同）→ `bdd-packrat.jsonl` → 模组 `terms.jsonl`。
 - 插件旁 `<插件名去后缀>.cpoverride` 自动采用；`check_plugin_header` 自动执行。
 
 ## CLI

@@ -48,7 +48,7 @@ URL 走 `UPSTREAM_PROXY`（默认 127.0.0.1:7897，空 = 直连）；`.bsa` / `.
 `verify_translation.py <name>` → `package.py <name>`，退出码 0 即可提交。
 改了工具（`*.py`）、`mods.toml` 或跨多个模组时，改跑全量 `uv run check_all.py`。
 Python 代码统一用 `uv run ruff format .` 格式化，门禁会检查格式。
-只改文档或名词表（`*.md`、`terms.tsv`）不用跑门禁。
+只改文档或名词表（`*.md`、`terms.jsonl`）不用跑门禁。
 提交信息 `type(scope): 中文描述`：type 取 feat/fix/chore/docs/refactor，scope 用模组短名或工具名
 （package/upstream/agents），一句话讲清变更，带数量更好（如「跟进上游 17 条新词条」）。
 只暂存本次相关文件；禁止强推，远端正分叉先整合。
@@ -112,8 +112,8 @@ uv run build_dialogue_esp.py <dir> --build          # 写回校验 → output_ar
 |---|---|---|
 | `dsd/` | DSD 导出的 ESP 字符串 JSON | 只改 `string` 字段 |
 | `xml/` | xTranslator 导出的 SST XML | 只改 `<Dest>`，保留 BOM、缩进与 `&apos;` |
-| `dialogue_mod_translation/` | 角色理解文档 + `terms.tsv`；带 `manifest.json` 的是可构建对话 ESP 模块 | 每模组一个目录；Tab 分隔四列（原文/译文/类别/备注），别名、全名单独成行 |
+| `dialogue_mod_translation/` | 角色理解文档 + `terms.jsonl`；带 `manifest.json` 的是可构建对话 ESP 模块 | 每模组一个目录；JSONL 四字段 `term` / `translation` / `category` / `note`，别名、全名单独成行 |
 
 三者都不建 `mods.toml` 条目、不跑门禁，但翻完必须提交推送，不能只留工作区；
-`terms.tsv` 与全局表（`bdd-loyi-withlight-1-7.jsonl`、`bdd-packrat.jsonl`）重叠时以全局表为准。类别只用：人名、地名、组织、称号、技能、物品、名词、玩家名；
-查词：`rg -N "^X\t" dialogue_mod_translation/*/terms.tsv`。
+`terms.jsonl` 与全局表（`bdd-loyi-withlight-1-7.jsonl`、`bdd-packrat.jsonl`）重叠时以全局表为准。`category` 只用：人名、地名、组织、称号、技能、物品、名词、玩家名；
+查词：`rg -N '"term":\s*"X"' dialogue_mod_translation/*/terms.jsonl`。
