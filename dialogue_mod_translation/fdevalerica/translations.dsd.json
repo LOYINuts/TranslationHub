@@ -10,7 +10,7 @@
   },
   {
     "original": "If we could kill a creature like Durnehviir, then this dragon should be trivial to us.",
-    "string": "如果连杜耐维尔这样的生物我们都能杀死，那这条巨龙对我们来说就轻而易举了。",
+    "string": "如果我们连杜耐维尔那样的怪物都能杀掉，那这条巨龙对我们来说应该不算什么。",
     "status": "TranslationComplete",
     "form_id": "05000832|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -19,7 +19,7 @@
   },
   {
     "original": "There were Dragonborns in my time, too. Few of them fought with your ferocity, even fewer lived to see their destinies manifest.",
-    "string": "在我的时代也有过龙裔。他们中极少有人拥有你这般凶猛的战力，能活到见证自己命运显现的人更是少之又少。",
+    "string": "我那个时代也有龙裔。但很少有人像你这样勇猛善战，能活到见证自己宿命实现的人就更少了。",
     "status": "TranslationComplete",
     "form_id": "0500083E|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -28,7 +28,7 @@
   },
   {
     "original": "Even to this day, the Greybeards worship Kyne with such fervor. I suppose that deserves our respect.",
-    "string": "直到今天，灰胡子们对凯娜的崇拜依然如此狂热。我想这值得我们尊敬。",
+    "string": "直到今天，灰胡子们依然如此虔诚地崇拜着凯娜。我想这值得我们尊重。",
     "status": "TranslationComplete",
     "form_id": "0500083F|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -37,7 +37,7 @@
   },
   {
     "original": "In ancient times, we Nords flogged the thieves and cut off their hands. Maybe the horn-thief needs a lesson of Nordic justice.",
-    "string": "在古代，我们诺德人会鞭笞盗贼并砍断他们的手。也许这个偷号角的盗贼需要体验一下诺德人的正义。",
+    "string": "在古老的时代，我们诺德人会鞭打盗贼，还会砍掉他们的双手。或许这个偷号角的家伙需要领教一下诺德式的正义。",
     "status": "TranslationComplete",
     "form_id": "05000840|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -46,7 +46,7 @@
   },
   {
     "original": "Either Delphine is insane, or there exists a power to raise and bind dragons. We'll see for ourselves soon enough.",
-    "string": "要么是戴尔芬疯了，要么就存在着一种能够复活并奴役巨龙的力量。我们很快就能一探究竟了。",
+    "string": "要么是戴尔芬疯了，要么真的存在某种能复活并束缚巨龙的力量。我们很快就能亲眼看到了。",
     "status": "TranslationComplete",
     "form_id": "05000841|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -55,7 +55,7 @@
   },
   {
     "original": "Attending a party in the Embassy? I never cared for those social events. So many superficial dialogues, and the wine wasn't even that good.",
-    "string": "去大使馆参加宴会？我对这种社交场合向来无感。全都是些肤浅的对话，而且酒也不怎么好喝。",
+    "string": "去大使馆参加宴会？我从来就不喜欢那种社交场合。全是虚情假意的客套话，连酒都不怎么好喝。",
     "status": "TranslationComplete",
     "form_id": "05000842|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -64,7 +64,7 @@
   },
   {
     "original": "A scholar pursued by an overwhelming villain, forced to writhe in the world's darkest corner... Hmph, we've come full circle again.",
-    "string": "一个被强敌追得走投无路的学者，被迫在世界上最黑暗的角落里苟延残喘……哼，我们又绕回了原点。",
+    "string": "一个被势不可挡的恶人追捕的学者，被迫躲在世界最阴暗的角落里苟延残喘……哼，事情又绕回原点了。",
     "status": "TranslationComplete",
     "form_id": "05000844|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -73,7 +73,7 @@
   },
   {
     "original": "Dragon worship was still alive when Clan Volkihar first rose to power. Their priests would invoke Alduin's name and decimate our forces.",
-    "string": "当沃基哈尔氏族刚刚崛起时，对巨龙的崇拜依然存在。他们的祭司曾借奥杜因之名重创我们的军队。",
+    "string": "沃基哈尔氏族刚崛起的时候，人们还信奉着巨龙。他们的祭司会唤出奥杜因之名，把我们的部队打得溃不成军。",
     "status": "TranslationComplete",
     "form_id": "05000845|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -82,7 +82,7 @@
   },
   {
     "original": "I remember Karthspire. When Harkon took Markarth, hundreds of Reachmen sought refuge here... I wonder how many of them made it out.",
-    "string": "我记得卡斯尖峰。当年哈孔攻下马卡斯城时，数百名瑞驰人逃到这里避难……真不知道他们当中到底有几个人活着逃了出去。",
+    "string": "我记得卡斯尖峰。当年哈孔攻占马卡斯城时，数百名瑞驰人躲到这里避难……不知道他们当中最后有几个人活了下来。",
     "status": "TranslationComplete",
     "form_id": "050008F2|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -91,7 +91,7 @@
   },
   {
     "original": "Seems to me we're intertwined with one prophecy after another. Let's hope the one we're seeking proves brighter than the last.",
-    "string": "在我看来，我们似乎总是在一个接一个的预言中纠缠不休。但愿我们正在追寻的这个预言能比上一个更光明些。",
+    "string": "在我看来，我们简直是被一个又一个预言缠上了。但愿我们现在追寻的这个，结果能比上一个光明些。",
     "status": "TranslationComplete",
     "form_id": "050008F1|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -100,7 +100,7 @@
   },
   {
     "original": "It's anger that the Greybeards conveyed, but fear that I perceived. You've grown faster than they could accept.",
-    "string": "灰胡子传达的是愤怒，但我感知到的却是恐惧。你的成长速度超出了他们的接受能力。",
+    "string": "灰胡子们表现出来的是愤怒，但我感觉到的却是恐惧。你的成长速度超出了他们的接受能力。",
     "status": "TranslationComplete",
     "form_id": "05000846|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -109,7 +109,7 @@
   },
   {
     "original": "A friendly dragon who actually has reasoning ability? If only I could swap Durnehviir for Paarthurnax for the past centuries.",
-    "string": "一条友善还会讲道理的巨龙？真恨不得把过去几百年里的杜耐维尔换成帕图纳克斯。",
+    "string": "一条友善而且居然还讲道理的巨龙？要是这几个世纪里能把杜耐维尔换成帕图纳克斯就好了。",
     "status": "TranslationComplete",
     "form_id": "05000848|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -118,7 +118,7 @@
   },
   {
     "original": "Good thing we already have the Elder Scroll required. Let's see what this prophecy will unfold.",
-    "string": "好在我们已经有了所需的上古卷轴。让我们看看这个预言会揭晓什么。",
+    "string": "好在我们手上已经有了需要的上古卷轴。来看看这个预言会揭晓什么吧。",
     "status": "TranslationComplete",
     "form_id": "0500084A|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -127,7 +127,7 @@
   },
   {
     "original": "Well, at least you only have to buy the Elder Scroll back, and not brave an entire Dwemer ruin again.",
-    "string": "好吧，你只要花钱把上古卷轴买回来就行，不用再去硬闯一整座锻莫遗迹了。",
+    "string": "好吧，至少你只需要把上古卷轴买回来，不用再冒着风险闯一遍整个锻莫遗迹了。",
     "status": "TranslationComplete",
     "form_id": "050008F3|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -136,7 +136,7 @@
   },
   {
     "original": "Alduin faced the Dragonborn, a Daughter of Coldharbor, and an ancient dragon. No wonder he made off as fast as he did.",
-    "string": "奥杜因面对的是龙裔、冷港之女和一条远古巨龙。难怪他跑得那么快。",
+    "string": "奥杜因面对的是龙裔、一位冷港之女，还有一条远古巨龙。难怪他跑得那么快。",
     "status": "TranslationComplete",
     "form_id": "0500084B|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -145,7 +145,7 @@
   },
   {
     "original": "Alduin faced the Dragonborn, the Daughters of Coldharbor, and an ancient dragon. No wonder he made off as fast as he did.",
-    "string": "奥杜因面对的是龙裔、冷港之女和一条远古巨龙。难怪他跑得那么快。",
+    "string": "奥杜因面对的是龙裔、两位冷港之女，还有一条远古巨龙。难怪他跑得那么快。",
     "status": "TranslationComplete",
     "form_id": "050008F4|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -154,7 +154,7 @@
   },
   {
     "original": "You started this journey by killing a dragon near Whiterun, now you end it by catching one here. There's a certain poetry to that.",
-    "string": "你以在白漫城附近杀龙开启这段旅程，现在又以在这里捕龙将其终结。这其中颇有一番诗意。",
+    "string": "你在白漫城外杀掉一条巨龙开启了这场旅程，现在又在这里抓捕一条巨龙为它画上句号。这种对称，确实颇有几分诗意。",
     "status": "TranslationComplete",
     "form_id": "0500084E|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -163,7 +163,7 @@
   },
   {
     "original": "Harkon once invited a rebellion's leaders to parley. Yet, at the Great Hall, he had them all skinned alive. The rebellion was crushed afterwards.",
-    "string": "哈孔曾经邀请叛军领袖进行谈判。然而在大厅里，他把他们全都活剥了皮。叛乱随后就被镇压了。",
+    "string": "哈孔曾经邀请一伙叛军的首领来谈判。结果在大厅里，他把他们全都活剥了皮。那场叛乱随后就被镇压了。",
     "status": "TranslationComplete",
     "form_id": "0500084C|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -172,7 +172,7 @@
   },
   {
     "original": "I doubt the peace council will achieve anything other than a brief truce - if even that. We Nords have never been a people of peace.",
-    "string": "我觉得和平会议顶多换来短暂的休战，甚至可能连休战都换不来。我们诺德人从来就不是爱好和平的民族。",
+    "string": "我怀疑这场和平会议除了换来短暂的停战之外，什么也达成不了，甚至连这都悬。我们诺德人从来就不是爱好和平的民族。",
     "status": "TranslationComplete",
     "form_id": "050008F5|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -181,7 +181,7 @@
   },
   {
     "original": "Skuldafn... I've read about it in Harkon's libraries. It's a place where life and death's veil is thin, much like Castle Volkihar.",
-    "string": "斯库达芬……我在哈孔的藏书室里读到过这个地方。那里生与死的帷幕极薄，就像沃基哈尔城堡一样。",
+    "string": "斯库达芬……我在哈孔的藏书室里读到过关于它的记载。那是个生死界限非常模糊的地方，跟沃基哈尔城堡很像。",
     "status": "TranslationComplete",
     "form_id": "050008F6|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -190,7 +190,7 @@
   },
   {
     "original": "The Nords from my time had all sorts of creative methods to punish thieves. Be glad you didn't live back then.",
-    "string": "我那个时代的诺德人有各种别出心裁的法子来惩罚盗贼。庆幸你没生活在那个时代吧。",
+    "string": "我那个时代的诺德人惩罚盗贼的花样可多了。庆幸你没活在那个年代吧。",
     "status": "TranslationComplete",
     "form_id": "05000801|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -199,7 +199,7 @@
   },
   {
     "original": "There's wisdom in that thief's code. Kill your sheep, and you lose the wool. A simple truth that Harkon never grasped.",
-    "string": "那套盗贼守则倒颇有智慧。杀光羊群，就没了羊毛。这么简单的道理，哈孔却始终不明白。",
+    "string": "那个盗贼的信条里很有道理。杀了羊，就没羊毛可剪了。这么简单的道理，哈孔永远也想不明白。",
     "status": "TranslationComplete",
     "form_id": "05000802|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -208,7 +208,7 @@
   },
   {
     "original": "I can smell the honey well enough. A pity I can't taste it... Before I took the Blood, honeyed wine used to be my favorite.",
-    "string": "我闻得到这浓郁的蜜香。可惜尝不出味道……在我接受吸血鬼血脉之前，蜜酒曾是我的最爱。",
+    "string": "这股蜂蜜味我闻得清清楚楚。可惜我尝不出味道了……在变成吸血鬼之前，蜂蜜酒曾经是我的最爱。",
     "status": "TranslationComplete",
     "form_id": "05000803|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -217,7 +217,7 @@
   },
   {
     "original": "I've used poisoned wine against rival Jarls in ages past, but poisoned mead? That's a novelty.",
-    "string": "以前我曾用毒酒对付过敌对的领主，但在蜜酒里下毒？这倒挺新鲜。",
+    "string": "遥远的过去，我曾用毒酒对付过敌对的领主，但下毒的蜜酒？这倒挺新鲜。",
     "status": "TranslationComplete",
     "form_id": "05000804|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -226,7 +226,7 @@
   },
   {
     "original": "The larger the barn, the more pest it houses. I see we're catching ours.",
-    "string": "谷仓越大，窝藏的害虫就越多。看来我们正在抓我们要找的那只。",
+    "string": "谷仓越大，藏匿的害虫就越多。看来我们正要揪出自己的那只呢。",
     "status": "TranslationComplete",
     "form_id": "05000805|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -235,7 +235,7 @@
   },
   {
     "original": "Thieves backstab each other all the time. Take care you're not the next.",
-    "string": "盗贼之间互相捅刀子是家常便饭。小心别成了下一个。",
+    "string": "盗贼之间互相捅刀子是常有的事。当心下一个就轮到你。",
     "status": "TranslationComplete",
     "form_id": "05000806|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -244,7 +244,7 @@
   },
   {
     "original": "Harkon erased countless Falmeri relics to tighten Molag Bal's hold on his domain. That even one survived in Markarth is nothing short of a miracle.",
-    "string": "为了巩固莫拉格·巴尔对自己领地的掌控，哈孔销毁了无数伐莫遗物。马卡斯城居然还能留存下一件，简直就是奇迹。",
+    "string": "为了加强莫拉格·巴尔在自己地盘上的统治，哈孔毁掉了无数伐莫遗物。马卡斯城里居然还能留下一件，简直是个奇迹。",
     "status": "TranslationComplete",
     "form_id": "05000807|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -253,7 +253,7 @@
   },
   {
     "original": "Cleaning houses, are we? Brings back memories of the times I helped Harkon cull foreign spies.",
-    "string": "在清理门户吗？这倒让我想起了当年帮哈孔清除外来间谍的日子。",
+    "string": "这是在清理门户吗？让我想起了当年帮哈孔清除外来间谍的日子。",
     "status": "TranslationComplete",
     "form_id": "05000808|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -262,7 +262,7 @@
   },
   {
     "original": "Nocturnal holds her children through vows, while Molag Bal holds his through blood and instinct. Neither is more oppressive than the other.",
-    "string": "诺克图娜尔用誓约束缚她的信徒，而莫拉格·巴尔则用鲜血与本能奴役他的子民。两边的压迫不相上下。",
+    "string": "诺克图娜尔用誓约束缚她的信徒，而莫拉格·巴尔则用血脉和本能控制他的子嗣。两者在压迫程度上不相上下。",
     "status": "TranslationComplete",
     "form_id": "05000809|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -271,7 +271,7 @@
   },
   {
     "original": "A key that opens any door - the implication is only limited by your creativity. Think well before you bring this artifact to the Dark Lady's clutch.",
-    "string": "一把能打开任何门的钥匙，它的用处完全取决于你的想象力。把这件神器送回黑暗女士的魔爪之前，你最好仔细考虑考虑。",
+    "string": "一把能打开任何门的钥匙——它能做到什么，只取决于你的想象力。在把这件神器交回黑暗女士手里之前，可得想清楚了。",
     "status": "TranslationComplete",
     "form_id": "0500080A|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -280,7 +280,7 @@
   },
   {
     "original": "An old servant once mistreated Serana behind my back. When I found out, I had the crone thrown into a pit of corpses while she still drew breath.",
-    "string": "以前有个老仆人背着我苛待瑟拉娜。我发现之后，就让人趁那老太婆还没断气，把她扔进了尸坑里。",
+    "string": "以前有个老仆人背着我苛待瑟拉娜。我发现之后，趁那老太婆还有一口气，就让人把她扔进了尸坑里。",
     "status": "TranslationComplete",
     "form_id": "0500080B|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -289,7 +289,7 @@
   },
   {
     "original": "I apologize - I should've kept a closer eye on you that night. But judging by your look, it seems you got exactly what you wanted in that shack.",
-    "string": "很抱歉，那天晚上我本该多留心照看着你的。不过看你的神情，似乎在那个破木屋里完全得到了你想要的结果。",
+    "string": "我很抱歉，那天晚上我本该更留心看着你的。不过看你的神情，你在那间木屋里似乎正好得到了你想要的东西。",
     "status": "TranslationComplete",
     "form_id": "050008F7|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -298,7 +298,7 @@
   },
   {
     "original": "I'm glad Serana was my only child. Look at Muiri and her sister, or Harkon and his brother... Always feuding over inheritance and attention.",
-    "string": "我很庆幸瑟拉娜是我唯一的孩子。看看暮蕊和她的姐妹，或者哈孔和他的兄弟……成天都在为争家产和争宠斗个没完。",
+    "string": "我很庆幸瑟拉娜是我唯一的孩子。看看暮蕊和她的姐妹，还有哈孔和他兄弟……整天为了继承权和关注争个不停。",
     "status": "TranslationComplete",
     "form_id": "0500080C|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -307,7 +307,7 @@
   },
   {
     "original": "Muiri's sister is dead, yet she will never mend the scars with her adoptive parents. Such is the song of great houses like ours.",
-    "string": "暮蕊的姐妹已经死了，但她与养父母之间的伤痕却永远无法弥合。这就是像我们这样的大家族的悲歌。",
+    "string": "暮蕊的姐妹虽然死了，但暮蕊和养父母之间的裂痕却永远无法愈合。这就是我们这类大家族的常态。",
     "status": "TranslationComplete",
     "form_id": "050008F8|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -316,7 +316,7 @@
   },
   {
     "original": "I've killed kings and generals for my husband... But killing an Emperor for my daughter's friend? That just might be the first.",
-    "string": "我曾为我的丈夫杀过国王和将军……但为了我女儿的朋友去刺杀一位皇帝？这恐怕还是破天荒头一回。",
+    "string": "我曾为了丈夫杀过国王和将军……但为了我女儿的朋友去杀一位皇帝？这恐怕还是头一回。",
     "status": "TranslationComplete",
     "form_id": "050008F9|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -334,7 +334,7 @@
   },
   {
     "original": "I remember Alessia's Empire. Drunk on their crazed zeal, the terrors they unleashed made Harkon's seem petty. But oh, how their flame had burned.",
-    "string": "我还记得阿莱西亚的帝国。他们沉醉于狂热的信仰，制造的恐怖景象让哈孔的手段显得微不足道。可他们的火焰，当年烧得是真旺啊。",
+    "string": "我还记得阿莱西亚帝国。他们沉醉于狂热的信仰，制造的恐怖景象让哈孔的手段显得微不足道。不过啊，他们那团火焰烧得可真旺。",
     "status": "TranslationComplete",
     "form_id": "0500080D|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -361,7 +361,7 @@
   },
   {
     "original": "I've seen worse clowns than Cicero. Usually, I let them live out of mere pity. I guess that's why you spared him.",
-    "string": "我见过比西塞罗更拙劣的小丑。通常我都只是出于怜悯才留他们一命。我想你也是因此才放过他的吧。",
+    "string": "我见过比西塞罗更糟糕的小丑。通常我只是出于怜悯才留他们一条命。我猜这也是你饶过他的原因。",
     "status": "TranslationComplete",
     "form_id": "05000812|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -370,7 +370,7 @@
   },
   {
     "original": "I suppose Cicero can tell his jokes to Sithis.",
-    "string": "我想西塞罗可以去给西帝斯讲笑话了。",
+    "string": "我想西塞罗现在可以去给西帝斯讲笑话了。",
     "status": "TranslationComplete",
     "form_id": "05000813|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -379,7 +379,7 @@
   },
   {
     "original": "I used to consume the finest delicacies of this world. Maybe the Gourmet's blood can remind me of them.",
-    "string": "我过去享用过世间最顶级的美味。也许美食家的血能让我重温那些滋味。",
+    "string": "我以前享用过这世上最精致的佳肴。也许美食家的血能让我回想起那种滋味。",
     "status": "TranslationComplete",
     "form_id": "05000814|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -388,7 +388,7 @@
   },
   {
     "original": "Let's hope you actually know how to cook. Harkon once had the court chef executed for overcooking a steak - that was before the Gift, of course.",
-    "string": "但愿你真懂得怎么做饭。哈孔曾经因为宫廷厨师把牛排煎老了就处决了对方。当然，那是在获得恩赐之前的事了。",
+    "string": "希望你真的会做饭。哈孔以前就因为牛排烤过头，把宫廷厨师给处决了。当然，那是在获得恩赐之前的事了。",
     "status": "TranslationComplete",
     "form_id": "05000815|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -406,7 +406,7 @@
   },
   {
     "original": "Stronger monarchs have fallen before. Titus Mede's death will be but one footnote in the annals of history.",
-    "string": "比他更强大的君王以往都倒下了。提图斯·迈德的死不过是历史长河中的一个脚注。",
+    "string": "比他更强大的君主以前也曾陨落过。提图斯·迈德的死，在漫长的历史书里也不过是一条注脚罢了。",
     "status": "TranslationComplete",
     "form_id": "05000817|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -415,7 +415,7 @@
   },
   {
     "original": "The Emperor is done. Time to retrieve your rightful reward.",
-    "string": "皇帝已经解决掉了。该去拿回属于你的报酬了。",
+    "string": "皇帝已经完了。是时候去拿你应得的报酬了。",
     "status": "TranslationComplete",
     "form_id": "05000818|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -424,7 +424,7 @@
   },
   {
     "original": "Harkon would roll in his grave if he knew his vanquisher had become a humble delivery boy at Jorrvaskr.",
-    "string": "哈孔要是知道击败自己的人居然在月瓦斯卡当了个不起眼的跑腿小子，怕是能气得从坟墓里跳出来。",
+    "string": "要是哈孔知道打败他的人居然成了月瓦斯卡一个卑微的跑腿小子，怕是气得都要从坟墓里跳出来了。",
     "status": "TranslationComplete",
     "form_id": "05000819|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -433,7 +433,7 @@
   },
   {
     "original": "Harkon would roll in his grave if he knew his vanquisher had become a humble delivery girl at Jorrvaskr.",
-    "string": "哈孔要是知道击败自己的人居然在月瓦斯卡当了个不起眼的跑腿丫头，怕是能气得从坟墓里跳出来。",
+    "string": "要是哈孔知道打败他的人居然成了月瓦斯卡一个卑微的跑腿姑娘，怕是气得都要从坟墓里跳出来了。",
     "status": "TranslationComplete",
     "form_id": "050008FA|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -442,7 +442,7 @@
   },
   {
     "original": "I wonder what led to Wuuthrad's shattering. In my time, it was wielded by the leader of Jorrvaskr against Harkon's reign. The axe almost saved him.",
-    "string": "真不知道巫斯拉德当年是怎么碎裂的。在我那个时代，月瓦斯卡的领袖曾手握这把战斧对抗哈孔的统治。那把斧头差点就救了他一命。",
+    "string": "不知道巫斯拉德是怎么碎掉的。在我那个时代，月瓦斯卡的首领曾挥舞着它对抗哈孔的统治。那把斧头差点就救了他。",
     "status": "TranslationComplete",
     "form_id": "0500081A|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -451,7 +451,7 @@
   },
   {
     "original": "In fighting the monsters of this realm, the Companions became monsters themselves. The irony cuts deeper than any of their axes and swords.",
-    "string": "战友团在抗击这片土地上的怪物时，自己也变成了怪物。这份讽刺比他们所有的斧头和刀剑都要伤人。",
+    "string": "为了对抗这片土地上的怪物，战友团自己也变成了怪物。这种讽刺，比他们的任何刀剑斧头都要锋利。",
     "status": "TranslationComplete",
     "form_id": "0500081B|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -460,7 +460,7 @@
   },
   {
     "original": "I wonder what drove the Companions to Hircine. For Harkon, it was pride and powerlust - but I doubt the same can be said for Jorrvaskr.",
-    "string": "我真想知道究竟是什么让战友团倒向了海尔辛。哈孔是为了傲慢与对力量的贪求，但我觉得月瓦斯卡的人绝非出于同样的原因。",
+    "string": "真想知道是什么把战友团推向了海尔辛。对哈孔来说，是因为傲慢和对力量的渴望，不过我怀疑月瓦斯卡并不是出于同样的原因。",
     "status": "TranslationComplete",
     "form_id": "050008FB|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -469,7 +469,7 @@
   },
   {
     "original": "When Harkon invaded the Reach centuries ago, he had every Glenmoril witch impaled from pelvis to throat. It... pleased Molag Bal well.",
-    "string": "几个世纪前哈孔侵略瑞驰时，把抓到的格伦摩利女巫一个个从骨盆贯穿到喉咙。这……让莫拉格·巴尔十分满意。",
+    "string": "几个世纪前哈孔入侵瑞驰领时，他下令把每一个格伦摩利女巫都从骨盆一直穿刺到喉咙。这……让莫拉格·巴尔非常满意。",
     "status": "TranslationComplete",
     "form_id": "0500081C|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -478,7 +478,7 @@
   },
   {
     "original": "Most have forgotten Harkon's brutality towards the Reach, but the Glenmoril will never forget... nor forgive.",
-    "string": "大多数人都已遗忘了哈孔当年对瑞驰犯下的暴行，但格伦摩利女巫团永远不会忘记……也不会原谅。",
+    "string": "大多数人都已经忘了哈孔当年对瑞驰犯下的暴行，但格伦摩利女巫团永远不会忘记……也不会原谅。",
     "status": "TranslationComplete",
     "form_id": "050008FC|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -487,7 +487,7 @@
   },
   {
     "original": "The Glenmoril Coven is erased from Skyrim. And with it, the last living memory of Harkon's reign over the Reach fades. Perhaps that's a mercy.",
-    "string": "格伦摩利女巫团已经在天际彻底绝迹。随着她们的消亡，关于哈孔统治瑞驰的最后一份鲜活记忆也随之散去。或许这也是一种仁慈。",
+    "string": "格伦摩利女巫团从天际彻底消失了。随着她们的覆灭，哈孔统治瑞驰领的最后一丝鲜活记忆也随之消散。也许这算是一种解脱。",
     "status": "TranslationComplete",
     "form_id": "050008FD|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -496,7 +496,7 @@
   },
   {
     "original": "So we're finally bringing an end to these werewolf hunters. Good. I grew weary of children who toy with silver.",
-    "string": "我们总算要终结这群猎狼人了。很好。我早就厌烦了那些拿银器当玩具的小毛孩。",
+    "string": "我们终于要解决掉这些狼人猎手了。很好，我早就看腻了这些玩弄银器的小鬼。",
     "status": "TranslationComplete",
     "form_id": "0500081D|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -505,7 +505,7 @@
   },
   {
     "original": "Old tales call Ysgramor an honorable warlord. But no man of honor would bring a race to the brink of extinction. He was no better than I am.",
-    "string": "古老的传说把伊斯格拉默奉为一位荣耀的军阀。但真正讲荣耀的人绝不会将一个种族逼到濒临灭绝的境地。他并不比我高尚到哪里去。",
+    "string": "古老的传说把伊斯格拉默称作一位可敬的军阀。但真正重荣誉的人，绝不会把整个种族逼到灭绝的边缘。他并不比我高尚。",
     "status": "TranslationComplete",
     "form_id": "0500081E|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -514,7 +514,7 @@
   },
   {
     "original": "My father had half a mind to send me to the College, but I opted for a warlord's ring instead. I wonder what would've been, had I chosen differently.",
-    "string": "我父亲当年原本想把我送到学院去，但我却选择戴上军阀的戒指。真不知道如果我当时做了别的选择，现在会是怎样一番光景。",
+    "string": "我父亲当初其实挺想送我去学院的，可我却选择戴上一位军阀的戒指。不知道要是当初选了另一条路，现在会是什么样。",
     "status": "TranslationComplete",
     "form_id": "050008E1|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -523,7 +523,7 @@
   },
   {
     "original": "I can sense power in these ruins. Raw magicka coursing through these ancient stones... Be glad that Harkon never cared about Nord crypts.",
-    "string": "我能感受到这处遗迹里蕴含的力量。纯粹的魔力在古老的石块间奔涌……幸好哈孔从没把诺德古坟放在眼里。",
+    "string": "我能感觉到这座遗迹里蕴含着力量。原始的魔力正在这些古老的石块间涌动……庆幸哈孔从来没把诺德地穴放在眼里吧。",
     "status": "TranslationComplete",
     "form_id": "050008E2|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -532,7 +532,7 @@
   },
   {
     "original": "The orb beckons Death. If the mages are wise, they'll seal this place forever - or better yet, destroy that thing.",
-    "string": "那球体召唤着死亡。如果那些法师聪明的话，就应该永远封印这里，或者干脆把那东西彻底毁掉。",
+    "string": "那个球体在召唤死亡。如果那些法师够聪明，就该把这地方永远封起来，或者更干脆点，直接毁掉那东西。",
     "status": "TranslationComplete",
     "form_id": "050008E3|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -541,7 +541,7 @@
   },
   {
     "original": "More magelings who read a few books and think they've mastered the universe's secrets. Their power may vary, but their hubris is always the same.",
-    "string": "又是一些读过几本书就以为参透了宇宙奥秘的毛头法师。他们的本事各有高低，但狂妄自大倒是一模一样。",
+    "string": "又是一群读了几本书就以为自己掌握了宇宙奥秘的小法师。他们的实力或许参差不齐，但狂妄自大的毛病却如出一辙。",
     "status": "TranslationComplete",
     "form_id": "050008E4|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -550,7 +550,7 @@
   },
   {
     "original": "I guess the magelings of Winterhold aren't half as wise as I expected. An orb that beckons Death, and they brought it into their College's heart.",
-    "string": "我想冬堡的小法师们远没有我想象的那么聪明。一个召唤死亡的球体，他们竟然把它带到了学院的中心。",
+    "string": "我想冬堡的小法师们远没有我想象的那么聪明。一个召唤死亡的球体，他们居然把它搬进了学院的正中心。",
     "status": "TranslationComplete",
     "form_id": "050008E5|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -559,7 +559,7 @@
   },
   {
     "original": "Hmph. Men and their hubris... If they aren't trying to transcend through cursed rituals, then they're trying to blot out the sun and become saviors.",
-    "string": "哼。男人和他们的傲慢……不是想借受诅咒的仪式超脱凡俗，就是妄想遮蔽太阳、自封救世主。",
+    "string": "哼。人类和他们的傲慢……不是想着靠被诅咒的仪式超越凡俗，就是妄图遮蔽太阳去当救世主。",
     "status": "TranslationComplete",
     "form_id": "050008FF|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -568,7 +568,7 @@
   },
   {
     "original": "This Imperial mageling is quite entertaining. If he jests one more time, I'll be tempted to enthrall him and make him my clown.",
-    "string": "这个帝国小法师还挺有趣。要是他再开一次玩笑，我说不定会忍不住奴役他，让他给我当小丑。",
+    "string": "这个帝国小法师还挺有意思的。要是他再开一次玩笑，我都忍不住想把他变成奴仆，留着给我当小丑了。",
     "status": "TranslationComplete",
     "form_id": "050008E6|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -577,7 +577,7 @@
   },
   {
     "original": "Such a shame the mageling has to stay behind. He almost made me laugh with his absurdity... Almost.",
-    "string": "那个小法师不得不留下来，真是太可惜了。他那荒唐滑稽的模样差点把我给逗笑了……就差那么一点。",
+    "string": "真可惜，那个小法师得留在这里了。他那荒唐的样子差点就把我逗笑了……只差一点。",
     "status": "TranslationComplete",
     "form_id": "050008FE|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -586,7 +586,7 @@
   },
   {
     "original": "I told you the orb was trouble. Now, Death answers its call and encroaches Winterhold.",
-    "string": "我说过那球体是个祸害。现在，死亡回应了它的召唤，正一步步逼近冬堡。",
+    "string": "我早跟你说过那个球体是个麻烦。现在好了，死亡回应了它的呼唤，正在侵袭冬堡。",
     "status": "TranslationComplete",
     "form_id": "050008E7|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -595,7 +595,7 @@
   },
   {
     "original": "In my youth, I sought to brave the mysteries of Labyrinthian. The attempt nearly killed me... But with the Blood, I can dominate these halls.",
-    "string": "年轻时我曾试图探索迷城的奥秘，差点把命搭了进去……但现在有了吸血鬼血脉，我足以主宰这里的每一处大厅。",
+    "string": "我年轻的时候，曾想冒险探寻迷城的奥秘。那次尝试差点要了我的命……但有了这身吸血鬼之血，我足以主宰这些大厅。",
     "status": "TranslationComplete",
     "form_id": "050008E8|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -604,7 +604,7 @@
   },
   {
     "original": "Hubris dooms men more than any magic and weapon. If Harkon wasn't good enough a lesson, then Savos Aren ought to be.",
-    "string": "狂妄自大比任何魔法和武器都更能让人走向毁灭。如果哈孔的下场还算不上足够深刻的教训，那么萨沃斯·阿冉就该让人彻底清醒了。",
+    "string": "傲慢比任何魔法和武器都更能毁掉人类。如果哈孔还算不上足够惨痛的教训，那萨沃斯·阿冉总该算了吧。",
     "status": "TranslationComplete",
     "form_id": "05000900|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -613,7 +613,7 @@
   },
   {
     "original": "Paralyzed by a mere mageling... If immortality has any curse, it's an eternity spent remembering your disgrace.",
-    "string": "居然被区区一个小法师定在原地动弹不得……如果永生算是一种诅咒，那就是你得用永恒的时间去反复品味自己的耻辱。",
+    "string": "居然被一个区区小法师给麻痹了……如果说永生有什么诅咒的话，那就是得用永恒的时间去铭记自己的耻辱。",
     "status": "TranslationComplete",
     "form_id": "050008E9|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -622,7 +622,7 @@
   },
   {
     "original": "So these warriors helped you bring down Harkon? Their castle surely looks adequate enough. Fitting that it has an equal force to boast.",
-    "string": "所以就是这些战士帮你击败了哈孔？他们的城堡看起来确实挺像那么回事的，配得上拥有与之匹敌的实力。",
+    "string": "就是这些战士帮你打倒了哈孔？他们的城堡看起来确实还像模像样，配得上他们引以为傲的实力。",
     "status": "TranslationComplete",
     "form_id": "05000852|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -631,7 +631,7 @@
   },
   {
     "original": "All it took was an old Falmer's madness to forced me and my daughter into exile. My only regret is I cannot set flames upon all this vale.",
-    "string": "仅仅是一个老伐莫的疯狂，就迫使我和女儿流亡。我唯一的遗憾是无法将整个山谷付之一炬。",
+    "string": "仅仅因为一个老伐莫的疯狂，就逼得我和女儿流亡在外。我唯一的遗憾，就是没法一把火烧光这整片山谷。",
     "status": "TranslationComplete",
     "form_id": "05000857|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -640,7 +640,7 @@
   },
   {
     "original": "Those cultists talked like thralls. If this Miraak has more minions coming from Solstheim, then you'll never have peace again.",
-    "string": "那些教徒说话就像奴仆一样。如果这个米拉克还有更多爪牙从索瑟海姆涌来，那你将永无宁日。",
+    "string": "那些教徒说起话来跟奴仆似的。要是这个米拉克还有更多手下从索瑟海姆赶过来，那你以后永远别想安宁了。",
     "status": "TranslationComplete",
     "form_id": "05000859|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -649,7 +649,7 @@
   },
   {
     "original": "Solstheim was a different place centuries ago... But then, I suppose every place on Nirn is different nowadays.",
-    "string": "几个世纪前的索瑟海姆是个截然不同的地方……不过话又说回来，现在奈恩的每个地方大概都变了吧。",
+    "string": "几个世纪前的索瑟海姆还是另一番模样……不过话说回来，现在奈恩上的每个地方大概都变了样吧。",
     "status": "TranslationComplete",
     "form_id": "0500085A|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -658,7 +658,7 @@
   },
   {
     "original": "These halls are ancient. Alien, even. Traces of Daedric magic can be scented at every corner.",
-    "string": "这些大厅很古老，甚至有些怪异。每个角落里都能嗅到迪德拉魔法的气息。",
+    "string": "这些大厅很古老，甚至有些怪异。每个角落都能嗅到迪德拉魔法的气息。",
     "status": "TranslationComplete",
     "form_id": "05000901|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -667,7 +667,7 @@
   },
   {
     "original": "Deprive Miraak of his thralls, and he'll fight his war alone.",
-    "string": "让米拉克失去他的那些奴仆，他就只能孤军奋战了。",
+    "string": "只要夺走米拉克的奴仆，他就只能一个人打这场仗了。",
     "status": "TranslationComplete",
     "form_id": "0500085B|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -676,7 +676,7 @@
   },
   {
     "original": "If Miraak had built his force in silence, he would've crushed any army when he returned to Skyrim. Subtlety... That's what most men never understand.",
-    "string": "如果米拉克当初悄悄积蓄力量，他回到天际时就能摧毁任何军队。不露声色……那是大多数人永远学不会的。",
+    "string": "如果米拉克当初悄悄积蓄力量，他回到天际时就能摧毁任何军队。懂得低调隐忍……这是大多数人永远无法理解的。",
     "status": "TranslationComplete",
     "form_id": "0500085C|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -685,7 +685,7 @@
   },
   {
     "original": "Be cautious as you bargain with Hermaeus Mora. The Daedra offer many boons, but it's never without a price - in most cases, one you can't part with.",
-    "string": "与赫麦尤斯·莫拉做交易时要小心。迪德拉会提供许多恩赐，但从不白给——多数时候，代价是你舍不得交出去的东西。",
+    "string": "和赫麦尤斯·莫拉做交易的时候一定要小心。迪德拉会给很多好处，但从来都不是白给的——大多数时候，那个代价是你根本舍不得付出的。",
     "status": "TranslationComplete",
     "form_id": "0500085E|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -694,7 +694,7 @@
   },
   {
     "original": "Hermaeus Mora has granted you the means to destroy Miraak. So slay him and secure your future.",
-    "string": "赫麦尤斯·莫拉已经赋予了你消灭米拉克的手段。那就杀了他，把你的未来握在手里。",
+    "string": "赫麦尤斯·莫拉已经把消灭米拉克的方法交给了你。那就杀了他，为自己保住未来吧。",
     "status": "TranslationComplete",
     "form_id": "0500085F|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -703,7 +703,7 @@
   },
   {
     "original": "Whatever's at work here is above mere necromancy. The magic that animates these ash spawn is tied to this very land - even to the Red Mountain.",
-    "string": "这里发生的事情绝不仅仅是死灵法术那么简单。让这些灰烬怪活动的魔法与这片土地息息相关，甚至与红山都有关联。",
+    "string": "这里起作用的力量可不只是普通的死灵法术那么简单。驱动这些灰烬怪的魔法与这片土地紧密相连，甚至直通红山。",
     "status": "TranslationComplete",
     "form_id": "05000864|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -712,7 +712,7 @@
   },
   {
     "original": "Assassination, family feud, and court intrigues... It's almost as if I were still the maiden who had just wed Harkon.",
-    "string": "暗杀、家族纷争、宫廷阴谋……这感觉就像我还是那个刚嫁给哈孔的少女。",
+    "string": "暗杀、家族纷争、宫廷阴谋……简直让我觉得自己还像当年刚和哈孔结婚的少女一样。",
     "status": "TranslationComplete",
     "form_id": "05000862|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -721,7 +721,7 @@
   },
   {
     "original": "Harkon used to own a mine not far from the Castle. But the miners dug too greedily, and awoke something that should've been left to rot.",
-    "string": "哈孔以前在离城堡不远的地方拥有一处矿场。但矿工们挖得太贪婪了，惊醒了某种本该永远烂在地底的东西。",
+    "string": "哈孔以前在离城堡不远的地方拥有一处矿场。但矿工们挖得太贪心了，惊醒了某个本该烂在地底下的东西。",
     "status": "TranslationComplete",
     "form_id": "05000902|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -730,7 +730,7 @@
   },
   {
     "original": "I will always mourn that Serana chose a different path... but with or without the Blood, she remains my flesh and bone. That, nothing can change.",
-    "string": "我永远都会为瑟拉娜选择了另一条路而感到伤感……但无论她体内是否还流淌着吸血鬼血脉，她永远都是我的亲骨肉。这一点，谁也改变不了。",
+    "string": "我始终会为瑟拉娜选择了不同的道路而难过……但无论她体内是否还流淌着吸血鬼血脉，她始终是我的亲生骨肉。这一点，什么都改变不了。",
     "status": "TranslationComplete",
     "form_id": "05000903|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -739,7 +739,7 @@
   },
   {
     "original": "Caves like this used to be Serana's favorite playground. Her 'little adventures', she called them... If only she never outgrew it.",
-    "string": "像这样的洞穴曾是瑟拉娜最喜欢的游乐场。她管这叫她的“小冒险”……要是她永远长不大就好了。",
+    "string": "像这样的洞穴以前可是瑟拉娜最喜欢的游乐场。她管这叫她的“小冒险”……要是她永远没长大就好了。",
     "status": "TranslationComplete",
     "form_id": "05000863|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -748,7 +748,7 @@
   },
   {
     "original": "Once, this castle belonged to a coven of Arkay... When Harkon and I painted the priests' blood over its walls, so marked our dominance over it.",
-    "string": "曾经，这座城堡属于一个阿尔凯的女巫团……当哈孔和我在其墙壁上涂满祭司的鲜血时，便宣告了我们对这里的统治。",
+    "string": "这座城堡以前属于一个信奉阿尔凯的教团……当哈孔和我用那些祭司的鲜血涂满城墙时，也就宣告了我们对这里的统治。",
     "status": "TranslationComplete",
     "form_id": "05000858|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -757,7 +757,7 @@
   },
   {
     "original": "These halls house many old secrets. Not even I can claim to know all of them.",
-    "string": "这些大厅里藏着不少古老的秘密，就连我也不敢说自己全都知道。",
+    "string": "这些大厅里藏着许多古老的秘密。就连我也不敢说自己全都知道。",
     "status": "TranslationComplete",
     "form_id": "050008EE|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -766,7 +766,7 @@
   },
   {
     "original": "With Alduin's downfall, I wonder how many on Nirn can still challenge your dominance?",
-    "string": "随着奥杜因败亡，我很好奇奈恩上还有多少人能挑战你的统治地位？",
+    "string": "随着奥杜因倒下，我很好奇奈恩上还有多少人能挑战你的统治地位？",
     "status": "TranslationComplete",
     "form_id": "05000850|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -775,7 +775,7 @@
   },
   {
     "original": "The Volkihar once sent many to seek the Black Books' power, but few returned to the court. Trace your steps well, lest you lose your way home.",
-    "string": "沃基哈尔曾经派许多人去寻找黑暗经书的力量，但极少有人能回到宫廷。走好你的每一步，免得迷失归途。",
+    "string": "沃基哈尔氏族曾经派了不少人去寻找黑暗经书的力量，但最后能回到宫廷里的寥寥无几。记清你走过的每一步，免得找不到回家的路。",
     "status": "TranslationComplete",
     "form_id": "0500085D|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -784,7 +784,7 @@
   },
   {
     "original": "Miraak is dethroned, and the whispers of this land have turned silent.",
-    "string": "米拉克的统治已成过往，这片土地上的低语也随之沉寂。",
+    "string": "米拉克的统治已成过往，这片土地上的低语也安静了下来。",
     "status": "TranslationComplete",
     "form_id": "05000800|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -793,7 +793,7 @@
   },
   {
     "original": "So, you made Miraak your thrall? I doubt even Harkon dared attempt such a feat. But then... he was no match to you either way.",
-    "string": "所以，你把米拉克变成了你的奴仆？我怀疑就连哈孔都不敢尝试这样的壮举。不过话说回来……反正他也不是你的对手。",
+    "string": "所以，你把米拉克变成了你的奴仆？我怀疑就连哈孔都不敢尝试这种壮举。不过话说回来……他本来也不是你的对手。",
     "status": "TranslationComplete",
     "form_id": "05000861|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -802,7 +802,7 @@
   },
   {
     "original": "Business is thriving in Raven Rock. Let's hope the next ship doesn't bring more trouble than trade.",
-    "string": "鸦石镇的商业蒸蒸日上。希望下一艘船带来的麻烦不要比贸易更多。",
+    "string": "鸦石镇的商业蒸蒸日上。希望下一艘船带来的不是比货物更多的麻烦。",
     "status": "TranslationComplete",
     "form_id": "05000860|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -811,7 +811,7 @@
   },
   {
     "original": "I sense old magic beneath the soil. Deep wounds, mindless betrayal... And none are ever forgiven.",
-    "string": "我能感觉到泥土之下古老的魔法。深深的创伤、盲目的背叛……没有一样得到过宽恕。",
+    "string": "我能感觉到泥土底下埋着古老的魔法。深深的创伤、盲目的背叛……没有一样得到过宽恕。",
     "status": "TranslationComplete",
     "form_id": "05000865|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -820,7 +820,7 @@
   },
   {
     "original": "I remember fighting the Companions in Jorrvaskr. Those warriors fought with such honor and vigor... It's a shame things had to end that way.",
-    "string": "我还记得在月瓦斯卡与战友团交战的情景。那些战士战斗时充满荣誉与活力……可惜最终落得那样的结局。",
+    "string": "我还记得在月瓦斯卡和战友团交手的经历。那些战士战斗时充满荣誉与活力……可惜最终落得那样的结局。",
     "status": "TranslationComplete",
     "form_id": "05000869|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -829,7 +829,7 @@
   },
   {
     "original": "Harkon laid waste to Whiterun many times... Yet the Companions always bounced back stronger.",
-    "string": "哈孔曾多次重创白漫城……但战友团每次都会以更强悍的姿态重新站起来。",
+    "string": "哈孔曾多次重创白漫城……战友团总能重新振作起来，而且变得更强。",
     "status": "TranslationComplete",
     "form_id": "0500081F|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -838,7 +838,7 @@
   },
   {
     "original": "I saw dozens of Harbingers rise and fall back in Harkon's days. You've earned this position, now let's try to help you last.",
-    "string": "在哈孔的时代，我见证了数十位先驱的兴衰。这个位置你当之无愧，往后就让我们帮你坐得长久些。",
+    "string": "在哈孔的时代，我见过几十位先驱起起伏伏。这个位置是你凭本事挣来的，现在我们就想办法帮你坐稳它吧。",
     "status": "TranslationComplete",
     "form_id": "05000834|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -847,7 +847,7 @@
   },
   {
     "original": "Winterhold's College existed long before Ysgramor's time. Kings rise and fall, cities ruined and rebuilt - but magic will always stay true.",
-    "string": "冬堡学院早在伊斯格拉默的时代之前就已经存在了。君王兴衰更迭，城市化为废墟又重建，但唯有魔法永不褪色。",
+    "string": "冬堡学院早在伊斯格拉默的时代之前就已经存在了。国王有起有落，城市毁了又建，但魔法永远不会改变。",
     "status": "TranslationComplete",
     "form_id": "05000820|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -856,7 +856,7 @@
   },
   {
     "original": "Seeing the quality of College education nowadays, I'm not one bit regretful that I taught Serana at home.",
-    "string": "看到现在学院的教学水平，我一点也不后悔当年是在家里亲自教导瑟拉娜。",
+    "string": "看到现在学院的教学水平，我一点也不后悔当初在家里亲自教瑟拉娜。",
     "status": "TranslationComplete",
     "form_id": "050008EF|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -865,7 +865,7 @@
   },
   {
     "original": "A simple elf was enough to cause all the upheaval in Winterhold. Had Harkon chosen to invade this town, they'd be wiped out in an instance.",
-    "string": "一个区区精灵就足以在冬堡引发整场动乱。要是哈孔当初选择入侵这座城镇，他们瞬间就会被全灭。",
+    "string": "区区一个精灵就足以在冬堡掀起这么大的动荡。要是当年哈孔决定入侵这座城镇，他们瞬间就会被灭掉。",
     "status": "TranslationComplete",
     "form_id": "05000835|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -874,7 +874,7 @@
   },
   {
     "original": "Back in my time, the Morag Tong were the very symbol of terror. I see the Dark Brotherhood has managed to live up to its predecessor's reputation.",
-    "string": "在我那个时代，莫拉格堂就是恐惧的代名词。看来黑暗兄弟会倒也没辱没它前身的名头。",
+    "string": "在我那个时代，莫拉格堂简直就是恐怖的代名词。看来黑暗兄弟会总算没辜负前辈的名声。",
     "status": "TranslationComplete",
     "form_id": "05000821|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -883,7 +883,7 @@
   },
   {
     "original": "An Emperor dies, an Emperor rises. Things like this have gone on for millennia - when the mourning turns silent... It will be the drums of war.",
-    "string": "一位皇帝死了，又一位皇帝登基。这种事已经持续了数千年。当哀悼归于寂静……那便是战鼓敲响之时。",
+    "string": "一个皇帝死了，另一个皇帝继位。这种事已经上演了几千年，当哀悼归于沉寂……战鼓就会敲响。",
     "status": "TranslationComplete",
     "form_id": "05000836|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -892,7 +892,7 @@
   },
   {
     "original": "A guild of thieves is about the most absurd thing I've heard. But then, we used to flog thieves to death in Skyrim...",
-    "string": "盗贼居然还能拉帮结派成立公会，这简直是我听过最荒唐的事。不过话说回来，以前我们在天际可是会把盗贼活活鞭笞致死的……",
+    "string": "盗贼居然还组了个公会，这大概是我听过最荒唐的事了。不过话说回来，过去我们在天际都是直接把盗贼活活抽死的……",
     "status": "TranslationComplete",
     "form_id": "05000822|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -901,7 +901,7 @@
   },
   {
     "original": "You lead this band of thieves now? Take care the Jarls don't have a sudden fascination for the old Nords' form of justice.",
-    "string": "你现在统领这帮盗贼了？小心领主们突然对古诺德人的审判方式产生兴趣。",
+    "string": "你现在是这些盗贼的首领了？小心领主们哪天突然对古代诺德人的惩戒方式产生了兴趣。",
     "status": "TranslationComplete",
     "form_id": "05000837|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -910,7 +910,7 @@
   },
   {
     "original": "Harkon once waged wars against Whiterun. The entire White River turned red... and still the city stood strong.",
-    "string": "哈孔曾经对白漫城发动过战争。整条白河都染成了红色……但这座城市依然屹立不倒。",
+    "string": "哈孔曾经对白漫城发动过战争。整条白河都被染红了……可这座城市依然屹立不倒。",
     "status": "TranslationComplete",
     "form_id": "05000868|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -919,7 +919,7 @@
   },
   {
     "original": "It's a welcoming change to be a guest in Whiterun, rather than an invader.",
-    "string": "能作为客人而不是入侵者来到白漫城，这种转变挺让人惬意的。",
+    "string": "能作为客人而不是入侵者来到白漫城，这倒是个令人愉快的转变。",
     "status": "TranslationComplete",
     "form_id": "0500086A|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -928,7 +928,7 @@
   },
   {
     "original": "Whiterun prides itself on honor and tradition. It's easy to observe why.",
-    "string": "白漫城以荣誉和传统为傲。其中的缘由很容易看出来。",
+    "string": "白漫城以荣誉和传统为傲。这里面的原因一眼就能看出来。",
     "status": "TranslationComplete",
     "form_id": "0500086B|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -937,7 +937,7 @@
   },
   {
     "original": "Solitude was already a great city back in my time. It seems it has only grown grander since then.",
-    "string": "独孤城在我那个时代就已是一座雄伟的城市，现在看来它比当年更加壮丽了。",
+    "string": "在我那个时代，独孤城就已经是座很气派的大城市了。看来打那以后，它变得更宏伟了。",
     "status": "TranslationComplete",
     "form_id": "0500086D|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -946,7 +946,7 @@
   },
   {
     "original": "I remember hunting for thralls in Solitude. Hardly an enjoyable exercise... but necessary for the court regardless.",
-    "string": "我还记得在独孤城搜寻奴仆的日子。这绝不是什么让人愉快的差事……可对宫廷来说却必不可少。",
+    "string": "记得以前在独孤城物色奴仆的日子。这算不上什么愉快的差事……但无论如何，宫廷总归需要人手。",
     "status": "TranslationComplete",
     "form_id": "0500086E|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -955,7 +955,7 @@
   },
   {
     "original": "Harkon once ruled from Solitude before making the castle his permanent home. A grandiose capital for an abyssal pride.",
-    "string": "哈孔曾以独孤城为都实行统治，后来才把城堡当作永久的居所。宏伟的都城，正配他那深不见底的傲慢。",
+    "string": "在把城堡当作永久居所之前，哈孔曾以独孤城为据点发号施令。宏伟的都城，正好配得上他那深不见底的傲慢。",
     "status": "TranslationComplete",
     "form_id": "0500086F|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -964,7 +964,7 @@
   },
   {
     "original": "I remember hearing the Falmer's screams from within these walls. They're so much quieter nowadays... Age does close some wounds, I guess.",
-    "string": "我还记得在这些城墙里听到伐莫惨叫的声音。现在他们安静多了……看来岁月确实能愈合一些伤口。",
+    "string": "我还记得以前在这些城墙里听到伐莫的惨叫声。现在他们安静多了……看来时间确实能抚平一些伤口。",
     "status": "TranslationComplete",
     "form_id": "05000871|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -973,7 +973,7 @@
   },
   {
     "original": "The Nords of the east never cared much for the west. You might think this civil war to be a new hatred, but I see only old scars and inherited rage.",
-    "string": "东部的诺德人从来都瞧不上西部。你也许以为这场内战是一场新仇，但在我眼里，这不过是旧日的伤疤与世代继承的怒火。",
+    "string": "东部的诺德人从来就不太待见西部人。你或许以为这场内战源于新仇，但在我看来，这不过是陈年旧伤和代代相传的怒火。",
     "status": "TranslationComplete",
     "form_id": "05000872|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -982,7 +982,7 @@
   },
   {
     "original": "I remember watching Windhelm's ships set sail when I was young. Before Molag Bal... Before Harkon. Gods, I miss the winds then.",
-    "string": "我还记得年轻时看着风舵城的船只扬帆起航的情景。那是在遇上莫拉格·巴尔之前……在结识哈孔之前。神啊，我真怀念那时的风。",
+    "string": "我记得年轻时看着风舵城的船只扬帆起航的样子。那是在莫拉格·巴尔之前……在哈孔之前。神啊，我真怀念那时候的风。",
     "status": "TranslationComplete",
     "form_id": "05000873|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -991,7 +991,7 @@
   },
   {
     "original": "Riften's sewers bring back memories of the vile nest beneath Castle Volkihar. They haven't cleaned those in centuries, I reckon.",
-    "string": "裂谷城的下水道让我想起了沃基哈尔城堡下方那个恶心的巢穴。我猜他们几百年都没清理过那里了。",
+    "string": "裂谷城的下水道让我想起了沃基哈尔城堡底下那个肮脏的巢穴。我估计，这些下水道已经好几个世纪没清理过了。",
     "status": "TranslationComplete",
     "form_id": "05000875|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1000,7 +1000,7 @@
   },
   {
     "original": "The little rats move in this city as if it's their hole.",
-    "string": "城里的小老鼠到处乱窜，就好像整座城市都是它们的地洞一样。",
+    "string": "这些小老鼠在这座城里钻来钻去，简直把这里当成自家老窝了。",
     "status": "TranslationComplete",
     "form_id": "05000876|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1009,7 +1009,7 @@
   },
   {
     "original": "Harkon never cared for the Rift. Something about the trees' color has always irked him... For which, I adore them.",
-    "string": "哈孔向来不喜欢裂痕领。这里的树木颜色总让他心烦……正因如此，我格外喜欢它们。",
+    "string": "哈孔从来就不喜欢裂痕领。这里的树木颜色总让他心烦……正因如此，我格外喜欢它们。",
     "status": "TranslationComplete",
     "form_id": "05000877|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1018,7 +1018,7 @@
   },
   {
     "original": "I remember having thralls mine in Markarth's quarry for the gargoyles. Exposure to the silver eventually broke our hold on them, and they rebelled.",
-    "string": "我记得曾让奴仆在马卡斯城的采石场里为石像鬼开采石料。接触银矿最终打破了我们对他们的控制，他们便反叛了。",
+    "string": "我还记得以前派奴仆去马卡斯城的采石场采石，用来制作石像鬼。长期接触白银最终打破了我们对他们的控制，于是他们反叛了。",
     "status": "TranslationComplete",
     "form_id": "0500087B|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1027,7 +1027,7 @@
   },
   {
     "original": "During Harkon's reign, the Reach was a land of trouble and bloodshed. If you think the Silver-Bloods were cruel, you have no idea what cruelty is.",
-    "string": "在哈孔统治时期，瑞驰是一片动荡与流血之地。如果你觉得银血家族残酷，那你根本不知道真正的残酷是什么样。",
+    "string": "在哈孔统治时期，瑞驰领是一片动荡与血腥的土地。如果你觉得银血家族算残忍，那你压根不知道什么才叫真正的残忍。",
     "status": "TranslationComplete",
     "form_id": "0500087C|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1036,7 +1036,7 @@
   },
   {
     "original": "In Harkon's time, Markarth was made a sanctuary for Molag Bal's spawn. I see the Lord of Brutality's power hasn't waned in this city.",
-    "string": "在哈孔的时代，马卡斯城成了莫拉格·巴尔爪牙的庇护所。我看这位残暴之主的力量在这座城里并未减弱。",
+    "string": "在哈孔的时代，马卡斯城被改造成了一座供莫拉格·巴尔爪牙藏身的庇护所。看来那位残暴之主在这座城市里的力量还没有减弱。",
     "status": "TranslationComplete",
     "form_id": "0500087D|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1045,7 +1045,7 @@
   },
   {
     "original": "My ancestors built Dragon Bridge to connect lands and peoples. Centuries later, my husband used this very bridge to transport undead and monsters.",
-    "string": "我的先祖建造了龙桥，以此连通大地与不同的人民。几个世纪后，我的丈夫却用同一座桥来运送亡灵和怪物。",
+    "string": "我的先祖建造了龙桥，原本是为了把各地与各族人民连接起来。几个世纪后，我的丈夫却用这同一座桥来运送亡灵和怪物。",
     "status": "TranslationComplete",
     "form_id": "05000883|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1054,7 +1054,7 @@
   },
   {
     "original": "When I was a maiden, I loathed these hamlets and craved the court's luxury. A grand palace for a gifted sorceress... Be careful what you wish for.",
-    "string": "在我还是个少女时，我厌恶这些偏僻村落，渴望宫廷的奢华生活。一座宏伟的宫殿，配上一位才华横溢的女法师……真是应了那句“小心你的愿望成真”。",
+    "string": "年轻的时候，我厌恶这些小村庄，一心向往宫廷的奢华。一位天赋异禀的女法师配上一座宏伟的宫殿……真是得小心自己许下的愿望。",
     "status": "TranslationComplete",
     "form_id": "05000884|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1063,7 +1063,7 @@
   },
   {
     "original": "Even at the height of Clan Volkihar's power, the Greybeards were the one force they dared not challenge.",
-    "string": "哪怕是在沃基哈尔氏族势力的鼎盛时期，灰胡子也是他们唯一不敢挑衅的力量。",
+    "string": "哪怕是在沃基哈尔氏族势力的鼎盛时期，灰胡子也是他们唯一不敢招惹的力量。",
     "status": "TranslationComplete",
     "form_id": "05000885|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1072,7 +1072,7 @@
   },
   {
     "original": "These Thalmor seem to think they are the masters of all. Perhaps I should grace them with a display of actual power.",
-    "string": "这些梭默似乎自以为能掌控一切。也许我该让他们见识一下什么才是真正的力量。",
+    "string": "这些梭默好像觉得自己能主宰一切。也许我该大发慈悲，给他们展示一下什么叫真正的力量。",
     "status": "TranslationComplete",
     "form_id": "05000886|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1081,7 +1081,7 @@
   },
   {
     "original": "Solstheim used to be a lovely place with all the strange flora. I suppose good things never last in Tamriel.",
-    "string": "索瑟海姆曾经是个很不错的地方，长满了各种奇特的花草。我想泰姆瑞尔的美好事物从来都长久不了。",
+    "string": "索瑟海姆曾经是个很不错的地方，长满了各种奇特的植物。我想泰姆瑞尔的美好事物从来都长久不了。",
     "status": "TranslationComplete",
     "form_id": "05000887|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1090,7 +1090,7 @@
   },
   {
     "original": "Clan Volkihar's domain stretched far, but it never reached Solstheim. There weren't many prey, after all.",
-    "string": "沃基哈尔氏族的势力范围辽阔，但从未延伸到索瑟海姆。毕竟那里没有多少猎物。",
+    "string": "沃基哈尔氏族的势力范围虽然很广，但从来没延伸到索瑟海姆。毕竟，这里也没多少猎物。",
     "status": "TranslationComplete",
     "form_id": "05000888|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1099,7 +1099,7 @@
   },
   {
     "original": "Being so far removed from Castle Volkihar... There's a strange comfort here, even with all the hostilities on this island.",
-    "string": "离沃基哈尔城堡如此遥远……尽管这座岛上危机四伏，这里却有一种奇特的安心感。",
+    "string": "离沃基哈尔城堡这么远……哪怕这座岛上到处充满敌意，我在这里却莫名感到一种宽慰。",
     "status": "TranslationComplete",
     "form_id": "05000889|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1108,7 +1108,7 @@
   },
   {
     "original": "I once promised Serana to bring her somewhere exotic and fascinating. Well... I never said when.",
-    "string": "我曾答应瑟拉娜，要带她去个充满异域风情又迷人的地方。嗯……我可从没说过是什么时候。",
+    "string": "我以前答应过瑟拉娜，要带她去个充满异域风情又有意思的地方。好吧……我可没说过什么时候去。",
     "status": "TranslationComplete",
     "form_id": "0500088A|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1117,7 +1117,7 @@
   },
   {
     "original": "Solstheim was a strange land then, and it has only gotten stranger now that the Dunmer are here.",
-    "string": "当年的索瑟海姆本就是个古怪的地方，现在丹莫来了，它就愈发古怪了。",
+    "string": "索瑟海姆以前就是片古怪的土地，现在丹莫来了，这里变得更古怪了。",
     "status": "TranslationComplete",
     "form_id": "0500088F|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1126,7 +1126,7 @@
   },
   {
     "original": "I've heard that the Dunmer's Sujamma is particularly rough to drink. Good thing I can't taste any of it, given my 'condition'.",
-    "string": "我听说丹莫的苏贾玛特别烈。好在以我这“身体状况”，什么味道都尝不出来。",
+    "string": "我听说丹莫的苏贾玛特别烈。好在以我现在的“状况”，根本尝不出任何味道。",
     "status": "TranslationComplete",
     "form_id": "0500088C|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1135,7 +1135,7 @@
   },
   {
     "original": "It's almost sad to hear that the Dunmer consider this a city.",
-    "string": "听说丹莫居然把这种地方当成一座城，真让人觉得有点可悲。",
+    "string": "听说丹莫管这地方叫“城市”，真是让人有点替他们难过。",
     "status": "TranslationComplete",
     "form_id": "050008F0|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1144,7 +1144,7 @@
   },
   {
     "original": "With all this ash blowing in our faces, I doubt I even need to maintain this facade. We all wear the same shade of grey out here.",
-    "string": "漫天灰烬扑面而来，我看我甚至都没必要再维持这副伪装了。这地方灰得人人都成了同一种颜色。",
+    "string": "漫天灰烬扑面而来，我怀疑自己压根没必要维持这副伪装了。这地方灰得人人都成了同一种颜色。",
     "status": "TranslationComplete",
     "form_id": "0500088D|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1153,7 +1153,7 @@
   },
   {
     "original": "Mushroom houses? How fascinating... I wonder how much of this is alchemy, and how much is magic.",
-    "string": "蘑菇房子？真有意思……我很好奇这里面有多少是炼金术的产物，又有多少是魔法造就的。",
+    "string": "蘑菇房子？真有意思……我很好奇这里面有多少是炼金术的功劳，又有多少靠的是魔法。",
     "status": "TranslationComplete",
     "form_id": "05000890|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1171,7 +1171,7 @@
   },
   {
     "original": "It's a pity Serana never wanted to master the art of enthrallment. Bandits can make quite the delightful toys.",
-    "string": "可惜瑟拉娜从没想学奴役之术。强盗其实能当相当有趣的玩具。",
+    "string": "可惜瑟拉娜从来不想学会奴役术。强盗其实能变成相当有趣的玩具。",
     "status": "TranslationComplete",
     "form_id": "05000893|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1180,7 +1180,7 @@
   },
   {
     "original": "I once killed bandits for sports before I took the Blood. After I received the gift... I discovered many more ways to deal with these fools.",
-    "string": "在接受吸血鬼血脉之前，我曾把猎杀强盗当成消遣。而在接受这份恩赐之后……我发现了更多收拾这些蠢货的方法。",
+    "string": "在接受吸血鬼血脉之前，我曾把猎杀强盗当成消遣。等我得到那份恩赐之后……我又发现了好多收拾这些蠢货的新花样。",
     "status": "TranslationComplete",
     "form_id": "05000894|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1189,7 +1189,7 @@
   },
   {
     "original": "Clan Volkihar once held a grand sacrifice to Molag Bal. A dozen Reachmen clans, drowned in blood and fright... Just for a sliver for his grace.",
-    "string": "沃基哈尔氏族曾经向莫拉格·巴尔举行过一场盛大的献祭。十几个瑞驰人氏族被淹没在鲜血与恐惧之中……仅仅为了求得他微不足道的一丝恩典。",
+    "string": "沃基哈尔氏族曾经向莫拉格·巴尔举行过一场盛大的献祭。十几个瑞驰人氏族被淹没在鲜血和恐惧里……只为了换取他的一丝恩宠。",
     "status": "TranslationComplete",
     "form_id": "05000896|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1198,7 +1198,7 @@
   },
   {
     "original": "The Reachmen consider Molag Bal a god of trials. But the Father of Brutality does not test... He takes what he wants whenever he please.",
-    "string": "瑞驰人把莫拉格·巴尔当作考验之神。可这位残暴之父从不考验谁……他想要的，随时都会夺走。",
+    "string": "瑞驰人把莫拉格·巴尔当成考验之神。但这位残暴之父从不考验谁……他想什么时候抢走什么，就直接拿走。",
     "status": "TranslationComplete",
     "form_id": "05000897|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1207,7 +1207,7 @@
   },
   {
     "original": "In my time, the Reachmen defied the Volkihar and ended up as cattle. It seems they never grew much after all these centuries.",
-    "string": "在我的时代，瑞驰人胆敢违抗沃基哈尔，结果沦为了牲口。看来历经这么多个世纪，他们一点长进都没有。",
+    "string": "在我那个时代，瑞驰人反抗沃基哈尔氏族，下场就是沦为牲口。看来过了这么多个世纪，他们还是没什么长进。",
     "status": "TranslationComplete",
     "form_id": "05000898|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1216,7 +1216,7 @@
   },
   {
     "original": "I've never had much love for the Dwemer. Magic and blood are the true powers of our world, yet they worshiped robots and steel.",
-    "string": "我向来对锻莫没什么好感。魔法和鲜血才是我们这个世界真正的力量，可他们却崇拜机械和钢铁。",
+    "string": "我从来就不怎么喜欢锻莫。魔法和鲜血才是我们这个世界真正的力量，可他们却崇拜机械和钢铁。",
     "status": "TranslationComplete",
     "form_id": "0500089A|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1225,7 +1225,7 @@
   },
   {
     "original": "The Dwemer dug all these grand cities, but in the end, they were the best in digging their graves.",
-    "string": "锻莫挖出了这些宏伟的地下城市，可到头来，他们最擅长的还是给自己挖坟。",
+    "string": "锻莫挖出了这么多宏伟的城市，可到头来，他们最擅长的还是给自己挖坟墓。",
     "status": "TranslationComplete",
     "form_id": "0500089B|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1234,7 +1234,7 @@
   },
   {
     "original": "We vampires drive the gargoyles with blood magic, while the Dwemer fueled their machines with soul gems. Both execute their tasks well.",
-    "string": "我们吸血鬼以血魔法驱使石像鬼，锻莫则用灵魂石给机械供能。两者各尽其职。",
+    "string": "我们吸血鬼用血魔法驱使石像鬼，而锻莫用灵魂石驱动他们的机械。两者都能很好地完成任务。",
     "status": "TranslationComplete",
     "form_id": "0500089C|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1243,7 +1243,7 @@
   },
   {
     "original": "The Falmer had long fallen when I was born. But I often wondered what power their kingdom once held.",
-    "string": "在我出生时，伐莫早就已经没落了。但我常常好奇他们的王国曾经拥有过怎样的力量。",
+    "string": "我出生的时候，伐莫早就衰落了。但我常常好奇他们的王国曾经拥有过怎样的力量。",
     "status": "TranslationComplete",
     "form_id": "0500089E|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1252,7 +1252,7 @@
   },
   {
     "original": "Ironic to think the Falmer had the knowledge to blot the sun, yet most of them are barely above beasts nowadays.",
-    "string": "想想真是讽刺，伐莫曾经掌握着遮蔽太阳的知识，现在他们中的绝大多数却几乎与野兽无异。",
+    "string": "想想还真讽刺，伐莫曾经拥有遮蔽太阳的知识，现在他们大多却几乎和野兽没什么两样了。",
     "status": "TranslationComplete",
     "form_id": "0500089F|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1261,7 +1261,7 @@
   },
   {
     "original": "The Falmer exist like wretches, writhing in the dark and guarded by stinking beasts. Just like the mongrels who descended from our Blood, I'd say.",
-    "string": "伐莫活得像一群可怜虫，在黑暗中蜷曲挣扎，身旁围着发臭的野兽。要我说，这就像那些继承了我们血脉的下等杂种吸血鬼一样。",
+    "string": "伐莫活得像一群可怜虫，在黑暗中挣扎扭动，由发臭的野兽守卫着。要我说，就跟那些源自我们血脉的杂种一个样。",
     "status": "TranslationComplete",
     "form_id": "050008A0|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1270,7 +1270,7 @@
   },
   {
     "original": "There are supreme undead like the Volkihar, then there are mindless corpses like the Draugr.",
-    "string": "既有像沃基哈尔这样至高无上的不死者，也有像尸鬼这种毫无心智的行尸走肉。",
+    "string": "有像沃基哈尔这样至高无上的亡灵，也有像尸鬼这样毫无心智的行尸走肉。",
     "status": "TranslationComplete",
     "form_id": "050008A2|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1279,7 +1279,7 @@
   },
   {
     "original": "We once used the Draugr as fodders in our wars against Whiterun. Terrible soldiers, but they fulfill their purposes.",
-    "string": "我们在与白漫城交战时，曾用尸鬼来当炮灰。虽然作为士兵差劲得很，但确实派上了用场。",
+    "string": "当年攻打白漫城的时候，我们曾把尸鬼当炮灰用。他们当士兵实在糟糕透顶，但好歹起到了该有的作用。",
     "status": "TranslationComplete",
     "form_id": "050008A3|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1288,7 +1288,7 @@
   },
   {
     "original": "The Draugr have always existed. Is their existence an unholy bargain? Or a curse from the gods? Perhaps some secrets are best left forgotten.",
-    "string": "尸鬼一直都存在。它们的存在是一场邪恶的交易？还是来自神灵的诅咒？也许有些秘密最好还是永远被遗忘。",
+    "string": "尸鬼一直都存在。它们的存在究竟是一场邪恶的交易，还是来自诸神的诅咒？也许有些秘密还是彻底遗忘掉比较好。",
     "status": "TranslationComplete",
     "form_id": "050008A4|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1297,7 +1297,7 @@
   },
   {
     "original": "The magelings here waive their hands and pretend to understand the arcane. Maybe I'll show them my understanding instead.",
-    "string": "这里的小法师们挥挥手，就装出一副精通奥术的样子。也许我该让他们见识见识我的理解。",
+    "string": "这里的小法师挥挥手就装作自己懂奥术了。也许我该让他们见识一下，什么才叫真正的理解。",
     "status": "TranslationComplete",
     "form_id": "050008A6|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1306,7 +1306,7 @@
   },
   {
     "original": "Magic has many faces. Clearly, these magelings saw one of them and thought themselves experts.",
-    "string": "魔法千变万化。显然，这些小法师只看到了其中一面就自以为是专家了。",
+    "string": "魔法有很多面。显然，这些小法师只见过了其中一面就以为自己是专家了。",
     "status": "TranslationComplete",
     "form_id": "050008A7|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1315,7 +1315,7 @@
   },
   {
     "original": "Clan Volkihar seldom enthralled mages. Tame their arrogance, and their thunder is reduced into a tiny spark; untamed, and they fight back eventually.",
-    "string": "沃基哈尔氏族很少奴役法师。若是压制了他们的傲气，他们的雷霆便只剩一点火星；可若不压制，他们迟早会反抗。",
+    "string": "沃基哈尔氏族很少奴役法师。要是驯服了他们的傲慢，他们的雷霆就会沦为微弱的火花；要是不驯服，他们迟早会反抗。",
     "status": "TranslationComplete",
     "form_id": "050008A8|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1324,7 +1324,7 @@
   },
   {
     "original": "We Vampire Lords call these feral beasts 'mongrels'. There's hardly a more fitting term to coat them.",
-    "string": "我们吸血鬼领主把这些野兽叫作“杂种”。恐怕找不出比这更贴切的词来称呼它们了。",
+    "string": "我们吸血鬼领主把这些野性难驯的怪物称作“杂种”。恐怕再也找不到比这更贴切的称呼了。",
     "status": "TranslationComplete",
     "form_id": "050008B0|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1333,7 +1333,7 @@
   },
   {
     "original": "A Vampire Lord uses his hunger as weapon, yet a mongrel can only watch himself wither helplessly.",
-    "string": "吸血鬼领主能把饥渴化作武器，而杂种就只能眼睁睁看着自己无助地枯竭。",
+    "string": "吸血鬼领主会把自己的饥渴当成武器，而杂种却只能无助地看着自己日渐枯萎。",
     "status": "TranslationComplete",
     "form_id": "050008B1|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1342,7 +1342,7 @@
   },
   {
     "original": "A beast feeds just to satiate its hunger, but a lord feeds to feel the taste of life and assert his authority.",
-    "string": "野兽进食仅仅是为了填饱肚子，而领主进食是为了品尝生命的滋味、彰显自己的威权。",
+    "string": "野兽进食只是为了填饱肚子，而领主吸血是为了感受生命的滋味并彰显自己的权威。",
     "status": "TranslationComplete",
     "form_id": "050008B2|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1351,7 +1351,7 @@
   },
   {
     "original": "Watch yourself. Durnehviir's kind won't back down easily.",
-    "string": "小心点。杜耐维尔的同类绝不会轻易退缩。",
+    "string": "小心点。杜耐维尔的同类可不会轻易退缩。",
     "status": "TranslationComplete",
     "form_id": "050008AB|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1369,7 +1369,7 @@
   },
   {
     "original": "A dragon's hubris is only matched by my kind's.",
-    "string": "巨龙的傲慢自大，大概只有我族能与之相提并论了。",
+    "string": "巨龙的傲慢，只有我们这一族才比得上。",
     "status": "TranslationComplete",
     "form_id": "050008AD|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1378,7 +1378,7 @@
   },
   {
     "original": "Harkon once raised a horde of giants to lay siege to Whiterun. Even to this day, you can observe the marks those creatures left on its walls.",
-    "string": "哈孔曾经集结过一群巨人去围攻白漫城。哪怕到了今天，你依然能在城墙上看到那些生物留下的痕迹。",
+    "string": "哈孔曾经召集过一大群巨人围攻白漫城。直到今天，你还能在城墙上看到那些怪物留下的痕迹。",
     "status": "TranslationComplete",
     "form_id": "050008AE|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1387,7 +1387,7 @@
   },
   {
     "original": "The giants' simple minds make them easy to manipulate. It's curious how modern Nords don't weaponize these creatures as their ancestors did.",
-    "string": "巨人简单的头脑使他们很容易被操控。奇怪的是，现在的诺德人竟不像先祖那样把这些生物当武器驱使了。",
+    "string": "巨人头脑简单，很容易操控。真奇怪，现代的诺德人怎么不像他们的祖先那样，把这些生物当成武器来用。",
     "status": "TranslationComplete",
     "form_id": "050008AF|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1396,7 +1396,7 @@
   },
   {
     "original": "The rain brings out the soil's smell. A lesser hunter would lose their prey's trace because of that.",
-    "string": "雨水带出了泥土的气味。换作平庸的猎手，恐怕早就因此跟丢猎物的踪迹了。",
+    "string": "雨水带出了泥土的气味。本事差一点的猎手，怕是会因此跟丢猎物的踪迹。",
     "status": "TranslationComplete",
     "form_id": "05000823|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1405,7 +1405,7 @@
   },
   {
     "original": "The rain's sound can be soothing, but more often than not, it's insufferable.",
-    "string": "雨声有时很抚慰人心，但多数时候却让人难以忍受。",
+    "string": "雨声有时确实挺让人放松的，但大多数时候，简直让人受不了。",
     "status": "TranslationComplete",
     "form_id": "05000824|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1414,7 +1414,7 @@
   },
   {
     "original": "Having dwelled in the Soul Cairn for centuries, even the sun seems welcoming nowadays.",
-    "string": "在灵魂石冢困了几个世纪之后，现在就连太阳看起来都显得有些亲切了。",
+    "string": "在灵魂石冢待了好几个世纪，现在连太阳看着都挺亲切的了。",
     "status": "TranslationComplete",
     "form_id": "05000825|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1423,7 +1423,7 @@
   },
   {
     "original": "Say what you will about the sun, at least it's not an infinite purple sky.",
-    "string": "太阳再怎么招人嫌弃，起码头顶没有一片无边无际的紫色天空。",
+    "string": "不管你怎么评价太阳，至少它不是一片无边无际的紫色天空。",
     "status": "TranslationComplete",
     "form_id": "05000826|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1432,7 +1432,7 @@
   },
   {
     "original": "Funny to think the bright thing up there is what my husband spent half his miserable life to fight.",
-    "string": "真是可笑，挂在天上的那个亮堂堂的东西，竟然就是我丈夫大半辈子都在较劲的对手。",
+    "string": "想想还挺好笑的，天上那个亮堂堂的东西，居然是我丈夫花了悲惨的半辈子去对抗的目标。",
     "status": "TranslationComplete",
     "form_id": "050008ED|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1441,7 +1441,7 @@
   },
   {
     "original": "The sun's shrouded today. A little respite from the heat... But the world's grown more similar to the Soul Cairn now.",
-    "string": "今天太阳被遮住了，总算能避一避这热意了……不过这样一来，这个世界反倒越来越像灵魂石冢了。",
+    "string": "今天的太阳被遮住了。总算能稍微避避热气……不过这个世界现在倒变得更像灵魂石冢了。",
     "status": "TranslationComplete",
     "form_id": "05000827|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1450,7 +1450,7 @@
   },
   {
     "original": "Looks like the stars won't show themselves tonight. No matter, less distraction to us.",
-    "string": "看来今晚群星是不会露面了。无所谓，正好少些干扰。",
+    "string": "看来今晚星星是不会露面了。无所谓，正好少些让人分心的东西。",
     "status": "TranslationComplete",
     "form_id": "05000828|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1459,7 +1459,7 @@
   },
   {
     "original": "On nights like this, Harkon and I used to count the stars together... After the Blood, I counted nothing but prey.",
-    "string": "在这样的夜晚，我和哈孔常常一起数星星……血脉蜕变之后，我眼中就只有猎物了。",
+    "string": "在这样的夜晚，哈孔和我以前常常一起数星星……接受血脉之后，我数的就只有猎物了。",
     "status": "TranslationComplete",
     "form_id": "05000829|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1468,7 +1468,7 @@
   },
   {
     "original": "Even after centuries in the Soul Cairn, I still find the dark soothing. At least out here... I have a real sky.",
-    "string": "哪怕在灵魂石冢待了几个世纪，我依然觉得黑夜让人心安。至少在外面……头顶还有一片真正的天空。",
+    "string": "哪怕在灵魂石冢里度过了几个世纪，我依然觉得黑夜让人心安。至少在外面……我头顶是一片真正的天空。",
     "status": "TranslationComplete",
     "form_id": "0500082A|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1477,7 +1477,7 @@
   },
   {
     "original": "Back in the Soul Cairn, the Ideal Masters would occasionally conjure sights like the aurora. A twisted form of it, at least.",
-    "string": "在灵魂石冢时，理想之主偶尔会变出类似极光的景象。至少，是极光被扭曲后的样子。",
+    "string": "以前在灵魂石冢的时候，理想之主偶尔也会变出类似极光的景象。至少，那也算是一种扭曲的极光。",
     "status": "TranslationComplete",
     "form_id": "0500082E|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1486,7 +1486,7 @@
   },
   {
     "original": "I remember the night of Serana's birth... where the sky carassed my soul with the aurora. Serene, beautiful.",
-    "string": "我还记得瑟拉娜出生的那个夜晚……那天夜空用极光轻抚着我的灵魂。宁静而美丽。",
+    "string": "我还记得瑟拉娜出生的那个夜晚……天空用极光轻抚着我的灵魂。宁静，又美丽。",
     "status": "TranslationComplete",
     "form_id": "0500082F|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1495,7 +1495,7 @@
   },
   {
     "original": "Now that Harkon is gone, do you want to come with me and see what's out there?",
-    "string": "既然哈孔已经死了，你愿意跟我一起去看看外面的世界吗？",
+    "string": "既然哈孔已经死了，你想跟我一起出去看看外面的世界吗？",
     "status": "TranslationComplete",
     "form_id": "0500083A|FDE Valerica.esp",
     "type": "DIAL FULL",
@@ -1504,7 +1504,7 @@
   },
   {
     "original": "I admit, I've often wondered what transpired in the world these past centuries - being confined to the Soul Cairn as I was.",
-    "string": "我承认，被困在灵魂石冢的那几百年里，我常常好奇外面的世界到底发生了什么。",
+    "string": "我承认，我一直被困在灵魂石冢里，经常好奇这几个世纪以来外面的世界发生了什么。",
     "status": "TranslationComplete",
     "form_id": "0500083B|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1513,7 +1513,7 @@
   },
   {
     "original": "Indeed, I've traveled with mortals before... But under very different circumstances than what you're proposing.",
-    "string": "确实，我以前也和凡人同行过……不过情况和你的提议完全不同。",
+    "string": "确实，我以前也和凡人同行过……但那时的情况和你现在提议的完全不同。",
     "status": "TranslationComplete",
     "form_id": "0500083D|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1522,7 +1522,7 @@
   },
   {
     "original": "But usually, when I travel with whelps, they take commands from their Blood Matron, not the other way around.",
-    "string": "但通常来说，每当我带着小崽子们出行时，都是他们听从血族主母的命令，而不是反过来。",
+    "string": "不过通常来说，每当我带着小崽子们出行时，都是他们听从血族主母的命令，而不是反过来。",
     "status": "TranslationComplete",
     "form_id": "05000843|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1540,7 +1540,7 @@
   },
   {
     "original": "Well, let's see... Useful thralls, servants on the road, and in some cases livestock - on the nights we didn't feel like hunting, at least.",
-    "string": "嗯，让我想想……能派上用场的奴仆、旅途中的仆从，有时候甚至是牲口……至少在我们懒得出去狩猎的夜晚是这样。",
+    "string": "嗯，我想想……好用的奴仆、路上的仆从，有时候甚至是牲口——至少在我们不想出去狩猎的晚上是这样。",
     "status": "TranslationComplete",
     "form_id": "05000849|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1549,7 +1549,7 @@
   },
   {
     "original": "You are a monster. I can't travel with you.",
-    "string": "你就是个怪物，我不能和你一起同行。",
+    "string": "你就是个怪物，我不能和你同行。",
     "status": "TranslationComplete",
     "form_id": "0500084F|FDE Valerica.esp",
     "type": "DIAL FULL",
@@ -1567,7 +1567,7 @@
   },
   {
     "original": "Well, then run along before this monster makes you her next victim. Harkon underestimated you, but I won't.",
-    "string": "那你就趁这个怪物还没把你当成下一个受害者之前赶紧滚吧。哈孔轻视了你，我可不会。",
+    "string": "那好，赶紧走吧，免得这个怪物让你成为她的下一个受害者。哈孔小看了你，我可不会。",
     "status": "TranslationComplete",
     "form_id": "05000853|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1576,7 +1576,7 @@
   },
   {
     "original": "My daughter is all I have left. Watch her back, or watch your neck.",
-    "string": "我只剩下我女儿了。保护好她，否则小心你自己的脖子。",
+    "string": "女儿是我仅剩的一切。保护好她，不然就小心你的脖子。",
     "status": "TranslationComplete",
     "form_id": "050008DE|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1585,7 +1585,7 @@
   },
   {
     "original": "It's refreshing to see something that's not purple or black.",
-    "string": "能看到紫色或黑色以外的东西真是令人耳目一新。",
+    "string": "能看到不是紫色或黑色的东西，真让人耳目一新。",
     "status": "TranslationComplete",
     "form_id": "050008DF|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1594,7 +1594,7 @@
   },
   {
     "original": "The Castle is still the same stone, but all's different now... All's better.",
-    "string": "城堡的一砖一石都没变，但一切都不同以往了……一切都变好了。",
+    "string": "城堡还是那些石头，但一切都不一样了……一切都变好了。",
     "status": "TranslationComplete",
     "form_id": "050008E0|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1603,7 +1603,7 @@
   },
   {
     "original": "Do you still see mortals as those things?",
-    "string": "你还把凡人当成那些东西吗？",
+    "string": "你现在还是把凡人当成那些东西吗？",
     "status": "TranslationComplete",
     "form_id": "05000854|FDE Valerica.esp",
     "type": "DIAL FULL",
@@ -1612,7 +1612,7 @@
   },
   {
     "original": "Had a mortal not traversed this land, destroyed Harkon, and saved my daughter?",
-    "string": "要不是有个凡人踏遍这片土地、消灭了哈孔并救了我女儿的话？",
+    "string": "要不是有个凡人踏遍这片土地、消灭了哈孔并救了我女儿，我还会这么想吗？",
     "status": "TranslationComplete",
     "form_id": "05000855|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1621,7 +1621,7 @@
   },
   {
     "original": "I guess I still might. But with all the deeds you've accomplished without the Blood, I'd be a fool to still presume your kind to be meek.",
-    "string": "我想我可能还是会的。但你在没有吸血鬼血脉的情况下就立下这么多功绩，如果我还把你们凡人当成软弱可欺之辈，那我就是个蠢货了。",
+    "string": "我想我可能还是会的。但你在没有吸血鬼血脉的情况下做成了这么多事，要是还觉得你们这类人软弱好欺，那我就太蠢了。",
     "status": "TranslationComplete",
     "form_id": "05000855|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1630,7 +1630,7 @@
   },
   {
     "original": "My husband made that mistake. I won't.",
-    "string": "我丈夫犯过这个错误，我不会再犯。",
+    "string": "我丈夫就犯了这个错，我不会。",
     "status": "TranslationComplete",
     "form_id": "05000855|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1657,7 +1657,7 @@
   },
   {
     "original": "With what you've done for the both of us, I suppose I can offer you the same trust.",
-    "string": "看你为我们母女所做的一切，我想我也能给你同样的信任。",
+    "string": "看在你为我们母女俩做的这些事的份上，我想我也可以给你同样的信任。",
     "status": "TranslationComplete",
     "form_id": "05000866|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1666,7 +1666,7 @@
   },
   {
     "original": "So yes, if we do travel together, you'll be a companion to me. You'll never have to fear my fangs at night.",
-    "string": "所以没问题，如果我们真能同行，你就是我的同伴。夜里你再也不用担心我的獠牙了。",
+    "string": "所以没错，如果我们真的同行，你就是我的同伴。晚上你永远不用提防我的獠牙。",
     "status": "TranslationComplete",
     "form_id": "05000866|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1675,7 +1675,7 @@
   },
   {
     "original": "I am now the Lord of Volkihar. Technically, you're part of my court as well.",
-    "string": "我现在是沃基哈尔的领主了。严格来说，你也属于我宫廷的一部分。",
+    "string": "我现在是沃基哈尔的领主了。严格来说，你也是我宫廷里的一员。",
     "status": "TranslationComplete",
     "form_id": "05000867|FDE Valerica.esp",
     "type": "DIAL FULL",
@@ -1684,7 +1684,7 @@
   },
   {
     "original": "I am now the Lady of Volkihar. Technically, you're part of my court as well.",
-    "string": "我现在是沃基哈尔的女领主了。严格来说，你也属于我宫廷的一部分。",
+    "string": "我现在是沃基哈尔的女领主了。严格来说，你也是我宫廷里的一员。",
     "status": "TranslationComplete",
     "form_id": "05000879|FDE Valerica.esp",
     "type": "INFO RNAM",
@@ -1702,7 +1702,7 @@
   },
   {
     "original": "I'd think Serana could more than fill that role. But why would I find more excuses to deny myself an adventure?",
-    "string": "我倒觉得瑟拉娜完全胜任得了那个角色。不过我又何必找借口拒绝让自己体验一场冒险呢？",
+    "string": "我觉得瑟拉娜完全能胜任这个角色。不过我干嘛要再找借口让自己错过一场冒险呢？",
     "status": "TranslationComplete",
     "form_id": "0500087A|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1729,7 +1729,7 @@
   },
   {
     "original": "Then at least you still have your wits about you. Slaying Harkon is a worthy deed, but it won't keep you from a lucky hit.",
-    "string": "那至少说明你脑子还算清醒。杀了哈孔是件了不起的事，可它挡不住你哪天挨上一记走运的攻击。",
+    "string": "那至少你头脑还算清醒。干掉哈孔确实了不起，但这可保不了你不会挨上侥幸的一击。",
     "status": "TranslationComplete",
     "form_id": "0500087F|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1738,7 +1738,7 @@
   },
   {
     "original": "As a Child of Night, your tenure is obviously a disadvantage. But your skills and resolve have more than made up for it.",
-    "string": "作为一名黑夜之子，你的资历显然是个短板，但你的能力和决心已经完全弥补了这一点。",
+    "string": "作为一名黑夜之子，你的资历显然是个短板，但你的能力和决心足以弥补这一点。",
     "status": "TranslationComplete",
     "form_id": "05000881|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1756,7 +1756,7 @@
   },
   {
     "original": "You make a fair point. With age often comes hubris, most deadly so for our kind.",
-    "string": "你说得有道理。年岁渐长往往滋生傲慢，对我们这一族来说尤其致命。",
+    "string": "你说得有道理。上了年纪往往容易狂妄自大，这对我们这类人来说可是最致命的。",
     "status": "TranslationComplete",
     "form_id": "0500084D|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1765,7 +1765,7 @@
   },
   {
     "original": "I killed Harkon. Be careful about your words and do not provoke my wrath.",
-    "string": "是我杀了哈孔。说话小心点，别惹怒了我。",
+    "string": "是我杀了哈孔。说话注意点，别惹我发火。",
     "status": "TranslationComplete",
     "form_id": "0500088B|FDE Valerica.esp",
     "type": "DIAL FULL",
@@ -1774,7 +1774,7 @@
   },
   {
     "original": "Oh, I'm careful enough. Harkon underestimated you, but I won't.",
-    "string": "哦，我可是谨慎得很。哈孔低估了你，我可绝不会。",
+    "string": "哦，我小心着呢。哈孔小看了你，我可不会。",
     "status": "TranslationComplete",
     "form_id": "0500088E|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1783,7 +1783,7 @@
   },
   {
     "original": "Now, why don't you heed your own wisdom and leave my place at once. Shoo.",
-    "string": "现在，你不如听你自己的聪明建议，立刻从我的地盘离开。",
+    "string": "现在，不如听听你自己的忠告，立刻离开我这儿。走开。",
     "status": "TranslationComplete",
     "form_id": "0500088E|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1801,7 +1801,7 @@
   },
   {
     "original": "I'll be glad to come. If you want me along, you know where to find me.",
-    "string": "我很乐意同行。要是你想让我跟着，你知道去哪儿找我。",
+    "string": "我很乐意同行。想叫我一起走的话，你知道去哪儿找我。",
     "status": "TranslationComplete",
     "form_id": "05000895|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1828,7 +1828,7 @@
   },
   {
     "original": "Nothing kills a man's ego like defeat. With each failed siege, compounded by the eastern Jarls' reinforcements, Harkon's health began to fail him.",
-    "string": "没有什么比失败更能击垮一个男人的自尊心了。随着一次又一次围城受挫，再加上东部领主们的援军，哈孔的身体状况开始每况愈下。",
+    "string": "没有什么比失败更能摧毁一个男人的自尊心了。随着一次次围城失败，再加上东部领主们的援军，哈孔的身体也开始垮了。",
     "status": "TranslationComplete",
     "form_id": "05000956|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1837,7 +1837,7 @@
   },
   {
     "original": "When my brother-in-law offered a path to salvation... to victory, Harkon seized it like a moth diving into a flame.",
-    "string": "当我丈夫的兄弟提出了一条通往救赎……通往胜利的道路时，哈孔就像飞蛾扑火一般紧抓不放。",
+    "string": "当我丈夫的兄弟提出一条通往救赎……通往胜利的道路时，哈孔就像飞蛾扑火一样紧紧抓住了它。",
     "status": "TranslationComplete",
     "form_id": "05000956|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1846,7 +1846,7 @@
   },
   {
     "original": "The same would have been attempted by anyone had they the means. I merely played the game as it was meant to be played.",
-    "string": "任何人只要有那个本事，都会做出同样的事。我只不过是按照游戏本来的规则在玩而已。",
+    "string": "换作任何人，只要有那个手段，都会尝试这么做。我只是按这场游戏本来的规则去玩而已。",
     "status": "TranslationComplete",
     "form_id": "05000937|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1855,7 +1855,7 @@
   },
   {
     "original": "Once Harkon claimed the throne, he began a decade-long campaign to subjugate all of Western Skyrim.",
-    "string": "哈孔一坐上王位，就发动了一场长达十年、旨在征服整个西天际的战争。",
+    "string": "哈孔一坐上王座，就发起了一场长达十年的战役，企图征服整个西天际。",
     "status": "TranslationComplete",
     "form_id": "05000937|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1864,7 +1864,7 @@
   },
   {
     "original": "Harkon's brother launched countless assaults on the Reach. Before long... the mountains of Reachmen corpses could be seen from Solitude's towers.",
-    "string": "哈孔的兄弟对瑞驰发起了无数次进攻。不久之后……堆积如山的瑞驰人尸骸甚至从独孤城的高塔上都能远远望见。",
+    "string": "哈孔的兄弟对瑞驰领发动了无数次进攻。没过多久……从独孤城的塔楼上都能望见堆积如山的瑞驰人尸体。",
     "status": "TranslationComplete",
     "form_id": "05000937|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1873,7 +1873,7 @@
   },
   {
     "original": "I craved luxury. I thirsted for prestige. Carnage was merely the means... never the purpose.",
-    "string": "我渴望奢华，我渴求名望。杀戮只不过是达到目的的手段……绝对不是初衷。",
+    "string": "我渴望奢华，我渴求名望。杀戮不过是手段……从来不是目的。",
     "status": "TranslationComplete",
     "form_id": "05000937|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1882,7 +1882,7 @@
   },
   {
     "original": "For the first twenty years of my life, I dreamt of nothing but luxury and power. Every night was a prayer for a crown I hadn't yet earned.",
-    "string": "在我人生的前二十年里，我朝思暮想的只有奢华与权力。每一个夜晚，我都在祈求能戴上一顶自己尚未赢得的王冠。",
+    "string": "在我人生的前二十年里，我梦想的只有奢华和权力。每个夜晚，我都在祈求一顶我尚未赢得的王冠。",
     "status": "TranslationComplete",
     "form_id": "05000927|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1891,7 +1891,7 @@
   },
   {
     "original": "And now, a powerful warlord presents himself to me - strong, rich, handsome, and unmarried.",
-    "string": "就在那时，一位强大的军阀出现在我面前——强壮、富有、英俊，而且未婚。",
+    "string": "就在那时，一位强大的军阀主动出现在我面前——强壮、富有、英俊，而且未婚。",
     "status": "TranslationComplete",
     "form_id": "05000927|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1900,7 +1900,7 @@
   },
   {
     "original": "Don't you see? Harkon was everything I wanted as a girl. Whatever he's become decades later... At that point, I thought I had won the world.",
-    "string": "你难道不明白吗？哈孔满足了我年轻时想要的一切。不论几十年后他变成了什么模样……在那个时刻，我以为自己已经赢得了整个世界。",
+    "string": "你不明白吗？哈孔就是我少女时期想要的一切。不管几十年后他变成了什么样……在那一刻，我以为自己赢得了全世界。",
     "status": "TranslationComplete",
     "form_id": "05000927|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1927,7 +1927,7 @@
   },
   {
     "original": "Well, perhaps we'll continue this story another time. I wouldn't want you to become distracted from the roads ahead.",
-    "string": "嗯，也许我们改天再接着讲这个故事。我可不想让你在接下来的路途上分心。",
+    "string": "嗯，也许我们改天再接着讲这个故事。我可不想让你分心，顾不上前面的路。",
     "status": "TranslationComplete",
     "form_id": "05000949|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1954,7 +1954,7 @@
   },
   {
     "original": "Enough with the wait.",
-    "string": "等待到此为止。",
+    "string": "总算不用再等了。",
     "status": "TranslationComplete",
     "form_id": "050008C9|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1963,7 +1963,7 @@
   },
   {
     "original": "The shadows return.",
-    "string": "暗影重临。",
+    "string": "暗影重现。",
     "status": "TranslationComplete",
     "form_id": "050008CA|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -1999,7 +1999,7 @@
   },
   {
     "original": "Let's see if I have a potion or two.",
-    "string": "让我看看有没有一两瓶药水。",
+    "string": "我看看自己还有没有一两瓶药水。",
     "status": "TranslationComplete",
     "form_id": "050008C8|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2017,7 +2017,7 @@
   },
   {
     "original": "If it advances our goal.",
-    "string": "只要它能推进我们的目标。",
+    "string": "只要能推进我们的目标。",
     "status": "TranslationComplete",
     "form_id": "050008BB|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2053,7 +2053,7 @@
   },
   {
     "original": "No boredom can compare to the centuries in the Soul Cairn, I suppose.",
-    "string": "我想，没什么比在灵魂石冢熬过的那几个世纪更无聊了。",
+    "string": "我想，再怎么无聊，也比不上在灵魂石冢里待的那几个世纪。",
     "status": "TranslationComplete",
     "form_id": "050008CB|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2062,7 +2062,7 @@
   },
   {
     "original": "I'll watch for any threat that comes our way.",
-    "string": "我会警惕任何向我们逼近的危险。",
+    "string": "我会留意任何靠近我们的威胁。",
     "status": "TranslationComplete",
     "form_id": "050008CC|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2080,7 +2080,7 @@
   },
   {
     "original": "Let's see how my daughter has grown since we last battled together.",
-    "string": "来看看自从上次我们并肩作战以来，我女儿到底成长了多少。",
+    "string": "看看自从我们上次一起战斗以来，我女儿长进了多少。",
     "status": "TranslationComplete",
     "form_id": "050008C1|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2107,7 +2107,7 @@
   },
   {
     "original": "Keep my daughter from harm out there.",
-    "string": "在外面照顾好我的女儿，别让她受伤。",
+    "string": "在外面别让我女儿受到伤害。",
     "status": "TranslationComplete",
     "form_id": "050008C4|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2116,7 +2116,7 @@
   },
   {
     "original": "Back to the void, then.",
-    "string": "那就重回虚空吧。",
+    "string": "那就回到虚空去吧。",
     "status": "TranslationComplete",
     "form_id": "050008C5|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2143,7 +2143,7 @@
   },
   {
     "original": "Let's see what we can achieve.",
-    "string": "让我们看看能做成些什么。",
+    "string": "看看我们能做出点什么成果。",
     "status": "TranslationComplete",
     "form_id": "050008D0|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2197,7 +2197,7 @@
   },
   {
     "original": "Harkon was mad, but even he somewhat knew his limits.",
-    "string": "哈孔是疯了，可就连他也多少知道自己的极限。",
+    "string": "哈孔是疯了，但就连他多少也知道自己的底线。",
     "status": "TranslationComplete",
     "form_id": "050008D8|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2242,7 +2242,7 @@
   },
   {
     "original": "First, tell me what kind of answer you were expecting.",
-    "string": "先告诉我，你期待什么样的回答。",
+    "string": "先告诉我，你期待听到什么样的回答。",
     "status": "TranslationComplete",
     "form_id": "05000907|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2251,7 +2251,7 @@
   },
   {
     "original": "Of course. Serana must have grown sick of these stories at this point - so I'll settle for sharing them with her friends.",
-    "string": "当然。瑟拉娜现在肯定已经听厌了这些故事，所以我就退而求其次，和她的朋友分享吧。",
+    "string": "当然。瑟拉娜现在肯定已经听腻这些故事了，所以我就只好退而求其次，讲给她的朋友们听。",
     "status": "TranslationComplete",
     "form_id": "0500092F|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2260,7 +2260,7 @@
   },
   {
     "original": "Can you tell me more about your past life?",
-    "string": "你能告诉我更多关于你过去生活的事情吗？",
+    "string": "你能再多跟我说说你以前的生活吗？",
     "status": "TranslationComplete",
     "form_id": "0500092F|FDE Valerica.esp",
     "type": "INFO RNAM",
@@ -2269,7 +2269,7 @@
   },
   {
     "original": "You were a powerful sorceress.",
-    "string": "你曾是位强大的女术士。",
+    "string": "你曾是一位强大的女法师。",
     "status": "TranslationComplete",
     "form_id": "05000908|FDE Valerica.esp",
     "type": "DIAL FULL",
@@ -2278,7 +2278,7 @@
   },
   {
     "original": "And you would be correct. Even without the Blood, I had a better command of magic than most who dabbled in the Arts.",
-    "string": "算你说对了。哪怕没有吸血鬼血脉，我对魔法的掌控也远胜过绝大多数略通法术的凡夫俗子。",
+    "string": "你说得没错。就算没有吸血鬼血脉，我对魔法的掌控也胜过绝大多数涉足法术的人。",
     "status": "TranslationComplete",
     "form_id": "05000909|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2287,7 +2287,7 @@
   },
   {
     "original": "You were a politician.",
-    "string": "你曾是个政客。",
+    "string": "你曾是一名政客。",
     "status": "TranslationComplete",
     "form_id": "0500090A|FDE Valerica.esp",
     "type": "DIAL FULL",
@@ -2296,7 +2296,7 @@
   },
   {
     "original": "Ha! I've killed enough of them to build a small castle with their bones, and that was before I even took the Blood.",
-    "string": "哈！我杀过的政客多到能用他们的骨头建起一座小城堡，而且那还是在我接纳吸血鬼血脉之前的事。",
+    "string": "哈！我杀过的政客多到拿他们的骨头都能盖座小城堡了，而且那还是在我接受吸血鬼血脉之前的事。",
     "status": "TranslationComplete",
     "form_id": "0500090B|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2314,7 +2314,7 @@
   },
   {
     "original": "And you'd be correct. But even before I took the Blood... My life became drastically different when I married Harkon.",
-    "string": "你没说错。但甚至在我接纳吸血鬼血脉之前……自从嫁给哈孔，我的生活就发生了翻天覆地的变化。",
+    "string": "你说得没错。但就算在我接受吸血鬼血脉之前……嫁给哈孔之后，我的生活就已经发生了翻天覆地的变化。",
     "status": "TranslationComplete",
     "form_id": "0500090D|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2323,7 +2323,7 @@
   },
   {
     "original": "Honestly, I don't know. Were you even human once?",
-    "string": "老实说，我不知道。你曾经是个人类吗？",
+    "string": "说实话，我不知道。你曾经真的是人类吗？",
     "status": "TranslationComplete",
     "form_id": "0500090E|FDE Valerica.esp",
     "type": "DIAL FULL",
@@ -2332,7 +2332,7 @@
   },
   {
     "original": "That's the question, isn't it? Maybe I've always been a creature of the night.",
-    "string": "这正是问题的关键，不是吗？说不定我生来就是属于黑夜的生物。",
+    "string": "问题就在这儿，不是吗？也许我一直都是个属于黑夜的生物。",
     "status": "TranslationComplete",
     "form_id": "0500090F|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2341,7 +2341,7 @@
   },
   {
     "original": "Who were you before you married Harkon?",
-    "string": "嫁给哈孔之前，你是个什么样的人？",
+    "string": "在嫁给哈孔之前，你是个什么样的人？",
     "status": "TranslationComplete",
     "form_id": "05000910|FDE Valerica.esp",
     "type": "DIAL FULL",
@@ -2350,7 +2350,7 @@
   },
   {
     "original": "Well, where to start - before I married Harkon, I learned magic and alchemy from my parents. They expected me to walk Shalidor's path, you see.",
-    "string": "嗯，让我想想从哪儿说起……在嫁给哈孔之前，我向父母学习魔法和炼金术。你看，他们原本期望我踏上沙利多的道路。",
+    "string": "嗯，从哪里说起好呢……在嫁给哈孔之前，我跟着父母学习魔法和炼金术。你看，他们期望我走上沙利多的道路。",
     "status": "TranslationComplete",
     "form_id": "05000911|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2359,7 +2359,7 @@
   },
   {
     "original": "But I was never satisfied with the life they laid out for me. Heh, no - that maiden would rather die than be confined by her parents' designs.",
-    "string": "但我从来就不满足于他们为我规划好的生活。呵，绝不。当年的那个少女宁可去死，也不愿受父母安排的摆布。",
+    "string": "但我从来就不满意他们为我安排好的人生。呵，不——那个姑娘宁死也不愿被父母的安排束缚住。",
     "status": "TranslationComplete",
     "form_id": "05000911|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2368,7 +2368,7 @@
   },
   {
     "original": "Sounds like your own daughter.",
-    "string": "听起来很像你自己的女儿。",
+    "string": "听起来就像你自己的女儿。",
     "status": "TranslationComplete",
     "form_id": "05000912|FDE Valerica.esp",
     "type": "DIAL FULL",
@@ -2377,7 +2377,7 @@
   },
   {
     "original": "Perhaps. I did what I believed was best for her... even if I never gave her a chance to say otherwise.",
-    "string": "也许吧。我做了我认为对她最好的选择……即便我从未给过她提出异议的机会。",
+    "string": "也许吧。我做了我认为对她最好的事……哪怕我从来没给过她反对的机会。",
     "status": "TranslationComplete",
     "form_id": "05000913|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2404,7 +2404,7 @@
   },
   {
     "original": "Luxury. Fame. Power. Like any sorceress who wasn't consumed by pedantic codes.",
-    "string": "奢华、名望、权力。任何没有被陈腐教条束缚的女术士都会渴望这些。",
+    "string": "奢华、名望、权力。就像任何没有被迂腐教条束缚的女法师一样。",
     "status": "TranslationComplete",
     "form_id": "05000915|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2413,7 +2413,7 @@
   },
   {
     "original": "I traveled on my own for a time, even started my own coven. It was when I began to delve into Daedric studies... and eventually discovered Molag Bal.",
-    "string": "我独自游历了一段时间，甚至组建了自己的女巫团。也就是在那个时期，我开始深入钻研迪德拉学识……最终接触到了莫拉格·巴尔。",
+    "string": "我独自游历了一段时间，甚至组建了自己的女巫团。就在那时候，我开始钻研迪德拉学问……最后发现了莫拉格·巴尔。",
     "status": "TranslationComplete",
     "form_id": "05000915|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2422,7 +2422,7 @@
   },
   {
     "original": "Daedric studies never bode well.",
-    "string": "研究迪德拉向来不是什么好兆头。",
+    "string": "研究迪德拉从来没什么好结果。",
     "status": "TranslationComplete",
     "form_id": "05000916|FDE Valerica.esp",
     "type": "DIAL FULL",
@@ -2431,7 +2431,7 @@
   },
   {
     "original": "A means to an end, nothing more. Or so I thought when I first started.",
-    "string": "不过是达到目的的一种途径，仅此而已。至少我刚开始时是这么认为的。",
+    "string": "不过是达成目的的手段而已。至少我刚开始是这么想的。",
     "status": "TranslationComplete",
     "form_id": "05000917|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2458,7 +2458,7 @@
   },
   {
     "original": "As time went on, my coven grew in power. So much that it caught the attention of a fierce general, who would seek an alliance with my sisterhood.",
-    "string": "随着时间的推移，我的女巫团势力日渐壮大，以至于引起了一位骁勇善战的将军的注意，他主动想与我的姐妹会结盟。",
+    "string": "随着时间推移，我的女巫团越来越强大。强大到引起了一位凶悍将军的注意，他主动来寻求与我们的姐妹会结盟。",
     "status": "TranslationComplete",
     "form_id": "0500091E|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2476,7 +2476,7 @@
   },
   {
     "original": "Close. It was Harkon's brother, Caltor.",
-    "string": "接近了。是哈孔的兄弟，卡尔托。",
+    "string": "很接近了。是哈孔的兄弟，卡尔托。",
     "status": "TranslationComplete",
     "form_id": "05000920|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2503,7 +2503,7 @@
   },
   {
     "original": "I never realized Harkon had a brother.",
-    "string": "我一直都不知道哈孔还有个兄弟。",
+    "string": "我从来不知道哈孔还有个兄弟。",
     "status": "TranslationComplete",
     "form_id": "05000923|FDE Valerica.esp",
     "type": "DIAL FULL",
@@ -2512,7 +2512,7 @@
   },
   {
     "original": "You didn't expect a lord like Harkon to lead all his wars, did you?",
-    "string": "你总不会以为像哈孔这样的领主会亲自指挥他所有的战争吧？",
+    "string": "你不会以为像哈孔这样的领主会亲自打每一场仗吧？",
     "status": "TranslationComplete",
     "form_id": "05000924|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2521,7 +2521,7 @@
   },
   {
     "original": "At the time, they were no vampires yet. But where our blood differed, we were joined by our worship of the Lord of Brutality.",
-    "string": "那时他们还都不是吸血鬼。血统虽然不同，但对残暴之主的崇拜把我们联结在了一起。",
+    "string": "那时他们还不是吸血鬼。尽管我们的血脉不同，但对残暴之主的崇拜把我们联系在了一起。",
     "status": "TranslationComplete",
     "form_id": "05000924|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2530,7 +2530,7 @@
   },
   {
     "original": "Caltor offered gold and prestige in exchange for our spells at war, but I demanded something better - an audience with his brother liege in private.",
-    "string": "卡尔托提出用金钱和声望换取我们在战场上的法术支援，但我要求得到更好的回报——与他的领主兄长单独面谈。",
+    "string": "卡尔托提出用金钱和声望换取我们在战场上的法术支援，但我提出了更好的要求——私下会见他那位身为领主的兄弟。",
     "status": "TranslationComplete",
     "form_id": "05000924|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2548,7 +2548,7 @@
   },
   {
     "original": "Ah, you wanted to seduce Harkon...",
-    "string": "啊，原来你是想诱惑哈孔……",
+    "string": "啊，你是想勾引哈孔……",
     "status": "TranslationComplete",
     "form_id": "05000928|FDE Valerica.esp",
     "type": "DIAL FULL",
@@ -2557,7 +2557,7 @@
   },
   {
     "original": "How was that better?",
-    "string": "那怎么就更好了？",
+    "string": "那怎么就算更好了？",
     "status": "TranslationComplete",
     "form_id": "0500092A|FDE Valerica.esp",
     "type": "DIAL FULL",
@@ -2593,7 +2593,7 @@
   },
   {
     "original": "Back then, Harkon lorded over a large part of Haafingar, yet he still answered to the Jarl of Solitude. A powerful vassal, but a vassal nonetheless.",
-    "string": "那时哈孔统治着海芬加领的大片土地，但他依然要听命于独孤城的领主。他是一个强大的封臣，但终究也只是个封臣。",
+    "string": "那时，哈孔统治着海芬加领的大片土地，但他依然要听命于独孤城领主。他是个强大的封臣，但终究只是个封臣。",
     "status": "TranslationComplete",
     "form_id": "05000932|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2602,7 +2602,7 @@
   },
   {
     "original": "I provided the means to eradicate the Jarl's dynasty, so that my husband could take the throne.",
-    "string": "我为他提供了铲除领主家族的方法，好让我丈夫夺得王位。",
+    "string": "我提供了彻底铲除领主家族的手段，好让我丈夫坐上王座。",
     "status": "TranslationComplete",
     "form_id": "05000932|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2629,7 +2629,7 @@
   },
   {
     "original": "Nothing stands in the way to power.",
-    "string": "通往权力的路上，没有什么能挡住脚步。",
+    "string": "没有什么能阻挡通往权力的道路。",
     "status": "TranslationComplete",
     "form_id": "05000938|FDE Valerica.esp",
     "type": "DIAL FULL",
@@ -2638,7 +2638,7 @@
   },
   {
     "original": "You married a power-hungry warlord. What else did you expect?",
-    "string": "你嫁给了一个渴望权力的军阀。你还指望什么？",
+    "string": "你嫁给了一个渴望权力的军阀，除此之外还能指望什么呢？",
     "status": "TranslationComplete",
     "form_id": "0500093A|FDE Valerica.esp",
     "type": "DIAL FULL",
@@ -2647,7 +2647,7 @@
   },
   {
     "original": "I suppose only a woman as shortsighted as I was would marry a man of similar inclinations.",
-    "string": "我想，大概只有像我这样目光短浅的女人，才会嫁给同样短视的男人。",
+    "string": "我想，大概只有像我当年那样短视的女人，才会嫁给一个秉性相近的男人。",
     "status": "TranslationComplete",
     "form_id": "0500093B|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2656,7 +2656,7 @@
   },
   {
     "original": "You enabled a monster to butcher my ancestors. (Reachman)",
-    "string": "你纵容了一个怪物去屠杀我的祖先。（瑞驰人）",
+    "string": "你帮着一个怪物屠杀了我的祖先。（瑞驰人）",
     "status": "TranslationComplete",
     "form_id": "0500093C|FDE Valerica.esp",
     "type": "DIAL FULL",
@@ -2665,7 +2665,7 @@
   },
   {
     "original": "For that... I apologize. Sincerely.",
-    "string": "对此……我道歉，真心的。",
+    "string": "为此……我道歉。我是真心的。",
     "status": "TranslationComplete",
     "form_id": "0500093D|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2674,7 +2674,7 @@
   },
   {
     "original": "I thought you enjoyed that, being a Molag Bal cultist.",
-    "string": "我还以为作为莫拉格·巴尔的教徒，你会乐在其中呢。",
+    "string": "作为莫拉格·巴尔的教徒，我还以为你会乐在其中呢。",
     "status": "TranslationComplete",
     "form_id": "0500093E|FDE Valerica.esp",
     "type": "DIAL FULL",
@@ -2683,7 +2683,7 @@
   },
   {
     "original": "No, I may worship Molag Bal, but brutality was never what I lived for. I sought to dominate others, yes - but not torture and slaughter senselessly.",
-    "string": "不，我也许崇拜莫拉格·巴尔，但残暴绝非我活着的意义。我的确追求支配他人，但绝不是盲目无度地折磨和屠杀。",
+    "string": "不，我虽然崇拜莫拉格·巴尔，但残暴从来不是我活着的追求。没错，我确实渴望支配他人，但绝不是为了毫无意义地折磨和屠杀。",
     "status": "TranslationComplete",
     "form_id": "0500093F|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2692,7 +2692,7 @@
   },
   {
     "original": "You enabled a monster to butcher so many innocents.",
-    "string": "你纵容了一个怪物去屠杀那么多无辜的人。",
+    "string": "你帮着一个怪物屠杀了那么多无辜的人。",
     "status": "TranslationComplete",
     "form_id": "05000940|FDE Valerica.esp",
     "type": "DIAL FULL",
@@ -2701,7 +2701,7 @@
   },
   {
     "original": "For that... I am truly regretful.",
-    "string": "对此……我真的深感懊悔。",
+    "string": "对此……我真的很后悔。",
     "status": "TranslationComplete",
     "form_id": "05000941|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2710,7 +2710,7 @@
   },
   {
     "original": "So what happened after Harkon's bloody conquests?",
-    "string": "那么哈孔血腥的征服之后又发生了什么？",
+    "string": "那么哈孔的血腥征服之后又发生了什么？",
     "status": "TranslationComplete",
     "form_id": "05000942|FDE Valerica.esp",
     "type": "DIAL FULL",
@@ -2719,7 +2719,7 @@
   },
   {
     "original": "To Harkon and his brother - especially his brother - power was merely their means to indulge in endless carnage.",
-    "string": "对哈孔和他的兄弟，尤其是他的兄弟来说，权力只不过是他们沉溺于无尽杀戮的手段。",
+    "string": "对哈孔和他的兄弟，尤其是他的兄弟来说，权力不过是用来沉溺于无尽杀戮的手段。",
     "status": "TranslationComplete",
     "form_id": "05000943|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2728,7 +2728,7 @@
   },
   {
     "original": "In ten years' time, Clan Volkihar's armies swept over all of the West. The dark magic we've conjuered can still be felt in Hjaalmarch today.",
-    "string": "在短短十年间，沃基哈尔氏族的军队便席卷了整个西部。我们施展的黑暗魔法至今仍能在希雅陲领感受得到。",
+    "string": "十年间，沃基哈尔氏族的军队席卷了整个西部。我们当年施展的黑暗魔法，直到今天在希雅陲领还能感受到。",
     "status": "TranslationComplete",
     "form_id": "05000943|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2737,7 +2737,7 @@
   },
   {
     "original": "My husband reveled in the fruit of his conquests... Or to be more precise, his brother's conquests. But they wouldn't stop at Falkreath, or Morthal.",
-    "string": "我丈夫沉醉于征服的果实……或者更确切地说，是他兄弟征服的果实。但他们不会止步于佛克瑞斯，也不会止步于莫萨尔。",
+    "string": "我丈夫沉醉在征服带来的成果里……或者更准确地说，是他兄弟征服来的成果。但他们并不打算在佛克瑞斯或莫萨尔停下脚步。",
     "status": "TranslationComplete",
     "form_id": "05000943|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2746,7 +2746,7 @@
   },
   {
     "original": "Molag Bal must've been pleased by Harkon, for he was rewarded with an heir. As his power reached its zenith, I became pregnant with Serana.",
-    "string": "莫拉格·巴尔一定对哈孔很满意，因为哈孔得到了一位继承人作为奖赏。就在他的权力达到顶峰时，我怀上了瑟拉娜。",
+    "string": "莫拉格·巴尔一定对哈孔很满意，所以赏赐给了他一个继承人。就在他的权势达到顶峰时，我怀上了瑟拉娜。",
     "status": "TranslationComplete",
     "form_id": "05000943|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2782,7 +2782,7 @@
   },
   {
     "original": "He didn't. Even before his obsession with the prophecy.",
-    "string": "他确实不配。早在他对预言痴迷之前就是这样了。",
+    "string": "他确实不配。甚至早在他迷上那个预言之前就不配。",
     "status": "TranslationComplete",
     "form_id": "05000947|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2809,7 +2809,7 @@
   },
   {
     "original": "As I waited in our castle to greet our newborn daughter, Harkon and his brother Caltor waged another grueling war on Whiterun.",
-    "string": "当我在城堡里等着迎接即将出生的女儿时，哈孔和他的兄弟卡尔托又对白漫城发动了一场惨烈的战争。",
+    "string": "就在我在城堡里等着迎接刚出生的女儿时，哈孔和他的兄弟卡尔托又对白漫城发动了一场惨烈的战争。",
     "status": "TranslationComplete",
     "form_id": "0500094D|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2818,7 +2818,7 @@
   },
   {
     "original": "A conquest to celebrate his heir's birth.",
-    "string": "用一场征服来庆祝继承人的诞生。",
+    "string": "用一场征服来庆祝继承人的降生。",
     "status": "TranslationComplete",
     "form_id": "0500094D|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2827,7 +2827,7 @@
   },
   {
     "original": "A monster knows nothing but to kill.",
-    "string": "怪物除了杀戮什么都不懂。",
+    "string": "怪物除了杀戮什么也不懂。",
     "status": "TranslationComplete",
     "form_id": "0500094E|FDE Valerica.esp",
     "type": "DIAL FULL",
@@ -2836,7 +2836,7 @@
   },
   {
     "original": "Even without the Blood, his ambition and cruelty alone could have sated Molag Bal for decades.",
-    "string": "哪怕没有吸血鬼血脉，仅凭他的野心和残忍，就足以取悦莫拉格·巴尔数十年了。",
+    "string": "就算没有吸血鬼血脉，单凭他的野心和残忍，就足以让莫拉格·巴尔满足几十年了。",
     "status": "TranslationComplete",
     "form_id": "05000953|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2845,7 +2845,7 @@
   },
   {
     "original": "Sounds like an excuse to wage more wars.",
-    "string": "听起来像是发动更多战争的借口。",
+    "string": "听起来像是为了发动更多战争找的借口。",
     "status": "TranslationComplete",
     "form_id": "05000950|FDE Valerica.esp",
     "type": "DIAL FULL",
@@ -2854,7 +2854,7 @@
   },
   {
     "original": "A pretext for war? Hardly. It was his twisted way of declaring he'd secured a legacy. The bloodshed was merely the font for the announcement.",
-    "string": "战争的借口？根本不是。那是他扭曲的宣告方式——宣布自己有了传承。这场流血不过是这份宣告的源头。",
+    "string": "战争的借口？根本不是。那是他用来宣告自己后继有人的扭曲方式。流血不过是书写这份宣告所用的字体罢了。",
     "status": "TranslationComplete",
     "form_id": "05000951|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2872,7 +2872,7 @@
   },
   {
     "original": "Despite all the undead hordes, Daedric minions and giant slaves he sent to batter Whiterun's walls, the city held strong.",
-    "string": "尽管他派出了亡灵大军、迪德拉爪牙以及巨人奴隶去冲击白漫城的城墙，那座城市依然坚不可摧。",
+    "string": "尽管他派出了成群的亡灵大军、迪德拉仆从和巨人奴隶去猛攻白漫城的城墙，白漫城还是牢牢守住了。",
     "status": "TranslationComplete",
     "form_id": "0500094F|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2881,7 +2881,7 @@
   },
   {
     "original": "Long after Serana had come of age, and still Harkon failed to conquer the city as he did Markarth and Falkreath.",
-    "string": "直到瑟拉娜成年很久之后，哈孔依然没能像攻克马卡斯城和佛克瑞斯那样拿下这座城市。",
+    "string": "在瑟拉娜成年很久之后，哈孔依然没能像拿下马卡斯城和佛克瑞斯那样征服这座城市。",
     "status": "TranslationComplete",
     "form_id": "0500094F|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2899,7 +2899,7 @@
   },
   {
     "original": "Whiterun was not to be underestimated.",
-    "string": "白漫城不容小觑。",
+    "string": "白漫城可不容小觑。",
     "status": "TranslationComplete",
     "form_id": "05000957|FDE Valerica.esp",
     "type": "DIAL FULL",
@@ -2917,7 +2917,7 @@
   },
   {
     "original": "It was a tradition we had long imposed on our subjects, but never deigned to follow ourselves. Yet it became clear that this was the way to power.",
-    "string": "这是我们长期强加给臣民的一种传统，但我们自己从不屑于遵守。然而事实证明，这正是获取力量的捷径。",
+    "string": "那是我们长久以来强加给臣民的传统，但我们自己却从来不屑于遵循。然而事实越来越明显，这就是获取力量的途径。",
     "status": "TranslationComplete",
     "form_id": "0500095A|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2926,7 +2926,7 @@
   },
   {
     "original": "I underwent the ritual... as did Serana. After it was done, Harkon was rewarded the Blood and became one of the strongest vampire ever existed.",
-    "string": "我经历了那场仪式……瑟拉娜也是。仪式结束后，哈孔作为奖赏获得了吸血鬼血脉，并成为了有史以来最强大的吸血鬼之一。",
+    "string": "我经历了那场仪式……瑟拉娜也是。仪式结束后，哈孔获赐了吸血鬼血脉，成为了有史以来最强大的吸血鬼之一。",
     "status": "TranslationComplete",
     "form_id": "0500095A|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2935,7 +2935,7 @@
   },
   {
     "original": "That we became Daughters of Coldharbor was merely the side effect.",
-    "string": "我们成为冷港之女，不过是这场仪式的附带的结果。",
+    "string": "我们变成了冷港之女，只不过是附带的结果罢了。",
     "status": "TranslationComplete",
     "form_id": "0500095A|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2944,7 +2944,7 @@
   },
   {
     "original": "I can see why you and Harkon grew distant.",
-    "string": "难怪你和哈孔渐渐疏远了。",
+    "string": "我能明白你和哈孔为什么会渐渐疏远了。",
     "status": "TranslationComplete",
     "form_id": "0500095B|FDE Valerica.esp",
     "type": "DIAL FULL",
@@ -2953,7 +2953,7 @@
   },
   {
     "original": "We had slept separately long before then. In truth, had we both not been drunk after a feast, Serana would not have happened.",
-    "string": "早在那之前我们就已经分房睡了。说实话，要不是当年宴会后我们俩都喝醉了，根本就不会有瑟拉娜。",
+    "string": "早在那之前我们就已经分房睡了。说实话，要不是那次宴会后我们俩都喝醉了，根本就不会有瑟拉娜。",
     "status": "TranslationComplete",
     "form_id": "0500095C|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2962,7 +2962,7 @@
   },
   {
     "original": "And yet you relish your vampiric blood.",
-    "string": "然而你却很享受你的吸血鬼血脉。",
+    "string": "可你还是很享受你的吸血鬼血脉。",
     "status": "TranslationComplete",
     "form_id": "0500095D|FDE Valerica.esp",
     "type": "DIAL FULL",
@@ -2971,7 +2971,7 @@
   },
   {
     "original": "Should I feel otherwise? I knelt before Molag Bal and rose transformed. This power is my rightful tribute - paid in full with my suffering and faith.",
-    "string": "我难道该有别的感受？我在莫拉格·巴尔面前跪下，起身时已然蜕变。这份力量是我应得的回礼，我用我的苦难和信仰付清了全部代价。",
+    "string": "不然我该怎么想？我跪在莫拉格·巴尔面前，再站起来时已经脱胎换骨。这份力量是我应得的回报，是我用痛苦和信仰全额换来的。",
     "status": "TranslationComplete",
     "form_id": "0500095E|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2989,7 +2989,7 @@
   },
   {
     "original": "Harkon offered Serana to fuel his conquest, but I knew better!",
-    "string": "哈孔把瑟拉娜献祭出去是为了助长他的征服野心，但我可没那么蠢！",
+    "string": "哈孔献出瑟拉娜是为了助长他的征服，但我比他清醒得多！",
     "status": "TranslationComplete",
     "form_id": "05000960|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -2998,7 +2998,7 @@
   },
   {
     "original": "We sought our own strength through Molag Bal's covenant. To walk as my husband's equal, never again to kneel as that narcissistic warlord's pawn!",
-    "string": "我们借助莫拉格·巴尔的盟约获取属于我们自己的力量。我要与丈夫平起平坐，绝不再向那个自恋狂军阀下跪当棋子！",
+    "string": "我们是通过莫拉格·巴尔的契约去寻求属于自己的力量。为了能与我丈夫平起平坐，再也不用跪在那位自恋的军阀面前当棋子！",
     "status": "TranslationComplete",
     "form_id": "05000960|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -3007,7 +3007,7 @@
   },
   {
     "original": "Serana understood this. The honor, the reward, the necessity of all this. Had we not received the Blood, do you think we would be free of him today?",
-    "string": "瑟拉娜明白这一点。她懂得这份荣耀、奖赏，以及这一切的必要性。如果我们没有获得这血脉，你觉得我们今天能摆脱他的掌控吗？",
+    "string": "瑟拉娜明白这一点。她明白这其中的荣耀、回报，以及这一切的必要性。要是我们没有接受这身血脉，你觉得我们今天还能摆脱他吗？",
     "status": "TranslationComplete",
     "form_id": "05000960|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -3016,7 +3016,7 @@
   },
   {
     "original": "Despicable lies to justify your cowardice.",
-    "string": "卑鄙的谎言，不过是为了掩饰你自己的懦弱。",
+    "string": "卑鄙的谎言，用来替你的懦弱开脱。",
     "status": "TranslationComplete",
     "form_id": "05000961|FDE Valerica.esp",
     "type": "DIAL FULL",
@@ -3025,7 +3025,7 @@
   },
   {
     "original": "If that's what you think, then I see no reason to continue this partnership. I'm going home, you need not seek me again.",
-    "string": "如果你是这么想的，那我看我们也没必要再合作下去了。我要回家了，你不必再来找我。",
+    "string": "如果你这么想，那我看也没必要继续合作下去了。我要回家了，你也不必再来找我。",
     "status": "TranslationComplete",
     "form_id": "05000962|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -3034,7 +3034,7 @@
   },
   {
     "original": "There had to be better choices to be free of Harkon.",
-    "string": "要想摆脱哈孔，肯定会有更好的选择。",
+    "string": "想要摆脱哈孔，肯定还有更好的选择。",
     "status": "TranslationComplete",
     "form_id": "05000963|FDE Valerica.esp",
     "type": "DIAL FULL",
@@ -3043,7 +3043,7 @@
   },
   {
     "original": "There were other choices... But none gave us the kind of power to stand against him.",
-    "string": "确实有其他选择……但没有哪一种能给我们对抗他的力量。",
+    "string": "是有别的选择……但没有哪一种能给我们足以对抗他的力量。",
     "status": "TranslationComplete",
     "form_id": "05000964|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -3052,7 +3052,7 @@
   },
   {
     "original": "Not for me to judge.",
-    "string": "这不该由我来评判。",
+    "string": "这轮不到我来评判。",
     "status": "TranslationComplete",
     "form_id": "05000965|FDE Valerica.esp",
     "type": "DIAL FULL",
@@ -3070,7 +3070,7 @@
   },
   {
     "original": "And what did Harkon have to do?",
-    "string": "那哈孔这边要做什么？",
+    "string": "那哈孔得做什么？",
     "status": "TranslationComplete",
     "form_id": "05000967|FDE Valerica.esp",
     "type": "DIAL FULL",
@@ -3079,7 +3079,7 @@
   },
   {
     "original": "A thousand innocent souls - Reachmen and Aedra worshippers - impaled on the plains of Whiterun, to mimic the ritual Molag Bal demanded.",
-    "string": "一千个无辜的灵魂，包括瑞驰人和伊德拉信徒，被穿刺在白漫城的平原上，以此来模仿莫拉格·巴尔所要求的献祭仪式。",
+    "string": "一千个无辜的灵魂——瑞驰人和伊德拉的信徒，被穿刺在白漫城的平原上，用来模仿莫拉格·巴尔要求的仪式。",
     "status": "TranslationComplete",
     "form_id": "05000968|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -3088,7 +3088,7 @@
   },
   {
     "original": "One could mistake the spires for a forest of blood and flesh.",
-    "string": "那些尖刺密密麻麻，甚至会被人误以为是一片血肉森林。",
+    "string": "那些尖桩，远远看去几乎会被误认作一片血肉森林。",
     "status": "TranslationComplete",
     "form_id": "05000968|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -3097,7 +3097,7 @@
   },
   {
     "original": "It pleased Molag Bal, but that was not enough. As one final demand from the Lord of Brutality, Harkon needed to take one more step to ascend.",
-    "string": "这取悦了莫拉格·巴尔，但还不够。作为残暴之主的最后要求，哈孔必须再完成最后一步才能晋升。",
+    "string": "这让莫拉格·巴尔很满意，但还不够。作为残暴之主的最后要求，哈孔必须再完成最后一步才能晋升。",
     "status": "TranslationComplete",
     "form_id": "05000968|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -3106,7 +3106,7 @@
   },
   {
     "original": "What was the step?",
-    "string": "那最后一步是什么？",
+    "string": "那一步是什么？",
     "status": "TranslationComplete",
     "form_id": "05000969|FDE Valerica.esp",
     "type": "DIAL FULL",
@@ -3115,7 +3115,7 @@
   },
   {
     "original": "Watch, and do not blink once, as Molag Bal takes his brother's form and... completes the ritual with us.",
-    "string": "连眼睛都不眨一下，看着莫拉格·巴尔化为他兄弟的模样，然后……和我们一起完成仪式。",
+    "string": "亲眼看着，连眼都不许眨一下，看着莫拉格·巴尔幻化成他兄弟的模样……和我们完成仪式。",
     "status": "TranslationComplete",
     "form_id": "0500096A|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -3124,7 +3124,7 @@
   },
   {
     "original": "No, thanks, I don't want to hear it.",
-    "string": "不了，谢谢，我不想听这个。",
+    "string": "不了，谢谢，我不想听这些。",
     "status": "TranslationComplete",
     "form_id": "0500096B|FDE Valerica.esp",
     "type": "DIAL FULL",
@@ -3142,7 +3142,7 @@
   },
   {
     "original": "After we became vampires, Harkon grew ever more distant to his family. Whether it was due to our newfound nature, or...",
-    "string": "成为吸血鬼之后，哈孔与家人越来越疏远。不知是因为我们新生得来的本性，还是……",
+    "string": "我们变成吸血鬼以后，哈孔对家人越来越疏远。不知道是因为我们新获得的本性，还是因为……",
     "status": "TranslationComplete",
     "form_id": "0500096E|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -3151,7 +3151,7 @@
   },
   {
     "original": "Well. What mattered to him was that Whiterun became a pile of rubble, and the armies of the east raised as walking corpses under his command.",
-    "string": "唉。对他来说，要紧的是白漫城沦为一片废墟，东部的军队化作受他控制的行尸走肉。",
+    "string": "算了。对他来说，重要的是白漫城沦为了一片废墟，东部的军队化作受他控制的行尸走肉。",
     "status": "TranslationComplete",
     "form_id": "0500096E|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -3160,7 +3160,7 @@
   },
   {
     "original": "He had what he wanted. All the price he had to pay was something he'd long considered lost.",
-    "string": "他得到了他想要的。而付出的代价，不过是他早已视为失去的东西。",
+    "string": "他得到了他想要的。他需要付出的全部代价，不过是他早就以为失去了的东西。",
     "status": "TranslationComplete",
     "form_id": "0500096E|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -3169,7 +3169,7 @@
   },
   {
     "original": "If Harkon won against all his enemies, how was his realm reduced to a castle?",
-    "string": "既然哈孔战胜了所有敌人，他的领地怎么最后只剩一座城堡？",
+    "string": "既然哈孔战胜了所有的敌人，那他的领地怎么会沦落到只剩下一座城堡？",
     "status": "TranslationComplete",
     "form_id": "0500096F|FDE Valerica.esp",
     "type": "DIAL FULL",
@@ -3187,7 +3187,7 @@
   },
   {
     "original": "He became increasingly paranoid. Once, he'd endure the darkest torments for Caltor - now, he grew ever more suspicious of his own brother.",
-    "string": "他变得越来越多疑。曾经，他愿为卡尔托忍受最黑暗的折磨；而现在，他对自己亲兄弟的疑心却越来越重。",
+    "string": "他变得越来越多疑。曾经，他愿为卡尔托忍受最黑暗的折磨；而现在，他却越来越怀疑自己的亲兄弟。",
     "status": "TranslationComplete",
     "form_id": "05000973|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -3196,7 +3196,7 @@
   },
   {
     "original": "It was only a matter of time that Caltor would seize control of Harkon's armies and rebel.",
-    "string": "卡尔托夺取哈孔的军队并起兵反叛，只是时间问题。",
+    "string": "卡尔托迟早会夺取哈孔军队的控制权并发动叛乱。",
     "status": "TranslationComplete",
     "form_id": "05000973|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -3214,7 +3214,7 @@
   },
   {
     "original": "He was, long before Harkon ever tasted of blood. All the mountains he piled in the Reach weren't for war alone.",
-    "string": "他是，早在哈孔初尝鲜血之前就是了。他在瑞驰堆积如山的那些尸骨，可不仅仅是为了打仗。",
+    "string": "是的，早在哈孔尝到鲜血的味道之前很久就是了。他在瑞驰领堆起来的那些尸山，可不单单是为了战争。",
     "status": "TranslationComplete",
     "form_id": "05000975|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -3241,7 +3241,7 @@
   },
   {
     "original": "It did. But in one final battle that shook the very earth, the creature that was once my husband won, and Caltor Volkihar vanished forever.",
-    "string": "确实。在那场撼动大地的最终决战中，那个曾经是我丈夫的生物获胜了，而卡尔托·沃基哈尔则永远消失了。",
+    "string": "是的。不过在最后一场震动大地的决战中，那个曾是我丈夫的怪物赢了，而卡尔托·沃基哈尔也从此彻底消失了。",
     "status": "TranslationComplete",
     "form_id": "05000977|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -3250,7 +3250,7 @@
   },
   {
     "original": "Yet Harkon... never believed in his own victory. He was consumed by the paranoia that Caltor was still out there, plotting to take all he had.",
-    "string": "然而哈孔……从不相信自己真的赢了。他完全被偏执多疑所吞噬，坚信卡尔托依旧躲在暗处，密谋夺走他的一切。",
+    "string": "然而哈孔……从来不相信自己真的赢了。他被一种偏执彻底吞噬，总觉得卡尔托还活在外面，正密谋夺走他的一切。",
     "status": "TranslationComplete",
     "form_id": "05000977|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -3268,7 +3268,7 @@
   },
   {
     "original": "I don't know. But he has never made an appearance, has he?",
-    "string": "我不知道。但他再也没有现身过，不是吗？",
+    "string": "我不知道。不过他至今都没现身过，不是吗？",
     "status": "TranslationComplete",
     "form_id": "05000979|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -3277,7 +3277,7 @@
   },
   {
     "original": "Either he understands our kind's way of life as I do, or he has indeed perished in the battle.",
-    "string": "要么他像我一样懂得我们这一族的生存之道，要么他就是真的死在了那场战斗里。",
+    "string": "他要么像我一样明白我们同类的生存方式，要么确实已经死在那场战斗里了。",
     "status": "TranslationComplete",
     "form_id": "05000979|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -3286,7 +3286,7 @@
   },
   {
     "original": "I pray it's the latter. For if not, then you'll have only saved the day from Harkon - but not the night from his brother.",
-    "string": "我祈祷是后一种可能。因为如果不是，那你只不过是从哈孔手中拯救了白昼，却没能从他兄弟手中拯救黑夜。",
+    "string": "我祈祷是后一种可能。否则的话，你只是从哈孔手里保住了白天，却没能从他兄弟手里守住黑夜。",
     "status": "TranslationComplete",
     "form_id": "05000979|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -3295,7 +3295,7 @@
   },
   {
     "original": "And that's what drove Harkon to seek the prophecy?",
-    "string": "正是这件事促使哈孔去追寻预言？",
+    "string": "就是这件事促使哈孔去追寻那个预言的吗？",
     "status": "TranslationComplete",
     "form_id": "0500097A|FDE Valerica.esp",
     "type": "DIAL FULL",
@@ -3304,7 +3304,7 @@
   },
   {
     "original": "Correct. In his mind, if he can secure dominion over all the vampires, then he'll have eyes across the world - all scouring for Caltor's traces.",
-    "string": "没错。在他看来，只要能掌控所有吸血鬼，他的眼线就能遍布整个世界——全都在四处搜寻卡尔托的踪迹。",
+    "string": "没错。在他看来，只要能掌控所有吸血鬼，他的眼线就能遍布整个世界——全都用来搜寻卡尔托的踪迹。",
     "status": "TranslationComplete",
     "form_id": "0500097B|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -3313,7 +3313,7 @@
   },
   {
     "original": "In his narrow view, the only thing that can threaten a Volkihar is another Volkihar. But in fighting a ghost, he'd expose all our kind to the living.",
-    "string": "在他狭隘的观念里，唯一能威胁沃基哈尔族人的只有另一个沃基哈尔。但为了对付一个幽灵，他却把整个种族都暴露给了生者。",
+    "string": "在他狭隘的观念里，唯一能威胁到沃基哈尔的，就只有另一个沃基哈尔。可为了和一个幽灵作战，他却会把我们所有同类都暴露在活人面前。",
     "status": "TranslationComplete",
     "form_id": "0500097B|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -3322,7 +3322,7 @@
   },
   {
     "original": "With his obsession over Caltor and the prophecy, the vast kingdom he carved eventually fell apart. The Reach rose first, then Falkreath followed.",
-    "string": "他对卡尔托和预言的执念，最终让他打下的辽阔王国土崩瓦解。瑞驰率先起事，佛克瑞斯紧随其后。",
+    "string": "由于他痴迷于防备卡尔托和追寻预言，他一手打下的庞大王国最终还是四分五裂了。瑞驰领最先反抗，随后佛克瑞斯领也跟上了。",
     "status": "TranslationComplete",
     "form_id": "0500097B|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -3331,7 +3331,7 @@
   },
   {
     "original": "Before long, I discovered the Daughters of Coldharbor's role in the prophecy... and you know the rest.",
-    "string": "不久之后，我发现了冷港之女在预言中所扮演的角色……后来的事你也都知道了。",
+    "string": "没过多久，我发现了冷港之女在预言中的作用……后面的事你都知道了。",
     "status": "TranslationComplete",
     "form_id": "0500097B|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -3340,7 +3340,7 @@
   },
   {
     "original": "Your family was destroyed by ambition and powerlust, nothing else.",
-    "string": "你的家族毁于野心和权欲，别无其他。",
+    "string": "你的家庭是被野心和对权力的贪欲毁掉的，没有别的原因。",
     "status": "TranslationComplete",
     "form_id": "0500097C|FDE Valerica.esp",
     "type": "DIAL FULL",
@@ -3358,7 +3358,7 @@
   },
   {
     "original": "Your family suffered because of Molag Bal's sadism.",
-    "string": "你的家族遭受的一切苦难，都是莫拉格·巴尔的残虐行径造成的。",
+    "string": "你的家庭之所以遭罪，全是因为莫拉格·巴尔的施虐欲。",
     "status": "TranslationComplete",
     "form_id": "0500097E|FDE Valerica.esp",
     "type": "DIAL FULL",
@@ -3367,7 +3367,7 @@
   },
   {
     "original": "Power amplifies what already is, just as Molag Bal only widened the chasm that was already there.",
-    "string": "力量只会放大已经存在的东西，就像莫拉格·巴尔只是拓宽了原本就存在的裂痕。",
+    "string": "力量只会放大原本就存在的东西，就像莫拉格·巴尔也只是扩大了原本就已经存在的裂痕。",
     "status": "TranslationComplete",
     "form_id": "0500097F|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -3376,7 +3376,7 @@
   },
   {
     "original": "You and Harkon were both to blame for your family's destruction.",
-    "string": "你和哈孔都要为家族的毁灭承担责任。",
+    "string": "你和哈孔都要为家庭的毁灭承担责任。",
     "status": "TranslationComplete",
     "form_id": "05000980|FDE Valerica.esp",
     "type": "DIAL FULL",
@@ -3385,7 +3385,7 @@
   },
   {
     "original": "How dare you judge me? You intrude my daughter's life and pretend to lecture her own mother!",
-    "string": "你凭什么来评判我？你闯进我女儿的生活，还妄想教训她的母亲！",
+    "string": "你怎么敢评判我？你闯入了我女儿的生活，还装模作样地教训起她亲生母亲来了！",
     "status": "TranslationComplete",
     "form_id": "05000981|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -3394,7 +3394,7 @@
   },
   {
     "original": "I only feel pity for Serana. She doesn't deserve to be born to Clan Volkihar.",
-    "string": "我只是为瑟拉娜感到可惜。她不该生在沃基哈尔氏族。",
+    "string": "我只是为瑟拉娜感到可惜。她不该出生在沃基哈尔氏族。",
     "status": "TranslationComplete",
     "form_id": "05000982|FDE Valerica.esp",
     "type": "DIAL FULL",
@@ -3403,7 +3403,7 @@
   },
   {
     "original": "I... I guess.",
-    "string": "我……我想也是。",
+    "string": "我……我想是吧。",
     "status": "TranslationComplete",
     "form_id": "05000983|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -3412,7 +3412,7 @@
   },
   {
     "original": "I married Harkon for power and riches, and indeed, I got what I came for... But in the end, was it worth enabling a monster like him?",
-    "string": "我嫁给哈孔是为了权力和财富，我也确实得到了想要的……但到了最后，助长这么一个怪物真的值得吗？",
+    "string": "我为了权力和财富嫁给哈孔，而且确实得到了我想要的东西……但到头来，为了这些去纵容他这样一个怪物，真的值得吗？",
     "status": "TranslationComplete",
     "form_id": "05000985|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -3421,7 +3421,7 @@
   },
   {
     "original": "I guess only the Maker can answer this, if there exists one.",
-    "string": "我想只有造物主才能回答这个问题，如果真有造物主的话。",
+    "string": "我想只有造物主才能回答这个问题了，如果真有造物主的话。",
     "status": "TranslationComplete",
     "form_id": "05000985|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -3430,7 +3430,7 @@
   },
   {
     "original": "For now, it is enough to see my daughter smile as she did before all this... Before the Blood. For that gift alone, I thank you.",
-    "string": "而现在，只要能看到女儿重新露出笑容，就像这一切发生前那样……在染上吸血鬼血脉之前那样，我就心满意足了。单是这份厚礼，我都要谢谢你。",
+    "string": "只要能看到我女儿像这一切发生之前……在拥有这身血脉之前那样露出笑容，就已经足够了。单凭这份礼物，我就要谢谢你。",
     "status": "TranslationComplete",
     "form_id": "05000985|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -3448,7 +3448,7 @@
   },
   {
     "original": "After everything you've been through because of it... I understand. However it may pain me to see you become mortal.",
-    "string": "你因它承受了那么多……我明白。虽然看你变回凡人，我心里会难受。",
+    "string": "因为这身血脉，你经历了那么多事……我能理解。哪怕看着你变回凡人会让我很心痛。",
     "status": "TranslationComplete",
     "form_id": "0500098B|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -3457,7 +3457,7 @@
   },
   {
     "original": "Well. That was easier than I expected.",
-    "string": "嗯。这比我预想的容易多了。",
+    "string": "嗯。这比我预想的要容易得多。",
     "status": "TranslationComplete",
     "form_id": "0500098D|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -3466,7 +3466,7 @@
   },
   {
     "original": "Is this truly what you want? If you ever regret this decision, I can always-",
-    "string": "这真的是你想要的吗？如果你后悔这个决定，我随时可以……",
+    "string": "这真的是你想要的吗？要是你以后后悔了这个决定，我随时可以……",
     "status": "TranslationComplete",
     "form_id": "0500098F|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -3475,7 +3475,7 @@
   },
   {
     "original": "This IS what I want. Once, I believed I had no choice but to play my part in others' plans... But now, I finally have a life to live again.",
-    "string": "这就是我想要的。曾经，我以为自己别无选择，只能在别人的计划里扮演自己的角色……但现在，我终于又能为自己活一次了。",
+    "string": "这就是我想要的。曾经，我以为自己别无选择，只能在别人的计划里扮演自己的角色……但现在，我终于能重新过属于自己的人生了。",
     "status": "TranslationComplete",
     "form_id": "05000991|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -3484,7 +3484,7 @@
   },
   {
     "original": "Is it worth the price of immortality?",
-    "string": "这值得用永生来换吗？",
+    "string": "这值得拿永生作为代价吗？",
     "status": "TranslationComplete",
     "form_id": "05000993|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -3493,7 +3493,7 @@
   },
   {
     "original": "Better to live a brief, vibrant life, than to spend eternity in darkness.",
-    "string": "与其在黑暗中虚度永恒，不如过一段短暂却精彩的人生。",
+    "string": "与其在黑暗中度过永恒，不如过一段短暂而鲜活的人生。",
     "status": "TranslationComplete",
     "form_id": "05000995|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -3502,7 +3502,7 @@
   },
   {
     "original": "Then live the life you want, Serana. I will mourn the day my child's hair turns silver - but smile, knowing she filled her years with joy and peace.",
-    "string": "那就去过你想要的生活吧，瑟拉娜。当我的孩子头发花白的那一天，我会为此伤心。但只要知道她这一生都充满了快乐与平静，我也会感到欣慰。",
+    "string": "那就去过你想要的生活吧，瑟拉娜。当我的孩子头发花白的那一天，我会为此伤心；但一想到她这一生都充满喜悦与平静，我也会微笑的。",
     "status": "TranslationComplete",
     "form_id": "05000997|FDE Valerica.esp",
     "type": "INFO NAM1",
@@ -3511,7 +3511,7 @@
   },
   {
     "original": "I can smell the honey well enough. A pity I can't taste it... Before I took the Blood, honeyed wine used to be my favorite.",
-    "string": "我闻得到这浓郁的蜜香。可惜尝不出味道……在我接受吸血鬼血脉之前，蜜酒曾是我的最爱。",
+    "string": "这股蜂蜜味我闻得清清楚楚。可惜我尝不出味道了……在变成吸血鬼之前，蜂蜜酒曾经是我的最爱。",
     "status": "TranslationComplete",
     "form_id": "05000803|FDE Valerica SDA.esp",
     "type": "INFO NAM1",
@@ -3520,7 +3520,7 @@
   },
   {
     "original": "Nothing kills a man's ego like defeat. With each failed siege, compounded by the eastern Jarls' reinforcements, Harkon's health began to fail him.",
-    "string": "没有什么比失败更能击垮一个男人的自尊心了。随着一次又一次围城受挫，再加上东部领主们的援军，哈孔的身体状况开始每况愈下。",
+    "string": "没有什么比失败更能摧毁一个男人的自尊心了。随着一次次围城失败，再加上东部领主们的援军，哈孔的身体也开始垮了。",
     "status": "TranslationComplete",
     "form_id": "05000956|FDE Valerica SDA.esp",
     "type": "INFO NAM1",
@@ -3529,7 +3529,7 @@
   },
   {
     "original": "The same would have been attempted by anyone had they the means. I merely played the game as it was meant to be played.",
-    "string": "任何人只要有那个本事，都会做出同样的事。我只不过是按照游戏本来的规则在玩而已。",
+    "string": "换作任何人，只要有那个手段，都会尝试这么做。我只是按这场游戏本来的规则去玩而已。",
     "status": "TranslationComplete",
     "form_id": "05000937|FDE Valerica SDA.esp",
     "type": "INFO NAM1",
@@ -3538,7 +3538,7 @@
   },
   {
     "original": "Once Harkon claimed the throne, he began a decade-long campaign to subjugate all of Western Skyrim.",
-    "string": "哈孔一坐上王位，就发动了一场长达十年、旨在征服整个西天际的战争。",
+    "string": "哈孔一坐上王座，就发起了一场长达十年的战役，企图征服整个西天际。",
     "status": "TranslationComplete",
     "form_id": "05000937|FDE Valerica SDA.esp",
     "type": "INFO NAM1",
@@ -3547,7 +3547,7 @@
   },
   {
     "original": "I craved luxury. I thirsted for prestige. Carnage was merely the means... never the purpose.",
-    "string": "我渴望奢华，我渴求名望。杀戮只不过是达到目的的手段……绝对不是初衷。",
+    "string": "我渴望奢华，我渴求名望。杀戮不过是手段……从来不是目的。",
     "status": "TranslationComplete",
     "form_id": "05000937|FDE Valerica SDA.esp",
     "type": "INFO NAM1",
@@ -3565,7 +3565,7 @@
   },
   {
     "original": "Of course. Serana must have grown sick of these stories at this point - so I'll settle for sharing them with her friends.",
-    "string": "当然。瑟拉娜现在肯定已经听厌了这些故事，所以我就退而求其次，和她的朋友分享吧。",
+    "string": "当然。瑟拉娜现在肯定已经听腻这些故事了，所以我就只好退而求其次，讲给她的朋友们听。",
     "status": "TranslationComplete",
     "form_id": "0500092F|FDE Valerica SDA.esp",
     "type": "INFO NAM1",
@@ -3574,7 +3574,7 @@
   },
   {
     "original": "Can you tell me more about your past life?",
-    "string": "你能告诉我更多关于你过去生活的事情吗？",
+    "string": "你能再多跟我说说你以前的生活吗？",
     "status": "TranslationComplete",
     "form_id": "0500092F|FDE Valerica SDA.esp",
     "type": "INFO RNAM",
@@ -3583,7 +3583,7 @@
   },
   {
     "original": "As time went on, my coven grew in power. So much that it caught the attention of a fierce general, who would seek an alliance with my sisterhood.",
-    "string": "随着时间的推移，我的女巫团势力日渐壮大，以至于引起了一位骁勇善战的将军的注意，他主动想与我的姐妹会结盟。",
+    "string": "随着时间推移，我的女巫团越来越强大。强大到引起了一位凶悍将军的注意，他主动来寻求与我们的姐妹会结盟。",
     "status": "TranslationComplete",
     "form_id": "0500091E|FDE Valerica SDA.esp",
     "type": "INFO NAM1",
@@ -3601,7 +3601,7 @@
   },
   {
     "original": "So what happened after Harkon's bloody conquests?",
-    "string": "那么哈孔血腥的征服之后又发生了什么？",
+    "string": "那么哈孔的血腥征服之后又发生了什么？",
     "status": "TranslationComplete",
     "form_id": "05000942|FDE Valerica SDA.esp",
     "type": "DIAL FULL",
@@ -3610,7 +3610,7 @@
   },
   {
     "original": "In ten years' time, Clan Volkihar's armies swept over all of the West. The dark magic we've conjuered can still be felt in Hjaalmarch today.",
-    "string": "在短短十年间，沃基哈尔氏族的军队便席卷了整个西部。我们施展的黑暗魔法至今仍能在希雅陲领感受得到。",
+    "string": "十年间，沃基哈尔氏族的军队席卷了整个西部。我们当年施展的黑暗魔法，直到今天在希雅陲领还能感受到。",
     "status": "TranslationComplete",
     "form_id": "05000943|FDE Valerica SDA.esp",
     "type": "INFO NAM1",
@@ -3619,7 +3619,7 @@
   },
   {
     "original": "Molag Bal must've been pleased by Harkon, for he was rewarded with an heir. As his power reached its zenith, I became pregnant with Serana.",
-    "string": "莫拉格·巴尔一定对哈孔很满意，因为哈孔得到了一位继承人作为奖赏。就在他的权力达到顶峰时，我怀上了瑟拉娜。",
+    "string": "莫拉格·巴尔一定对哈孔很满意，所以赏赐给了他一个继承人。就在他的权势达到顶峰时，我怀上了瑟拉娜。",
     "status": "TranslationComplete",
     "form_id": "05000943|FDE Valerica SDA.esp",
     "type": "INFO NAM1",
@@ -3637,7 +3637,7 @@
   },
   {
     "original": "A conquest to celebrate his heir's birth.",
-    "string": "用一场征服来庆祝继承人的诞生。",
+    "string": "用一场征服来庆祝继承人的降生。",
     "status": "TranslationComplete",
     "form_id": "0500094D|FDE Valerica SDA.esp",
     "type": "INFO NAM1",
@@ -3646,7 +3646,7 @@
   },
   {
     "original": "And what did Harkon have to do?",
-    "string": "那哈孔这边要做什么？",
+    "string": "那哈孔得做什么？",
     "status": "TranslationComplete",
     "form_id": "05000967|FDE Valerica SDA.esp",
     "type": "DIAL FULL",
@@ -3655,7 +3655,7 @@
   },
   {
     "original": "A thousand innocent souls - Reachmen and Aedra worshippers - impaled on the plains of Whiterun, to mimic the ritual Molag Bal demanded.",
-    "string": "一千个无辜的灵魂，包括瑞驰人和伊德拉信徒，被穿刺在白漫城的平原上，以此来模仿莫拉格·巴尔所要求的献祭仪式。",
+    "string": "一千个无辜的灵魂——瑞驰人和伊德拉的信徒，被穿刺在白漫城的平原上，用来模仿莫拉格·巴尔要求的仪式。",
     "status": "TranslationComplete",
     "form_id": "05000968|FDE Valerica SDA.esp",
     "type": "INFO NAM1",
@@ -3664,7 +3664,7 @@
   },
   {
     "original": "One could mistake the spires for a forest of blood and flesh.",
-    "string": "那些尖刺密密麻麻，甚至会被人误以为是一片血肉森林。",
+    "string": "那些尖桩，远远看去几乎会被误认作一片血肉森林。",
     "status": "TranslationComplete",
     "form_id": "05000968|FDE Valerica SDA.esp",
     "type": "INFO NAM1",
@@ -3673,7 +3673,7 @@
   },
   {
     "original": "After we became vampires, Harkon grew ever more distant to his family. Whether it was due to our newfound nature, or...",
-    "string": "成为吸血鬼之后，哈孔与家人越来越疏远。不知是因为我们新生得来的本性，还是……",
+    "string": "我们变成吸血鬼以后，哈孔对家人越来越疏远。不知道是因为我们新获得的本性，还是因为……",
     "status": "TranslationComplete",
     "form_id": "0500096E|FDE Valerica SDA.esp",
     "type": "INFO NAM1",
@@ -3682,7 +3682,7 @@
   },
   {
     "original": "Well. What mattered to him was that Whiterun became a pile of rubble, and the armies of the east raised as walking corpses under his command.",
-    "string": "唉。对他来说，要紧的是白漫城沦为一片废墟，东部的军队化作受他控制的行尸走肉。",
+    "string": "算了。对他来说，重要的是白漫城沦为了一片废墟，东部的军队化作受他控制的行尸走肉。",
     "status": "TranslationComplete",
     "form_id": "0500096E|FDE Valerica SDA.esp",
     "type": "INFO NAM1",
@@ -3691,7 +3691,7 @@
   },
   {
     "original": "He had what he wanted. All the price he had to pay was something he'd long considered lost.",
-    "string": "他得到了他想要的。而付出的代价，不过是他早已视为失去的东西。",
+    "string": "他得到了他想要的。他需要付出的全部代价，不过是他早就以为失去了的东西。",
     "status": "TranslationComplete",
     "form_id": "0500096E|FDE Valerica SDA.esp",
     "type": "INFO NAM1",
@@ -3700,7 +3700,7 @@
   },
   {
     "original": "And that's what drove Harkon to seek the prophecy?",
-    "string": "正是这件事促使哈孔去追寻预言？",
+    "string": "就是这件事促使哈孔去追寻那个预言的吗？",
     "status": "TranslationComplete",
     "form_id": "0500097A|FDE Valerica SDA.esp",
     "type": "DIAL FULL",
@@ -3709,11 +3709,1262 @@
   },
   {
     "original": "Before long, I discovered the Daughters of Coldharbor's role in the prophecy... and you know the rest.",
-    "string": "不久之后，我发现了冷港之女在预言中所扮演的角色……后来的事你也都知道了。",
+    "string": "没过多久，我发现了冷港之女在预言中的作用……后面的事你都知道了。",
     "status": "TranslationComplete",
     "form_id": "0500097B|FDE Valerica SDA.esp",
     "type": "INFO NAM1",
     "index": 4,
+    "editor_id": ""
+  },
+  {
+    "original": "Did you spend all these years in the Soul Cairn alone?",
+    "string": "这些年你都是一个人在灵魂石冢里度过的吗？",
+    "status": "TranslationComplete",
+    "form_id": "0500099B|FDE Valerica.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaValerica2Romance10"
+  },
+  {
+    "original": "Years? Centuries? Eons? In the Soul Cairn, one easily forgets the passage of time.",
+    "string": "几年？几百年？还是无数年？在灵魂石冢里，人很容易就忘了时间的流逝。",
+    "status": "TranslationComplete",
+    "form_id": "0500099C|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "But yes... all this time, I had only skeletons for company. If you don't count Durnehviir and the Ideal Masters, that is.",
+    "string": "不过没错……这么久以来，陪着我的只有骷髅。当然，前提是不算杜耐维尔和理想之主。",
+    "status": "TranslationComplete",
+    "form_id": "0500099C|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "Skeletons? Were they good company?",
+    "string": "骷髅？它们算好伙伴吗？",
+    "status": "TranslationComplete",
+    "form_id": "0500099D|FDE Valerica.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaValerica2Romance11"
+  },
+  {
+    "original": "Well... at least they don't talk back to their maker.",
+    "string": "嗯……至少它们不会跟创造自己的主人顶嘴。",
+    "status": "TranslationComplete",
+    "form_id": "0500099E|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Sounds boring. I'd rather die.",
+    "string": "听起来真无聊，我还不如死了算了。",
+    "status": "TranslationComplete",
+    "form_id": "0500099F|FDE Valerica.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaValerica2Romance12"
+  },
+  {
+    "original": "When you've lived for ten mortal lifetimes, excitement is hardly something you pursue anymore.",
+    "string": "当你活了相当于凡人十辈子的时间，刺激早就不是你会追求的东西了。",
+    "status": "TranslationComplete",
+    "form_id": "050009A0|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Still... the boredom does get unbearable at times.",
+    "string": "不过……那种无聊有时候确实让人受不了。",
+    "status": "TranslationComplete",
+    "form_id": "050009A0|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "You must feel lonely.",
+    "string": "你一定觉得很孤独吧。",
+    "status": "TranslationComplete",
+    "form_id": "050009A1|FDE Valerica.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaValerica2Romance13"
+  },
+  {
+    "original": "In the earlier days of my exile, I conjured Daedra to ward off the stillness.",
+    "string": "在流亡初期，为了打破这种沉寂，我召唤过迪德拉。",
+    "status": "TranslationComplete",
+    "form_id": "050009A2|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "But their tongues were fire and conquest - their words echoes of the tyrant I fled.",
+    "string": "但它们张口闭口都是战火与征服，那些话听起来就像我逃离的那个暴君的回音。",
+    "status": "TranslationComplete",
+    "form_id": "050009A2|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "In time, I understood - this boredom, this solitude... this was the price for my daughter's safety. A price I learned to bear.",
+    "string": "时间长了，我也想通了，这份无聊、这份孤独……都是为了换取我女儿安全的代价。一个我学会去承受的代价。",
+    "status": "TranslationComplete",
+    "form_id": "050009A2|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 3,
+    "editor_id": ""
+  },
+  {
+    "original": "But now you don't have to pay that price anymore. Harkon is dead.",
+    "string": "但现在你不用再承受这些了。哈孔已经死了。",
+    "status": "TranslationComplete",
+    "form_id": "050009A3|FDE Valerica.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaValerica2Romance13a"
+  },
+  {
+    "original": "Don't I? Even with him dead, my daughter will never forgive the eons I've stripped from her... The eons she could've spent seeing this world.",
+    "string": "真的不用了吗？就算他死了，我女儿也永远不会原谅我剥夺了她那么漫长的岁月……那些她本可以用来看看这个世界的岁月。",
+    "status": "TranslationComplete",
+    "form_id": "050009A4|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Serana just needs time to understand.",
+    "string": "瑟拉娜只是需要时间去理解。",
+    "status": "TranslationComplete",
+    "form_id": "050009A5|FDE Valerica.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaValerica2Romance13ai"
+  },
+  {
+    "original": "Heh. Time...",
+    "string": "呵。时间……",
+    "status": "TranslationComplete",
+    "form_id": "050009A6|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Time has no meaning to our kind. Surely you understand that by now.",
+    "string": "时间对我们这种存在毫无意义。事到如今，你肯定也明白这一点。",
+    "status": "TranslationComplete",
+    "form_id": "050009A6|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "Will she? With what finite time she has left?",
+    "string": "她真的会吗？就凭她剩下那点有限的时间？",
+    "status": "TranslationComplete",
+    "form_id": "050009A7|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "You try to offer comfort, but I have no use for it. Harkon is dust. Clan Volkihar is now guided by sense... That is comfort enough.",
+    "string": "你想安慰我，但我不需要。哈孔已经化作尘土，沃基哈尔氏族现在也终于由理智主导……这就足够让我安心了。",
+    "status": "TranslationComplete",
+    "form_id": "050009A9|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Your comfort is unnecessary. To hear only the echo of Harkon's terror in the now empty halls of Castle Volkihar... that is my solace.",
+    "string": "没必要安慰我。在如今空荡荡的沃基哈尔城堡大厅里，哈孔制造的恐怖只剩下了回响……这就是我的慰藉。",
+    "status": "TranslationComplete",
+    "form_id": "050009AA|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "You still have me.",
+    "string": "你还有我。",
+    "status": "TranslationComplete",
+    "form_id": "050009AB|FDE Valerica.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaValerica2Romance13aii"
+  },
+  {
+    "original": "You? You are but the stranger who inserted himself into my family's affairs out of nowhere.",
+    "string": "你？你只是个不知道从哪冒出来、硬要插手我家事的陌生男人。",
+    "status": "TranslationComplete",
+    "form_id": "050009AC|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "You? You are but the stranger who inserted herself into my family's affairs out of nowhere.",
+    "string": "你？你只是个不知道从哪冒出来、硬要插手我家事的陌生女人。",
+    "status": "TranslationComplete",
+    "form_id": "050009AD|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Your brief presence in my life would hardly matter were you not Harkon's slayer.",
+    "string": "要不是你杀了哈孔，你在我生命中这短暂的出现根本无关紧要。",
+    "status": "TranslationComplete",
+    "form_id": "050009AF|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "But that's the point. I was the one who saved you and Serana.",
+    "string": "可重点就在这里。是我救了你和瑟拉娜。",
+    "status": "TranslationComplete",
+    "form_id": "050009B0|FDE Valerica.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaValerica2Romance13aii1"
+  },
+  {
+    "original": "Point taken.",
+    "string": "有道理。",
+    "status": "TranslationComplete",
+    "form_id": "050009B1|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "So much for your gratitude for the one who saved your family.",
+    "string": "原来你就是这么感谢救了你们一家的人啊。",
+    "status": "TranslationComplete",
+    "form_id": "050009B2|FDE Valerica.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaValerica2Romance13aii2"
+  },
+  {
+    "original": "No... You didn't. It had died eons ago, when Harkon first discovered the prophecy.",
+    "string": "不……你没有。这个家早在无数年前，在哈孔第一次发现那个预言时，就已经死了。",
+    "status": "TranslationComplete",
+    "form_id": "050009B3|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "But your point is well taken.",
+    "string": "不过你的意思我明白了。",
+    "status": "TranslationComplete",
+    "form_id": "050009B3|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "Perhaps my words were... overly harsh. Regardless of your motives, you slew the monster that haunted my daughter and set us both free.",
+    "string": "也许我的话……说得太重了。不管你出于什么动机，你终究杀了那个一直缠着我女儿的怪物，让我们俩都获得了自由。",
+    "status": "TranslationComplete",
+    "form_id": "050009B5|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "But 'free'. If only we still have that luxury.",
+    "string": "只是，“自由”……要是我们还能享受这种奢侈就好了。",
+    "status": "TranslationComplete",
+    "form_id": "050009B5|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "What do you mean?",
+    "string": "你什么意思？",
+    "status": "TranslationComplete",
+    "form_id": "050009B6|FDE Valerica.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaValerica2Romance13aii1a"
+  },
+  {
+    "original": "It is... of no consequence. We have more pressing concerns than an old vampire's lament. Now, let's go.",
+    "string": "这……不重要。比起听一个老吸血鬼在这里感叹，我们还有更要紧的事要做。好了，我们走。",
+    "status": "TranslationComplete",
+    "form_id": "050009B7|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Let's talk about something else.",
+    "string": "我们聊点别的吧。",
+    "status": "TranslationComplete",
+    "form_id": "050009B9|FDE Valerica.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaValerica2zExit0"
+  },
+  {
+    "original": "I guess it paid off. Your daughter is safe now.",
+    "string": "我想这也算值了。你女儿现在很安全。",
+    "status": "TranslationComplete",
+    "form_id": "050009BB|FDE Valerica.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaValerica2Romance13b"
+  },
+  {
+    "original": "Safe, and forever distant.",
+    "string": "是安全了，但也永远疏远了。",
+    "status": "TranslationComplete",
+    "form_id": "050009BE|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "In saving Serana, I lost her. Now I have no one. It is a solitude I have... accepted.",
+    "string": "我救了瑟拉娜，却也失去了她。现在我身边一个人也没有。这份孤独，我已经……接受了。",
+    "status": "TranslationComplete",
+    "form_id": "050009BD|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "You're just decorating your selfish plan to seal her away.",
+    "string": "你不过是在美化你把她封印起来的自私计划。",
+    "status": "TranslationComplete",
+    "form_id": "050009BF|FDE Valerica.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaValerica2Romance13c"
+  },
+  {
+    "original": "Do NOT dare accuse me of selfishness! I sacrificed everything for her safety!",
+    "string": "你别想指责我自私！为了她的安全，我牺牲了一切！",
+    "status": "TranslationComplete",
+    "form_id": "050009C0|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "But what could you know of it? A fledgling who has sipped at immortality's cup. I paid the price in eternity, and I owe you no answers!",
+    "string": "可你又懂什么？一个才刚尝过永生滋味的新生吸血鬼。我付出了永恒作为代价，没必要向你交代什么！",
+    "status": "TranslationComplete",
+    "form_id": "050009C2|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "But what could you know of it? A mortal who'd fade before any true horror starts to bite. I paid the price in eternity, and I owe you no answers!",
+    "string": "可你又懂什么？一个在真正的恐怖还没来得及发作前就会凋零的凡人。我付出了永恒作为代价，没必要向你交代什么！",
+    "status": "TranslationComplete",
+    "form_id": "050009C3|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Do consider. Your 'companionship' is accepted... but hardly required.",
+    "string": "你最好想清楚。你的“陪伴”我可以接受……但绝不是非要不可。",
+    "status": "TranslationComplete",
+    "form_id": "050009C5|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Alright. If that's what you think. (Block romance)",
+    "string": "好吧。如果你是这么想的话。（关闭浪漫）",
+    "status": "TranslationComplete",
+    "form_id": "050009C6|FDE Valerica.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaValerica2Romance13aiii"
+  },
+  {
+    "original": "You have my thanks... for listening. But now, I would much rather return to my own counsel.",
+    "string": "谢谢你……愿意听我说这些。不过现在，我更想一个人待着静一静。",
+    "status": "TranslationComplete",
+    "form_id": "050009C7|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "You said you and Serana weren't free. Why was that?",
+    "string": "你之前说你和瑟拉娜并不自由，这是为什么？",
+    "status": "TranslationComplete",
+    "form_id": "050009C9|FDE Valerica.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaValerica2Romance20"
+  },
+  {
+    "original": "My family has always been prisoners. First to our own ambition, then to Molag Bal's covenant... forever to the pursuit of power.",
+    "string": "我们这个家一直都被囚禁着。先是受困于自己的野心，后来是莫拉格·巴尔的契约……永远被困在对力量的追逐里。",
+    "status": "TranslationComplete",
+    "form_id": "050009CA|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Even without the gift, Serana still bears the chains of our history. The memory of Harkon's sins... and mine.",
+    "string": "就算没有这份恩赐，瑟拉娜身上依然背负着我们历史的枷锁——那些关于哈孔……还有我所犯罪孽的记忆。",
+    "status": "TranslationComplete",
+    "form_id": "050009CC|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Serana alone turned away... and for that, she is shackled most cruelly - by the history she rejected. The memory of Harkon's sins... and mine.",
+    "string": "只有瑟拉娜转身背离了这一切……但也正因为如此，她遭受了最残酷的束缚——被她亲手拒绝的那段历史捆住。那些关于哈孔……还有我所犯罪孽的记忆。",
+    "status": "TranslationComplete",
+    "form_id": "050009CD|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Serana is freer than you realized.",
+    "string": "瑟拉娜比你想象的要自由得多。",
+    "status": "TranslationComplete",
+    "form_id": "050009CE|FDE Valerica.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaValerica2Romance22"
+  },
+  {
+    "original": "And no doubt, you believe you know her better than her own mother.",
+    "string": "毫无疑问，你肯定觉得你比她亲生母亲更了解她。",
+    "status": "TranslationComplete",
+    "form_id": "050009CF|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I helped Serana walk out of the past. Maybe I can help you too.",
+    "string": "我帮瑟拉娜走出了过去。也许我也能帮到你。",
+    "status": "TranslationComplete",
+    "form_id": "050009D0|FDE Valerica.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaValerica2Romance21"
+  },
+  {
+    "original": "Have you considered that we are not meant to escape the past, but to bear its weight with wisdom?",
+    "string": "你有没有想过，我们本就不该逃避过去，而是应该用智慧去承受它的重量？",
+    "status": "TranslationComplete",
+    "form_id": "050009D1|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I suppose there's no escaping the past.",
+    "string": "我想过去确实是逃不掉的。",
+    "status": "TranslationComplete",
+    "form_id": "050009D2|FDE Valerica.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaValerica2Romance23"
+  },
+  {
+    "original": "Correct.",
+    "string": "没错。",
+    "status": "TranslationComplete",
+    "form_id": "050009D3|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The past is both our prison and our fortress. It may shackle us... but with it, we fortify ourselves anew against each assault.",
+    "string": "过去既是我们的牢笼，也是我们的堡垒。它或许会束缚我们……但借着它，我们才能一次次重新武装自己，抵御每一次冲击。",
+    "status": "TranslationComplete",
+    "form_id": "050009D5|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "That's why I will never forget the past, regardless of the horror my husband's memory may conjure. It keeps me vigilant and alive.",
+    "string": "这就是为什么我绝不会忘记过去，不管关于我丈夫的记忆会唤起多么可怕的景象。它让我保持警惕，让我活下去。",
+    "status": "TranslationComplete",
+    "form_id": "050009D5|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "Survival is not built on happy delusions, but on bitter memory.",
+    "string": "想要活下去，靠的不是美好的幻想，而是痛苦的记忆。",
+    "status": "TranslationComplete",
+    "form_id": "050009D5|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 3,
+    "editor_id": ""
+  },
+  {
+    "original": "You want to be free from those memories. You're just denying it.",
+    "string": "你其实想摆脱那些记忆，只是不肯承认而已。",
+    "status": "TranslationComplete",
+    "form_id": "050009D6|FDE Valerica.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaValerica2Romance21a"
+  },
+  {
+    "original": "Should I weave a charm of forgetting, and become as blank as a child? We who are eternal do not let go. We must not.",
+    "string": "要我施个让人忘掉一切的法术，变得像个孩子一样一片空白吗？我们这些永生者不会放下过去，也绝不能放下。",
+    "status": "TranslationComplete",
+    "form_id": "050009D7|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Or you can survive by relying on others.",
+    "string": "或者你也可以靠别人活下去。",
+    "status": "TranslationComplete",
+    "form_id": "050009D8|FDE Valerica.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaValerica2Romance21b"
+  },
+  {
+    "original": "Others like you?",
+    "string": "像你这样的人吗？",
+    "status": "TranslationComplete",
+    "form_id": "050009D9|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "You're a capable man, but despite all the abilities at your command, you remain mortal - fleeting as we speak; a brief candle.",
+    "string": "你是个很有本事的男人，但不管你掌握了多少能力，你终究只是个凡人。就在我们说话的这一刻，你的生命也在不断流逝，就像一支很快就会燃尽的蜡烛。",
+    "status": "TranslationComplete",
+    "form_id": "050009DB|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "You're a capable woman, but despite all the abilities at your command, you remain mortal - fleeting as we speak; a brief candle.",
+    "string": "你是个很有本事的女人，但不管你掌握了多少能力，你终究只是个凡人。就在我们说话的这一刻，你的生命也在不断流逝，就像一支很快就会燃尽的蜡烛。",
+    "status": "TranslationComplete",
+    "form_id": "050009DC|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I placed my faith in a Vampire Lord once. Far more ambitious than you, and just as persuasive. I still bear the scars of that mistake.",
+    "string": "我曾经信任过一位吸血鬼领主。他比你更有野心，也同样极具说服力。直到现在，我身上还留着那个错误带来的伤疤。",
+    "status": "TranslationComplete",
+    "form_id": "050009DD|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "There's truth to that.",
+    "string": "你说的也有道理。",
+    "status": "TranslationComplete",
+    "form_id": "050009DE|FDE Valerica.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaValerica2Romance21c"
+  },
+  {
+    "original": "As an immortal, you would've understood this fact sooner or later.",
+    "string": "作为永生者，你迟早会明白这个事实的。",
+    "status": "TranslationComplete",
+    "form_id": "050009DF|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Perhaps the wisdoms I've learned are not for immortals alone.",
+    "string": "也许我领悟到的这些智慧，并不只是针对永生者的。",
+    "status": "TranslationComplete",
+    "form_id": "050009E0|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "It would be the height of folly for an immortal to place her full trust in you.",
+    "string": "让一个永生者把全部信任交给你，那简直是愚蠢透顶。",
+    "status": "TranslationComplete",
+    "form_id": "050009E2|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "You are no Harkon yet, of course. But what will a century make of you? Ten?",
+    "string": "当然，你现在还不是哈孔。但过了一百年，你会变成什么样？一千年后呢？",
+    "status": "TranslationComplete",
+    "form_id": "050009E3|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "To fully trust another eternal being... that would be my ultimate folly.",
+    "string": "去完全信任另一个永生者……那才是我最大的愚蠢。",
+    "status": "TranslationComplete",
+    "form_id": "050009E3|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "So you intend to live only with past wrongs? Be alone as you were in Soul Cairn?",
+    "string": "所以你就打算只守着过去的错误活下去？像在灵魂石冢里那样孤身一人吗？",
+    "status": "TranslationComplete",
+    "form_id": "050009E4|FDE Valerica.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaValerica2Romance21bi"
+  },
+  {
+    "original": "As I said before - such is the price for Serana's safety. I bore it for an eternity already... What is one eternity more?",
+    "string": "我之前就说过，这是换取瑟拉娜安全的代价。我已经承受了一段永恒……再多一段永恒又算得了什么？",
+    "status": "TranslationComplete",
+    "form_id": "050009E5|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Even if someone still cares about you?",
+    "string": "就算还有人在乎你，你也打算这样？",
+    "status": "TranslationComplete",
+    "form_id": "050009E6|FDE Valerica.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaValerica2Romance21bi1"
+  },
+  {
+    "original": "What are you trying to say?",
+    "string": "你想说什么？",
+    "status": "TranslationComplete",
+    "form_id": "050009E7|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I still disagree. But it's your life, and I respect that. (Block romance)",
+    "string": "我还是不同意。但这是你的人生，我尊重你的选择。（关闭浪漫）",
+    "status": "TranslationComplete",
+    "form_id": "050009E8|FDE Valerica.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaValerica2Romance21bi2"
+  },
+  {
+    "original": "Your approval is not required, but your respect for my decision is. And on that matter, we are agreed.",
+    "string": "我不需要你的赞同，但我需要你尊重我的决定。在这一点上，我们达成了一致。",
+    "status": "TranslationComplete",
+    "form_id": "050009E9|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "If you want to live miserably, who am I to pull you out of it? (Block romance)",
+    "string": "既然你自己想过得这么痛苦，我又凭什么非要把你拉出来呢？（关闭浪漫）",
+    "status": "TranslationComplete",
+    "form_id": "050009EA|FDE Valerica.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaValerica2Romance21bi3"
+  },
+  {
+    "original": "Perhaps you cannot understand. Perhaps you never will. But it'll suffice that you cease hounding me on the issue.",
+    "string": "也许你无法理解，也许你永远都不会理解。但只要你别再就这件事纠缠我，那就够了。",
+    "status": "TranslationComplete",
+    "form_id": "050009EB|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I want to be with you.",
+    "string": "我想和你在一起。",
+    "status": "TranslationComplete",
+    "form_id": "050009EC|FDE Valerica.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaValerica2Romance21bi1a"
+  },
+  {
+    "original": "Be with me? You? I had not figured you for a jester.",
+    "string": "和我在一起？你？我可没看出来你还是个小丑。",
+    "status": "TranslationComplete",
+    "form_id": "050009ED|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "What's so funny about it?",
+    "string": "这有什么好笑的？",
+    "status": "TranslationComplete",
+    "form_id": "050009EE|FDE Valerica.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaValerica2Romance21bi1ai"
+  },
+  {
+    "original": "You are mortal. Your brief existence fades before I could even finish a kiss.",
+    "string": "你只是个凡人。我一个吻还没结束，你那短暂的一生就已经消逝了。",
+    "status": "TranslationComplete",
+    "form_id": "050009EF|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I have lived for eras before your birth, and will continue to live in the centuries after your death.",
+    "string": "在你出生以前，我就已经活了好几个纪元；等你死后，我还会在接下来的几个世纪里继续活着。",
+    "status": "TranslationComplete",
+    "form_id": "050009EF|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "For both our sake, I'll pretend I never heard of this. Now, let's return to what matters.",
+    "string": "为了我们俩好，我就当没听过这话。现在，我们还是回到正事上来。",
+    "status": "TranslationComplete",
+    "form_id": "050009EF|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 3,
+    "editor_id": ""
+  },
+  {
+    "original": "Long before your father's father was formed in his mother's womb, I was already the matriarch of all vampire kind in Skyrim.",
+    "string": "早在你祖父还在他母亲腹中孕育之前，我就已经是天际所有吸血鬼的女族长了。",
+    "status": "TranslationComplete",
+    "form_id": "050009F0|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "It must take a profound arrogance, to believe yourself anything other than a child.",
+    "string": "得有多傲慢，才会不把自己当成一个孩子。",
+    "status": "TranslationComplete",
+    "form_id": "050009F0|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "Still...",
+    "string": "不过……",
+    "status": "TranslationComplete",
+    "form_id": "050009F0|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 3,
+    "editor_id": ""
+  },
+  {
+    "original": "Still?",
+    "string": "不过什么？",
+    "status": "TranslationComplete",
+    "form_id": "050009F1|FDE Valerica.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaValerica2Romance21bi1ai1"
+  },
+  {
+    "original": "This arrogance you wear like a crown... it mirrors his.",
+    "string": "你这副像戴着王冠一样的傲慢……简直和他如出一辙。",
+    "status": "TranslationComplete",
+    "form_id": "050009F2|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "A man from ages past, who taught me all I knew of love.",
+    "string": "一个来自遥远过去的男人，他教会了我关于爱的一切。",
+    "status": "TranslationComplete",
+    "form_id": "050009F2|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "What I'll say is this - I offer no warmth, no comfort, no soothing caress. You may fill the void he left, but that void will always bear his shape.",
+    "string": "我只能这么告诉你，我给不了温暖，给不了安慰，也给不了轻柔的爱抚。你或许能填补他留下的空缺，但那个空缺永远都带着他的形状。",
+    "status": "TranslationComplete",
+    "form_id": "050009F2|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 3,
+    "editor_id": ""
+  },
+  {
+    "original": "Knowing this - do you still desire me?",
+    "string": "知道了这些，你还想要我吗？",
+    "status": "TranslationComplete",
+    "form_id": "050009F2|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 4,
+    "editor_id": ""
+  },
+  {
+    "original": "You have friends who care about you. Such as me. (Block romance)",
+    "string": "你还是有朋友关心你的，比如我。（关闭浪漫）",
+    "status": "TranslationComplete",
+    "form_id": "050009F3|FDE Valerica.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaValerica2Romance21bi1b"
+  },
+  {
+    "original": "Friends, you say?",
+    "string": "你是说，朋友？",
+    "status": "TranslationComplete",
+    "form_id": "050009F4|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I have never truly confided in anyone - as regrettably as it is, not even in my own flesh and blood.",
+    "string": "我从来没有真正向任何人倾诉过。说来遗憾，哪怕对自己的亲生骨肉也是如此。",
+    "status": "TranslationComplete",
+    "form_id": "050009F4|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "Yet you and I have shared more understanding in this short while... than Harkon and I exchanged words in the last century of our union.",
+    "string": "可你我在这短短的时间里彼此建立起的理解……比我和哈孔在婚姻最后一百年里说过的话还要多。",
+    "status": "TranslationComplete",
+    "form_id": "050009F4|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 3,
+    "editor_id": ""
+  },
+  {
+    "original": "So, yes... 'Friends'. If friendship does exist, then perhaps this is its shape.",
+    "string": "所以，没错……“朋友”。如果友谊真的存在，或许就是现在这种模样。",
+    "status": "TranslationComplete",
+    "form_id": "050009F4|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 4,
+    "editor_id": ""
+  },
+  {
+    "original": "You think Serana hates you, but she's long forgiven her mother. (Block romance)",
+    "string": "你以为瑟拉娜恨你，但她早就原谅自己的母亲了。（关闭浪漫）",
+    "status": "TranslationComplete",
+    "form_id": "050009F5|FDE Valerica.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaValerica2Romance21bi1c"
+  },
+  {
+    "original": "Did she? ...Is it even possible for things to go back the way they were?",
+    "string": "真的吗？……事情还有可能回到过去那样吗？",
+    "status": "TranslationComplete",
+    "form_id": "050009F6|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Yes. All you have to do is to reach out.",
+    "string": "是的。你只要主动迈出一步就行了。",
+    "status": "TranslationComplete",
+    "form_id": "050009F7|FDE Valerica.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaValerica2Romance21bi1ci"
+  },
+  {
+    "original": "No. The past was, as you said, horrible. You should forge a new future with her.",
+    "string": "不。正如你所说，过去太糟糕了。你应该和她一起开创一个崭新的未来。",
+    "status": "TranslationComplete",
+    "form_id": "050009F9|FDE Valerica.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaValerica2Romance21bi1cii"
+  },
+  {
+    "original": "I thought this to be a price eternal, but perhaps it never had to be. Not if I tried to amend things with my daughter.",
+    "string": "我原以为这是个永恒的代价，但也许本来就不必如此。只要我试着去修复和女儿的关系，就不会是这样。",
+    "status": "TranslationComplete",
+    "form_id": "050009FB|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": "aaithoughtthis"
+  },
+  {
+    "original": "Thank you... my friend.",
+    "string": "谢谢你……朋友。",
+    "status": "TranslationComplete",
+    "form_id": "050009FB|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": "aaithoughtthis"
+  },
+  {
+    "original": "Very well. Then let's return to the road.",
+    "string": "好吧。那我们继续赶路吧。",
+    "status": "TranslationComplete",
+    "form_id": "05000A07|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": "aaverywellthen"
+  },
+  {
+    "original": "Actually, it was nothing. (Block romance)",
+    "string": "算了，其实没什么。（关闭浪漫）",
+    "status": "TranslationComplete",
+    "form_id": "050009FD|FDE Valerica.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaValerica2Romance21bi1d"
+  },
+  {
+    "original": "Even after everything he's done to hurt you and your daughter?",
+    "string": "哪怕他曾经那样伤害过你和你的女儿？",
+    "status": "TranslationComplete",
+    "form_id": "050009FF|FDE Valerica.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaValerica2Romance21bi1ai1a"
+  },
+  {
+    "original": "Yes. Even after everything.",
+    "string": "是的。就算发生了那一切。",
+    "status": "TranslationComplete",
+    "form_id": "05000A00|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I can't agree with that. I want there to be something real between us.",
+    "string": "我不能同意。我希望我们之间能有真实的情感。",
+    "status": "TranslationComplete",
+    "form_id": "05000A01|FDE Valerica.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaValerica2Romance21bi1ai1b"
+  },
+  {
+    "original": "I can respect that longing, even if it is a need I will not fulfil... The world holds other hearts, warmer than my own, that may offer what you seek.",
+    "string": "我能尊重你的这份渴望，哪怕我不会去满足它……这世上还有比我更温暖的心，或许能给你想要的东西。",
+    "status": "TranslationComplete",
+    "form_id": "05000A02|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Come. The road awaits.",
+    "string": "走吧，前方的路还等着我们。",
+    "status": "TranslationComplete",
+    "form_id": "05000A02|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "I think I can live with that.",
+    "string": "我想我可以接受。",
+    "status": "TranslationComplete",
+    "form_id": "05000A03|FDE Valerica.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaValerica2Romance21bi1ai1c"
+  },
+  {
+    "original": "Good. Then let's return our gaze to the world...",
+    "string": "很好。那就让我们把目光重新投向这个世界……",
+    "status": "TranslationComplete",
+    "form_id": "05000A04|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "My Vampire Lord.",
+    "string": "我的吸血鬼领主。",
+    "status": "TranslationComplete",
+    "form_id": "05000A04|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "Actually, it might be a bad idea. Forget I asked.",
+    "string": "算了，这可能不是个好主意。就当我没问过吧。",
+    "status": "TranslationComplete",
+    "form_id": "05000A05|FDE Valerica.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaValerica2Romance21bi1aii"
+  },
+  {
+    "original": "Yes, my Vampire Lord?",
+    "string": "怎么了，我的吸血鬼领主？",
+    "status": "TranslationComplete",
+    "form_id": "05000A09|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "You remind me of passions I've long thought vanished.",
+    "string": "你让我想起了那些我以为早已消失的激情。",
+    "status": "TranslationComplete",
+    "form_id": "05000A0A|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "You would have been a welcome sight in the Soul Cairn... in all those long eras.",
+    "string": "要是在灵魂石冢……在那漫长的岁月里能见到你，肯定会很让人高兴。",
+    "status": "TranslationComplete",
+    "form_id": "05000A0C|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I offer no solace. But the pierce of my fangs... can be its own delight.",
+    "string": "我给不了你慰藉。不过，我獠牙刺入的滋味……本身就是一种享受。",
+    "status": "TranslationComplete",
+    "form_id": "05000A0D|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Careful now - your neck looks especially appetizing tonight.",
+    "string": "小心点，你今晚的脖子看起来格外诱人。",
+    "status": "TranslationComplete",
+    "form_id": "05000A0B|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "There's something about you that recalls a happier time... when he and I were together. Before the gift. Before the prophecy.",
+    "string": "你身上有种特质，让我想起了一段更快乐的时光……那时我和他还在一起。在那份恩赐之前，在那个预言之前。",
+    "status": "TranslationComplete",
+    "form_id": "05000A1F|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Yes, my friend?",
+    "string": "怎么了，朋友？",
+    "status": "TranslationComplete",
+    "form_id": "05000A18|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "You helped me see things in a different light. I'm grateful for that, my friend.",
+    "string": "你帮我换了个角度看待事物。我对此很感激，朋友。",
+    "status": "TranslationComplete",
+    "form_id": "05000A19|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I never had an actual friend... If this is what friendship is like, then I enjoy yours.",
+    "string": "我从来没有过真正的朋友……如果友谊就是这样，那我很喜欢有你这个朋友。",
+    "status": "TranslationComplete",
+    "form_id": "05000A1A|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "It feels... good, to have someone I can trust.",
+    "string": "有个可以信任的人，感觉……真好。",
+    "status": "TranslationComplete",
+    "form_id": "05000A1D|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "What comes, my friend?",
+    "string": "接下来有什么打算，朋友？",
+    "status": "TranslationComplete",
+    "form_id": "05000A1E|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I see how things are between you and my mother. What does that make you to me? 'Father' seems... weird.",
+    "string": "我看得出你和我母亲是什么关系。那你算我的什么人？叫“父亲”总觉得……怪怪的。",
+    "status": "TranslationComplete",
+    "form_id": "05000A10|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I see how things are between you and my mother. What does that make you to me? 'Second Mother' seems... weird.",
+    "string": "我看得出你和我母亲是什么关系。那你算我的什么人？叫“第二个母亲”总觉得……怪怪的。",
+    "status": "TranslationComplete",
+    "form_id": "05000A11|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Don't get me wrong, I'm happy that my mother moved on from Father. But something tells me that's not really the case.",
+    "string": "别误会，我很高兴母亲放下了父亲。但总有种感觉告诉我，事实可能并不是这样。",
+    "status": "TranslationComplete",
+    "form_id": "05000A12|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Of all the people that could've become my stepfather, you aren't half bad at all.",
+    "string": "在所有可能成为我继父的人里，你真是相当不错了。",
+    "status": "TranslationComplete",
+    "form_id": "05000A13|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Of all the people that could've become my stepmother, you aren't half bad at all.",
+    "string": "在所有可能成为我继母的人里，你真是相当不错了。",
+    "status": "TranslationComplete",
+    "form_id": "05000A14|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Valerica will never forget Father... His brutality, his zeal, and all that. I'm glad you're here to give her something better to remember.",
+    "string": "瓦蕾莉卡永远不会忘记父亲……他的残暴、他的狂热，还有那一切。我很高兴有你在，能给她留下一些更美好的回忆。",
+    "status": "TranslationComplete",
+    "form_id": "05000A15|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "You showed me a new way to see the world. Maybe one day, you can show my mother too.",
+    "string": "你向我展示了看待世界的全新方式。也许有一天，你也能让我母亲看到。",
+    "status": "TranslationComplete",
+    "form_id": "05000A16|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "After all our father has wrought... I think we are owed some measure of happiness. My mother, and I.",
+    "string": "在我们的父亲造成这一切之后……我觉得我们理应得到一些幸福。我母亲，还有我。",
+    "status": "TranslationComplete",
+    "form_id": "05000A20|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I hope you and Mother are happy together. She needs that... so do you.",
+    "string": "我希望你和母亲在一起能幸福。她需要这样……你也是。",
+    "status": "TranslationComplete",
+    "form_id": "05000A17|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I never imagined my mother finding a friend. Then again, I never imagined it for myself.",
+    "string": "我从来没想过母亲能交到朋友。不过话说回来，我也没想过自己能有。",
+    "status": "TranslationComplete",
+    "form_id": "05000A1B|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Thank you for showing Mother she can trust. She needs that.",
+    "string": "谢谢你让母亲明白，她可以信任别人。她需要这样。",
+    "status": "TranslationComplete",
+    "form_id": "05000A1C|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Let's journey on, my friend.",
+    "string": "继续我们的旅程吧，朋友。",
+    "status": "TranslationComplete",
+    "form_id": "05000A22|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Let's move... My Vampire Lord.",
+    "string": "我们走吧……我的吸血鬼领主。",
+    "status": "TranslationComplete",
+    "form_id": "05000A23|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "And neither of us will ever escape it.",
+    "string": "而且我们俩永远都逃不掉。",
+    "status": "TranslationComplete",
+    "form_id": "05000A25|FDE Valerica.esp",
+    "type": "INFO NAM1",
+    "index": 1,
     "editor_id": ""
   }
 ]
