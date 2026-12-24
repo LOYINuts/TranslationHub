@@ -1,0 +1,8 @@
+{
+  "module": "FDE Marcurio",
+  "version": "1.0.3",
+  "plugins": {
+    "FDE Marcurio.esp": "F:/games/MO2data/MYSSE/mods/Follower Dialogue Expansion - Marcurio/FDE Marcurio.esp"
+  },
+  "output_archive": "F:/汉化发布/fde-marcurio.7z"
+}

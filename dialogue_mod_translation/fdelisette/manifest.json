@@ -1,0 +1,8 @@
+{
+  "module": "FDE Lisette",
+  "version": "1.0.1",
+  "plugins": {
+    "FDE Lisette.esp": "F:/games/MO2data/MYSSE/mods/Follower Dialogue Expansion - Lisette/FDE Lisette.esp"
+  },
+  "output_archive": "F:/汉化发布/fde-lisette.7z"
+}

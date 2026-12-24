@@ -1,0 +1,28 @@
+{
+  "module": "FDE Valerica",
+  "version": "1.0.0",
+  "plugins": {
+    "FDE Valerica.esp": "F:/games/MO2data/MYSSE/mods/Follower Dialogue Expansion - Valerica/FDE Valerica.esp",
+    "FDE Valerica SDA.esp": "F:/games/MO2data/MYSSE/mods/FDE Valerica SDA Patch/FDE Valerica SDA.esp"
+  },
+  "output_archive": "F:/汉化发布/fde-valerica.7z",
+  "fomod": {
+    "output_dir": "F:/archive/FOMOD/fde-valerica",
+    "module_name": "FDE Valerica - CHS",
+    "description": "FDE Valerica 本体及 SDA 补丁简体中文汉化。",
+    "base_folder": "Base",
+    "base_group": "FDE Valerica 基础汉化（必装）",
+    "base_plugin": "基础汉化（必装）",
+    "base_description": "包含 FDE Valerica.esp 的简体中文汉化。此为必需项，无法取消。",
+    "optional": [
+      {
+        "folder": "SDA",
+        "plugin": "FDE Valerica SDA.esp",
+        "group": "FDE Valerica SDA 汉化（可选）",
+        "name": "安装 SDA 补丁汉化",
+        "description": "为 FDE Valerica SDA 补丁提供汉化。已安装并启用 FDE Valerica SDA.esp 时默认勾选；未安装则跳过。",
+        "dependency": "FDE Valerica SDA.esp"
+      }
+    ]
+  }
+}

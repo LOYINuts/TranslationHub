@@ -1,0 +1,2243 @@
+[
+  {
+    "original": "The Bee and Barb",
+    "string": "蜂与钩",
+    "status": "TranslationComplete",
+    "form_id": "00016BDF|FDE Marcurio.esp",
+    "type": "CELL FULL",
+    "index": null,
+    "editor_id": "RiftenBeeandBarb"
+  },
+  {
+    "original": "A dragon? Hmph. An oversized lizard, that's what it is. Nothing my spells can't deal with.",
+    "string": "龙？哼，撑死也就是只大蜥蜴。没有什么是我的法术对付不了的。",
+    "status": "TranslationComplete",
+    "form_id": "0500081E|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The Greybeards are a pillar of Nordic culture, but more crucially, they have power. Think of all the skills they can teach you.",
+    "string": "灰胡子不只是诺德文化的象征，更关键的是他们掌握着真正的力量。想想他们能教你多少本事。",
+    "status": "TranslationComplete",
+    "form_id": "0500083E|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "So this is the final resting place of the famed harmonist Jurgen Windcaller? I would have expected a site more... serene.",
+    "string": "这就是那位著名龙吼大师“唤风者”约根的长眠之地？我还以为会更……清静祥和一点。",
+    "status": "TranslationComplete",
+    "form_id": "0500083F|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Robbing a grave is one thing, but robbing our prize? Oh, this thief has made it personal.",
+    "string": "盗墓也就算了，连我们的战利品都敢顺走？呵，这贼是明摆着跟我们过不去。",
+    "status": "TranslationComplete",
+    "form_id": "05000840|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Delphine is making a big deal out of an oversized lizard. Why don't we show her how we handle those beasts?",
+    "string": "戴尔芬对一只大号蜥蜴紧张得要命。要不我们干脆让她见识一下我们是怎么对付这种家伙的吧？",
+    "status": "TranslationComplete",
+    "form_id": "05000841|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The Thalmor think they know magic better than anyone. Maybe they do, but they'll never have my style.",
+    "string": "梭默自以为他们比任何人都更懂魔法。也许真是这样，但他们永远学不来我的派头。",
+    "status": "TranslationComplete",
+    "form_id": "05000842|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Sweet, stinking Riften. No better place for a proud Blade to lurk in.",
+    "string": "甜得发腻又臭烘烘的裂谷城，骄傲的刀锋想躲在这里再合适不过。",
+    "status": "TranslationComplete",
+    "form_id": "05000844|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Akaviri history is not up my alley, but their magic is potent all the same. Let's see what we can learn... and extract in Sky Haven Temple.",
+    "string": "阿卡维尔的历史不是我擅长的，但他们的魔法确实厉害。走，去天佑神殿看看能学到多少……也顺便挖出点有用的东西。",
+    "status": "TranslationComplete",
+    "form_id": "05000845|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I thought the Greybeards would be more resourceful. Turns out they're just some pedantic old men.",
+    "string": "我原以为灰胡子会更有办法。结果他们也不过是一群迂腐的老头。",
+    "status": "TranslationComplete",
+    "form_id": "05000846|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Good thing we let the old dragon talk first. It would've been an unfortunate accident if we'd started throwing fireballs like we usually do.",
+    "string": "幸好我们让那条老龙先开口。要是我们像平常那样一上来就丢火球，那可就要闹出不幸的意外了。",
+    "status": "TranslationComplete",
+    "form_id": "05000848|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "To Oblivion with the Synod's politics, we're seeking an Elder Scroll - knowledge and power in their truest form! Oh, how glad I am to be in Skyrim.",
+    "string": "希诺那套官场勾心斗角就算了。我们要找的是上古卷轴，真正的知识与力量！啊，还是在天际痛快。",
+    "status": "TranslationComplete",
+    "form_id": "0500084A|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Ha! The World-Eater fled from the true master of the arcane! Well, maybe from the Dragonborn too, but we all know who did the bulk of the work.",
+    "string": "哈！世界吞噬者居然被真正的奥术大师吓跑了！行吧，可能也算是被龙裔逼退的，但大家心里都有数，谁才是出力最多的那个。",
+    "status": "TranslationComplete",
+    "form_id": "0500084B|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "If an illusion spell were potent enough, could it warp a dragon's mind? Might make it easier to interrogate this 'Odahviing' lizard.",
+    "string": "如果幻术法术足够强大，它能不能扭曲一条龙的心智？那样审问这只“傲达威英”蜥蜴也许就更容易了。",
+    "status": "TranslationComplete",
+    "form_id": "0500084E|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Politics here, politics there. And here I'd hoped we could have a simple, happy time slaying dragons.",
+    "string": "政治、政治、到处都是政治。我还以为我们能痛痛快快、开开心心地专心屠龙呢。",
+    "status": "TranslationComplete",
+    "form_id": "0500084C|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Dark Brotherhood, hmm? I thought the Thalmor had exterminated them. Surprising to find a cell still active here.",
+    "string": "黑暗兄弟会？哼，我以为梭默早把他们清干净了。居然还有残余在这里活动，倒真稀奇。",
+    "status": "TranslationComplete",
+    "form_id": "05000801|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "My brother deserves nothing he's been given, but I'd never wish him dead! This Muiri... wanting her sister's death out of jealousy? It's too far.",
+    "string": "我哥哥不配得到他现在的一切，但我也从没想过要他死！这个暮蕊……因为嫉妒就想要姐妹的命？太过头了。",
+    "status": "TranslationComplete",
+    "form_id": "05000802|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "To think my father's greatest dream is for the Emperor to recognize our name... I suppose he will, before he dies anyway.",
+    "string": "谁能想到，我父亲最大的心愿居然是让皇帝记住我们家的姓氏……不过也好，皇帝临死前大概真的会“记住”的。",
+    "status": "TranslationComplete",
+    "form_id": "05000803|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Every time I dined with a Synod, they'd drool over the prospect of a Vici's favor. Killing one of them will be so gratifying...",
+    "string": "每次我和希诺的人同席用餐，他们一想到可能得到维齐家的青睐就要流口水。杀掉他们其中一个一定会很痛快……",
+    "status": "TranslationComplete",
+    "form_id": "05000804|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The Maro family has been soldiers for generations. Loyal to the bone, with the skill to match... and still dust before my spells.",
+    "string": "马洛家族世代为兵。忠诚到骨子里，本事确实也配得上这份忠诚……可在我的法术面前仍旧只配化作尘土。",
+    "status": "TranslationComplete",
+    "form_id": "05000805|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I don't even know why clowns exist. The average man already lives a life of sufficient absurdity.",
+    "string": "我真不知道为什么会有小丑这种东西。普通人本来就活得够荒诞了。",
+    "status": "TranslationComplete",
+    "form_id": "05000806|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "You spared the clown? Isn't the world ridiculous enough to you already?",
+    "string": "你竟然放过了那个小丑？这世界对你来说还不够荒唐吗？",
+    "status": "TranslationComplete",
+    "form_id": "05000807|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The clown's dead. Time to make our own joy... Starting from a charred corpse or two.",
+    "string": "小丑死了。该轮到我们自己找点乐子了……就从一两具烧焦的尸体开始。",
+    "status": "TranslationComplete",
+    "form_id": "05000808|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I never cared for the Gourmet. My mother's family recipes outshine any of his commercial trash.",
+    "string": "我从来就不喜欢那个“美食家”。我母亲家传的食谱比他那些商业垃圾强多了。",
+    "status": "TranslationComplete",
+    "form_id": "05000809|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "History will remember Titus Mede II as the emperor who died from a bad meal. What a legacy.",
+    "string": "历史大概会这样写：提图斯·迈德二世，死于一顿糟糕的饭菜。真是“好名声”。",
+    "status": "TranslationComplete",
+    "form_id": "0500080A|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "We shouldn't have underestimated Maro. The man didn't guard the Emperor for thirty years without reason... Now, let's just focus on staying alive.",
+    "string": "我们不该小看马洛。那家伙能给皇帝当三十年护卫绝不是没理由的……现在，先专心活下来吧。",
+    "status": "TranslationComplete",
+    "form_id": "0500080B|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The Emperor is going to die... for real this time. For a child of a family that clawed for his favor, this feels like the end of an era.",
+    "string": "皇帝要死了……这次是真的。对一个家族为了讨他欢心而拼命往上爬的孩子来说，这感觉像一个时代的终结。",
+    "status": "TranslationComplete",
+    "form_id": "0500080C|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The Emperor is gone. I hope we did the right thing. If not... I guess the people of Cyrodiil will find out.",
+    "string": "皇帝已死。我只希望我们做得没错。要是错了……希罗帝尔的百姓迟早会用自己的方式弄明白。",
+    "status": "TranslationComplete",
+    "form_id": "0500080D|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The College of Winterhold is smaller than I expected. But competence comes from the mind, not the masonry.",
+    "string": "冬堡学院比我想的要小。不过，能力来自头脑，而不是砖石。",
+    "status": "TranslationComplete",
+    "form_id": "05000827|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "It's peculiar that the Jarl allowed an expedition into the Nords' most sacred ruin. Be careful - something doesn't seem right to me.",
+    "string": "领主居然允许人进入诺德人最神圣的遗迹探险，怎么想都蹊跷。小心点，直觉告诉我这里不太对。",
+    "status": "TranslationComplete",
+    "form_id": "05000828|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I could easily dwarf most mages in the world. But before this orb in Saarthal? I feel like a helpless child. If I could peek closer into its runes...",
+    "string": "我本可以轻易压过世上大多数法师。但在萨瑟尔的这个球体面前？我感觉自己像个无助的孩子。要是我能再凑近点看清它的符文……",
+    "status": "TranslationComplete",
+    "form_id": "05000829|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "That novice Orthorn is hardly a competent wizard. It's ridiculous that he believes he could pass for a competent rogue mage.",
+    "string": "那个新手奥拓恩根本算不上什么称职的法师。他居然还觉得自己能冒充一个称职的流浪法师，简直荒唐。",
+    "status": "TranslationComplete",
+    "form_id": "0500082A|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Any fool can blow up a lab, but it takes a perverse kind of genius to fail so spectacularly that you're reduced to a talking light orb.",
+    "string": "炸实验室谁都会，可要蠢到把自己炸成“会说话的光球”，那真得是种变态天赋。",
+    "status": "TranslationComplete",
+    "form_id": "0500082E|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The Synod? Doing an actual research in a Dwemer ruin? Gods forbid, they're finally doing magic.",
+    "string": "希诺跑去锻莫遗迹做正经研究？天哪，他们总算肯用魔法干点像样的活了。",
+    "status": "TranslationComplete",
+    "form_id": "0500082F|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Still his usual ray of sunshine, Paratus. No surprise the fastest coward turns out to be the last one standing.",
+    "string": "帕拉图斯还是那副标志性的阳光男孩做派，没啥好意外的：跑得最快的怂包，最后反而成了唯一的幸存者。",
+    "status": "TranslationComplete",
+    "form_id": "050008CC|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I don't know if Paratus deserved to die... But maybe that's a small mercy, for a man who had seen all his friends perish.",
+    "string": "我也说不准帕拉图斯该不该死……但对一个看着同伴一个个倒下的人来说，或许早点结束反倒是种解脱。",
+    "status": "TranslationComplete",
+    "form_id": "050008CD|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Damnable Thalmor! Say what you will about the Synod, at least they never let those scum into the Arcane University!",
+    "string": "该死的梭默！希诺再怎么惹人烦，至少从没放任那群垃圾进入奥法大学。",
+    "status": "TranslationComplete",
+    "form_id": "05000830|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Those visions... They really get you to think. How a mage's recklessness could cost his friends, even his sanity... Reminds me of an old Synod.",
+    "string": "那些幻象真让人后背发凉：一个法师的鲁莽能害死朋友，甚至害到自己精神崩溃……我就认识一个“老希诺”，跟这味儿很像。",
+    "status": "TranslationComplete",
+    "form_id": "05000831|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "That Thalmor is about to witness true mastery of the arcane... Let him cower behind the orb. My magic will tear him from its shadow and break him.",
+    "string": "那个梭默马上就要见识真正的奥术造诣了……让他躲在球体后面发抖吧。我的魔法会把他从那阴影里扯出来，然后碾碎他。",
+    "status": "TranslationComplete",
+    "form_id": "05000832|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Paralyzed by a novice fumbling with a magical artifact... Now that's embarrassing.",
+    "string": "被一个笨手笨脚的新手拿着魔法神器就给定住了……啧，真够丢人的。",
+    "status": "TranslationComplete",
+    "form_id": "050008CE|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Dawnguard, huh? I knew a few vampire hunters who tried hard to 'exorcise' the Count of Skingrad, but the townsfolk threw even harder stones.",
+    "string": "黎明守卫？我倒认识几个吸血鬼猎人，拼命想给斯金格勒伯爵“驱魔”，结果还不如镇民扔过来的石头厉害。",
+    "status": "TranslationComplete",
+    "form_id": "05000852|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The old Jarls built a grand castle in the middle of nowhere, then ignored it and continued to rule from a stinking dump. Astounding.",
+    "string": "那些老领主们在一片荒郊野岭建了座宏伟城堡，然后置之不理，继续窝在一个臭气熏天的垃圾堆里发号施令。真是令人叹为观止。",
+    "status": "TranslationComplete",
+    "form_id": "05000853|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I'm all for chivalry... but there are limits. What fool would rescue a vampire then follow her to her kind's den?",
+    "string": "讲骑士精神我不反对，但也得讲基本常识吧？救个吸血鬼就算了，还一路跟着她回老巢，这不是自找的吗。",
+    "status": "TranslationComplete",
+    "form_id": "05000854|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "My parents expected me to walk the path they laid out, my own dreams be damned. In that... I understand Serana all too well.",
+    "string": "我父母就想让我走他们安排好的路，我的梦想全得靠边站……在这点上，我太理解瑟拉娜了。",
+    "status": "TranslationComplete",
+    "form_id": "05000855|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "So this is the fate of a soul-trapped mortal. I really should have been more diligent about stuffing a few choice enemies into gems.",
+    "string": "原来被摄魂陷阱困住的凡人就是这下场。早知道我就该多塞几个“合适的家伙”进灵魂石，省得浪费。",
+    "status": "TranslationComplete",
+    "form_id": "05000856|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Never would I think the Falmer to build such a magnificent conclave. They're still monsters... But now there's a shade of tragedy to them.",
+    "string": "哼，我从不觉得伐莫能造出如此宏伟的聚居地。它们依旧是怪物……不过如今，倒也多了一抹悲剧色彩。",
+    "status": "TranslationComplete",
+    "form_id": "05000857|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The Vampire Lord's a fool to try and darken the sun, and a bigger fool to challenge a master wizard... and you.",
+    "string": "哼，那个吸血鬼领主竟妄图遮蔽太阳，已是愚不可及；胆敢挑战我这位大师级法师……还有你，更是蠢上加蠢。",
+    "status": "TranslationComplete",
+    "form_id": "05000858|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Those cultists thought they could spout bold words behind their funny masks? Their master needs a lesson in humility, and we'll be his lecturers.",
+    "string": "那些邪教徒以为戴着滑稽面具就能口出狂言？他们的主子需要学学谦卑，我们就来当他的老师。",
+    "status": "TranslationComplete",
+    "form_id": "05000859|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I hope we meet more of those people with funny masks. I've been meaning to try a few new spells...",
+    "string": "我真希望还能多遇到几个戴滑稽面具的家伙。我一直想试几招新法术……",
+    "status": "TranslationComplete",
+    "form_id": "0500085A|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "This ruin looks just like any other Nordic temple... except it's older. Far more ancient than any tomb in Skyrim, save for Saarthal.",
+    "string": "这遗迹看起来跟其他诺德神庙没什么两样……但年代老得吓人。放眼天际，除了萨瑟尔，没哪个古墓能跟它比。",
+    "status": "TranslationComplete",
+    "form_id": "050008D3|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Something tells me you're just replacing Miraak's voice with yours. But don't worry - I might've done the same.",
+    "string": "我总觉得你只是把米拉克的龙吼换成了你的。不过别担心，我可能也会这么做。",
+    "status": "TranslationComplete",
+    "form_id": "0500085B|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The Dunmer wizard thinks he's better than anyone, but he isn't even... Alright, he's better than me, but that's only because of his tenure!",
+    "string": "那个丹莫法师觉得自己比所有人都强，但他甚至……好吧，他确实比我强，但那只是因为他资历更老！",
+    "status": "TranslationComplete",
+    "form_id": "0500085C|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "A creative method to skin a horker in exchange for an all-powerful Shout. Wish I could've made a deal like that too.",
+    "string": "用一种别出心裁的办法剥一头海象的皮，换来一道无所不能的龙吼。真希望我也能做成这样的交易。",
+    "status": "TranslationComplete",
+    "form_id": "0500085E|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "You have all you need to stop Miraak. Go now - show him the world's too small for two Dragonborns!",
+    "string": "你已经具备阻止米拉克所需的一切。现在就去，让他明白这世界容不下两个龙裔！",
+    "status": "TranslationComplete",
+    "form_id": "0500085F|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The Ash Spawn would've been such fascinating creatures, if they weren't so repulsive. And irritating.",
+    "string": "灰烬怪本来挺有研究价值的，可惜又丑又臭，还烦得要命。",
+    "status": "TranslationComplete",
+    "form_id": "05000864|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Schemes, murder, and politics... To think, this is the life that the Synod aspire to.",
+    "string": "阴谋、暗杀、权术……啧，原来这就是希诺梦寐以求的生活。",
+    "status": "TranslationComplete",
+    "form_id": "05000862|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The East Empire Company never keeps something useless, be it a mine, a town, or people. What happened in Raven Rock was far from irregular.",
+    "string": "东帝国公司从不留着没用的东西，无论是一座矿、一座城镇，还是一些人。鸦石镇发生的事一点也不稀奇。",
+    "status": "TranslationComplete",
+    "form_id": "05000863|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Heh... What a night we had. I never knew THAT side of you... But I'm glad I found out.",
+    "string": "呵……那一晚可真精彩，我还真没见过你那副模样，不过我很高兴见识到了。",
+    "status": "TranslationComplete",
+    "form_id": "050008E4|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I shattered a few holy relics in a chapel back home with a stray spell. They said I was dead drunk... but the truth? I needed no liquid courage.",
+    "string": "我以前在老家的教堂里，用一发走火的法术把几件圣物给轰碎了，他们说我醉得像条死鱼，可真相是我根本不需要酒精壮胆。",
+    "status": "TranslationComplete",
+    "form_id": "050008E5|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Could've cooked that goat and had a nice supper, but you just had to be cute and give it to an overgrown imbecile, hmm?",
+    "string": "那只山羊本来能烤了当晚饭的，结果你偏要逞英雄，把它送给一个膨胀得不成样的蠢货？",
+    "status": "TranslationComplete",
+    "form_id": "050008E6|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The plan was simple: you fake the proposal, I steal the Hag's power. But oh gods, you just couldn't help but blow it!",
+    "string": "计划很简单：你假装求婚，我去偷鬼婆的力量。可诸神在上，你就是忍不住把它搞砸！",
+    "status": "TranslationComplete",
+    "form_id": "050008E7|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Time to party like an evil cult. I'll light a few rogue mages on fire just for the mood. What do you say?",
+    "string": "来吧，咱们像邪教那样狂欢一把，我点着几个离经叛道的法师当气氛组怎么样？",
+    "status": "TranslationComplete",
+    "form_id": "050008E8|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Do invite me to your next party. I'll be sure to enchant the booze so that we're as drunk as we were that night.",
+    "string": "下次开趴记得请我。我一定给酒附魔，让我们醉得跟那一晚一样。",
+    "status": "TranslationComplete",
+    "form_id": "050008E9|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Of all the crafts you could pursue, you chose to be an animal. What a waste.",
+    "string": "那么多正经手艺你不学，偏要去当动物，真是浪费天赋。",
+    "status": "TranslationComplete",
+    "form_id": "050008D4|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Skyrim can be a freezing, unforgiving place... But with you at my side, it just got a lot warmer.",
+    "string": "天际这地方冷得刻薄，可有你在我身边，连寒风都好像没那么刺骨了。",
+    "status": "TranslationComplete",
+    "form_id": "050008B4|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I almost pity my brother. Shackled to a stranger for gold and influence, while I have you... My own choice, and my true love.",
+    "string": "我几乎要同情我兄弟了，他为了金钱和权势被绑在一个陌生人身上，而我有你……既是我自己的选择，也是我的真爱。",
+    "status": "TranslationComplete",
+    "form_id": "050008B5|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The King of the Lizards is gone, and we all have you to thank. But let's not flatter yourself... If I could fly, the credit would've been mine.",
+    "string": "蜥蜴之王没了，我们都得感谢你。不过别太得意……要是我会飞，功劳就是我的。",
+    "status": "TranslationComplete",
+    "form_id": "05000850|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "What curious things, these Black Books. They hold forbidden, unspoken powers; but one misstep, and you'd go mad. How... enticing.",
+    "string": "黑暗经书这东西可真妙，藏着禁忌的力量，诱人得要命，当然，走错一步就会导致疯癫。",
+    "status": "TranslationComplete",
+    "form_id": "0500085D|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The Black Books are enticing, yes, only an illiterate would deny that - but just stay sharp. I won't lose you to a book, of all things.",
+    "string": "黑暗经书确实诱人，只有文盲才会否认这一点，可你得保持清醒，我可不想因为一本书就把你给弄丢了。",
+    "status": "TranslationComplete",
+    "form_id": "050008D2|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Miraak is dead, and we have the island all to ourselves now. Heh. The world's indeed too small for two Dragonborns.",
+    "string": "米拉克死了，现在这座岛就归我们独享了。呵。世界确实容不下两个龙裔。",
+    "status": "TranslationComplete",
+    "form_id": "05000800|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I thought the world would be too small for two Dragonborns, but I guess you could make room if you wanted to.",
+    "string": "我原以为世界容不下两个龙裔，但我想，只要你愿意还是能挤出点位置来的。",
+    "status": "TranslationComplete",
+    "form_id": "05000861|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The East Empire Company is back in business on Solstheim. Just the faces I least wanted to see so far from home.",
+    "string": "东帝国公司又在索瑟海姆重操旧业了，离家这么远，我最不想撞见的就是他们那帮人。",
+    "status": "TranslationComplete",
+    "form_id": "05000860|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "So much good mead here! Think the Companions will share it with a 'feeble' mage?",
+    "string": "这儿的蜜酒真不错！你说战友团会不会赏我这“弱不禁风”的法师一口？",
+    "status": "TranslationComplete",
+    "form_id": "05000869|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The Companions don't seem to care for magic. Grave mistake for these muscle-brains.",
+    "string": "战友团似乎不怎么待见魔法。这对这些肌肉脑袋来说可是个大错。",
+    "status": "TranslationComplete",
+    "form_id": "0500080E|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Even the Harbinger of the Companions needs a mage's fire. Good luck to these magic-hating muscle-brains when they're out there.",
+    "string": "就连战友团的先驱都得靠法师的火撑场面。等他们真在外头遇到麻烦，看他们还敢不敢嫌弃魔法。",
+    "status": "TranslationComplete",
+    "form_id": "05000823|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The Synod's Masters like to think the College of Winterhold as barbarians toying with magic. It's pitiful, given what the Synod themselves are.",
+    "string": "希诺的大师们总爱把冬堡学院当成蛮子在玩火。可想想希诺自己是什么德行，真是可怜。",
+    "status": "TranslationComplete",
+    "form_id": "0500080F|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "You made Arch-Mage in such a short time. If I had joined the College too, I wonder how I would've measured up against your feat.",
+    "string": "你这么短的时间就当上了大法师。要是我也加入学院，我真想知道自己能不能比得上你这份成就。",
+    "status": "TranslationComplete",
+    "form_id": "05000824|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The Emperor's death will shake Cyrodiil to its core. I don't even know why I care, but I... I hope my family is safe down there.",
+    "string": "皇帝之死会把希罗帝尔震得天翻地覆。我都不知道自己为什么在意，可我……我希望我家人在那边平安无事。",
+    "status": "TranslationComplete",
+    "form_id": "05000825|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Why some people choose to be thieves is beyond me, considering magic is an option.",
+    "string": "有了魔法这种选择，我实在想不通为什么有些人偏要去当贼。",
+    "status": "TranslationComplete",
+    "form_id": "05000811|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Should you ever stop needing my services, a recommendation to Maven Black-Briar would be a godsend, Guild Master.",
+    "string": "要是哪天你这位公会大师不再需要我的服务了，能给我写封推荐信给玛雯·黑棘，那可就真是救命恩情了。",
+    "status": "TranslationComplete",
+    "form_id": "05000826|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The peace of Whiterun is well and good for a merchant, but there's no meat for someone who thrives on death.",
+    "string": "白漫城这么太平，商人当然喜欢，可对那种靠死亡找刺激的人来说，这里连点“肉”都没有。",
+    "status": "TranslationComplete",
+    "form_id": "05000868|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "My hometown once had a market as bustling as Whiterun's. Now, it's little more than a colony for the East Empire Company.",
+    "string": "我老家以前也跟白漫城一样热闹，如今却沦落成了东帝国公司的一块殖民地，真是世事无常。",
+    "status": "TranslationComplete",
+    "form_id": "0500086A|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Whiterun is a decent town... but with a touch of magic, it can become magnificent.",
+    "string": "白漫城勉强算是个不错的城镇……但只要添点魔法，它就能变得比之前辉煌得多。",
+    "status": "TranslationComplete",
+    "form_id": "0500086B|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Solitude mirrors my homeland - its grandeur and its grit.",
+    "string": "独孤城像我的故乡一样，外表华贵，骨子里却粗粝坚硬。",
+    "status": "TranslationComplete",
+    "form_id": "0500086D|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I suppose it's too much to ask, not to see the Vici's talons in this city.",
+    "string": "我想，要求在这座城里别再看到维齐家的爪子伸进来恐怕是我的奢望。",
+    "status": "TranslationComplete",
+    "form_id": "0500086E|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Solitude is grandiose enough... but I've seen better.",
+    "string": "独孤城是挺宏伟的，不过嘛，我见过更惊艳的。",
+    "status": "TranslationComplete",
+    "form_id": "0500086F|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Ysgramor was a great hero... But I wish he chose somewhere warmer to build his city.",
+    "string": "伊斯格拉默确实是位英雄，可他怎么就不挑个暖和点的地方建城呢。",
+    "status": "TranslationComplete",
+    "form_id": "05000871|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "These stones are millennia old, and still they stand after thousands of sieges. Magic has to be involved in this.",
+    "string": "这些石头有几千年历史，经历了上千次围攻仍旧屹立不倒。这里面一定有魔法的影子。",
+    "status": "TranslationComplete",
+    "form_id": "05000872|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The Nords can play tough in this city, but a blizzard will humble everyone all the same.",
+    "string": "这城里的诺德人再硬气也没用，一场暴风雪来了，谁都得低头。",
+    "status": "TranslationComplete",
+    "form_id": "05000873|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Riften is a fine place to find opportunities, but you can't pay me enough to actually live here.",
+    "string": "裂谷城最不缺的就是机会，但要我住这儿？给再多钱也免谈。",
+    "status": "TranslationComplete",
+    "form_id": "05000875|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Riften's stench can turn most people off. Not for a mage who can use illusion spells to make it fragrant, though...",
+    "string": "裂谷城那股臭味能劝退大多数人。不过对会用幻术系法术把气味变香的法师来说，倒也不算事……",
+    "status": "TranslationComplete",
+    "form_id": "05000876|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Some thieves here tried their luck with me. I left them dancing naked in the canal, stunned by my spells.",
+    "string": "这儿有几个贼想来碰我的运气。我把他们丢进运河里让他们光着身子跳舞，还要被我的法术电到发懵。",
+    "status": "TranslationComplete",
+    "form_id": "05000877|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Where there's death and chaos, there's opportunity for a mercenary. In that regard, Markarth is as fertile as Riften.",
+    "string": "对雇佣兵来说，死亡和混乱就是生意。马卡斯城在这方面跟裂谷城一样“油水足”。",
+    "status": "TranslationComplete",
+    "form_id": "0500087B|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The Reachmen here are practically slaves to the Nords. What a waste of all the old magic they know.",
+    "string": "这儿的瑞驰人几乎被诺德人踩在脚下，明明握着那么多古老法术却落到这步田地，真可惜。",
+    "status": "TranslationComplete",
+    "form_id": "0500087C|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "If the Reachmen had but one competent wizard to lead them, they could at least retain some dignity.",
+    "string": "瑞驰人要是有个靠谱的巫师领导，至少还能撑住一点脸面。",
+    "status": "TranslationComplete",
+    "form_id": "0500087D|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "My family could've bought a hamlet like this one. Gods be thanked, those villagers were spared from such a fate.",
+    "string": "我家当年买下这种小村庄都不算难。幸好这些村民没落到能被我们“买走”的地步。",
+    "status": "TranslationComplete",
+    "form_id": "05000884|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The Thalmor roamed Cyrodiil like they owned my homeland. I couldn't fight them there, but here, they will know anguish.",
+    "string": "梭默当年在希罗帝尔耀武扬威，仿佛我老家就是他们的家。我在那边拿他们没办法，但在这儿，他们会知道什么叫折磨。",
+    "status": "TranslationComplete",
+    "form_id": "05000886|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Old magic rests in Solstheim's soil. If only I could extract it somehow...",
+    "string": "索瑟海姆的土壤里沉睡着古老的魔法。要是我能想办法把它提取出来就好了……",
+    "status": "TranslationComplete",
+    "form_id": "05000887|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Ash in the south, snow in the north. Freezing cold all the same.",
+    "string": "南边飘着灰，北边下着雪，反正都一样冷得要命。",
+    "status": "TranslationComplete",
+    "form_id": "05000888|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The Nords were fools to give away Solstheim. So much power resides here... Not that the muscle-brains would've known how to utilize it anyway.",
+    "string": "诺德人竟然把索瑟海姆拱手让人，真是愚蠢。这里的力量多得很，只可惜那群肌肉脑袋也不懂怎么用。",
+    "status": "TranslationComplete",
+    "form_id": "05000889|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "A Synod once proposed an expedition to Solstheim, but they all just laughed and called it a wasteland with no one of consequence.",
+    "string": "听说希诺以前提过要来索瑟海姆考察，结果大家一通大笑，说这地方就是块废物荒地。",
+    "status": "TranslationComplete",
+    "form_id": "0500088A|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "What I love about mercenary life is getting to burn every manner of creature across all fashions of land - like the Netch on this island.",
+    "string": "雇佣兵生活最爽的一点就是能走遍各种地貌，把各种生物都烧一遍，比如这岛上的气母。",
+    "status": "TranslationComplete",
+    "form_id": "0500088F|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Even with the Red Mountain in sight, there's still no escaping the frozen north's bitter cold.",
+    "string": "红山都能看见了，寒气还是照样往骨头里钻，躲都躲不开。",
+    "status": "TranslationComplete",
+    "form_id": "0500088C|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The Red Mountain's lava carries potent magicka. It's a gift from nature, but only if we know how to harness it.",
+    "string": "红山的岩浆里魔力浓得很，那是天赐的好东西，但得看我们会不会利用它。",
+    "status": "TranslationComplete",
+    "form_id": "0500088D|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Only a truly mad wizard is capable of growing houses out of mushrooms. I approve.",
+    "string": "只有真正疯到骨子里的巫师才干得出让蘑菇长成房子这种事。我很欣赏。",
+    "status": "TranslationComplete",
+    "form_id": "05000890|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I always test new spells on bandits. They're slow, vile, and won't be missed by anyone - makes them the perfect target practice.",
+    "string": "我总是拿强盗来测试新法术。他们动作慢、又卑鄙，而且死了也不会有人惦记，简直是最完美的靶子。",
+    "status": "TranslationComplete",
+    "form_id": "05000892|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The Jarl won't lift a finger against the bandits - but that's fine by me. I could use the entertainment.",
+    "string": "领主不肯收拾强盗？无所谓，我反倒乐得清闲，正好当消遣。",
+    "status": "TranslationComplete",
+    "form_id": "05000893|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "No doubt the Forsworn are emboldened by powerful illusion magic. Be careful - with enough zeal and magic, even ragged tribesmen can be deadly foes.",
+    "string": "弃誓者毫无疑问是被强大的幻术魔法撑了胆。小心点，只要信念够疯、魔法够狠，哪怕衣衫褴褛的部落人也能变成致命的敌人。",
+    "status": "TranslationComplete",
+    "form_id": "05000896|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I wonder which tenet of the Forsworn's religion demands they dress like beasts.",
+    "string": "我倒想知道弃誓者的教义哪一条写着“必须穿得像野兽”。",
+    "status": "TranslationComplete",
+    "form_id": "05000897|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Some Synod would talk for hours about the Dwemer's civilization. Quite bold, for someone who's never set foot in a Dwemer ruin.",
+    "string": "有些希诺能对着锻莫文明讲到天荒地老，可笑的是，他们很多人连锻莫遗迹的门槛都没摸过。",
+    "status": "TranslationComplete",
+    "form_id": "0500089A|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Did you see the soul gems in those machines? All those talks about the Dwemer's genius science... Chances are, their technology is all magic.",
+    "string": "大家吹锻莫科学有多神，可我看他们那套“高科技”十有八九就是魔法换个名字。",
+    "status": "TranslationComplete",
+    "form_id": "0500089B|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I've never cared for the Falmer. They're beasts, and should be put down as such.",
+    "string": "我从来就不喜欢伐莫。他们既然是野兽，那就该按野兽的方式被处理掉。",
+    "status": "TranslationComplete",
+    "form_id": "0500089E|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Hard to imagine the Falmer were once elves just like the Thalmor. Makes me wish those cutthroats in Alinor would share their ancient brethren's fate.",
+    "string": "很难想象伐莫曾经也和梭默一样是精灵。我真希望艾琳诺的那些杀人越货的混账也能落得他们那些古老同族的下场。",
+    "status": "TranslationComplete",
+    "form_id": "0500089F|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I studied Nordic history as a hobby back in Cyrodiil. These ruins are just as the books described.",
+    "string": "我在希罗帝尔时闲着没事就研究诺德历史，这些遗迹跟书里描述得一模一样。",
+    "status": "TranslationComplete",
+    "form_id": "050008A2|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The Draugr are restless, but there is no rot that my fire can't cleanse.",
+    "string": "尸鬼躁动不安，但没有任何腐朽是我的火焰净化不了的。",
+    "status": "TranslationComplete",
+    "form_id": "050008A3|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "These mages commune with dark masters and think they'd gain power. All they'll receive is a swift death.",
+    "string": "这些法师跑去跟黑暗主宰勾搭，还以为能换来力量，最后等着他们的只会是干脆利落的死亡。",
+    "status": "TranslationComplete",
+    "form_id": "050008A6|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I wonder how a Synod would fare in a dark cult like this. Chances are, they won't even take those imposters in.",
+    "string": "我倒想看看希诺的人落进这种黑暗邪教里会混成什么样。我看他们都懒得搭理那群冒牌货。",
+    "status": "TranslationComplete",
+    "form_id": "050008A7|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The vampires are freaks that prowl in the shadows. With a single spark of fire, they'll scurry back into the dark.",
+    "string": "吸血鬼是潜伏在阴影里的怪胎。一点火星就能把他们逼回黑暗里去。",
+    "status": "TranslationComplete",
+    "form_id": "050008B0|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The face of a man, but the heart of an animal. That's what the vampires are.",
+    "string": "明明长着人的脸庞，却揣着野兽的心肝，这就是吸血鬼。",
+    "status": "TranslationComplete",
+    "form_id": "050008B1|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The dragons are mythical beasts, said to descend from Akatosh himself. I wonder how they'd fare against me, one-on-one.",
+    "string": "龙是传说中的巨兽，据说直接由阿卡托什所生。我倒想看看它们一对一碰上我时会是什么下场。",
+    "status": "TranslationComplete",
+    "form_id": "050008AB|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The dragons can make their fire breaths all they want... My spells will outlast them either way.",
+    "string": "随便龙想怎么喷火，我的法术不管怎么样都会耗死它们。",
+    "status": "TranslationComplete",
+    "form_id": "050008AC|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Giants are big and clumsy, but most of all, stupid. They don't know that they should be running away from, not towards me.",
+    "string": "巨人块头大、动作笨，脑子更是不好使，他们看到我非但不逃跑，竟然还敢朝我冲过来。",
+    "status": "TranslationComplete",
+    "form_id": "050008AE|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The giants are a great test of our aim. Fail it, and we can kiss the earth farewell. ",
+    "string": "巨人是检验我们准头的好材料。要是射偏了，我们就得亲吻土地了。",
+    "status": "TranslationComplete",
+    "form_id": "050008AF|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Blasted rain, the air's freezing cold because of it!",
+    "string": "这该死的雨一下，冷得人牙齿都要打颤。",
+    "status": "TranslationComplete",
+    "form_id": "05000812|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "If only there's a spell to stop the rain... I'd learn it in a heartbeat.",
+    "string": "要是有能停止下雨的法术就好了，我一定立刻就学。",
+    "status": "TranslationComplete",
+    "form_id": "05000813|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The sky seems pleasant today. I hope it stays that way.",
+    "string": "今天的天空看着挺舒服，希望能一直这样。",
+    "status": "TranslationComplete",
+    "form_id": "05000814|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Skyrim's cold no matter what... But at least the sun makes it more bearable.",
+    "string": "天际不管怎样都很冷，不过至少有太阳还能好受点。",
+    "status": "TranslationComplete",
+    "form_id": "05000815|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Bloody Oblivion, and here I hoped there'd be sun today.",
+    "string": "该死，我还指望今天能出太阳呢。",
+    "status": "TranslationComplete",
+    "form_id": "05000816|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Won't see the stars tonight, it seems. Fine by me... I've never been much of a stargazer anyway.",
+    "string": "看来今晚看不到星星了。也行，我本来也不怎么爱看星星。",
+    "status": "TranslationComplete",
+    "form_id": "05000817|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The night is freezing cold... but at least the stars are getting cold with me together.",
+    "string": "夜里冷得要命，不过也好，至少星星也在陪我一起挨冻。",
+    "status": "TranslationComplete",
+    "form_id": "05000818|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "What I miss most about Cyrodiil is the night breeze. It kisses your cheeks gently, not freeze your whole face solid!",
+    "string": "我最怀念希罗帝尔的夜风，它只会轻轻亲吻你的脸颊，可不会把你整张脸冻成石头！",
+    "status": "TranslationComplete",
+    "form_id": "05000819|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The aurora is such a sight to behold... If only it'd appear under warmer circumstances.",
+    "string": "极光真是壮观得让人移不开眼，如果它能出现在更暖和的时间就好了。",
+    "status": "TranslationComplete",
+    "form_id": "0500081A|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "We don't get sights like the aurora in Cyrodiil. But if I had to trade our warmth for these dancing lights... I'd still choose warmth.",
+    "string": "希罗帝尔看不到极光，但要我用温暖去换这些“跳舞的光”，那我还是会选温暖。",
+    "status": "TranslationComplete",
+    "form_id": "0500081B|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I've heard of the Moth Priests - chained to a tower for life, living only for the Emperor's will. I'd rather die.",
+    "string": "我听说过蛾祭司，他们一辈子被锁在高塔里，只为皇帝的意志而活。换做是我宁可去死。",
+    "status": "TranslationComplete",
+    "form_id": "05000820|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": "aaMothPriest"
+  },
+  {
+    "original": "Let's talk about something else.",
+    "string": "我们聊点别的吧。",
+    "status": "TranslationComplete",
+    "form_id": "0500082C|FDE Marcurio.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aazEXITTopic"
+  },
+  {
+    "original": "Tell me more about you, Marcurio.",
+    "string": "说说你自己吧，马科利奥。",
+    "status": "TranslationComplete",
+    "form_id": "05000837|FDE Marcurio.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaMarcurioBackground0"
+  },
+  {
+    "original": "If I have to.",
+    "string": "如果一定要我说的话。",
+    "status": "TranslationComplete",
+    "form_id": "05000838|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Where did you come from?",
+    "string": "你是从哪来的？",
+    "status": "TranslationComplete",
+    "form_id": "05000839|FDE Marcurio.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaMarcurioBackground1"
+  },
+  {
+    "original": "Cyrodiil. Chorrol, if you want to be precise.",
+    "string": "希罗帝尔。要说精确点的话，是科洛尔。",
+    "status": "TranslationComplete",
+    "form_id": "0500083A|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "My family ran a textile business there. We struck a good deal with the Vici and made enough that we could buy a whole village if we wanted.",
+    "string": "我家在那儿做纺织生意，跟维齐家谈成了一桩大买卖，钱多到什么程度？只要我们原意，我们连整座村子都买得起。",
+    "status": "TranslationComplete",
+    "form_id": "0500083A|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "Why don't you stay home to run your family business?",
+    "string": "你怎么不回家继承家业呢，非要在外头折腾？",
+    "status": "TranslationComplete",
+    "form_id": "0500083B|FDE Marcurio.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaMarcurioBackground1a"
+  },
+  {
+    "original": "Hmph. You know what they say about second sons. My elder brother was enough for our parents, apparently.",
+    "string": "哼，“家里排行老二的儿子”是什么下场，你又不是没听过。对我父母来说，有我那位哥哥就够了。",
+    "status": "TranslationComplete",
+    "form_id": "0500083C|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "So instead, they sent me off to the Synod. To get proper magical training, they told me.",
+    "string": "于是他们就把我打发去希诺，说什么“给你接受正规的魔法训练”。",
+    "status": "TranslationComplete",
+    "form_id": "0500083C|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "Bollocks. They wanted me to get into Imperial politics through those imposters, then win favors for their precious heir.",
+    "string": "说得倒好听。真相是，他们想让我借那群冒牌货混进帝国的权力圈子，好替他们那位宝贝继承人到处讨人情和铺路。",
+    "status": "TranslationComplete",
+    "form_id": "0500083C|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 3,
+    "editor_id": ""
+  },
+  {
+    "original": "Who are the Synod?",
+    "string": "希诺是什么人？",
+    "status": "TranslationComplete",
+    "form_id": "0500083D|FDE Marcurio.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaMarcurioBackground1ai"
+  },
+  {
+    "original": "One of the successor groups of the Mages Guild after the massacre at the Arcane University.",
+    "string": "希诺是在奥法大学屠杀事件之后的继承法师公会的组织之一。",
+    "status": "TranslationComplete",
+    "form_id": "05000843|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "But honestly, their daily routine comprises of licking the Vici's backside and singing the Emperor's praises. Magic is almost an after-thought.",
+    "string": "但说真的，他们一天到晚干的事要么是给维齐家舔屁股，要么就是唱皇帝的赞歌。魔法几乎成了事后才会想到的东西。",
+    "status": "TranslationComplete",
+    "form_id": "05000843|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "Then you know exactly how it is. Honestly, with how they lick the Vici's backside and sing the Emperor's praises, magic is almost an after-thought.",
+    "string": "然后你就应该知道是怎么回事了。说真的，以他们给维齐家舔屁股和给唱皇帝赞歌的劲头，魔法反而成了可有可无的点缀。",
+    "status": "TranslationComplete",
+    "form_id": "05000847|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I know the Synods. They're mages from Cyrodiil.",
+    "string": "我了解希诺的人。他们是来自希罗帝尔的法师。",
+    "status": "TranslationComplete",
+    "form_id": "05000847|FDE Marcurio.esp",
+    "type": "INFO RNAM",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Did you know magic before you joined the Synod?",
+    "string": "你进希诺之前就已经会用魔法了？",
+    "status": "TranslationComplete",
+    "form_id": "05000849|FDE Marcurio.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaMarcurioBackground1aii"
+  },
+  {
+    "original": "More than most of those pretenders who dared call themselves 'mages'.",
+    "string": "我比那些胆敢自称“法师”的冒牌货要强得多。",
+    "status": "TranslationComplete",
+    "form_id": "0500084D|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "At two, I melted ice with a thought; at five, I turned frogs to stone; and by eight, I made lightning and fire dance to my whim.",
+    "string": "两岁时，我一个念头就能融化冰；五岁时，我能把青蛙变成石头；到了八岁，闪电与火焰就会随我的意志起舞。",
+    "status": "TranslationComplete",
+    "form_id": "0500084D|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "And still, they chose my brother simply because he was older by a whopping two years.",
+    "string": "可即便如此，他们还是选了我哥哥——就因为他足足比我大了两岁。",
+    "status": "TranslationComplete",
+    "form_id": "0500084D|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 3,
+    "editor_id": ""
+  },
+  {
+    "original": "Did you learn anything from the Synod then?",
+    "string": "那你在希诺到底学到了什么？",
+    "status": "TranslationComplete",
+    "form_id": "0500084F|FDE Marcurio.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaMarcurioBackground1aiii"
+  },
+  {
+    "original": "How to hide my disgust when they begged the High Chancellor for Imperial fund? Oh, that - I've practically mastered.",
+    "string": "学习当他们向首席元老乞求帝国拨款时该怎么把自己的厌恶隐藏起来？呵，这门“本事”我早就练到炉火纯青了。",
+    "status": "TranslationComplete",
+    "form_id": "05000865|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Well, they did teach me a few spells. Only the basics, of course - I was the one who put in the work to make them combat-worthy.",
+    "string": "好吧，他们确实教了我几个法术。当然只是些基础——要真正把它们练到能用于战斗的程度，还是得靠我自己下功夫。",
+    "status": "TranslationComplete",
+    "form_id": "05000865|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "I never imagined I'd be a husband... Let alone a father. And yet here I am.",
+    "string": "我从没想过自己会成家，更别说当父亲了。可你看，我真的走到这一步了。",
+    "status": "TranslationComplete",
+    "form_id": "050008EB|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I don't know what makes a good father, though I suppose the easiest way is to be everything that mine was not.",
+    "string": "我不知道怎样才算一个好父亲，不过我想，最简单的办法就是做到我父亲从没做到的事。",
+    "status": "TranslationComplete",
+    "form_id": "050008EC|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Our children will be loved equally. I promise you this much.",
+    "string": "我们的孩子会被一视同仁地爱着，这点我向你保证。",
+    "status": "TranslationComplete",
+    "form_id": "050008ED|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Our children will choose their own path. So long as they choose a smart one, of course.",
+    "string": "我们的孩子会选择他们自己的道路。当然只要他们选的是聪明的那条路就行。",
+    "status": "TranslationComplete",
+    "form_id": "050008EE|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "With our children, I feel... relied on. Thank you, for showing me what a family could be like.",
+    "string": "跟孩子在一起时，我第一次觉得自己是被需要的。谢谢你，让我明白“家”原来可以是什么样。",
+    "status": "TranslationComplete",
+    "form_id": "050008EF|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I'll teach the little ones magic myself. They'll learn only from the best!",
+    "string": "我会亲自教小家伙们魔法。他们只需要向最好的人学习！",
+    "status": "TranslationComplete",
+    "form_id": "050008F0|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I don't believe it. The Synod can't be as incompetent as you say.",
+    "string": "我不太信。希诺再怎么说也不至于像你讲的那么废物。",
+    "status": "TranslationComplete",
+    "form_id": "05000866|FDE Marcurio.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaMarcurioBackground1aiii1"
+  },
+  {
+    "original": "The Synod sounds useless.",
+    "string": "听你这么说，希诺简直一无是处。",
+    "status": "TranslationComplete",
+    "form_id": "0500086C|FDE Marcurio.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaMarcurioBackground1aiii2"
+  },
+  {
+    "original": "If you spend three days a week at balls and the other four at vain meetings, it would be a miracle indeed for any real competence to arise.",
+    "string": "如果你一周有三天都花在舞会上，另外四天都耗在虚荣的会议上，那要是都能练出任何真正的本事，还真就是个奇迹。",
+    "status": "TranslationComplete",
+    "form_id": "05000874|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": "aaifyouspend"
+  },
+  {
+    "original": "And did you participate in their politics?",
+    "string": "那你也参与了他们那些派系的勾心斗角了？",
+    "status": "TranslationComplete",
+    "form_id": "05000879|FDE Marcurio.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaMarcurioBackground1aiii3"
+  },
+  {
+    "original": "To grant my dear parents and brother the satisfaction? Never.",
+    "string": "让我那“亲爱的”父母和哥哥称心如意？想都别想。",
+    "status": "TranslationComplete",
+    "form_id": "0500087A|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "While the so-called Masters and Scribes ran about, trading favors between noble houses, I was in my dormitory, reading and training.",
+    "string": "当那些自称大师和抄写员的人在贵族家族之间到处乱窜、交换人情的时候，我依然在宿舍里读书和训练。",
+    "status": "TranslationComplete",
+    "form_id": "0500087A|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "And that, my friend, is why I never advanced beyond the rank of Apprentice. A title I wear with pride.",
+    "string": "所以啊，我的朋友，这就是为什么我从未晋升到学徒之上的等级。这个头衔我引以为傲。",
+    "status": "TranslationComplete",
+    "form_id": "0500087A|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 3,
+    "editor_id": ""
+  },
+  {
+    "original": "Wear with pride? Why?",
+    "string": "你引以为傲？为什么？",
+    "status": "TranslationComplete",
+    "form_id": "0500087E|FDE Marcurio.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaMarcurioBackground1aiii3a"
+  },
+  {
+    "original": "If not the fact that I never sullied my tongue with the Vici's filth, then the fact that no noble will grant favor to a mere Apprentice's family.",
+    "string": "要么是因为我从没把舌头伸去舔维齐家那堆脏东西，要么就是因为在那些贵族眼里，一个只有区区学徒的家族根本不配让他们卖人情。",
+    "status": "TranslationComplete",
+    "form_id": "0500087F|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Besides, this very Apprentice could destroy any Synod Master in a real fight. The thought alone fills me with ecstasy.",
+    "string": "再说了——真要动起手来，这个“学徒”照样能把任何希诺的大师打趴下。光是这么一想，我都快兴奋得发抖了。",
+    "status": "TranslationComplete",
+    "form_id": "0500087F|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "I take it you're no longer in the Synod.",
+    "string": "所以你现在已经不属于希诺了，对吧？",
+    "status": "TranslationComplete",
+    "form_id": "05000880|FDE Marcurio.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaMarcurioBackground1aiii3b"
+  },
+  {
+    "original": "Oh, I still very much am. My father paid thousands of Septims to buy my entry - couldn't let that go to waste, now.",
+    "string": "哦，我当然还算是。毕竟我父亲砸了几千塞普汀才把我塞进去，这钱可不能就这么打了水漂。",
+    "status": "TranslationComplete",
+    "form_id": "05000881|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "And you know, it's nice to have a warm bed and a free laboratory at the Arcane University. Whenever I return to Cyrodiil, anyway.",
+    "string": "再说了，奥法大学那儿有温暖的床，还有免费的实验室可用，这种好处我可不会嫌弃。至少每次我回希罗帝尔的时候是这样。",
+    "status": "TranslationComplete",
+    "form_id": "05000881|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "But you're in Skyrim working as a mercenary.",
+    "string": "可你现在却跑到天际来当佣兵。",
+    "status": "TranslationComplete",
+    "form_id": "05000882|FDE Marcurio.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaMarcurioBackground1aiii3bi"
+  },
+  {
+    "original": "Whatever we may say about them, the Synod isn't a prison. We're free to pursue advancements outside Cyrodiil - academic or otherwise.",
+    "string": "不管我们怎么评价他们，希诺终究不是一座监狱。我们可以自由地在希罗帝尔之外追求学术上的或者其他方面的进步。",
+    "status": "TranslationComplete",
+    "form_id": "05000883|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Of course, the 'advancements' I pursue is far from what they expect. Not that I care.",
+    "string": "当然，我所追求的这些“进步”，远不是他们所期待的那种。反正我也不在乎。",
+    "status": "TranslationComplete",
+    "form_id": "05000883|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "Why are you working as a mercenary?",
+    "string": "你为什么偏偏选择当佣兵？",
+    "status": "TranslationComplete",
+    "form_id": "05000885|FDE Marcurio.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaMarcurioBackground2"
+  },
+  {
+    "original": "This may be a bit awkward to say... but it's because my father cut me off.",
+    "string": "说出来有点难堪……我之所以来当佣兵，是因为父亲给我断供了。",
+    "status": "TranslationComplete",
+    "form_id": "0500088B|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "He is old and selfish, but the textile baron ain't stupid. Years as an Apprentice when far inferior mages had made Scribes? He saw right through it.",
+    "string": "他人老又自私，但作为纺织行业的商业大亨可精得很：我当了这么多年学徒，那些远不如我的家伙都能混成抄写员——他当然一眼看出这里头不对劲。",
+    "status": "TranslationComplete",
+    "form_id": "0500088B|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "Until I return to the path he expects me to walk and become a good little pup to my brother, he may as well have only one son.",
+    "string": "在我按他安排的路走并乖乖回去给我哥哥当听话的狗之前——他宁可当自己只有一个儿子。",
+    "status": "TranslationComplete",
+    "form_id": "0500088B|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 3,
+    "editor_id": ""
+  },
+  {
+    "original": "I didn't have to live off his money... But there comes a time when conjured bread grows revolting, you know.",
+    "string": "我也不是非得花他的钱不可……可你知道的，人总会有受不了的一天，即便是“召唤出来的面包”吃久了也会恶心得想吐。",
+    "status": "TranslationComplete",
+    "form_id": "0500088B|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 4,
+    "editor_id": ""
+  },
+  {
+    "original": "Riften is an interesting place to become a mercenary.",
+    "string": "选择在裂谷城干这行倒是挺会挑地方的。",
+    "status": "TranslationComplete",
+    "form_id": "0500088E|FDE Marcurio.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaMarcurioBackground2a"
+  },
+  {
+    "original": "You know what they say. Where there's chaos and death, there's profit to be made - especially for someone who can fight.",
+    "string": "你也听过那句话吧：乱世出财。越是混乱、越是死人多，就越有钱可赚。对战斗力强的那种人来说尤其如此。",
+    "status": "TranslationComplete",
+    "form_id": "05000891|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Might even work for the Black-Briars once I've built up my reputation. No slighting your patronage, of course.",
+    "string": "等我把名声混出来，说不定还能去给黑棘家族干活。当然了，我可不是在嫌弃你这位“金主”不够体面。",
+    "status": "TranslationComplete",
+    "form_id": "05000891|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "But the Black-Briars are corrupt.",
+    "string": "但是黑棘家族那帮人烂透了。",
+    "status": "TranslationComplete",
+    "form_id": "05000894|FDE Marcurio.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaMarcurioBackground2ai"
+  },
+  {
+    "original": "Who isn't, nowadays? For those who could afford my service, at least.",
+    "string": "这年头谁不烂？至少那些雇得起我的人十有八九都一个样。",
+    "status": "TranslationComplete",
+    "form_id": "05000895|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I'm not.",
+    "string": "我不是。",
+    "status": "TranslationComplete",
+    "form_id": "05000898|FDE Marcurio.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaMarcurioBackground2ai1"
+  },
+  {
+    "original": "Well, then let's hope you can keep hiring me for the years to come, so we'll never have to stain our hands, hmm?",
+    "string": "行啊，那就希望你往后这些年还能一直雇着我，这样我们就永远不用把自己的手弄脏了，对吧？",
+    "status": "TranslationComplete",
+    "form_id": "05000899|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Well, you aren't exactly paying for my service anymore, love.",
+    "string": "呵——可你现在已经不需要“付钱”雇我了，亲爱的。",
+    "status": "TranslationComplete",
+    "form_id": "050008A4|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "That's true.",
+    "string": "这倒没错。",
+    "status": "TranslationComplete",
+    "form_id": "0500089C|FDE Marcurio.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaMarcurioBackground2ai2"
+  },
+  {
+    "original": "Glad you agree.",
+    "string": "很好，看来我们达成一致了。",
+    "status": "TranslationComplete",
+    "form_id": "0500089D|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "And here I thought we could make this partnership last forever...",
+    "string": "我还以为我们这种搭档能一直做下去呢……",
+    "status": "TranslationComplete",
+    "form_id": "050008A0|FDE Marcurio.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaMarcurioBackground2aii"
+  },
+  {
+    "original": "We can. If you keep the coin sweet, I'll be more than happy to keep turning your foes to ash.",
+    "string": "当然能啊。你只要给钱痛快点，我会非常乐意继续把你的敌人烧成灰烬。",
+    "status": "TranslationComplete",
+    "form_id": "050008A1|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Someone's got to earn bread for the family, after all.",
+    "string": "再怎么说，总得有人养家糊口。",
+    "status": "TranslationComplete",
+    "form_id": "050008A5|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "If you want to go for greener pastures, I won't stop you.",
+    "string": "你要是想去更好的地方发展，我也不会拦着。",
+    "status": "TranslationComplete",
+    "form_id": "050008A8|FDE Marcurio.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaMarcurioBackground2aiii"
+  },
+  {
+    "original": "I appreciate it, but that won't be necessary - you have a contract for me, and I intend to fulfill it to the letter.",
+    "string": "好意我心领了，不过用不着。你给我的既然是一份契约，我就会一字不差地履行到底。",
+    "status": "TranslationComplete",
+    "form_id": "050008AD|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "For temporary contracts, perhaps. But to leave my lovely wife's side? Not for a million Septims.",
+    "string": "临时合约的话，也许吧。但要我离开我可爱的妻子身边？一百万塞普汀也不行。",
+    "status": "TranslationComplete",
+    "form_id": "050008B3|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "For temporary contracts, perhaps. But to leave your side? Not for a million Septims.",
+    "string": "临时合约的话，也许吧。但要我离开你身边？一百万塞普汀也不行。",
+    "status": "TranslationComplete",
+    "form_id": "050008B6|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "So you're without morals. Good to know.",
+    "string": "原来你是个不讲原则的人，行，我懂了。",
+    "status": "TranslationComplete",
+    "form_id": "050008A9|FDE Marcurio.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaMarcurioBackground2ai3"
+  },
+  {
+    "original": "I'm a man of pride. Morals can be left to those who can afford it.",
+    "string": "我至少还有骄傲。至于“道德”这种奢侈品，就留给那些真正负担得起的人吧。",
+    "status": "TranslationComplete",
+    "form_id": "050008AA|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Do you think you'll ever make peace with your family?",
+    "string": "你觉得你这辈子还能跟家里人和解吗？",
+    "status": "TranslationComplete",
+    "form_id": "050008B2|FDE Marcurio.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaMarcurioBackground3"
+  },
+  {
+    "original": "The problem is that they don't want to make peace with me.",
+    "string": "关键是他们根本不想跟我和解。",
+    "status": "TranslationComplete",
+    "form_id": "050008B7|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I'll never give them what they want, nor will they ever see me as anything but the 'extra' son - stepping stone for their eldest.",
+    "string": "我永远不会给他们想要的东西，他们也永远只会把我当成那个给他们长子当垫脚石的“多余”的儿子。",
+    "status": "TranslationComplete",
+    "form_id": "050008B7|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "I say screw that. I am a prodigy of magic, I don't need to be a subsidiary to some mundane... textile baron.",
+    "string": "去他娘的。我是个魔法天才，没必要给某个庸俗的纺织大亨当附庸。",
+    "status": "TranslationComplete",
+    "form_id": "050008B7|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 3,
+    "editor_id": ""
+  },
+  {
+    "original": "They're still your family.",
+    "string": "不管怎么样，他们依然还是你的家人。",
+    "status": "TranslationComplete",
+    "form_id": "050008B8|FDE Marcurio.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaMarcurioBackground3ai"
+  },
+  {
+    "original": "Of course they are. Just because we disagree on who owns my life, doesn't mean the ties that bind are severed.",
+    "string": "他们当然还是我的家人。我们只是对“我的人生到底该归谁做主”这件事针锋相对罢了，并不意味着那些把我们绑在一起的纽带就被切断了。",
+    "status": "TranslationComplete",
+    "form_id": "050008B9|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "aaGoodbye",
+    "string": "再见。",
+    "status": "TranslationComplete",
+    "form_id": "050008BA|FDE Marcurio.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaGoodbye"
+  },
+  {
+    "original": "I'll show them what I can do.",
+    "string": "我会让他们见识到我能做什么。",
+    "status": "TranslationComplete",
+    "form_id": "050008C2|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Time for action.",
+    "string": "是时候行动了。",
+    "status": "TranslationComplete",
+    "form_id": "050008BB|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I hope this is the part where I burn our enemies to cinder.",
+    "string": "希望接下来就是我把敌人烧成灰的环节。",
+    "status": "TranslationComplete",
+    "form_id": "050008BD|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Let's not keep the world waiting, love.",
+    "string": "亲爱的，别让全世界等太久。",
+    "status": "TranslationComplete",
+    "form_id": "050008BC|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Let's not waste time, love.",
+    "string": "亲爱的，别磨蹭了。",
+    "status": "TranslationComplete",
+    "form_id": "050008BF|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "You were born to privilege. You should be more grateful.",
+    "string": "你是含着金汤匙出生的，真该多一点感恩之心。",
+    "status": "TranslationComplete",
+    "form_id": "050008BE|FDE Marcurio.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaMarcurioBackground3aii"
+  },
+  {
+    "original": "I guess I should. After all, how many could buy their second son's way into the most connected magical organization in the Empire?",
+    "string": "也许我确实该“心怀感激”。毕竟，又有几个人能像他们那样，砸钱把家里的老二塞进帝国内最讲关系的魔法组织里呢？",
+    "status": "TranslationComplete",
+    "form_id": "050008C0|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "You don't need them, Marcurio. You are your own man.",
+    "string": "你不需要他们，马科利奥。你完全可以靠自己。",
+    "status": "TranslationComplete",
+    "form_id": "050008C1|FDE Marcurio.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaMarcurioBackground3aiv"
+  },
+  {
+    "original": "And long as our contract stands, I am your man.",
+    "string": "只要我们的契约还有效，我就是你的人。",
+    "status": "TranslationComplete",
+    "form_id": "050008C3|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Just as I am yours.",
+    "string": "同理，你也算是我的人。",
+    "status": "TranslationComplete",
+    "form_id": "050008C4|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Look... It's my family, not yours. Why don't you mind your own business, and I'll mind mine.",
+    "string": "听着……这是我的家事，不是你的。你管好你自己的事，我也管好我的。",
+    "status": "TranslationComplete",
+    "form_id": "050008C6|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Why do you hate your family's plan so much?",
+    "string": "你为什么要对你家里那套安排恨得这么深？",
+    "status": "TranslationComplete",
+    "form_id": "050008C7|FDE Marcurio.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaMarcurioBackground3a"
+  },
+  {
+    "original": "Let me ask you this.",
+    "string": "让我反问你一句。",
+    "status": "TranslationComplete",
+    "form_id": "050008C8|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Have you ever tried to prove your value to someone; you trained, battled, forced yourself to be better just to see their approving smile-",
+    "string": "你有没有试过向某些人证明你的价值？你训练、战斗、逼自己变得更好，只是为了看到他们赞许的笑容——",
+    "status": "TranslationComplete",
+    "form_id": "050008C8|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "But then it turns out they never cared to approve or disapprove at all. Your success, your failure... all irrelevant.",
+    "string": "可后来你才发现，他们根本不在乎要不要认可你。你的成功，你的失败……全都无关紧要。",
+    "status": "TranslationComplete",
+    "form_id": "050008C8|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 3,
+    "editor_id": ""
+  },
+  {
+    "original": "You ask me why I hate my family's plan? It's because I'm constantly reminded that for all the gifts I possess, I only live for someone else's glory.",
+    "string": "你问我为什么那么恨我家人的那套安排？因为我不断被提醒：不管我拥有多少天赋，我都只是为了别人的荣耀而活。",
+    "status": "TranslationComplete",
+    "form_id": "050008C8|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 4,
+    "editor_id": ""
+  },
+  {
+    "original": "You live for my glory too.",
+    "string": "你也是为我的荣耀而活。",
+    "status": "TranslationComplete",
+    "form_id": "050008C9|FDE Marcurio.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaMarcurioBackground3aiii"
+  },
+  {
+    "original": "Not without a reward in mind.",
+    "string": "当然得有好处，我又不是白干的。",
+    "status": "TranslationComplete",
+    "form_id": "050008CA|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Have you ever felt alone?",
+    "string": "你是否曾感觉到孤独？",
+    "status": "TranslationComplete",
+    "form_id": "050008D6|FDE Marcurio.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaMarcurioMarriage0"
+  },
+  {
+    "original": "The better question would be 'have I ever not felt alone.'",
+    "string": "更好的问题应该是“我有没有不感到孤独的时候”。",
+    "status": "TranslationComplete",
+    "form_id": "050008D7|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "My family might've been whole, but what truly raised me was... magic. It was my entire childhood, and the one thing that never failed me.",
+    "string": "我的家庭也许是完整的，但真正把我养大的……是魔法。它贯穿了我的整个童年，也是唯一从未辜负过我的东西。",
+    "status": "TranslationComplete",
+    "form_id": "050008D7|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "Was it a lonely life? Perhaps. But I wanted nothing else. A life with my family would've been one to serve their interests... It'd be no life at all.",
+    "string": "那是孤独的人生吗？也许吧。但我别无所求。要是和我的家人一起生活，那就会是为他们的利益服务的一生……那根本不算生活。",
+    "status": "TranslationComplete",
+    "form_id": "050008D7|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 3,
+    "editor_id": ""
+  },
+  {
+    "original": "No one special in your life?",
+    "string": "身边就没个让你在意的人？",
+    "status": "TranslationComplete",
+    "form_id": "050008D8|FDE Marcurio.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaMarcurioMarriage2"
+  },
+  {
+    "original": "Oh, my parents tried to set me up with some noblewomen alright. Hardly people I'd call 'special' though, what with the base topics in their heads.",
+    "string": "哦，我父母确实想把我和一些贵族女士撮合在一起。只不过，以她们脑子里那些低级的话题来看，我很难称她们为“特别的人”。",
+    "status": "TranslationComplete",
+    "form_id": "050008D9|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Unlike you.",
+    "string": "你就不一样。",
+    "status": "TranslationComplete",
+    "form_id": "050008D9|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "I hope adventuring life is to your liking then. (Block romance)",
+    "string": "那就祝你能爱上这种四处闯荡的日子吧。（阻止恋爱）",
+    "status": "TranslationComplete",
+    "form_id": "050008DA|FDE Marcurio.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaMarcurioMarriage3"
+  },
+  {
+    "original": "Believe me. It definitely is.",
+    "string": "相信我。确实是这样的。",
+    "status": "TranslationComplete",
+    "form_id": "050008DB|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "There's more to life than magic.",
+    "string": "人生可不只有魔法。",
+    "status": "TranslationComplete",
+    "form_id": "050008DC|FDE Marcurio.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaMarcurioMarriage1"
+  },
+  {
+    "original": "You'd think such a thing would be obvious. But I assure you, most mages are oblivious to anything that's not magical - so was I, until recent times.",
+    "string": "按理说这点谁都该明白，但你得知道，多数法师眼里是除了魔法，别的什么都看不见。我以前也一样，只是最近才醒悟过来。",
+    "status": "TranslationComplete",
+    "form_id": "050008DD|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I suppose that's the curse of a genius. You're so convinced you lack for nothing, never realizing what you've missed out on.",
+    "string": "我想这就是天才的诅咒。你坚信自己什么都不缺，却从未意识到自己到底错过了什么。",
+    "status": "TranslationComplete",
+    "form_id": "050008DD|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "Do you think I'm special?",
+    "string": "你觉得我很特别？",
+    "status": "TranslationComplete",
+    "form_id": "050008DE|FDE Marcurio.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaMarcurioMarriage2a"
+  },
+  {
+    "original": "With everything you've done with me? Whoever thinks otherwise would be blind or stupid. Obviously, I refuse to be either.",
+    "string": "你跟我经历了这么多，还用问吗？谁要是否认你的特别，那不是眼瞎就是脑子不好。我可不打算当那种人。",
+    "status": "TranslationComplete",
+    "form_id": "050008DF|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "We've only spent such a short time together... and yet, I felt as if I had never lived before we met.",
+    "string": "我们相处的时间其实不长，可我偏偏觉得，认识你之前的日子都算不上活过。",
+    "status": "TranslationComplete",
+    "form_id": "050008DF|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "I think you're special too. (Romantic)",
+    "string": "我也觉得你很特别。（恋爱）",
+    "status": "TranslationComplete",
+    "form_id": "050008E0|FDE Marcurio.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaMarcurioMarriage2b"
+  },
+  {
+    "original": "All the skills I have... and you're the first one to truly appreciate them.",
+    "string": "我这一身本事......你是第一个真正懂的人。",
+    "status": "TranslationComplete",
+    "form_id": "050008E1|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I've never felt this way with anyone, you know. How do I even begin to describe it? Appreciated, trusted... Wanted.",
+    "string": "我从没跟任何人有过这种感觉，你知道的。我甚至不知道该怎么形容？像是终于被人欣赏，被人信任，也终于有人真心需要我。",
+    "status": "TranslationComplete",
+    "form_id": "050008E1|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "And loved. (Romantic)",
+    "string": "以及被真心爱着。（恋爱）",
+    "status": "TranslationComplete",
+    "form_id": "050008E2|FDE Marcurio.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaMarcurioMarriage2bi"
+  },
+  {
+    "original": "I guess that's the word.",
+    "string": "我想，就是这个意思。",
+    "status": "TranslationComplete",
+    "form_id": "050008E3|FDE Marcurio.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Marcurio approves.",
+    "string": "马科利奥表示赞许。",
+    "status": "TranslationComplete",
+    "form_id": "050008D0|FDE Marcurio.esp",
+    "type": "MESG DESC",
+    "index": null,
+    "editor_id": "aaMarcurioApproveMessage"
+  },
+  {
+    "original": "Marcurio disapproves.",
+    "string": "马科利奥表示反对。",
+    "status": "TranslationComplete",
+    "form_id": "050008D1|FDE Marcurio.esp",
+    "type": "MESG DESC",
+    "index": null,
+    "editor_id": "aaMarcurioDisapproveMessage"
+  }
+]

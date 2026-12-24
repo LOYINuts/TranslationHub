@@ -1,0 +1,2738 @@
+[
+  {
+    "original": "Fortify Destruction",
+    "string": "强化毁灭系",
+    "status": "TranslationComplete",
+    "form_id": "0500087E|FDE Lisette.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "aaLisetteAbFortifyDestruction"
+  },
+  {
+    "original": "Fortify Magicka Regeneration",
+    "string": "强化魔力恢复",
+    "status": "TranslationComplete",
+    "form_id": "05000880|FDE Lisette.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "aaLisetteAbFortifyMagickaRate"
+  },
+  {
+    "original": "Fortify Alteration",
+    "string": "强化变化系",
+    "status": "TranslationComplete",
+    "form_id": "05000881|FDE Lisette.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "aaLisetteAbFortifyAlteration"
+  },
+  {
+    "original": "Fortify Stamina Regeneration",
+    "string": "强化耐力恢复",
+    "status": "TranslationComplete",
+    "form_id": "0500087F|FDE Lisette.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "aaLisetteAbFortifyStaminaRate"
+  },
+  {
+    "original": "Fortify One-Handed",
+    "string": "强化单手武器",
+    "status": "TranslationComplete",
+    "form_id": "05000885|FDE Lisette.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "aaLisetteAbFortifyOneHanded"
+  },
+  {
+    "original": "Fortify Speechcraft",
+    "string": "强化口才",
+    "status": "TranslationComplete",
+    "form_id": "0500087A|FDE Lisette.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "aaLisetteAbFortifySpeechcraft"
+  },
+  {
+    "original": "Fortify Two-Handed",
+    "string": "强化双手武器",
+    "status": "TranslationComplete",
+    "form_id": "05000886|FDE Lisette.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "aaLisetteAbFortifyTwoHanded"
+  },
+  {
+    "original": "While Lisette is a follower, is near you, and is safe, your melee and ranged attacks do <mag>% more damage, spells are <mag>% more effective, speech is increased by <mag>, stamina and magicka regenerate <mag>% faster.",
+    "string": "当莉赛蒂作为随从跟随你、在你附近且处于安全状态时，你的近战与远程攻击造成的伤害提高 <mag>%，法术效果提高 <mag>%，口才提高 <mag>，体力与魔力恢复速度提高 <mag>% 。",
+    "status": "TranslationComplete",
+    "form_id": "05000886|FDE Lisette.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "aaLisetteAbFortifyTwoHanded"
+  },
+  {
+    "original": "Fortify Archery",
+    "string": "强化箭术",
+    "status": "TranslationComplete",
+    "form_id": "0500088B|FDE Lisette.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "aaLisetteAbFortifyArchery"
+  },
+  {
+    "original": "Fortify Restoration",
+    "string": "强化恢复系",
+    "status": "TranslationComplete",
+    "form_id": "0500088E|FDE Lisette.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "aaLisetteAbFortifyRestoration"
+  },
+  {
+    "original": "Fortify Unarmed",
+    "string": "强化徒手攻击",
+    "status": "TranslationComplete",
+    "form_id": "05000891|FDE Lisette.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "aaLisetteAbFortifyUnarmed"
+  },
+  {
+    "original": "Your unarmed attacks do <mag> more damage.",
+    "string": "你的徒手攻击额外造成 <mag> 点伤害。",
+    "status": "TranslationComplete",
+    "form_id": "05000891|FDE Lisette.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "aaLisetteAbFortifyUnarmed"
+  },
+  {
+    "original": "Lisette's Bardic Inspiration",
+    "string": "莉赛蒂的吟游诗人鼓舞",
+    "status": "TranslationComplete",
+    "form_id": "05000882|FDE Lisette.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "aaLisettePlayerSpell"
+  },
+  {
+    "original": "While Lisette is a follower, is near you, and is safe, your weapon attacks do 20% more damage. Your unarmed attacks do 10 more damage.",
+    "string": "当莉赛蒂作为随从跟随你、在你附近且处于安全状态时，你的武器攻击造成的伤害提高 20%。你的徒手攻击额外造成 10 点伤害。",
+    "status": "TranslationComplete",
+    "form_id": "05000882|FDE Lisette.esp",
+    "type": "SPEL DESC",
+    "index": null,
+    "editor_id": "aaLisettePlayerSpell"
+  },
+  {
+    "original": "The Winking Skeever",
+    "string": "眨眼恶鼠",
+    "status": "TranslationComplete",
+    "form_id": "00016A0E|FDE Lisette.esp",
+    "type": "CELL FULL",
+    "index": null,
+    "editor_id": "SolitudeWinkingSkeever"
+  },
+  {
+    "original": "Uh oh. A fellow bard. I best not miss my notes or forget any lyrics.",
+    "string": "呜哦。是位诗人啊。我最好记好笔记，别忘掉歌词。",
+    "status": "TranslationComplete",
+    "form_id": "000B2D8C|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Lisette's a fine lass, but when I join the Legion, she's not the type to wait for my return.",
+    "string": "莉赛蒂是个好姑娘，但等我加入军团，她应该不会等我回来。",
+    "status": "TranslationComplete",
+    "form_id": "0002F801|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Come by the Winking Skeever any time you want to hear a tune.",
+    "string": "如果你想听一曲，随时来眨眼恶鼠。",
+    "status": "TranslationComplete",
+    "form_id": "000BE97D|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "What's the word around town?",
+    "string": "这城里有什么传言吗？",
+    "status": "TranslationComplete",
+    "form_id": "000C7A48|FDE Lisette.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "DialogueSolitudeLisett02Topic"
+  },
+  {
+    "original": "Generally, if you want rumors, you should talk to Corpulus. That said... I did see a visitor pass through on his way to the Blue Palace.",
+    "string": "一般来说，要想听传言，可以去找科普卢斯。说回来……我看见一个访客在去蓝宫的路上经过过。",
+    "status": "TranslationComplete",
+    "form_id": "000C7B9B|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Does being a bard pay well?",
+    "string": "吟游诗人报酬高吗？",
+    "status": "TranslationComplete",
+    "form_id": "000C7A58|FDE Lisette.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "DialogueSolitudeLisette01Topic"
+  },
+  {
+    "original": "Oh, no. But being surrounded by good music, good drink and good friends is all I've ever asked for.",
+    "string": "哦，没有。但被美妙的音乐、美酒和好朋友包围，就是我的唯一要求。",
+    "status": "TranslationComplete",
+    "form_id": "000C7BB2|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "This dragon will either mark our names on the Edda, or mark our flesh into the earth. This is going to hurt.",
+    "string": "这头龙要么让我们的名字载入《埃达》，要么让我们的血肉化作泥土。这下可要吃苦头了。",
+    "status": "TranslationComplete",
+    "form_id": "05000826|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I thought you'd take me where the legends are... But foolish me, you ARE the legend!",
+    "string": "我原以为你会带我去往传说所在之地……可我真傻，原来你本人就是传说啊！",
+    "status": "TranslationComplete",
+    "form_id": "0500083E|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "What a singular honor, to be the bard who records the Dragonborn's saga for the Edda. A century hence, our names will be spoken together.",
+    "string": "能成为那个为《埃达》记录龙裔传奇的诗人，这是何等独特的荣耀。百年之后，我们的名字将被一并传颂。",
+    "status": "TranslationComplete",
+    "form_id": "05000905|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The Greybeards' trials are as ancient as their order. It feels like I'm partaking in history itself.",
+    "string": "灰胡子的试炼和他们的教团一样古老。我感觉自己正亲身参与进历史之中。",
+    "status": "TranslationComplete",
+    "form_id": "0500083F|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "A twist! Magnificent! This must be recorded. 'The Dragonborn stands before the barren pedestal. Victory, snatched away. Vengeance, now assured.'",
+    "string": "峰回路转！太精彩了！这一定要记下来。“龙裔伫立于空无一物的台座前。胜利被夺走了。而复仇，已成定局。”",
+    "status": "TranslationComplete",
+    "form_id": "05000840|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "This just keeps getting more fascinating... A mysterious warrior, disguised as an innkeeper, here to slay a dragon? This story is going to sell.",
+    "string": "事情变得越来越迷人了……一个乔装成旅店老板的神秘战士，来此斩杀巨龙？这故事绝对大卖。",
+    "status": "TranslationComplete",
+    "form_id": "05000841|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "After those... regrettable performances, the Thalmor likely know me by face. Best that I wait for you outside - but you must share every detail!",
+    "string": "在那些……令人遗憾的表演之后，梭默很可能已经记住了我的脸。我最好在外面等你——但你必须把每一个细节都告诉我！",
+    "status": "TranslationComplete",
+    "form_id": "05000842|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "A sewer is the last place I'd connect to the Dragonborn... Well, every epic has its odd chapter, I suppose.",
+    "string": "下水道是我最不想把龙裔联系起来的地方……不过，我想每一部史诗都有属于它的古怪章节。",
+    "status": "TranslationComplete",
+    "form_id": "05000844|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The Bards College also kept some lore about the dragons. Worth a try if this 'Sky Haven Temple' doesn't produce what we need.",
+    "string": "吟游诗人学院也保存了一些关于巨龙的传说。如果这个‘天佑神殿’给不了我们需要的东西，倒值得一试。",
+    "status": "TranslationComplete",
+    "form_id": "05000845|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Tell me you won't listen to the Greybeards. Tell me you'll keep fighting, so that your legend means something.",
+    "string": "告诉我你不会听命于灰胡子。告诉我你会继续战斗，这样你的传奇才有意义。",
+    "status": "TranslationComplete",
+    "form_id": "05000846|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "'As the Dragonborn ascends the world's roof, the ancient wyrm descends from the heavens. With knowledge to impart, he sets the hero on the path.'",
+    "string": "“当龙裔登上世界之巅，远古巨龙自天际而降。他传授着知识，指引英雄踏上征程。”",
+    "status": "TranslationComplete",
+    "form_id": "05000848|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "A bold hero, an insurmountable foe, a majestic stage... The formula lacked only an ancient artifact. And what artifact rivals an Elder Scroll?",
+    "string": "无畏的英雄，不可战胜的强敌，宏伟的舞台……这套路只缺一件远古神器了。而哪种神器能与上古卷轴相媲美呢？",
+    "status": "TranslationComplete",
+    "form_id": "0500084A|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Alduin licks his wounds, but not for long. This saga is nearing its final verse.",
+    "string": "奥杜因正在舔舐伤口，但那维持不了多久。这部长篇传奇已接近最后的诗章。",
+    "status": "TranslationComplete",
+    "form_id": "0500084B|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Capturing a dragon? This is where your legend soars to its peak, or crashes to its finish. Given our journey, I have every confidence in the former.",
+    "string": "活捉巨龙？这要么会让你的传奇直冲云霄，要么会让它彻底崩塌。鉴于我们一路走来的经历，我对前者还是充满信心的。",
+    "status": "TranslationComplete",
+    "form_id": "0500084E|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "And just to give the Dragonborn's saga its finishing note - more political intrigue. Of course. What great work of history escapes them?",
+    "string": "结果呢，给龙裔的传奇谱上最后一段音符的——竟然还是政治阴谋。可不是嘛。古往今来，哪部伟大的史书能绕得开这些？",
+    "status": "TranslationComplete",
+    "form_id": "0500084C|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Framing a simple merchant? Hardly what I'd put into the histories.",
+    "string": "陷害一个普通的商人？这可不像是该载入史册的事。",
+    "status": "TranslationComplete",
+    "form_id": "05000801|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I thought I'd document history with you... but it seems you've grown content bickering with shopkeeps.",
+    "string": "我本以为会和你一起记录历史……但看来你现在更热衷于和店主们拌嘴。",
+    "status": "TranslationComplete",
+    "form_id": "05000802|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "You pay for the name with Black-Briar. Me? I'll take an honest Honningbrew every time.",
+    "string": "你为黑棘蜜酒这个名号买单。至于我？我每次都选实诚的蜜之酿。",
+    "status": "TranslationComplete",
+    "form_id": "05000803|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Every true mead lover of Skyrim will curse your name for this. Personally? I hope you choke on the swill you've championed.",
+    "string": "整个天际但凡是个真正爱喝蜜酒的人，都会因此诅咒你的名字。至于我？我倒希望你被你自己吹捧的那口马尿给活活噎死。",
+    "status": "TranslationComplete",
+    "form_id": "05000804|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I've spent my entire life in Solitude, and I never knew the East Empire Company hid a cavern this vast right beneath my home.",
+    "string": "我在独孤城住了一辈子，竟不知道东帝国公司就在我眼皮子底下藏了个这么巨大的洞穴。",
+    "status": "TranslationComplete",
+    "form_id": "05000805|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "If I were you, I'd never walk into the same room as Mercer Frey, let alone an ancient crypt.",
+    "string": "换作是我，我绝不会跟墨瑟·弗雷共处一室，更别提一块儿下什么古墓了。",
+    "status": "TranslationComplete",
+    "form_id": "05000806|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Old nemeses, overdue vengeance, mysterious journals - finally, something about this guild worth a page in the Edda.",
+    "string": "宿敌现身，迟来的复仇，神秘的日记——总算啊，这个公会出了点能写进《埃达》里的事。",
+    "status": "TranslationComplete",
+    "form_id": "05000807|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Chasing down a traitor? Now that's a story with teeth. Even if this won't go into the histories, it'll sell well enough for a tale.",
+    "string": "追捕叛徒？这才是个有嚼头的故事。就算这事进不了史书，当个民间故事也足够卖座了。",
+    "status": "TranslationComplete",
+    "form_id": "05000808|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "No epic is complete without an omnipotent god. I just... didn't expect the God of Darkness to be the hand behind the Thieves Guild.",
+    "string": "一部史诗里要是少了位全能的神明，总觉得缺了点什么。可我只是……万万没想到，在盗贼公会背后操盘的，居然是黑暗之神本尊。",
+    "status": "TranslationComplete",
+    "form_id": "05000809|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Shadow warriors who sold their souls for riches and power? This story is going to sell. If you allow it, that is.",
+    "string": "为了财富和权力出卖灵魂的影子战士？这故事肯定卖座。当然，前提是你允许。",
+    "status": "TranslationComplete",
+    "form_id": "05000908|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Songs and stories be damned - you've bound yourself to Nocturnal! What happens to you now? Will we... ever meet in the afterlife?",
+    "string": "什么诗歌、什么故事，统统见鬼去吧——你居然把自己卖给了诺克图娜尔！那你这以后会变成什么样？我们……死后还能再见面吗？",
+    "status": "TranslationComplete",
+    "form_id": "05000909|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "This is it. The villain is dead... and the final chapter of your guild's saga begins. However it goes, I pray it ends with you coming back.",
+    "string": "结束了。恶人已死……你们公会传奇的最后一章开始了。无论走向如何，我祈祷结局是你平安归来。",
+    "status": "TranslationComplete",
+    "form_id": "0500080A|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I didn't sign on to follow a gods-damned assassin! But I suppose beggars can't be choosers.",
+    "string": "我可没答应要追随一个该死的刺客！不过嘛，落魄之人哪还有挑三拣四的份。",
+    "status": "TranslationComplete",
+    "form_id": "0500080B|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Backstabbing your sister over a bit of attention? A pity Muiri couldn't sing. She'd fit right in at the Bards College.",
+    "string": "为了博点关注就背叛自己的姐妹？可惜暮蕊不会唱歌。她这性子，倒是挺适合吟游诗人学院的。",
+    "status": "TranslationComplete",
+    "form_id": "0500080C|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I followed you to see histories made, toppling a dynasty was never my plan! Divines, this is better than I'd hoped.",
+    "string": "我跟着你是为了亲眼见证历史，可没打算推翻一个王朝！圣灵在上，这可比我想象的还要精彩！",
+    "status": "TranslationComplete",
+    "form_id": "0500080D|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Vittoria Vici, the woman who never clapped and never tipped. Won't see me shed a tear over her demise.",
+    "string": "维托利亚·维齐，那个从不鼓掌也从不给小费的女人。我可不会为她的死流半滴眼泪。",
+    "status": "TranslationComplete",
+    "form_id": "0500080E|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "History is a road paved with bones... I should know, being a bard. Still, a poor fate for this soldier and his family.",
+    "string": "历史是白骨铺就的道路……身为诗人，我比谁都清楚。可即便如此，这个士兵和他家人的下场也实在太惨了。",
+    "status": "TranslationComplete",
+    "form_id": "0500080F|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "That Orc is a slander to my profession! For the love of Mara, just do what you must.",
+    "string": "那个兽人简直是对我职业的侮辱！看在玛拉的份上，赶紧做你该做的事吧！",
+    "status": "TranslationComplete",
+    "form_id": "05000916|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I'll leave your name out of my songs about the Emperor's demise, of course. The event, frankly, demands significant... artistic liberties.",
+    "string": "我当然不会在关于皇帝驾崩的诗歌中提到你的名字。说实话，这件事本身需要大量的……艺术加工。",
+    "status": "TranslationComplete",
+    "form_id": "05000811|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Oh, gods. How do you embellish 'The Emperor choked on his meal and died'? There's no poetry in it. No legend at all.",
+    "string": "噢，诸神啊。“皇帝吃东西噎死了”——这要我怎么润色？毫无诗意和传奇色彩。",
+    "status": "TranslationComplete",
+    "form_id": "05000812|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I knew the Emperor's death couldn't be so plain! This isn't the end, I swear it. The saga demands a finale worthy of song.",
+    "string": "我就知道皇帝之死不可能这么平淡！我敢发誓这还没结束。这篇传奇需要一个值得传颂的终章。",
+    "status": "TranslationComplete",
+    "form_id": "05000813|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Behold the grand finale... An Emperor's fall, and a Brotherhood's rise. This will be the talk of Solitude for ages.",
+    "string": "见证这宏伟的终局吧……一位皇帝的陨落，一个兄弟会的崛起。独孤城往后几个世代都会谈论这件事。",
+    "status": "TranslationComplete",
+    "form_id": "05000814|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "It is finished... history is written, and we were its witnesses. Can you feel the... magnitude of it? I can scarcely breathe.",
+    "string": "结束了……历史尘埃落定，而我们就是见证者。你能感觉到那股……恢弘的气势吗？我都快喘不过气了。",
+    "status": "TranslationComplete",
+    "form_id": "05000815|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "All great tales start somewhere... Sometimes with something terribly mundane, like running errands.",
+    "string": "所有伟大的故事都有个开头……有时候是从极其琐碎的小事开始的，比如跑腿打杂。",
+    "status": "TranslationComplete",
+    "form_id": "05000816|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "A quest for Ysgramor's axe - now that's the kind of story that goes into the histories.",
+    "string": "寻找伊斯格拉默之斧的任务——这才是那种该被载入史册的故事。",
+    "status": "TranslationComplete",
+    "form_id": "05000817|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I thought Jorrvaskr to be a house of heroes... But werewolves? Never in a hundred years would I imagine Skyrim's protectors to be monsters.",
+    "string": "我本以为月瓦斯卡是英雄之殿……可狼人？就算给我一百年，我也想不到天际的守护者竟然是怪物。",
+    "status": "TranslationComplete",
+    "form_id": "05000818|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The old Harbinger seeks redemption and solace. Good. It'll make for a powerful song.",
+    "string": "老先驱在寻求救赎与慰藉。很好。这会成就一首充满力量的诗歌。",
+    "status": "TranslationComplete",
+    "form_id": "05000819|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I will write of Kodlak as the hero he was... not the beast he was forced to be.",
+    "string": "我会将克拉科写成他原本的英雄模样……而不是他被迫变成的那头野兽。",
+    "status": "TranslationComplete",
+    "form_id": "0500081A|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The greatest Nord ever lived, buried in this very crypt - no, we can't let this distract us. We're here to give Kodlak his peace!",
+    "string": "史上最伟大的诺德人就葬在这个墓穴里——不，我们不能分心。我们来这是为了让克拉科得到安息！",
+    "status": "TranslationComplete",
+    "form_id": "0500081B|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "They say the bards of old wielded magic as readily as a flute. It makes sense - if I could summon a lute, I'd never carry one again.",
+    "string": "传说旧时代的吟游诗人施展魔法就跟吹笛子一样容易。这倒说得通——要是我也能召唤鲁特琴，我就再也不随身背着了。",
+    "status": "TranslationComplete",
+    "form_id": "05000832|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Saarthal, where the Nords' saga began... A ruin to the eye, perhaps; but to a bard, the air thrums with the beginnings of epics and tragedies.",
+    "string": "萨瑟尔，诺德人传奇开始的地方……在普通人眼中看来也许只是废墟罢了，可在诗人的耳中，空气里可以听到那回荡着史诗与悲剧的初音。",
+    "status": "TranslationComplete",
+    "form_id": "05000833|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The sagas tell of the slaughter at Saarthal - a brutal, unprovoked attack. I think we've just discovered the true reason.",
+    "string": "传说故事中讲述了发生萨瑟尔的那场大屠杀——一场残酷而无端的袭击。我想我们刚刚发现了真正的原因。",
+    "status": "TranslationComplete",
+    "form_id": "05000834|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "When a bard fails, you get a dirty verse or two. When a mage fails? You get the monsters plaguing this ruin.",
+    "string": "当诗人失手时，你顶多听到一两句蹩脚的诗。而当法师失手时？你会得到这些盘踞在废墟里的怪物。",
+    "status": "TranslationComplete",
+    "form_id": "05000835|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Say what you will about the Bards College, but at least every door was open. Here? An ethereal orb right beneath them, and most never knew.",
+    "string": "随你怎么评价吟游诗人学院，但至少那儿的门是敞开的。而这里？一颗灵体法球就在他们脚下，大多数人却浑然不知。",
+    "status": "TranslationComplete",
+    "form_id": "05000836|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Another vain venture. So many lives, wasted on an obscure obsession... And yet, the pages of history are filled with little else.",
+    "string": "又一场徒劳的冒险。这么多生命，浪费在一种晦涩的痴迷上……然而，历史的篇章中充斥的往往也只有这些。",
+    "status": "TranslationComplete",
+    "form_id": "05000837|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I knew the Thalmor was up to no good, but attacking a town and killing the Arch-Mage? It's pure madness!",
+    "string": "我就知道梭默没安好心，但袭击城镇并杀死大法师？这简直是疯了！",
+    "status": "TranslationComplete",
+    "form_id": "05000838|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "'And in the depths of Shalidor's labyrinth, the hero learned the fate awaiting those consumed by arrogance. Ignored by all - escaped by none.'",
+    "string": "“在沙利多的迷宫深处，英雄见识了狂妄自大者的最终下场：被世人遗忘，无一人得以逃脱。”",
+    "status": "TranslationComplete",
+    "form_id": "05000839|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Your staff, my songs, and the gods' favor. The Thalmor doesn't stand a chance.",
+    "string": "你的法杖，我的歌声，还有诸神的眷顾。梭默没有胜算。",
+    "status": "TranslationComplete",
+    "form_id": "0500083A|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Vampire hunters are a rarity in our ballads. Maybe the Dawnguard will prove worthy of one.",
+    "string": "我们的歌谣里很少出现吸血鬼猎人。也许黎明守卫会证明自己配得上一首歌谣。",
+    "status": "TranslationComplete",
+    "form_id": "05000852|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The Vigilant no doubt believed himself a hero. I see only a fool, blinded by vengeance and hollow honor, who earned his fate.",
+    "string": "那个警戒者无疑自诩为英雄。但我只看到了一个被复仇和空洞的荣誉蒙蔽双眼的蠢货，他那是自食其果。",
+    "status": "TranslationComplete",
+    "form_id": "05000853|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I'm at a loss! The song of the valiant vampire hunter who turned out to rescue a vampire damsel? The lyrics won't even make sense!",
+    "string": "我真没辙了！写一个英勇的吸血鬼猎人，结果却救出了一位吸血鬼小姐？这歌词根本说不通啊！",
+    "status": "TranslationComplete",
+    "form_id": "05000854|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The desolation of this garden, the ruin of Serana's family... there is a poetry in it. A tragic poetry.",
+    "string": "这座花园的荒芜，瑟拉娜家族的覆灭……这其中有一种诗意，一种悲剧性的诗意。",
+    "status": "TranslationComplete",
+    "form_id": "05000855|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "There's no music in this place. No beauty. Only a cold, ever watchful malice... By the Divines, must we linger here?",
+    "string": "这地方没有音乐。没有美感。只有阴冷且时刻窥视着的恶意……看在圣灵的份上，我们非得待在这儿吗？",
+    "status": "TranslationComplete",
+    "form_id": "05000856|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "A last refuge, forgotten by the ages... A hundred songs suggest themselves, but I will leave them unsung. Some wonders are meant to stay untouched.",
+    "string": "最后一处避难所，被时代所遗忘……无数首诗歌涌上心头，但我会保持沉默。有些奇迹注定不该被打扰。",
+    "status": "TranslationComplete",
+    "form_id": "05000857|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "'With a god's weapon in hand, the hero sails for the dread lord's castle. A clash of sun against blood, to decide the fates of two worlds.'",
+    "string": "“手握神之兵刃，英雄驶向恐惧领主的城堡。烈阳与鲜血的交锋，将决定两个世界的命运。”",
+    "status": "TranslationComplete",
+    "form_id": "05000858|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "New songs on a new land. Already, I can see myself singing of the ash and sulfur.",
+    "string": "在全新大地上的崭新的诗歌。我已经能想象自己歌唱灰烬与硫磺的模样了。",
+    "status": "TranslationComplete",
+    "form_id": "0500085A|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "'With the truest Voice, the Dragonborn shatters the chains of the innocents. Freedom belongs to Solstheim, as surely as victory belongs to its hero.'",
+    "string": "“凭借最纯粹的龙吼，龙裔粉碎了无辜者的枷锁。索瑟海姆重获自由，正如胜利必将属于英雄。”",
+    "status": "TranslationComplete",
+    "form_id": "0500085B|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Are all Telvanni such spoilsports? His snarks are ruining my verse! Another word, and I'll write him out of the tale.",
+    "string": "所有的泰瓦尼都这么扫兴吗？他的冷嘲热讽正在毁掉我的诗句！他再多说一个字，我就把他从故事里抹掉。",
+    "status": "TranslationComplete",
+    "form_id": "0500085C|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Daedra. It's always about them and their servants' wicked pursuits. Be careful now, I don't want your tale to be a cautionary one.",
+    "string": "迪德拉。这里总是绕不开他们和那些仆从的邪恶追求。小心点，我可不想让你的故事变成一个警世寓言。",
+    "status": "TranslationComplete",
+    "form_id": "0500085E|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Enter Apocrypha. Finish this song - for Storn, for Solstheim, and for me.",
+    "string": "进入异典。完结这首诗歌吧——为了斯托恩，为了索瑟海姆，也为了我。",
+    "status": "TranslationComplete",
+    "form_id": "0500085F|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The general gave his life to the Empire. And for what? Death in a foreign land, without a proper burial. Some fights aren't worth the price.",
+    "string": "那位将军为帝国献出了生命。可换来了什么？客死异乡，连个像样的安葬都没有。有些战争根本不值得付出这样的代价。",
+    "status": "TranslationComplete",
+    "form_id": "05000864|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "An assassination plot! Intrigue, mystery, and action. Thank the Divines we're here, or this tale will never leave this island.",
+    "string": "一场刺杀阴谋！诡计、谜团和行动。感谢圣灵我们在这儿，否则这个故事永远也传不出这座岛。",
+    "status": "TranslationComplete",
+    "form_id": "05000862|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Is that the scent of an ancient conspiracy, waiting for a hero to unravel, and a bard to give it voice?",
+    "string": "难道那是古老阴谋的气息，正等待着英雄去揭开，并等待一位诗人赋予它声音？",
+    "status": "TranslationComplete",
+    "form_id": "05000863|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "'With one final strike, the World-Eater's fate is sealed... as Sovngarde's skies resound with the Dragonborn's name. Rejoice, for the world endures.'",
+    "string": "“伴随着最后的一击，世界吞噬者的命运已成定局……松加德的天空回响着龙裔之名。欢呼吧，世界得以存续。”",
+    "status": "TranslationComplete",
+    "form_id": "05000850|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Karita's voice is... unique, I'll give her this much. You know, there's a reason why the Bards College exists.",
+    "string": "卡利塔的声音……挺特别的，我只能说这么多。你知道的，吟游诗人学院的存在总是有原因的。",
+    "status": "TranslationComplete",
+    "form_id": "05000917|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Oh, gods, not Mikael again. I'd hoped he'd be in jail for trying to seduce a Jarl's wife.",
+    "string": "噢，诸神，别又是米凯尔。我还指望他因为勾引领主夫人而蹲大牢呢。",
+    "status": "TranslationComplete",
+    "form_id": "05000918|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "If you keep distracting me with the way you move, I'll never finish this stanza.",
+    "string": "如果你老是用那走路的样子让我分心，我这节诗就永远写不完了。",
+    "status": "TranslationComplete",
+    "form_id": "050008B4|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I've never composed a love ballad... always thought them too mawkish. But with you? I think all the right words just come to me.",
+    "string": "我从未创作过情歌……总觉得它们太感伤。但和你在一起？我想所有恰到好处的词句就这么浮现了。",
+    "status": "TranslationComplete",
+    "form_id": "050008B5|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The Black Books don't inform - they ensnare. And it seems you've taken the bait.",
+    "string": "黑暗经书可不是为了告知，而是为了诱捕。看来你已经上钩了。",
+    "status": "TranslationComplete",
+    "form_id": "0500085D|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Miraak is gone, but Hermaeus Mora isn't. Beware his influence - your story is one of heroes, I don't want to rewrite it into a cautionary tale.",
+    "string": "米拉克消失了，但赫麦尤斯·莫拉还在。警惕他的影响——你的故事是关于英雄的，我不想把它改写成警世寓言。",
+    "status": "TranslationComplete",
+    "form_id": "05000800|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Miraak surviving and turning against Hermaeus Mora... Now that was a twist I never saw coming. Let's pray it is Solstheim's last.",
+    "string": "米拉克活下来并反抗赫麦尤斯·莫拉……这可真是个我没预料到的转折。祈祷这是索瑟海姆最后的一个意外吧。",
+    "status": "TranslationComplete",
+    "form_id": "05000861|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "They may not sing about Raven Rock over in Skyrim... but I'll make sure your ballad is heard from Solstheim to Falkreath.",
+    "string": "在天际的人们也许不唱关于鸦石镇的歌……但我会确保你的歌谣传遍从索瑟海姆到佛克瑞斯的每一个角落。",
+    "status": "TranslationComplete",
+    "form_id": "05000860|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Legends, mead, and fellowship! This place is everything I've ever dreamed of.",
+    "string": "传奇，蜜酒，还有情谊！这地方就是我梦想中的一切。",
+    "status": "TranslationComplete",
+    "form_id": "05000869|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I'll never be a Shield-Sister with this sword arm of mine. But writing their sagas? That, I can do.",
+    "string": "就凭我这使剑的本事，我是当不了盾牌姐妹了。但要我记录她们的长篇传奇？这事我擅长。",
+    "status": "TranslationComplete",
+    "form_id": "0500081C|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "So you're also the Harbinger? At this rate, you may as well sell your biography as the entire history of the Fourth Era.",
+    "string": "所以你竟然还是先驱？照这个势头下去，你干脆把自传当成整个第四纪元的历史来卖得了。",
+    "status": "TranslationComplete",
+    "form_id": "0500082E|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "You know what they say - music is its own magic. A well-worded poem might surpass even the strongest illusion.",
+    "string": "就像人们常说的——音乐本身就是一种魔法。一首辞藻考究的诗歌，其威力或许能盖过最强的幻术。",
+    "status": "TranslationComplete",
+    "form_id": "0500081D|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "So, to become Arch-Mage, one need only save the world from a mad Thalmor. Simpler than I'd imagined.",
+    "string": "所以，想要成为大法师，只需要把世界从一个疯狂的梭默手里救下来就行。这比我预想的要简单。",
+    "status": "TranslationComplete",
+    "form_id": "0500082F|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "It's best I publish the Brotherhood's saga some years hence. Secrecy, you understand. It's not as though another bard could steal this story.",
+    "string": "我最好在几年后再发表关于兄弟会的长篇故事。秘密，你懂的。毕竟不会有别的吟游诗人能偷走这个故事。",
+    "status": "TranslationComplete",
+    "form_id": "05000830|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "You won't hear songs about thieves in a sewer. Not from any self-respecting bard, that's for sure.",
+    "string": "你不会在下水道里听到关于小偷的歌谣。至少任何自重的吟游诗人都不会唱。",
+    "status": "TranslationComplete",
+    "form_id": "0500081E|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I suppose your elevation to Guild Master warrants... acknowledgment. Just don't expect a ballad from me.",
+    "string": "我想你晋升为公会大师这件事值得……被认可。只是别指望我会为此创作长篇颂歌。",
+    "status": "TranslationComplete",
+    "form_id": "05000831|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Whiterun - city of the Companions, home to Olaf One-Eye. To walk its streets is to walk within living history.",
+    "string": "白漫城——战友团之城，“独眼”奥拉夫的故乡。行走在它的街道上就如同漫步在活生生的历史之中。",
+    "status": "TranslationComplete",
+    "form_id": "05000868|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Wherever you hail from, you'll always find a welcome fire and honest mead in Whiterun.",
+    "string": "无论你来自何方，在白漫城总能找到温暖的篝火和实诚的蜜酒。",
+    "status": "TranslationComplete",
+    "form_id": "0500086A|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Histories fawn over Solitude and Windhelm, but they often overlook Whiterun. Its importance was - and remains - just as profound.",
+    "string": "史书对独孤城和风舵城极尽谄媚，却常常忽略了白漫城。它的重要性在过去——乃至现在——都同样深远。",
+    "status": "TranslationComplete",
+    "form_id": "0500086B|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Home sweet home, Solitude.",
+    "string": "家，甜蜜的家——独孤城。",
+    "status": "TranslationComplete",
+    "form_id": "0500086D|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "It feels strange to 'visit' Solitude, having lived here all my life.",
+    "string": "在独孤城住了一辈子，现在却以“访客”的身份回来，这感觉真奇怪。",
+    "status": "TranslationComplete",
+    "form_id": "0500086E|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Aspiring bards come all the way from the Rift, only to be sent home for being a key off. Makes you realize how lucky we are, doesn't it?",
+    "string": "心怀抱负的诗人们从裂痕领大老远赶来，结果因为唱错一个音就被打发回家了。这下你该知道咱们有多幸运了吧？",
+    "status": "TranslationComplete",
+    "form_id": "0500086F|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The City of Kings, where legends were made... It's an honor to be here, even if I'm not a Nord.",
+    "string": "众王之城，传奇诞生之地……能来到这里是我的荣幸，即便我不是个诺德人。",
+    "status": "TranslationComplete",
+    "form_id": "05000871|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Solitude's winter is no kinder than Windhelm's. If I'm honest, the height and sea wind make it even worse.",
+    "string": "独孤城的冬天并不比风舵城的温和。坦白说，地势高度加上寒冷的海风，让这里的情况变得更糟。",
+    "status": "TranslationComplete",
+    "form_id": "05000872|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "You hear a hundred songs about Windhelm, yet they never capture the sheer weight of the place.",
+    "string": "你听过一百首关于风舵城的诗歌，但它们从未捕捉到这地方那份沉重的质感。",
+    "status": "TranslationComplete",
+    "form_id": "05000873|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The city of sins. If Aia ever graduates, this place just might fit her.",
+    "string": "罪恶之城。如果艾雅能毕业，这地方倒是挺适合她的。",
+    "status": "TranslationComplete",
+    "form_id": "05000875|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The city of sins. If Aia ever lived to graduate, this place just might fit her.",
+    "string": "罪恶之城。如果艾雅能活到毕业，这地方倒是挺适合她的。",
+    "status": "TranslationComplete",
+    "form_id": "05000907|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Oh gods, the smell... My next song is going to be absolutely pungent.",
+    "string": "噢诸神啊，这味道……我的下一首诗歌绝对会写得臭气熏天。",
+    "status": "TranslationComplete",
+    "form_id": "05000876|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "You ask me, this city just needs the right bard to sing some sense into it.",
+    "string": "如果你问我，这城市只需要一位合适的吟游诗人，用歌声唱醒那些迷失的灵魂。",
+    "status": "TranslationComplete",
+    "form_id": "05000877|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The stone here is colder than the snow.",
+    "string": "这里的石头比积雪还要冰冷。",
+    "status": "TranslationComplete",
+    "form_id": "0500087B|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Markarth is the setting of many old tales... Few of them end well.",
+    "string": "马卡斯城是许多古老传说背景的所在地……其中鲜有善终。",
+    "status": "TranslationComplete",
+    "form_id": "0500087C|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The air grew thick the moment I entered this city, almost suffocating... No art can be born in such a place.",
+    "string": "从我踏入这城市那一刻起，空气就变得凝重，几乎令人窒息……这种地方诞生不了任何艺术。",
+    "status": "TranslationComplete",
+    "form_id": "0500087D|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Behold. Dragon Bridge, the edge of Lisette's world. Before I met you, anyway.",
+    "string": "看哪。龙桥镇，莉赛蒂阅历的最边缘。起码在我遇见你之前是这样的。",
+    "status": "TranslationComplete",
+    "form_id": "05000883|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I don't usually write poems about sceneries, but Riverwood came very close to being an exception.",
+    "string": "我通常不写咏景诗，但河木镇差一点就成了例外。",
+    "status": "TranslationComplete",
+    "form_id": "05000884|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "True inspiration lies off the beaten path. And I say, Solstheim is as far off that path as you can get.",
+    "string": "真正的灵感存在于人迹罕至之处。而我要说，索瑟海姆已经离那条路足够远了。",
+    "status": "TranslationComplete",
+    "form_id": "05000887|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "A symphony of ash and snow... There's a romance to that. Not what I expected from this island.",
+    "string": "灰烬与白雪的交响曲……倒也有一种浪漫。这不是我预想中这座岛的样子。",
+    "status": "TranslationComplete",
+    "form_id": "05000888|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I wonder if the Dunmer revere literature as the Nords do. One might think so, given a Warrior-Poet ruled them for centuries.",
+    "string": "我在想丹莫是否像诺德人那样崇敬文学。大概是这样吧，毕竟一位“战士诗人”统治了他们数个世纪。",
+    "status": "TranslationComplete",
+    "form_id": "05000889|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Solstheim, the land of exotic creatures and even stranger people. Such a perfect setting for a fairy tale.",
+    "string": "索瑟海姆，奇异生物与更奇怪的人们聚居的土地。真是个完美的童话背景。",
+    "status": "TranslationComplete",
+    "form_id": "0500088A|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The Bards College holds scant lore on Solstheim. That will be rectified upon our return to Solitude, though.",
+    "string": "吟游诗人学院里关于索瑟海姆的记载寥寥无几。等我们回到独孤城，这一点必须被纠正。",
+    "status": "TranslationComplete",
+    "form_id": "0500088F|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Even an ashen wasteland has its own beauty, if you know how to appreciate it.",
+    "string": "即便是一片被灰烬覆盖的荒野也有其独特的美，如果你懂得如何欣赏的话。",
+    "status": "TranslationComplete",
+    "form_id": "0500088C|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The Red Mountain... Such a grandeur to behold, yet it threatens to consume all in fire and ash. Now that is true art.",
+    "string": "红山……壮丽得令人屏息，却又随时可能以烈焰与灰烬吞噬一切。那才是真正的艺术。",
+    "status": "TranslationComplete",
+    "form_id": "0500088D|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Reading of Telvanni towers is one thing, seeing them is another. But to set foot inside? I'd wager we are the first from the Bards College to do so.",
+    "string": "读到关于泰瓦尼塔的记载是一回事，亲眼见到又是另一回事。但踏入其中？我敢打赌我们是吟游诗人学院里第一批这么做的人。",
+    "status": "TranslationComplete",
+    "form_id": "05000890|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "You won't find ballads about clearing out bandits. But someone has to do it.",
+    "string": "你不会听到关于剿灭强盗的颂歌。但总得有人去做这件事。",
+    "status": "TranslationComplete",
+    "form_id": "05000892|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Preying on the helpless, robbing the weak - these bandits are cowards, but their villainy is no less real.",
+    "string": "欺凌弱小，打劫贫民——这些强盗是懦夫，但他们的恶行却真实存在。",
+    "status": "TranslationComplete",
+    "form_id": "05000893|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "It is a tragedy that Forsworn and Nord cannot share the Reach. Blood answers blood, and the land itself weeps for it.",
+    "string": "弃誓者和诺德无法共享瑞驰，真是一场悲剧。血债血偿，连这片土地都在为此哭泣。",
+    "status": "TranslationComplete",
+    "form_id": "05000896|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Is it so hard for a Nord to tell a Breton from a Forsworn? We share a height, and practically nothing else!",
+    "string": "对一个诺德人来说，区分布莱顿人和弃誓者有那么难吗？我们身高相仿，但除此之外基本毫无共同点！",
+    "status": "TranslationComplete",
+    "form_id": "05000897|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I wonder if the Reachmen keep written histories and songs. Whatever they had, it likely smolders now in the ashes of their conquest.",
+    "string": "我在想，瑞驰人是否真的留下了什么文字记载和歌谣。不管他们曾经有过什么，恐怕都已湮灭在被征服的硝烟之中了。",
+    "status": "TranslationComplete",
+    "form_id": "05000898|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I wonder if the Dwemer cared for art. Judging by all this cold brass and steel, I'd guess not.",
+    "string": "我在想锻莫人是否在意过艺术。从这些冰冷的黄铜和钢铁来看，我猜并没有。",
+    "status": "TranslationComplete",
+    "form_id": "0500089A|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I live to find art and beauty in everything... but the Dwemer metal in this place? It holds only the chill of a dead machine.",
+    "string": "我毕生都在寻找万物中的艺术与美……但这地方的锻莫金属？它只带着冰冷的死机器气息。",
+    "status": "TranslationComplete",
+    "form_id": "0500089B|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Surrounded by this stale geometry and silent machines, devoid of light and art... This isn't the way to live.",
+    "string": "被这些陈腐的几何构造和沉默的机器包围，没有光亮也没有艺术……这可不是生活该有的样子。",
+    "status": "TranslationComplete",
+    "form_id": "0500089C|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Old verses call the Return a holy war. I see only genocide, begetting genocide.",
+    "string": "古老的诗篇将归来称为一场圣战。我只看到了种族灭绝，并引发了更多的种族灭绝。",
+    "status": "TranslationComplete",
+    "form_id": "0500089E|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The Falmer brew their poison from things that grow only in the deep dark. Like all else in these caverns, it is a subtle, creeping evil.",
+    "string": "伐莫利用那些只长在深暗处的植物酿造毒药。就像这些洞穴里的其他东西一样，这是一种阴险、蔓延的邪恶。",
+    "status": "TranslationComplete",
+    "form_id": "0500089F|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Once a regal race, now monsters who keep company with insects... The gods' design seems a dark jest.",
+    "string": "曾是高贵的种族，如今却成了与昆虫为伍的怪物……诸神的旨意像是个黑暗的玩笑。",
+    "status": "TranslationComplete",
+    "form_id": "050008A0|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "These walls speak of ancient, forbidden lore. Most is lost to the ages, but we might yet reclaim a fragment.",
+    "string": "这些墙壁诉说着古老且被禁忌的学识。大部分已湮没在岁月中，但我们或许还能找回一些碎片。",
+    "status": "TranslationComplete",
+    "form_id": "050008A2|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I wonder what sins these Draugr committed in life, to earn an eternity guarding these silent halls.",
+    "string": "我在想这些尸鬼生前犯下了什么罪孽，才落得永生守护这些寂静大厅的下场。",
+    "status": "TranslationComplete",
+    "form_id": "050008A3|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Strip away the songs, and the dead are just corpses that won't lie down. What is glory, if no bard is there to sing it?",
+    "string": "剥离那些赞歌，死者不过是些不肯安息的尸体。如果没有吟游诗人传唱，荣耀又算什么？",
+    "status": "TranslationComplete",
+    "form_id": "050008A4|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The ancient sagas speak of magic as Skyrim's highest art. To see it twisted into... this... is a profound shame.",
+    "string": "古老的长篇传奇将魔法视为天际最高形式的艺术。看到它被扭曲成……这样……真是一种深刻的耻辱。",
+    "status": "TranslationComplete",
+    "form_id": "050008A6|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "This will be recorded - how you struck down the renegade mages before a single incantation was uttered.",
+    "string": "这会被记录下来——在那些叛变法师还没念出一个咒语前，你是如何击溃他们的。",
+    "status": "TranslationComplete",
+    "form_id": "050008A7|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I suppose magic is an art, much like poetry. And these rogue mages? They are the bad poets, whose work serves only to defame.",
+    "string": "我想魔法也是一种艺术，就像诗歌。而这些流氓法师？他们只是糟糕的诗人，其作品只会带来污名。",
+    "status": "TranslationComplete",
+    "form_id": "050008A8|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Cursed to prowl in darkness, shunned by all who walk in the light... There is a profound tragedy in that.",
+    "string": "被诅咒在黑暗中徘徊，被所有行走在光亮中的人避之唯恐不及……这其中蕴含着深刻的悲剧色彩。",
+    "status": "TranslationComplete",
+    "form_id": "050008B0|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Beware the vampire's fang... unless you wish your saga to be an awfully short one.",
+    "string": "当心吸血鬼的尖牙……除非你希望你的长篇传奇变得极其短暂。",
+    "status": "TranslationComplete",
+    "form_id": "050008B1|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Countless legends were built on the ashes of Vampire Lords - yet you treat their kind like a pastime.",
+    "string": "无数传奇都是建立在吸血鬼领主的灰烬之上——可你却把他们当成消遣一般。",
+    "status": "TranslationComplete",
+    "form_id": "050008B2|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "A fight against a celestial beast - this is definitely going into my part of the Edda.",
+    "string": "一场与天界神兽的搏斗——这绝对会载入我的那部分《埃达》中。",
+    "status": "TranslationComplete",
+    "form_id": "050008AB|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Hmm... What rhymes with 'thunder'? Maybe 'warrior' - no, no that sounds cheesy. Sorry, I'm just drafting a poem about this fight.",
+    "string": "嗯……什么词能和“雷鸣”押韵？也许是“勇士”——不，不，那听起来太老土了。抱歉，我正在为这场战斗起草诗稿。",
+    "status": "TranslationComplete",
+    "form_id": "050008AC|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Ain't everyday I write a song about giant-slaying.",
+    "string": "写一首关于斩杀巨人的歌谣可不是每天都能遇到的事。",
+    "status": "TranslationComplete",
+    "form_id": "050008AE|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Did you know the Nords and the giants had the same ancestors? When I first read about it, I couldn't believe my eyes.",
+    "string": "你知道诺德人和巨人们拥有共同的祖先吗？我第一次读到这些时，简直不敢相信自己的眼睛。",
+    "status": "TranslationComplete",
+    "form_id": "050008AF|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "There's a certain rhythm to the rain, if you would but pay attention... and employ a touch of imagination.",
+    "string": "雨水中自有某种韵律，只要你肯留心……并运用一点点想象力。",
+    "status": "TranslationComplete",
+    "form_id": "0500081F|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The sun lights our path ahead - a good omen. The gods smile on us today.",
+    "string": "阳光照亮了我们前行的道路——这是个好兆头。诸神今天眷顾着我们。",
+    "status": "TranslationComplete",
+    "form_id": "05000820|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "This dreary sky offers no inspiration! Shall we go and find some?",
+    "string": "这阴沉的天空提供不了任何灵感！我们要不去别处找找？",
+    "status": "TranslationComplete",
+    "form_id": "05000821|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The night sky can be a bard's greatest muse.",
+    "string": "夜空可以成为吟游诗人最伟大的缪斯。",
+    "status": "TranslationComplete",
+    "form_id": "05000822|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The night sky can be a bard's greatest muse... Present company aside.",
+    "string": "夜空可以成为吟游诗人最伟大的缪斯……除了在场的某人之外。",
+    "status": "TranslationComplete",
+    "form_id": "05000906|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "We may write poetry and epics... but none of our works can ever compare to the gods' creation. Look to the sky, and you'll see why.",
+    "string": "我们可以创作诗歌和史诗……但我们的任何作品都无法与诸神的造物相提并论。看看天空，你就明白原因了。",
+    "status": "TranslationComplete",
+    "form_id": "05000823|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Like moths to flame, the Moth Priests are drawn to the Elder Scrolls, even if it kills them. I suppose the same could be said of certain bards.",
+    "string": "就像飞蛾扑火，蛾祭司被上古卷轴所吸引，哪怕这会要了他们的命。我想，某些吟游诗人也是如此。",
+    "status": "TranslationComplete",
+    "form_id": "05000828|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": "aaMothPriest"
+  },
+  {
+    "original": "Let's talk about something else.",
+    "string": "我们聊点别的吧。",
+    "status": "TranslationComplete",
+    "form_id": "0500082C|FDE Lisette.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aazEXITTopic"
+  },
+  {
+    "original": "A new song to add to the Edda!",
+    "string": "又一首全新的诗歌要加入《埃达》了！",
+    "status": "TranslationComplete",
+    "form_id": "05000847|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I don't know which one you are to me - muse, or distraction.",
+    "string": "我不知道你对我而言究竟算什么——是缪斯，还是让我分心的家伙。",
+    "status": "TranslationComplete",
+    "form_id": "05000849|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Your legend keeps growing. At this rate, I'll never finish your song!",
+    "string": "你的传奇经历在不断扩展。照这个速度下去，我永远也写不完你的诗歌了！",
+    "status": "TranslationComplete",
+    "form_id": "0500084D|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Thank you for restoring the festival. To venture into a tomb for a lost verse... that takes the courage of an adventurer and the soul of a bard.",
+    "string": "谢谢你恢复了节日。为了寻回遗失的诗行而冒险深入古墓……这需要冒险者的勇气和吟游诗人的灵魂。",
+    "status": "TranslationComplete",
+    "form_id": "05000866|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I love festivals. Rarely do you see so many people gather to celebrate!",
+    "string": "我热爱节日。很少能见到这么多人聚集在一起庆祝！",
+    "status": "TranslationComplete",
+    "form_id": "05000859|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Are you feeling the festive mood? I certainly am!",
+    "string": "你感受到节日的气氛了吗？我确实感受到了！",
+    "status": "TranslationComplete",
+    "form_id": "05000865|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "There's the hero who restored the festival - and our newest bard, no less.",
+    "string": "瞧，那位恢复节日的英雄——而且还是我们最新的吟游诗人。",
+    "status": "TranslationComplete",
+    "form_id": "05000870|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Braving Dead Men's Respite for a verse - that's not something any bard can manage... Well, certainly not I.",
+    "string": "为了一个诗节勇闯亡者之栖——这不是随便哪个吟游诗人都能办到的……嗯，至少我办不到。",
+    "status": "TranslationComplete",
+    "form_id": "05000870|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "Can you sing a song for me?",
+    "string": "你能为我唱首歌吗？",
+    "status": "TranslationComplete",
+    "form_id": "05000878|FDE Lisette.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaLisetteSong0"
+  },
+  {
+    "original": "Sure. What would you like to hear?",
+    "string": "当然。你想听点什么？",
+    "status": "TranslationComplete",
+    "form_id": "05000879|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "It was easy.",
+    "string": "这很简单。",
+    "status": "TranslationComplete",
+    "form_id": "05000894|FDE Lisette.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaLisetteIntroMS051"
+  },
+  {
+    "original": "Don't let the Professors hear that, or they'll send you after every mouldy ballad in every barrow.",
+    "string": "别让那些教授听到这话，否则他们会让你跑遍每一个古坟去寻找那些发霉的民谣。",
+    "status": "TranslationComplete",
+    "form_id": "05000895|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I almost lost my life in that barrow.",
+    "string": "我差点在那座古坟丢了性命。",
+    "status": "TranslationComplete",
+    "form_id": "05000899|FDE Lisette.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaLisetteIntroMS052"
+  },
+  {
+    "original": "Cheers to your courage, then - and to your luck, for making it back here.",
+    "string": "那么，为你的勇气干杯——也为你能活着回来献上好运。",
+    "status": "TranslationComplete",
+    "form_id": "0500089D|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I'm the better fighter, but you're the better bard.",
+    "string": "我是更好的战士，但你是更出色的吟游诗人。",
+    "status": "TranslationComplete",
+    "form_id": "050008A1|FDE Lisette.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaLisetteIntroMS053"
+  },
+  {
+    "original": "My thanks. Maybe in time, you'll stop singing off-key.",
+    "string": "多谢。也许随着时间推移，你唱歌就不再跑调了。",
+    "status": "TranslationComplete",
+    "form_id": "050008A5|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Can't say the same about me learning to fight, though...",
+    "string": "不过，我学战斗这事儿估计也是半斤八两……",
+    "status": "TranslationComplete",
+    "form_id": "050008A5|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "I hope there will be less dungeon and more music lesson going forward.",
+    "string": "我希望以后能少钻些地牢，多上点音乐课。",
+    "status": "TranslationComplete",
+    "form_id": "050008A9|FDE Lisette.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaLisetteIntroMS054"
+  },
+  {
+    "original": "I was actually hoping for the otherwise.",
+    "string": "其实我本来抱有相反的期待。",
+    "status": "TranslationComplete",
+    "form_id": "050008AA|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Why did you say 'certainly not you'?",
+    "string": "你为什么说“肯定不是你”？",
+    "status": "TranslationComplete",
+    "form_id": "050008AD|FDE Lisette.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaLisetteIntroMS055"
+  },
+  {
+    "original": "Dragons darken the sky, war tears the land, and here I sit in Solitude - useless because I won't last a day out there.",
+    "string": "巨龙遮蔽天空，战争撕裂土地，而我却坐在独孤城——百无一用，因为我在外面连一天都撑不下去。",
+    "status": "TranslationComplete",
+    "form_id": "050008B3|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Divines' sake, I'm a bard! I should be out there, recording these epics, adding to the Edda!",
+    "string": "看在圣灵的份上，我是个吟游诗人！我应该在外面记录这些史诗来扩充《埃达》！",
+    "status": "TranslationComplete",
+    "form_id": "050008B3|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "That's too bad, but not something I can change.",
+    "string": "那太糟了，但我也无能为力。",
+    "status": "TranslationComplete",
+    "form_id": "050008B6|FDE Lisette.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaLisetteIntroMS055a"
+  },
+  {
+    "original": "No - as a matter of fact, you can.",
+    "string": "不——事实上，你可以。",
+    "status": "TranslationComplete",
+    "form_id": "050008B7|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Just stay in Solitude and be content that you're safe.",
+    "string": "就待在独孤城吧，平平安安的就该知足了。",
+    "status": "TranslationComplete",
+    "form_id": "050008B8|FDE Lisette.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaLisetteIntroMS055c"
+  },
+  {
+    "original": "Not you, too. Of all the people in Skyrim, an adventurer would tell me to stay safe?",
+    "string": "怎么连你也这样。在天际的所有人中，一个冒险者居然让我待在安全的地方？",
+    "status": "TranslationComplete",
+    "form_id": "050008B9|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "aaGoodbye",
+    "string": "再见。",
+    "status": "TranslationComplete",
+    "form_id": "050008BA|FDE Lisette.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaGoodbye"
+  },
+  {
+    "original": "More songs to write.",
+    "string": "还有更多歌谣要写。",
+    "status": "TranslationComplete",
+    "form_id": "050008C2|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Let's find the closest tavern when we can. I've been itching to perform!",
+    "string": "只要可以，我们就找个最近的酒馆。我一直心痒痒想演出！",
+    "status": "TranslationComplete",
+    "form_id": "050008BB|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "The world will hear our song.",
+    "string": "世界会听到我们的歌声。",
+    "status": "TranslationComplete",
+    "form_id": "050008BD|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Let's make more music.",
+    "string": "让我们创作更多音乐吧。",
+    "status": "TranslationComplete",
+    "form_id": "050008BE|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Let's write our next song, love.",
+    "string": "让我们写我们的下一首歌吧，亲爱的。",
+    "status": "TranslationComplete",
+    "form_id": "050008BC|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Let's go, my love.",
+    "string": "走吧，我的爱人。",
+    "status": "TranslationComplete",
+    "form_id": "050008BF|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "What do you want to do about it?",
+    "string": "关于这件事，你想怎么处理？",
+    "status": "TranslationComplete",
+    "form_id": "050008C0|FDE Lisette.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaLisetteIntroMS055b"
+  },
+  {
+    "original": "You fight, and you understand what drives a bard. I need to witness true conflict to write true epics.",
+    "string": "你战斗，且你理解是什么在驱动吟游诗人。我需要亲眼见证真实的冲突，才能写出真实的史诗。",
+    "status": "TranslationComplete",
+    "form_id": "050008C1|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Would you take me with you? Bring me to where histories are made, so I can write them for the bards generations to come?",
+    "string": "你能带我一起走吗？带我去往创造历史的地方，这样我才能为后世的诗人记录它们。",
+    "status": "TranslationComplete",
+    "form_id": "050008C1|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "What can you do for me out there? You just said you can't fight.",
+    "string": "在外面你能为我做什么？你刚说过你不会战斗。",
+    "status": "TranslationComplete",
+    "form_id": "050008C3|FDE Lisette.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaLisetteIntroMS055bi"
+  },
+  {
+    "original": "I can't fight, true. But I help in other ways.",
+    "string": "我不会战斗，这是事实。但我能在其他方面帮上忙。",
+    "status": "TranslationComplete",
+    "form_id": "050008C4|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I learned young that words have power. They entertain, cut, and inspire - and I've mastered all three.",
+    "string": "我很小就明白言语拥有力量。它们能取悦、能伤人、也能鼓舞——而这三者我都已精通。",
+    "status": "TranslationComplete",
+    "form_id": "050008C4|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "Take me with you. Keep me safe, and I will inspire you to cut deeper, aim truer, and be stronger than you thought you were.",
+    "string": "带我走吧。保护我的安全，而我会激励你砍得更深、瞄得更准，变得比你想象中更强大。",
+    "status": "TranslationComplete",
+    "form_id": "050008C4|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 3,
+    "editor_id": ""
+  },
+  {
+    "original": "But I can't keep watching you every moment.",
+    "string": "但我没法时刻盯着你。",
+    "status": "TranslationComplete",
+    "form_id": "050008C5|FDE Lisette.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaLisetteIntroMS055bi1"
+  },
+  {
+    "original": "True... I guess you could share some of that enchanted gear? Should keep me alive while you're otherwise occupied.",
+    "string": "也是……我想你也许能分享一些附魔装备？在我照顾不到你的时候，那应该能让我保住性命。",
+    "status": "TranslationComplete",
+    "form_id": "050008C6|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Can't very well sing your praises if I'm dead.",
+    "string": "如果我死了，可就没法歌颂你的伟业了。",
+    "status": "TranslationComplete",
+    "form_id": "050008C6|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "Can you really not fight at all?",
+    "string": "你真的完全不会战斗吗？",
+    "status": "TranslationComplete",
+    "form_id": "050008C7|FDE Lisette.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaLisetteIntroMS055bi2"
+  },
+  {
+    "original": "I mean, I can try. But I can't promise that I'll land a blow.",
+    "string": "我是说，我可以试试。但我没法保证我能击中目标。",
+    "status": "TranslationComplete",
+    "form_id": "050008C8|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "That sounds fair. Welcome, Lisette.",
+    "string": "听起来很公平。欢迎，莉赛蒂。",
+    "status": "TranslationComplete",
+    "form_id": "050008C9|FDE Lisette.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaLisetteIntroMS055bi3"
+  },
+  {
+    "original": "Excellent! The epics await us both, my fellow bard.",
+    "string": "太棒了！史诗正等待着我们，我的吟游诗人同伴。",
+    "status": "TranslationComplete",
+    "form_id": "050008CA|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Sorry, keeping you safe sounds like too much work.",
+    "string": "抱歉，保护你的安全听起来太费劲了。",
+    "status": "TranslationComplete",
+    "form_id": "050008CB|FDE Lisette.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaLisetteIntroMS055bi4"
+  },
+  {
+    "original": "Come on! You can't even do your fellow bard this one tiny favor?",
+    "string": "别这样！你连这点小忙都不肯帮你的同伴吗？",
+    "status": "TranslationComplete",
+    "form_id": "050008CC|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Fine. If you change your mind, I'll be here.",
+    "string": "好吧。如果你改变主意，我就在这里。",
+    "status": "TranslationComplete",
+    "form_id": "050008CC|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "Tell me more about yourself.",
+    "string": "跟我多说说关于你自己的事。",
+    "status": "TranslationComplete",
+    "form_id": "050008CE|FDE Lisette.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaLisetteBackground0"
+  },
+  {
+    "original": "Well... where to begin? I joined the Bards College when I was ten, graduated in sixteen, and I've been performing in the Winking Skeever ever since.",
+    "string": "嗯……从哪儿说起呢？我十岁进入吟游诗人学院，十六岁毕业，从那以后就一直在眨眼恶鼠演出。",
+    "status": "TranslationComplete",
+    "form_id": "050008CF|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Heh, forgive me - I am so accustomed to weaving the tales of others, my own story feels strange upon my tongue.",
+    "string": "呵，原谅我——我太习惯于编织他人的故事，自己的故事在舌尖上反而显得生疏。",
+    "status": "TranslationComplete",
+    "form_id": "050008CF|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "Of course. What would you like to know?",
+    "string": "当然。你想知道什么？",
+    "status": "TranslationComplete",
+    "form_id": "050008FC|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Have you always lived in Solitude?",
+    "string": "你一直住在独孤城吗？",
+    "status": "TranslationComplete",
+    "form_id": "050008D0|FDE Lisette.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaLisetteBackground1"
+  },
+  {
+    "original": "You tell me. The farthest I'd ever been was Dragon Bridge!",
+    "string": "你来告诉我。我之前去过最远的地方也就是龙桥镇！",
+    "status": "TranslationComplete",
+    "form_id": "050008D1|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I appreciate the spires, the fancy meals, the feeling of being at the center of things...",
+    "string": "我欣赏那些尖塔、精致的餐点，以及处于万物中心的感觉……",
+    "status": "TranslationComplete",
+    "form_id": "050008D1|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "But even with all that, I can't help but feel there's something missing in my life. Like I'm supposed to do more out there with my talent.",
+    "string": "但即使拥有这些，我仍不禁觉得生命中缺失了什么。就像我应该带着我的天赋去外面做更多的事。",
+    "status": "TranslationComplete",
+    "form_id": "050008D1|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 3,
+    "editor_id": ""
+  },
+  {
+    "original": "Why not just travel and hire a sellsword to protect you?",
+    "string": "为什么不干脆在旅行时雇个佣兵来保护你？",
+    "status": "TranslationComplete",
+    "form_id": "050008D2|FDE Lisette.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaLisetteBackground1a"
+  },
+  {
+    "original": "It sounds simple enough - except a sellsword follows, and I didn't even know where to go!",
+    "string": "这听起来很简单——除了一路上都有个佣兵跟着，而我甚至不知道该去哪儿！",
+    "status": "TranslationComplete",
+    "form_id": "050008D3|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "All I needed was a skilled fighter who knew where the action was, understood a bard's craft, and was pleasant enough to be around-",
+    "string": "我需要的只是一个懂得哪里有大场面、理解诗人手艺、且相处起来足够愉快的老练战士——",
+    "status": "TranslationComplete",
+    "form_id": "050008D3|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "What are the odds?",
+    "string": "几率有多大呢？",
+    "status": "TranslationComplete",
+    "form_id": "050008D3|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 3,
+    "editor_id": ""
+  },
+  {
+    "original": "So many folks come to Solitude. You can stay there and never run out of stories.",
+    "string": "这么多人来到独孤城。你只要待在那儿，就永远不缺故事。",
+    "status": "TranslationComplete",
+    "form_id": "050008D4|FDE Lisette.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaLisetteBackground1b"
+  },
+  {
+    "original": "I love all my applauding audience - but honestly, they're mostly new faces with old stories.",
+    "string": "我热爱所有为我鼓掌的听众——但老实说，他们大多是些带着陈旧故事的新面孔。",
+    "status": "TranslationComplete",
+    "form_id": "050008D5|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "It's always the same four who come to Solitude - you know, sailors, nobles, soldiers and merchants.",
+    "string": "来独孤城的人总还是那老四样——你知道的，水手、贵族、士兵和商人。",
+    "status": "TranslationComplete",
+    "form_id": "050008D5|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "The sailors' boasts of kraken-hunting were a fine diversion... until you hear the same fantasy for the hundredth time.",
+    "string": "水手们吹嘘自己猎杀海怪的故事，起初确实是不错的消遣……直到你把同样的幻想听了一百遍。",
+    "status": "TranslationComplete",
+    "form_id": "050008D5|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 3,
+    "editor_id": ""
+  },
+  {
+    "original": "Do you like it in Solitude, then?",
+    "string": "那么，你喜欢待在独孤城吗？",
+    "status": "TranslationComplete",
+    "form_id": "050008D6|FDE Lisette.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaLisetteBackground1c"
+  },
+  {
+    "original": "What can I say? It's my home. A home I had never left.",
+    "string": "我还能说什么呢？这里是我的家。一个我从未离开过的家。",
+    "status": "TranslationComplete",
+    "form_id": "050008D7|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I feel happy when I'm playing flute with my friends, sharing a strong mead or two - and I have all that in Solitude.",
+    "string": "当我和朋友们一起吹笛，分享一两杯烈性蜜酒时，我感到很快乐——在独孤城，这些我都有。",
+    "status": "TranslationComplete",
+    "form_id": "050008D7|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "But that can't be all my life is for.",
+    "string": "但这不能是我人生的全部意义。",
+    "status": "TranslationComplete",
+    "form_id": "050008D7|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 3,
+    "editor_id": ""
+  },
+  {
+    "original": "Did you like it in the Bards College?",
+    "string": "你喜欢在吟游诗人学院的日子吗？",
+    "status": "TranslationComplete",
+    "form_id": "050008D8|FDE Lisette.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaLisetteBackground2"
+  },
+  {
+    "original": "For its beautiful music and its bottomless lore? Definitely.",
+    "string": "是因为这里美妙的音乐和深不可测的学识吗？那是肯定的。",
+    "status": "TranslationComplete",
+    "form_id": "050008D9|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Its people, on the other hand...",
+    "string": "至于这里的人，那又是另一回事了……",
+    "status": "TranslationComplete",
+    "form_id": "050008D9|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "What's wrong about its people?",
+    "string": "那里的人怎么了？",
+    "status": "TranslationComplete",
+    "form_id": "050008DA|FDE Lisette.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaLisetteBackground2a"
+  },
+  {
+    "original": "Each one of them thinks they're the gods' gift to music, and is utterly convinced the world needs to hear this 'fact'.",
+    "string": "每个人都觉得自己是诸神赐给音乐界的厚礼，并深信全世界都必须聆听这个“事实”。",
+    "status": "TranslationComplete",
+    "form_id": "050008DB|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Imagine what the 'best' does to another who claims the title. I assure you, it's no friendly exchange of poems.",
+    "string": "想象一下，当一个“顶尖”诗人遇上另一个自封此号的人会发生什么。我向你保证，那绝非友好的诗歌交流。",
+    "status": "TranslationComplete",
+    "form_id": "050008DB|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "Aia was the worst of them, all for being the favorite of that swine of a headmaster. Well, joke's on her - I graduated, and she's still stuck there!",
+    "string": "艾雅是其中最糟糕的一个，全仗着她是那个蠢猪院长眼前的红人。哈，风水轮流转——我毕业了，而她还窝在那儿！",
+    "status": "TranslationComplete",
+    "form_id": "050008DB|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 3,
+    "editor_id": ""
+  },
+  {
+    "original": "Sounds like you didn't have many friends in the Bards College.",
+    "string": "听起来你在吟游诗人学院没多少朋友。",
+    "status": "TranslationComplete",
+    "form_id": "050008DC|FDE Lisette.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaLisetteBackground2ai"
+  },
+  {
+    "original": "I suppose I had a few.",
+    "string": "我想我也曾有过几个朋友。",
+    "status": "TranslationComplete",
+    "form_id": "050008DD|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Pantea has always distanced herself from all that competition, but mostly because she believes herself above it.",
+    "string": "潘提亚总是让自己远离那些纷争，但多半是因为她自视清高。",
+    "status": "TranslationComplete",
+    "form_id": "050008DF|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Back when she was alive... Pantea had always distanced herself from all that competition, but mostly because she believed herself above it.",
+    "string": "在她还活着的时候……潘提亚总是让自己远离那些纷争，但多半是因为她觉得自己高人一等。",
+    "status": "TranslationComplete",
+    "form_id": "050008E0|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Then there's Ataf, the boy who joined just a week before I graduated. Such a gentle, humble young man... May the others never corrupt him.",
+    "string": "还有阿塔夫，他在我毕业前一周才入学。多么温柔、谦逊的年轻人……愿其他人永远不要腐蚀他的心性。",
+    "status": "TranslationComplete",
+    "form_id": "050008E2|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Then there was Ataf, the boy who joined just a week before I graduated. Such a gentle, humble young man... May the gods hear his voice.",
+    "string": "还有阿塔夫，他在我毕业前一周才入学。多么温柔、谦逊的年轻人……愿诸神能听到他的声音。",
+    "status": "TranslationComplete",
+    "form_id": "050008E3|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Of course, there's Inge, the Dean of Lute. The 'six-fingered hag' is what people call her - nothing but slanders to the greatest teacher I know.",
+    "string": "当然，还有因格，她是鲁特琴学院的院长。人们管她叫“六指老太婆”——那纯粹是对我所认识的最伟大的导师的污蔑。",
+    "status": "TranslationComplete",
+    "form_id": "050008E5|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Of course, there was Inge, the Dean of Lute. The 'six-fingered hag' was what people used to call her. I'll... I'll miss her.",
+    "string": "当然，曾有位导师叫因格，她是鲁特琴学院的院长。人们过去常管她叫“六指老太婆”。我……我会想念她的。",
+    "status": "TranslationComplete",
+    "form_id": "050008E6|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Any tips on surviving College?",
+    "string": "关于在学院生存，有什么建议吗？",
+    "status": "TranslationComplete",
+    "form_id": "050008E7|FDE Lisette.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaLisetteBackground2aii"
+  },
+  {
+    "original": "Simple. Focus on your own progress and your own work. As for the others? Tell them to suck the round end of the flute.",
+    "string": "很简单。专注于你自己的进步和作品。至于其他人？叫他们去舔笛子圆的那一头吧。",
+    "status": "TranslationComplete",
+    "form_id": "050008E8|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Or better yet, the lute - with how big their mouths are.",
+    "string": "或者干脆舔鲁特琴好了——鉴于他们的口气有那么大。",
+    "status": "TranslationComplete",
+    "form_id": "050008E8|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "Finally, there's... Jorn. Though I'm not sure what to make of him nowadays.",
+    "string": "最后，还有……乔恩。虽说我现在也不确定该如何看待他。",
+    "status": "TranslationComplete",
+    "form_id": "050008EA|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Finally, there was... Jorn. Though I guess it no longer matters.",
+    "string": "最后，曾经有过一个……乔恩。不过我想那已经不重要了。",
+    "status": "TranslationComplete",
+    "form_id": "050008EB|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "What happened between you and Jorn?",
+    "string": "你和乔恩之间发生过什么？",
+    "status": "TranslationComplete",
+    "form_id": "050008EC|FDE Lisette.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaLisetteBackground3"
+  },
+  {
+    "original": "We were sweethearts once. Beneath the moons, he played the flute and I the lute. Even the birds hushed for our songs.",
+    "string": "我们曾是一对恋人。在月色下，他吹笛，我拨琴。连鸟儿都会为了听我们的歌声而安静下来。",
+    "status": "TranslationComplete",
+    "form_id": "05000904|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Now, General Tullius visits his dreams more often than his own lover.",
+    "string": "如今，图留斯将军进入他的美梦的次数，比他自己的爱人还要频繁。",
+    "status": "TranslationComplete",
+    "form_id": "050008EF|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Now, Tullius's ghost visits his dreams more often than his own lover, calling Jorn to join him in the grave.",
+    "string": "如今，图留斯的幽灵入他梦的次数，比他自己的爱人还要频繁，召唤着乔恩去坟墓里陪他。",
+    "status": "TranslationComplete",
+    "form_id": "050008F0|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "But before he died, all his dreams were of Tullius and the battlefield. I had become a stranger to my own lover.",
+    "string": "但在他去世前，他梦里全都是图留斯和战场。我竟成了自己爱人的陌生人。",
+    "status": "TranslationComplete",
+    "form_id": "050008F1|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "So join Jorn and perform for the Legion.",
+    "string": "那就加入乔恩，为军团演出吧。",
+    "status": "TranslationComplete",
+    "form_id": "050008F2|FDE Lisette.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaLisetteBackground3a"
+  },
+  {
+    "original": "If they'd have me at all. The Legion wants weapons, not weaknesses. Even an army bard is expected to fight when the enemies ambush the camp.",
+    "string": "就算他们肯收留我又怎样？军团要的是武器，不是累赘。连军中的吟游诗人在营地遇袭时也得抄家伙上阵。",
+    "status": "TranslationComplete",
+    "form_id": "050008F3|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Jorn has all the muscle they crave. Me? They wouldn't let me past the gate of Castle Dour.",
+    "string": "乔恩拥有他们渴望的力量。我？他们连阴郁堡的大门都不会让我进。",
+    "status": "TranslationComplete",
+    "form_id": "050008F3|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "Thanks... For what it's worth.",
+    "string": "谢谢……无论这是否有意义。",
+    "status": "TranslationComplete",
+    "form_id": "050008FF|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Damn you, Jorn. In life you didn't give me the thought I'm owed, and in death you haunt the space where another might stand!",
+    "string": "诅咒你，乔恩。你生前没给过我应有的关怀，死后却还在纠缠那本该留给别人的位置！",
+    "status": "TranslationComplete",
+    "form_id": "050008FF|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "My condolences.",
+    "string": "节哀顺变。",
+    "status": "TranslationComplete",
+    "form_id": "050008FF|FDE Lisette.esp",
+    "type": "INFO RNAM",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "If Jorn's got a death wish, you should let him.",
+    "string": "如果乔恩一心求死，你就随他去吧。",
+    "status": "TranslationComplete",
+    "form_id": "050008F4|FDE Lisette.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaLisetteBackground3b"
+  },
+  {
+    "original": "Sounds like Jorn loves the Legion more than he loves you.",
+    "string": "听起来乔恩比起爱你，更爱军团。",
+    "status": "TranslationComplete",
+    "form_id": "050008F6|FDE Lisette.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaLisetteBackground3c"
+  },
+  {
+    "original": "Believe you me, I'm half tempted to just let fate does its thing to him.",
+    "string": "相信我，我真的挺想就这么随他自生自灭。",
+    "status": "TranslationComplete",
+    "form_id": "050008F8|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": "aabelieveyoume"
+  },
+  {
+    "original": "All he does is pushing me aside for his grand, 'patriotic' dreams. If he could marry Tullius, I've no doubt he would.",
+    "string": "他做的每一件事，都是为了他那宏伟的“爱国”梦而将我推开。如果他能嫁给图留斯，我毫不怀疑他会这么做的。",
+    "status": "TranslationComplete",
+    "form_id": "050008F8|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": "aabelieveyoume"
+  },
+  {
+    "original": "You deserve someone who cherishes you more.",
+    "string": "你值得一个更珍惜你的人。",
+    "status": "TranslationComplete",
+    "form_id": "050008FA|FDE Lisette.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaLisetteBackground3d"
+  },
+  {
+    "original": "I guess. I'm just not sure where I can find such a person.",
+    "string": "我想是的。我只是不确定去哪儿才能找到这样一个人。",
+    "status": "TranslationComplete",
+    "form_id": "050008FB|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Of all the people I know, Jorn was the only one who truly... connected with me. Now I stand to lose him, too.",
+    "string": "在我认识的所有人里，乔恩是唯一一个真正……懂我的人。而现在，我也要失去他了。",
+    "status": "TranslationComplete",
+    "form_id": "050008FB|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "But let's not drown the air in sadness. Now, we have epics to write, and music to play.",
+    "string": "但我们别让空气沉浸在悲伤里了。现在，我们有史诗要写，有音乐要奏。",
+    "status": "TranslationComplete",
+    "form_id": "050008FB|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 3,
+    "editor_id": ""
+  },
+  {
+    "original": "You must fight to preserve your relationship. (Block romance)",
+    "string": "你必须为了维护这段感情而努力。（结束恋爱）",
+    "status": "TranslationComplete",
+    "form_id": "050008FD|FDE Lisette.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaLisetteBackground3e"
+  },
+  {
+    "original": "But what's the point? He clearly loves the Legion more than his woman. That's why he keeps pushing me aside.",
+    "string": "但这又有什么意义？他显然爱军团胜过爱他的女人。这就是他一直把我推开的原因。",
+    "status": "TranslationComplete",
+    "form_id": "050008FE|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Maybe he doesn't know if he'd return, and he doesn't want to waste your time.",
+    "string": "也许他不知道自己能否回来，不想虚度你的光阴。",
+    "status": "TranslationComplete",
+    "form_id": "05000900|FDE Lisette.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaLisetteBackground3ei"
+  },
+  {
+    "original": "I... That's exactly what he'd think!",
+    "string": "我……这还真是他的想法！",
+    "status": "TranslationComplete",
+    "form_id": "05000901|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Jorn, you idiot! Of course I'd wait for you.",
+    "string": "乔恩，你这笨蛋！我当然会等你。",
+    "status": "TranslationComplete",
+    "form_id": "05000901|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "Thank you, my friend, for restoring my hope for our relationship. When next I see Jorn, I'll tell him what I truly feel.",
+    "string": "谢谢你，我的朋友，你重新点燃了我对这段感情的希望。下次见到乔恩时，我会告诉他我的真心话。",
+    "status": "TranslationComplete",
+    "form_id": "05000901|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 3,
+    "editor_id": ""
+  },
+  {
+    "original": "I don't know, but it's something you'll have to work out if you truly love him.",
+    "string": "我不知道，但如果你真的爱他，这就是你们必须共同解决的问题。",
+    "status": "TranslationComplete",
+    "form_id": "05000902|FDE Lisette.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaLisetteBackground3eii"
+  },
+  {
+    "original": "I... I suppose a talk is long overdue.",
+    "string": "我……我想，我们确实早就该谈谈了。",
+    "status": "TranslationComplete",
+    "form_id": "05000903|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Thank you, my friend. When next I see Jorn, I'll tell him what I truly feel.",
+    "string": "谢谢你，我的朋友。下次见到乔恩时，我会告诉他我的真心话。",
+    "status": "TranslationComplete",
+    "form_id": "05000903|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "Lisette, about us...",
+    "string": "莉赛蒂，关于我们……",
+    "status": "TranslationComplete",
+    "form_id": "0500090B|FDE Lisette.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaLisetteRomance0"
+  },
+  {
+    "original": "Speak freely. We are past being strangers, you know.",
+    "string": "畅所欲言吧。你知道的，我们早就不是陌生人了。",
+    "status": "TranslationComplete",
+    "form_id": "0500090C|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I hope this journey has been what you expected. (Block romance)",
+    "string": "我希望这次旅程能如你所愿。（结束恋爱）",
+    "status": "TranslationComplete",
+    "form_id": "0500090D|FDE Lisette.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaLisetteRomance1"
+  },
+  {
+    "original": "What I expected? Far from it.",
+    "string": "如我所愿吗？远不止如此。",
+    "status": "TranslationComplete",
+    "form_id": "0500090E|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "It has surpassed my every expectation and more. I expected to write an epic, but thanks to you, I'm now writing the most legendary of all sagas.",
+    "string": "它超越了我所有的期待。我原本以为只会写下一部长篇英雄诗，但多亏了你，我现在记录的是所有传记中最富有传奇色彩的一章。",
+    "status": "TranslationComplete",
+    "form_id": "0500090E|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "Honestly, I don't think anything in the Fourth Era will compare anymore.",
+    "string": "说真的，我认为第四纪元不会有任何事能与之比肩了。",
+    "status": "TranslationComplete",
+    "form_id": "0500090E|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 3,
+    "editor_id": ""
+  },
+  {
+    "original": "I feel a connection to you. I wonder if you felt the same. (Romance)",
+    "string": "我觉得与你之间有一种羁绊。我想知道你是否也有同感。（恋爱）",
+    "status": "TranslationComplete",
+    "form_id": "0500090F|FDE Lisette.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaLisetteRomance2"
+  },
+  {
+    "original": "A connection, you say?",
+    "string": "羁绊，你是这么说的吗？",
+    "status": "TranslationComplete",
+    "form_id": "05000910|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Ever since I first took up this trade, the only one I felt 'connected to' was... Jorn.",
+    "string": "自从我入这行以来，唯一让我感觉到“羁绊”的人只有……乔恩。",
+    "status": "TranslationComplete",
+    "form_id": "05000910|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "So you plan to stay with a dead man forever?",
+    "string": "所以你打算永远守着一个死人吗？",
+    "status": "TranslationComplete",
+    "form_id": "05000911|FDE Lisette.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaLisetteRomance2a"
+  },
+  {
+    "original": "I'm sorry. Perhaps in a different life, we are meant to be. Just... not in this one.",
+    "string": "抱歉。或许在另一个平行时空，我们注定会在一起。只是……绝非当下。",
+    "status": "TranslationComplete",
+    "form_id": "05000914|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "If you don't want me by your side anymore, I understand. But until then... I'll be here, singing your legend just like before.",
+    "string": "如果你不再希望我伴你左右，我能理解。但在此之前……我会留在这儿，像往常一样歌颂你的传奇。",
+    "status": "TranslationComplete",
+    "form_id": "05000914|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "To take another while his warmth still feels real - I just... I don't think I can.",
+    "string": "在还能感觉到他的余温时接受另一个人——我只是……我觉得我做不到。",
+    "status": "TranslationComplete",
+    "form_id": "05000913|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "In another life, perhaps I would've taken up a sword instead of a flute, sought a companion instead of a muse.",
+    "string": "在另一种人生里，也许我会拿起长剑而非长笛，寻找一位伴侣而非所谓的缪斯。",
+    "status": "TranslationComplete",
+    "form_id": "05000913|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "But in this life... I am his. Time may wash his memory away, but I would hold on to it.",
+    "string": "但在这一生中……我是属于他的。时光或许会冲刷掉关于他的记忆，但我会死守到底。",
+    "status": "TranslationComplete",
+    "form_id": "05000913|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 3,
+    "editor_id": ""
+  },
+  {
+    "original": "But his true muse was never any maiden. It was war itself, the hollow promises of a patriot's glory.",
+    "string": "但他真正的缪斯从未是任何少女。而是战争本身，是那虚伪的爱国者荣光。",
+    "status": "TranslationComplete",
+    "form_id": "05000915|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Yet you were never overwhelmed by the same glory. After every battle you've fought, every feat you've achieved - I still hold a place in your heart.",
+    "string": "然而你从未被同样的荣光冲昏头脑。在你经历每一次战斗、取得每一项壮举之后——我的身影依然留在你心底的一隅。",
+    "status": "TranslationComplete",
+    "form_id": "05000915|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "I enjoy crafting your legend well enough. But at times, I do fantasize us crafting... a life together.",
+    "string": "我很享受编织你传奇的过程。但有时，我确实会幻想我们可以一起编织……一段共同的生活。",
+    "status": "TranslationComplete",
+    "form_id": "05000915|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 3,
+    "editor_id": ""
+  },
+  {
+    "original": "Are you... interested in that?",
+    "string": "你……对此感兴趣吗？",
+    "status": "TranslationComplete",
+    "form_id": "05000915|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 4,
+    "editor_id": ""
+  },
+  {
+    "original": "What happened between you and Jorn?",
+    "string": "你和乔恩之间发生过什么？",
+    "status": "TranslationComplete",
+    "form_id": "05000919|FDE Lisette.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "aaLisetteBackground2ai1"
+  },
+  {
+    "original": "It's... nothing. Never mind that, we still have a journey to continue.",
+    "string": "没什么。别介意，我们的旅程还在继续。",
+    "status": "TranslationComplete",
+    "form_id": "050008ED|FDE Lisette.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  }
+]
