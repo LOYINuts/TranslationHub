@@ -1,0 +1,2153 @@
+[
+  {
+    "original": "Guardian of Myrwatch",
+    "string": "沼泽塔楼守卫",
+    "status": "TranslationComplete",
+    "form_id": "0600024A|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "RACE FULL",
+    "index": null,
+    "editor_id": "MyrTE_RACE_GuardianRabbit"
+  },
+  {
+    "original": "Guardian Perk",
+    "string": "守卫特技",
+    "status": "TranslationComplete",
+    "form_id": "060001CA|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "MyrTE_MGEF_Guard_AddPerk"
+  },
+  {
+    "original": "Fortify Enchanting",
+    "string": "强化附魔",
+    "status": "TranslationComplete",
+    "form_id": "06000CDD|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "MyrTE_MGEF_FortifyEnchanting"
+  },
+  {
+    "original": "items are enchanted <mag>% stronger and",
+    "string": "附魔物品强度提高 <mag>%，并且",
+    "status": "TranslationComplete",
+    "form_id": "06000CDD|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "MyrTE_MGEF_FortifyEnchanting"
+  },
+  {
+    "original": "Guardian Return Home Cooldown",
+    "string": "守卫归返冷却",
+    "status": "TranslationComplete",
+    "form_id": "060001CC|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "MyrTE_MGEF_Guard_ReturnHomeCooldown"
+  },
+  {
+    "original": "You cannot teleport back to Myrwatch, through the Guardian, for <dur> seconds.",
+    "string": "你在 <dur> 秒内无法通过守卫传送回沼泽塔楼。",
+    "status": "TranslationComplete",
+    "form_id": "060001CC|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "MyrTE_MGEF_Guard_ReturnHomeCooldown"
+  },
+  {
+    "original": "Conjure Guardian of Myrwatch",
+    "string": "召唤沼泽塔楼守卫",
+    "status": "TranslationComplete",
+    "form_id": "060001DB|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "MyrTE_MGEF_ConjureGuardian"
+  },
+  {
+    "original": "Summons a Familiar for <dur> seconds wherever the caster is pointing.",
+    "string": "在施法者指定的位置召唤一个使魔，持续<dur>秒。",
+    "status": "TranslationComplete",
+    "form_id": "060001DB|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "MyrTE_MGEF_ConjureGuardian"
+  },
+  {
+    "original": "Guardian Control",
+    "string": "守卫控制",
+    "status": "TranslationComplete",
+    "form_id": "060001DC|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "MyrTE_MGEF_Guard_Control"
+  },
+  {
+    "original": "Guardian Control Cooldown",
+    "string": "守卫控制冷却",
+    "status": "TranslationComplete",
+    "form_id": "060001DD|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "MyrTE_MGEF_Guard_ControlCooldown"
+  },
+  {
+    "original": "Fortify Alchemy",
+    "string": "强化炼金",
+    "status": "TranslationComplete",
+    "form_id": "06000CDB|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "MyrTE_MGEF_FortifyAlchemy"
+  },
+  {
+    "original": "While in Myrwatch, created potions are <mag>% more powerful,",
+    "string": "在沼泽塔楼内时，炼制的药水效果提高 <mag>%，",
+    "status": "TranslationComplete",
+    "form_id": "06000CDB|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "MyrTE_MGEF_FortifyAlchemy"
+  },
+  {
+    "original": "Fortify Smithing",
+    "string": "强化锻造",
+    "status": "TranslationComplete",
+    "form_id": "06000CDC|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "MyrTE_MGEF_FortifySmithing"
+  },
+  {
+    "original": "weapons and armor can be improved <mag>% better.",
+    "string": "武器与护甲可强化得更好 <mag>%。",
+    "status": "TranslationComplete",
+    "form_id": "06000CDC|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "MyrTE_MGEF_FortifySmithing"
+  },
+  {
+    "original": "Grand Blessing of Myrwatch",
+    "string": "沼泽塔楼的极效祝福",
+    "status": "TranslationComplete",
+    "form_id": "06000CE1|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "MyrTE_SPEL_CraftingBuff04"
+  },
+  {
+    "original": "Guardian Return Home Cooldown",
+    "string": "守卫归返冷却",
+    "status": "TranslationComplete",
+    "form_id": "060001CD|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "MyrTE_Spell_Guard_ReturnHomeCooldown"
+  },
+  {
+    "original": "Conjure Guardian of Myrwatch",
+    "string": "召唤沼泽塔楼守卫",
+    "status": "TranslationComplete",
+    "form_id": "0600024C|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "MyrTE_Spell_ConjureGuardian"
+  },
+  {
+    "original": "Guardian Control",
+    "string": "守卫控制",
+    "status": "TranslationComplete",
+    "form_id": "0600024D|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "MyrTE_Spell_Guard_Control"
+  },
+  {
+    "original": "Guardian Control Cooldown",
+    "string": "守卫控制冷却",
+    "status": "TranslationComplete",
+    "form_id": "0600024E|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "MyrTE_Spell_Guard_ControlCooldown"
+  },
+  {
+    "original": "Minor Blessing of Myrwatch",
+    "string": "沼泽塔楼的微弱祝福",
+    "status": "TranslationComplete",
+    "form_id": "06000CDE|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "MyrTE_SPEL_CraftingBuff01"
+  },
+  {
+    "original": "Lesser Blessing of Myrwatch",
+    "string": "沼泽塔楼的次级祝福",
+    "status": "TranslationComplete",
+    "form_id": "06000CDF|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "MyrTE_SPEL_CraftingBuff02"
+  },
+  {
+    "original": "Greater Blessing of Myrwatch",
+    "string": "沼泽塔楼的强效祝福",
+    "status": "TranslationComplete",
+    "form_id": "06000CE0|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "MyrTE_SPEL_CraftingBuff03"
+  },
+  {
+    "original": "Torchbug in a Jar",
+    "string": "罐中萤火虫",
+    "status": "TranslationComplete",
+    "form_id": "05000938|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "ccEEJSSE002_FireflyJarActivator"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000938|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "ccEEJSSE002_FireflyJarActivator"
+  },
+  {
+    "original": "Ruby Dragon Claw",
+    "string": "红宝石龙爪",
+    "status": "TranslationComplete",
+    "form_id": "06000DAC|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "MyrTE_ACTI_RubyClawTrigger"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "06000DAC|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "MyrTE_ACTI_RubyClawTrigger"
+  },
+  {
+    "original": "Iron Dragon Claw",
+    "string": "铁制龙爪",
+    "status": "TranslationComplete",
+    "form_id": "06000DAD|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "MyrTE_ACTI_IronClawTrigger"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "06000DAD|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "MyrTE_ACTI_IronClawTrigger"
+  },
+  {
+    "original": "Ivory Dragon Claw",
+    "string": "象牙龙爪",
+    "status": "TranslationComplete",
+    "form_id": "06000DAE|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "MyrTE_ACTI_IvoryClawTrigger"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "06000DAE|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "MyrTE_ACTI_IvoryClawTrigger"
+  },
+  {
+    "original": "Coral Dragon Claw",
+    "string": "珊瑚龙爪",
+    "status": "TranslationComplete",
+    "form_id": "06000DAF|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "MyrTE_ACTI_CoralClawTrigger"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "06000DAF|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "MyrTE_ACTI_CoralClawTrigger"
+  },
+  {
+    "original": "Sapphire Dragon Claw",
+    "string": "蓝宝石龙爪",
+    "status": "TranslationComplete",
+    "form_id": "06000DB0|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "MyrTE_ACTI_SapphireClawTrigger"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "06000DB0|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "MyrTE_ACTI_SapphireClawTrigger"
+  },
+  {
+    "original": "Golden Dragon Claw",
+    "string": "黄金龙爪",
+    "status": "TranslationComplete",
+    "form_id": "06000DB1|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "MyrTE_ACTI_GoldenClawTrigger"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "06000DB1|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "MyrTE_ACTI_GoldenClawTrigger"
+  },
+  {
+    "original": "Diamond Dragon Claw",
+    "string": "钻石龙爪",
+    "status": "TranslationComplete",
+    "form_id": "06000DB2|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "MyrTE_ACTI_DiamondClawTrigger"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "06000DB2|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "MyrTE_ACTI_DiamondClawTrigger"
+  },
+  {
+    "original": "Emerald Dragon Claw",
+    "string": "绿宝石龙爪",
+    "status": "TranslationComplete",
+    "form_id": "06000DB3|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "MyrTE_ACTI_EmeraldClawTrigger"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "06000DB3|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "MyrTE_ACTI_EmeraldClawTrigger"
+  },
+  {
+    "original": "Ebony Dragon Claw",
+    "string": "黑檀龙爪",
+    "status": "TranslationComplete",
+    "form_id": "06000DB4|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "MyrTE_ACTI_EbonyClawTrigger"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "06000DB4|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "MyrTE_ACTI_EbonyClawTrigger"
+  },
+  {
+    "original": "Glass Dragon Claw",
+    "string": "玻璃龙爪",
+    "status": "TranslationComplete",
+    "form_id": "06000DB5|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "MyrTE_ACTI_GlassClawTrigger"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "06000DB5|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "MyrTE_ACTI_GlassClawTrigger"
+  },
+  {
+    "original": "Amethyst Claw, Left Half",
+    "string": "紫水晶龙爪，左半部",
+    "status": "TranslationComplete",
+    "form_id": "06000DB6|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "MyrTE_ACTI_HalfClawLeftClawTrigger"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "06000DB6|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "MyrTE_ACTI_HalfClawLeftClawTrigger"
+  },
+  {
+    "original": "Amethyst Claw, Right Half",
+    "string": "紫水晶龙爪，右半部",
+    "status": "TranslationComplete",
+    "form_id": "06000DB7|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "MyrTE_ACTI_HalfClawRightClawTrigger"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "06000DB7|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "MyrTE_ACTI_HalfClawRightClawTrigger"
+  },
+  {
+    "original": "Statue of the Guardian",
+    "string": "守卫雕像",
+    "status": "TranslationComplete",
+    "form_id": "06000DBA|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "MyrTE_ACTI_Statue"
+  },
+  {
+    "original": "Teleport Symbol",
+    "string": "传送符文",
+    "status": "TranslationComplete",
+    "form_id": "06000DBB|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "MyrTE_ACTI_TeleportTrigger"
+  },
+  {
+    "original": "Hans' Journal",
+    "string": "汉斯的日志",
+    "status": "TranslationComplete",
+    "form_id": "05000FDE|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "ccEEJSSE002_DarkElfJournal"
+  },
+  {
+    "original": "<font face=\"$HandwrittenFont\">\r\n\"When the eye is doused in flames, the hair will light the way.\"\r\n\r\nI've heard that fool Sindnar say it over and over, breath stinking of ale, as if it were a limerick. Given his dark hood you might think it was a dangerous spell. But so long as no one's hair caught on fire or found imps in their cupboards, the words were harmless. Just the mad ramblings of a drunk.\r\n\r\nOf the inn patrons, only I bothered to humor him. We bonded over a bottle of Honningbrew and the bucket with which we had history.\r\n\r\nSo when the Elf bit the dust, it was only natural he left his things to me. Among them were countless pieces of junk, including full ownership of the bucket, and a spell tome written in some long dead language. \r\n\r\nBut as soon as I started cursing the old fool for willing me his trash, out slipped two items of value, a map and notes to a tower deep in the swamps. It was only after reading it that I realized his drunken words weren't part of any limerick. They were instructions. A way in.\r\n\r\nNow that I'm here, things are getting even more clear. The hair part still doesn't make a lick of sense, but the eye is the stone seal, that much I'm sure. Yet nothing I do seems to work. I've doused it in the fire from my torch. I've chopped kindling for hours and built a bonfire high enough to scorch the bloody moon. Still, nothing.\r\n\r\nMaybe the seal can only be broken with magic. Well, if that drunken fool can learn to cast spells, so can I. I've got the bastard's tome, I just need to make sense of the words.\r\n\r\nBut I better be quick. The fire seems to be attracting all sorts of creatures from the belly of this unholy marsh. Hopefully I can manage to survive long enough to discover whatever treasure lies within.\r\n</font>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n“当眼睛浸入火焰，毛发将照亮前路。”\r\n\r\n我听那个傻子辛德纳一遍又一遍地念叨，呼吸里满是麦酒味，仿佛那是什么打油诗。看他那身深色兜帽，你或许会以为那是什么危险的法术。但只要没人的头发着火，也没人在柜橱里发现小恶魔，这些话便无伤大雅。不过是个醉汉的胡言乱语。\r\n\r\n酒馆的常客里，只有我愿意附和他。我们因一瓶蜂蜜酒和一个我们颇有渊源的水桶而结下交情。\r\n\r\n所以当那精灵一命呜呼时，他把遗物留给我也就顺理成章了。其中有无数的破烂，包括那个水桶的完整所有权，还有一本用某种早已消亡的语言写成的法术书。\r\n\r\n可我刚开始咒骂这老傻瓜把垃圾留给我，两件有价值的东西便滑了出来：一张地图，以及指向沼泽深处一座塔楼的笔记。读完之后我才明白，他醉醺醺的话并不是什么打油诗。那是指引。一条进入的路。\r\n\r\n如今我到了这里，事情越发清晰。关于“毛发”的那部分仍毫无道理，但那“眼睛”指的就是石门封印，这一点我很确定。可我做的一切似乎都不管用。我用火把的火烧过它，砍了几个小时的柴，堆起足以烤焦月亮的篝火。仍然毫无反应。\r\n\r\n也许封印只能用魔法破除。好吧，既然那醉鬼都能学会施法，我也能。我有那混蛋的法术书，只需弄懂那些字词。\r\n\r\n但我最好快点。这火似乎正从这片邪恶沼泽的腹地引来各种各样的生物。但愿我能活得够久，找到里面藏着的宝物。\r\n</font>",
+    "status": "TranslationComplete",
+    "form_id": "05000FDE|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "ccEEJSSE002_DarkElfJournal"
+  },
+  {
+    "original": "Anora's Journal",
+    "string": "安诺拉的日志",
+    "status": "TranslationComplete",
+    "form_id": "05000FF9|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "ccEEJSSE002_LoreJournal"
+  },
+  {
+    "original": "<font face=\"$HandwrittenFont\">\r\n<b>1st of Morning Star, 3E 423</b>\r\nA wise mage once told me the power of a spell lies in one's conviction. \r\n\r\nIt's evident to me now that the college has lost all desire and purpose, and has become feckless under its current stewardship.\r\n\r\nThe Arch-Mage Shalidor believed the halls to be a proving ground where a mage could test the limits of their abilities. Now the college is a tomb of knowledge, where grand spells and lofty ideals are left to wither and rot. \r\n\r\nWe should not let the outside world dictate how we conduct ourselves. Placating their ignorance is not a virtue. The augurs speak of a great war on the horizon, and we should be doing everything in our power to prepare for it. \r\n\r\nThat is why Teel-Ja and I have chosen to leave. We know the road ahead will be hard, but one thing we do not lack is the conviction to see it through.\r\n[pagebreak]\r\n<b>23rd of Rain's Hand, 3E 428</b>\r\nConstruction of the tower is almost complete. Teel-Ja accused me of being impatient, a crime which I've been guilty of more often than not. Between us, he has always been the tortoise, and I the hare. Still, our needs are pressing. The coming war will not wait for the mortar to dry.\r\n\r\nThe location has much to do with the delays, but that can't be helped. The Nords are distrustful of magic by nature, and some would frown upon our efforts. Others might take a more violent approach. For that reason, we've put a ward on the door that requires magic to dispel.\r\n\r\nWe've chosen to honor Shalidor in much of what we do, including the seal outside the door. Teel-Ja seemed pleased with the idea of setting it on fire, but others seemed uncomfortable with that. \r\n\r\nInitially there was some doubt that the seal could be too easily unlocked by casting a Novice spell. However, I'm sure that it will still be a sufficient challenge to repel any uninvited guests.\r\n\r\nI warned them that pride is the enemy of progress. If we are to survive in the coming storm, we must not be bound by tradition. We must be willing to set it aflame.\r\n[pagebreak]\r\n<b>11th of First Seed, 3E 429</b>\r\nIt's been a year since construction has finished, yet there is still much that needs to be done. The tower is only the foundation for our defense. Our minds and our magic must serve as its ramparts, and for them to hold we must amplify our strength.\r\n\r\nAs such, I have sent scouts throughout Tamriel to find powerful artifacts that may help us in our efforts; artifacts the college wizards refused to obtain out of cowardice or comfort. Many of these relics played a role in preventing calamities of the past. Perhaps it is their destiny as much as ours to stand between the world and its ruin.\r\n[pagebreak]\r\n<b>17th of Frost Fall, 3E 429</b>\r\nWe've had little luck finding artifacts of note. Based on the information I've culled from the Arcanaeum records, I know there are several here in Skyrim, including the Staff of Gauldur. Unfortunately, finding them seems more difficult than anticipated.\r\n\r\nMore concerning, however, is the disposition and morale of the mages. Even Teel-Ja, who once tempered my haste, now offers no protest when expeditions are delayed or abandoned. Where he once urged patience, he now urges nothing at all.\r\n\r\nIt is hard to convince weary souls to explore yet another ruin when each one begins to feel the same as the last, and the purpose behind them grows ever more distant.\r\n[pagebreak]\r\n<b>29th of Sun's Height, 3E 433</b>\r\nIt's now halfway through the year 433, more than ten years since we left the college. Yet all remains blissfully calm.\r\n\r\nAs leader of this guild, I have the training to fight and the knowledge of what's to come. What I don't have, sadly, is the conviction that it will.\r\n\r\nI sometimes wonder if we mistook urgency for purpose, and in doing so, abandoned one for the other.\r\n[pagebreak]\r\n<b>28th of Last Seed, 3E 433</b>\r\nA courier came by with news from Cyrodiil. Emperor Septim is dead. The Gates of Oblivion have opened.\r\n\r\nSo the augurs were right. And I was wrong to doubt.\r\n\r\nShould Oblivion claim me, I have stored a part of my soul in the statue in the cellar, so I could watch Myrwatch forever... in the hopes someone will complete my life's goal.\r\n</font>\r\n\r\n",
+    "string": "<font face=\"$HandwrittenFont\">\r\n<b>晨星月 1 日，3E 423</b>\r\n一位睿智的法师曾告诉我，法术的力量源于人的信念。\r\n\r\n如今我清楚地看到，学院已丧失了一切欲望与目标，在现任管理下变得软弱无能。\r\n\r\n大法师沙利多认为这些厅堂是让法师检验自身能力极限的试炼场。如今学院却成了一座知识的坟墓，宏大的法术与崇高的理想被弃置一旁，任其枯萎腐烂。\r\n\r\n我们不该让外界左右我们如何行事。迎合他们的无知并非美德。占卜者预言一场大战即将来临，我们应竭尽全力为之准备。\r\n\r\n因此，我与提尔-贾选择离开。我们知道前路艰难，但我们不缺的，正是走完它的信念。\r\n[pagebreak]\r\n<b>雨手月 23 日，3E 428</b>\r\n塔楼的建造几近完工。提尔-贾指责我缺乏耐心，而这正是我屡犯的毛病。在我们之间，他向来是乌龟，我是兔子。但我们的需求紧迫，即将到来的战争不会等灰泥干透。\r\n\r\n选址在很大程度上拖延了工期，但这也无可奈何。诺德人天生不信任魔法，有人会对我们的努力皱眉，也有人可能采取更暴力的手段。因此，我们在门上设了一道需以魔法解除的结界。\r\n\r\n我们在许多方面都选择尊崇沙利多，包括门外的封印。提尔-贾似乎很赞成把它点燃的主意，但其他人似乎对此感到不安。\r\n\r\n起初有人担心，这道封印会因施放一个新手法术而轻易解开。然而我相信，它仍足以挡住任何不速之客。\r\n\r\n我警告过他们，骄傲是进步的大敌。若要在这场即将到来的风暴中生存，我们就不能被传统束缚。我们必须敢于将其付之一炬。\r\n[pagebreak]\r\n<b>初种月 11 日，3E 429</b>\r\n建造完工已一年，但仍有诸多事务待办。塔楼只是我们防御的根基。我们的心智与魔法必须成为它的城墙，而要守住它们，我们必须增强自身的力量。\r\n\r\n为此，我派斥候走遍泰姆瑞尔，寻找能助我们一臂之力的强大神器——那些学院法师因怯懦或安逸而不愿去取的神器。许多这样的遗物曾在阻止往昔灾难中发挥作用。也许它们与我们一样，注定要立于世界与其毁灭之间。\r\n[pagebreak]\r\n<b>霜落月 17 日，3E 429</b>\r\n我们在寻找重要神器方面收获甚微。根据我从秘术馆记录中整理的信息，我知道天际有数件神器，包括高尔多法杖。可惜找到它们似乎比预想的更困难。\r\n\r\n然而更令人担忧的，是法师们的心境与士气。就连曾劝我勿急的提尔-贾，如今在远征延期或取消时也不再提出异议。他曾经劝我耐心，如今却什么也不劝了。\r\n\r\n当每一处遗迹都开始与上一处毫无二致，当它们背后的目的愈发遥远，要说服疲惫的灵魂再去探索又一处废墟，实在很难。\r\n[pagebreak]\r\n<b>日高月 29 日，3E 433</b>\r\n如今已是 433 年过半，我们离开学院已逾十年。然而一切仍风平浪静得令人怡然。\r\n\r\n作为这个公会的领袖，我受过战斗的训练，也知道将要发生什么。可遗憾的是，我没有的是相信它真会发生的信念。\r\n\r\n我有时会想，我们是否把紧迫误当成了目标，因而为了前者舍弃了后者。\r\n[pagebreak]\r\n<b>末种月 28 日，3E 433</b>\r\n一名信使带来了希罗帝尔的消息。塞普汀皇帝死了。湮灭之门已经开启。\r\n\r\n看来占卜者是对的，而我错在怀疑。\r\n\r\n若湮灭索取我的性命，我已将一部分灵魂存入地窖的雕像中，好让我能永远守望沼泽塔楼……希望有人能完成我毕生的目标。\r\n</font>\r\n\r\n",
+    "status": "TranslationComplete",
+    "form_id": "05000FF9|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "ccEEJSSE002_LoreJournal"
+  },
+  {
+    "original": "Note on Myrwatch",
+    "string": "关于沼泽塔楼的笔记",
+    "status": "TranslationComplete",
+    "form_id": "06000854|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "MyrTE_BOOK_VestibuleLetter"
+  },
+  {
+    "original": "<font face='$HandwrittenFont'>\r\nIf you're reading this, it means you have at least a very basic understanding of magic. \r\n\r\nUnfortunately, the previous owners of this tower were careless enough to make the test of entry as simple as it is. Luckily I got here before any malevolent forces could claim it.\r\n\r\nAs such, to prevent this property falling into the wrong hands, I have handed the masterkey and the deed to Tolfdir in the College of Winterhold. If you think he deems you worthy enough to purchase this property, speak to him.\r\n\r\nGlory to the Empire and the Nine Divines!\r\n\r\nD.A.\r\n\r\nP.S.: Tolfdir and I have agreed that presenting the Diadem of the Savant would deem one worthy for purchase, as this means its owner has completed Shalidor's Maze and as such overcame his trials.\r\n</font>",
+    "string": "<font face='$HandwrittenFont'>\r\n如果你读到这封信，说明你对魔法至少有最基础的了解。\r\n\r\n不幸的是，这座塔楼的前任主人们太过疏忽，才让入内的考验如此简单。所幸我在任何邪恶势力占据此地之前赶到了。\r\n\r\n因此，为防止这份产业落入歹人之手，我已将万能钥匙与契据交给冬堡学院的托夫迪尔。若你认为他会觉得你配得上购买这份产业，就去找他谈。\r\n\r\n荣耀归于帝国与九圣灵！\r\n\r\nD.A.\r\n\r\n附言：托夫迪尔与我一致认为，出示学者头冠即可视为有资格购买，因为这表明持有者完成了沙利多的迷宫，因而经受住了他的试炼。\r\n</font>",
+    "status": "TranslationComplete",
+    "form_id": "06000854|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "MyrTE_BOOK_VestibuleLetter"
+  },
+  {
+    "original": "Ownership Deed - Myrwatch",
+    "string": "所有权契据 - 沼泽塔楼",
+    "status": "TranslationComplete",
+    "form_id": "060008F1|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "MyrTE_BOOK_Deed"
+  },
+  {
+    "original": "This deed signifies ownership of Myrwatch. \r\n\r\nOwnership may only be transferred with an accompanying Bill of Sale.\r\n\r\n\r\n",
+    "string": "此契据表明对沼泽塔楼的所有权。\r\n\r\n所有权只能连同销售契据一并转让。\r\n\r\n\r\n",
+    "status": "TranslationComplete",
+    "form_id": "060008F1|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "MyrTE_BOOK_Deed"
+  },
+  {
+    "original": "Chest",
+    "string": "箱子",
+    "status": "TranslationComplete",
+    "form_id": "06000A33|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "CONT FULL",
+    "index": null,
+    "editor_id": "MyrTE_CONT_StorageChest"
+  },
+  {
+    "original": "Wooden Door",
+    "string": "木门",
+    "status": "TranslationComplete",
+    "form_id": "060001C8|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "DOOR FULL",
+    "index": null,
+    "editor_id": "MyrTE_DOOR_WinterholdAnimDoor01"
+  },
+  {
+    "original": "Gallery Display: Glass Bow of the Stag Prince",
+    "string": "陈列展示：鹿王的玻璃弓",
+    "status": "TranslationComplete",
+    "form_id": "060001ED|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_GlassBowStagPrince"
+  },
+  {
+    "original": "Gallery Display: Soulrender",
+    "string": "陈列展示：魂引",
+    "status": "TranslationComplete",
+    "form_id": "060001EE|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_Soulrender"
+  },
+  {
+    "original": "Gallery Display: Bloodscythe",
+    "string": "陈列展示：血镰",
+    "status": "TranslationComplete",
+    "form_id": "060001EF|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_Bloodscythe"
+  },
+  {
+    "original": "Gallery Display: Dwarven Black Bow of Fate",
+    "string": "陈列展示：矮人命运黑弓",
+    "status": "TranslationComplete",
+    "form_id": "060001F0|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_DwarvenBBowFate"
+  },
+  {
+    "original": "Gallery Display: Bloodskal Blade",
+    "string": "陈列展示：血颅刃",
+    "status": "TranslationComplete",
+    "form_id": "060001F1|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_BloodskalBlade"
+  },
+  {
+    "original": "Gallery Display: Champion's Cudgel",
+    "string": "陈列展示：勇士棒锤",
+    "status": "TranslationComplete",
+    "form_id": "060001F2|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_ChampionsCudgel"
+  },
+  {
+    "original": "Gallery Display: Butterfly in a Jar",
+    "string": "陈列展示：罐中蝴蝶",
+    "status": "TranslationComplete",
+    "form_id": "060001F3|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_ButterflyJar"
+  },
+  {
+    "original": "Gallery Display: Moth in a Jar",
+    "string": "陈列展示：罐中蛾",
+    "status": "TranslationComplete",
+    "form_id": "060001F4|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_MothJar"
+  },
+  {
+    "original": "Gallery Display: Dragonfly in a Jar",
+    "string": "陈列展示：罐中蜻蜓",
+    "status": "TranslationComplete",
+    "form_id": "060001F5|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_DragonflyJar"
+  },
+  {
+    "original": "Gallery Display: Bee in a Jar",
+    "string": "陈列展示：罐中蜜蜂",
+    "status": "TranslationComplete",
+    "form_id": "060001F6|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_BeeJar"
+  },
+  {
+    "original": "Gallery Display: Torchbug in a Jar",
+    "string": "陈列展示：罐中萤火虫",
+    "status": "TranslationComplete",
+    "form_id": "060001F7|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_TorchbugJar"
+  },
+  {
+    "original": "Gallery Display: Torsten's Skull Key",
+    "string": "陈列展示：托斯滕的头骨钥匙",
+    "status": "TranslationComplete",
+    "form_id": "060001F8|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_TorstensSkullKey"
+  },
+  {
+    "original": "Gallery Display: Saerek's Skull Key",
+    "string": "陈列展示：萨瑞克的头骨钥匙",
+    "status": "TranslationComplete",
+    "form_id": "060001F9|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_SaereksSkullKey"
+  },
+  {
+    "original": "Gallery Display: Hevnoraak",
+    "string": "陈列展示：赫诺拉克",
+    "status": "TranslationComplete",
+    "form_id": "060001FA|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_Hevnoraak"
+  },
+  {
+    "original": "Gallery Display: Konahrik",
+    "string": "陈列展示：科纳瑞克",
+    "status": "TranslationComplete",
+    "form_id": "060001FB|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_Konahrik"
+  },
+  {
+    "original": "Gallery Display: Krosis",
+    "string": "陈列展示：科洛西斯",
+    "status": "TranslationComplete",
+    "form_id": "060001FC|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_Krosis"
+  },
+  {
+    "original": "Gallery Display: Morokei",
+    "string": "陈列展示：摩洛克伊",
+    "status": "TranslationComplete",
+    "form_id": "060001FD|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_Morokei"
+  },
+  {
+    "original": "Gallery Display: Nahkriin",
+    "string": "陈列展示：纳克林",
+    "status": "TranslationComplete",
+    "form_id": "060001FE|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_Nahkriin"
+  },
+  {
+    "original": "Gallery Display: Otar",
+    "string": "陈列展示：奥塔",
+    "status": "TranslationComplete",
+    "form_id": "060001FF|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_Otar"
+  },
+  {
+    "original": "Gallery Display: Rahgot",
+    "string": "陈列展示：拉格特",
+    "status": "TranslationComplete",
+    "form_id": "06000200|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_Rahgot"
+  },
+  {
+    "original": "Gallery Display: Vokun",
+    "string": "陈列展示：沃坤",
+    "status": "TranslationComplete",
+    "form_id": "06000201|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_Vokun"
+  },
+  {
+    "original": "Gallery Display: Volsung",
+    "string": "陈列展示：沃尔松格",
+    "status": "TranslationComplete",
+    "form_id": "06000202|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_Volsung"
+  },
+  {
+    "original": "Gallery Display: Ahzidal",
+    "string": "陈列展示：阿兹达尔",
+    "status": "TranslationComplete",
+    "form_id": "06000203|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_Ahzidal"
+  },
+  {
+    "original": "Gallery Display: Dukaan",
+    "string": "陈列展示：杜凯恩",
+    "status": "TranslationComplete",
+    "form_id": "06000204|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_Dukaan"
+  },
+  {
+    "original": "Gallery Display: Zahkriisos",
+    "string": "陈列展示：扎克利索斯",
+    "status": "TranslationComplete",
+    "form_id": "06000205|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_Zahkriisos"
+  },
+  {
+    "original": "Gallery Display: Wooden Mask",
+    "string": "陈列展示：木制面具",
+    "status": "TranslationComplete",
+    "form_id": "06000206|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_WoodenMask"
+  },
+  {
+    "original": "Gallery Display: Staff of Jyrik Gauldurson",
+    "string": "陈列展示：高尔多之子 杰瑞克的法杖",
+    "status": "TranslationComplete",
+    "form_id": "06000207|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_StaffJyrikGauldurson"
+  },
+  {
+    "original": "Gallery Display: Staff of Magnus",
+    "string": "陈列展示：玛格努斯之杖",
+    "status": "TranslationComplete",
+    "form_id": "06000208|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_StaffMagnus"
+  },
+  {
+    "original": "Gallery Display: Spider Control Rod",
+    "string": "陈列展示：蜘蛛控制杆",
+    "status": "TranslationComplete",
+    "form_id": "06000209|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_SpiderControlRod"
+  },
+  {
+    "original": "Gallery Display: Sanguine Rose",
+    "string": "陈列展示：血腥玫瑰",
+    "status": "TranslationComplete",
+    "form_id": "0600020A|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_SanguineRose"
+  },
+  {
+    "original": "Gallery Display: Wabbajack",
+    "string": "陈列展示：瓦巴杰克",
+    "status": "TranslationComplete",
+    "form_id": "0600020B|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_Wabbajack"
+  },
+  {
+    "original": "Gallery Display: Skull of Corruption",
+    "string": "陈列展示：堕落头骨",
+    "status": "TranslationComplete",
+    "form_id": "0600020C|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_SkullCorruption"
+  },
+  {
+    "original": "Gallery Display: Keening",
+    "string": "陈列展示：哀鸣",
+    "status": "TranslationComplete",
+    "form_id": "0600020D|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_Keening"
+  },
+  {
+    "original": "Gallery Display: Mehrunes' Razor",
+    "string": "陈列展示：梅鲁涅斯的剃刀",
+    "status": "TranslationComplete",
+    "form_id": "0600020E|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_MehrunesRazor"
+  },
+  {
+    "original": "Gallery Display: Blade of Sacrifice",
+    "string": "陈列展示：献祭之剑",
+    "status": "TranslationComplete",
+    "form_id": "0600020F|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_BladeSacrifice"
+  },
+  {
+    "original": "Gallery Display: Nettlebane",
+    "string": "陈列展示：刺草之祸",
+    "status": "TranslationComplete",
+    "form_id": "06000210|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_Nettlebane"
+  },
+  {
+    "original": "Gallery Display: Kahvozein's Fang",
+    "string": "陈列展示：卡沃奇恩之牙",
+    "status": "TranslationComplete",
+    "form_id": "06000211|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_KahvozeinsFang"
+  },
+  {
+    "original": "Gallery Display: Blade of Woe",
+    "string": "陈列展示：痛苦之刃",
+    "status": "TranslationComplete",
+    "form_id": "06000212|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_BladeWoe"
+  },
+  {
+    "original": "Gallery Display: Aetherial Shield",
+    "string": "陈列展示：神光盾牌",
+    "status": "TranslationComplete",
+    "form_id": "06000213|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_AetherialShield"
+  },
+  {
+    "original": "Gallery Display: Targe of the Blooded",
+    "string": "陈列展示：染血圆盾",
+    "status": "TranslationComplete",
+    "form_id": "06000214|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_TargeBlooded"
+  },
+  {
+    "original": "Gallery Display: Spellbreaker",
+    "string": "陈列展示：破法者",
+    "status": "TranslationComplete",
+    "form_id": "06000215|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_Spellbreaker"
+  },
+  {
+    "original": "Gallery Display: Shield of Ysgramor",
+    "string": "陈列展示：伊斯格拉默之盾",
+    "status": "TranslationComplete",
+    "form_id": "06000216|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_ShieldYsgramor"
+  },
+  {
+    "original": "Gallery Display: Dawnguard Rune Shield",
+    "string": "陈列展示：黎明守卫符文盾",
+    "status": "TranslationComplete",
+    "form_id": "06000217|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_DawnguardRuneShield"
+  },
+  {
+    "original": "Gallery Display: Harkon's Sword",
+    "string": "陈列展示：哈孔之剑",
+    "status": "TranslationComplete",
+    "form_id": "06000218|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_HarkonsSword"
+  },
+  {
+    "original": "Gallery Display: Dawnguard Rune Axe",
+    "string": "陈列展示：黎明守卫符文斧",
+    "status": "TranslationComplete",
+    "form_id": "06000219|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_DawnguardRuneAxe"
+  },
+  {
+    "original": "Gallery Display: Dawnguard Rune Hammer",
+    "string": "陈列展示：黎明守卫符文锤",
+    "status": "TranslationComplete",
+    "form_id": "0600021A|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_DawnguardRuneHammer"
+  },
+  {
+    "original": "Gallery Display: Auriel's Bow",
+    "string": "陈列展示：奥瑞艾尔之弓",
+    "status": "TranslationComplete",
+    "form_id": "0600021B|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_AurielsBow"
+  },
+  {
+    "original": "Gallery Display: Auriel's Shield",
+    "string": "陈列展示：奥瑞艾尔之盾",
+    "status": "TranslationComplete",
+    "form_id": "0600021C|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_AurielsShield"
+  },
+  {
+    "original": "Gallery Display: Diamond Paragon",
+    "string": "陈列展示：钻石圣石",
+    "status": "TranslationComplete",
+    "form_id": "0600021D|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_DiamondParagon"
+  },
+  {
+    "original": "Gallery Display: Ruby Paragon",
+    "string": "陈列展示：红宝石圣石",
+    "status": "TranslationComplete",
+    "form_id": "0600021E|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_RubyParagon"
+  },
+  {
+    "original": "Gallery Display: Amethyst Paragon",
+    "string": "陈列展示：紫水晶圣石",
+    "status": "TranslationComplete",
+    "form_id": "0600021F|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_AmethystParagon"
+  },
+  {
+    "original": "Gallery Display: Sapphire Paragon",
+    "string": "陈列展示：蓝宝石圣石",
+    "status": "TranslationComplete",
+    "form_id": "06000220|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_SapphireParagon"
+  },
+  {
+    "original": "Gallery Display: Emerald Paragon",
+    "string": "陈列展示：绿宝石圣石",
+    "status": "TranslationComplete",
+    "form_id": "06000221|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_EmeraldParagon"
+  },
+  {
+    "original": "Gallery Display: Initiate's Ewer",
+    "string": "陈列展示：新人之壶",
+    "status": "TranslationComplete",
+    "form_id": "06000222|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_InitiatesEwer"
+  },
+  {
+    "original": "Gallery Display: Amethyst Dragon Claw, Left Half",
+    "string": "陈列展示：紫水晶龙爪·左半",
+    "status": "TranslationComplete",
+    "form_id": "06000223|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_AmethystClawLeft"
+  },
+  {
+    "original": "Gallery Display: Coral Dragon Claw",
+    "string": "陈列展示：珊瑚龙爪",
+    "status": "TranslationComplete",
+    "form_id": "06000224|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_CoralClaw"
+  },
+  {
+    "original": "Gallery Display: Diamond Dragon Claw",
+    "string": "陈列展示：钻石龙爪",
+    "status": "TranslationComplete",
+    "form_id": "06000225|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_DiamondClaw"
+  },
+  {
+    "original": "Gallery Display: Ebony Dragon Claw",
+    "string": "陈列展示：黑檀龙爪",
+    "status": "TranslationComplete",
+    "form_id": "06000226|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_EbonyClaw"
+  },
+  {
+    "original": "Gallery Display: Emerald Dragon Claw",
+    "string": "陈列展示：绿宝石龙爪",
+    "status": "TranslationComplete",
+    "form_id": "06000227|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_EmeraldClaw"
+  },
+  {
+    "original": "Gallery Display: Glass Dragon Claw",
+    "string": "陈列展示：玻璃龙爪",
+    "status": "TranslationComplete",
+    "form_id": "06000228|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_GlassClaw"
+  },
+  {
+    "original": "Gallery Display: Golden Dragon Claw",
+    "string": "陈列展示：黄金龙爪",
+    "status": "TranslationComplete",
+    "form_id": "06000229|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_GoldenClaw"
+  },
+  {
+    "original": "Gallery Display: Iron Dragon Claw",
+    "string": "陈列展示：铁制龙爪",
+    "status": "TranslationComplete",
+    "form_id": "0600022A|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_IronClaw"
+  },
+  {
+    "original": "Gallery Display: Ivory Dragon Claw",
+    "string": "陈列展示：象牙龙爪",
+    "status": "TranslationComplete",
+    "form_id": "0600022B|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_IvoryClaw"
+  },
+  {
+    "original": "Gallery Display: Ruby Dragon Claw",
+    "string": "陈列展示：红宝石龙爪",
+    "status": "TranslationComplete",
+    "form_id": "0600022C|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_RubyClaw"
+  },
+  {
+    "original": "Gallery Display: Sapphire Dragon Claw",
+    "string": "陈列展示：蓝宝石龙爪",
+    "status": "TranslationComplete",
+    "form_id": "0600022D|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_SapphireClaw"
+  },
+  {
+    "original": "Gallery Display: Amethyst Dragon Claw, Right Half",
+    "string": "陈列展示：紫水晶龙爪·右半",
+    "status": "TranslationComplete",
+    "form_id": "0600022E|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_AmethystClawRight"
+  },
+  {
+    "original": "Gallery Section: Solstheim",
+    "string": "陈列区：索瑟海姆",
+    "status": "TranslationComplete",
+    "form_id": "0600022F|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Section_Solstheim"
+  },
+  {
+    "original": "Gallery Section: Oddities",
+    "string": "陈列区：奇珍异品",
+    "status": "TranslationComplete",
+    "form_id": "06000230|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Section_Oddities"
+  },
+  {
+    "original": "Gallery Section: Dragon Priest Masks",
+    "string": "陈列区：龙祭司面具",
+    "status": "TranslationComplete",
+    "form_id": "06000231|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Section_DPMasks"
+  },
+  {
+    "original": "Gallery Section: Staves and Daggers",
+    "string": "陈列区：法杖与匕首",
+    "status": "TranslationComplete",
+    "form_id": "06000232|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Section_StavesAndDaggers"
+  },
+  {
+    "original": "Gallery Section: Shields",
+    "string": "陈列区：盾牌",
+    "status": "TranslationComplete",
+    "form_id": "06000233|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Section_Shields"
+  },
+  {
+    "original": "Gallery Section: Dawnguard",
+    "string": "陈列区：黎明守卫",
+    "status": "TranslationComplete",
+    "form_id": "06000234|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Section_Dawnguard"
+  },
+  {
+    "original": "Gallery Section: Snow Elf",
+    "string": "陈列区：雪精灵",
+    "status": "TranslationComplete",
+    "form_id": "06000235|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Section_SnowElf"
+  },
+  {
+    "original": "Gallery Section: Dragon Claws",
+    "string": "陈列区：龙爪",
+    "status": "TranslationComplete",
+    "form_id": "06000236|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Section_DragonClaws"
+  },
+  {
+    "original": "Gallery Display: Generic Weapon Plaques (11)",
+    "string": "陈列展示：通用武器挂板（11）",
+    "status": "TranslationComplete",
+    "form_id": "06000237|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_WeaponPlaques"
+  },
+  {
+    "original": "Gallery Display: Generic Weapon Racks (12)",
+    "string": "陈列展示：通用武器架（12）",
+    "status": "TranslationComplete",
+    "form_id": "06000238|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_WeaponRacks"
+  },
+  {
+    "original": "Gallery Display: Mannequins (12)",
+    "string": "陈列展示：假人（12）",
+    "status": "TranslationComplete",
+    "form_id": "06000239|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_Mannequins"
+  },
+  {
+    "original": "Gallery Display: Display Cases (6)",
+    "string": "陈列展示：展示柜（6）",
+    "status": "TranslationComplete",
+    "form_id": "0600023A|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_DisplayCases"
+  },
+  {
+    "original": "Gallery: Renovate Bathroom",
+    "string": "陈列区：翻新浴室",
+    "status": "TranslationComplete",
+    "form_id": "0600023B|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Section_Bathroom"
+  },
+  {
+    "original": "Workshop Display: Generic Weapon Plaques (17)",
+    "string": "工坊陈列：通用武器挂板（17）",
+    "status": "TranslationComplete",
+    "form_id": "0600023C|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Workshop_Display_WeaponPlaques"
+  },
+  {
+    "original": "Workshop Display: Generic Weapon Racks (12)",
+    "string": "工坊陈列：通用武器架（12）",
+    "status": "TranslationComplete",
+    "form_id": "0600023D|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Workshop_Display_WeaponRacks"
+  },
+  {
+    "original": "Workshop Display: Mannequins (6)",
+    "string": "工坊陈列：假人（6）",
+    "status": "TranslationComplete",
+    "form_id": "0600023E|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Workshop_Display_Mannequins"
+  },
+  {
+    "original": "Workshop Display: Display Cases (4)",
+    "string": "工坊陈列：展示柜（4）",
+    "status": "TranslationComplete",
+    "form_id": "0600023F|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Workshop_Display_DisplayCases"
+  },
+  {
+    "original": "Main Floor Crafting: Fireplace & Cooking Pot",
+    "string": "主层制作：壁炉与烹饪锅",
+    "status": "TranslationComplete",
+    "form_id": "06000240|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Mainfloor_Crafting_Fireplace"
+  },
+  {
+    "original": "Main Floor Display: Generic Weapon Plaques (17)",
+    "string": "主层陈列：通用武器挂板（17）",
+    "status": "TranslationComplete",
+    "form_id": "06000241|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_MainFloor_Display_WeaponPlaques"
+  },
+  {
+    "original": "Main Floor Display: Mannequins (6)",
+    "string": "主层陈列：假人（6）",
+    "status": "TranslationComplete",
+    "form_id": "06000242|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_MainFloor_Display_Mannequins"
+  },
+  {
+    "original": "Main Floor Crafting: Oven",
+    "string": "主层制作：炉子",
+    "status": "TranslationComplete",
+    "form_id": "06000243|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Mainfloor_Crafting_Oven"
+  },
+  {
+    "original": "Exterior: Imbue Teleporter",
+    "string": "室外：灌注传送器",
+    "status": "TranslationComplete",
+    "form_id": "06000244|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Exterior_Teleporter"
+  },
+  {
+    "original": "Gallery Display: Bookshelves (6)",
+    "string": "陈列展示：书架（6）",
+    "status": "TranslationComplete",
+    "form_id": "06000245|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_Display_Bookshelves"
+  },
+  {
+    "original": "Workshop Section: Trapdoor Back Exit",
+    "string": "工坊区：活板门后门出口",
+    "status": "TranslationComplete",
+    "form_id": "06000246|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Workshop_Section_Trapdoor"
+  },
+  {
+    "original": "Workshop Crafting: Staff Enchanter",
+    "string": "工坊制作：法杖附魔台",
+    "status": "TranslationComplete",
+    "form_id": "06000A37|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Workshop_Crafting_StaffEnchanter"
+  },
+  {
+    "original": "Workshop Crafting: Tanning Rack",
+    "string": "工坊制作：制皮架",
+    "status": "TranslationComplete",
+    "form_id": "06000A38|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Workshop_Crafting_TanningRack"
+  },
+  {
+    "original": "Workshop Crafting: Grindstone",
+    "string": "工坊制作：磨刀石",
+    "status": "TranslationComplete",
+    "form_id": "06000A39|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Workshop_Crafting_Grindstone"
+  },
+  {
+    "original": "Workshop Crafting: Armorer Workbench",
+    "string": "工坊制作：军械库工作台",
+    "status": "TranslationComplete",
+    "form_id": "06000A3A|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Workshop_Crafting_ArmorWorkbench"
+  },
+  {
+    "original": "Workshop Crafting: Smelter & Chimney",
+    "string": "工坊制作：熔炉与烟囱",
+    "status": "TranslationComplete",
+    "form_id": "06000A3B|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Workshop_Crafting_Smelter"
+  },
+  {
+    "original": "Workshop Crafting: Blacksmith's Forge",
+    "string": "工坊制作：锻造熔炉",
+    "status": "TranslationComplete",
+    "form_id": "06000A3C|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Workshop_Crafting_Forge"
+  },
+  {
+    "original": "Workshop Crafting: Woodchopping Block",
+    "string": "工坊制作：劈柴墩",
+    "status": "TranslationComplete",
+    "form_id": "06000A3D|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Workshop_Crafting_WoodchoppingBlock"
+  },
+  {
+    "original": "Workshop Crafting: Fertile Soil (6)",
+    "string": "工坊制作：肥沃土壤（6）",
+    "status": "TranslationComplete",
+    "form_id": "06000CE9|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Workshop_Crafting_FertileSoil"
+  },
+  {
+    "original": "Workshop Crafting: All-Forge Upgrade",
+    "string": "工坊制作：全能锻炉升级",
+    "status": "TranslationComplete",
+    "form_id": "06000CF6|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Workshop_Crafting_Forge_Upgrade"
+  },
+  {
+    "original": "All Forge",
+    "string": "锻造台",
+    "status": "TranslationComplete",
+    "form_id": "05000834|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "FURN FULL",
+    "index": null,
+    "editor_id": "ccEEJSSE002_AllForge"
+  },
+  {
+    "original": "Carpenter's Workbench",
+    "string": "木工台",
+    "status": "TranslationComplete",
+    "form_id": "060001CE|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "FURN FULL",
+    "index": null,
+    "editor_id": "MyrTE_FURN_CarpentersWorkbench_Gallery"
+  },
+  {
+    "original": "Carpenter's Workbench",
+    "string": "木工台",
+    "status": "TranslationComplete",
+    "form_id": "060001CF|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "FURN FULL",
+    "index": null,
+    "editor_id": "MyrTE_FURN_CarpentersWorkbench_Workshop"
+  },
+  {
+    "original": "Smelter",
+    "string": "熔炉",
+    "status": "TranslationComplete",
+    "form_id": "06000800|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "FURN FULL",
+    "index": null,
+    "editor_id": "MyrTE_FURN_CraftingSmelterMarker1_NoSmoke"
+  },
+  {
+    "original": "Carpenter's Workbench",
+    "string": "木工台",
+    "status": "TranslationComplete",
+    "form_id": "06000A3F|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "FURN FULL",
+    "index": null,
+    "editor_id": "MyrTE_FURN_CarpentersWorkbench_Mainfloor"
+  },
+  {
+    "original": "Guardian of Myrwatch",
+    "string": "沼泽塔楼守卫",
+    "status": "TranslationComplete",
+    "form_id": "06000247|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "MyrTE_NPC_Guardian"
+  },
+  {
+    "original": "Key to Myrwatch's Back Exit",
+    "string": "沼泽塔楼后门钥匙",
+    "status": "TranslationComplete",
+    "form_id": "060001DA|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "KEYM FULL",
+    "index": null,
+    "editor_id": "MyrTE_KEYM_MyrwatchKey_Backdoor"
+  },
+  {
+    "original": "Key to Myrwatch",
+    "string": "沼泽塔楼钥匙",
+    "status": "TranslationComplete",
+    "form_id": "06000851|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "KEYM FULL",
+    "index": null,
+    "editor_id": "MyrTE_KEYM_MyrwatchKey"
+  },
+  {
+    "original": "Myrwatch Gallery",
+    "string": "沼泽塔楼画廊",
+    "status": "TranslationComplete",
+    "form_id": "06000DBC|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "CELL FULL",
+    "index": null,
+    "editor_id": "ccEEJSSE002MageTowerCellar"
+  },
+  {
+    "original": "Myrwatch",
+    "string": "沼泽塔楼",
+    "status": "TranslationComplete",
+    "form_id": "0500083B|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "CELL FULL",
+    "index": null,
+    "editor_id": "ccEEJSSE002MageTowerMain"
+  },
+  {
+    "original": "Myrwatch Workshop",
+    "string": "沼泽塔楼工坊",
+    "status": "TranslationComplete",
+    "form_id": "0500092C|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "CELL FULL",
+    "index": null,
+    "editor_id": "ccEEJSSE002MageTowerSecond"
+  },
+  {
+    "original": "Skyrim",
+    "string": "天际",
+    "status": "TranslationComplete",
+    "form_id": "0000003C|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "WRLD FULL",
+    "index": null,
+    "editor_id": "Tamriel"
+  },
+  {
+    "original": "Myrwatch",
+    "string": "沼泽塔楼",
+    "status": "TranslationComplete",
+    "form_id": "05000FA2|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "REFR FULL",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "I'd like to buy some lumber.",
+    "string": "我想买些木材。",
+    "status": "TranslationComplete",
+    "form_id": "03002FF6|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "BYOHHouseBuildingBuyLumberTopic"
+  },
+  {
+    "original": "I need to speak to you about Myrwatch.",
+    "string": "我需要和你谈谈沼泽塔楼的事。",
+    "status": "TranslationComplete",
+    "form_id": "060008E5|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "MyrwatchTNE_TolfdirWorthyTopic01"
+  },
+  {
+    "original": "Ah yes, what is it you want?",
+    "string": "啊，对了，你想要什么？",
+    "status": "TranslationComplete",
+    "form_id": "060008E6|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I'm interested in purchasing it. You do deem me worth, don't you? (Persuade)",
+    "string": "我有意买下它。你确实认为我配得上，对吧？（说服）",
+    "status": "TranslationComplete",
+    "form_id": "060008E7|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "MyrwatchTNE_TolfdirWorthyTopic02"
+  },
+  {
+    "original": "I have the Diadem of the Savant. Am I worthy to buy it?",
+    "string": "我有学者头冠。我配得上买下它吗？",
+    "status": "TranslationComplete",
+    "form_id": "060008E8|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "INFO RNAM",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "I've defeated Ancano and saved the College. Surely, I am worthy to buy Myrwatch?",
+    "string": "我已击败安卡诺并拯救了学院。我肯定有资格买下沼泽塔楼吧？",
+    "status": "TranslationComplete",
+    "form_id": "060008EA|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "INFO RNAM",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Here's my offer for Myrwatch. (<Global=MyrTE_GLOB_HousePrice> gold)",
+    "string": "这是我为沼泽塔楼出的价。（<Global=MyrTE_GLOB_HousePrice> 金币）",
+    "status": "TranslationComplete",
+    "form_id": "060008EE|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "MyrwatchTNE_TolfdirPurchaseTopic01"
+  },
+  {
+    "original": "Wonderful! Here is the key to your new home.",
+    "string": "太好了！这是您新家的钥匙。",
+    "status": "TranslationComplete",
+    "form_id": "060008EF|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Very well, just let me know when you have the necessary funds.",
+    "string": "好吧，你有足够的资金之后，请告诉我。",
+    "status": "TranslationComplete",
+    "form_id": "060008F0|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Myrwatch",
+    "string": "沼泽塔楼",
+    "status": "TranslationComplete",
+    "form_id": "05000FF3|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "ccEEJSSE002_MageTowerQuest"
+  },
+  {
+    "original": "I've heard rumors of a mysterious tower somewhere east of Morthal. If it's abandoned, I may be able to make of use of it. When I reached the tower, I found a journal that may provide clues on how to enter it.",
+    "string": "我听说莫萨尔东边有座神秘的塔楼。如果已经被遗弃，那我或许可以拿来用。我来到塔楼时，发现了一本日记，也许可以找到进入其中的线索。",
+    "status": "TranslationComplete",
+    "form_id": "05000FF3|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "QUST CNAM",
+    "index": 0,
+    "editor_id": "ccEEJSSE002_MageTowerQuest"
+  },
+  {
+    "original": "I've heard rumors of a mysterious tower somewhere east of Morthal. If it's abandoned, I may be able to make of use of it.",
+    "string": "我听说莫萨尔东边有座神秘的塔楼。如果已经被遗弃，那我或许可以拿来用。",
+    "status": "TranslationComplete",
+    "form_id": "05000FF3|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "QUST CNAM",
+    "index": 1,
+    "editor_id": "ccEEJSSE002_MageTowerQuest"
+  },
+  {
+    "original": "I've found a mysterious tower in the swamps of Hjaalmarch. However, the door to tower is locked. I should investigate the area to see if there's a way in.",
+    "string": "我在希雅陲的沼泽中发现了一座神秘塔楼。然而，门是锁着的。我应该调查一下这片区域，寻找进去的办法。",
+    "status": "TranslationComplete",
+    "form_id": "05000FF3|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "QUST CNAM",
+    "index": 2,
+    "editor_id": "ccEEJSSE002_MageTowerQuest"
+  },
+  {
+    "original": "I've found a mysterious tower in the swamps of Hjaalmarch. However, the door to tower is locked. A journal on a nearby body indicates I need to activate a stone seal to light the way.",
+    "string": "我在希雅陲的沼泽中发现了一座神秘塔楼。然而，门是锁着的。附近一具尸体上的日记说我需要激活石印来点亮道路。",
+    "status": "TranslationComplete",
+    "form_id": "05000FF3|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "QUST CNAM",
+    "index": 3,
+    "editor_id": "ccEEJSSE002_MageTowerQuest"
+  },
+  {
+    "original": "I've found a mysterious tower in the swamps of Hjaalmarch. However, the door to tower is locked. A journal on a nearby body indicates I need to activate a stone seal. Activating it summoned a ghostly apparition. I should follow it and see where it leads.",
+    "string": "我在希雅陲的沼泽中发现了一座神秘塔楼。然而，门是锁着的。附近一具尸体上的日记说我需要激活石印。激活后会召唤一个鬼魂，我应该跟上去，看看它会带我去哪里。",
+    "status": "TranslationComplete",
+    "form_id": "05000FF3|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "QUST CNAM",
+    "index": 4,
+    "editor_id": "ccEEJSSE002_MageTowerQuest"
+  },
+  {
+    "original": "I've found a mysterious tower in the swamps of Hjaalmarch. However, the door to tower is locked. A journal on a nearby body indicates I need to activate a stone seal. Activating it summoned a ghostly apparition which unlocked the tower.",
+    "string": "我在希雅陲的沼泽中发现了一座神秘塔楼。然而，门是锁着的。附近一具尸体上的日记说我需要激活石印。激活后会召唤一个鬼魂来解锁塔楼。",
+    "status": "TranslationComplete",
+    "form_id": "05000FF3|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "QUST CNAM",
+    "index": 5,
+    "editor_id": "ccEEJSSE002_MageTowerQuest"
+  },
+  {
+    "original": "I've found a mysterious tower in the swamps of Hjaalmarch. Activating a seal by the front door summoned a ghostly apparition which unlocked the tower.",
+    "string": "我在希雅陲的沼泽中发现了一座神秘塔楼。我激活大门的封印召唤了一个鬼魂，解锁了塔楼。",
+    "status": "TranslationComplete",
+    "form_id": "05000FF3|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "QUST CNAM",
+    "index": 6,
+    "editor_id": "ccEEJSSE002_MageTowerQuest"
+  },
+  {
+    "original": "I've found a mysterious tower in the swamps of Hjaalmarch. After finding my way inside, it appears to be an elaborate home built for a powerful mage. I may be able to make use of the lodgings in my travels through Skyrim. ",
+    "string": "我在希雅陲的沼泽中发现了一座神秘塔楼。进去后发现似乎是个强大法师建造的精致家园。也许可以作为我在天际的房屋。",
+    "status": "TranslationComplete",
+    "form_id": "05000FF3|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "QUST CNAM",
+    "index": 7,
+    "editor_id": "ccEEJSSE002_MageTowerQuest"
+  },
+  {
+    "original": "Read Hans' journal",
+    "string": "阅读汉斯的日志",
+    "status": "TranslationComplete",
+    "form_id": "05000FF3|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "QUST NNAM",
+    "index": 5,
+    "editor_id": "ccEEJSSE002_MageTowerQuest"
+  },
+  {
+    "original": "Investigate Myrwatch",
+    "string": "调查沼泽塔楼",
+    "status": "TranslationComplete",
+    "form_id": "05000FF3|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "QUST NNAM",
+    "index": 10,
+    "editor_id": "ccEEJSSE002_MageTowerQuest"
+  },
+  {
+    "original": "Find a way inside the tower",
+    "string": "想办法进入塔内",
+    "status": "TranslationComplete",
+    "form_id": "05000FF3|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "QUST NNAM",
+    "index": 20,
+    "editor_id": "ccEEJSSE002_MageTowerQuest"
+  },
+  {
+    "original": "Activate the seal",
+    "string": "激活封印",
+    "status": "TranslationComplete",
+    "form_id": "05000FF3|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "QUST NNAM",
+    "index": 30,
+    "editor_id": "ccEEJSSE002_MageTowerQuest"
+  },
+  {
+    "original": "Follow the hare",
+    "string": "跟上野兔",
+    "status": "TranslationComplete",
+    "form_id": "05000FF3|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "QUST NNAM",
+    "index": 40,
+    "editor_id": "ccEEJSSE002_MageTowerQuest"
+  },
+  {
+    "original": "Enter Myrwatch",
+    "string": "进入沼泽塔楼",
+    "status": "TranslationComplete",
+    "form_id": "05000FF3|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "QUST NNAM",
+    "index": 60,
+    "editor_id": "ccEEJSSE002_MageTowerQuest"
+  },
+  {
+    "original": "MyrTE_Quest_DisplayAliases",
+    "string": "MyrTE_Quest_DisplayAliases",
+    "status": "TranslationComplete",
+    "form_id": "06000248|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "MyrTE_Quest_DisplayAliases"
+  },
+  {
+    "original": "MyrTE_QUST_Tele",
+    "string": "MyrTE_QUST_Tele",
+    "status": "TranslationComplete",
+    "form_id": "06000249|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "MyrTE_QUST_Tele"
+  },
+  {
+    "original": "MyrwatchTNE_Quest",
+    "string": "MyrwatchTNE_Quest",
+    "status": "TranslationComplete",
+    "form_id": "060008E3|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "MyrwatchTNE_Quest"
+  },
+  {
+    "original": "As I entered the Vestibule of Myrwatch, I found a strange note. It turns out Myrwatch has been further sealed off and actually needs to be purchased from Tolfdir in the college of Winterhold. For him to deem me worthy for purchasing it, I either need to complete Shalidor's Maze and acquire the Diadem of the Savant, or find some other way of convincing him.",
+    "string": "我进入沼泽塔楼前厅时，发现了一张奇怪的纸条。看来沼泽塔楼被进一步封锁，需要向冬堡学院的托夫迪尔购买。要让他认为我配得上购买，我或者完成沙利多的迷宫并取得学者头冠，或者另想办法说服他。",
+    "status": "TranslationComplete",
+    "form_id": "060008E3|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "QUST CNAM",
+    "index": 0,
+    "editor_id": "MyrwatchTNE_Quest"
+  },
+  {
+    "original": "I have convinced Tolfdir to have him sell Myrwatch to me. Now, I can actually buy it.",
+    "string": "我已说服托夫迪尔把沼泽塔楼卖给我。现在我真的可以买下它了。",
+    "status": "TranslationComplete",
+    "form_id": "060008E3|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "QUST CNAM",
+    "index": 1,
+    "editor_id": "MyrwatchTNE_Quest"
+  },
+  {
+    "original": "I have bought Myrwatch and recieved the key and deed to it.",
+    "string": "我已买下沼泽塔楼，并拿到了它的钥匙和契据。",
+    "status": "TranslationComplete",
+    "form_id": "060008E3|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "QUST CNAM",
+    "index": 2,
+    "editor_id": "MyrwatchTNE_Quest"
+  },
+  {
+    "original": "Speak to Tolfdir",
+    "string": "与托夫迪尔交谈",
+    "status": "TranslationComplete",
+    "form_id": "060008E3|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "QUST NNAM",
+    "index": 5,
+    "editor_id": "MyrwatchTNE_Quest"
+  },
+  {
+    "original": "Purchase Myrwatch",
+    "string": "购买沼泽塔楼",
+    "status": "TranslationComplete",
+    "form_id": "060008E3|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "QUST NNAM",
+    "index": 10,
+    "editor_id": "MyrwatchTNE_Quest"
+  },
+  {
+    "original": "MyrwatchTNE_UpdateRefs12_Quest",
+    "string": "MyrwatchTNE_UpdateRefs12_Quest",
+    "status": "TranslationComplete",
+    "form_id": "06000A45|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "MyrwatchTNE_UpdateRefs12_Quest"
+  },
+  {
+    "original": "MyrTE_QUST_GuardianVolley",
+    "string": "MyrTE_QUST_GuardianVolley",
+    "status": "TranslationComplete",
+    "form_id": "06000CEF|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "MyrTE_QUST_GuardianVolley"
+  },
+  {
+    "original": "MyrTE_Quest_Cheat",
+    "string": "MyrTE_Quest_Cheat",
+    "status": "TranslationComplete",
+    "form_id": "06000D14|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "MyrTE_Quest_Cheat"
+  },
+  {
+    "original": "MyrTE_Quest_AllForge",
+    "string": "MyrTE_Quest_AllForge",
+    "status": "TranslationComplete",
+    "form_id": "06000D1A|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "MyrTE_Quest_AllForge"
+  },
+  {
+    "original": "MyrTE_PERK_Guardian",
+    "string": "MyrTE_PERK_Guardian",
+    "status": "TranslationComplete",
+    "form_id": "06000CF2|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "PERK FULL",
+    "index": null,
+    "editor_id": "MyrTE_PERK_Guardian"
+  },
+  {
+    "original": "Myrwatch",
+    "string": "沼泽塔楼",
+    "status": "TranslationComplete",
+    "form_id": "05000FA6|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "LCTN FULL",
+    "index": null,
+    "editor_id": "ccEEJSSE002_MageTowerEXTLocation"
+  },
+  {
+    "original": "Myrwatch",
+    "string": "沼泽塔楼",
+    "status": "TranslationComplete",
+    "form_id": "05000FA7|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "LCTN FULL",
+    "index": null,
+    "editor_id": "ccEEJSSE002_MageTowerINTLocation"
+  },
+  {
+    "original": "Do you wish to return to Myrwatch?",
+    "string": "你想返回沼泽塔楼吗？",
+    "status": "TranslationComplete",
+    "form_id": "060001CB|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MESG DESC",
+    "index": null,
+    "editor_id": "MyrTE_MESG_GuardianReturnHome"
+  },
+  {
+    "original": "Yes",
+    "string": "是",
+    "status": "TranslationComplete",
+    "form_id": "060001CB|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MESG ITXT",
+    "index": 0,
+    "editor_id": "MyrTE_MESG_GuardianReturnHome"
+  },
+  {
+    "original": "No",
+    "string": "否",
+    "status": "TranslationComplete",
+    "form_id": "060001CB|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MESG ITXT",
+    "index": 1,
+    "editor_id": "MyrTE_MESG_GuardianReturnHome"
+  },
+  {
+    "original": "This device allows you to teleport to several arcane locations. \r\nUsing it requires to have at least 1 fully filled Grand or Black Soul Gem and has a 1 out of 5 chance of consuming it.\r\n(Warning: This is a one-way trip!)",
+    "string": "此装置可让你传送到若干奥术地点。\r\n使用它需要至少 1 颗充满的巨型或黑色灵魂石，并有五分之一几率将其消耗。\r\n（警告：此为单程旅程！）",
+    "status": "TranslationComplete",
+    "form_id": "060001E3|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MESG DESC",
+    "index": null,
+    "editor_id": "MyrTE_MESG_Teleport01"
+  },
+  {
+    "original": "Cancel (No Suitable Soul Gems)",
+    "string": "取消（无合适的灵魂石）",
+    "status": "TranslationComplete",
+    "form_id": "060001E3|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MESG ITXT",
+    "index": 0,
+    "editor_id": "MyrTE_MESG_Teleport01"
+  },
+  {
+    "original": "Cancel",
+    "string": "取消",
+    "status": "TranslationComplete",
+    "form_id": "060001E3|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MESG ITXT",
+    "index": 1,
+    "editor_id": "MyrTE_MESG_Teleport01"
+  },
+  {
+    "original": "Proceed",
+    "string": "进展",
+    "status": "TranslationComplete",
+    "form_id": "060001E3|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MESG ITXT",
+    "index": 2,
+    "editor_id": "MyrTE_MESG_Teleport01"
+  },
+  {
+    "original": "Where do you wish to teleport to?",
+    "string": "你想传送到哪里？",
+    "status": "TranslationComplete",
+    "form_id": "060001E4|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MESG DESC",
+    "index": null,
+    "editor_id": "MyrTE_MESG_Teleport02"
+  },
+  {
+    "original": "Cancel (No Suitable Soul Gems)",
+    "string": "取消（无合适的灵魂石）",
+    "status": "TranslationComplete",
+    "form_id": "060001E4|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MESG ITXT",
+    "index": 0,
+    "editor_id": "MyrTE_MESG_Teleport02"
+  },
+  {
+    "original": "Cancel",
+    "string": "取消",
+    "status": "TranslationComplete",
+    "form_id": "060001E4|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MESG ITXT",
+    "index": 1,
+    "editor_id": "MyrTE_MESG_Teleport02"
+  },
+  {
+    "original": "College of Winterhold",
+    "string": "冬堡学院",
+    "status": "TranslationComplete",
+    "form_id": "060001E4|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MESG ITXT",
+    "index": 2,
+    "editor_id": "MyrTE_MESG_Teleport02"
+  },
+  {
+    "original": "Tel Mithryn",
+    "string": "泰尔·米斯瑞恩",
+    "status": "TranslationComplete",
+    "form_id": "060001E4|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MESG ITXT",
+    "index": 3,
+    "editor_id": "MyrTE_MESG_Teleport02"
+  },
+  {
+    "original": "Gallow's Hall",
+    "string": "绞架堂",
+    "status": "TranslationComplete",
+    "form_id": "060001E4|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MESG ITXT",
+    "index": 4,
+    "editor_id": "MyrTE_MESG_Teleport02"
+  },
+  {
+    "original": "Caranthir Tower",
+    "string": "卡兰希尔塔",
+    "status": "TranslationComplete",
+    "form_id": "060001E4|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MESG ITXT",
+    "index": 5,
+    "editor_id": "MyrTE_MESG_Teleport02"
+  },
+  {
+    "original": "Frostcrag Spire",
+    "string": "霜崖尖塔",
+    "status": "TranslationComplete",
+    "form_id": "060001E4|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MESG ITXT",
+    "index": 6,
+    "editor_id": "MyrTE_MESG_Teleport02"
+  },
+  {
+    "original": "Bruma's Synod Conclave",
+    "string": "布鲁玛希诺议会",
+    "status": "TranslationComplete",
+    "form_id": "060001E4|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MESG ITXT",
+    "index": 7,
+    "editor_id": "MyrTE_MESG_Teleport02"
+  },
+  {
+    "original": "Dragonborn Museum",
+    "string": "龙裔博物馆",
+    "status": "TranslationComplete",
+    "form_id": "060001E4|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MESG ITXT",
+    "index": 8,
+    "editor_id": "MyrTE_MESG_Teleport02"
+  },
+  {
+    "original": "As you display this artifact, Myrwatch reveals more of itself. The following features have been unlocked:\r\n- A luxurous bathroom, accessible through the workshop, which can be renovated.\r\n- Minor Blessing of Myrwatch is now available at thet statue of the Guardian.",
+    "string": "当你陈列这件神器时，沼泽塔楼展现了更多自身。以下功能已解锁：\r\n- 一间豪华浴室，可经工坊进入，并可翻新。\r\n- 现可在守卫雕像处获得沼泽塔楼的微弱祝福。",
+    "status": "TranslationComplete",
+    "form_id": "060001E5|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MESG DESC",
+    "index": null,
+    "editor_id": "MyrTE_MESG_BathroomUnlocked"
+  },
+  {
+    "original": "As you display this artifact, Myrwatch reveals more of itself. The following features have been unlocked:\r\n- A frosty cave, accessible through the workshop, which can be turned into a convenient back exit.\r\n- Lesser Blessing of Myrwatch is now available at thet statue of the Guardian.",
+    "string": "当你陈列这件神器时，沼泽塔楼展现了更多自身。以下功能已解锁：\r\n- 一处冰寒洞穴，可经工坊进入，并可改造成便捷的后门出口。\r\n- 现可在守卫雕像处获得沼泽塔楼的次级祝福。",
+    "status": "TranslationComplete",
+    "form_id": "060001E6|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MESG DESC",
+    "index": null,
+    "editor_id": "MyrTE_MESG_BackexitUnlocked"
+  },
+  {
+    "original": "As you display this artifact, Myrwatch reveals more of itself. The following features have been unlocked:\r\n- A balcony, accessible through the workshop, with the option to imbue a teleporter.\r\n- Greater Blessing of Myrwatch is now available at thet statue of the Guardian.",
+    "string": "当你陈列这件神器时，沼泽塔楼展现了更多自身。以下功能已解锁：\r\n- 一处阳台，可经工坊进入，并可为传送器灌注能量。\r\n- 现可在守卫雕像处获得沼泽塔楼的强效祝福。",
+    "status": "TranslationComplete",
+    "form_id": "060001E7|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MESG DESC",
+    "index": null,
+    "editor_id": "MyrTE_MESG_BalconyUnlocked"
+  },
+  {
+    "original": "As you place the last artifact, the statue in the middle of the gallery shines brightly, drawing attention...",
+    "string": "当你放上最后一件神器时，陈列室中央的雕像迸发出明亮的光芒，引人注目……",
+    "status": "TranslationComplete",
+    "form_id": "060001E8|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MESG DESC",
+    "index": null,
+    "editor_id": "MyrTE_MESG_GuardianUnlocked"
+  },
+  {
+    "original": "As you remove this artifact, the statue in the middle of the gallery dims...",
+    "string": "当你取下这件神器时，陈列室中央的雕像暗淡下来……",
+    "status": "TranslationComplete",
+    "form_id": "060001E9|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MESG DESC",
+    "index": null,
+    "editor_id": "MyrTE_MESG_GuardianRelocked"
+  },
+  {
+    "original": "As you remove this artifact, the statue in the middle of the gallery dims and the secret to summon the Guardian has been resealed, for now.",
+    "string": "当你取下这件神器时，陈列室中央的雕像暗淡下来，召唤守卫的秘密暂时再次被封存。",
+    "status": "TranslationComplete",
+    "form_id": "060001EA|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MESG DESC",
+    "index": null,
+    "editor_id": "MyrTE_MESG_GuardianPlusSpellRelocked"
+  },
+  {
+    "original": "The statue of the Guardian of Myrwatch is radiating a brilliant light. As you draw near, a powerful essence flows from it...",
+    "string": "沼泽塔楼的守卫雕像放射出耀眼的光芒。当你靠近时，一股强大的精髓从中流出……",
+    "status": "TranslationComplete",
+    "form_id": "060001EB|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MESG DESC",
+    "index": null,
+    "editor_id": "MyrTE_MESG_Statue"
+  },
+  {
+    "original": "As you absorb the essence, you gain the knowledge to summon the Guardian of Myrwatch.",
+    "string": "当你吸收这股精髓后，你便掌握了召唤沼泽塔楼守卫的知识。",
+    "status": "TranslationComplete",
+    "form_id": "060001EC|Myrwatch - Tweaks and Enhancements.esp",
+    "type": "MESG DESC",
+    "index": null,
+    "editor_id": "MyrTE_MESG_Statue02"
+  },
+  {
+    "original": "Small Fish Tanks (2)",
+    "string": "小型鱼缸（2）",
+    "status": "TranslationComplete",
+    "form_id": "08000801|Myrwatch - TnE - CC Fishing Patch.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_FishTanksSmall"
+  },
+  {
+    "original": "Large Fish Tank",
+    "string": "大型鱼缸",
+    "status": "TranslationComplete",
+    "form_id": "08000B44|Myrwatch - TnE - CC Fishing Patch.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "MyrTE_MISC_Gallery_FishTankLarge"
+  },
+  {
+    "original": "Myrwatch Gallery",
+    "string": "沼泽塔楼画廊",
+    "status": "TranslationComplete",
+    "form_id": "07000DBC|Myrwatch - TnE - CC Fishing Patch.esp",
+    "type": "CELL FULL",
+    "index": null,
+    "editor_id": "ccEEJSSE002MageTowerCellar"
+  }
+]

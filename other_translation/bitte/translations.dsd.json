@@ -1,0 +1,236 @@
+[
+  {
+    "original": "Spell Tome: Master Transmute",
+    "string": "法术书：大师级点石成金",
+    "status": "TranslationComplete",
+    "form_id": "05000CE1|Bittercup - Tweaks and Enhancements.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "ccKRTSSE001_SpellTomeTransmuteOreMineral"
+  },
+  {
+    "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nMaster Transmute",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n大师级点石成金",
+    "status": "TranslationComplete",
+    "form_id": "05000CE1|Bittercup - Tweaks and Enhancements.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "ccKRTSSE001_SpellTomeTransmuteOreMineral"
+  },
+  {
+    "original": "Mysterious Potion",
+    "string": "神秘药水",
+    "status": "TranslationComplete",
+    "form_id": "05000806|Bittercup - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "ccKRTSSE001_MysteriousPotion"
+  },
+  {
+    "original": "Spiked Vial",
+    "string": "料瓶",
+    "status": "TranslationComplete",
+    "form_id": "05000F04|Bittercup - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "ccKRTSSE001_SujammaPoison"
+  },
+  {
+    "original": "Ferry Token",
+    "string": "渡船信物",
+    "status": "TranslationComplete",
+    "form_id": "0500081A|Bittercup - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "ccKRTSSE001_FerryToken"
+  },
+  {
+    "original": "Empty Bittercup",
+    "string": "空的苦涩之杯",
+    "status": "TranslationComplete",
+    "form_id": "05000A6B|Bittercup - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "ccKRTSSE001_emptyBittercup"
+  },
+  {
+    "original": "Rulnik Wind-Strider",
+    "string": "鲁尔尼克·风行者",
+    "status": "TranslationComplete",
+    "form_id": "0500080A|Bittercup - Tweaks and Enhancements.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "ccKRTSSE001_Rulnik"
+  },
+  {
+    "original": "Rulnik",
+    "string": "鲁尔尼克",
+    "status": "TranslationComplete",
+    "form_id": "0500080A|Bittercup - Tweaks and Enhancements.esp",
+    "type": "NPC_ SHRT",
+    "index": null,
+    "editor_id": "ccKRTSSE001_Rulnik"
+  },
+  {
+    "original": "Courier",
+    "string": "信使",
+    "status": "TranslationComplete",
+    "form_id": "05000A6C|Bittercup - Tweaks and Enhancements.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "ccKRTSSE001_CourierNPC"
+  },
+  {
+    "original": "Acolyte Aldren",
+    "string": "侍祭奥德仁",
+    "status": "TranslationComplete",
+    "form_id": "0500081B|Bittercup - Tweaks and Enhancements.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "ccKRTSSE001_Acolyte"
+  },
+  {
+    "original": "Aldren",
+    "string": "奥德仁",
+    "status": "TranslationComplete",
+    "form_id": "0500081B|Bittercup - Tweaks and Enhancements.esp",
+    "type": "NPC_ SHRT",
+    "index": null,
+    "editor_id": "ccKRTSSE001_Acolyte"
+  },
+  {
+    "original": "Pit Bandit",
+    "string": "深坑强盗",
+    "status": "TranslationComplete",
+    "form_id": "05000985|Bittercup - Tweaks and Enhancements.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "ccKRTSSE001_WindhelmPitMelee"
+  },
+  {
+    "original": "Inimoro",
+    "string": "印摩罗",
+    "status": "TranslationComplete",
+    "form_id": "05000A94|Bittercup - Tweaks and Enhancements.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "ccKRTSSE001_Inimoro"
+  },
+  {
+    "original": "Courier",
+    "string": "信使",
+    "status": "TranslationComplete",
+    "form_id": "05000ADE|Bittercup - Tweaks and Enhancements.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "ccKRTSSE001_CourierFemale"
+  },
+  {
+    "original": "Harlaug",
+    "string": "哈劳格",
+    "status": "TranslationComplete",
+    "form_id": "05000B1E|Bittercup - Tweaks and Enhancements.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "ccKRTSSE001_FerrymanDawnstar"
+  },
+  {
+    "original": "Pit Bandit",
+    "string": "深坑强盗",
+    "status": "TranslationComplete",
+    "form_id": "05000C2B|Bittercup - Tweaks and Enhancements.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "ccKRTSSE001_WindhelmPitMissile"
+  },
+  {
+    "original": "Fisherman",
+    "string": "渔民",
+    "status": "TranslationComplete",
+    "form_id": "05000EAA|Bittercup - Tweaks and Enhancements.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "ccKRTSSE001_ArgonianAcolyte"
+  },
+  {
+    "original": "Bittercup",
+    "string": "苦涩之杯",
+    "status": "TranslationComplete",
+    "form_id": "05000810|Bittercup - Tweaks and Enhancements.esp",
+    "type": "ALCH FULL",
+    "index": null,
+    "editor_id": "ccKRTSSE001_Bittercup"
+  },
+  {
+    "original": "Watchtower Barracks",
+    "string": "哨塔兵营",
+    "status": "TranslationComplete",
+    "form_id": "01002FD4|Bittercup - Tweaks and Enhancements.esp",
+    "type": "CELL FULL",
+    "index": null,
+    "editor_id": "ccKRTSSE001QPInterior03"
+  },
+  {
+    "original": "The Pit",
+    "string": "深坑竞技场",
+    "status": "TranslationComplete",
+    "form_id": "01002FD5|Bittercup - Tweaks and Enhancements.esp",
+    "type": "CELL FULL",
+    "index": null,
+    "editor_id": "ccKRTSSE001QPInterior02"
+  },
+  {
+    "original": "The Pit Dungeon",
+    "string": "深坑地牢",
+    "status": "TranslationComplete",
+    "form_id": "01002FD6|Bittercup - Tweaks and Enhancements.esp",
+    "type": "CELL FULL",
+    "index": null,
+    "editor_id": "ccKRTSSE001QPInterior01"
+  },
+  {
+    "original": "Eslaf's Room",
+    "string": "伊斯拉夫的房间",
+    "status": "TranslationComplete",
+    "form_id": "01002FD7|Bittercup - Tweaks and Enhancements.esp",
+    "type": "CELL FULL",
+    "index": null,
+    "editor_id": "ccKRTSSE001QFInterior01"
+  },
+  {
+    "original": "Iron Tusk Cave",
+    "string": "铁牙洞穴",
+    "status": "TranslationComplete",
+    "form_id": "01002FD8|Bittercup - Tweaks and Enhancements.esp",
+    "type": "CELL FULL",
+    "index": null,
+    "editor_id": "ccKRTSSE001QNInterior01"
+  },
+  {
+    "original": "Skyrim",
+    "string": "天际",
+    "status": "TranslationComplete",
+    "form_id": "0000003C|Bittercup - Tweaks and Enhancements.esp",
+    "type": "WRLD FULL",
+    "index": null,
+    "editor_id": "Tamriel"
+  },
+  {
+    "original": "Giant's Tooth",
+    "string": "巨人之牙",
+    "status": "TranslationComplete",
+    "form_id": "05000A5F|Bittercup - Tweaks and Enhancements.esp",
+    "type": "WRLD FULL",
+    "index": null,
+    "editor_id": "ccKRTSSE001QNWorld"
+  },
+  {
+    "original": "I found this Ironwood Fruit. Do you know if anyone has a use for it?",
+    "string": "我发现了这个铁木果。有什么人会需要它吗？",
+    "status": "TranslationComplete",
+    "form_id": "05000EC6|Bittercup - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "ccKRTSSE001_zQuestBranch2Topic"
+  }
+]

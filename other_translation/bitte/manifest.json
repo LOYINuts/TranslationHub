@@ -1,0 +1,15 @@
+{
+  "module_name": "Bittercup - Tweaks and Enhancements - zh_CN",
+  "display_name": "Bittercup - Tweaks and Enhancements - zh_CN",
+  "version": "1.5.1",
+  "nexus_id": "81665",
+  "description": "Bittercup - Tweaks and Enhancements 简体中文 ESP 汉化。请先安装原版模组，再用本汉化覆盖对应文件。",
+  "archives": {
+    "main": "F:/games/MO2data/MYSSE/downloads/Bittercup - Tweaks and Enhancements 81665 1.5.1 2026-08-04T15-00Z zYsEpQCPP.7z"
+  },
+  "plugins": {
+    "Bittercup - Tweaks and Enhancements.esp": {"archive": "main", "folder": ""}
+  },
+  "required": ["Bittercup - Tweaks and Enhancements.esp"],
+  "output_fomod": "F:/archive/FOMOD/Bittercup - Tweaks and Enhancements - zh_CN"
+}

@@ -1,0 +1,3224 @@
+[
+  {
+    "original": "Fortify Block",
+    "string": "强化格挡",
+    "status": "TranslationComplete",
+    "form_id": "06000E53|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "HenTE_MGEF_TrophyPride_FortifyBlock"
+  },
+  {
+    "original": "Blocking absorbs <mag>% more damage for <dur> seconds.",
+    "string": "格挡多吸收<mag>%的伤害，持续<dur>秒。",
+    "status": "TranslationComplete",
+    "form_id": "06000E53|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "HenTE_MGEF_TrophyPride_FortifyBlock"
+  },
+  {
+    "original": "Fortify One-handed",
+    "string": "强化单手",
+    "status": "TranslationComplete",
+    "form_id": "06000E50|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "HenTE_MGEF_TrophyPride_FortifyOneHanded"
+  },
+  {
+    "original": "One-handed weapons do <mag>% more damage for <dur> seconds.",
+    "string": "单手武器伤害提升<mag>%，持续<dur>秒。",
+    "status": "TranslationComplete",
+    "form_id": "06000E50|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "HenTE_MGEF_TrophyPride_FortifyOneHanded"
+  },
+  {
+    "original": "Fortify Two-handed",
+    "string": "强化双手",
+    "status": "TranslationComplete",
+    "form_id": "06000E51|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "HenTE_MGEF_TrophyPride_FortifyTwoHanded"
+  },
+  {
+    "original": "Two-handed weapons do <mag>% more damage for <dur> seconds.",
+    "string": "双手武器伤害提升<mag>%，持续<dur>秒。",
+    "status": "TranslationComplete",
+    "form_id": "06000E51|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "HenTE_MGEF_TrophyPride_FortifyTwoHanded"
+  },
+  {
+    "original": "Fortify Archery",
+    "string": "强化箭术",
+    "status": "TranslationComplete",
+    "form_id": "06000E52|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "HenTE_MGEF_TrophyPride_FortifyArchery"
+  },
+  {
+    "original": "Bows do <mag>% more damage for <dur> seconds.",
+    "string": "弓箭伤害提升<mag>%，持续<dur>秒。",
+    "status": "TranslationComplete",
+    "form_id": "06000E52|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "HenTE_MGEF_TrophyPride_FortifyArchery"
+  },
+  {
+    "original": "Grand Trophy Pride",
+    "string": "极效荣耀之傲",
+    "status": "TranslationComplete",
+    "form_id": "06000EA5|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "HenTE_Spell_TrophyPride04"
+  },
+  {
+    "original": "Lesser Trophy Pride",
+    "string": "次级荣耀之傲",
+    "status": "TranslationComplete",
+    "form_id": "06000EA2|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "HenTE_Spell_TrophyPride01"
+  },
+  {
+    "original": "Trophy Pride",
+    "string": "荣耀之傲",
+    "status": "TranslationComplete",
+    "form_id": "06000EA3|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "HenTE_Spell_TrophyPride02"
+  },
+  {
+    "original": "Greater Trophy Pride",
+    "string": "强效荣耀之傲",
+    "status": "TranslationComplete",
+    "form_id": "06000EA4|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "HenTE_Spell_TrophyPride03"
+  },
+  {
+    "original": "Dawnguard Rune Hammer",
+    "string": "黎明守卫符文锤",
+    "status": "TranslationComplete",
+    "form_id": "050008D5|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Weapon_DawnguardRuneHammer"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "050008D5|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Weapon_DawnguardRuneHammer"
+  },
+  {
+    "original": "Miraak",
+    "string": "米拉克",
+    "status": "TranslationComplete",
+    "form_id": "05000804|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_DPMask_Miraak"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000804|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_DPMask_Miraak"
+  },
+  {
+    "original": "Hevnoraak",
+    "string": "赫诺拉克",
+    "status": "TranslationComplete",
+    "form_id": "05000830|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_DPMask_Hevnoraak"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000830|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_DPMask_Hevnoraak"
+  },
+  {
+    "original": "Konahrik",
+    "string": "科纳瑞克",
+    "status": "TranslationComplete",
+    "form_id": "05000831|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_DPMask_Konahrik"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000831|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_DPMask_Konahrik"
+  },
+  {
+    "original": "Dukaan",
+    "string": "杜凯恩",
+    "status": "TranslationComplete",
+    "form_id": "05000832|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_DPMask_Dukaan"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000832|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_DPMask_Dukaan"
+  },
+  {
+    "original": "Ahzidal",
+    "string": "阿兹达尔",
+    "status": "TranslationComplete",
+    "form_id": "05000833|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_DPMask_Ahzidal"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000833|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_DPMask_Ahzidal"
+  },
+  {
+    "original": "Wooden Mask",
+    "string": "木制面具",
+    "status": "TranslationComplete",
+    "form_id": "05000834|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_DPMask_Wooden"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000834|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_DPMask_Wooden"
+  },
+  {
+    "original": "Volsung",
+    "string": "沃尔松格",
+    "status": "TranslationComplete",
+    "form_id": "05000835|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_DPMask_Volsung"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000835|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_DPMask_Volsung"
+  },
+  {
+    "original": "Krosis",
+    "string": "科洛西斯",
+    "status": "TranslationComplete",
+    "form_id": "05000836|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_DPMask_Krosis"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000836|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_DPMask_Krosis"
+  },
+  {
+    "original": "Otar",
+    "string": "奥塔",
+    "status": "TranslationComplete",
+    "form_id": "05000837|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_DPMask_Otar"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000837|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_DPMask_Otar"
+  },
+  {
+    "original": "Rahgot",
+    "string": "拉格特",
+    "status": "TranslationComplete",
+    "form_id": "05000838|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_DPMask_Rahgot"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000838|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_DPMask_Rahgot"
+  },
+  {
+    "original": "Nahkriin",
+    "string": "纳克林",
+    "status": "TranslationComplete",
+    "form_id": "05000839|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_DPMask_Nahkriin"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000839|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_DPMask_Nahkriin"
+  },
+  {
+    "original": "Glass Dragon Claw",
+    "string": "玻璃龙爪",
+    "status": "TranslationComplete",
+    "form_id": "0500083A|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Claw_Glass"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "0500083A|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Claw_Glass"
+  },
+  {
+    "original": "Ebony Dragon Claw",
+    "string": "黑檀龙爪",
+    "status": "TranslationComplete",
+    "form_id": "0500083B|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Claw_Ebony"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "0500083B|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Claw_Ebony"
+  },
+  {
+    "original": "Sapphire Dragon Claw",
+    "string": "蓝宝石龙爪",
+    "status": "TranslationComplete",
+    "form_id": "0500083C|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Claw_Sapphire"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "0500083C|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Claw_Sapphire"
+  },
+  {
+    "original": "Ruby Dragon Claw",
+    "string": "红宝石龙爪",
+    "status": "TranslationComplete",
+    "form_id": "0500083D|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Claw_Ruby"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "0500083D|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Claw_Ruby"
+  },
+  {
+    "original": "Coral Dragon Claw",
+    "string": "珊瑚龙爪",
+    "status": "TranslationComplete",
+    "form_id": "0500083E|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Claw_Coral"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "0500083E|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Claw_Coral"
+  },
+  {
+    "original": "Diamond Dragon Claw",
+    "string": "钻石龙爪",
+    "status": "TranslationComplete",
+    "form_id": "0500083F|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Claw_Diamond"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "0500083F|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Claw_Diamond"
+  },
+  {
+    "original": "Iron Dragon Claw",
+    "string": "铁制龙爪",
+    "status": "TranslationComplete",
+    "form_id": "05000840|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Claw_Iron"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000840|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Claw_Iron"
+  },
+  {
+    "original": "Ivory Dragon Claw",
+    "string": "象牙龙爪",
+    "status": "TranslationComplete",
+    "form_id": "05000841|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Claw_Ivory"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000841|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Claw_Ivory"
+  },
+  {
+    "original": "Golden Dragon Claw",
+    "string": "黄金龙爪",
+    "status": "TranslationComplete",
+    "form_id": "05000842|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Claw_Golden"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000842|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Claw_Golden"
+  },
+  {
+    "original": "Emerald Dragon Claw",
+    "string": "绿宝石龙爪",
+    "status": "TranslationComplete",
+    "form_id": "05000843|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Claw_Emerald"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000843|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Claw_Emerald"
+  },
+  {
+    "original": "Torchbug in a Jar",
+    "string": "罐中萤火虫",
+    "status": "TranslationComplete",
+    "form_id": "05000844|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Jar_Torchbug"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000844|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Jar_Torchbug"
+  },
+  {
+    "original": "Dragonfly in a Jar",
+    "string": "罐中蜻蜓",
+    "status": "TranslationComplete",
+    "form_id": "05000845|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Jar_Dragonfly"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000845|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Jar_Dragonfly"
+  },
+  {
+    "original": "Moth in a Jar",
+    "string": "罐中蛾",
+    "status": "TranslationComplete",
+    "form_id": "05000846|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Jar_Moth"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000846|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Jar_Moth"
+  },
+  {
+    "original": "Butterfly in a Jar",
+    "string": "罐中蝴蝶",
+    "status": "TranslationComplete",
+    "form_id": "05000847|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Jar_Butterfly"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000847|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Jar_Butterfly"
+  },
+  {
+    "original": "Vokun",
+    "string": "沃坤",
+    "status": "TranslationComplete",
+    "form_id": "05000848|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_DPMask_Vokun"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000848|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_DPMask_Vokun"
+  },
+  {
+    "original": "Diamond Paragon",
+    "string": "钻石圣石",
+    "status": "TranslationComplete",
+    "form_id": "05000849|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Paragon_Diamond"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000849|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Paragon_Diamond"
+  },
+  {
+    "original": "Ruby Paragon",
+    "string": "红宝石圣石",
+    "status": "TranslationComplete",
+    "form_id": "0500084A|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Paragon_Ruby"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "0500084A|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Paragon_Ruby"
+  },
+  {
+    "original": "Sapphire Paragon",
+    "string": "蓝宝石圣石",
+    "status": "TranslationComplete",
+    "form_id": "0500084B|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Paragon_Sapphire"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "0500084B|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Paragon_Sapphire"
+  },
+  {
+    "original": "Emerald Paragon",
+    "string": "绿宝石圣石",
+    "status": "TranslationComplete",
+    "form_id": "0500084C|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Paragon_Emerald"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "0500084C|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Paragon_Emerald"
+  },
+  {
+    "original": "Amethyst Paragon",
+    "string": "紫水晶圣石",
+    "status": "TranslationComplete",
+    "form_id": "0500084D|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Paragon_Amethyst"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "0500084D|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Paragon_Amethyst"
+  },
+  {
+    "original": "Bee in a Jar",
+    "string": "罐中蜜蜂",
+    "status": "TranslationComplete",
+    "form_id": "0500084E|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Jar_Bee"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "0500084E|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Jar_Bee"
+  },
+  {
+    "original": "Morokei",
+    "string": "摩洛克伊",
+    "status": "TranslationComplete",
+    "form_id": "05000850|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_DPMask_Morokei"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000850|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_DPMask_Morokei"
+  },
+  {
+    "original": "Auriel's Bow",
+    "string": "奥瑞艾尔之弓",
+    "status": "TranslationComplete",
+    "form_id": "05000892|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Weapon_AurielsBow"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000892|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Weapon_AurielsBow"
+  },
+  {
+    "original": "Auriel's Shield",
+    "string": "奥瑞艾尔之盾",
+    "status": "TranslationComplete",
+    "form_id": "0500089A|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Shield_AurielsShield"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "0500089A|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Shield_AurielsShield"
+  },
+  {
+    "original": "Harkon's Sword",
+    "string": "哈孔之剑",
+    "status": "TranslationComplete",
+    "form_id": "050008C6|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Weapon_HarkonsSword"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "050008C6|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Weapon_HarkonsSword"
+  },
+  {
+    "original": "Dawnguard Rune Shield",
+    "string": "黎明守卫符文盾",
+    "status": "TranslationComplete",
+    "form_id": "050008CB|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Shield_DawnguardRuneShield"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "050008CB|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Shield_DawnguardRuneShield"
+  },
+  {
+    "original": "Dawnguard Rune Axe",
+    "string": "黎明守卫符文斧",
+    "status": "TranslationComplete",
+    "form_id": "050008D7|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Weapon_DawnguardRuneAxe"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "050008D7|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Weapon_DawnguardRuneAxe"
+  },
+  {
+    "original": "Dwarven Black Bow of Fate",
+    "string": "矮人命运黑弓",
+    "status": "TranslationComplete",
+    "form_id": "050008F6|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Weapon_DwarvenBlackBowOfFate"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "050008F6|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Weapon_DwarvenBlackBowOfFate"
+  },
+  {
+    "original": "Bloodscythe",
+    "string": "血镰",
+    "status": "TranslationComplete",
+    "form_id": "050008F8|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Weapon_Bloodscythe"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "050008F8|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Weapon_Bloodscythe"
+  },
+  {
+    "original": "Soulrender",
+    "string": "魂引",
+    "status": "TranslationComplete",
+    "form_id": "050008FE|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Weapon_Soulrender"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "050008FE|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Weapon_Soulrender"
+  },
+  {
+    "original": "Champion's Cudgel",
+    "string": "勇士棒锤",
+    "status": "TranslationComplete",
+    "form_id": "05000907|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Weapon_ChampionsCudgel"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000907|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Weapon_ChampionsCudgel"
+  },
+  {
+    "original": "Bloodskal Blade",
+    "string": "血颅刃",
+    "status": "TranslationComplete",
+    "form_id": "0500090C|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Weapon_BloodskalBlade"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "0500090C|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Weapon_BloodskalBlade"
+  },
+  {
+    "original": "Glass Bow of the Stag Prince",
+    "string": "鹿王的玻璃弓",
+    "status": "TranslationComplete",
+    "form_id": "05000912|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Weapon_GlassBowoftheStagPrince"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000912|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Weapon_GlassBowoftheStagPrince"
+  },
+  {
+    "original": "Hoarfrost",
+    "string": "白霜",
+    "status": "TranslationComplete",
+    "form_id": "05000914|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Weapon_Hoarfrost"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000914|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Weapon_Hoarfrost"
+  },
+  {
+    "original": "Miraak's Staff",
+    "string": "米拉克之杖",
+    "status": "TranslationComplete",
+    "form_id": "05000919|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Weapon_MiraaksStaff"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000919|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Weapon_MiraaksStaff"
+  },
+  {
+    "original": "Miraak's Sword",
+    "string": "米拉克之剑",
+    "status": "TranslationComplete",
+    "form_id": "05000921|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Weapon_MiraaksSword"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000921|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Weapon_MiraaksSword"
+  },
+  {
+    "original": "Zahkriisos",
+    "string": "扎克利索斯",
+    "status": "TranslationComplete",
+    "form_id": "05000925|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_DPMask_Zahkriisos"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000925|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_DPMask_Zahkriisos"
+  },
+  {
+    "original": "Shield of Ysgramor",
+    "string": "伊斯格拉默之盾",
+    "status": "TranslationComplete",
+    "form_id": "05000932|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Shield_ShieldofYsgramor"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000932|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Shield_ShieldofYsgramor"
+  },
+  {
+    "original": "Wuuthrad",
+    "string": "巫斯拉德",
+    "status": "TranslationComplete",
+    "form_id": "05000948|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Weapon_Wuuthrad"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000948|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Weapon_Wuuthrad"
+  },
+  {
+    "original": "Spellbreaker",
+    "string": "破法者",
+    "status": "TranslationComplete",
+    "form_id": "0500095E|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Shield_Spellbreaker"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "0500095E|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Shield_Spellbreaker"
+  },
+  {
+    "original": "Aetherial Shield",
+    "string": "神光盾牌",
+    "status": "TranslationComplete",
+    "form_id": "05000972|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Shield_AetherialShield"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000972|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Shield_AetherialShield"
+  },
+  {
+    "original": "Initiate's Ewer",
+    "string": "新人之壶",
+    "status": "TranslationComplete",
+    "form_id": "05000974|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Misc_InitiatesEwer"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000974|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Misc_InitiatesEwer"
+  },
+  {
+    "original": "Targe of the Blooded",
+    "string": "染血圆盾",
+    "status": "TranslationComplete",
+    "form_id": "05000DEF|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Shield_TargeOfTheBlooded"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000DEF|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Shield_TargeOfTheBlooded"
+  },
+  {
+    "original": "Ebony Blade",
+    "string": "黑檀刃",
+    "status": "TranslationComplete",
+    "form_id": "05000E09|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Weapon_EbonyBlade"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000E09|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Weapon_EbonyBlade"
+  },
+  {
+    "original": "Rueful Axe",
+    "string": "悔恨之斧",
+    "status": "TranslationComplete",
+    "form_id": "05000E0C|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Weapon_RuefulAxe"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000E0C|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Weapon_RuefulAxe"
+  },
+  {
+    "original": "Volendrung",
+    "string": "沃伦卓朗",
+    "status": "TranslationComplete",
+    "form_id": "05000E0E|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Weapon_Volendrung"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000E0E|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Weapon_Volendrung"
+  },
+  {
+    "original": "Mace of Molag Bal",
+    "string": "莫拉格·巴尔钉锤",
+    "status": "TranslationComplete",
+    "form_id": "05000E13|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Weapon_MaceOfMolagBal"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000E13|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Weapon_MaceOfMolagBal"
+  },
+  {
+    "original": "Dawnbreaker",
+    "string": "破晓者",
+    "status": "TranslationComplete",
+    "form_id": "05000E15|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Weapon_Dawnbreaker"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000E15|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Weapon_Dawnbreaker"
+  },
+  {
+    "original": "Dragonbane",
+    "string": "龙祸",
+    "status": "TranslationComplete",
+    "form_id": "05000E16|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Weapon_Dragonbane"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000E16|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Weapon_Dragonbane"
+  },
+  {
+    "original": "Torsten's Skull Key",
+    "string": "托斯滕的头骨钥匙",
+    "status": "TranslationComplete",
+    "form_id": "05000E76|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Misc_TorstensSkullKey"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000E76|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Misc_TorstensSkullKey"
+  },
+  {
+    "original": "Saerek's Skull Key",
+    "string": "萨瑞克的头骨钥匙",
+    "status": "TranslationComplete",
+    "form_id": "05000E79|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Misc_SaereksSkullKey"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000E79|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Misc_SaereksSkullKey"
+  },
+  {
+    "original": "Kolbjorn Skull",
+    "string": "寇泊琼颅骨",
+    "status": "TranslationComplete",
+    "form_id": "05000E7C|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Misc_KolbjornSkull"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "05000E7C|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Misc_KolbjornSkull"
+  },
+  {
+    "original": "Down",
+    "string": "向下",
+    "status": "TranslationComplete",
+    "form_id": "06000911|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HendraheimTnEDoorTriggerDown"
+  },
+  {
+    "original": "Climb",
+    "string": "攀爬",
+    "status": "TranslationComplete",
+    "form_id": "06000911|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HendraheimTnEDoorTriggerDown"
+  },
+  {
+    "original": "Up",
+    "string": "向上",
+    "status": "TranslationComplete",
+    "form_id": "06000912|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HendraheimTnEDoorTriggerUp"
+  },
+  {
+    "original": "Climb",
+    "string": "攀爬",
+    "status": "TranslationComplete",
+    "form_id": "06000912|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HendraheimTnEDoorTriggerUp"
+  },
+  {
+    "original": "Amethyst Claw, Left Half",
+    "string": "紫水晶龙爪，左半部",
+    "status": "TranslationComplete",
+    "form_id": "06000DBE|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Claw_AmethystLeft"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "06000DBE|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Claw_AmethystLeft"
+  },
+  {
+    "original": "Amethyst Claw, Right Half",
+    "string": "紫水晶龙爪，右半部",
+    "status": "TranslationComplete",
+    "form_id": "06000DBF|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Claw_AmethystRight"
+  },
+  {
+    "original": "Place",
+    "string": "放置",
+    "status": "TranslationComplete",
+    "form_id": "06000DBF|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "HenTE_ACTI_Claw_AmethystRight"
+  },
+  {
+    "original": "Warrior's Challenge",
+    "string": "战士的挑战",
+    "status": "TranslationComplete",
+    "form_id": "05000C4E|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "ccEEJSSE004_Note01"
+  },
+  {
+    "original": "<font face=\"$HandwrittenFont\">Long ago, my ancestors built a great hall on the mountainside, north of Bilegulch Mine. They called it Hendraheim, a warrior's home that was said to rival Sovngarde itself.\r\n\r\nAs the last of my clan, I wish to bequeath this home to a true and fellow warrior. I've heard you're a worthy fighter, but I would like you to prove it with your blade.\r\n\r\nShould you defeat me, you will be granted the right to purchase my hall from the steward of Markarth.\r\n\r\nEydvina Shield-Hearth",
+    "string": "<font face=\"$HandwrittenFont\">很久以前，我的先祖在这座山坡上建造了一座宏伟的厅堂，位于胆汁峡谷矿场以北。他们称之为亨德拉海姆——战士的家园，据说足以与松加德本身媲美。\r\n\r\n作为我氏族的最后一人，我希望把这处家园遗赠给一位真正的战士，一位同道中人。我听说你是位值得尊敬的战士，但我想请你用剑来证明。\r\n\r\n若你能击败我，便可获得从马卡斯城总管处购买我这厅堂的权利。\r\n\r\n艾德维娜·盾炉",
+    "status": "TranslationComplete",
+    "form_id": "05000C4E|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "ccEEJSSE004_Note01"
+  },
+  {
+    "original": "Eydvina's Proof of Worth",
+    "string": "艾德维娜的价值证明",
+    "status": "TranslationComplete",
+    "form_id": "05000DF1|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "ccEEJSSE004_Note02"
+  },
+  {
+    "original": "<font face=\"$HandwrittenFont\">\r\nThe person holding this note is hereby granted the right to purchase my old home, Hendraheim.\r\n\r\n\"When the world was young, things were simpler.\r\n\r\nIt was us or them. We fought to survive, and in death we found glory. \r\n\r\nNow we fight our own Shield-Sisters and Brothers, for banners that change with the wind.\r\n\r\nWhen I killed Hjarek on the battlefield, I vowed not to take up arms again. I found honor in this choice, but shame in its consequence.\r\n\r\nThe bards do not sing tales of those who die in their homes, slain by time. If I am to see him again, I must stand eye to eye with Tsun on the Whalebone Bridge, and earn my place in the Hall of Valor.\r\n\r\nI miss you, brother. Wait for me in Sovngarde.\"",
+    "string": "<font face=\"$HandwrittenFont\">\r\n持有此字据者，特此获准购买我的旧宅亨德拉海姆。\r\n\r\n“当世界尚年轻时，一切更简单。\r\n\r\n那时不是我们，就是他们。我们为生存而战，并在死亡中寻得荣耀。\r\n\r\n如今我们却为了随风而变的旗帜，与自己人盾姐妹与盾兄弟厮杀。\r\n\r\n当我在战场上杀死雅雷克后，我发誓不再拿起武器。我从这一选择中找到了荣誉，却也为其后果感到羞愧。\r\n\r\n吟游诗人不会歌颂那些在家中老死的人。若我要再见到他，我必须与苏恩在鲸骨桥前对视，并赢得我在勇士大厅的一席之地。\r\n\r\n我想你，兄弟。在松加德等我。”",
+    "status": "TranslationComplete",
+    "form_id": "05000DF1|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "ccEEJSSE004_Note02"
+  },
+  {
+    "original": "Warrior's Challenge",
+    "string": "战士的挑战",
+    "status": "TranslationComplete",
+    "form_id": "05000DF2|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "ccEEJSSE004_Note01b"
+  },
+  {
+    "original": "<font face=\"$HandwrittenFont\">Long ago, my ancestors built a great hall on the mountainside, north of Bilegulch Mine. They called it Hendraheim, a warrior's home that was said to rival Sovngarde itself.\r\n\r\nAs the last of my clan, I wish to bequeath this home to a true warrior, and a fellow warrior. I've heard you're a worthy fighter, but I would like you to prove it with your blade.\r\n\r\nShould you can defeat, you will be granted the right to purchase my hall from the steward of Markarth.\r\n\r\nEydvina Shield-Hearth",
+    "string": "<font face=\"$HandwrittenFont\">很久以前，我的先祖在这座山坡上建造了一座宏伟的厅堂，位于胆汁峡谷矿场以北。他们称之为亨德拉海姆——战士的家园，据说足以与松加德本身媲美。\r\n\r\n作为我氏族的最后一人，我希望把这处家园遗赠给一位真正的战士。我听说你是位值得尊敬的战士，但我想请你用剑来证明。\r\n\r\n若你能击败我，便可获得从马卡斯城总管处购买我这厅堂的权利。\r\n\r\n艾德维娜·盾炉",
+    "status": "TranslationComplete",
+    "form_id": "05000DF2|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "ccEEJSSE004_Note01b"
+  },
+  {
+    "original": "Ownership Deed - Hendraheim",
+    "string": "所有权契据 - 亨德拉海姆",
+    "status": "TranslationComplete",
+    "form_id": "06000849|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "ccEEJSSE004_Deed"
+  },
+  {
+    "original": "<font face=\"$HandwrittenFont\" size=\"18\">\r\nIgmund, Jarl of Markarth, to <Alias=Player>, grant of the steading of Hendraheim, south of Markarth.\r\nWitnessed by Raerek, Steward to Jarl Igmund, <Global.Day=GameDaysPassed> <Global.MonthWord=GameDaysPassed>, <Global.Year=GameDaysPassed>",
+    "string": "<font face=\"$HandwrittenFont\" size=\"18\">\r\n马卡斯城雅尔依格蒙德授予 <Alias=Player> 亨德拉海姆的田产，位于马卡斯城以南。\r\n由雅尔依格蒙德的总管拉瑞克见证，<Global.Day=GameDaysPassed> <Global.MonthWord=GameDaysPassed>，<Global.Year=GameDaysPassed>",
+    "status": "TranslationComplete",
+    "form_id": "06000849|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "ccEEJSSE004_Deed"
+  },
+  {
+    "original": "Ownership Deed - Hendraheim",
+    "string": "所有权契据 - 亨德拉海姆",
+    "status": "TranslationComplete",
+    "form_id": "06000DBC|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "ccEEJSSE004_DeedSons"
+  },
+  {
+    "original": "<font face=\"$HandwrittenFont\" size=\"18\">\r\nThongvor Silver-Blood, Jarl of Markarth, to <Alias=Player>, grant of the steading of Hendraheim, south of Markarth.\r\nWitnessed by Reburrus Quintilius, Steward to Jarl Thongvor Silver-Blood, <Global.Day=GameDaysPassed> <Global.MonthWord=GameDaysPassed>, <Global.Year=GameDaysPassed>",
+    "string": "<font face=\"$HandwrittenFont\" size=\"18\">\r\n马卡斯城雅尔松瓦·银血授予 <Alias=Player> 亨德拉海姆的田产，位于马卡斯城以南。\r\n由雅尔松瓦·银血的总管雷贝鲁斯·昆提留斯见证，<Global.Day=GameDaysPassed> <Global.MonthWord=GameDaysPassed>，<Global.Year=GameDaysPassed>",
+    "status": "TranslationComplete",
+    "form_id": "06000DBC|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "ccEEJSSE004_DeedSons"
+  },
+  {
+    "original": "Chest",
+    "string": "箱子",
+    "status": "TranslationComplete",
+    "form_id": "06000C1B|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "CONT FULL",
+    "index": null,
+    "editor_id": "MerchantHendraheimTnEBartenderChest"
+  },
+  {
+    "original": "Gallery Display: Hoarfrost",
+    "string": "陈列展示：白霜",
+    "status": "TranslationComplete",
+    "form_id": "06000E79|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Weapon_Hoarfrost"
+  },
+  {
+    "original": "Oven",
+    "string": "炉子",
+    "status": "TranslationComplete",
+    "form_id": "06000873|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_Misc_Oven"
+  },
+  {
+    "original": "Tanning Rack",
+    "string": "制皮架",
+    "status": "TranslationComplete",
+    "form_id": "06000874|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_Misc_TanningRack"
+  },
+  {
+    "original": "Grindstone",
+    "string": "磨刀石",
+    "status": "TranslationComplete",
+    "form_id": "06000875|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_Misc_Grindstone"
+  },
+  {
+    "original": "Armorer Workbench",
+    "string": "军械库工作台",
+    "status": "TranslationComplete",
+    "form_id": "06000876|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_Misc_ArmorWorkbench"
+  },
+  {
+    "original": "Smelter",
+    "string": "熔炉",
+    "status": "TranslationComplete",
+    "form_id": "06000877|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_Misc_Smelter"
+  },
+  {
+    "original": "Blacksmith's Forge",
+    "string": "锻造熔炉",
+    "status": "TranslationComplete",
+    "form_id": "06000878|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_Misc_Forge"
+  },
+  {
+    "original": "Woodchopping Block",
+    "string": "劈柴墩",
+    "status": "TranslationComplete",
+    "form_id": "06000879|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_Misc_WoodchoppingBlock"
+  },
+  {
+    "original": "Alchemy Lab",
+    "string": "炼金台",
+    "status": "TranslationComplete",
+    "form_id": "0600087A|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_Misc_Alch"
+  },
+  {
+    "original": "Arcane Enchanter",
+    "string": "奥术附魔台",
+    "status": "TranslationComplete",
+    "form_id": "0600087B|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_Misc_Ench"
+  },
+  {
+    "original": "Garden",
+    "string": "花园",
+    "status": "TranslationComplete",
+    "form_id": "060009B5|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_Misc_Garden"
+  },
+  {
+    "original": "Animal Pen",
+    "string": "畜栏",
+    "status": "TranslationComplete",
+    "form_id": "060009B6|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_Misc_AnimalPen"
+  },
+  {
+    "original": "Apiary",
+    "string": "蜂房",
+    "status": "TranslationComplete",
+    "form_id": "060009B7|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_Misc_Apiary"
+  },
+  {
+    "original": "Churn",
+    "string": "搅乳器",
+    "status": "TranslationComplete",
+    "form_id": "060009B8|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_Misc_Churn"
+  },
+  {
+    "original": "Gallery Display: Aetherial Shield",
+    "string": "陈列展示：神光盾牌",
+    "status": "TranslationComplete",
+    "form_id": "06000E58|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Shield_AetherialShield"
+  },
+  {
+    "original": "Gallery Display: Ahzidal",
+    "string": "陈列展示：阿兹达尔",
+    "status": "TranslationComplete",
+    "form_id": "06000E59|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_DPMask_Ahzidal"
+  },
+  {
+    "original": "Gallery Display: Amethyst Dragon Claw, Left Half",
+    "string": "陈列展示：紫水晶龙爪·左半",
+    "status": "TranslationComplete",
+    "form_id": "06000E5A|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Claw_AmethystLeft"
+  },
+  {
+    "original": "Gallery Display: Amethyst Dragon Claw, Right Half",
+    "string": "陈列展示：紫水晶龙爪·右半",
+    "status": "TranslationComplete",
+    "form_id": "06000E5B|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Claw_AmethystRight"
+  },
+  {
+    "original": "Gallery Display: Amethyst Paragon",
+    "string": "陈列展示：紫水晶圣石",
+    "status": "TranslationComplete",
+    "form_id": "06000E5C|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Paragon_Amethyst"
+  },
+  {
+    "original": "Gallery Display: Auriel's Bow",
+    "string": "陈列展示：奥瑞艾尔之弓",
+    "status": "TranslationComplete",
+    "form_id": "06000E5D|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Weapon_AurielsBow"
+  },
+  {
+    "original": "Gallery Display: Auriel's Shield",
+    "string": "陈列展示：奥瑞艾尔之盾",
+    "status": "TranslationComplete",
+    "form_id": "06000E5E|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Shield_AurielsShield"
+  },
+  {
+    "original": "Gallery Display: Bee in a Jar ",
+    "string": "陈列展示：罐中蜜蜂",
+    "status": "TranslationComplete",
+    "form_id": "06000E5F|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Jar_Bee"
+  },
+  {
+    "original": "Gallery Display: Bloodscythe",
+    "string": "陈列展示：血镰",
+    "status": "TranslationComplete",
+    "form_id": "06000E60|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Weapon_Bloodscythe"
+  },
+  {
+    "original": "Gallery Display: Bloodskal Blade",
+    "string": "陈列展示：血颅刃",
+    "status": "TranslationComplete",
+    "form_id": "06000E61|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Weapon_BloodskalBlade"
+  },
+  {
+    "original": "Gallery Display: Butterfly in a Jar ",
+    "string": "陈列展示：罐中蝴蝶",
+    "status": "TranslationComplete",
+    "form_id": "06000E62|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Jar_Butterfly"
+  },
+  {
+    "original": "Gallery Display: Champion's Cudgel",
+    "string": "陈列展示：勇士棒锤",
+    "status": "TranslationComplete",
+    "form_id": "06000E63|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Weapon_ChampionsCudgel"
+  },
+  {
+    "original": "Gallery Display: Coral Dragon Claw",
+    "string": "陈列展示：珊瑚龙爪",
+    "status": "TranslationComplete",
+    "form_id": "06000E64|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Claw_Coral"
+  },
+  {
+    "original": "Gallery Display: Dawnbreaker",
+    "string": "陈列展示：破晓者",
+    "status": "TranslationComplete",
+    "form_id": "06000E65|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Weapon_Dawnbreaker"
+  },
+  {
+    "original": "Gallery Display: Dawnguard Rune Axe",
+    "string": "陈列展示：黎明守卫符文斧",
+    "status": "TranslationComplete",
+    "form_id": "06000E66|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Weapon_DawnguardRuneAxe"
+  },
+  {
+    "original": "Gallery Display: Dawnguard Rune Hammer",
+    "string": "陈列展示：黎明守卫符文锤",
+    "status": "TranslationComplete",
+    "form_id": "06000E67|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Weapon_DawnguardRuneHammer"
+  },
+  {
+    "original": "Gallery Display: Dawnguard Rune Shield",
+    "string": "陈列展示：黎明守卫符文盾",
+    "status": "TranslationComplete",
+    "form_id": "06000E68|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Shield_DawnguardRuneShield"
+  },
+  {
+    "original": "Gallery Display: Diamond Dragon Claw",
+    "string": "陈列展示：钻石龙爪",
+    "status": "TranslationComplete",
+    "form_id": "06000E69|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Claw_Diamond"
+  },
+  {
+    "original": "Gallery Display: Diamond Paragon",
+    "string": "陈列展示：钻石圣石",
+    "status": "TranslationComplete",
+    "form_id": "06000E6A|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Paragon_Diamond"
+  },
+  {
+    "original": "Gallery Display: Display Cases (4)",
+    "string": "陈列展示：展示柜（4）",
+    "status": "TranslationComplete",
+    "form_id": "06000E6B|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Generic_DisplayCases"
+  },
+  {
+    "original": "Gallery Display: Dragonbane",
+    "string": "陈列展示：龙祸",
+    "status": "TranslationComplete",
+    "form_id": "06000E6C|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Weapon_Dragonbane"
+  },
+  {
+    "original": "Gallery Display: Dragonfly in a Jar ",
+    "string": "陈列展示：罐中蜻蜓",
+    "status": "TranslationComplete",
+    "form_id": "06000E6D|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Jar_Dragonfly"
+  },
+  {
+    "original": "Gallery Display: Dukaan",
+    "string": "陈列展示：杜凯恩",
+    "status": "TranslationComplete",
+    "form_id": "06000E6E|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_DPMask_Dukaan"
+  },
+  {
+    "original": "Gallery Display: Dwarven Black Bow of Fate",
+    "string": "陈列展示：矮人命运黑弓",
+    "status": "TranslationComplete",
+    "form_id": "06000E6F|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Weapon_DwarvenBBowFate"
+  },
+  {
+    "original": "Gallery Display: Ebony Blade",
+    "string": "陈列展示：黑檀刃",
+    "status": "TranslationComplete",
+    "form_id": "06000E70|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Weapon_EbonyBlade"
+  },
+  {
+    "original": "Gallery Display: Ebony Dragon Claw",
+    "string": "陈列展示：黑檀龙爪",
+    "status": "TranslationComplete",
+    "form_id": "06000E71|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Claw_Ebony"
+  },
+  {
+    "original": "Gallery Display: Emerald Dragon Claw",
+    "string": "陈列展示：绿宝石龙爪",
+    "status": "TranslationComplete",
+    "form_id": "06000E72|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Claw_Emerald"
+  },
+  {
+    "original": "Gallery Display: Emerald Paragon",
+    "string": "陈列展示：绿宝石圣石",
+    "status": "TranslationComplete",
+    "form_id": "06000E73|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Paragon_Emerald"
+  },
+  {
+    "original": "Gallery Display: Glass Bow of the Stag Prince",
+    "string": "陈列展示：鹿王的玻璃弓",
+    "status": "TranslationComplete",
+    "form_id": "06000E74|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Weapon_GlassBowStagPrince"
+  },
+  {
+    "original": "Gallery Display: Glass Dragon Claw",
+    "string": "陈列展示：玻璃龙爪",
+    "status": "TranslationComplete",
+    "form_id": "06000E75|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Claw_Glass"
+  },
+  {
+    "original": "Gallery Display: Golden Dragon Claw",
+    "string": "陈列展示：黄金龙爪",
+    "status": "TranslationComplete",
+    "form_id": "06000E76|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Claw_Golden"
+  },
+  {
+    "original": "Gallery Display: Harkon's Sword",
+    "string": "陈列展示：哈孔之剑",
+    "status": "TranslationComplete",
+    "form_id": "06000E77|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Weapon_HarkonsSword"
+  },
+  {
+    "original": "Gallery Display: Hevnoraak",
+    "string": "陈列展示：赫诺拉克",
+    "status": "TranslationComplete",
+    "form_id": "06000E78|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_DPMask_Hevnoraak"
+  },
+  {
+    "original": "Clean and Renovate: Basement to Gallery",
+    "string": "清理并翻新：地下室改为陈列室",
+    "status": "TranslationComplete",
+    "form_id": "06000E9E|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Renovate"
+  },
+  {
+    "original": "Gallery Display: Initiate's Ewer",
+    "string": "陈列展示：新人之壶",
+    "status": "TranslationComplete",
+    "form_id": "06000E7A|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Misc_InitiatesEwer"
+  },
+  {
+    "original": "Gallery Display: Iron Dragon Claw",
+    "string": "陈列展示：铁制龙爪",
+    "status": "TranslationComplete",
+    "form_id": "06000E7B|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Claw_Iron"
+  },
+  {
+    "original": "Gallery Display: Ivory Dragon Claw",
+    "string": "陈列展示：象牙龙爪",
+    "status": "TranslationComplete",
+    "form_id": "06000E7C|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Claw_Ivory"
+  },
+  {
+    "original": "Gallery Display: Kolbjorn Skull",
+    "string": "陈列展示：寇泊琼颅骨",
+    "status": "TranslationComplete",
+    "form_id": "06000E7D|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Misc_KolbjornSkull"
+  },
+  {
+    "original": "Gallery Display: Konahrik",
+    "string": "陈列展示：科纳瑞克",
+    "status": "TranslationComplete",
+    "form_id": "06000E7E|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_DPMask_Konahrik"
+  },
+  {
+    "original": "Gallery Display: Krosis",
+    "string": "陈列展示：科洛西斯",
+    "status": "TranslationComplete",
+    "form_id": "06000E7F|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_DPMask_Krosis"
+  },
+  {
+    "original": "Gallery Display: Mace of Molag Bal",
+    "string": "陈列展示：莫拉格·巴尔钉锤",
+    "status": "TranslationComplete",
+    "form_id": "06000E80|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Weapon_MaceOfMolagBal"
+  },
+  {
+    "original": "Gallery Display: Mannequins (12)",
+    "string": "陈列展示：假人（12）",
+    "status": "TranslationComplete",
+    "form_id": "06000E81|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Generic_Mannequins"
+  },
+  {
+    "original": "Gallery Display: Miraak",
+    "string": "陈列展示：米拉克",
+    "status": "TranslationComplete",
+    "form_id": "06000E82|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_DPMask_Miraak"
+  },
+  {
+    "original": "Gallery Display: Miraak's Staff",
+    "string": "陈列展示：米拉克之杖",
+    "status": "TranslationComplete",
+    "form_id": "06000E83|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Weapon_MiraaksStaff"
+  },
+  {
+    "original": "Gallery Display: Miraak's Sword",
+    "string": "陈列展示：米拉克之剑",
+    "status": "TranslationComplete",
+    "form_id": "06000E84|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Weapon_MiraaksSword"
+  },
+  {
+    "original": "Gallery Display: Morokei",
+    "string": "陈列展示：摩洛克伊",
+    "status": "TranslationComplete",
+    "form_id": "06000E85|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_DPMask_Morokei"
+  },
+  {
+    "original": "Gallery Display: Moth in a Jar ",
+    "string": "陈列展示：罐中蛾",
+    "status": "TranslationComplete",
+    "form_id": "06000E86|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Jar_Moth"
+  },
+  {
+    "original": "Gallery Display: Nahkriin",
+    "string": "陈列展示：纳克林",
+    "status": "TranslationComplete",
+    "form_id": "06000E87|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_DPMask_Nahkriin"
+  },
+  {
+    "original": "Gallery Display: Otar",
+    "string": "陈列展示：奥塔",
+    "status": "TranslationComplete",
+    "form_id": "06000E88|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_DPMask_Otar"
+  },
+  {
+    "original": "Gallery Display: Rahgot",
+    "string": "陈列展示：拉格特",
+    "status": "TranslationComplete",
+    "form_id": "06000E89|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_DPMask_Rahgot"
+  },
+  {
+    "original": "Gallery Display: Ruby Dragon Claw",
+    "string": "陈列展示：红宝石龙爪",
+    "status": "TranslationComplete",
+    "form_id": "06000E8A|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Claw_Ruby"
+  },
+  {
+    "original": "Gallery Display: Ruby Paragon",
+    "string": "陈列展示：红宝石圣石",
+    "status": "TranslationComplete",
+    "form_id": "06000E8B|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Paragon_Ruby"
+  },
+  {
+    "original": "Gallery Display: Rueful Axe",
+    "string": "陈列展示：悔恨之斧",
+    "status": "TranslationComplete",
+    "form_id": "06000E8C|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Weapon_RuefulAxe"
+  },
+  {
+    "original": "Gallery Display: Saerek's Skull Key",
+    "string": "陈列展示：萨瑞克的头骨钥匙",
+    "status": "TranslationComplete",
+    "form_id": "06000E8D|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Misc_SaereksSkullKey"
+  },
+  {
+    "original": "Gallery Display: Sapphire Dragon Claw",
+    "string": "陈列展示：蓝宝石龙爪",
+    "status": "TranslationComplete",
+    "form_id": "06000E8E|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Claw_Sapphire"
+  },
+  {
+    "original": "Gallery Display: Sapphire Paragon",
+    "string": "陈列展示：蓝宝石圣石",
+    "status": "TranslationComplete",
+    "form_id": "06000E8F|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Paragon_Sapphire"
+  },
+  {
+    "original": "Gallery Display: Shield of Ysgramor",
+    "string": "陈列展示：伊斯格拉默之盾",
+    "status": "TranslationComplete",
+    "form_id": "06000E90|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Shield_ShieldYsgramor"
+  },
+  {
+    "original": "Gallery Display: Soulrender",
+    "string": "陈列展示：魂引",
+    "status": "TranslationComplete",
+    "form_id": "06000E91|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Weapon_Soulrender"
+  },
+  {
+    "original": "Gallery Display: Spellbreaker",
+    "string": "陈列展示：破法者",
+    "status": "TranslationComplete",
+    "form_id": "06000E92|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Shield_Spellbreaker"
+  },
+  {
+    "original": "Gallery Display: Targe of the Blooded",
+    "string": "陈列展示：染血圆盾",
+    "status": "TranslationComplete",
+    "form_id": "06000E93|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Shield_TargeBlooded"
+  },
+  {
+    "original": "Gallery Display: Torchbug in a Jar",
+    "string": "陈列展示：罐中萤火虫",
+    "status": "TranslationComplete",
+    "form_id": "06000E94|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Jar_Torchbug"
+  },
+  {
+    "original": "Gallery Display: Torsten's Skull Key",
+    "string": "陈列展示：托斯滕的头骨钥匙",
+    "status": "TranslationComplete",
+    "form_id": "06000E95|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Misc_TorstensSkullKey"
+  },
+  {
+    "original": "Gallery Display: Vokun",
+    "string": "陈列展示：沃坤",
+    "status": "TranslationComplete",
+    "form_id": "06000E96|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_DPMask_Vokun"
+  },
+  {
+    "original": "Gallery Display: Volendrung",
+    "string": "陈列展示：沃伦卓朗",
+    "status": "TranslationComplete",
+    "form_id": "06000E97|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Weapon_Volendrung"
+  },
+  {
+    "original": "Gallery Display: Volsung",
+    "string": "陈列展示：沃尔松格",
+    "status": "TranslationComplete",
+    "form_id": "06000E98|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_DPMask_Volsung"
+  },
+  {
+    "original": "Gallery Display: Generic Weapon Plaques (7)",
+    "string": "陈列展示：通用武器挂板（7）",
+    "status": "TranslationComplete",
+    "form_id": "06000E99|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Generic_WeaponPlaques"
+  },
+  {
+    "original": "Gallery Display: Generic Weapon Racks (10)",
+    "string": "陈列展示：通用武器架（10）",
+    "status": "TranslationComplete",
+    "form_id": "06000E9A|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Generic_WeaponRacks"
+  },
+  {
+    "original": "Gallery Display: Wooden Mask",
+    "string": "陈列展示：木制面具",
+    "status": "TranslationComplete",
+    "form_id": "06000E9B|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_DPMask_Wooden"
+  },
+  {
+    "original": "Gallery Display: Wuuthrad",
+    "string": "陈列展示：巫斯拉德",
+    "status": "TranslationComplete",
+    "form_id": "06000E9C|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_Weapon_Wuuthrad"
+  },
+  {
+    "original": "Gallery Display: Zahkriisos",
+    "string": "陈列展示：扎克利索斯",
+    "status": "TranslationComplete",
+    "form_id": "06000E9D|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HenTE_MISC_Gallery_Display_DPMask_Zahkriisos"
+  },
+  {
+    "original": "Carpenter's Workbench",
+    "string": "木工台",
+    "status": "TranslationComplete",
+    "form_id": "06000871|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "FURN FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_CarpentersWorkbench"
+  },
+  {
+    "original": "Okan-Zei",
+    "string": "奥坎-泽",
+    "status": "TranslationComplete",
+    "form_id": "06000C21|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_Servant03_ArgonianMale"
+  },
+  {
+    "original": "Okan-Zei",
+    "string": "奥坎-泽",
+    "status": "TranslationComplete",
+    "form_id": "06000C21|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "NPC_ SHRT",
+    "index": null,
+    "editor_id": "HendraheimTnE_Servant03_ArgonianMale"
+  },
+  {
+    "original": "Pierre-Gilbert Duguette",
+    "string": "皮埃尔-吉尔伯特·迪盖特",
+    "status": "TranslationComplete",
+    "form_id": "060009B9|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "HendraheimTnEBard"
+  },
+  {
+    "original": "Pierre-Gilbert",
+    "string": "皮埃尔-吉尔伯特",
+    "status": "TranslationComplete",
+    "form_id": "060009B9|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "NPC_ SHRT",
+    "index": null,
+    "editor_id": "HendraheimTnEBard"
+  },
+  {
+    "original": "Hjorrig the Haggard",
+    "string": "憔悴者约里格",
+    "status": "TranslationComplete",
+    "form_id": "060009BA|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "HendraheimTnECarriageDriver"
+  },
+  {
+    "original": "Hjorrig",
+    "string": "约里格",
+    "status": "TranslationComplete",
+    "form_id": "060009BA|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "NPC_ SHRT",
+    "index": null,
+    "editor_id": "HendraheimTnECarriageDriver"
+  },
+  {
+    "original": "Horse",
+    "string": "马",
+    "status": "TranslationComplete",
+    "form_id": "060009BB|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "HendraheimTnEPlayerHorseSaddledGreyNoRespawn"
+  },
+  {
+    "original": "Marienne Fadette",
+    "string": "玛丽安·法黛特",
+    "status": "TranslationComplete",
+    "form_id": "06000C1F|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_Servant01_BretonFemale"
+  },
+  {
+    "original": "Marienne",
+    "string": "玛丽安",
+    "status": "TranslationComplete",
+    "form_id": "06000C1F|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "NPC_ SHRT",
+    "index": null,
+    "editor_id": "HendraheimTnE_Servant01_BretonFemale"
+  },
+  {
+    "original": "Idlod Nail-Spring",
+    "string": "伊德洛德·钉泉",
+    "status": "TranslationComplete",
+    "form_id": "06000C20|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_Servant02_NordFemale"
+  },
+  {
+    "original": "Idlod",
+    "string": "伊德洛德",
+    "status": "TranslationComplete",
+    "form_id": "06000C20|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "NPC_ SHRT",
+    "index": null,
+    "editor_id": "HendraheimTnE_Servant02_NordFemale"
+  },
+  {
+    "original": "Kemaal",
+    "string": "凯马尔",
+    "status": "TranslationComplete",
+    "form_id": "06000C22|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_Servant04_RedguardMale"
+  },
+  {
+    "original": "Kemaal",
+    "string": "凯马尔",
+    "status": "TranslationComplete",
+    "form_id": "06000C22|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "NPC_ SHRT",
+    "index": null,
+    "editor_id": "HendraheimTnE_Servant04_RedguardMale"
+  },
+  {
+    "original": "Eydvina Shield-Hearth",
+    "string": "艾德维娜·盾炉",
+    "status": "TranslationComplete",
+    "form_id": "05000C55|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "ccEEJSSE004_Warrior"
+  },
+  {
+    "original": "Eydvina",
+    "string": "艾德维娜",
+    "status": "TranslationComplete",
+    "form_id": "05000C55|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "NPC_ SHRT",
+    "index": null,
+    "editor_id": "ccEEJSSE004_Warrior"
+  },
+  {
+    "original": "Key to Hendraheim",
+    "string": "亨德拉海姆的钥匙",
+    "status": "TranslationComplete",
+    "form_id": "05000D9E|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "KEYM FULL",
+    "index": null,
+    "editor_id": "ccEEJSSE004_HendraheimKey"
+  },
+  {
+    "original": "Hendraheim Basement",
+    "string": "亨德拉海姆地下室",
+    "status": "TranslationComplete",
+    "form_id": "06000DC0|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "CELL FULL",
+    "index": null,
+    "editor_id": "ccEEJSSE004InteriorGallery"
+  },
+  {
+    "original": "Hendraheim",
+    "string": "亨德拉海姆",
+    "status": "TranslationComplete",
+    "form_id": "01002FD9|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "CELL FULL",
+    "index": null,
+    "editor_id": "ccEEJSSE004Interior01"
+  },
+  {
+    "original": "Skyrim",
+    "string": "天际",
+    "status": "TranslationComplete",
+    "form_id": "0000003C|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "WRLD FULL",
+    "index": null,
+    "editor_id": "Tamriel"
+  },
+  {
+    "original": "Hendraheim",
+    "string": "亨德拉海姆",
+    "status": "TranslationComplete",
+    "form_id": "05000AFF|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "REFR FULL",
+    "index": null,
+    "editor_id": "ccEEJSSE004_MapMarkerREF"
+  },
+  {
+    "original": "I'd like to hire your carriage.",
+    "string": "我想雇你的马车。",
+    "status": "TranslationComplete",
+    "form_id": "00017EEF|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "DialogueCarriageBranchTopic"
+  },
+  {
+    "original": "I'd like to buy some lumber.",
+    "string": "我想买些木材。",
+    "status": "TranslationComplete",
+    "form_id": "03002FF6|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "BYOHHouseBuildingBuyLumberTopic"
+  },
+  {
+    "original": "Stonehills.",
+    "string": "石山。",
+    "status": "TranslationComplete",
+    "form_id": "03007860|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "BYOHHouse1CarriageStonehills"
+  },
+  {
+    "original": "Shor's Stone.",
+    "string": "舒尔之石。",
+    "status": "TranslationComplete",
+    "form_id": "03007861|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "BYOHHouse1CarriageShorsStone"
+  },
+  {
+    "original": "Rorikstead.",
+    "string": "洛利克镇。",
+    "status": "TranslationComplete",
+    "form_id": "03007862|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "BYOHHouse1CarriageRorikstead"
+  },
+  {
+    "original": "Riverwood.",
+    "string": "河木镇。",
+    "status": "TranslationComplete",
+    "form_id": "03007863|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "BYOHHouse1CarriageRiverwood"
+  },
+  {
+    "original": "Old Hroldan.",
+    "string": "古霍尔丹。",
+    "status": "TranslationComplete",
+    "form_id": "03007864|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "BYOHHouse1CarriageOldHroldan"
+  },
+  {
+    "original": "Kynesgrove.",
+    "string": "凯娜之林。",
+    "status": "TranslationComplete",
+    "form_id": "03007865|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "BYOHHouse1CarriageKynesgrove"
+  },
+  {
+    "original": "Karthwasten.",
+    "string": "卡斯威斯腾。",
+    "status": "TranslationComplete",
+    "form_id": "03007866|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "BYOHHouse1CarriageKarthwasten"
+  },
+  {
+    "original": "Ivarstead.",
+    "string": "伊瓦尔镇。",
+    "status": "TranslationComplete",
+    "form_id": "03007867|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "BYOHHouse1CarriageIvarstead"
+  },
+  {
+    "original": "Winterhold.",
+    "string": "冬堡。",
+    "status": "TranslationComplete",
+    "form_id": "03007868|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "BYOHHouse1CarriageWinterhold"
+  },
+  {
+    "original": "Falkreath.",
+    "string": "佛克瑞斯。",
+    "status": "TranslationComplete",
+    "form_id": "03007869|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "BYOHHouse1CarriageFalkreath"
+  },
+  {
+    "original": "Windhelm.",
+    "string": "风舵城。",
+    "status": "TranslationComplete",
+    "form_id": "0300786A|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "BYOHHouse1CarriageWindhelm"
+  },
+  {
+    "original": "Riften.",
+    "string": "裂谷城。",
+    "status": "TranslationComplete",
+    "form_id": "0300786B|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "BYOHHouse1CarriageRiften"
+  },
+  {
+    "original": "Markarth.",
+    "string": "马卡斯。",
+    "status": "TranslationComplete",
+    "form_id": "0300786C|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "BYOHHouse1CarriageMarkarth"
+  },
+  {
+    "original": "Solitude.",
+    "string": "独孤城。",
+    "status": "TranslationComplete",
+    "form_id": "0300786D|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "BYOHHouse1CarriageSolitude"
+  },
+  {
+    "original": "Whiterun.",
+    "string": "白漫城。",
+    "status": "TranslationComplete",
+    "form_id": "0300786E|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "BYOHHouse1CarriageWhiterun"
+  },
+  {
+    "original": "Dragon Bridge.",
+    "string": "龙桥。",
+    "status": "TranslationComplete",
+    "form_id": "0300786F|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "BYOHHouse1CarriageDragonBridge"
+  },
+  {
+    "original": "Darkwater Crossing.",
+    "string": "暗水岔口。",
+    "status": "TranslationComplete",
+    "form_id": "03007870|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "BYOHHouse1CarriageDarkwaterCrossing"
+  },
+  {
+    "original": "Dawnstar.",
+    "string": "晨星。",
+    "status": "TranslationComplete",
+    "form_id": "03007871|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "BYOHHouse1CarriageDawnstar"
+  },
+  {
+    "original": "Morthal.",
+    "string": "莫萨尔。",
+    "status": "TranslationComplete",
+    "form_id": "03007872|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "BYOHHouse1CarriageMorthal"
+  },
+  {
+    "original": "I need a ride.",
+    "string": "我要搭马车。",
+    "status": "TranslationComplete",
+    "form_id": "03007873|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "BYOHHouseCarriageBranchTopic"
+  },
+  {
+    "original": "I received your letter.",
+    "string": "我收到你的信了。",
+    "status": "TranslationComplete",
+    "form_id": "05000C53|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "ccEEJSSE004_QuestTopic1Topic"
+  },
+  {
+    "original": "Oh, it's you. Good! Let's get this over with.",
+    "string": "“哦，是你啊。很好！那就快点了结吧。”",
+    "status": "TranslationComplete",
+    "form_id": "05000C54|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I've come to accept your challenge.",
+    "string": "我来接受你的挑战。",
+    "status": "TranslationComplete",
+    "form_id": "05000C57|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "ccEEJSSE004_QuestTopic2Topic"
+  },
+  {
+    "original": "Well now, is that so?",
+    "string": "“哦？真是这样吗？”",
+    "status": "TranslationComplete",
+    "form_id": "05000C72|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Alright, let's do this already!",
+    "string": "“好吧，那就动手吧！”",
+    "status": "TranslationComplete",
+    "form_id": "05000C72|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "INFO NAM1",
+    "index": 2,
+    "editor_id": ""
+  },
+  {
+    "original": "Are you the fool who challenged me?",
+    "string": "你就是那个向我挑战的傻瓜？",
+    "status": "TranslationComplete",
+    "form_id": "05000C60|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "ccEEJSSE004_QuestTopic3Topic"
+  },
+  {
+    "original": "Heh, very funny. I'll teach you to talk to me that way.",
+    "string": "“嘿，真有意思。我会教教你该怎么跟我说话。”",
+    "status": "TranslationComplete",
+    "form_id": "05000C58|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Your services as steward are no longer needed. You're dismissed.",
+    "string": "你的总管职务不再需要了。你被解雇了。",
+    "status": "TranslationComplete",
+    "form_id": "060000F5|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_DismissStewardTopic"
+  },
+  {
+    "original": "I've defeated Eydvina Shield-Hearth and earned the right to purchase Hendraheim.",
+    "string": "我已击败艾德维娜·盾炉，赢得了购买亨德拉海姆的权利。",
+    "status": "TranslationComplete",
+    "form_id": "0600084A|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "ccEEJSSE004_PurchaseTopic01"
+  },
+  {
+    "original": "Here's my offer. (<Global=cceejsse004_HousePrice> gold)",
+    "string": "这是我的报价。（<Global=cceejsse004_HousePrice> 金币）",
+    "status": "TranslationComplete",
+    "form_id": "0600084D|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "ccEEJSSE004_PurchaseTopic02"
+  },
+  {
+    "original": "On second thought, nevermind.",
+    "string": "算了，当我没说。",
+    "status": "TranslationComplete",
+    "form_id": "06000900|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_StewardUpgradeCancel"
+  },
+  {
+    "original": "I need a steward for Hendraheim. Are you interested?",
+    "string": "我需要一位总管来管理亨德拉海姆。你有兴趣吗？",
+    "status": "TranslationComplete",
+    "form_id": "06000A81|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_HireStewardTopic"
+  },
+  {
+    "original": "Hendraheim is your new home. You can stay here.",
+    "string": "亨德拉海姆就是你的新家了。你可以留在这里。",
+    "status": "TranslationComplete",
+    "form_id": "06000A82|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_FollowerHomeTopic"
+  },
+  {
+    "original": "I'm sorry, but you can't stay here any longer.",
+    "string": "抱歉，你不能再留在这里了。",
+    "status": "TranslationComplete",
+    "form_id": "06000A83|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_FollowerHomeAwayTopic"
+  },
+  {
+    "original": "Goat. (<Global=HendraheimTnECostGoat> gold)",
+    "string": "山羊。（<Global=HendraheimTnECostGoat> 金币）",
+    "status": "TranslationComplete",
+    "form_id": "06000A84|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_StewardUpgradeGoat"
+  },
+  {
+    "original": "Carriage. (<Global=BYOHHPCostCarriage> gold)",
+    "string": "马车。（<Global=BYOHHPCostCarriage>金币）",
+    "status": "TranslationComplete",
+    "form_id": "06000A85|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_StewardUpgradeCarriage"
+  },
+  {
+    "original": "Cow. (<Global=BYOHHPCostCow> gold)",
+    "string": "奶牛。（<Global=BYOHHPCostCow>金币）",
+    "status": "TranslationComplete",
+    "form_id": "06000A86|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_StewardUpgradeCow"
+  },
+  {
+    "original": "I'd like you to make some improvements to the house.",
+    "string": "我想让你帮忙给房子做些改进。",
+    "status": "TranslationComplete",
+    "form_id": "06000A87|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_StewardUpgradeTopic"
+  },
+  {
+    "original": "Horse. (<Global=HorseCost> gold)",
+    "string": "马。（<Global=HorseCost>金币）",
+    "status": "TranslationComplete",
+    "form_id": "06000A88|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_StewardUpgradeHorse"
+  },
+  {
+    "original": "Chicken. (<Global=BYOHHPCostChicken> gold)",
+    "string": "鸡。（<Global=BYOHHPCostChicken>金币）",
+    "status": "TranslationComplete",
+    "form_id": "06000A89|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_StewardUpgradeChicken"
+  },
+  {
+    "original": "Bard. (<Global=BYOHHPCostBard> gold)",
+    "string": "吟游诗人。（<Global=BYOHHPCostBard>金币）",
+    "status": "TranslationComplete",
+    "form_id": "06000A8A|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_StewardUpgradeBard"
+  },
+  {
+    "original": "Flute.",
+    "string": "长笛。",
+    "status": "TranslationComplete",
+    "form_id": "06000A8B|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_BardSwitchInstrumentFlute"
+  },
+  {
+    "original": "You're a connoisseur, indeed. Not many appreciate the subtle beauty of the flute.",
+    "string": "您可真是个行家。很少有人懂得长笛的微妙之美的。",
+    "status": "TranslationComplete",
+    "form_id": "06000C0C|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Drum.",
+    "string": "鼓。",
+    "status": "TranslationComplete",
+    "form_id": "06000A8C|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_BardSwitchInstrumentDrum"
+  },
+  {
+    "original": "Sit back and enjoy some classical drumming.",
+    "string": "请坐，享受些经典的鼓乐吧。",
+    "status": "TranslationComplete",
+    "form_id": "06000C0B|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Lute.",
+    "string": "鲁特琴。",
+    "status": "TranslationComplete",
+    "form_id": "06000A8D|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_BardSwitchInstrumentLute"
+  },
+  {
+    "original": "The most elegant of instruments. The pinnacle of the bardic art.",
+    "string": "最优雅的乐器。吟游诗人艺术的巅峰。",
+    "status": "TranslationComplete",
+    "form_id": "06000C0D|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I'd like you to play a different instrument.",
+    "string": "你能不能换个乐器演奏。",
+    "status": "TranslationComplete",
+    "form_id": "06000A8E|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_BardSwitchInstrument"
+  },
+  {
+    "original": "Certainly. I am trained in the three traditional bardic instruments: lute, drum, and flute. Which would you prefer?",
+    "string": "当然。我学过三种传统吟游乐器，鲁特琴、鼓、长笛。您喜欢哪种？",
+    "status": "TranslationComplete",
+    "form_id": "06000AD4|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I don't need your services anymore.",
+    "string": "我不再需要你的服务了。",
+    "status": "TranslationComplete",
+    "form_id": "06000A8F|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_BardDismissTopic"
+  },
+  {
+    "original": "I'm sorry to hear that. It was my honor to have you as a patron. Please let your Steward know if you want to hire me again.",
+    "string": "很遗憾听你这么说。能做你的赞助人曾是我的荣幸。若你想再雇我，请告知你的总管。",
+    "status": "TranslationComplete",
+    "form_id": "06000AD5|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Can you take a break?",
+    "string": "你能休息一下吗？",
+    "status": "TranslationComplete",
+    "form_id": "06000A90|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_BardTakeABreak"
+  },
+  {
+    "original": "Your wish is my command, as always.",
+    "string": "您之愿，我之命，一如既往。",
+    "status": "TranslationComplete",
+    "form_id": "06000AD6|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "How about some instrumental music?",
+    "string": "来点器乐怎么样？",
+    "status": "TranslationComplete",
+    "form_id": "06000A91|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_BardInstrumental"
+  },
+  {
+    "original": "It would be my pleasure.",
+    "string": "这是我的荣幸。",
+    "status": "TranslationComplete",
+    "form_id": "06000AD7|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I'd like to make a request.",
+    "string": "我有个要求。",
+    "status": "TranslationComplete",
+    "form_id": "06000A92|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_BardBranchTopic"
+  },
+  {
+    "original": "Of course, anything you like!",
+    "string": "好啊，随您吩咐！",
+    "status": "TranslationComplete",
+    "form_id": "06000AD8|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "No, never mind.",
+    "string": "想都不要想。",
+    "status": "TranslationComplete",
+    "form_id": "06000A93|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_BardRehireNeverMind"
+  },
+  {
+    "original": "Oh. Well then, I'd best be on my way.",
+    "string": "哦。那我还是走吧。",
+    "status": "TranslationComplete",
+    "form_id": "06000AD9|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I've changed my mind. I'd like you to stay.",
+    "string": "我改主意了。我希望你留下来。",
+    "status": "TranslationComplete",
+    "form_id": "06000A94|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_BardRehireYes"
+  },
+  {
+    "original": "Ah, excellent! We'll just call this a misunderstanding between friends. I've already forgotten it, myself.",
+    "string": "啊，太好了！我们就当是朋友之间的误会吧。我已经忘了。",
+    "status": "TranslationComplete",
+    "form_id": "06000ADA|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Of course, sir.",
+    "string": "当然，大人。",
+    "status": "TranslationComplete",
+    "form_id": "06000C0F|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": "HendarheimTnEBardOfCourseMale"
+  },
+  {
+    "original": "Of course, ma'am.",
+    "string": "当然，夫人。",
+    "status": "TranslationComplete",
+    "form_id": "06000C10|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": "HendarheimTnEBardOfCourseFemale"
+  },
+  {
+    "original": "Yes? Did you change your mind?",
+    "string": "怎么？你改主意了？",
+    "status": "TranslationComplete",
+    "form_id": "06000C11|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": "HendarheimTnEBardRehireBlocking"
+  },
+  {
+    "original": "Servant. (<Global=HendraheimTnECostServant> gold)",
+    "string": "仆人。（<Global=HendraheimTnECostServant> 金币）",
+    "status": "TranslationComplete",
+    "form_id": "06000C2E|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_StewardUpgradeServant"
+  },
+  {
+    "original": "I need some training in Alchemy.",
+    "string": "我需要一些炼金术训练。",
+    "status": "TranslationComplete",
+    "form_id": "06000C34|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_Training2H_Topic"
+  },
+  {
+    "original": "Hendraheim",
+    "string": "亨德拉海姆",
+    "status": "TranslationComplete",
+    "form_id": "05000C4F|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "ccEEJSSE004_Quest"
+  },
+  {
+    "original": "Couriers often deliver notices to travelers across Skyrim. If I head to a major hold, perhaps I will receive information that may concern me.",
+    "string": "信使经常在天际帮旅行者们传递消息。如果我去大领地，可能会收到信息。",
+    "status": "TranslationComplete",
+    "form_id": "05000C4F|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "QUST CNAM",
+    "index": 0,
+    "editor_id": "ccEEJSSE004_Quest"
+  },
+  {
+    "original": "Couriers often deliver notices to travelers across Skyrim. If I head to a major hold, perhaps I will receive information that may concern me.",
+    "string": "信使经常在天际帮旅行者们传递消息。如果我去大领地，可能会收到信息。",
+    "status": "TranslationComplete",
+    "form_id": "05000C4F|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "QUST CNAM",
+    "index": 1,
+    "editor_id": "ccEEJSSE004_Quest"
+  },
+  {
+    "original": "Couriers often deliver notices to travelers across Skyrim. I received one such letter and should read it to find out more.",
+    "string": "信使经常在天际帮旅行者们传递消息。我收到一封信，应该读一读，了解更多。",
+    "status": "TranslationComplete",
+    "form_id": "05000C4F|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "QUST CNAM",
+    "index": 2,
+    "editor_id": "ccEEJSSE004_Quest"
+  },
+  {
+    "original": "I received a letter regarding a warrior home nestled in the mountains north of Bilegulch Mine. The owner seems interested in bequeathing the home to me, but has first asked that I prove my worthiness in battle.",
+    "string": "我收到一封信，说在胆汁峡谷矿场北边的山上有个战士的家。主人似乎有兴趣将房子遗赠给我，但要求我先在战斗中证明自己的价值。",
+    "status": "TranslationComplete",
+    "form_id": "05000C4F|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "QUST CNAM",
+    "index": 3,
+    "editor_id": "ccEEJSSE004_Quest"
+  },
+  {
+    "original": "I received a letter regarding a warrior home nestled in the mountains north of Bilegulch Mine. I defeated the owner in combat, and collected proof that I've earned the right to purchase the home from the steward of Markarth.",
+    "string": "我收到一封信，提到一座坐落在胆汁峡谷矿场以北群山中的战士家园。我在战斗中击败了主人，并取得了证明，表明我已有权从马卡斯城总管处购买这座住宅。",
+    "status": "TranslationComplete",
+    "form_id": "05000C4F|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "QUST CNAM",
+    "index": 4,
+    "editor_id": "ccEEJSSE004_Quest"
+  },
+  {
+    "original": "I received a letter regarding a warrior home nestled in the mountains north of Bilegulch Mine. I defeated the owner in combat and bought the home from the steward of Markarth.",
+    "string": "我收到一封信，提到一座坐落在胆汁峡谷矿场以北群山中的战士家园。我在战斗中击败了主人，并从马卡斯城总管处买下了这座住宅。",
+    "status": "TranslationComplete",
+    "form_id": "05000C4F|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "QUST CNAM",
+    "index": 5,
+    "editor_id": "ccEEJSSE004_Quest"
+  },
+  {
+    "original": "I received a letter regarding Hendraheim, a warrior home nestled in the mountains north of Bilegulch Mine. After defeating the owner in combat, I bought the house from the steward in Markarth.",
+    "string": "我收到一封关于亨德拉海姆的信，那是一座坐落在胆汁峡谷矿场以北群山中的战士家园。在战斗中击败主人后，我从马卡斯城的总管处买下了这座住宅。",
+    "status": "TranslationComplete",
+    "form_id": "05000C4F|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "QUST CNAM",
+    "index": 6,
+    "editor_id": "ccEEJSSE004_Quest"
+  },
+  {
+    "original": "Await news from a courier",
+    "string": "等待信使的消息",
+    "status": "TranslationComplete",
+    "form_id": "05000C4F|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "QUST NNAM",
+    "index": 10,
+    "editor_id": "ccEEJSSE004_Quest"
+  },
+  {
+    "original": "Read the Warrior's Challenge",
+    "string": "阅读战士的挑战",
+    "status": "TranslationComplete",
+    "form_id": "05000C4F|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "QUST NNAM",
+    "index": 20,
+    "editor_id": "ccEEJSSE004_Quest"
+  },
+  {
+    "original": "Speak to the warrior at Hendraheim",
+    "string": "与亨德拉海姆的战士交谈",
+    "status": "TranslationComplete",
+    "form_id": "05000C4F|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "QUST NNAM",
+    "index": 30,
+    "editor_id": "ccEEJSSE004_Quest"
+  },
+  {
+    "original": "Prove your worth",
+    "string": "证明你的价值",
+    "status": "TranslationComplete",
+    "form_id": "05000C4F|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "QUST NNAM",
+    "index": 40,
+    "editor_id": "ccEEJSSE004_Quest"
+  },
+  {
+    "original": "Purchase Hendraheim",
+    "string": "购买亨德拉海姆",
+    "status": "TranslationComplete",
+    "form_id": "05000C4F|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "QUST NNAM",
+    "index": 50,
+    "editor_id": "ccEEJSSE004_Quest"
+  },
+  {
+    "original": "Enter Hendraheim",
+    "string": "进入亨德拉海姆",
+    "status": "TranslationComplete",
+    "form_id": "05000C4F|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "QUST NNAM",
+    "index": 60,
+    "editor_id": "ccEEJSSE004_Quest"
+  },
+  {
+    "original": "HendraheimTnE_ManageQuest",
+    "string": "HendraheimTnE_ManageQuest",
+    "status": "TranslationComplete",
+    "form_id": "06000A78|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_ManageQuest"
+  },
+  {
+    "original": "HendraheimTnE_FollowersQuest",
+    "string": "HendraheimTnE_FollowersQuest",
+    "status": "TranslationComplete",
+    "form_id": "06000A79|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_FollowersQuest"
+  },
+  {
+    "original": "HenTE_Quest_Cheat",
+    "string": "HenTE_Quest_Cheat",
+    "status": "TranslationComplete",
+    "form_id": "06000E9F|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "HenTE_Quest_Cheat"
+  },
+  {
+    "original": "HenTE_Quest_DisplayAliases",
+    "string": "HenTE_Quest_DisplayAliases",
+    "status": "TranslationComplete",
+    "form_id": "06000EA0|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "HenTE_Quest_DisplayAliases"
+  },
+  {
+    "original": "Hendraheim",
+    "string": "亨德拉海姆",
+    "status": "TranslationComplete",
+    "form_id": "05000C5C|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "LCTN FULL",
+    "index": null,
+    "editor_id": "ccEEJSSE004_WarriorHallLocation_Interior"
+  },
+  {
+    "original": "Hendraheim",
+    "string": "亨德拉海姆",
+    "status": "TranslationComplete",
+    "form_id": "05000F9F|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "LCTN FULL",
+    "index": null,
+    "editor_id": "ccEEJSSE004_WarriorHallLocation_Exterior"
+  },
+  {
+    "original": "Lesser Trophy Pride added",
+    "string": "已获得次级荣耀之傲",
+    "status": "TranslationComplete",
+    "form_id": "06000E54|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MESG DESC",
+    "index": null,
+    "editor_id": "HenTE_MESG_TrophyPrideAdded01"
+  },
+  {
+    "original": "Trophy Pride added",
+    "string": "已获得荣耀之傲",
+    "status": "TranslationComplete",
+    "form_id": "06000E55|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MESG DESC",
+    "index": null,
+    "editor_id": "HenTE_MESG_TrophyPrideAdded02"
+  },
+  {
+    "original": "Greater Trophy Pride added",
+    "string": "已获得强效荣耀之傲",
+    "status": "TranslationComplete",
+    "form_id": "06000E56|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MESG DESC",
+    "index": null,
+    "editor_id": "HenTE_MESG_TrophyPrideAdded03"
+  },
+  {
+    "original": "Grand Trophy Pride added",
+    "string": "已获得极效荣耀之傲",
+    "status": "TranslationComplete",
+    "form_id": "06000E57|Hendraheim - Tweaks and Enhancements.esp",
+    "type": "MESG DESC",
+    "index": null,
+    "editor_id": "HenTE_MESG_TrophyPrideAdded04"
+  },
+  {
+    "original": "Large Fish Tank",
+    "string": "大型鱼缸",
+    "status": "TranslationComplete",
+    "form_id": "08000818|Hendraheim - TnE - CC Fishing Patch.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "HendraheimTnE_Misc_LargeAquarium"
+  },
+  {
+    "original": "Hendraheim",
+    "string": "亨德拉海姆",
+    "status": "TranslationComplete",
+    "form_id": "01002FD9|Hendraheim - TnE - CC Fishing Patch.esp",
+    "type": "CELL FULL",
+    "index": null,
+    "editor_id": "ccEEJSSE004Interior01"
+  }
+]

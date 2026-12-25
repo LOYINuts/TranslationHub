@@ -1,0 +1,1838 @@
+[
+  {
+    "original": "Reanimate",
+    "string": "复活术",
+    "status": "TranslationComplete",
+    "form_id": "05000CEA|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "ccRMSSSE001_ReanimateSpell"
+  },
+  {
+    "original": "Reanimate",
+    "string": "复活术",
+    "status": "TranslationComplete",
+    "form_id": "05000D31|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "GHTE_MGEF_StaffOfWorms_ReanimateFFAimed01"
+  },
+  {
+    "original": "Also reanimates already dead corpses, up to level <mag>, to fight for you for <dur> seconds.",
+    "string": "还能复活已死的尸体，最高等级 <mag>，为你作战 <dur> 秒。",
+    "status": "TranslationComplete",
+    "form_id": "05000D31|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "GHTE_MGEF_StaffOfWorms_ReanimateFFAimed01"
+  },
+  {
+    "original": "Fortify Conjuration",
+    "string": "强化召唤系",
+    "status": "TranslationComplete",
+    "form_id": "05000D5C|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "ccRMSSSE001_EnchFortifyConjurationConstantSelf"
+  },
+  {
+    "original": "Conjuration spells cost <mag>% less to cast. If wearer is undead, they deal <50>% more attack damage.",
+    "string": "召唤系法术消耗降低 <mag>%。若佩戴者为亡灵，其造成的攻击伤害提高 <50>%。",
+    "status": "TranslationComplete",
+    "form_id": "05000D5C|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "ccRMSSSE001_EnchFortifyConjurationConstantSelf"
+  },
+  {
+    "original": "Fortify Health",
+    "string": "强化生命",
+    "status": "TranslationComplete",
+    "form_id": "06000A35|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "GHTE_MGEF_Boneforge_DarkSouls_FortifyHealth"
+  },
+  {
+    "original": "Increases your health by <mag> points.",
+    "string": "提升生命上限<mag>点。",
+    "status": "TranslationComplete",
+    "form_id": "06000A35|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "GHTE_MGEF_Boneforge_DarkSouls_FortifyHealth"
+  },
+  {
+    "original": "Command",
+    "string": "命令",
+    "status": "TranslationComplete",
+    "form_id": "06000A8F|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "GHTE_MGEF_StaffOfWorms_CommandFFActor"
+  },
+  {
+    "original": "Summoned creatures up to level <mag> are put under your control, for <dur> seconds.",
+    "string": "等级不超过 <mag> 的召唤生物将受你控制，持续 <dur> 秒。",
+    "status": "TranslationComplete",
+    "form_id": "06000A8F|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "GHTE_MGEF_StaffOfWorms_CommandFFActor"
+  },
+  {
+    "original": "Heal Undead and Daedra",
+    "string": "治疗亡灵与魔族",
+    "status": "TranslationComplete",
+    "form_id": "06000A90|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "GHTE_MGEF_RestoreHealthUndeadDaedraFFActor"
+  },
+  {
+    "original": "Reanimate",
+    "string": "复活术",
+    "status": "TranslationComplete",
+    "form_id": "06000A93|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "GHTE_MGEF_StaffOfWorms_ReanimateFFAimed02"
+  },
+  {
+    "original": "Also reanimates already dead corpses, up to level <mag> and creatures summoned by others, up to that level are put under your control, for <dur> seconds.",
+    "string": "还能复活已死的尸体（最高等级 <mag>），并使他人召唤的、等级不超过该值的生物受你控制，持续 <dur> 秒。",
+    "status": "TranslationComplete",
+    "form_id": "06000A93|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "GHTE_MGEF_StaffOfWorms_ReanimateFFAimed02"
+  },
+  {
+    "original": "Reanimate",
+    "string": "复活术",
+    "status": "TranslationComplete",
+    "form_id": "06000A94|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "GHTE_MGEF_StaffOfWorms_ReanimateFFAimed03"
+  },
+  {
+    "original": "Also reanimates already dead corpses, up to level <mag> and creatures summoned by others, up to that level are put under your control, for <dur> seconds.",
+    "string": "还能复活已死的尸体（最高等级 <mag>），并使他人召唤的、等级不超过该值的生物受你控制，持续 <dur> 秒。",
+    "status": "TranslationComplete",
+    "form_id": "06000A94|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "GHTE_MGEF_StaffOfWorms_ReanimateFFAimed03"
+  },
+  {
+    "original": "Reanimate",
+    "string": "复活术",
+    "status": "TranslationComplete",
+    "form_id": "06000A95|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "GHTE_MGEF_StaffOfWorms_ReanimateFFAimed04"
+  },
+  {
+    "original": "Also, reanimates already dead corpses, up to level <mag> and creatures summoned by others, up to that level are put under your control, for <dur> seconds.",
+    "string": "此外，还能复活已死的尸体（最高等级 <mag>），并使他人召唤的、等级不超过该值的生物受你控制，持续 <dur> 秒。",
+    "status": "TranslationComplete",
+    "form_id": "06000A95|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "GHTE_MGEF_StaffOfWorms_ReanimateFFAimed04"
+  },
+  {
+    "original": "Absorb Stamina",
+    "string": "吸取耐力",
+    "status": "TranslationComplete",
+    "form_id": "06000A96|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "GHTE_MGEF_StaffOfWorms_AbsorbStaminaFFAimed02"
+  },
+  {
+    "original": "Absorbs <mag> points of Stamina and Magicka from hostile targets.",
+    "string": "从敌对目标身上吸取 <mag> 点耐力与魔力。",
+    "status": "TranslationComplete",
+    "form_id": "06000A96|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "GHTE_MGEF_StaffOfWorms_AbsorbStaminaFFAimed02"
+  },
+  {
+    "original": "Absorb Magicka",
+    "string": "吸取魔力",
+    "status": "TranslationComplete",
+    "form_id": "06000D78|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "GHTE_MGEF_StaffOfWorms_AbsorbMagickaFFAimed"
+  },
+  {
+    "original": "Absorb Stamina",
+    "string": "吸取耐力",
+    "status": "TranslationComplete",
+    "form_id": "06000D79|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "GHTE_MGEF_StaffOfWorms_AbsorbStaminaFFAimed"
+  },
+  {
+    "original": "Absorbs <mag> points of Stamina from hostile targets.",
+    "string": "从敌对目标身上吸取 <mag> 点耐力。",
+    "status": "TranslationComplete",
+    "form_id": "06000D79|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "GHTE_MGEF_StaffOfWorms_AbsorbStaminaFFAimed"
+  },
+  {
+    "original": "Necrofication",
+    "string": "亡者化",
+    "status": "TranslationComplete",
+    "form_id": "06000D7A|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "GHTE_MGEF_StaffOfWorms_Necrofication05"
+  },
+  {
+    "original": "And in addition, raised as Undead.",
+    "string": "并且，还会被复活为亡灵。",
+    "status": "TranslationComplete",
+    "form_id": "06000D7A|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "GHTE_MGEF_StaffOfWorms_Necrofication05"
+  },
+  {
+    "original": "Necrofication",
+    "string": "亡者化",
+    "status": "TranslationComplete",
+    "form_id": "06000D7B|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "GHTE_MGEF_StaffOfWorms_Necrofication_Proc"
+  },
+  {
+    "original": "Reanimate a more powerful dead body to fight for you for <dur> seconds.",
+    "string": "复活一个更强大的尸体为你战斗，持续<dur>秒。",
+    "status": "TranslationComplete",
+    "form_id": "06000D7B|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "GHTE_MGEF_StaffOfWorms_Necrofication_Proc"
+  },
+  {
+    "original": "Necrofication",
+    "string": "亡者化",
+    "status": "TranslationComplete",
+    "form_id": "06000D7E|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "GHTE_MGEF_StaffOfWorms_Necrofication03"
+  },
+  {
+    "original": "And in addition, raised as Undead.",
+    "string": "并且，还会被复活为亡灵。",
+    "status": "TranslationComplete",
+    "form_id": "06000D7E|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "GHTE_MGEF_StaffOfWorms_Necrofication03"
+  },
+  {
+    "original": "Necrofication",
+    "string": "亡者化",
+    "status": "TranslationComplete",
+    "form_id": "06000D80|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "GHTE_MGEF_StaffOfWorms_Necrofication04"
+  },
+  {
+    "original": "And in addition, raised as Undead.",
+    "string": "并且，还会被复活为亡灵。",
+    "status": "TranslationComplete",
+    "form_id": "06000D80|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "GHTE_MGEF_StaffOfWorms_Necrofication04"
+  },
+  {
+    "original": "Necro Bolt",
+    "string": "死灵箭",
+    "status": "TranslationComplete",
+    "form_id": "06000D82|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "GHTE_MGEF_StaffOfWorms_ShockDamageFFAimed01"
+  },
+  {
+    "original": "Deals <mag> points of shock damage to targets, except to non-hostile Daedra and Undead, whom are healed for half that amount.",
+    "string": "对目标造成 <mag> 点闪电伤害，但对非敌对的魔族与亡灵改为治疗其一半数值。",
+    "status": "TranslationComplete",
+    "form_id": "06000D82|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "GHTE_MGEF_StaffOfWorms_ShockDamageFFAimed01"
+  },
+  {
+    "original": "Necro Bolt",
+    "string": "死灵箭",
+    "status": "TranslationComplete",
+    "form_id": "06000D83|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "GHTE_MGEF_StaffOfWorms_ShockDamageFFAimed02"
+  },
+  {
+    "original": "Deals <mag> points of shock damage to targets, except to non-hostile Daedra and Undead, whom are healed for <half> the amount.",
+    "string": "对目标造成 <mag> 点闪电伤害，但对非敌对的魔族与亡灵改为治疗其 <half> 的数值。",
+    "status": "TranslationComplete",
+    "form_id": "06000D83|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "GHTE_MGEF_StaffOfWorms_ShockDamageFFAimed02"
+  },
+  {
+    "original": "Reanimate",
+    "string": "复活术",
+    "status": "TranslationComplete",
+    "form_id": "06000D84|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "GHTE_MGEF_StaffOfWorms_ReanimateFFAimed05"
+  },
+  {
+    "original": "Also reanimates already dead corpses, up to level <mag> and creatures summoned by others, up to that level are put under your control, permanently.",
+    "string": "还能永久复活已死的尸体（最高等级 <mag>），并使他人召唤的、等级不超过该值的生物受你控制。",
+    "status": "TranslationComplete",
+    "form_id": "06000D84|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "GHTE_MGEF_StaffOfWorms_ReanimateFFAimed05"
+  },
+  {
+    "original": "Staff of Worms",
+    "string": "蠕虫之杖",
+    "status": "TranslationComplete",
+    "form_id": "05000D2C|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "ENCH FULL",
+    "index": null,
+    "editor_id": "ccRMSSSE001_StaffEnchWorms01"
+  },
+  {
+    "original": "Bloodworm Helm",
+    "string": "血蠕虫之盔",
+    "status": "TranslationComplete",
+    "form_id": "05000D5B|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "ENCH FULL",
+    "index": null,
+    "editor_id": "ccRMSSSE001_BloodwormHelmEnchantment"
+  },
+  {
+    "original": "Helm of Oreyn Bearclaw",
+    "string": "“熊爪”奥瑞恩之盔",
+    "status": "TranslationComplete",
+    "form_id": "05000D5D|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "ENCH FULL",
+    "index": null,
+    "editor_id": "ccRMSSSE001_BearclawEnchantment"
+  },
+  {
+    "original": "Staff of Worms",
+    "string": "蠕虫之杖",
+    "status": "TranslationComplete",
+    "form_id": "06000D73|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "ENCH FULL",
+    "index": null,
+    "editor_id": "ccRMSSSE001_StaffEnchWorms02"
+  },
+  {
+    "original": "Staff of Worms",
+    "string": "蠕虫之杖",
+    "status": "TranslationComplete",
+    "form_id": "06000D74|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "ENCH FULL",
+    "index": null,
+    "editor_id": "ccRMSSSE001_StaffEnchWorms03"
+  },
+  {
+    "original": "Staff of Worms",
+    "string": "蠕虫之杖",
+    "status": "TranslationComplete",
+    "form_id": "06000D75|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "ENCH FULL",
+    "index": null,
+    "editor_id": "ccRMSSSE001_StaffEnchWorms04"
+  },
+  {
+    "original": "Staff of Worms",
+    "string": "蠕虫之杖",
+    "status": "TranslationComplete",
+    "form_id": "06000D76|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "ENCH FULL",
+    "index": null,
+    "editor_id": "ccRMSSSE001_StaffEnchWorms05"
+  },
+  {
+    "original": "Dark Souls",
+    "string": "黑暗灵魂",
+    "status": "TranslationComplete",
+    "form_id": "06000A36|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "GHTE_Spell_Boneforge_DarkSouls"
+  },
+  {
+    "original": "Necrofication",
+    "string": "亡者化",
+    "status": "TranslationComplete",
+    "form_id": "06000D7D|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "GHTE_Spell_Necrofication05_Proc"
+  },
+  {
+    "original": "Necrofication",
+    "string": "亡者化",
+    "status": "TranslationComplete",
+    "form_id": "06000D7F|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "GHTE_Spell_Necrofication03_Proc"
+  },
+  {
+    "original": "Necrofication",
+    "string": "亡者化",
+    "status": "TranslationComplete",
+    "form_id": "06000D81|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "GHTE_Spell_Necrofication04_Proc"
+  },
+  {
+    "original": "Greater Altar of the Revenant",
+    "string": "强效亡魂祭坛",
+    "status": "TranslationComplete",
+    "form_id": "05000B71|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "ccRMSSSE001_ConversionAltarTrigger"
+  },
+  {
+    "original": "Boneforge",
+    "string": "骸骨锻炉",
+    "status": "TranslationComplete",
+    "form_id": "06000A3B|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "GHTE_ACTI_BoneForge_Broken"
+  },
+  {
+    "original": "Examine",
+    "string": "查看",
+    "status": "TranslationComplete",
+    "form_id": "06000A3B|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "GHTE_ACTI_BoneForge_Broken"
+  },
+  {
+    "original": "Well",
+    "string": "水井",
+    "status": "TranslationComplete",
+    "form_id": "06000A8D|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "ACTI FULL",
+    "index": null,
+    "editor_id": "GHTECOTC_ACTI_PlayerHome_EyeACTITrigger"
+  },
+  {
+    "original": "Activate",
+    "string": "激活",
+    "status": "TranslationComplete",
+    "form_id": "06000A8D|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "ACTI RNAM",
+    "index": null,
+    "editor_id": "GHTECOTC_ACTI_PlayerHome_EyeACTITrigger"
+  },
+  {
+    "original": "Replicated Bloodworm Helm",
+    "string": "仿制的血蠕虫之盔",
+    "status": "TranslationComplete",
+    "form_id": "05000CCF|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "ARMO FULL",
+    "index": null,
+    "editor_id": "ccRMSSSE001_BloodwormHelm"
+  },
+  {
+    "original": "Replicated Helm of Oreyn Bearclaw",
+    "string": "仿制的“熊爪”奥瑞恩之盔",
+    "status": "TranslationComplete",
+    "form_id": "05000D3D|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "ARMO FULL",
+    "index": null,
+    "editor_id": "ccRMSSSE001_HelmOfOreynBearclaw"
+  },
+  {
+    "original": "Naara's Journal",
+    "string": "娜拉的日志",
+    "status": "TranslationComplete",
+    "form_id": "05000CC2|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "ccRMSSSE001_PuzzleHintJournal"
+  },
+  {
+    "original": "<font face=\"$HandwrittenFont\">My old master was a collector of things. Skeletons, staves, and priceless artifacts. The most prized of which were valuable replicas of the helm and staff of Mannimarco, the King of Worms. Although, they aren't as strong as the original artifacts of legend, their power should not be underestimated. Unfortunately, the original ones are lost to the ages, and retrieving these replicas was no easy feat.\r\n\r\nThe old master was also a collector of apprentices, which in our trade are even more dangerous than the artifacts. He was aware of my ambition, and where it would end. He knew I would steal his artifacts and kill anyone who stood in my way, himself included.  \r\n\r\nSo like any good necromancer would do, he made sure his trap would ensnare me even beyond the grave.\r\n\r\nThe doors are blocked by some kind of invisible ward, but there must be a way to remove it. The master was nothing if not circumspect, and he would've left himself an out were he to fall victim to his own trap.\r\n\r\nIn fact, I think he aimed to make a game of it. His final words to me were, \"start with the map.\"\r\n\r\nI've tried to make sense of the clue, and have made some progress. The torches on the walls represent places mentioned in the clue. I just have to remove the right ones.</font>",
+    "string": "<font face=\"$HandwrittenFont\">我昔日的师父是个收藏家。骷髅、法杖，以及无价的器物。其中最珍贵的，是蠕虫之王曼尼马可的头盔与法杖的珍贵复制品。虽不及传说中神器的威力，其力量也不容小觑。可惜原件早已湮没于岁月，取得这些复制品绝非易事。\r\n\r\n老师也收藏学徒——在我们这一行，学徒比器物更危险。他清楚我的野心，也清楚它将终于何处。他知道我会偷走他的器物，杀光所有挡路之人，包括他自己。\r\n\r\n于是，像任何一位称职的死灵法师那样，他确保自己的陷阱即便在他死后也能困住我。\r\n\r\n门被某种无形的结界封住，但必有解除之法。主人一向谨慎，若他落入自己的陷阱，定会为自己留一条后路。\r\n\r\n事实上，我想他是想把这当成一场游戏。他对我说的最后的话是：“从地图开始。”\r\n\r\n我试着解读这条线索，已有一些进展。墙上的火把代表线索中提到的地方。我只需取走正确的那些。</font>",
+    "status": "TranslationComplete",
+    "form_id": "05000CC2|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "ccRMSSSE001_PuzzleHintJournal"
+  },
+  {
+    "original": "Arch Necromancer's First Clue",
+    "string": "大死灵法师的第一条线索",
+    "status": "TranslationComplete",
+    "form_id": "05000CDE|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "ccRMSSSE001_EscapeNote01"
+  },
+  {
+    "original": "<font face=\"$HandwrittenFont\">\r\nA necromage travels Skyrim, snuffing out the souls of its people along the way. In each place they collect a torch, to represent the light of the dead.\r\n\r\nTheir journey starts by traveling west, to capital of Hjaalmarch. From there, they cross the plains south, into the forest, to its hold capital, and make use of the alchemist's table.\r\n\r\nNext, they travel northeast, past the White River, all the way into Eastmarch and stop at the inn of west of Anga's Mill, where they cook themselves a meal before snuffing the light there.\r\n\r\nFinally, they turn back and head northwest to a nearby fort, where their journey ends.\r\n\r\nOnly when they had gathered the light of four souls did they receive the blessing from the King of Worms. \r\n\r\nTrace their path and let the way forward fall.</font>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n一位死灵法师游历天际，沿途熄灭人们灵魂之光。每到一个地方，他们便取走一支火把，以代表亡者之光。\r\n\r\n他们的旅程从向西前往希雅陲领首府开始。由此向南穿越平原，进入森林，抵达其领地首府，并使用炼金台。\r\n\r\n接着向东北行进，越过白河，一路进入东陲领，在安佳木材厂以西的客栈停下，在那里煮一顿饭，然后熄灭那里的光。\r\n\r\n最后，他们折返向西北前往附近的一座堡垒，旅程就此结束。\r\n\r\n唯有集齐四个灵魂之光，他们才能获得蠕虫之王的祝福。\r\n\r\n循其足跡，前路自现。</font>",
+    "status": "TranslationComplete",
+    "form_id": "05000CDE|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "ccRMSSSE001_EscapeNote01"
+  },
+  {
+    "original": "Notes on the Bone Forge",
+    "string": "骸骨锻炉笔记",
+    "status": "TranslationComplete",
+    "form_id": "05000D48|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "ccRMSSSE001_BoneforgeJournal"
+  },
+  {
+    "original": "<font face=\"$HandwrittenFont\">\r\nWhile most necromancers, myself included, prefer to use whole corpses and skeletons, sometimes such supplies are not readily available. The Bone Forge offers an alternative - an altar upon which you may place raw supplies and forge them whole again.\r\n \r\nThe basic recipe to create a skeleton suitable for most menial tasks is as follows:\r\n\r\nOne bowl of bone meal\r\nOne petty soul gem, filled\r\n\r\nOnce you place the materials on the Bone Forge, simply lay your hands on it and your skeleton will appear before you. The Bone Forge can only sustain a single creation at a time, but it will remain with you until destroyed.\r\n\r\nThere are several other possible recipes, however they require their parent spell to be known. Once you've spent more time studying the art of summoning undead, more of these combinations will become clear to you.\r\n</font>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n大多数死灵法师（包括我）都偏好使用完整的尸体与骷髅，但有时这类材料并不易得。骸骨锻炉提供了另一种选择——一座祭坛，你可在其上放置原始材料，将它们重新锻造成完整的形体。\r\n \r\n制作一具足以胜任大多数杂役的骷髅，基本配方如下：\r\n\r\n一碗骨粉\r\n一颗充满的微型灵魂石\r\n\r\n将材料放上骸骨锻炉后，只需把手放上去，你的骷髅便会出现在眼前。骸骨锻炉一次只能维持一个造物，但它会一直伴随你，直到被摧毁。\r\n\r\n还有其他若干配方，但都需要先掌握其母法术。等你花更多时间研习召唤亡灵之术，就会有更多组合对你清晰起来。\r\n</font>",
+    "status": "TranslationComplete",
+    "form_id": "05000D48|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "ccRMSSSE001_BoneforgeJournal"
+  },
+  {
+    "original": "Notice",
+    "string": "告示",
+    "status": "TranslationComplete",
+    "form_id": "06000001|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "GHTE_BOOK_SiteNotice"
+  },
+  {
+    "original": "<font face='$HandwrittenFont'>\r\nThis site, known as Gallow's Hall, was once used for necromancy and Daedra worship.\r\n\r\nBy order of the Jarl of Eastmarch, it has been sealed for the safety and well-being of all citizens.\r\n\r\nEntry is strictly forbidden.\r\n\r\nFor further inquiries, please address the Court Wizard, Wuunferth the Unliving, at the Palace of the Kings, Windhelm.\r\n</font>",
+    "string": "<font face='$HandwrittenFont'>\r\n此地名为绞架堂，曾被用于死灵术与迪德拉崇拜。\r\n\r\n奉东陲领雅尔之命，为全体市民的安全与福祉，此地已被封印。\r\n\r\n严禁入内。\r\n\r\n如需进一步咨询，请前往风舵城众王之殿，向宫廷法师“不死者”巫恩菲斯询问。\r\n</font>",
+    "status": "TranslationComplete",
+    "form_id": "06000001|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "GHTE_BOOK_SiteNotice"
+  },
+  {
+    "original": "Letter to Calixto",
+    "string": "致卡利斯托的信",
+    "status": "TranslationComplete",
+    "form_id": "06000005|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "GHTE_BOOK_LetterToCalixto"
+  },
+  {
+    "original": "<font face='$HandwrittenFont'>\r\nCalixto\r\n\r\nWhile we understand you wish to bring back your lost sister, we doubt you have enough resources to actually do this properly.\r\n\r\nIn addition, you work from your home in the city of Windhelm, which could expose you to potential meddling from the citizens and city guard.\r\n\r\nMany of our order have had similar issues and decided to go underground.\r\n\r\nHowever, your location does have its benefits. In Eastmarch, there's this abandoned underground fort, called Gallow's Hall.\r\n\r\nNot only does this allow you to continue your work in peace, but there are also rumors it contains a device of great importance to our order: the Boneforge of legends.\r\n\r\nUnfortunately, the place has been locked down by the Court Wizard of Eastmarch. But since you know him personally, we believe you would be the most suitable person to convince him to grant you access.\r\n\r\nIf you indeed gain entry, contact us as early as possible.\r\n\r\n-M.\r\n</font>",
+    "string": "<font face='$HandwrittenFont'>\r\n卡利斯托\r\n\r\n我们理解你想让逝去的妹妹归来，但我们怀疑你并没有足够的资源将其妥善完成。\r\n\r\n此外，你在风舵城的家中工作，可能会招致市民与城卫的干扰。\r\n\r\n我们教团中许多人也遇到类似问题，最终选择转入地下。\r\n\r\n不过，你所在的位置也有其好处。东陲领有一座废弃的地下堡垒，名为绞架堂。\r\n\r\n这不仅让你能在安宁中继续工作，而且有传闻称那里藏有对本教团至关重要的装置：传说中的骸骨锻炉。\r\n\r\n可惜，此地已被东陲领的宫廷法师封锁。但既然你与他相识，我们相信你是最适合说服他准许你进入的人。\r\n\r\n若你确实得以进入，请尽快联系我们。\r\n\r\n-M.\r\n</font>",
+    "status": "TranslationComplete",
+    "form_id": "06000005|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "GHTE_BOOK_LetterToCalixto"
+  },
+  {
+    "original": "Butcher Journal: Gallow's Hall",
+    "string": "屠夫日志：绞架堂",
+    "status": "TranslationComplete",
+    "form_id": "06000821|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "GHTE_BOOK_ButcherJournal"
+  },
+  {
+    "original": "<font face='$HandwrittenFont'>\r\nIt seems my work has hit a wall. The fools from Windhelm have started doing \"investigations\" on my work. In their simple minds, they see it as a barbaric murder spree. They even named me \"The Butcher\", in their ignorance. Oh sweet Lucilla, if only they knew...\r\n\r\nIn particular, that meddlesome Viola has been putting up pamphlets left and right around the city. Luckily, the orphan son of the Arentino family has seemingly been trying to contact the Dark Brotherhood. Hopefully, this will act as a distraction while I can finish my work.\r\n\r\nAs a backup plan, there's a nearby underground fort, named \"Gallow's Hall\". I know little about this place, but if the rumors are true, this could be the perfect location to continue my work should my cover get blown, without any prying eyes.\r\n\r\nSeveral big names in the necromancy circle, like Malkoran, Vals Veran and Lu'ah Al-Skaven, have directly informed me about this and told me that I should try to gain entry. They told me about a boneforge being present there.\r\n\r\nBut unfortunately, the situation is more complicated than that. The Court Wizard, in his great wisdom, has sealed the site off, and I have been asked to convince him to grant me entry. \r\n\r\nMy plan is to redirect \"the blame\" of my sacrifices on him, if the townsfolk grow suspicious towards me. (After all, he seems a far more fitting person for the title of \"The Butcher\".)\r\n\r\nI could then use his situation to pressure him into granting me entry to the Hall.\r\n\r\nOh sweet Lucilla, how I long for you to return to me. I promise you, we will be together again, no matter what!\r\n\r\nLove always,\r\nCalixto\r\n</font>",
+    "string": "<font face='$HandwrittenFont'>\r\n看来我的工作遇到了瓶颈。风舵城那些蠢货开始对我所谓的“调查”。在他们简单的头脑里，这不过是野蛮的连环谋杀。出于无知，他们甚至称我为“屠夫”。哦，亲爱的露西拉，要是他们知道就好了……\r\n\r\n尤其是那个多管闲事的维欧拉，四处张贴传单。所幸，阿伦蒂诺家那孤儿似乎一直在试图联系黑暗兄弟会。但愿这能成为掩护，让我完成工作。\r\n\r\n作为后备计划，附近有一座地下堡垒，名为“绞架堂”。我对这里知之甚少，但若传闻属实，一旦我身份暴露，这里将是继续工作、避开窥探的绝佳地点。\r\n\r\n死灵术圈子里的几位大人物，如莫克然、瓦尔斯·威冉和卢'阿·艾尔-斯卡文，都亲自告知我此事，并建议我设法进入。他们告诉我那里有一座骸骨锻炉。\r\n\r\n但不幸的是，情况比这更复杂。宫廷法师以他卓越的智慧封锁了此地，而我被要求说服他准许我进入。\r\n\r\n我的计划是：若镇民对我起疑，就把我献祭之事的“罪责”转嫁到他身上。（毕竟，他看起来更适合“屠夫”这个名号。）\r\n\r\n届时我便能利用他的处境施压，迫使他准许我进入大厅。\r\n\r\n哦，亲爱的露西拉，我多么渴望你回到我身边。我向你保证，无论如何，我们终将重逢！\r\n\r\n永远爱你，\r\n卡利斯托\r\n</font>",
+    "status": "TranslationComplete",
+    "form_id": "06000821|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "GHTE_BOOK_ButcherJournal"
+  },
+  {
+    "original": "Warrant of Entry",
+    "string": "进入许可",
+    "status": "TranslationComplete",
+    "form_id": "06000823|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "BOOK FULL",
+    "index": null,
+    "editor_id": "GHTE_BOOK_Warrant"
+  },
+  {
+    "original": "<font face='$HandwrittenFont'>\r\nThe bearer of this document, <Alias=Player>, is hereby granted permission to enter Gallow's Hall at their own discretion and peril.\r\n\r\n- Wuunferth the Unliving,\r\nCourt Wizard of Windhelm\r\n</font>",
+    "string": "<font face='$HandwrittenFont'>\r\n持此文件者 <Alias=Player> 特此获准，可自行斟酌并自担风险地进入绞架堂。\r\n\r\n—— “不死者”巫恩菲斯，\r\n风舵城宫廷法师\r\n</font>",
+    "status": "TranslationComplete",
+    "form_id": "06000823|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "BOOK DESC",
+    "index": null,
+    "editor_id": "GHTE_BOOK_Warrant"
+  },
+  {
+    "original": "Calixto's Chest",
+    "string": "卡利斯托的箱子",
+    "status": "TranslationComplete",
+    "form_id": "00066181|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "CONT FULL",
+    "index": null,
+    "editor_id": "MS11CalixtoChestREF"
+  },
+  {
+    "original": "Large Sack",
+    "string": "大袋子",
+    "status": "TranslationComplete",
+    "form_id": "06000024|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "CONT FULL",
+    "index": null,
+    "editor_id": "GHTE_CONT_MiscSackLarge_Empty_NoRespawn"
+  },
+  {
+    "original": "Large Sack",
+    "string": "大袋子",
+    "status": "TranslationComplete",
+    "form_id": "06000026|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "CONT FULL",
+    "index": null,
+    "editor_id": "GHTE_CONT_MiscSackLargeFlat02_Empty_NoRespawn"
+  },
+  {
+    "original": "Safe",
+    "string": "保险箱",
+    "status": "TranslationComplete",
+    "form_id": "06000A37|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "CONT FULL",
+    "index": null,
+    "editor_id": "GHTE_CONT_SafewithLock"
+  },
+  {
+    "original": "Sack",
+    "string": "袋子",
+    "status": "TranslationComplete",
+    "form_id": "06000023|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "CONT FULL",
+    "index": null,
+    "editor_id": "GHTE_CONT_MiscSack02SmallFlat_Empty_NoRespawn"
+  },
+  {
+    "original": "Large Sack",
+    "string": "大袋子",
+    "status": "TranslationComplete",
+    "form_id": "06000025|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "CONT FULL",
+    "index": null,
+    "editor_id": "GHTE_CONT_MiscSackLargeFlat01_Empty_NoRespawn"
+  },
+  {
+    "original": "Boneman",
+    "string": "骸骨仆从",
+    "status": "TranslationComplete",
+    "form_id": "06000A32|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "GHTE_MISC_Boneforge_Boneman"
+  },
+  {
+    "original": "Wrathman",
+    "string": "愤怒仆从",
+    "status": "TranslationComplete",
+    "form_id": "06000A34|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "GHTE_MISC_Boneforge_Wrathman"
+  },
+  {
+    "original": "Repair Bone Forge",
+    "string": "修理骸骨锻炉",
+    "status": "TranslationComplete",
+    "form_id": "06000A3E|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "GHTE_MISC_BoneforgeRepair"
+  },
+  {
+    "original": "Portal to Soul Cairn",
+    "string": "通往灵魂石冢的传送门",
+    "status": "TranslationComplete",
+    "form_id": "06000B44|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "GHTE_MISC_SoulCairnPortal"
+  },
+  {
+    "original": "Armorer Workbench",
+    "string": "军械库工作台",
+    "status": "TranslationComplete",
+    "form_id": "06000016|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "GHTE_MISC_ArmorWorkbench"
+  },
+  {
+    "original": "Churn",
+    "string": "搅乳器",
+    "status": "TranslationComplete",
+    "form_id": "06000017|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "GHTE_MISC_Churn"
+  },
+  {
+    "original": "Woodchopping Block",
+    "string": "劈柴墩",
+    "status": "TranslationComplete",
+    "form_id": "06000018|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "GHTE_MISC_WoodchoppingBlock"
+  },
+  {
+    "original": "Cookpot",
+    "string": "煮锅",
+    "status": "TranslationComplete",
+    "form_id": "0600001D|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "GHTE_MISC_Cookpot"
+  },
+  {
+    "original": "Alchemy Lab",
+    "string": "炼金台",
+    "status": "TranslationComplete",
+    "form_id": "06000027|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "GHTE_MISC_Alch"
+  },
+  {
+    "original": "Armor Mannequins (4)",
+    "string": "盔甲假人（4）",
+    "status": "TranslationComplete",
+    "form_id": "06000028|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "GHTE_MISC_Mannequins"
+  },
+  {
+    "original": "Blacksmith Anvil",
+    "string": "锻造铁砧",
+    "status": "TranslationComplete",
+    "form_id": "06000029|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "GHTE_MISC_Anvil"
+  },
+  {
+    "original": "Grindstone",
+    "string": "磨刀石",
+    "status": "TranslationComplete",
+    "form_id": "0600002A|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "GHTE_MISC_Grindstone"
+  },
+  {
+    "original": "Tanning Rack",
+    "string": "制皮架",
+    "status": "TranslationComplete",
+    "form_id": "0600002B|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "GHTE_MISC_TanningRack"
+  },
+  {
+    "original": "Bookshelves (2)",
+    "string": "书架（2）",
+    "status": "TranslationComplete",
+    "form_id": "06000050|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "GHTE_MISC_Bookshelves"
+  },
+  {
+    "original": "Child's Room",
+    "string": "儿童房",
+    "status": "TranslationComplete",
+    "form_id": "06000051|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "GHTE_MISC_ChildsRoom"
+  },
+  {
+    "original": "Display Cases (2)",
+    "string": "展示柜（2）",
+    "status": "TranslationComplete",
+    "form_id": "06000052|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "GHTE_MISC_DisplayCases"
+  },
+  {
+    "original": "Weapon Plaques (3)",
+    "string": "武器挂板（3）",
+    "status": "TranslationComplete",
+    "form_id": "06000053|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "GHTE_MISC_WeaponPlaques"
+  },
+  {
+    "original": "Staff Enchanter",
+    "string": "法杖附魔台",
+    "status": "TranslationComplete",
+    "form_id": "06000055|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "GHTE_MISC_StaffEnchanter"
+  },
+  {
+    "original": "Child's Practice Dummy",
+    "string": "儿童练习假人",
+    "status": "TranslationComplete",
+    "form_id": "06000929|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "GHTE_MISC_ChildPracticeDummy"
+  },
+  {
+    "original": "Skeleton",
+    "string": "骷髅",
+    "status": "TranslationComplete",
+    "form_id": "06000A2D|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "GHTE_MISC_Boneforge_Skeleton"
+  },
+  {
+    "original": "Mistman",
+    "string": "迷雾仆从",
+    "status": "TranslationComplete",
+    "form_id": "06000A30|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "GHTE_MISC_Boneforge_Mistman"
+  },
+  {
+    "original": "Boneforge",
+    "string": "骸骨锻炉",
+    "status": "TranslationComplete",
+    "form_id": "06000A2A|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "FURN FULL",
+    "index": null,
+    "editor_id": "GHTE_FURN_BoneForge"
+  },
+  {
+    "original": "Carpenter's Workbench",
+    "string": "木工台",
+    "status": "TranslationComplete",
+    "form_id": "06000011|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "FURN FULL",
+    "index": null,
+    "editor_id": "GHTE_FURN_CarpentersWorkbench"
+  },
+  {
+    "original": "Faded Replica of Staff of Worms",
+    "string": "褪色的蠕虫之杖复制品",
+    "status": "TranslationComplete",
+    "form_id": "05000CF2|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "WEAP FULL",
+    "index": null,
+    "editor_id": "GHTE_WEAP_StaffofWorms01"
+  },
+  {
+    "original": "Lesser Replica of Staff of Worms",
+    "string": "次级蠕虫之杖复制品",
+    "status": "TranslationComplete",
+    "form_id": "06000D63|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "WEAP FULL",
+    "index": null,
+    "editor_id": "GHTE_WEAP_StaffofWorms02"
+  },
+  {
+    "original": "Imperfect Replica of Staff of Worms",
+    "string": "不完美的蠕虫之杖复制品",
+    "status": "TranslationComplete",
+    "form_id": "06000D64|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "WEAP FULL",
+    "index": null,
+    "editor_id": "GHTE_WEAP_StaffofWorms03"
+  },
+  {
+    "original": "Greater Replica of Staff of Worms",
+    "string": "强效蠕虫之杖复制品",
+    "status": "TranslationComplete",
+    "form_id": "06000D65|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "WEAP FULL",
+    "index": null,
+    "editor_id": "GHTE_WEAP_StaffofWorms04"
+  },
+  {
+    "original": "Ascendant Replica of Staff of Worms",
+    "string": "升华的蠕虫之杖复制品",
+    "status": "TranslationComplete",
+    "form_id": "06000D66|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "WEAP FULL",
+    "index": null,
+    "editor_id": "GHTE_WEAP_StaffofWorms05"
+  },
+  {
+    "original": "Skeleton",
+    "string": "骷髅",
+    "status": "TranslationComplete",
+    "form_id": "050008D7|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "ccRMSSSE001_SkeletonWarrior1h1"
+  },
+  {
+    "original": "Skeleton",
+    "string": "骷髅",
+    "status": "TranslationComplete",
+    "form_id": "050008F3|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "ccRMSSSE001_SkeletonMage"
+  },
+  {
+    "original": "Skeleton Mage",
+    "string": "骷髅法师",
+    "status": "TranslationComplete",
+    "form_id": "05000CE5|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "ccRMSSSE001_Skeleton"
+  },
+  {
+    "original": "Wrathman",
+    "string": "愤怒仆从",
+    "status": "TranslationComplete",
+    "form_id": "05000843|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "ccRMSSSE001_WrathmanSummon"
+  },
+  {
+    "original": "Mistman",
+    "string": "迷雾仆从",
+    "status": "TranslationComplete",
+    "form_id": "05000852|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "ccRMSSSE001_MistmanSummon"
+  },
+  {
+    "original": "Boneman",
+    "string": "骸骨仆从",
+    "status": "TranslationComplete",
+    "form_id": "05000863|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "ccRMSSSE001_BonemanSummon"
+  },
+  {
+    "original": "Skeleton",
+    "string": "骷髅",
+    "status": "TranslationComplete",
+    "form_id": "05000873|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "ccRMSSSE001_Skeleton01Summon"
+  },
+  {
+    "original": "Skeleton",
+    "string": "骷髅",
+    "status": "TranslationComplete",
+    "form_id": "05000890|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "ccRMSSSE001_SkeletonWarrior1h2"
+  },
+  {
+    "original": "Key To Gallows Hall",
+    "string": "绞架堂钥匙",
+    "status": "TranslationComplete",
+    "form_id": "06000820|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "KEYM FULL",
+    "index": null,
+    "editor_id": "GHTE_KEYM_GallowsHallKey"
+  },
+  {
+    "original": "Gallows Hall",
+    "string": "绞架堂",
+    "status": "TranslationComplete",
+    "form_id": "01002FD0|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "CELL FULL",
+    "index": null,
+    "editor_id": "ccRMSSSE001Interior01"
+  },
+  {
+    "original": "holding cell",
+    "string": "牢房",
+    "status": "TranslationComplete",
+    "form_id": "000B9BC6|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "CELL FULL",
+    "index": null,
+    "editor_id": "Elsweyr"
+  },
+  {
+    "original": "Skyrim",
+    "string": "天际",
+    "status": "TranslationComplete",
+    "form_id": "0000003C|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "WRLD FULL",
+    "index": null,
+    "editor_id": "Tamriel"
+  },
+  {
+    "original": "Gallows Hall",
+    "string": "绞架堂",
+    "status": "TranslationComplete",
+    "form_id": "05000CFB|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "REFR FULL",
+    "index": null,
+    "editor_id": ""
+  },
+  {
+    "original": "Soul Cairn",
+    "string": "灵魂石冢",
+    "status": "TranslationComplete",
+    "form_id": "02001408|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "WRLD FULL",
+    "index": null,
+    "editor_id": "DLC01SoulCairn"
+  },
+  {
+    "original": "I'd like to buy some lumber.",
+    "string": "我想买些木材。",
+    "status": "TranslationComplete",
+    "form_id": "03002FF6|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "BYOHHouseBuildingBuyLumberTopic"
+  },
+  {
+    "original": "I am interested in Gallow's Hall. Could you grant me entry?",
+    "string": "我对绞架堂很感兴趣。你能准许我进入吗？",
+    "status": "TranslationComplete",
+    "form_id": "06000803|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "GHTE_DIAL_BuyGallowsHallTopic01"
+  },
+  {
+    "original": "Ha. Why would I do that? It's locked for a reason, you know.",
+    "string": "哈。我为什么要那样做？你要知道，它上锁是有原因的。",
+    "status": "TranslationComplete",
+    "form_id": "06000804|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "It's purely for academic reasons. I am the Archmage of the College of Windhelm. (Persuade)",
+    "string": "纯粹是出于学术原因。我是温德海姆学院的大法师。（说服）",
+    "status": "TranslationComplete",
+    "form_id": "06000805|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "GHTE_DIAL_BuyGallowsHallTopic02"
+  },
+  {
+    "original": "Calixto \"The Butcher\" left this journal about it. I would like to investigate, as to prevent future murderers like him. (Show notes) (Persuade)",
+    "string": "“屠夫”卡利斯托留下了关于此地的日志。我想展开调查，以防再出现他那样的凶手。（出示笔记）（说服）",
+    "status": "TranslationComplete",
+    "form_id": "06000806|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "GHTE_DIAL_BuyGallowsHallTopic03"
+  },
+  {
+    "original": "I'm a necromancer myself. I'm claiming the place as my personal lair for experiments.",
+    "string": "我本身就是死灵法师。我要把这里据为我的私人实验巢穴。",
+    "status": "TranslationComplete",
+    "form_id": "06000807|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "GHTE_DIAL_BuyGallowsHallTopic04"
+  },
+  {
+    "original": "Ha ha ha! Now tell me the one about the troll who gives gifts to good little boys and girls.",
+    "string": "哈哈哈！再给我讲讲那个给乖孩子送礼物的巨魔的故事吧。",
+    "status": "TranslationComplete",
+    "form_id": "0600080F|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "I'm a Thane of Eastmarch. I need to secure the place for the safety of the public. (Persuade)",
+    "string": "我是东陲领的男爵。为了公众安全，我需要控制此地。（说服）",
+    "status": "TranslationComplete",
+    "form_id": "06000808|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "GHTE_DIAL_BuyGallowsHallTopic05"
+  },
+  {
+    "original": "I'm with the Vigil of Stendarr. I seek to root out the evil at that place! (Persuade)",
+    "string": "我隶属于斯丹达尔警戒者。我要铲除那里的邪恶！（说服）",
+    "status": "TranslationComplete",
+    "form_id": "06000809|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "GHTE_DIAL_BuyGallowsHallTopic06"
+  },
+  {
+    "original": "On second though, never mind.",
+    "string": "算了，当我没说。",
+    "status": "TranslationComplete",
+    "form_id": "0600080A|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "GHTE_DIAL_BuyGallowsHallTopic07"
+  },
+  {
+    "original": "Fine, I'll pay. (<Global=GHTE_GLOB_GallowHallPrice> gold)",
+    "string": "好吧，我付钱。（<Global=GHTE_GLOB_GallowHallPrice> 金币）",
+    "status": "TranslationComplete",
+    "form_id": "06000816|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "GHTE_DIAL_BuyGallowsHallTopic08"
+  },
+  {
+    "original": "Excellent. Here, this is for you. Good luck out there.",
+    "string": "很好。给，这是你的。祝你好运。",
+    "status": "TranslationComplete",
+    "form_id": "06000817|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "You need more gold, I'm afraid.",
+    "string": "恐怕你需要更多金币。",
+    "status": "TranslationComplete",
+    "form_id": "06000819|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "GHTE_DIAL_Shared",
+    "string": "GHTE_DIAL_Shared",
+    "status": "TranslationComplete",
+    "form_id": "0600081A|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "GHTE_DIAL_Shared"
+  },
+  {
+    "original": "Fine. All right! Well, I hope you have some money. It always comes down to coin.",
+    "string": "好吧。行！那么，希望你有钱。说到底总归离不开金币。",
+    "status": "TranslationComplete",
+    "form_id": "0600081B|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": "GHTE_INFO_FineButCost"
+  },
+  {
+    "original": "I'm serious, but you wouldn't understand.",
+    "string": "我是认真的，但你不会明白。",
+    "status": "TranslationComplete",
+    "form_id": "0600081C|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "GHTE_DIAL_BuyGallowsHallTopic04A"
+  },
+  {
+    "original": "We haven't allowed necromancy for hundreds of years. Guards! Trespasser!",
+    "string": "我们几百年都不允许死灵术了。卫兵！入侵者！",
+    "status": "TranslationComplete",
+    "form_id": "0600081E|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "INFO NAM1",
+    "index": 1,
+    "editor_id": ""
+  },
+  {
+    "original": "Yes, you got me. Funny one, isn't it?",
+    "string": "是啊，被你识破了。挺好笑，是吧？",
+    "status": "TranslationComplete",
+    "form_id": "0600081D|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "DIAL FULL",
+    "index": null,
+    "editor_id": "GHTE_DIAL_BuyGallowsHallTopic04B"
+  },
+  {
+    "original": "Dreams of the Dead",
+    "string": "亡者之梦",
+    "status": "TranslationComplete",
+    "form_id": "05000CC4|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "ccRMSSSE001_Quest"
+  },
+  {
+    "original": "I've heard rumors of necromancer activity in one of the old abandoned forts. I should investigate to see what I can find.",
+    "string": "我听说在某个废弃的旧堡垒中有死灵法师出没。我应该调查一下，看看能发现什么。",
+    "status": "TranslationComplete",
+    "form_id": "05000CC4|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "QUST CNAM",
+    "index": 0,
+    "editor_id": "ccRMSSSE001_Quest"
+  },
+  {
+    "original": "I've heard rumors of necromancer activity in one of the old abandoned forts. Shortly after entering, however, I was trapped inside. A nearby necromancer's journal might provide more clues.",
+    "string": "我听说在某个废弃的旧堡垒中有死灵法师出没。然而没进去多久，我就被困在里面。附近有一本死灵法师的日记，也许能提供更多线索。",
+    "status": "TranslationComplete",
+    "form_id": "05000CC4|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "QUST CNAM",
+    "index": 1,
+    "editor_id": "ccRMSSSE001_Quest"
+  },
+  {
+    "original": "I've heard rumors of necromancer activity in one of the old abandoned forts. Shortly after entering, however, I was trapped inside. After reading a necromancer's journal, it appears I am trapped inside this room. I must solve a series of clues to escape.",
+    "string": "我听说在某个废弃的旧堡垒中有死灵法师出没。然而没进去多久，我就被困在里面。读了附近的一本死灵法师日记，看来我是被困在房间里了。我必须解开一系列线索才能逃脱。",
+    "status": "TranslationComplete",
+    "form_id": "05000CC4|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "QUST CNAM",
+    "index": 2,
+    "editor_id": "ccRMSSSE001_Quest"
+  },
+  {
+    "original": "I've heard rumors of necromancer activity in one of the old abandoned forts. Shortly after entering, however, I was trapped inside. After reading a necromancer's journal, it appears I am trapped inside this room. I must solve a series of clues to escape.",
+    "string": "我听说在某个废弃的旧堡垒中有死灵法师出没。然而没进去多久，我就被困在里面。读了附近的一本死灵法师日记，看来我是被困在房间里了。我必须解开一系列线索才能逃脱。",
+    "status": "TranslationComplete",
+    "form_id": "05000CC4|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "QUST CNAM",
+    "index": 3,
+    "editor_id": "ccRMSSSE001_Quest"
+  },
+  {
+    "original": "I've found myself trapped in a necromancer's house, needing to solve a series of clues to escape. After solving a puzzle, I found a powerful staff which may help me progress further.",
+    "string": "我被困在了一个死灵法师的房子里，必须解开一系列线索才能逃脱。在解决了一个谜题后，我找到了一把强大的法杖，能够帮我更进一步。",
+    "status": "TranslationComplete",
+    "form_id": "05000CC4|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "QUST CNAM",
+    "index": 4,
+    "editor_id": "ccRMSSSE001_Quest"
+  },
+  {
+    "original": "I've found myself trapped in a necromancer's house, needing to solve a series of clues to escape. After solving a puzzle, I found a staff with a powerful spell which I used to raise a skeleton mage. On his body was a key.",
+    "string": "我被困在了一个死灵法师的房子里，必须解开一系列线索才能逃脱。在解决了一个谜题后，我找到了一把强大的法杖，我用它召唤了一个骷髅法师。他身上有一把钥匙。",
+    "status": "TranslationComplete",
+    "form_id": "05000CC4|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "QUST CNAM",
+    "index": 5,
+    "editor_id": "ccRMSSSE001_Quest"
+  },
+  {
+    "original": "I've found myself trapped in a necromancer's house, needing to solve a series of clues to escape. After solving a puzzle, I found a staff with a powerful spell which I used to raise a skeleton mage. On his body was a key to a nearby safe.",
+    "string": "我被困在了一个死灵法师的房子里，必须解开一系列线索才能逃脱。在解决了一个谜题后，我找到了一把强大的法杖，我用它召唤了一个骷髅法师。他身上有一把附近保险箱的钥匙。",
+    "status": "TranslationComplete",
+    "form_id": "05000CC4|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "QUST CNAM",
+    "index": 6,
+    "editor_id": "ccRMSSSE001_Quest"
+  },
+  {
+    "original": "I've found myself trapped in a necromancer's house, needing to solve a series of clues to escape. After solving a puzzle, I found a staff with a powerful spell which I used to raise a skeleton mage. On his body was a key to a nearby safe.",
+    "string": "我被困在了一个死灵法师的房子里，必须解开一系列线索才能逃脱。在解决了一个谜题后，我找到了一把强大的法杖，我用它召唤了一个骷髅法师。他身上有一把附近保险箱的钥匙。",
+    "status": "TranslationComplete",
+    "form_id": "05000CC4|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "QUST CNAM",
+    "index": 7,
+    "editor_id": "ccRMSSSE001_Quest"
+  },
+  {
+    "original": "I've found myself trapped in a necromancer's house, needing to solve a series of clues to escape. After solving a puzzle, I found a staff with a powerful spell which I used to raise a skeleton mage. On his body was a key to a nearby safe. Inside the safe was another clue.",
+    "string": "我被困在了一个死灵法师的房子里，必须解开一系列线索才能逃脱。在解决了一个谜题后，我找到了一把强大的法杖，我用它召唤了一个骷髅法师。他身上有一把附近保险箱的钥匙。保险箱里有另外一条线索。",
+    "status": "TranslationComplete",
+    "form_id": "05000CC4|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "QUST CNAM",
+    "index": 8,
+    "editor_id": "ccRMSSSE001_Quest"
+  },
+  {
+    "original": "I've found myself trapped in a necromancer's house, needing to solve a series of clues to escape. Needing to enter a dream state to proceed, I prayed to Vaermina and went to sleep. According to the clues, I now need to explore this dream world and find special soul gems left in a necromancer's safe.",
+    "string": "我被困在了一个死灵法师的房子里，必须解开一系列线索才能逃脱。现在需要我进入梦境状态才能继续，我向瓦尔迷纳祈祷，然后睡去。根据线索，我现在需要探索这个梦境世界，找到一个死灵法师保险箱里的特殊灵魂石。",
+    "status": "TranslationComplete",
+    "form_id": "05000CC4|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "QUST CNAM",
+    "index": 9,
+    "editor_id": "ccRMSSSE001_Quest"
+  },
+  {
+    "original": "I've found myself trapped in a necromancer's house, needing to solve a series of clues to escape. Needing to enter a dream state to proceed, I prayed to Vaermina and went to sleep. Following the clues, I explored this dream world and found special soul gems left in multiple coffins.",
+    "string": "我被困在了一个死灵法师的房子里，必须解开一系列线索才能逃脱。现在需要我进入梦境状态才能继续，我向瓦尔迷纳祈祷，然后睡去。根据线索，我探索了这个梦境世界，在几个棺材里发现了特殊的灵魂石。",
+    "status": "TranslationComplete",
+    "form_id": "05000CC4|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "QUST CNAM",
+    "index": 10,
+    "editor_id": "ccRMSSSE001_Quest"
+  },
+  {
+    "original": "I've found myself trapped in a necromancer's house, needing to solve a series of clues to escape. Needing to enter a dream state to proceed, I prayed to Vaermina and went to sleep. Following the clues, I explored this dream world and found special soul gems left in multiple coffins. After returning to the waking world, I found a note sitting on the altar placed in the middle of the room.",
+    "string": "我被困在了一个死灵法师的房子里，必须解开一系列线索才能逃脱。现在需要我进入梦境状态才能继续，我向瓦尔迷纳祈祷，然后睡去。根据线索，我探索了这个梦境世界，在几个棺材里发现了特殊的灵魂石。回到清醒世界后，我发现房间中央的祭坛上放着一张纸条。",
+    "status": "TranslationComplete",
+    "form_id": "05000CC4|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "QUST CNAM",
+    "index": 11,
+    "editor_id": "ccRMSSSE001_Quest"
+  },
+  {
+    "original": "I've found myself trapped in a necromancer's house. After solving a series of puzzles, I picked up a note sitting on the altar placed in the middle of the room. According to the note, I need to activate the altar using the soul gems I've picked up to free myself from this trap.",
+    "string": "我被困在了一个死灵法师的房子里，必须解开一系列线索才能逃脱。在解决了一系列谜题后，我拿起了房间中央的祭坛上放着一张纸条。按照上面所说，我需要用拿到的灵魂石激活祭坛才能摆脱陷阱。",
+    "status": "TranslationComplete",
+    "form_id": "05000CC4|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "QUST CNAM",
+    "index": 12,
+    "editor_id": "ccRMSSSE001_Quest"
+  },
+  {
+    "original": "While traveling Skyrim, I found myself trapped in a necromancer's house. After solving a series of puzzles, I found a note sitting on the altar placed in the middle of the room. I activated the altar and the door in front of me opened. I can now make use of the fort as a personal home.",
+    "string": "在天际旅行时，我被困在了一个死灵法师的房子里。在解决了一系列谜题后，我在房子中央的祭坛上放着一张纸条。我启动了祭坛，面前的门打开了。现在可以把这个堡垒当作自己的家了。",
+    "status": "TranslationComplete",
+    "form_id": "05000CC4|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "QUST CNAM",
+    "index": 13,
+    "editor_id": "ccRMSSSE001_Quest"
+  },
+  {
+    "original": "Investigate the abandoned fort",
+    "string": "调查废弃堡垒",
+    "status": "TranslationComplete",
+    "form_id": "05000CC4|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "QUST NNAM",
+    "index": 10,
+    "editor_id": "ccRMSSSE001_Quest"
+  },
+  {
+    "original": "Read Naara's Journal",
+    "string": "阅读娜拉的日记",
+    "status": "TranslationComplete",
+    "form_id": "05000CC4|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "QUST NNAM",
+    "index": 20,
+    "editor_id": "ccRMSSSE001_Quest"
+  },
+  {
+    "original": "Read the Arch Necromancer's First Clue",
+    "string": "阅读大死灵法师的第一线索",
+    "status": "TranslationComplete",
+    "form_id": "05000CC4|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "QUST NNAM",
+    "index": 30,
+    "editor_id": "ccRMSSSE001_Quest"
+  },
+  {
+    "original": "Pick up the torches that trace the mage's path",
+    "string": "拿起追踪法师之路的火把",
+    "status": "TranslationComplete",
+    "form_id": "05000CC4|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "QUST NNAM",
+    "index": 35,
+    "editor_id": "ccRMSSSE001_Quest"
+  },
+  {
+    "original": "Pick up the fallen staff",
+    "string": "捡起掉落的法杖",
+    "status": "TranslationComplete",
+    "form_id": "05000CC4|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "QUST NNAM",
+    "index": 40,
+    "editor_id": "ccRMSSSE001_Quest"
+  },
+  {
+    "original": "Read the fallen spell tome",
+    "string": "阅读掉落的法术书",
+    "status": "TranslationComplete",
+    "form_id": "05000CC4|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "QUST NNAM",
+    "index": 45,
+    "editor_id": "ccRMSSSE001_Quest"
+  },
+  {
+    "original": "Find a use for the staff",
+    "string": "找到法杖的用途",
+    "status": "TranslationComplete",
+    "form_id": "05000CC4|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "QUST NNAM",
+    "index": 50,
+    "editor_id": "ccRMSSSE001_Quest"
+  },
+  {
+    "original": "Examine the raised skeleton",
+    "string": "检查复活的骷髅",
+    "status": "TranslationComplete",
+    "form_id": "05000CC4|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "QUST NNAM",
+    "index": 60,
+    "editor_id": "ccRMSSSE001_Quest"
+  },
+  {
+    "original": "Search the necromancer's safe",
+    "string": "搜索死灵法师的保险箱",
+    "status": "TranslationComplete",
+    "form_id": "05000CC4|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "QUST NNAM",
+    "index": 70,
+    "editor_id": "ccRMSSSE001_Quest"
+  },
+  {
+    "original": "Read the Arch Necromancer's Second Clue",
+    "string": "阅读大死灵法师的第二线索",
+    "status": "TranslationComplete",
+    "form_id": "05000CC4|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "QUST NNAM",
+    "index": 75,
+    "editor_id": "ccRMSSSE001_Quest"
+  },
+  {
+    "original": "Find a way to the dream world",
+    "string": "找到通往梦境世界的路",
+    "status": "TranslationComplete",
+    "form_id": "05000CC4|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "QUST NNAM",
+    "index": 80,
+    "editor_id": "ccRMSSSE001_Quest"
+  },
+  {
+    "original": "Find the gems inside a necromancer's coffers (<Global=ccRMSSSE001_SoulGemGlobal>/3)",
+    "string": "在死灵法师的保险箱里找到灵魂石（<Global=ccRMSSSE001_SoulGemGlobal>/3）",
+    "status": "TranslationComplete",
+    "form_id": "05000CC4|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "QUST NNAM",
+    "index": 90,
+    "editor_id": "ccRMSSSE001_Quest"
+  },
+  {
+    "original": "Exit the dream",
+    "string": "离开梦境",
+    "status": "TranslationComplete",
+    "form_id": "05000CC4|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "QUST NNAM",
+    "index": 100,
+    "editor_id": "ccRMSSSE001_Quest"
+  },
+  {
+    "original": "Read the Arch Necromancer's Final Instructions",
+    "string": "阅读大死灵法师的最后线索",
+    "status": "TranslationComplete",
+    "form_id": "05000CC4|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "QUST NNAM",
+    "index": 110,
+    "editor_id": "ccRMSSSE001_Quest"
+  },
+  {
+    "original": "Find the last Dreamer's Soul Gem",
+    "string": "找到最后的梦境灵魂石",
+    "status": "TranslationComplete",
+    "form_id": "05000CC4|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "QUST NNAM",
+    "index": 115,
+    "editor_id": "ccRMSSSE001_Quest"
+  },
+  {
+    "original": "Use the Dreamer's Greater Soul Gems on the altar",
+    "string": "在祭坛上使用大型梦境灵魂石",
+    "status": "TranslationComplete",
+    "form_id": "05000CC4|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "QUST NNAM",
+    "index": 120,
+    "editor_id": "ccRMSSSE001_Quest"
+  },
+  {
+    "original": "Entering Gallow's Hall",
+    "string": "进入绞架堂",
+    "status": "TranslationComplete",
+    "form_id": "06000801|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "GHTE_Quest_Control"
+  },
+  {
+    "original": "Ask Wuunferth about Gallow's Hall",
+    "string": "向巫恩菲斯询问绞架堂",
+    "status": "TranslationComplete",
+    "form_id": "06000801|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "QUST NNAM",
+    "index": 5,
+    "editor_id": "GHTE_Quest_Control"
+  },
+  {
+    "original": "Gain permission to enter Gallow's Hall",
+    "string": "取得进入绞架堂的许可",
+    "status": "TranslationComplete",
+    "form_id": "06000801|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "QUST NNAM",
+    "index": 10,
+    "editor_id": "GHTE_Quest_Control"
+  },
+  {
+    "original": "Enter Gallow's Hall",
+    "string": "进入绞架堂",
+    "status": "TranslationComplete",
+    "form_id": "06000801|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "QUST NNAM",
+    "index": 15,
+    "editor_id": "GHTE_Quest_Control"
+  },
+  {
+    "original": "GHTE_Quest_Boneforge",
+    "string": "GHTE_Quest_Boneforge",
+    "status": "TranslationComplete",
+    "form_id": "06000A2E|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "QUST FULL",
+    "index": null,
+    "editor_id": "GHTE_Quest_Boneforge"
+  },
+  {
+    "original": "GHTE_PERK_StaffOfWorms",
+    "string": "GHTE_PERK_StaffOfWorms",
+    "status": "TranslationComplete",
+    "form_id": "06000A91|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "PERK FULL",
+    "index": null,
+    "editor_id": "GHTE_PERK_StaffOfWorms"
+  },
+  {
+    "original": "Mara's Eye Pond",
+    "string": "玛拉之眼池塘",
+    "status": "TranslationComplete",
+    "form_id": "000ECF53|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "LCTN FULL",
+    "index": null,
+    "editor_id": "MarasEyePondLocation"
+  },
+  {
+    "original": "The Boneforge would need to be repaired at the workbench, in order to be used.",
+    "string": "骸骨锻炉需要在工作台上修理后才能使用。",
+    "status": "TranslationComplete",
+    "form_id": "06000A3D|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MESG DESC",
+    "index": null,
+    "editor_id": "GHTE_MESG_BoneForge_Broken"
+  },
+  {
+    "original": "To use this altar, a spell relating to soul gems probably needs to be cast on it.",
+    "string": "要使用这座祭坛，大概需要对其施放与灵魂石相关的法术。",
+    "status": "TranslationComplete",
+    "form_id": "06000B3F|CC Gallows Hall - Tweaks and Enhancements.esp",
+    "type": "MESG DESC",
+    "index": null,
+    "editor_id": "GHTE_MESG_AltarSpellNeeded"
+  },
+  {
+    "original": "Large Fish Tanks (2)",
+    "string": "大型鱼缸（2）",
+    "status": "TranslationComplete",
+    "form_id": "0800084E|GHTE - CC Fishing Patch.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "GHTE_MISC_FishTanksLarge"
+  },
+  {
+    "original": "Small Fish Tanks (2)",
+    "string": "小型鱼缸（2）",
+    "status": "TranslationComplete",
+    "form_id": "0800084F|GHTE - CC Fishing Patch.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "GHTE_MISC_FishTanksSmall"
+  },
+  {
+    "original": "Gallows Hall",
+    "string": "绞架堂",
+    "status": "TranslationComplete",
+    "form_id": "01002FD0|GHTE - CC Fishing Patch.esp",
+    "type": "CELL FULL",
+    "index": null,
+    "editor_id": "ccRMSSSE001Interior01"
+  },
+  {
+    "original": "Zombie",
+    "string": "僵尸",
+    "status": "TranslationComplete",
+    "form_id": "09000804|GHTE - CC Necro Patch.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "GHTE_MISC_Boneforge_Zombie01_Plain"
+  },
+  {
+    "original": "Foul Zombie",
+    "string": "腐臭僵尸",
+    "status": "TranslationComplete",
+    "form_id": "09000805|GHTE - CC Necro Patch.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "GHTE_MISC_Boneforge_Zombie02_Foul"
+  },
+  {
+    "original": "Putrid Zombie",
+    "string": "腐烂僵尸",
+    "status": "TranslationComplete",
+    "form_id": "09000806|GHTE - CC Necro Patch.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "GHTE_MISC_Boneforge_Zombie03_Putrid"
+  },
+  {
+    "original": "Malignant Zombie",
+    "string": "腐毒僵尸",
+    "status": "TranslationComplete",
+    "form_id": "09000807|GHTE - CC Necro Patch.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "GHTE_MISC_Boneforge_Zombie04_Malignant"
+  },
+  {
+    "original": "Undying Ghost",
+    "string": "不朽幽灵",
+    "status": "TranslationComplete",
+    "form_id": "0900080D|GHTE - CC Necro Patch.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "GHTE_MISC_Boneforge_UndyingGhost"
+  },
+  {
+    "original": "Bone Colossus",
+    "string": "骷髅巨像",
+    "status": "TranslationComplete",
+    "form_id": "09000810|GHTE - CC Necro Patch.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "GHTE_MISC_Boneforge_BoneColossus"
+  },
+  {
+    "original": "Cursed Spectre",
+    "string": "被诅咒的幽灵",
+    "status": "TranslationComplete",
+    "form_id": "09000813|GHTE - CC Necro Patch.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "GHTE_MISC_Boneforge_CursedSpectre"
+  },
+  {
+    "original": "Haunting Spirit",
+    "string": "萦绕之灵",
+    "status": "TranslationComplete",
+    "form_id": "09000816|GHTE - CC Necro Patch.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "GHTE_MISC_Boneforge_HauntingSpirit"
+  },
+  {
+    "original": "Ancient Deathpriest",
+    "string": "古代死亡祭司",
+    "status": "TranslationComplete",
+    "form_id": "09000819|GHTE - CC Necro Patch.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "GHTE_MISC_Boneforge_AncientDeathpriest"
+  },
+  {
+    "original": "Skeleton Minion",
+    "string": "骷髅奴仆",
+    "status": "TranslationComplete",
+    "form_id": "0900081C|GHTE - CC Necro Patch.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "GHTE_MISC_Boneforge_SkeletonMinion"
+  },
+  {
+    "original": "Tomb Guardian",
+    "string": "墓穴守卫",
+    "status": "TranslationComplete",
+    "form_id": "0900081F|GHTE - CC Necro Patch.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "GHTE_MISC_Boneforge_TombGuardian"
+  },
+  {
+    "original": "Skeleton Warlock",
+    "string": "骷髅术士",
+    "status": "TranslationComplete",
+    "form_id": "09000822|GHTE - CC Necro Patch.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "GHTE_MISC_Boneforge_SkeletonWarlock"
+  },
+  {
+    "original": "Skeleton Champion",
+    "string": "骷髅勇士",
+    "status": "TranslationComplete",
+    "form_id": "09000825|GHTE - CC Necro Patch.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "GHTE_MISC_Boneforge_SkeletonChampion"
+  },
+  {
+    "original": "Skeleton Marksman",
+    "string": "骷髅射手",
+    "status": "TranslationComplete",
+    "form_id": "09000828|GHTE - CC Necro Patch.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "GHTE_MISC_Boneforge_SkeletonMarksman"
+  },
+  {
+    "original": "Zombie",
+    "string": "僵尸",
+    "status": "TranslationComplete",
+    "form_id": "09000808|GHTE - CC Necro Patch.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "GHTE_NPC_Boneforge_Zombie01_Plain"
+  },
+  {
+    "original": "Foul Zombie",
+    "string": "腐臭僵尸",
+    "status": "TranslationComplete",
+    "form_id": "09000809|GHTE - CC Necro Patch.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "GHTE_NPC_Boneforge_Zombie02_Foul"
+  },
+  {
+    "original": "Putrid Zombie",
+    "string": "腐烂僵尸",
+    "status": "TranslationComplete",
+    "form_id": "0900080A|GHTE - CC Necro Patch.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "GHTE_NPC_Boneforge_Zombie03_Putrid"
+  },
+  {
+    "original": "Malignant Zombie",
+    "string": "腐毒僵尸",
+    "status": "TranslationComplete",
+    "form_id": "0900080B|GHTE - CC Necro Patch.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "GHTE_NPC_Boneforge_Zombie04_Malignant"
+  },
+  {
+    "original": "Undying Ghost",
+    "string": "不朽幽灵",
+    "status": "TranslationComplete",
+    "form_id": "0900080E|GHTE - CC Necro Patch.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "GHTE_NPC_Boneforge_UndyingGhost"
+  },
+  {
+    "original": "Bone Colossus",
+    "string": "骷髅巨像",
+    "status": "TranslationComplete",
+    "form_id": "09000811|GHTE - CC Necro Patch.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "GHTE_NPC_Boneforge_BoneColossus"
+  },
+  {
+    "original": "Cursed Spectre",
+    "string": "被诅咒的幽灵",
+    "status": "TranslationComplete",
+    "form_id": "09000814|GHTE - CC Necro Patch.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "GHTE_NPC_Boneforge_CursedSpectre"
+  },
+  {
+    "original": "Haunting Spirit",
+    "string": "萦绕之灵",
+    "status": "TranslationComplete",
+    "form_id": "09000817|GHTE - CC Necro Patch.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "GHTE_NPC_Boneforge_HauntingSpirit"
+  },
+  {
+    "original": "Ancient Deathpriest",
+    "string": "古代死亡祭司",
+    "status": "TranslationComplete",
+    "form_id": "0900081A|GHTE - CC Necro Patch.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "GHTE_NPC_Boneforge_AncientDeathpriest"
+  },
+  {
+    "original": "Skeleton Minion",
+    "string": "骷髅奴仆",
+    "status": "TranslationComplete",
+    "form_id": "0900081D|GHTE - CC Necro Patch.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "GHTE_NPC_Boneforge_SkeletonMinion"
+  },
+  {
+    "original": "Tomb Guardian",
+    "string": "墓穴守卫",
+    "status": "TranslationComplete",
+    "form_id": "09000820|GHTE - CC Necro Patch.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "GHTE_NPC_Boneforge_TombGuardian"
+  },
+  {
+    "original": "Skeleton Warlock",
+    "string": "骷髅术士",
+    "status": "TranslationComplete",
+    "form_id": "09000823|GHTE - CC Necro Patch.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "GHTE_NPC_Boneforge_SkeletonWarlock"
+  },
+  {
+    "original": "Skeleton Champion",
+    "string": "骷髅勇士",
+    "status": "TranslationComplete",
+    "form_id": "09000826|GHTE - CC Necro Patch.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "GHTE_NPC_Boneforge_SkeletonChampion"
+  },
+  {
+    "original": "Skeleton Marksman",
+    "string": "骷髅射手",
+    "status": "TranslationComplete",
+    "form_id": "09000829|GHTE - CC Necro Patch.esp",
+    "type": "NPC_ FULL",
+    "index": null,
+    "editor_id": "GHTE_NPC_Boneforge_SkeletonMarksman"
+  }
+]
