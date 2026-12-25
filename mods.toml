@@ -327,6 +327,30 @@ sep = "\t"
 encoding = "utf16-le-bom"
 
 [[line]]
+dir = "menu_translation/illuminated-soul-gem-hub"
+source = "interface/translations/SoulGemHub_ENGLISH.txt"
+upstream = "Illuminated - Soul Gem Lighting and Hub/Interface/Translations/SoulGemHub_ENGLISH.txt"
+output = "interface/translations/SoulGemHub_chinese.txt"
+sep = "\t"
+encoding = "utf16-le-bom"
+
+[[line]]
+dir = "menu_translation/illuminated-creature-lighting-ng"
+source = "interface/translations/IlluminatedCreatureLightingNG_ENGLISH.txt"
+upstream = "Illuminated - Creature Lighting NG/Interface/Translations/IlluminatedCreatureLightingNG_ENGLISH.txt"
+output = "interface/translations/IlluminatedCreatureLightingNG_chinese.txt"
+sep = "\t"
+encoding = "utf16-le-bom"
+
+[[line]]
+dir = "menu_translation/illuminated-spell-lighting-ng"
+source = "interface/translations/Illuminated_ENGLISH.txt"
+upstream = "Illuminated - Spell Lighting NG/Interface/Translations/Illuminated_ENGLISH.txt"
+output = "interface/translations/Illuminated_chinese.txt"
+sep = "\t"
+encoding = "utf16-le-bom"
+
+[[line]]
 dir = "menu_translation/dmenu-ng"
 source = "SKSE/Plugins/dMenu/translations.txt"
 upstream = "dMenu NG/SKSE/Plugins/dMenu/translations.txt"
