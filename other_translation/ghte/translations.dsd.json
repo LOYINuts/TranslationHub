@@ -478,7 +478,7 @@
   },
   {
     "original": "Naara's Journal",
-    "string": "娜拉的日志",
+    "string": "娜拉的日记",
     "status": "TranslationComplete",
     "form_id": "05000CC2|CC Gallows Hall - Tweaks and Enhancements.esp",
     "type": "BOOK FULL",
@@ -496,7 +496,7 @@
   },
   {
     "original": "Arch Necromancer's First Clue",
-    "string": "大死灵法师的第一条线索",
+    "string": "大死灵法师的第一线索",
     "status": "TranslationComplete",
     "form_id": "05000CDE|CC Gallows Hall - Tweaks and Enhancements.esp",
     "type": "BOOK FULL",
@@ -514,7 +514,7 @@
   },
   {
     "original": "Notes on the Bone Forge",
-    "string": "骸骨锻炉笔记",
+    "string": "有关骸骨锻炉的纸条",
     "status": "TranslationComplete",
     "form_id": "05000D48|CC Gallows Hall - Tweaks and Enhancements.esp",
     "type": "BOOK FULL",
@@ -532,7 +532,7 @@
   },
   {
     "original": "Notice",
-    "string": "告示",
+    "string": "公告",
     "status": "TranslationComplete",
     "form_id": "06000001|CC Gallows Hall - Tweaks and Enhancements.esp",
     "type": "BOOK FULL",
