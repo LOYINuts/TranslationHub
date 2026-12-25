@@ -1,9 +1,9 @@
 {
-  "module_name": "CC Myrwatch - Tweaks and Enhancements - zh_CN",
-  "display_name": "CC Myrwatch - Tweaks and Enhancements - zh_CN",
+  "module_name": "CC Myrwatch - Tweaks and Enhancements",
+  "display_name": "CC Myrwatch - Tweaks and Enhancements",
   "version": "2.3",
   "nexus_id": "97659",
-  "description": "CC Myrwatch - Tweaks and Enhancements（MyrTE）简体中文 ESP 汉化。请先安装原版模组，再用本汉化覆盖对应 ESP；可选安装钓鱼补丁汉化。",
+  "description": "CC Myrwatch - Tweaks and Enhancements（MyrTE）简体中文 ESP 汉化。请先安装原版模组，再用本汉化覆盖对应 ESP；可选安装 CC Fishing 补丁汉化。",
   "archives": {
     "main": "F:/games/MO2data/MYSSE/downloads/CC Myrwatch - Tweaks and Enhancements 97659 2.3 2026-10-26T18-08Z aChSzYaCU.7z",
     "fishing": "F:/games/MO2data/MYSSE/downloads/MyrTE - CC Fishing Patch-97659-2-0-1774216655.7z"
@@ -17,10 +17,10 @@
     {
       "plugin": "Myrwatch - TnE - CC Fishing Patch.esp",
       "folder": "fishing",
-      "name": "钓鱼补丁汉化",
+      "name": "CC Fishing 补丁",
       "description": "Myrwatch - TnE - CC Fishing Patch 汉化。已安装该补丁时默认勾选；未安装请跳过。",
       "dependency": "Myrwatch - TnE - CC Fishing Patch.esp"
     }
   ],
-  "output_fomod": "F:/archive/FOMOD/CC Myrwatch - Tweaks and Enhancements - zh_CN"
+  "output_fomod": "F:/archive/FOMOD/CC Myrwatch - Tweaks and Enhancements"
 }

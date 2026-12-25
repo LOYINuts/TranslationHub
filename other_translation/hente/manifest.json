@@ -1,9 +1,9 @@
 {
-  "module_name": "CC Hendraheim - Tweaks and Enhancements - zh_CN",
-  "display_name": "CC Hendraheim - Tweaks and Enhancements - zh_CN",
+  "module_name": "CC Hendraheim - Tweaks and Enhancements",
+  "display_name": "CC Hendraheim - Tweaks and Enhancements",
   "version": "3.0.2",
   "nexus_id": "98688",
-  "description": "CC Hendraheim - Tweaks and Enhancements（HenTE）简体中文 ESP 汉化。请先安装原版模组，再用本汉化覆盖对应 ESP；可选安装钓鱼补丁汉化。",
+  "description": "CC Hendraheim - Tweaks and Enhancements（HenTE）简体中文 ESP 汉化。请先安装原版模组，再用本汉化覆盖对应 ESP；可选安装 CC Fishing 补丁汉化。",
   "archives": {
     "main": "F:/games/MO2data/MYSSE/downloads/CC Hendraheim - Tweaks and Enhancements 98688 3.0.2 2026-12-25T00-05Z L5WQb36tt.7z",
     "fishing": "F:/games/MO2data/MYSSE/downloads/Hendraheim - TnE - CC Fishing Patch-98688-2-0-1708961263.7z"
@@ -17,10 +17,10 @@
     {
       "plugin": "Hendraheim - TnE - CC Fishing Patch.esp",
       "folder": "fishing",
-      "name": "钓鱼补丁汉化",
+      "name": "CC Fishing 补丁",
       "description": "Hendraheim - TnE - CC Fishing Patch 汉化。已安装该补丁时默认勾选；未安装请跳过。",
       "dependency": "Hendraheim - TnE - CC Fishing Patch.esp"
     }
   ],
-  "output_fomod": "F:/archive/FOMOD/CC Hendraheim - Tweaks and Enhancements - zh_CN"
+  "output_fomod": "F:/archive/FOMOD/CC Hendraheim - Tweaks and Enhancements"
 }
