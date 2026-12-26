@@ -3,41 +3,19 @@ name: game-translation
 description: Translate English game text into natural Simplified Chinese. Use for dialogue, UI, quests, descriptions, and proofreading.
 ---
 
-# English-to-Chinese Game Translation
+# 英译中游戏文本
 
-Read the file workflow in `AGENTS.md`. Write changes to repository files, not
-only to chat.
+文件与工作流见 `AGENTS.md`；结果写进仓库文件，不要只留在对话。
 
-## Translate
+## 翻译
+- 先读语境（说话人、用途、语气、上下文），忠实传达语义、逻辑、范围、条件、时态与态度，不增删。
+- 对话像口语，UI 从简，文学文本保留意象与语气；用自然中文语序，避免直译腔与多余代词/冠词。
+- 术语先复用同一 `translations.json` 的既有译法；专名按 `AGENTS.md` 全局表（withlight → packrat），Perk 名优先取 withlight 的 `PERK` 条目，都没有再按语境定。
+- 模组/框架/工具名保留英文（SimpleIME、Frostfall、AddItemMenu），只译其描述。
+- 不留整句英文：译文等于原文会被 `sync_translation.py --check` 当作未译。
 
-- Read the speaker or user, purpose, tone, and context first. Preserve meaning,
-  logic, scope, conditions, tense, modality, and attitude: omit and invent
-  nothing.
-- Make dialogue sound spoken, keep UI concise, preserve imagery and voice in
-  literary text. Use natural Chinese grammar, not literal English syntax or
-  redundant pronouns and articles.
-- Terminology: reuse wording already in the same `translations.json` first.
-  Proper nouns follow the global-table rule in `AGENTS.md` — check
-  `bdd-loyi-withlight-1-7.jsonl` first and keep its wording even when
-  `bdd-packrat.jsonl` differs; fall back to packrat only when withlight has no
-  entry. If neither has it, decide from context. Plain words, UI strings and
-  descriptions need no lookup.
-- Perk names: use the `PERK` entry in `bdd-loyi-withlight-1-7.jsonl` when
-  present; otherwise translate from context.
-- Mod names, framework names, and tool names stay English (SimpleIME, Frostfall,
-  AddItemMenu); translate their descriptions instead.
-- Never leave an English sentence as the Chinese value; `sync_translation.py --check`
-  treats translations identical to the source as untranslated.
+## 不译
+键、代码、链接、路径、数字、单位、注释、结构字段；原样保留占位符与标记（`{name}`、`{0}`、`%s`、`%llu`、`%1`、`$PLAYER$`、`<color>`、`[br]`、`\n`），除非源格式本身要译。
 
-## Do not translate
-
-Keys, code, links, paths, numbers, units, comments, and structural fields.
-Preserve placeholders and markup exactly, unless the source format translates
-them: `{name}`, `{0}`, `%s`, `%llu`, Qt `%1`, `$PLAYER$`, `<color>`, `[br]`,
-and literal `\n`.
-
-## Before finishing
-
-Re-read the Chinese for naturalness and register consistency, confirm every
-placeholder and tag survived, resolve ambiguity from context, then finish with
-the `AGENTS.md` gate. Report only ambiguity that context cannot resolve.
+## 收尾
+复读中文是否自然、语域一致，核对占位符与标签齐全，结合上下文消歧，然后走 `AGENTS.md` 门禁；只报上下文无法消解的歧义。
