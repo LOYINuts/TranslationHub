@@ -2,9 +2,9 @@
 统一构建脚本：批量生成所有模组的中文翻译文件。
 
 用法：
-  uv run build_all.py                 # Build all mods
-  uv run build_all.py --stats          # Show stats without building
-  uv run build_all.py modex hud-ng      # Short names or relative paths are accepted
+  uv run tools/build_all.py                 # Build all mods
+  uv run tools/build_all.py --stats          # Show stats without building
+  uv run tools/build_all.py modex hud-ng      # Short names or relative paths are accepted
 
 数据驱动：翻译源位于各模组的 translations.json，构建配置位于 mods.toml。
 数据源统一为各模组的 `translations.json`，配置统一放在 `mods.toml`。
@@ -650,8 +650,8 @@ def main():
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog="""
 本地门禁 (sync→build→verify, 非零即失败):
-  uv run sync_translation.py <mod> --check
-  uv run build_all.py --dry-run <mod> && uv run build_all.py <mod> && uv run verify_translation.py <mod>
+  uv run tools/sync_translation.py <mod> --check
+  uv run tools/build_all.py --dry-run <mod> && uv run tools/build_all.py <mod> && uv run tools/verify_translation.py <mod>
 """,
     )
     parser.add_argument(

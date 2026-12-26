@@ -1,9 +1,9 @@
 """一次性本地门禁：lint + 格式 + 自检 + 词典检查 + 同步检查 + 构建 + 校验。
 
 用法：
-  uv run check_all.py              # 全部门禁
-  uv run check_all.py --self-check # 只跑各脚本的自检
-  uv run check_all.py --verbose    # DEBUG 日志
+  uv run tools/check_all.py              # 全部门禁
+  uv run tools/check_all.py --self-check # 只跑各脚本的自检
+  uv run tools/check_all.py --verbose    # DEBUG 日志
 
 每一步都按 AGENTS.md 的 gate 顺序执行，任一非零退出码即失败。
 只使用标准库；子进程直接用当前解释器，保证 uv 环境一致。

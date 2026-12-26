@@ -1,7 +1,7 @@
 """英文源基线：记录上次确认时每个已翻译键对应的英文原文。
 
 基线文件位于各 line/json 模组目录下的 .translations.source.json，由
-sync_translation.py 生成和维护，提交到仓库，不要手改。
+tools/sync_translation.py 生成和维护，提交到仓库，不要手改。
 Qt 不使用基线：Qt 的键就是英文原文，源文一变就会同时报缺失和多余键。
 """
 

@@ -2,7 +2,7 @@
 """Build the Thaumaturgy - An Enchanting Overhaul zh_CN ESP translation FOMOD.
 
 只声明本模组的组件布局与文案；解包、DSD 校验/回写、暂存、打包与命令解析
-都由 ``fomod_io`` 完成。用法：``uv run build_thaumaturgy_fomod.py --build``，
+都由 ``fomod_io`` 完成。用法：``uv run tools/build_thaumaturgy_fomod.py --build``，
 另支持 ``--check`` / ``--changed`` / ``--sync --yes`` / ``--accept-source``。
 """
 

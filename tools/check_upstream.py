@@ -1,15 +1,15 @@
 """拉上游源文件覆盖本地，再交给 sync_translation 判断变没变。
 
-不解析格式：源文件原样覆盖，`sync_translation.py --check` 按条目类型自己比缺键 / 原文变更 / 无基线。
+不解析格式：源文件原样覆盖，`tools/sync_translation.py --check` 按条目类型自己比缺键 / 原文变更 / 无基线。
 
 `upstream` 可以是 URL，也可以是本机路径：绝对路径直接用，相对路径到 mods.toml 的
 `[upstream] local_roots` 里逐个拼（MO2 mods 目录那种），先找到先用。
 `upstream` 指向 `.bsa` 时按条目自己的 `source` 路径从包里取同名文件（仓库目录结构与包内一致）。
 
 用法：
-    uv run check_upstream.py orbit-menu-ng          # 拉取、有变化就覆盖、再跑 --check
-    uv run check_upstream.py <name> --dry           # 只比字节，不写文件
-    uv run check_upstream.py --all                  # 所有配了 upstream 的模组
+    uv run tools/check_upstream.py orbit-menu-ng          # 拉取、有变化就覆盖、再跑 --check
+    uv run tools/check_upstream.py <name> --dry           # 只比字节，不写文件
+    uv run tools/check_upstream.py --all                  # 所有配了 upstream 的模组
 
 退出码沿用 sync 的语义：0 无差异、1 有差异、2 网络 / 路径 / 写入失败。
 URL 默认走本地代理 http://127.0.0.1:7897，用 UPSTREAM_PROXY 覆盖（空字符串 = 直连）。

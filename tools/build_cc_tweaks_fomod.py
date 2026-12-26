@@ -2,7 +2,7 @@
 """Build translated-ESP FOMODs for the CC "Tweaks and Enhancements" mods.
 
 用法：
-    uv run build_cc_tweaks_fomod.py <dir> [--check|--changed|--sync --yes|--accept-source|--build]
+    uv run tools/build_cc_tweaks_fomod.py <dir> [--check|--changed|--sync --yes|--accept-source|--build]
 
 ``<dir>`` 是 ``esp_translation/`` 下含 ``manifest.json`` 与 ``translations.dsd.json``
 的目录。manifest 用 ``archives`` 列出一个或多个上游 7z、用 ``plugins`` 指向包内插件，

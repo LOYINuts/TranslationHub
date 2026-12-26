@@ -8,11 +8,11 @@
 
 用法：
 
-  uv run build_dialogue_esp.py <module> --check          # 只读检查译文库
-  uv run build_dialogue_esp.py <module> --changed        # 列出原文变更（只读）
-  uv run build_dialogue_esp.py <module> --sync --yes     # 新条目补空译文
-  uv run build_dialogue_esp.py <module> --accept-source  # 接受上游原文变更
-  uv run build_dialogue_esp.py <module> --build          # 写回 ESP 并打包 7z
+  uv run tools/build_dialogue_esp.py <module> --check          # 只读检查译文库
+  uv run tools/build_dialogue_esp.py <module> --changed        # 列出原文变更（只读）
+  uv run tools/build_dialogue_esp.py <module> --sync --yes     # 新条目补空译文
+  uv run tools/build_dialogue_esp.py <module> --accept-source  # 接受上游原文变更
+  uv run tools/build_dialogue_esp.py <module> --build          # 写回 ESP 并打包 7z
 
 发布包直接放到 ``output_archive``。manifest 写了 ``fomod`` 块时，``--build`` 会把
 本体插件放 ``Base/``、可选补丁放各自子目录，生成 ``fomod/ModuleConfig.xml`` +

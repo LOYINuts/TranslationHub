@@ -19,7 +19,7 @@ per-key English conflicts are reported for manual attention.
 ``manifest.json`` describes components; no mod list lives in this Python file.
 Translations live in ``translations.zh.json`` (key -> Chinese). This custom
 FOMOD project does not use the standard ``translations.json`` name, which
-``check_all.py`` reserves for mods registered in ``mods.toml``. For non-icon DSD
+``tools/check_all.py`` reserves for mods registered in ``mods.toml``. For non-icon DSD
 files the FOMOD detects the original English file with
 ``fileDependency ... state="Active"``, which MO2 honours for non-plugin files.
 """

@@ -2,12 +2,12 @@
 同步翻译工具：检测英文源文件中的新词条，更新 translations.json
 
 用法：
-  uv run sync_translation.py custommarkers --check        # 检查缺失词条和英文变更
-  uv run sync_translation.py custommarkers --sync         # 自动添加缺失词条（英文原文作为占位）
-  uv run sync_translation.py custommarkers --interactive  # 交互式添加翻译
-  uv run sync_translation.py custommarkers --accept-source # 确认英文变更并更新基线
-  uv run sync_translation.py custommarkers --changed        # 列出原文变更的键及现译文
-  uv run sync_translation.py --all --check                # 检查所有模组
+  uv run tools/sync_translation.py custommarkers --check        # 检查缺失词条和英文变更
+  uv run tools/sync_translation.py custommarkers --sync         # 自动添加缺失词条（英文原文作为占位）
+  uv run tools/sync_translation.py custommarkers --interactive  # 交互式添加翻译
+  uv run tools/sync_translation.py custommarkers --accept-source # 确认英文变更并更新基线
+  uv run tools/sync_translation.py custommarkers --changed        # 列出原文变更的键及现译文
+  uv run tools/sync_translation.py --all --check                # 检查所有模组
 """
 
 import glob

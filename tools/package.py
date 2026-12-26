@@ -12,11 +12,11 @@
 推不出来或对上多个时在 `mods.toml` 条目里写 `deploy = "<目录名>"` 指定。
 
 用法:
-    uv run package.py achievementinjector
-    uv run package.py achievementinjector obodyng
-    uv run package.py --all
-    uv run package.py --all --archive     # 额外压成 dist/<mod>.7z
-    uv run package.py --all --list        # 只列出会打包什么，不执行
+    uv run tools/package.py achievementinjector
+    uv run tools/package.py achievementinjector obodyng
+    uv run tools/package.py --all
+    uv run tools/package.py --all --archive     # 额外压成 dist/<mod>.7z
+    uv run tools/package.py --all --list        # 只列出会打包什么，不执行
 """
 
 from __future__ import annotations
