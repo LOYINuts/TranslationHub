@@ -104,14 +104,13 @@ uv run build_dialogue_esp.py <dir> --build          # 写回校验 → output_ar
 换框架只改路径与字段，目录不动。CLI 走 `config.setup_cli_logging`，`print` 只用于表格，
 不打印译文值（`--changed` 除外）。
 
-三类不接构建流程的目录：
+两类不接构建流程的目录：
 
 | 目录 | 内容 | 规则 |
 |---|---|---|
 | `dsd/` | DSD 导出的 ESP 字符串 JSON | 只改 `string` 字段 |
-| `xml/` | xTranslator 导出的 SST XML | 只改 `<Dest>`，保留 BOM、缩进与 `&apos;` |
 | `dialogue_mod_translation/` | 角色理解文档 + `terms.jsonl`；带 `manifest.json` 的是可构建对话 ESP 模块 | 每模组一个目录；JSONL 四字段 `term` / `translation` / `category` / `note`，别名、全名单独成行 |
 
-三者都不建 `mods.toml` 条目、不跑门禁，但翻完必须提交推送，不能只留工作区；
+两者都不建 `mods.toml` 条目、不跑门禁，但翻完必须提交推送，不能只留工作区；
 `terms.jsonl` 与全局表（`bdd-loyi-withlight-1-7.jsonl`、`bdd-packrat.jsonl`）重叠时以全局表为准。`category` 只用：人名、地名、组织、称号、技能、物品、名词、玩家名；
 查词：`rg -N '"term":\s*"X"' dialogue_mod_translation/*/terms.jsonl`。
