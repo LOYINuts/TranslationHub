@@ -8,7 +8,8 @@ Repeatable workflow on every upstream update:
      *text* entries of the DSD perk json files. Pure icon-glyph DSD entries
      and config files are left untouched.
   3. Diff extracted English against the stored snapshot (``units.json``) to
-     report new / changed / removed keys.
+     report new / changed / removed keys, then write the refreshed snapshot
+     back (``--inventory --dry`` reports only and does not write).
   4. ``--build`` renders the Chinese files and assembles the FOMOD.
 
 Some components ship several *variant* files with the same filename (e.g.
@@ -280,7 +281,7 @@ def build_units(manifest: dict, extracted: dict[str, Path]):
 # ── inventory ────────────────────────────────────────────────────────────────
 
 
-def cmd_inventory(manifest: dict) -> int:
+def cmd_inventory(manifest: dict, *, write: bool = True) -> int:
     extracted = prepare_extracted(manifest)
     try:
         units = build_units(manifest, extracted)
@@ -330,8 +331,11 @@ def cmd_inventory(manifest: dict) -> int:
                 print(f"    {key}: {sorted(vals)}")
 
     print(f"\n合计可翻译条目: {len(units)}")
-    save_json(UNITS, {"units": units})
-    print(f"已写入快照 {UNITS.relative_to(ROOT)}")
+    if write:
+        save_json(UNITS, {"units": units})
+        print(f"已写入快照 {UNITS.relative_to(ROOT)}")
+    else:
+        print("--dry：只比对，未写回快照")
     return 0
 
 
@@ -622,18 +626,25 @@ def cmd_build(manifest: dict) -> int:
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument(
-        "--inventory", action="store_true", help="解包、抽取并比对英文快照"
+        "--inventory",
+        action="store_true",
+        help="解包、抽取并比对英文快照，并写回 units.json（配 --dry 只读）",
     )
     parser.add_argument(
         "--sync", action="store_true", help="把缺失键补进 translations.zh.json"
     )
     parser.add_argument("--build", action="store_true", help="渲染中文文件并生成 FOMOD")
+    parser.add_argument(
+        "--dry", action="store_true", help="与 --inventory 连用：只比对，不写回快照"
+    )
     args = parser.parse_args()
+    if args.dry and not args.inventory:
+        parser.error("--dry 只能与 --inventory 连用")
     manifest = load_json(MANIFEST, None)
     if manifest is None:
         raise SystemExit(f"缺少 {MANIFEST}")
     if args.inventory:
-        return cmd_inventory(manifest)
+        return cmd_inventory(manifest, write=not args.dry)
     if args.sync:
         return cmd_sync()
     if args.build:
