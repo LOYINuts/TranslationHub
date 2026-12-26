@@ -14,14 +14,24 @@ description: Export, translate, and write back embedded strings in Skyrim ESP/ES
 | `extract_dsd_entries(plugins)` | `{插件名: Path}` → DSD 骨架（`string` 空） |
 | `load_dsd` / `dsd_key` / `dsd_plugin` / `is_translated` / `entry_status` | 读校验译文库、键、插件名、空译文判断、推导 `status` |
 | `dsd_report` / `sync_dsd` / `accept_source_dsd` | 对比 live/stored；新条目补空译文；接受原文变更 |
-| `extract_archive_entries(archive, plugin_folders)` | 解压 7z 后枚举 DSD 条目 |
 | `dsd_check_command` / `dsd_changed_command` / `dsd_sync_command` / `dsd_accept_command` | 共用 CLI 实现（`--check`/`--changed`/`--sync`/`--accept-source`） |
 | `write_translated_plugin(plugin, src, out_dir, entries)` | 写回译文、`save_bundle`、回读校验、头部校验 |
 | `check_import_result(result, expected)` | 要求 `matched == expected` 且 `mismatch == 0` |
 | `check_plugin_header` / `pack_7z` / `publish_dir` | 头部校验；临时包替换；暂存目录替换 dest |
 | `load_json` / `dump_json` / `find_seven_zip` | 小工具；`find_seven_zip(required=False)` 返回 `None` |
 
-脚本只 import `esp_io`，不要复制解析/写回代码。产物先写暂存目录，成功后才 `pack_7z`/`publish_dir`。
+脚本只 import `esp_io`/`fomod_io`，不要复制解析/写回/打包代码；产物先写暂存目录，成功后才 `pack_7z`/`publish_dir`。
+
+## FOMOD 组装：`fomod_io.py`
+
+`build_<mod>_fomod.py` 只留差异（`PROJECT` 与 `write_module_config`/`write_info` 的布局、文案），
+解包/校验/写回/暂存/打包/CLI 都在 `fomod_io.py`：
+
+- XML：`attr` / `type_required` / `type_dependency` / `render_plugin` / `render_group` / `config_xml` / `info_xml`（及 `write_*`）；`render_plugin(files=[(source, priority)] | None, flags=…)`
+- 构建：`build_esp_fomod(manifest, dsd_path, layout, write_xml, label, mirror=None)`，`layout` 为 `{插件: 暂存子目录}`，`mirror(folder, stage)` 复制静态树（missives 的 `interface/`）
+- 源 / CLI：`resolve_sources` / `live_entries`；`run_cli(PROJECT, build, label)`，带 `<dir>` 的 `cc_tweaks` 自 parse 后调 `dispatch`
+- manifest 两种：单归档 `archive`+`plugins`；多归档 `archives`+`required`/`optional`（见 `cc_tweaks`）
+- 例外：`build_veldun_ui_fomod.py`（tab/ini/DSD/tween 多文件）与 `build_dialogue_esp.py`（独立对话流程）自建 FOMOD XML，不走 `fomod_io`
 
 ## DSD 译文库（`translations.dsd.json`）
 
@@ -49,8 +59,8 @@ DSD 数组，每模块一份，只改 `string`：
 
 ## CLI
 
-对话模组：`uv run build_dialogue_esp.py <dir> <action>`；FOMOD 脚本（missives/provenance/vagrants）：
-`uv run build_<mod>_fomod.py <action>`。动作互斥，不传默认 `--check`，`--yes` 仅配 `--sync`，
+对话模组 `build_dialogue_esp.py <dir> <action>`；FOMOD `build_<mod>_fomod.py <action>`；`cc_tweaks`
+多模组 `build_cc_tweaks_fomod.py <dir> <action>`。动作互斥，默认 `--check`，`--yes` 仅配 `--sync`，
 非 `--changed` 不打印译文值：
 
 - `--check` 缺条目/原文变更/空译文时非零；`--changed` 只读列新旧原文
@@ -64,11 +74,10 @@ DSD 数组，每模块一份，只改 `string`：
 `base_folder`/`base_group`/`base_plugin`/`base_description`/`optional[...]`）+ `translations.dsd.json`。
 带 `fomod` 时 `--build` 输出 `Base/`+补丁目录+`fomod/` 到 `fomod.output_dir` 再压 7z。
 
-**B. 新模组 FOMOD**（`other_translation/<mod>/`）：照抄 `vagrants`/`provenance`，脚本
-`build_<mod>_fomod.py`。manifest：`archive`、`output_fomod`、`plugins`（插件→解压子目录），
-部分打包另写 `translated`（插件→输出目录）。检查用 `extract_archive_entries` + `dsd_*_command`；
-构建解压 → `extract_dsd_entries` 校验 → `write_translated_plugin` → 复制暂存 → XML →
-`pack_7z(config.fomod_archive_path(...))` → `publish_dir`。
+**B. 新模组 FOMOD**（`other_translation/<mod>/`）：照抄 `vagrants`/`provenance`。脚本只写 `PROJECT`、
+`write_module_config`/`write_info`/`write_xml`、`build`（`build_esp_fomod`）、`main`（`run_cli`）；
+解包/校验/写回/打包都在 `fomod_io`。manifest：`archive`、`output_fomod`、`plugins`（插件→解压子目录），
+部分打包加 `translated`；多归档用 `archives`+`required`/`optional`。
 
 ## 排错
 
