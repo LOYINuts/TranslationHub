@@ -359,7 +359,7 @@ def pack_group(
     ]
     if missing:
         log.error(
-            f"[失败] {mod_dir}: 产物缺失 {', '.join(missing)}，先运行 build_all.py"
+            f"[失败] {mod_dir}: 产物缺失 {', '.join(missing)}，先运行 tools/build_all.py"
         )
         return False
 

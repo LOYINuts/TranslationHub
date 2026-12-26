@@ -18,7 +18,7 @@
 本体插件放 ``Base/``、可选补丁放各自子目录，生成 ``fomod/ModuleConfig.xml`` +
 ``info.xml`` 到 ``fomod.output_dir`` 再压 7z（补丁按 manifest 的 ``dependency`` 用
 ``fileDependency state="Active"`` 默认推荐）。ESP 解析 / 写回 / 校验都在
-``esp_io.py``（bethkit，不需要 xEdit 与前置文件）。
+``tools/esp_io.py``（bethkit，不需要 xEdit 与前置文件）。
 """
 
 from __future__ import annotations

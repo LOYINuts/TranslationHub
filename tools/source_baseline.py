@@ -138,7 +138,7 @@ def describe_baseline(
     """Human-readable issue lines; no translation values are printed."""
     if not initialized:
         return [
-            "[未基线] 缺少英文基线；先运行 sync_translation.py <mod> --accept-source 初始化"
+            "[未基线] 缺少英文基线；先运行 tools/sync_translation.py <mod> --accept-source 初始化"
         ]
     lines = []
     if changed:

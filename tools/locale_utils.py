@@ -18,7 +18,7 @@ BOM_UTF16_BE = b"\xfe\xff"
 BOM_UTF8 = b"\xef\xbb\xbf"
 
 # ── 输出编码白名单 ────────────────────────────────────────────────────────────
-# config.py 用它校验 mods.toml，build_all.py 用它建立写入器映射。
+# tools/config.py 用它校验 mods.toml，tools/build_all.py 用它建立写入器映射。
 WRITE_ENCODINGS = ("utf-8", "utf-8-bom", "utf16-le-bom")
 
 
