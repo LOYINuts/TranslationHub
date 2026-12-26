@@ -34,7 +34,6 @@ import os
 import shutil
 import struct
 import subprocess
-import tempfile
 from collections import Counter
 from collections.abc import Iterator
 from contextlib import contextmanager
@@ -543,28 +542,6 @@ def accept_source_dsd(stored: list[dict], live: list[dict]) -> tuple[list[dict],
             changed.append(key)
         entry["editor_id"] = live_entry.get("editor_id", "")
     return stored, changed
-
-
-def extract_archive_entries(
-    archive: Path, plugin_folders: dict[str, str]
-) -> list[dict]:
-    """解压上游 7z 后枚举 DSD 条目，供 FOMOD 构建脚本做检查/同步。"""
-    seven = find_seven_zip()
-    extracted = Path(tempfile.mkdtemp(prefix="esp_archive_"))
-    try:
-        subprocess.run(
-            [seven, "x", str(archive), f"-o{extracted}", "-y"],
-            check=True,
-            stdout=subprocess.DEVNULL,
-            stderr=subprocess.DEVNULL,
-        )
-        sources = {
-            plugin: extracted / folder / plugin
-            for plugin, folder in plugin_folders.items()
-        }
-        return extract_dsd_entries(sources)
-    finally:
-        shutil.rmtree(extracted, ignore_errors=True)
 
 
 def dsd_check_command(
