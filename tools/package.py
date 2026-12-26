@@ -46,7 +46,7 @@ from locale_utils import glob_line_sources
 
 log = logging.getLogger(__name__)
 
-REPO = os.path.dirname(os.path.abspath(__file__))
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIST = os.path.join(REPO, "dist")
 
 # 未配置 package 时的默认落点目录
@@ -444,7 +444,7 @@ def main() -> int:
 
     if not args.skip_build and not args.list:
         log.info("先构建产物")
-        command = [sys.executable, os.path.join(REPO, "build_all.py")] + [
+        command = [sys.executable, os.path.join(REPO, "tools", "build_all.py")] + [
             c.dir for c in targets
         ]
         result = subprocess.run(command, cwd=REPO, check=False)

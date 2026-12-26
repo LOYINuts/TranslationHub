@@ -1,18 +1,19 @@
 # TranslationHub 项目规范
 
 英文源文件是全部输入，`translations.json`（ESP 模组为 `translations.dsd.json`）是唯一可编辑源；产物与英文源只读，
-`.translations.source.json` 由 `sync_translation.py` 维护。风格见 `game-translation`，
+`.translations.source.json` 由 `tools/sync_translation.py` 维护。风格见 `game-translation`，
 字段、编码与 `upstream` 见 `translation-io`。ESP/ESL 的 bethkit 字符串读写见 `esp-bethkit`。
+所有 Python 工具集中在 `tools/`，命令一律 `uv run tools/<script>.py`。
 
 ## 翻译一个模组
 
 `<name>` = `mods.toml` 的 `dir` 或目录 basename；类型只由 `mods.toml` 条目决定。
 
 ```bash
-uv run sync_translation.py <name> --check       # 已有：缺键 / 原文变更 / 无基线 / 译文仍等于原文，命中非零
-uv run sync_translation.py <name> --sync --yes  # 新模组：生成英文骨架（缺键未补齐不写基线）
-uv run build_all.py <name> && uv run verify_translation.py <name>
-uv run package.py <name>                        # dist/ + 部署到 MO2 汉化目录
+uv run tools/sync_translation.py <name> --check       # 已有：缺键 / 原文变更 / 无基线 / 译文仍等于原文，命中非零
+uv run tools/sync_translation.py <name> --sync --yes  # 新模组：生成英文骨架（缺键未补齐不写基线）
+uv run tools/build_all.py <name> && uv run tools/verify_translation.py <name>
+uv run tools/package.py <name>                        # dist/ + 部署到 MO2 汉化目录
 ```
 
 | 源 | 只改这里 |
@@ -36,7 +37,7 @@ uv run package.py <name>                        # dist/ + 部署到 MO2 汉化�
 
 ## 上游更新
 
-`uv run check_upstream.py <name> [--dry]` 拉上游覆盖本地英文源，再自动跑 `--check`。
+`uv run tools/check_upstream.py <name> [--dry]` 拉上游覆盖本地英文源，再自动跑 `--check`。
 退出码：0 无差异、1 有差异、2 网络/路径/失败；`--dry` 只比字节不写。
 URL 走 `UPSTREAM_PROXY`（默认 127.0.0.1:7897，空 = 直连）；`.bsa` / `.ba2` 用 bethkit 的
 `Archive` 直接读成员（不再需要 `BSARCH_EXE`）。
@@ -44,9 +45,9 @@ URL 走 `UPSTREAM_PROXY`（默认 127.0.0.1:7897，空 = 直连）；`.bsa` / `.
 
 ## 提交前
 
-只改译文（单模组）：`sync_translation.py <name> --check` → `build_all.py <name>` →
-`verify_translation.py <name>` → `package.py <name>`，退出码 0 即可提交。
-改了工具（`*.py`）、`mods.toml` 或跨多个模组时，改跑全量 `uv run check_all.py`。
+只改译文（单模组）：`tools/sync_translation.py <name> --check` → `tools/build_all.py <name>` →
+`tools/verify_translation.py <name>` → `tools/package.py <name>`，退出码 0 即可提交。
+改了工具（`tools/*.py`）、`mods.toml` 或跨多个模组时，改跑全量 `uv run tools/check_all.py`。
 Python 代码统一用 `uv run ruff format .` 格式化，门禁会检查格式。
 只改文档或名词表（`*.md`、`terms.jsonl`）不用跑门禁。
 提交信息 `type(scope): 中文描述`：type 取 feat/fix/chore/docs/refactor，scope 用模组短名或工具名
@@ -60,7 +61,7 @@ Python 代码统一用 `uv run ruff format .` 格式化，门禁会检查格式�
 落点取 `mods.toml` 的 `package`；未写时按 `output` 推导：带 `interface/` / `SKSE/` 前缀沿用，
 否则拼 `interface/translations/`。`interface/translations/` 英中同名都打，`SKSE/Plugins/`
 只打英文名（内容都是中文）；插件自解析文本（如 dMenu 的 `translations.txt`）产物加 `_zh`，
-`package` 写回源文件名。更新译文后必须重跑 `package.py`；`dist/` 不入库；`[[qt]]` 配了 `qm` 时打包 qm。
+`package` 写回源文件名。更新译文后必须重跑 `tools/package.py`；`dist/` 不入库；`[[qt]]` 配了 `qm` 时打包 qm。
 
 部署默认把 `dist/<name>/` 覆盖到由 `upstream` 推导的 `<目录> 汉化`（或 `和光汉化`），
 例外写 `deploy = "<目录名>"` / `deploy = false`，推不出且没写报错退出（`--list` 只警告）。
@@ -70,9 +71,9 @@ Python 代码统一用 `uv run ruff format .` 格式化，门禁会检查格式�
 
 ## ESP 汉化（esp_translation）
 
-ESP 读写校验在 `esp_io.py`，FOMOD 组装（解包→写回→暂存→`pack_7z`/`publish_dir`、XML、CLI）在
-`fomod_io.py`，都直接 import，不要复制。新模组照抄 `vagrants`：数据放 `esp_translation/<mod>/`，
-`build_<mod>_fomod.py` 只声明 manifest 路径 + `write_module_config`/`write_info`（布局与文案），
+ESP 读写校验在 `tools/esp_io.py`，FOMOD 组装（解包→写回→暂存→`pack_7z`/`publish_dir`、XML、CLI）在
+`tools/fomod_io.py`，都直接 import，不要复制。新模组照抄 `vagrants`：数据放 `esp_translation/<mod>/`，
+`tools/build_<mod>_fomod.py` 只声明 manifest 路径 + `write_module_config`/`write_info`（布局与文案），
 其余调 `fomod_io`（`veldun-ui` 在 `custom_fomod/`、对话 ESP 均为另类流程，不套此模板）。唯一可编辑源 `translations.dsd.json`（DSD 数组，只改 `string`）；键、`index`
 派生规则、`status` 等细节见 skill `esp-bethkit`。manifest 用 `archive` + `output_fomod` + `plugins`
 （插件→解压子目录），部分打包另写 `translated`（插件→输出目录）；多归档用 `archives` +
@@ -80,19 +81,19 @@ ESP 读写校验在 `esp_io.py`，FOMOD 组装（解包→写回→暂存→`pac
 `--accept-source` / `--build`；写回必须 `inline_encoding="utf-8"`，保留原文尾部空白，空串/纯空白为
 缺译，译文等于原文视为保留英文（仅警告），`HDPT`/`CLAS` 不翻。产物先写暂存目录再 `pack_7z`/
 `publish_dir`；FOMOD 落 `F:/archive/FOMOD/<name>`，7z 落 `<archive_root>/<name>.7z`。完成后
-`uv run ruff format .` → `uv run check_all.py` → 实跑构建脚本 → 提交并 `git push`。
+`uv run ruff format .` → `uv run tools/check_all.py` → 实跑构建脚本 → 提交并 `git push`。
 
 ## 对话模组 ESP（dialogue_mod_translation 下的可构建模块）
 
 `dialogue_mod_translation/<dir>/` 放 `manifest.json` + `translations.dsd.json`，用
-`build_dialogue_esp.py <dir>` 维护（不改 ESP 源）：
+`tools/build_dialogue_esp.py <dir>` 维护（不改 ESP 源）：
 
 ```bash
-uv run build_dialogue_esp.py <dir> --check          # 缺条目/原文变更/空译文非零
-uv run build_dialogue_esp.py <dir> --changed        # 看原文变更（可打印原文）
-uv run build_dialogue_esp.py <dir> --sync --yes     # 新条目补空译文
-uv run build_dialogue_esp.py <dir> --accept-source  # 接受新英文
-uv run build_dialogue_esp.py <dir> --build          # 写回校验 → output_archive 的 7z
+uv run tools/build_dialogue_esp.py <dir> --check          # 缺条目/原文变更/空译文非零
+uv run tools/build_dialogue_esp.py <dir> --changed        # 看原文变更（可打印原文）
+uv run tools/build_dialogue_esp.py <dir> --sync --yes     # 新条目补空译文
+uv run tools/build_dialogue_esp.py <dir> --accept-source  # 接受新英文
+uv run tools/build_dialogue_esp.py <dir> --build          # 写回校验 → output_archive 的 7z
 ```
 
 更新：`--check` → `--changed` → `--sync --yes` → 补译 → `--accept-source` → `--build`。

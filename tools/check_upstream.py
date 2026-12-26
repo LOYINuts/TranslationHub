@@ -25,7 +25,6 @@ import urllib.request
 from pathlib import Path
 
 from bethkit import Archive
-
 from config import matches_filter, repo_root, setup_cli_logging
 
 log = logging.getLogger("check_upstream")
@@ -92,8 +91,11 @@ def read_bsa_member(archive: str, member: str) -> bytes:
 
 def run_check(mod_dir: str) -> int:
     """写完后用 sync_translation 判断差异，返回它的退出码。"""
+    script = os.path.join(
+        os.path.dirname(os.path.abspath(__file__)), "sync_translation.py"
+    )
     result = subprocess.run(
-        [sys.executable, "sync_translation.py", mod_dir, "--check"],
+        [sys.executable, script, mod_dir, "--check"],
         cwd=repo_root(),
         check=False,
     )

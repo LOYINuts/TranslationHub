@@ -19,7 +19,8 @@ from config import setup_cli_logging
 
 log = logging.getLogger(__name__)
 
-ROOT = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+TOOLS = os.path.join(ROOT, "tools")
 
 SELF_CHECKS = (
     ("locale_utils.py", "--self-check"),
@@ -98,11 +99,12 @@ def check_structure() -> int:
 
 def run(script: str, *args: str, verbose: bool = False) -> int:
     """Run one project CLI with the current interpreter. Return its exit code."""
-    command = [sys.executable, os.path.join(ROOT, script), *args]
+    command = [sys.executable, os.path.join(TOOLS, script), *args]
     if verbose:
         command.append("--verbose")
     log.info(
-        "uv run %s", " ".join((script, *args, *(["--verbose"] if verbose else [])))
+        "uv run tools/%s",
+        " ".join((script, *args, *(["--verbose"] if verbose else []))),
     )
     result = subprocess.run(command, cwd=ROOT, check=False)
     if result.returncode != 0:

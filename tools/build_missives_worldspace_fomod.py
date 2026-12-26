@@ -13,8 +13,8 @@ from xml.sax.saxutils import escape
 
 import fomod_io
 
-HERE = Path(__file__).resolve().parent
-PROJECT = HERE / "esp_translation" / "missives-worldspace"
+ROOT = Path(__file__).resolve().parent.parent
+PROJECT = ROOT / "esp_translation" / "missives-worldspace"
 
 # (display name, output folder, plugin file, worldspace master it needs)
 MISSIVE_PLUGINS = [

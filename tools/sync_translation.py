@@ -761,7 +761,7 @@ def main():
     if args.yes and not (args.sync or args.interactive):
         parser.error("--yes 只能配合 --sync 或 --interactive")
 
-    root_dir = os.path.dirname(os.path.abspath(__file__))
+    root_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     line_configs, json_configs, qt_configs = load_repo_configs(root_dir)
     tasks = (
         [("line", c) for c in line_configs]

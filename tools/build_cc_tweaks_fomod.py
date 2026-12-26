@@ -18,7 +18,7 @@ from pathlib import Path
 
 import fomod_io
 
-HERE = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 
 
 def write_module_config(root: Path, manifest: dict) -> None:
@@ -87,7 +87,7 @@ def main() -> int:
     fomod_io.add_action_arguments(parser)
     args = parser.parse_args()
     fomod_io.validate_action_args(parser, args)
-    project = HERE / "esp_translation" / args.dir
+    project = ROOT / "esp_translation" / args.dir
     return fomod_io.dispatch(project, args, build, args.dir)
 
 

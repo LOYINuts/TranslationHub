@@ -113,7 +113,8 @@ def matches_filter(mod_dir: str, filters) -> bool:
 
 
 def repo_root() -> str:
-    return os.path.dirname(os.path.abspath(__file__))
+    # 工具都在 tools/ 下，仓库根是其上一级
+    return os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
 def archive_root_from_mods_toml(root: str | None = None) -> str | None:

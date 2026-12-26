@@ -368,7 +368,7 @@ def main(argv=None):
     setup_cli_logging(
         verbose=args.verbose
     )  # ponytail: logging set up in main, not at import
-    root = os.path.dirname(os.path.abspath(__file__))
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     filters = set(args.mods) if args.mods else None
     configs, json_mods, qt_mods = load_repo_configs(root)
     tasks = (

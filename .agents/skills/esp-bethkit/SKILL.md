@@ -7,7 +7,7 @@ description: Export, translate, and write back embedded strings in Skyrim ESP/ES
 
 用 `bethkit` 直接解析/写回 Skyrim SE 插件；不需要 xEdit、masters、staging、load order 或 Data 目录。
 
-## 唯一实现：`esp_io.py`
+## 唯一实现：`tools/esp_io.py`
 
 | 函数 | 作用 |
 |---|---|
@@ -22,16 +22,16 @@ description: Export, translate, and write back embedded strings in Skyrim ESP/ES
 
 脚本只 import `esp_io`/`fomod_io`，不要复制解析/写回/打包代码；产物先写暂存目录，成功后才 `pack_7z`/`publish_dir`。
 
-## FOMOD 组装：`fomod_io.py`
+## FOMOD 组装：`tools/fomod_io.py`
 
-`build_<mod>_fomod.py` 只留差异（`PROJECT` 与 `write_module_config`/`write_info` 的布局、文案），
+`tools/build_<mod>_fomod.py` 只留差异（`PROJECT` 与 `write_module_config`/`write_info` 的布局、文案），
 解包/校验/写回/暂存/打包/CLI 都在 `fomod_io.py`：
 
 - XML：`attr` / `type_required` / `type_dependency` / `render_plugin` / `render_group` / `config_xml` / `info_xml`（及 `write_*`）；`render_plugin(files=[(source, priority)] | None, flags=…)`
 - 构建：`build_esp_fomod(manifest, dsd_path, layout, write_xml, label, mirror=None)`，`layout` 为 `{插件: 暂存子目录}`，`mirror(folder, stage)` 复制静态树（missives 的 `interface/`）
 - 源 / CLI：`resolve_sources` / `live_entries`；`run_cli(PROJECT, build, label)`，带 `<dir>` 的 `cc_tweaks` 自 parse 后调 `dispatch`
 - manifest 两种：单归档 `archive`+`plugins`；多归档 `archives`+`required`/`optional`（见 `cc_tweaks`）
-- 例外：`build_veldun_ui_fomod.py`（tab/ini/DSD/tween 多文件）与 `build_dialogue_esp.py`（独立对话流程）自建 FOMOD XML，不走 `fomod_io`
+- 例外：`tools/build_veldun_ui_fomod.py`（tab/ini/DSD/tween 多文件）与 `tools/build_dialogue_esp.py`（独立对话流程）自建 FOMOD XML，不走 `fomod_io`
 
 ## DSD 译文库（`translations.dsd.json`）
 
@@ -59,8 +59,8 @@ DSD 数组，每模块一份，只改 `string`：
 
 ## CLI
 
-对话模组 `build_dialogue_esp.py <dir> <action>`；FOMOD `build_<mod>_fomod.py <action>`；`cc_tweaks`
-多模组 `build_cc_tweaks_fomod.py <dir> <action>`。动作互斥，默认 `--check`，`--yes` 仅配 `--sync`，
+对话模组 `tools/build_dialogue_esp.py <dir> <action>`；FOMOD `tools/build_<mod>_fomod.py <action>`；`cc_tweaks`
+多模组 `tools/build_cc_tweaks_fomod.py <dir> <action>`。动作互斥，默认 `--check`，`--yes` 仅配 `--sync`，
 非 `--changed` 不打印译文值：
 
 - `--check` 缺条目/原文变更/空译文时非零；`--changed` 只读列新旧原文
@@ -83,4 +83,4 @@ DSD 数组，每模块一份，只改 `string`：
 
 - `write_translated_plugin` 报缺条目/原文变更/空译文：`--sync --yes` / `--changed`+`--accept-source` / 补译 `string`。
 - 回读不一致由 `check_import_result` 列 rec/field/expected/actual 前 10 条。
-- 完成后：`uv run ruff format .` → `uv run check_all.py`（改工具/mods.toml）→ 实跑构建 → 提交并 `git push`。
+- 完成后：`uv run ruff format .` → `uv run tools/check_all.py`（改工具/mods.toml）→ 实跑构建 → 提交并 `git push`。

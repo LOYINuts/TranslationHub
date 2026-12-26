@@ -38,8 +38,8 @@ from pathlib import Path
 from config import fomod_archive_path
 from esp_io import find_seven_zip, pack_7z, publish_dir
 
-HERE = Path(__file__).resolve().parent
-PROJECT = HERE / "custom_fomod" / "veldun-ui"
+ROOT = Path(__file__).resolve().parent.parent
+PROJECT = ROOT / "custom_fomod" / "veldun-ui"
 MANIFEST = PROJECT / "manifest.json"
 UNITS = PROJECT / "units.json"
 TRANSLATIONS = PROJECT / "translations.zh.json"
@@ -331,7 +331,7 @@ def cmd_inventory(manifest: dict) -> int:
 
     print(f"\n合计可翻译条目: {len(units)}")
     save_json(UNITS, {"units": units})
-    print(f"已写入快照 {UNITS.relative_to(HERE)}")
+    print(f"已写入快照 {UNITS.relative_to(ROOT)}")
     return 0
 
 

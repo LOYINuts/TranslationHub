@@ -13,8 +13,8 @@ from pathlib import Path
 
 import fomod_io
 
-HERE = Path(__file__).resolve().parent
-PROJECT = HERE / "esp_translation" / "provenance"
+ROOT = Path(__file__).resolve().parent.parent
+PROJECT = ROOT / "esp_translation" / "provenance"
 
 
 def _conditional_patterns() -> list[str]:

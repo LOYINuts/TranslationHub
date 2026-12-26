@@ -676,7 +676,7 @@ def main():
 
     setup_cli_logging(verbose=args.verbose)
 
-    root = os.path.dirname(os.path.abspath(__file__))
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
     # 加载配置 ponytail: single loader in config.py
     global MOD_CONFIGS, JSON_MODS, QT_MODS

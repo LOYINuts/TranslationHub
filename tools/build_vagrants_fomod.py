@@ -12,8 +12,8 @@ from pathlib import Path
 
 import fomod_io
 
-HERE = Path(__file__).resolve().parent
-PROJECT = HERE / "esp_translation" / "vagrants"
+ROOT = Path(__file__).resolve().parent.parent
+PROJECT = ROOT / "esp_translation" / "vagrants"
 
 
 def write_module_config(root: Path, manifest: dict) -> None:
