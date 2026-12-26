@@ -3,7 +3,7 @@
 
 每个模组脚本只保留真正的差异：
 
-  * ``PROJECT``（``other_translation/<mod>``）与 manifest 路径
+  * ``PROJECT``（``esp_translation/<mod>``）与 manifest 路径
   * ``write_module_config`` / ``write_info`` 里的组件布局、描述文案
 
 其余解包 → 抽取 DSD 条目 → 校验译文库 → 写回译文 → 暂存 → 拼 XML →

@@ -40,7 +40,7 @@ GATE = (
 # git status 看不到，只能主动扫
 STRUCTURE_ROOTS = (
     "menu_translation",
-    "other_translation",
+    "esp_translation",
     "descriptionmods",
     "dialogue_mod_translation",
 )

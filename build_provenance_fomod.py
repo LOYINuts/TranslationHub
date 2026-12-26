@@ -14,7 +14,7 @@ from pathlib import Path
 import fomod_io
 
 HERE = Path(__file__).resolve().parent
-PROJECT = HERE / "other_translation" / "provenance"
+PROJECT = HERE / "esp_translation" / "provenance"
 
 
 def _conditional_patterns() -> list[str]:

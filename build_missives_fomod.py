@@ -14,7 +14,7 @@ from pathlib import Path
 import fomod_io
 
 HERE = Path(__file__).resolve().parent
-PROJECT = HERE / "other_translation" / "missives"
+PROJECT = HERE / "esp_translation" / "missives"
 INTERFACE_DIR = PROJECT / "interface"
 MOD_TITLE = "Missives"
 MOD_URL = "https://www.nexusmods.com/skyrimspecialedition/mods/17576"

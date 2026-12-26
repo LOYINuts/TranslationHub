@@ -14,7 +14,7 @@ from xml.sax.saxutils import escape
 import fomod_io
 
 HERE = Path(__file__).resolve().parent
-PROJECT = HERE / "other_translation" / "missives-worldspace"
+PROJECT = HERE / "esp_translation" / "missives-worldspace"
 
 # (display name, output folder, plugin file, worldspace master it needs)
 MISSIVE_PLUGINS = [

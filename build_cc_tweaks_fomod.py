@@ -4,7 +4,7 @@
 用法：
     uv run build_cc_tweaks_fomod.py <dir> [--check|--changed|--sync --yes|--accept-source|--build]
 
-``<dir>`` 是 ``other_translation/`` 下含 ``manifest.json`` 与 ``translations.dsd.json``
+``<dir>`` 是 ``esp_translation/`` 下含 ``manifest.json`` 与 ``translations.dsd.json``
 的目录。manifest 用 ``archives`` 列出一个或多个上游 7z、用 ``plugins`` 指向包内插件，
 可把本体与可选补丁打进同一个 FOMOD（补丁按 ``dependency`` 生成依赖感知的可选组件）。
 只输出汉化后的 ESP 载荷；先装原版，再用本包覆盖。
@@ -83,11 +83,11 @@ def build(manifest: dict, dsd_path: Path) -> int:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    parser.add_argument("dir", help="other_translation 下的模组目录名")
+    parser.add_argument("dir", help="esp_translation 下的模组目录名")
     fomod_io.add_action_arguments(parser)
     args = parser.parse_args()
     fomod_io.validate_action_args(parser, args)
-    project = HERE / "other_translation" / args.dir
+    project = HERE / "esp_translation" / args.dir
     return fomod_io.dispatch(project, args, build, args.dir)
 
 

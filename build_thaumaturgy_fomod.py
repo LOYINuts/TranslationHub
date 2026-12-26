@@ -14,7 +14,7 @@ from pathlib import Path
 import fomod_io
 
 HERE = Path(__file__).resolve().parent
-PROJECT = HERE / "other_translation" / "thaumaturgy"
+PROJECT = HERE / "esp_translation" / "thaumaturgy"
 MOD_TITLE = "Thaumaturgy - An Enchanting Overhaul"
 MOD_URL = "https://www.nexusmods.com/skyrimspecialedition/mods/57138"
 

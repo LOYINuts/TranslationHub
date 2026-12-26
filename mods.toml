@@ -156,7 +156,7 @@ sep = "\t"
 encoding = "utf16-le-bom"
 
 [[line]]
-dir = "other_translation/music-conductor"
+dir = "menu_translation/music-conductor"
 source = "SKSE/Plugins/translations/MusicConductor_en.txt"
 upstream = "Music Conductor/SKSE/Plugins/translations/MusicConductor_en.txt"
 output = "SKSE/Plugins/translations/MusicConductor_zh.txt"
@@ -165,7 +165,7 @@ sep = "="
 encoding = "utf-8"
 
 [[line]]
-dir = "other_translation/smart-search"
+dir = "menu_translation/smart-search"
 deploy = false
 source = "interface/translations/SmartSearch_en.ini"
 output = "interface/translations/SmartSearch_zhcn.ini"
@@ -173,7 +173,7 @@ sep = " = "
 encoding = "utf-8"
 
 [[line]]
-dir = "other_translation/skyrim-party-sheet"
+dir = "menu_translation/skyrim-party-sheet"
 source = "SKSE/Plugins/translations/PartySheet_en.txt"
 output = "SKSE/Plugins/translations/PartySheet_zh.txt"
 sep = "="
@@ -191,7 +191,7 @@ encoding = "utf-8"
 package = "SKSE/Plugins/DetailedMiniMap/Translations/zh.txt"
 
 [[line]]
-dir = "other_translation/custom-markers"
+dir = "menu_translation/custom-markers"
 source = "SKSE/Plugins/Translations/CustomMarkers_en.txt"
 upstream = "Custom Markers - Map - Mini Radar - Beacons/SKSE/Plugins/Translations/CustomMarkers_en.txt"
 output = "SKSE/Plugins/Translations/CustomMarkers_zh.txt"
@@ -200,7 +200,7 @@ encoding = "utf-8"
 package = "SKSE/Plugins/Translations/CustomMarkers_zh.txt"
 
 [[line]]
-dir = "other_translation/romantasy"
+dir = "menu_translation/romantasy"
 source = "Magelight/Romantasy/js/strings.js"
 upstream = "Romantasy - An Elegant Romance System/Magelight/Romantasy/js/strings.js"
 output = "Magelight/Romantasy/js/strings_zh.js"
@@ -520,7 +520,7 @@ upstream = "Quick Commands/Viny Mods/Console Commands/Language.json"
 output = "Viny Mods/Console Commands/Language_zh.json"
 
 [[json]]
-dir = "other_translation/modex"
+dir = "menu_translation/modex"
 source = "Interface/Modex/language/english.json"
 upstream = "Modex - A Mod Explorer Menu (AddItemMenu)/Interface/Modex/language/english.json"
 output = "Interface/Modex/language/chinese.json"
@@ -535,7 +535,7 @@ output = "interface/translations/config_zh.json"
 package = "interface/translations/config.json"
 
 [[json]]
-dir = "other_translation/new-skill-menu"
+dir = "menu_translation/new-skill-menu"
 deploy = false
 source = "Viny Mods/NSM/Localization/NSM_Language.json"
 output = "Viny Mods/NSM/Localization/NSM_Language_zh.json"
@@ -689,7 +689,7 @@ upstream = "https://raw.githubusercontent.com/Abi822/Orbit-Menu-NG/main/lang/Orb
 package = "SKSE/Plugins/Orbit Menu/lang/zh_cn.json"
 
 [[qt]]
-dir = "other_translation/eslifer"
+dir = "menu_translation/eslifer"
 deploy = false
 source = "origin/eslifier_translation.ts"
 output = "eslifier_translation.ts"
@@ -724,7 +724,7 @@ encoding = "utf16-le-bom"
 
 
 [[json]]
-dir = "other_translation/risas"
+dir = "menu_translation/risas"
 source = "SKSE/Plugins/RisaAllInOneMenu/Translations/en.json"
 upstream = "Risas All In One Menu/SKSE/Plugins/RisaAllInOneMenu/Translations/en.json"
 output = "SKSE/Plugins/RisaAllInOneMenu/Translations/zh-cn.json"
@@ -732,7 +732,7 @@ translation_section = "RisaAllInOneMenu"
 package = "SKSE/Plugins/RisaAllInOneMenu/Translations/zh-cn.json"
 
 [[json]]
-dir = "other_translation/risas"
+dir = "menu_translation/risas"
 source = "SKSE/Plugins/RisaUI/Translations/en.json"
 upstream = "Risas All In One Menu/SKSE/Plugins/RisaUI/Translations/en.json"
 output = "SKSE/Plugins/RisaUI/Translations/zh-cn.json"

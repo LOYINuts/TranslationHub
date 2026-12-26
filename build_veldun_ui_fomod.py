@@ -39,7 +39,7 @@ from config import fomod_archive_path
 from esp_io import find_seven_zip, pack_7z, publish_dir
 
 HERE = Path(__file__).resolve().parent
-PROJECT = HERE / "other_translation" / "veldun-ui"
+PROJECT = HERE / "menu_translation" / "veldun-ui"
 MANIFEST = PROJECT / "manifest.json"
 UNITS = PROJECT / "units.json"
 TRANSLATIONS = PROJECT / "translations.zh.json"

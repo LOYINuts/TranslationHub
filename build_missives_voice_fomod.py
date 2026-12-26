@@ -13,7 +13,7 @@ from pathlib import Path
 import fomod_io
 
 HERE = Path(__file__).resolve().parent
-PROJECT = HERE / "other_translation" / "missives-voice"
+PROJECT = HERE / "esp_translation" / "missives-voice"
 MOD_TITLE = "Missives - Voice and Quest Expansion"
 MOD_URL = "https://www.nexusmods.com/skyrimspecialedition/mods/166094"
 
