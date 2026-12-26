@@ -41,6 +41,7 @@ GATE = (
 STRUCTURE_ROOTS = (
     "menu_translation",
     "esp_translation",
+    "custom_fomod",
     "descriptionmods",
     "dialogue_mod_translation",
 )
