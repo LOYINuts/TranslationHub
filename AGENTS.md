@@ -68,12 +68,12 @@ Python 代码统一用 `uv run ruff format .` 格式化，门禁会检查格式�
 `archive_root` 只取 `[upstream] archive_root`，没配就不归档。
 部署内容有变化时，才把汉化目录 `meta.ini` 的 `version=` 跟本体对齐；内容未变则保留原版本号。
 
-## ESP 汉化（other_translation）
+## ESP 汉化（esp_translation）
 
 ESP 读写校验在 `esp_io.py`，FOMOD 组装（解包→写回→暂存→`pack_7z`/`publish_dir`、XML、CLI）在
-`fomod_io.py`，都直接 import，不要复制。新模组照抄 `vagrants`：数据放 `other_translation/<mod>/`，
+`fomod_io.py`，都直接 import，不要复制。新模组照抄 `vagrants`：数据放 `esp_translation/<mod>/`，
 `build_<mod>_fomod.py` 只声明 manifest 路径 + `write_module_config`/`write_info`（布局与文案），
-其余调 `fomod_io`（`veldun-ui`、对话 ESP 另类流程，不套此模板）。唯一可编辑源 `translations.dsd.json`（DSD 数组，只改 `string`）；键、`index`
+其余调 `fomod_io`（`veldun-ui` 在 `menu_translation/`、对话 ESP 均为另类流程，不套此模板）。唯一可编辑源 `translations.dsd.json`（DSD 数组，只改 `string`）；键、`index`
 派生规则、`status` 等细节见 skill `esp-bethkit`。manifest 用 `archive` + `output_fomod` + `plugins`
 （插件→解压子目录），部分打包另写 `translated`（插件→输出目录）；多归档用 `archives` +
 `required`/`optional`（见 `cc_tweaks`）。命令 `--check` / `--changed` / `--sync --yes` /

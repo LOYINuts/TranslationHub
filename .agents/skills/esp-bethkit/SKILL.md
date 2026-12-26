@@ -74,7 +74,7 @@ DSD 数组，每模块一份，只改 `string`：
 `base_folder`/`base_group`/`base_plugin`/`base_description`/`optional[...]`）+ `translations.dsd.json`。
 带 `fomod` 时 `--build` 输出 `Base/`+补丁目录+`fomod/` 到 `fomod.output_dir` 再压 7z。
 
-**B. 新模组 FOMOD**（`other_translation/<mod>/`）：照抄 `vagrants`/`provenance`。脚本只写 `PROJECT`、
+**B. 新模组 FOMOD**（`esp_translation/<mod>/`）：照抄 `vagrants`/`provenance`。脚本只写 `PROJECT`、
 `write_module_config`/`write_info`/`write_xml`、`build`（`build_esp_fomod`）、`main`（`run_cli`）；
 解包/校验/写回/打包都在 `fomod_io`。manifest：`archive`、`output_fomod`、`plugins`（插件→解压子目录），
 部分打包加 `translated`；多归档用 `archives`+`required`/`optional`。
