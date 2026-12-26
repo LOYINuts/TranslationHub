@@ -1,178 +1,93 @@
 #!/usr/bin/env python3
 """Build the Provenance - A Race Overhaul zh_CN ESP translation FOMOD.
 
-The original FOMOD layout and dependency flags are mirrored, but every folder
-contains only the translated ESP payload. The Apprentice ``app_traits.json``
-(特性名/描述) is intentionally left original — an Apprentice plugin may read it
-directly, so only the ESP is translated. Install the original mod first, then
-this translation package on top.
-
-Run ``uv run build_provenance_fomod.py --build``. The builder:
-  1. Extracts the upstream archive into a temporary directory.
-  2. Writes the translations from ``translations.dsd.json`` directly into the
-     extracted ESPs with bethkit (``esp_io.write_translated_plugin``) and
-     verifies the readback counts and plugin headers.
-  3. Copies the translated ESPs into the FOMOD output tree (``app_traits.json``
-     is not touched), writes fomod XML, and creates the final 7z archive.
-
-Also supports ``--check`` / ``--changed`` / ``--sync --yes`` / ``--accept-source``
-for the DSD translation store.
+镜像原版 FOMOD 的布局、依赖标记与条件安装，每个文件夹只放汉化后的 ESP。
+Apprentice 的 ``app_traits.json``（特性名/描述）保持原版，仅翻译 ESP。
+只声明本模组的组件布局与文案；其余流水线由 ``fomod_io`` 完成。
 """
 
 from __future__ import annotations
 
-import argparse
-import logging
-import shutil
-import subprocess
 import sys
-import tempfile
 from pathlib import Path
-from xml.sax.saxutils import escape
 
-from config import fomod_archive_path, setup_cli_logging
-from esp_io import (
-    DSD_FILENAME,
-    check_import_result,
-    dsd_accept_command,
-    dsd_changed_command,
-    dsd_check_command,
-    dsd_plugin,
-    dsd_report,
-    dsd_sync_command,
-    extract_archive_entries,
-    extract_dsd_entries,
-    find_seven_zip,
-    load_dsd,
-    load_json,
-    pack_7z,
-    publish_dir,
-    write_translated_plugin,
-)
+import fomod_io
 
-log = logging.getLogger(__name__)
 HERE = Path(__file__).resolve().parent
 PROJECT = HERE / "other_translation" / "provenance"
-MANIFEST = PROJECT / "manifest.json"
-DSD = PROJECT / DSD_FILENAME
 
 
-def attr(text: str) -> str:
-    return escape(text, {'"': "&quot;"})
-
-
-def type_required(name: str) -> str:
-    return (
-        "\t\t\t\t\t\t\t<typeDescriptor>\n"
-        f'\t\t\t\t\t\t\t\t<type name="{attr(name)}"/>\n'
-        "\t\t\t\t\t\t\t</typeDescriptor>"
-    )
-
-
-def type_dependency(
-    default: str, patterns: list[tuple[str, list[tuple[str, str]], str]]
-) -> str:
-    lines = [
-        "\t\t\t\t\t\t\t<typeDescriptor>",
-        "\t\t\t\t\t\t\t\t<dependencyType>",
-        f'\t\t\t\t\t\t\t\t\t<defaultType name="{attr(default)}"/>',
-        "\t\t\t\t\t\t\t\t\t<patterns>",
+def _conditional_patterns() -> list[str]:
+    patterns = [
+        (
+            "And",
+            [("On", "opt_adamant"), ("On", "opt_apprentice")],
+            [("patches/adamant-apprentice", 5)],
+        ),
+        (
+            "And",
+            [("On", "opt_h2h"), ("Off", "opt_apprentice")],
+            [("patches/handtohand-races", 5)],
+        ),
+        (
+            "And",
+            [("On", "opt_h2h"), ("On", "opt_apprentice")],
+            [("patches/handtohand-apprentice", 5)],
+        ),
+        (
+            "And",
+            [("On", "opt_rbm"), ("On", "opt_apprentice")],
+            [("patches/racialbodymorphs-apprentice", 5)],
+        ),
+        (
+            "And",
+            [("On", "opt_rbm"), ("On", "opt_h2h"), ("Off", "opt_apprentice")],
+            [("patches/racialbodymorphs-handtohand", 5)],
+        ),
     ]
-    for operator, deps, result in patterns:
-        lines.append("\t\t\t\t\t\t\t\t\t\t<pattern>")
-        lines.append(
-            f'\t\t\t\t\t\t\t\t\t\t\t<dependencies operator="{attr(operator)}">'
-        )
-        for kind, value in deps:
-            if kind == "file":
-                lines.append(
-                    f'\t\t\t\t\t\t\t\t\t\t\t\t<fileDependency file="{attr(value)}" state="Active"/>'
-                )
-            elif kind == "file_missing":
-                lines.append(
-                    f'\t\t\t\t\t\t\t\t\t\t\t\t<fileDependency file="{attr(value)}" state="Missing"/>'
-                )
-            else:
-                lines.append(
-                    f'\t\t\t\t\t\t\t\t\t\t\t\t<flagDependency flag="{attr(value)}" value="{attr(kind)}"/>'
-                )
-        lines.append("\t\t\t\t\t\t\t\t\t\t\t</dependencies>")
-        lines.append(f'\t\t\t\t\t\t\t\t\t\t\t<type name="{attr(result)}"/>')
-        lines.append("\t\t\t\t\t\t\t\t\t\t</pattern>")
-    lines.extend(
-        [
-            "\t\t\t\t\t\t\t\t\t</patterns>",
-            "\t\t\t\t\t\t\t\t</dependencyType>",
-            "\t\t\t\t\t\t\t</typeDescriptor>",
-        ]
-    )
-    return "\n".join(lines)
-
-
-def render_plugin(
-    name: str,
-    description: str,
-    folders: list[tuple[str, int]],
-    descriptor: str,
-    flags: dict[str, str] | None = None,
-) -> str:
-    lines = [
-        f'\t\t\t\t\t\t<plugin name="{attr(name)}">',
-        f"\t\t\t\t\t\t\t<description>{escape(description)}</description>",
-    ]
-    if folders:
-        lines.append("\t\t\t\t\t\t\t<files>")
+    lines: list[str] = []
+    for operator, flags, folders in patterns:
+        lines.append("\t\t\t<pattern>")
+        lines.append(f'\t\t\t\t<dependencies operator="{fomod_io.attr(operator)}">')
+        for value, flag in flags:
+            lines.append(
+                f'\t\t\t\t\t<flagDependency flag="{fomod_io.attr(flag)}" value="{fomod_io.attr(value)}"/>'
+            )
+        lines.append("\t\t\t\t</dependencies>")
+        lines.append("\t\t\t\t<files>")
         for source, priority in folders:
             source = source.replace("/", "\\")
             lines.append(
-                f'\t\t\t\t\t\t\t\t<folder source="{attr(source)}" destination="" priority="{priority}"/>'
+                f'\t\t\t\t\t<folder source="{fomod_io.attr(source)}" destination="" priority="{priority}"/>'
             )
-        lines.append("\t\t\t\t\t\t\t</files>")
-    if flags:
-        lines.append("\t\t\t\t\t\t\t<conditionFlags>")
-        for flag, value in flags.items():
-            lines.append(
-                f'\t\t\t\t\t\t\t\t<flag name="{attr(flag)}">{escape(value)}</flag>'
-            )
-        lines.append("\t\t\t\t\t\t\t</conditionFlags>")
-    lines.append(descriptor)
-    lines.append("\t\t\t\t\t\t</plugin>")
-    return "\n".join(lines)
-
-
-def render_group(name: str, group_type: str, plugins: list[str]) -> str:
-    return (
-        f'\t\t\t\t<group name="{attr(name)}" type="{attr(group_type)}">\n'
-        '\t\t\t\t\t<plugins order="Explicit">\n'
-        + "\n".join(plugins)
-        + "\n\t\t\t\t\t</plugins>\n"
-        "\t\t\t\t</group>"
-    )
+        lines.append("\t\t\t\t</files>")
+        lines.append("\t\t\t</pattern>")
+    return lines
 
 
 def write_module_config(root: Path, manifest: dict) -> None:
-    main = render_plugin(
+    main = fomod_io.render_plugin(
         "核心插件（Provenance.esp）",
         "汉化版核心插件（Provenance.esp）。请先安装原版 Provenance - A Race Overhaul，再用本汉化覆盖对应 ESP。",
         [("main", 0)],
-        type_required("Required"),
+        fomod_io.type_required("Required"),
     )
 
     group_patches = [
-        render_plugin(
+        fomod_io.render_plugin(
             "Paths of Empyrean 补丁",
             "可选 ESL 补丁（Provenance - Paths of Empyrean.esp）汉化。需要 PathsOfEmpyrean.esp 及其主文件（包括 LostGrimoire.esp）。",
             [("patches/poe", 1)],
-            type_dependency(
+            fomod_io.type_dependency(
                 "Optional",
                 [("And", [("file", "PathsOfEmpyrean.esp")], "Recommended")],
             ),
         ),
-        render_plugin(
+        fomod_io.render_plugin(
             "Adamant & Mysticism 补丁",
             "可选 ESL 补丁（Provenance - Adamant.esp）汉化。需要 Adamant.esp 与 MysticismMagic.esp；同时选择 Apprentice 补丁时会自动安装合并补丁。",
             [("patches/adamant", 1)],
-            type_dependency(
+            fomod_io.type_dependency(
                 "Optional",
                 [
                     (
@@ -188,11 +103,11 @@ def write_module_config(root: Path, manifest: dict) -> None:
             ),
             {"opt_adamant": "On"},
         ),
-        render_plugin(
+        fomod_io.render_plugin(
             "Hand to Hand 补丁",
             "可选 ESL 补丁（Provenance - Hand to Hand.esp）汉化。需要 HandtoHand.esp、Adamant.esp，以及上面的 Adamant & Mysticism 补丁；会按 Apprentice 选择自动安装对应种族补丁。",
             [("patches/handtohand", 2)],
-            type_dependency(
+            fomod_io.type_dependency(
                 "Optional",
                 [
                     (
@@ -211,23 +126,23 @@ def write_module_config(root: Path, manifest: dict) -> None:
     ]
 
     group_apprentice = [
-        render_plugin(
+        fomod_io.render_plugin(
             "None（不安装）",
             "不安装 Apprentice - A Class Overhaul 整合补丁的 ESP 汉化。",
             [],
-            type_dependency(
+            fomod_io.type_dependency(
                 "Recommended",
                 [("And", [("file", "Apprentice.esp")], "Optional")],
             ),
             {"opt_apprentice": "Off"},
         ),
-        render_plugin(
+        fomod_io.render_plugin(
             "Apprentice 补丁",
             "Apprentice - A Class Overhaul 整合汉化：安装汉化版 Provenance - Apprentice.esp。"
             "app_traits.json（特性名/描述）保持原版不汉化，因为它可能被 Apprentice 插件直接读取。"
             "需要 Apprentice.esp。",
             [("patches/apprentice", 3)],
-            type_dependency(
+            fomod_io.type_dependency(
                 "Optional",
                 [("And", [("file", "Apprentice.esp")], "Recommended")],
             ),
@@ -236,47 +151,47 @@ def write_module_config(root: Path, manifest: dict) -> None:
     ]
 
     group_simonrim = [
-        render_plugin(
+        fomod_io.render_plugin(
             "Scion 补丁",
             "可选 ESL 补丁（Provenance - Scion.esp）汉化。需要 Scion.esp。",
             [("patches/scion", 1)],
-            type_dependency(
+            fomod_io.type_dependency(
                 "Optional", [("And", [("file", "Scion.esp")], "Recommended")]
             ),
         ),
-        render_plugin(
+        fomod_io.render_plugin(
             "Stormcrown 补丁",
             "可选 ESL 补丁（Provenance - Stormcrown.esp）汉化（无文本改动，保持原样）。需要 Stormcrown.esp。",
             [("patches/stormcrown", 1)],
-            type_dependency(
+            fomod_io.type_dependency(
                 "Optional", [("And", [("file", "Stormcrown.esp")], "Recommended")]
             ),
         ),
-        render_plugin(
+        fomod_io.render_plugin(
             "Gourmet 补丁",
             "可选 ESL 补丁（Provenance - Gourmet.esp）汉化（无文本改动，保持原样）。需要 Gourmet.esp。",
             [("patches/gourmet", 1)],
-            type_dependency(
+            fomod_io.type_dependency(
                 "Optional", [("And", [("file", "Gourmet.esp")], "Recommended")]
             ),
         ),
     ]
 
     group_misc = [
-        render_plugin(
+        fomod_io.render_plugin(
             "Disable Racial Load Screens",
             "可选 ESL 补丁（Provenance - Disable Racial Load Screens.esp）汉化。需要 Provenance.esp；启用 LoadScreenCompendium.esp 时会自动推荐。",
             [("patches/disableracialloadscreens", 1)],
-            type_dependency(
+            fomod_io.type_dependency(
                 "Optional",
                 [("And", [("file", "LoadScreenCompendium.esp")], "Recommended")],
             ),
         ),
-        render_plugin(
+        fomod_io.render_plugin(
             "Racial Body Morphs 补丁",
             "可选 ESL 补丁（Provenance - Racial Body Morphs.esp）汉化。需要 Racial Body Morphs.esp；会按 Apprentice / Hand to Hand 选择自动安装合并补丁。",
             [("patches/racialbodymorphs", 1)],
-            type_dependency(
+            fomod_io.type_dependency(
                 "Optional",
                 [("And", [("file", "Racial Body Morphs.esp")], "Recommended")],
             ),
@@ -284,216 +199,46 @@ def write_module_config(root: Path, manifest: dict) -> None:
         ),
     ]
 
-    conditional_patterns = []
-    conditional_patterns.append(
-        (
-            "And",
-            [("On", "opt_adamant"), ("On", "opt_apprentice")],
-            [("patches/adamant-apprentice", 5)],
-        )
+    fomod_io.write_config(
+        root,
+        manifest["module_name"],
+        "安装汉化 ESP",
+        [
+            fomod_io.render_group("核心文件", "SelectAll", [main]),
+            fomod_io.render_group("技能与专长大修补丁", "SelectAny", group_patches),
+            fomod_io.render_group(
+                "Apprentice - A Class Overhaul", "SelectExactlyOne", group_apprentice
+            ),
+            fomod_io.render_group("SimonRim 套件补丁", "SelectAny", group_simonrim),
+            fomod_io.render_group("杂项", "SelectAny", group_misc),
+        ],
+        conditional=_conditional_patterns(),
     )
-    conditional_patterns.append(
-        (
-            "And",
-            [("On", "opt_h2h"), ("Off", "opt_apprentice")],
-            [("patches/handtohand-races", 5)],
-        )
-    )
-    conditional_patterns.append(
-        (
-            "And",
-            [("On", "opt_h2h"), ("On", "opt_apprentice")],
-            [("patches/handtohand-apprentice", 5)],
-        )
-    )
-    conditional_patterns.append(
-        (
-            "And",
-            [("On", "opt_rbm"), ("On", "opt_apprentice")],
-            [("patches/racialbodymorphs-apprentice", 5)],
-        )
-    )
-    conditional_patterns.append(
-        (
-            "And",
-            [("On", "opt_rbm"), ("On", "opt_h2h"), ("Off", "opt_apprentice")],
-            [("patches/racialbodymorphs-handtohand", 5)],
-        )
-    )
-
-    cond_lines = []
-    for operator, flags, folders in conditional_patterns:
-        cond_lines.append("\t\t\t<pattern>")
-        cond_lines.append(f'\t\t\t\t<dependencies operator="{attr(operator)}">')
-        for value, flag in flags:
-            cond_lines.append(
-                f'\t\t\t\t\t<flagDependency flag="{attr(flag)}" value="{attr(value)}"/>'
-            )
-        cond_lines.append("\t\t\t\t</dependencies>")
-        cond_lines.append("\t\t\t\t<files>")
-        for source, priority in folders:
-            source = source.replace("/", "\\")
-            cond_lines.append(
-                f'\t\t\t\t\t<folder source="{attr(source)}" destination="" priority="{priority}"/>'
-            )
-        cond_lines.append("\t\t\t\t</files>")
-        cond_lines.append("\t\t\t</pattern>")
-
-    config = (
-        '<?xml version="1.0" encoding="utf-8"?>\n'
-        '<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" '
-        'xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/Cutleast/FOMOD-Creation-Kit/master/res/schemas/ModConfig5.0.xsd">\n'
-        f"\t<moduleName>{escape(manifest['module_name'])}</moduleName>\n"
-        '\t<installSteps order="Explicit">\n'
-        '\t\t<installStep name="安装汉化 ESP">\n'
-        '\t\t\t<optionalFileGroups order="Explicit">\n'
-        + render_group("核心文件", "SelectAll", [main])
-        + "\n"
-        + render_group("技能与专长大修补丁", "SelectAny", group_patches)
-        + "\n"
-        + render_group(
-            "Apprentice - A Class Overhaul", "SelectExactlyOne", group_apprentice
-        )
-        + "\n"
-        + render_group("SimonRim 套件补丁", "SelectAny", group_simonrim)
-        + "\n"
-        + render_group("杂项", "SelectAny", group_misc)
-        + "\n\t\t\t</optionalFileGroups>\n"
-        "\t\t</installStep>\n"
-        "\t</installSteps>\n"
-        "\t<conditionalFileInstalls>\n"
-        "\t\t<patterns>\n" + "\n".join(cond_lines) + "\n\t\t</patterns>\n"
-        "\t</conditionalFileInstalls>\n"
-        "</config>\n"
-    )
-    (root / "fomod").mkdir(parents=True, exist_ok=True)
-    (root / "fomod" / "ModuleConfig.xml").write_text(config, encoding="utf-8")
 
 
 def write_info(root: Path, manifest: dict) -> None:
-    info = (
-        '<?xml version="1.0" encoding="utf-8"?>\n'
-        '<fomod xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" '
-        'xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/Cutleast/FOMOD-Creation-Kit/master/res/schemas/info.xsd">\n'
-        f"\t<Name>{escape(manifest['display_name'])}</Name>\n"
-        "\t<Author>LOYINuts</Author>\n"
-        f"\t<Version>{escape(manifest['version'])}</Version>\n"
-        "\t<Website>https://github.com/Akryllic/Provenance</Website>\n"
-        "\t<Description>Provenance - A Race Overhaul 简体中文 ESP 汉化（Apprentice 特性文本 app_traits.json 保持原版）。请先安装原版模组，再用本汉化覆盖对应 ESP。</Description>\n"
-        "</fomod>\n"
+    fomod_io.write_info(
+        root,
+        manifest["display_name"],
+        manifest["version"],
+        website="https://github.com/Akryllic/Provenance",
+        description="Provenance - A Race Overhaul 简体中文 ESP 汉化（Apprentice 特性文本 app_traits.json 保持原版）。请先安装原版模组，再用本汉化覆盖对应 ESP。",
     )
-    (root / "fomod").mkdir(parents=True, exist_ok=True)
-    (root / "fomod" / "info.xml").write_text(info, encoding="utf-8")
 
 
-def cmd_build(manifest: dict) -> int:
-    entries = load_dsd(DSD)
+def write_xml(stage: Path, manifest: dict) -> None:
+    write_module_config(stage, manifest)
+    write_info(stage, manifest)
 
-    seven = find_seven_zip()
-    extracted = Path(tempfile.mkdtemp(prefix="provenance_src_"))
-    work_dir = Path(tempfile.mkdtemp(prefix="provenance_out_"))
-    out_dir = work_dir / "out"
-    out_dir.mkdir()
-    stage = work_dir / "stage"
-    stage.mkdir()
-    try:
-        subprocess.run(
-            [
-                seven,
-                "x",
-                str(manifest["archive"]),
-                f"-o{extracted}",
-                "-y",
-            ],
-            check=True,
-            stdout=subprocess.DEVNULL,
-            stderr=subprocess.DEVNULL,
-        )
-        sources = {
-            plugin: extracted / folder / plugin
-            for plugin, folder in manifest["plugins"].items()
-        }
-        live = extract_dsd_entries(sources)
-        report = dsd_report(live, entries)
-        if report["missing"] or report["changed"] or report["untranslated"]:
-            log.error(
-                "译文库未就绪（缺条目 %d，原文变更 %d，空译文 %d）",
-                len(report["missing"]),
-                len(report["changed"]),
-                len(report["untranslated"]),
-            )
-            return 1
 
-        seen = matched = mismatch = 0
-        expected = 0
-        for plugin, folder in manifest["plugins"].items():
-            src_orig = sources[plugin]
-            plugin_expected = sum(1 for entry in live if dsd_plugin(entry) == plugin)
-            expected += plugin_expected
-            result = write_translated_plugin(plugin, src_orig, out_dir, entries)
-            check_import_result(result, plugin_expected)
-            seen += result["seen"]
-            matched += result["matched"]
-            mismatch += result["mismatch"]
-            dst = stage / folder / plugin
-            dst.parent.mkdir(parents=True, exist_ok=True)
-            shutil.copy2(out_dir / plugin, dst)
-
-        log.info(
-            "bethkit: seen=%d matched=%d mismatch=%d expected=%d",
-            seen,
-            matched,
-            mismatch,
-            expected,
-        )
-
-        write_info(stage, manifest)
-        write_module_config(stage, manifest)
-
-        archive = fomod_archive_path(manifest["output_fomod"])
-        if archive is None:
-            raise SystemExit(
-                "mods.toml 没配 [upstream] archive_root，无法确定发布包落点"
-            )
-        archive = Path(archive)
-        pack_7z(seven, stage, archive)
-        root = Path(manifest["output_fomod"])
-        publish_dir(stage, root)
-        log.info("FOMOD 已生成: %s", root)
-        log.info("压缩包已生成: %s", archive)
-        return 0
-    finally:
-        shutil.rmtree(extracted, ignore_errors=True)
-        shutil.rmtree(work_dir, ignore_errors=True)
+def build(manifest: dict, dsd_path: Path) -> int:
+    return fomod_io.build_esp_fomod(
+        manifest, dsd_path, manifest["plugins"], write_xml, label="provenance"
+    )
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    actions = parser.add_mutually_exclusive_group()
-    actions.add_argument("--check", action="store_true", help="只读检查译文库")
-    actions.add_argument("--changed", action="store_true", help="列出原文变更（只读）")
-    actions.add_argument("--sync", action="store_true", help="新条目补空译文")
-    actions.add_argument("--accept-source", action="store_true", help="接受原文变更")
-    actions.add_argument("--build", action="store_true", help="生成汉化 FOMOD 与 7z")
-    parser.add_argument("--yes", action="store_true", help="配合 --sync 非交互写入")
-    parser.add_argument("--verbose", "-v", action="store_true", help="显示详细日志")
-    args = parser.parse_args()
-    if args.yes and not args.sync:
-        parser.error("--yes 只能与 --sync 一起使用")
-    if not any((args.check, args.changed, args.sync, args.accept_source, args.build)):
-        args.check = True
-    setup_cli_logging(verbose=args.verbose)
-    manifest = load_json(MANIFEST)
-    if args.build:
-        return cmd_build(manifest)
-    live = extract_archive_entries(Path(manifest["archive"]), manifest["plugins"])
-    if args.changed:
-        return dsd_changed_command(live, DSD, log, "provenance")
-    if args.sync:
-        return dsd_sync_command(live, DSD, log, assume_yes=args.yes, label="provenance")
-    if args.accept_source:
-        return dsd_accept_command(live, DSD, log, "provenance")
-    return dsd_check_command(live, DSD, log, "provenance")
+    return fomod_io.run_cli(PROJECT, build, label="provenance")
 
 
 if __name__ == "__main__":
