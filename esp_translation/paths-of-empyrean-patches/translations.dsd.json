@@ -253,7 +253,7 @@
   },
   {
     "original": "DLC1AurielsBow Exp01",
-    "string": "奥瑞尔之弓经验01",
+    "string": "奥瑞艾尔之弓经验01",
     "status": "TranslationComplete",
     "form_id": "08000807|PoE Dawnguard Arsenal.esp",
     "type": "EXPL FULL",
@@ -4708,7 +4708,7 @@
   },
   {
     "original": "Stagger Area Attack",
-    "string": "失衡范围攻击",
+    "string": "交错范围攻击",
     "status": "TranslationComplete",
     "form_id": "000B8F52|PoE-AetherialTomesPatch.esp",
     "type": "MGEF FULL",
@@ -4744,7 +4744,7 @@
   },
   {
     "original": "Stagger Area Attack",
-    "string": "失衡范围攻击",
+    "string": "交错范围攻击",
     "status": "TranslationComplete",
     "form_id": "000C5C0B|PoE-AetherialTomesPatch.esp",
     "type": "MGEF FULL",
@@ -4861,7 +4861,7 @@
   },
   {
     "original": "Sun Bane",
-    "string": "日华克星",
+    "string": "日光灭绝",
     "status": "TranslationComplete",
     "form_id": "0200844B|PoE-AetherialTomesPatch.esp",
     "type": "MGEF FULL",
@@ -4897,7 +4897,7 @@
   },
   {
     "original": "Stendarr's Aura Light",
-    "string": "斯丹达尔光环之光",
+    "string": "斯丹达尔的光环之光",
     "status": "TranslationComplete",
     "form_id": "0200A3B9|PoE-AetherialTomesPatch.esp",
     "type": "MGEF FULL",
@@ -5005,7 +5005,7 @@
   },
   {
     "original": "Infernal Salvo",
-    "string": "炼狱齐射",
+    "string": "地狱齐射",
     "status": "TranslationComplete",
     "form_id": "07000847|PoE-AetherialTomesPatch.esp",
     "type": "MGEF FULL",
@@ -5149,7 +5149,7 @@
   },
   {
     "original": "Inferno",
-    "string": "炼狱",
+    "string": "地狱",
     "status": "TranslationComplete",
     "form_id": "0700087A|PoE-AetherialTomesPatch.esp",
     "type": "MGEF FULL",
@@ -8524,7 +8524,7 @@
   },
   {
     "original": "Conjure Herne",
-    "string": "召唤赫恩岛",
+    "string": "召唤赫恩",
     "status": "TranslationComplete",
     "form_id": "070128E8|PoE-Apocalypse-Patch.esp",
     "type": "SPEL FULL",
@@ -11215,7 +11215,7 @@
   },
   {
     "original": "Potent Herne",
-    "string": "强效赫恩岛",
+    "string": "强效赫恩",
     "status": "TranslationComplete",
     "form_id": "080000A1|PoE-Apocalypse-Patch.esp",
     "type": "NPC_ FULL",
@@ -14059,7 +14059,7 @@
   },
   {
     "original": "Inferno Jet",
-    "string": "炼狱喷射",
+    "string": "地狱喷射",
     "status": "TranslationComplete",
     "form_id": "05283A28|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -14212,7 +14212,7 @@
   },
   {
     "original": "Ethereal",
-    "string": "空灵",
+    "string": "虚无缥缈",
     "status": "TranslationComplete",
     "form_id": "052CA884|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -14860,7 +14860,7 @@
   },
   {
     "original": "Inferno Jet",
-    "string": "炼狱喷射",
+    "string": "地狱喷射",
     "status": "TranslationComplete",
     "form_id": "05385E89|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -20026,7 +20026,7 @@
   },
   {
     "original": "Deep Freeze Paralyze",
-    "string": "深度冻结麻痹",
+    "string": "深度冰冻麻痹",
     "status": "TranslationComplete",
     "form_id": "058D007A|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -20422,7 +20422,7 @@
   },
   {
     "original": "Deep Freeze Paralyze",
-    "string": "深度冻结麻痹",
+    "string": "深度冰冻麻痹",
     "status": "TranslationComplete",
     "form_id": "0590CD16|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -20665,7 +20665,7 @@
   },
   {
     "original": "Poison Spray",
-    "string": "毒素喷吐",
+    "string": "毒素喷洒",
     "status": "TranslationComplete",
     "form_id": "0593A7FB|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -30358,7 +30358,7 @@
   },
   {
     "original": "Infernal Edge",
-    "string": "炼狱锋刃",
+    "string": "地狱锋刃",
     "status": "TranslationComplete",
     "form_id": "05E7F9E2|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -31546,7 +31546,7 @@
   },
   {
     "original": "Ghost Visuals",
-    "string": "鬼魂外观",
+    "string": "鬼魂外形",
     "status": "TranslationComplete",
     "form_id": "05EE517C|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -32941,7 +32941,7 @@
   },
   {
     "original": "Stagger Area Attack",
-    "string": "失衡范围攻击",
+    "string": "交错范围攻击",
     "status": "TranslationComplete",
     "form_id": "05F82587|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -36055,7 +36055,7 @@
   },
   {
     "original": "Inferno Jet",
-    "string": "炼狱喷射",
+    "string": "地狱喷射",
     "status": "TranslationComplete",
     "form_id": "0562DB0B|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -37342,7 +37342,7 @@
   },
   {
     "original": "Vile Vapors",
-    "string": "邪恶雾气",
+    "string": "邪恶喷雾",
     "status": "TranslationComplete",
     "form_id": "0593A7F9|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -39142,7 +39142,7 @@
   },
   {
     "original": "Acid",
-    "string": "酸蚀",
+    "string": "酸",
     "status": "TranslationComplete",
     "form_id": "05C23423|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -40960,7 +40960,7 @@
   },
   {
     "original": "Infernal Edge",
-    "string": "炼狱锋刃",
+    "string": "地狱锋刃",
     "status": "TranslationComplete",
     "form_id": "05E7F9E9|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -46000,7 +46000,7 @@
   },
   {
     "original": "Deep Freeze Paralyze",
-    "string": "深度冻结麻痹",
+    "string": "深度冰冻麻痹",
     "status": "TranslationComplete",
     "form_id": "000F3932|PoE-CACO-Patch.esp",
     "type": "MGEF FULL",
@@ -46009,7 +46009,7 @@
   },
   {
     "original": "Deep Freeze Paralyze",
-    "string": "深度冻结麻痹",
+    "string": "深度冰冻麻痹",
     "status": "TranslationComplete",
     "form_id": "000F3934|PoE-CACO-Patch.esp",
     "type": "MGEF FULL",
@@ -46018,7 +46018,7 @@
   },
   {
     "original": "Deep Freeze Paralyze",
-    "string": "深度冻结麻痹",
+    "string": "深度冰冻麻痹",
     "status": "TranslationComplete",
     "form_id": "000F3935|PoE-CACO-Patch.esp",
     "type": "MGEF FULL",
@@ -48394,7 +48394,7 @@
   },
   {
     "original": "Blood Harvest",
-    "string": "鲜血收割",
+    "string": "血液收集",
     "status": "TranslationComplete",
     "form_id": "070F8C7A|PoE-CACO-Patch.esp",
     "type": "PERK FULL",
@@ -48493,7 +48493,7 @@
   },
   {
     "original": "Blood Harvest",
-    "string": "鲜血收割",
+    "string": "血液收集",
     "status": "TranslationComplete",
     "form_id": "079DB463|PoE-CACO-Patch.esp",
     "type": "PERK FULL",
@@ -48817,7 +48817,7 @@
   },
   {
     "original": "Poison Bloom",
-    "string": "剧毒之花",
+    "string": "毒茂花",
     "status": "TranslationComplete",
     "form_id": "0600101F|PoE-CovenOfCrones-Patch.esp",
     "type": "MGEF FULL",
@@ -49123,7 +49123,7 @@
   },
   {
     "original": "Poison Bloom",
-    "string": "剧毒之花",
+    "string": "毒茂花",
     "status": "TranslationComplete",
     "form_id": "09000814|PoE-CovenOfCrones-Patch.esp",
     "type": "MGEF FULL",
@@ -49132,7 +49132,7 @@
   },
   {
     "original": "Poison Bloom",
-    "string": "剧毒之花",
+    "string": "毒茂花",
     "status": "TranslationComplete",
     "form_id": "09000815|PoE-CovenOfCrones-Patch.esp",
     "type": "MGEF FULL",
@@ -49150,7 +49150,7 @@
   },
   {
     "original": "Poison Bloom",
-    "string": "剧毒之花",
+    "string": "毒茂花",
     "status": "TranslationComplete",
     "form_id": "0600101E|PoE-CovenOfCrones-Patch.esp",
     "type": "SPEL FULL",
@@ -49294,7 +49294,7 @@
   },
   {
     "original": "Potent Storm Atronach",
-    "string": "强效风暴侍灵",
+    "string": "强力风暴侍灵",
     "status": "TranslationComplete",
     "form_id": "0900080F|PoE-CovenOfCrones-Patch.esp",
     "type": "NPC_ FULL",
@@ -51868,7 +51868,7 @@
   },
   {
     "original": "Sun Bane",
-    "string": "日华克星",
+    "string": "日光灭绝",
     "status": "TranslationComplete",
     "form_id": "02003F50|PoE-GodsAndWorship-Patch.esp",
     "type": "MGEF FULL",
@@ -51886,7 +51886,7 @@
   },
   {
     "original": "Sun Bane",
-    "string": "日华克星",
+    "string": "日光灭绝",
     "status": "TranslationComplete",
     "form_id": "0200844B|PoE-GodsAndWorship-Patch.esp",
     "type": "MGEF FULL",
@@ -51913,7 +51913,7 @@
   },
   {
     "original": "Sun Bane",
-    "string": "日华克星",
+    "string": "日光灭绝",
     "status": "TranslationComplete",
     "form_id": "0729C3BC|PoE-GodsAndWorship-Patch.esp",
     "type": "MGEF FULL",
@@ -51922,7 +51922,7 @@
   },
   {
     "original": "Sun Bane",
-    "string": "日华克星",
+    "string": "日光灭绝",
     "status": "TranslationComplete",
     "form_id": "0729C3BD|PoE-GodsAndWorship-Patch.esp",
     "type": "MGEF FULL",
@@ -52957,7 +52957,7 @@
   },
   {
     "original": "Rally Secondary",
-    "string": "次级振奋",
+    "string": "次级复原",
     "status": "TranslationComplete",
     "form_id": "00026D7C|PoE-Immersive Sounds Compendium.esp",
     "type": "MGEF FULL",
@@ -53398,7 +53398,7 @@
   },
   {
     "original": "Rally Secondary",
-    "string": "次级振奋",
+    "string": "次级复原",
     "status": "TranslationComplete",
     "form_id": "0010F9B8|PoE-Immersive Sounds Compendium.esp",
     "type": "MGEF FULL",
@@ -58438,7 +58438,7 @@
   },
   {
     "original": "Rally Secondary",
-    "string": "次级振奋",
+    "string": "次级复原",
     "status": "TranslationComplete",
     "form_id": "00026D7C|PoE-Mysticism-Patch.esp",
     "type": "MGEF FULL",
@@ -59068,7 +59068,7 @@
   },
   {
     "original": "Reanimate Thrall",
-    "string": "复生奴仆",
+    "string": "复活奴仆",
     "status": "TranslationComplete",
     "form_id": "0007E8E0|PoE-Mysticism-Patch.esp",
     "type": "MGEF FULL",
@@ -59680,7 +59680,7 @@
   },
   {
     "original": "Rally Secondary",
-    "string": "次级振奋",
+    "string": "次级复原",
     "status": "TranslationComplete",
     "form_id": "0010F9B8|PoE-Mysticism-Patch.esp",
     "type": "MGEF FULL",
@@ -59725,7 +59725,7 @@
   },
   {
     "original": "Conjure Boneman",
-    "string": "召唤骸骨仆从",
+    "string": "骸骨仆从",
     "status": "TranslationComplete",
     "form_id": "020045BC|PoE-Mysticism-Patch.esp",
     "type": "MGEF FULL",
@@ -61858,7 +61858,7 @@
   },
   {
     "original": "Command Daedra",
-    "string": "命令迪德拉",
+    "string": "控制迪德拉",
     "status": "TranslationComplete",
     "form_id": "00029B54|PoE-Mysticism-Patch.esp",
     "type": "ENCH FULL",
@@ -62227,7 +62227,7 @@
   },
   {
     "original": "Poison Spray",
-    "string": "毒液喷吐",
+    "string": "毒素喷洒",
     "status": "TranslationComplete",
     "form_id": "07D2C9ED|PoE-Mysticism-Patch.esp",
     "type": "ENCH FULL",
@@ -62245,7 +62245,7 @@
   },
   {
     "original": "Dealdy Poison Spray",
-    "string": "致命毒液喷吐",
+    "string": "致命毒素喷洒",
     "status": "TranslationComplete",
     "form_id": "07D2C9EF|PoE-Mysticism-Patch.esp",
     "type": "ENCH FULL",
@@ -63235,7 +63235,7 @@
   },
   {
     "original": "Poison Spray",
-    "string": "毒素喷吐",
+    "string": "毒素喷洒",
     "status": "TranslationComplete",
     "form_id": "078C886D|PoE-Mysticism-Patch.esp",
     "type": "SPEL FULL",
@@ -63307,7 +63307,7 @@
   },
   {
     "original": "Scroll of Ebonyflesh",
-    "string": "黑檀躯术卷轴",
+    "string": "黑檀躯卷轴",
     "status": "TranslationComplete",
     "form_id": "000A449E|PoE-Mysticism-Patch.esp",
     "type": "SCRL FULL",
@@ -63847,7 +63847,7 @@
   },
   {
     "original": "Scroll of Circle of Protection",
-    "string": "庇护之环卷轴",
+    "string": "庇佑光环卷轴",
     "status": "TranslationComplete",
     "form_id": "000A44C3|PoE-Mysticism-Patch.esp",
     "type": "SCRL FULL",
@@ -63901,7 +63901,7 @@
   },
   {
     "original": "Scroll of Dragonhide",
-    "string": "龙肤术卷轴",
+    "string": "龙肤卷轴",
     "status": "TranslationComplete",
     "form_id": "000E0CD6|PoE-Mysticism-Patch.esp",
     "type": "SCRL FULL",
@@ -72235,7 +72235,7 @@
   },
   {
     "original": "Sun Bane",
-    "string": "日华克星",
+    "string": "日光灭绝",
     "status": "TranslationComplete",
     "form_id": "02003F50|PoE-Pilgrim-Patch.esp",
     "type": "MGEF FULL",
@@ -72253,7 +72253,7 @@
   },
   {
     "original": "Sun Bane",
-    "string": "日华克星",
+    "string": "日光灭绝",
     "status": "TranslationComplete",
     "form_id": "0200844B|PoE-Pilgrim-Patch.esp",
     "type": "MGEF FULL",
