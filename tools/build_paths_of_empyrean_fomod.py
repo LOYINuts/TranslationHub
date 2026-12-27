@@ -13,12 +13,14 @@
 from __future__ import annotations
 
 import argparse
+import shutil
 import sys
 from pathlib import Path
 
 import fomod_io
 
 ROOT = Path(__file__).resolve().parent.parent
+CORE_PLUGIN = "PathsOfEmpyrean.esp"
 
 
 def layout_for(manifest: dict) -> dict[str, str]:
@@ -92,13 +94,49 @@ def write_xml(stage: Path, manifest: dict) -> None:
     write_info(stage, manifest)
 
 
+def make_mirror(project: Path, manifest: dict):
+    interface = project / "interface"
+    if not interface.is_dir():
+        return None
+
+    core_folder = layout_for(manifest)[CORE_PLUGIN]
+
+    def mirror(folder: str, stage: Path) -> None:
+        if folder != core_folder:
+            return
+        dest_root = stage / folder
+        for src in interface.rglob("*"):
+            if not src.is_file():
+                continue
+            dest = dest_root / src.relative_to(project)
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(src, dest)
+        translations = dest_root / "interface" / "translations"
+        if not translations.is_dir():
+            return
+        for text in translations.iterdir():
+            for suffix, other_suffix in (
+                ("_english.txt", "_chinese.txt"),
+                ("_chinese.txt", "_english.txt"),
+            ):
+                if text.name.endswith(suffix):
+                    pair = text.with_name(text.name[: -len(suffix)] + other_suffix)
+                    if not pair.exists():
+                        shutil.copy2(text, pair)
+                    break
+
+    return mirror
+
+
 def build(manifest: dict, dsd_path: Path) -> int:
+    project = dsd_path.parent
     return fomod_io.build_esp_fomod(
         manifest,
         dsd_path,
         layout_for(manifest),
         write_xml,
         label="paths-of-empyrean",
+        mirror=make_mirror(project, manifest),
     )
 
 
