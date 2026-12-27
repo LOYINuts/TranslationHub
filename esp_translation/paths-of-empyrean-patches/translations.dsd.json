@@ -252,15 +252,6 @@
     "editor_id": "PoE_AB_ExpandedGlyphsFX_SunFireRune"
   },
   {
-    "original": "DLC1AurielsBow Exp01",
-    "string": "奥瑞艾尔之弓经验01",
-    "status": "TranslationComplete",
-    "form_id": "08000807|PoE Dawnguard Arsenal.esp",
-    "type": "EXPL FULL",
-    "index": null,
-    "editor_id": "DLC1VampiresBaneExplosion_big"
-  },
-  {
     "original": "Undead Bane",
     "string": "亡灵灾祸",
     "status": "TranslationComplete",

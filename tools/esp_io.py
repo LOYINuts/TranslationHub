@@ -17,7 +17,7 @@
 ``INFO NAM1`` 取记录内派生值（目标编号 / 按钮序号 / 响应号等），其余类型沿用出现序号
 （单值 ``null``，重复从 0 起；DSD 本就会忽略这些 index）。``(form_id, type, index)``
 唯一确定一条字符串，因此译文库本身就是 DSD 可直接读取的格式。``status`` 只按译文是否
-为空推导，不参与构建判断；空串/纯空白视为未译。``FACT`` / ``HDPT`` / ``CLAS`` 不翻。
+为空推导，不参与构建判断；空串/纯空白视为未译。``FACT`` / ``HDPT`` / ``CLAS`` / ``EXPL`` 不翻。
 
 构建时实时枚举插件原文，不再维护 ``units.json`` / ``pending.json`` 快照。
 上游原文变化用 ``--changed`` 核对、``--accept-source`` 接受；新条目用 ``--sync``
@@ -48,7 +48,7 @@ from bethkit import (
 )
 
 GAME = Game.SKYRIM_SE
-IGNORED_RECORDS = frozenset({"FACT", "HDPT", "CLAS"})
+IGNORED_RECORDS = frozenset({"FACT", "HDPT", "CLAS", "EXPL"})
 """不翻的记录类型（VMAD 不会出现在 bethkit 的文本枚举里）。"""
 
 DSD_FILENAME = "translations.dsd.json"

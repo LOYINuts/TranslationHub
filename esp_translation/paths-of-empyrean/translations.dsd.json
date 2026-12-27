@@ -47817,51 +47817,6 @@
     "editor_id": "PoE_QST_ALT_AdvancedStudyManager"
   },
   {
-    "original": "Dust To Dust",
-    "string": "尘归尘",
-    "status": "TranslationComplete",
-    "form_id": "060C1AA1|PathsOfEmpyrean.esp",
-    "type": "EXPL FULL",
-    "index": null,
-    "editor_id": "PoE_EXP_DustToDust"
-  },
-  {
-    "original": "Juggernaut Shockwave",
-    "string": "强力者冲击波",
-    "status": "TranslationComplete",
-    "form_id": "06418688|PathsOfEmpyrean.esp",
-    "type": "EXPL FULL",
-    "index": null,
-    "editor_id": "IWP_EXP_JuggernautShockwave"
-  },
-  {
-    "original": "Portal Exp",
-    "string": "传送门经验",
-    "status": "TranslationComplete",
-    "form_id": "06552C03|PathsOfEmpyrean.esp",
-    "type": "EXPL FULL",
-    "index": null,
-    "editor_id": "PoE_EXP_CON_OblivionWalker_place"
-  },
-  {
-    "original": "Portal Exp",
-    "string": "传送门经验",
-    "status": "TranslationComplete",
-    "form_id": "06552C0F|PathsOfEmpyrean.esp",
-    "type": "EXPL FULL",
-    "index": null,
-    "editor_id": "PoE_EXP_CON_OblivionWalker_VFXOut"
-  },
-  {
-    "original": "Portal Exp",
-    "string": "传送门经验",
-    "status": "TranslationComplete",
-    "form_id": "0654DAD6|PathsOfEmpyrean.esp",
-    "type": "EXPL FULL",
-    "index": null,
-    "editor_id": "PoE_EXP_CON_OblivionWalker_VFXIn"
-  },
-  {
     "original": "Destruction Dual Casting",
     "string": "毁灭系双手施法",
     "status": "TranslationComplete",
