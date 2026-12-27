@@ -253,7 +253,7 @@
   },
   {
     "original": "Bound Shield FX",
-    "string": "凝聚盾牌特效",
+    "string": "凝聚护盾特效",
     "status": "TranslationComplete",
     "form_id": "050106C3|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -910,7 +910,7 @@
   },
   {
     "original": "Creates a magic crown for <dur> seconds. While equipped, bound weapons deal <50>% more damage and bound shield creates a ward when blocking.",
-    "string": "创造一个魔法王冠，持续<dur>秒。装备时，凝聚武器伤害提高<50>%，凝聚盾牌格挡时生成结界。",
+    "string": "创造一个魔法王冠，持续<dur>秒。装备时，凝聚武器伤害提高<50>%，凝聚护盾格挡时生成结界。",
     "status": "TranslationComplete",
     "form_id": "050C6D17|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -5275,7 +5275,7 @@
   },
   {
     "original": "Bound Shield Ench",
-    "string": "凝聚盾牌附魔",
+    "string": "凝聚护盾附魔",
     "status": "TranslationComplete",
     "form_id": "050106B7|LostGrimoire.esp",
     "type": "ENCH FULL",
@@ -10891,7 +10891,7 @@
   },
   {
     "original": "Spell Tome: Bound Shield",
-    "string": "法术书：凝聚盾牌",
+    "string": "法术书：凝聚护盾",
     "status": "TranslationComplete",
     "form_id": "050106BE|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -10900,7 +10900,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nBound Shield",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n凝聚盾牌",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n凝聚护盾",
     "status": "TranslationComplete",
     "form_id": "050106BE|LostGrimoire.esp",
     "type": "BOOK DESC",
