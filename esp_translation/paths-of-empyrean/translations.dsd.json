@@ -21340,7 +21340,7 @@
   },
   {
     "original": "Crown of Inferno",
-    "string": "炼狱之冠",
+    "string": "地狱之冠",
     "status": "TranslationComplete",
     "form_id": "06000A3F|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -52345,7 +52345,7 @@
   },
   {
     "original": "Crown of Inferno",
-    "string": "炼狱之冠",
+    "string": "地狱之冠",
     "status": "TranslationComplete",
     "form_id": "06000C30|PathsOfEmpyrean.esp",
     "type": "PERK FULL",
