@@ -10,7 +10,7 @@
   },
   {
     "original": "Causes <mag> points of poison damage for <dur> seconds.",
-    "string": "每秒造成<mag>点毒素伤害，持续<dur>秒。",
+    "string": "造成<mag>点毒素伤害，持续<dur>秒。",
     "status": "TranslationComplete",
     "form_id": "040008FA|Vagrants - Bandit Overhaul.esp",
     "type": "MGEF DNAM",

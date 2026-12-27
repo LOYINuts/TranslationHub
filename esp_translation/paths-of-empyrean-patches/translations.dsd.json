@@ -7831,7 +7831,7 @@
   },
   {
     "original": "The tornado deals <mag> frost damage to Health and Stamina for <dur> seconds.",
-    "string": "龙卷风每秒对生命和耐力造成 <mag> 点寒霜伤害，持续 <dur> 秒。",
+    "string": "龙卷风对生命和耐力造成 <mag> 点寒霜伤害，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "071124AD|PoE-Apocalypse-Patch.esp",
     "type": "MGEF DNAM",
@@ -49312,7 +49312,7 @@
   },
   {
     "original": "An ultra-fast lightning laser that does <mag> points of shock damage to Health and Magicka.",
-    "string": "一道超高速闪电激光，每秒对生命和魔力造成 <mag> 点闪电伤害。",
+    "string": "一道超高速闪电激光，对生命和魔力造成 <mag> 点闪电伤害。",
     "status": "TranslationComplete",
     "form_id": "05000803|PoE-ElementalMasteryMagic.esp",
     "type": "MGEF DNAM",
