@@ -190,7 +190,7 @@
   },
   {
     "original": "Heals the daedra, familiar, or machine target <mag> points per second, but not the living or undead.",
-    "string": "每秒治疗迪德拉、使魔或机械目标<mag>点生命，但不治疗生者或亡灵。",
+    "string": "每秒为迪德拉、使魔或机械目标恢复 <mag> 点生命，但对活物和亡灵无效。",
     "status": "TranslationComplete",
     "form_id": "0514FA56|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -226,7 +226,7 @@
   },
   {
     "original": "Bound Shield",
-    "string": "束缚盾牌",
+    "string": "凝聚护盾",
     "status": "TranslationComplete",
     "form_id": "050106BA|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -235,7 +235,7 @@
   },
   {
     "original": "Creates a magic shield for <dur> seconds. Sheathe it to dispel.",
-    "string": "创造一面魔法盾牌，持续<dur>秒。收起即可解除。",
+    "string": "召出一面魔法盾牌，持续 <dur> 秒。收起武器即可解除。",
     "status": "TranslationComplete",
     "form_id": "050106BA|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -244,7 +244,7 @@
   },
   {
     "original": "Bound Shield",
-    "string": "束缚盾牌",
+    "string": "凝聚护盾",
     "status": "TranslationComplete",
     "form_id": "050106BB|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -253,7 +253,7 @@
   },
   {
     "original": "Bound Shield FX",
-    "string": "束缚盾牌特效",
+    "string": "凝聚盾牌特效",
     "status": "TranslationComplete",
     "form_id": "050106C3|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -289,7 +289,7 @@
   },
   {
     "original": "Bound Chest",
-    "string": "束缚宝箱",
+    "string": "凝聚宝箱",
     "status": "TranslationComplete",
     "form_id": "0501A8F6|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -316,7 +316,7 @@
   },
   {
     "original": "Familiar Visuals",
-    "string": "使魔视觉",
+    "string": "使魔视觉效果",
     "status": "TranslationComplete",
     "form_id": "05038F0F|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -334,7 +334,7 @@
   },
   {
     "original": "Summons a Sabrecat Familiar for <dur> seconds. While active, your Sabrecat Familiar boosts your attack damage by +<mag>%.",
-    "string": "召唤剑齿虎使魔，持续<dur>秒。存在期间，你的剑齿虎使魔使你的攻击伤害提高+<mag>%。",
+    "string": "召唤一只剑齿虎使魔，持续 <dur> 秒。激活期间，你的剑齿虎使魔使你攻击伤害提高 +<mag>%。",
     "status": "TranslationComplete",
     "form_id": "05038F13|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -424,7 +424,7 @@
   },
   {
     "original": "Summons a Bear Familiar for <dur> seconds. While active, your Bear Familiar grants you +<mag> armor.",
-    "string": "召唤熊使魔，持续<dur>秒。存在期间，你的熊使魔为你提供+<mag>点护甲。",
+    "string": "召唤一只熊使魔，持续 <dur> 秒。激活期间，你的熊使魔为你提供 +<mag> 点护甲。",
     "status": "TranslationComplete",
     "form_id": "0503E027|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -442,7 +442,7 @@
   },
   {
     "original": "Summons a Troll Familiar for <dur> seconds. While active, your Troll Familiar boosts your health regeneration by +<mag>%.",
-    "string": "召唤巨魔使魔，持续<dur>秒。存在期间，你的巨魔使魔使你的生命再生提高+<mag>%。",
+    "string": "召唤一只巨魔使魔，持续 <dur> 秒。激活期间，你的巨魔使魔使生命恢复提高 +<mag>%。",
     "status": "TranslationComplete",
     "form_id": "0503E028|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -496,7 +496,7 @@
   },
   {
     "original": "Summons a Mammoth Familiar <dur> seconds. While active, your Mammoth Familiar boosts your health and stamina by <mag> points. (Can only be cast outside)",
-    "string": "召唤猛犸使魔<dur>秒。存在期间，你的猛犸使魔使你的生命和耐力提高<mag>点。（只能在户外施放）",
+    "string": "召唤一只猛犸使魔，持续 <dur> 秒。激活期间，你的猛犸使魔使你的生命和耐力提高 <mag> 点。（只能在户外施放）",
     "status": "TranslationComplete",
     "form_id": "0505C6A0|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -613,7 +613,7 @@
   },
   {
     "original": "Summons a Winged Twilight for <dur> seconds that wields storm magic and attacks with a powerful shriek. Summons help from her sisters when injured.",
-    "string": "召唤曙暮翼魔，持续<dur>秒。它能使用风暴法术并以强力尖啸攻击，受伤时会向姐妹求援。",
+    "string": "召唤一只曙暮翼魔，持续 <dur> 秒，它使用风暴魔法并用强力尖啸攻击。受伤时会召唤姐妹协助。",
     "status": "TranslationComplete",
     "form_id": "050617EC|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -685,7 +685,7 @@
   },
   {
     "original": "A stream of sunlight that deals <mag> damage per second to undead.",
-    "string": "一道阳光对亡灵每秒造成<mag>点伤害。",
+    "string": "一道阳光，每秒对亡灵造成 <mag> 点伤害。",
     "status": "TranslationComplete",
     "form_id": "0507AD19|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -703,7 +703,7 @@
   },
   {
     "original": "Transform into a horse for <dur> seconds. While transformed, you can sprint like the wind and jump over obstacles. (Use voice power to revert)",
-    "string": "变形为马，持续<dur>秒。变形期间你能疾驰如风并跃过障碍。（使用语音功率恢复原形）",
+    "string": "变身为马，持续 <dur> 秒。变身期间，你可以如风般冲刺并跃过障碍。（使用能力以恢复原形）",
     "status": "TranslationComplete",
     "form_id": "0507FE43|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -739,7 +739,7 @@
   },
   {
     "original": "Transform into a fox for <dur> seconds. While transformed, you are hard to detect and most creatures and people will ignore you. (Use voice power to revert)",
-    "string": "变形为狐狸，持续<dur>秒。变形期间你难以被察觉，大多数生物和人会无视你。（使用语音功率恢复原形）",
+    "string": "变身为狐狸，持续 <dur> 秒。变身期间，你难以被发现，大多数生物和人物会忽略你。（使用能力以恢复原形）",
     "status": "TranslationComplete",
     "form_id": "05084F5A|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -766,7 +766,7 @@
   },
   {
     "original": "Transform into a bristleback for <dur> seconds. While transformed, your have extra armor and can lunge to knock down enemies. (Use voice power to revert)",
-    "string": "变形为鬃背兽，持续<dur>秒。变形期间你获得额外护甲，可猛冲撞倒敌人。（使用语音功率恢复原形）",
+    "string": "变身为鬃背兽，持续 <dur> 秒。变身期间，你获得额外护甲，并能猛冲撞倒敌人。（使用能力以恢复原形）",
     "status": "TranslationComplete",
     "form_id": "05084F75|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -811,7 +811,7 @@
   },
   {
     "original": "Transform into a frostbite spider for <dur> seconds. While transformed, you are resistant to poison, your attacks deal poison damage, and you can spit acid. (Use voice power to revert)",
-    "string": "变形为霜噬蜘蛛，持续<dur>秒。变形期间你对毒素有抗性，攻击造成毒素伤害，并能喷吐酸液。（使用语音功率恢复原形）",
+    "string": "在 <dur> 秒内变形为霜噬蜘蛛。变形期间，你获得毒素抗性，攻击造成毒素伤害，并能喷吐酸液。（使用能力以恢复原形）",
     "status": "TranslationComplete",
     "form_id": "050993A2|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -829,7 +829,7 @@
   },
   {
     "original": "Transform into a chaurus hunter for <dur> seconds.  While transformed, you can spit acid and deliver lethal stings, you are resistant to magic, and your wings allow you to float.  (Use voice power to revert)",
-    "string": "变形为查鲁斯猎手，持续<dur>秒。变形期间你能喷吐酸液并进行致命刺击，对魔法有抗性，翅膀还能让你漂浮。（使用语音功率恢复原形）",
+    "string": "在 <dur> 秒内变形为查鲁斯猎手。变形期间，你可以喷吐酸液并发动致命蜇刺，拥有魔法抗性，翅膀还能让你漂浮。（使用能力以恢复原形）",
     "status": "TranslationComplete",
     "form_id": "050993A7|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -901,7 +901,7 @@
   },
   {
     "original": "Bound Crown",
-    "string": "束缚王冠",
+    "string": "凝聚王冠",
     "status": "TranslationComplete",
     "form_id": "050C6D17|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -910,7 +910,7 @@
   },
   {
     "original": "Creates a magic crown for <dur> seconds. While equipped, bound weapons deal <50>% more damage and bound shield creates a ward when blocking.",
-    "string": "创造一个魔法王冠，持续<dur>秒。装备时，束缚武器伤害提高<50>%，束缚盾牌格挡时生成结界。",
+    "string": "创造一个魔法王冠，持续<dur>秒。装备时，凝聚武器伤害提高<50>%，凝聚盾牌格挡时生成结界。",
     "status": "TranslationComplete",
     "form_id": "050C6D17|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -1000,7 +1000,7 @@
   },
   {
     "original": "Bound Staff",
-    "string": "束缚法杖",
+    "string": "凝聚法杖",
     "status": "TranslationComplete",
     "form_id": "050CBE31|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -1009,7 +1009,7 @@
   },
   {
     "original": "Creates a magic staff for <dur> seconds that deals damage based on your Conjuration skill and absorbs Magicka. Sheathe it to dispel.",
-    "string": "创造一根魔法法杖，持续<dur>秒，伤害基于你的召唤系技能并吸取魔力。收起即可解除。",
+    "string": "创造一根魔法法杖，持续 <dur> 秒，根据你的召唤系技能造成伤害并吸收魔力。收起以驱散。",
     "status": "TranslationComplete",
     "form_id": "050CBE31|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -1045,7 +1045,7 @@
   },
   {
     "original": "Undead up to level <mag> flee for <dur> seconds.",
-    "string": "等级不超过<mag>的亡灵逃跑<dur>秒。",
+    "string": "<mag>级以内的亡灵逃跑<dur>秒。",
     "status": "TranslationComplete",
     "form_id": "050CBE36|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -1063,7 +1063,7 @@
   },
   {
     "original": "If target dies within <dur> seconds, fills a soul gem.",
-    "string": "若目标在<dur>秒内死亡，将填充一颗灵魂石。",
+    "string": "如目标在<dur>秒内死亡，可填充一颗灵魂石。",
     "status": "TranslationComplete",
     "form_id": "050CBE38|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -1072,7 +1072,7 @@
   },
   {
     "original": "Conjure Dremora Sorceress",
-    "string": "召唤魔人女巫",
+    "string": "召唤魔人女术士",
     "status": "TranslationComplete",
     "form_id": "050D6045|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -1081,7 +1081,7 @@
   },
   {
     "original": "Summons a Dremora Sorceress for <dur> seconds. The Sorceress wields fire magic and summons flame atronachs.",
-    "string": "召唤魔人女巫，持续<dur>秒。女巫使用火焰法术并会召唤火焰侍灵。",
+    "string": "召唤一名魔人女术士，持续 <dur> 秒。她能施展火焰魔法并召唤火焰侍灵。",
     "status": "TranslationComplete",
     "form_id": "050D6045|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -1099,7 +1099,7 @@
   },
   {
     "original": "Summons a powerful Lurker for <dur> seconds.",
-    "string": "召唤强大的深潜者，持续<dur>秒。",
+    "string": "召唤一只强大的深潜者，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "050D6053|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -1117,7 +1117,7 @@
   },
   {
     "original": "Summons a Dremora Berserker for <dur> seconds that grows more powerful as it loses health.",
-    "string": "召唤魔人狂战士，持续<dur>秒；其生命越低，力量越强。",
+    "string": "召唤一只魔人狂战士，持续 <dur> 秒，其生命越低就越强大。",
     "status": "TranslationComplete",
     "form_id": "050DB164|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -1144,7 +1144,7 @@
   },
   {
     "original": "Conjure a random wild atronach for <dur> seconds that will attack anyone nearby. Does not count against your summoning limit.",
-    "string": "召唤一个随机野生侍灵，持续<dur>秒，它会攻击附近任何人。不计入召唤数量上限。",
+    "string": "召唤一只随机的野生侍灵，持续 <dur> 秒，它会攻击附近的任何东西。不计入你的召唤上限。",
     "status": "TranslationComplete",
     "form_id": "050E5375|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -1378,7 +1378,7 @@
   },
   {
     "original": "Cast on a nearby surface, it explodes for <mag> points of pure damage when enemies come near, staggering them.",
-    "string": "在附近表面施放，敌人靠近时爆炸，造成<mag>点纯粹伤害并使其失衡。",
+    "string": "对着附近表面施放，敌人靠近时会爆炸，造成 <mag> 点纯粹伤害并使其踉跄。",
     "status": "TranslationComplete",
     "form_id": "051364BD|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -1459,7 +1459,7 @@
   },
   {
     "original": "Cast on a nearby surface, it explodes for <mag> points of sun damage when undead enemies come near and sets them on fire.",
-    "string": "在附近表面施放，亡灵敌人靠近时爆炸，造成<mag>点太阳伤害并点燃它们。",
+    "string": "对着附近表面施放，亡灵敌人靠近时会爆炸，造成 <mag> 点太阳伤害并点燃它们。",
     "status": "TranslationComplete",
     "form_id": "0513B5ED|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -1477,7 +1477,7 @@
   },
   {
     "original": "Cast on a corpse to implant it with a <Frostbite Spider> egg that will hatch in <dur> seconds. Hatched creatures are allied with you.",
-    "string": "对尸体施放，植入一枚<霜噬蜘蛛>卵，将在<dur>秒后孵化。孵化出的生物会与你结盟。",
+    "string": "对尸体施放，植入一颗 <霜噬蜘蛛> 卵，<dur> 秒后孵化。孵化出的生物与你结盟。",
     "status": "TranslationComplete",
     "form_id": "0514A8F5|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -1513,7 +1513,7 @@
   },
   {
     "original": "Cast on a corpse to implant it with an <Ash Hopper> egg that will hatch in <dur> seconds. Hatched creatures are allied with you.",
-    "string": "对尸体施放，植入一枚<灰烬跳虫>卵，将在<dur>秒后孵化。孵化出的生物会与你结盟。",
+    "string": "对尸体施放，植入一颗 <灰烬跳虫> 卵，<dur> 秒后孵化。孵化出的生物与你结盟。",
     "status": "TranslationComplete",
     "form_id": "0514A91D|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -1558,7 +1558,7 @@
   },
   {
     "original": "For <dur> seconds, your poison and disease spells ignore all resistances and can affect any type of enemy; Cocoon spells can be used on any type of corpse.",
-    "string": "在<dur>秒内，你的毒素和疾病法术无视所有抗性并可影响任何类型的敌人；虫茧法术可用于任何类型的尸体。",
+    "string": "在 <dur> 秒内，你的毒素和疾病法术无视所有抗性，可影响任何类型的敌人；虫茧法术可用于任何类型的尸体。",
     "status": "TranslationComplete",
     "form_id": "0514A935|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -1567,7 +1567,7 @@
   },
   {
     "original": "Sun Hazard",
-    "string": "太阳损伤",
+    "string": "太阳危害",
     "status": "TranslationComplete",
     "form_id": "0514FA42|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -1585,7 +1585,7 @@
   },
   {
     "original": "Spray on the ground, it creates a wall of sun fire that does <50> damage per second to undead.",
-    "string": "喷向地面，制造一道阳炎火墙，每秒对亡灵造成<50>点伤害。",
+    "string": "喷洒在地面上，创造一道阳炎火墙，每秒对亡灵造成 <50> 点伤害。",
     "status": "TranslationComplete",
     "form_id": "0514FA4A|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -1630,7 +1630,7 @@
   },
   {
     "original": "Heals the daedra, familiar, or machine target <mag> points, but not the living or undead.",
-    "string": "治疗迪德拉、使魔或机械目标<mag>点生命，但不治疗生者或亡灵。",
+    "string": "为迪德拉、使魔或机械目标恢复 <mag> 点生命，但对活物和亡灵无效。",
     "status": "TranslationComplete",
     "form_id": "05154B61|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -1792,7 +1792,7 @@
   },
   {
     "original": "Sun Shard Hazard",
-    "string": "太阳碎片损伤",
+    "string": "太阳碎片危害",
     "status": "TranslationComplete",
     "form_id": "0515EDA9|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -1801,7 +1801,7 @@
   },
   {
     "original": "<mag> sun damage per second.",
-    "string": "每秒造成<mag>点太阳伤害。",
+    "string": "每秒 <mag> 点太阳伤害。",
     "status": "TranslationComplete",
     "form_id": "0515EDA9|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -1873,7 +1873,7 @@
   },
   {
     "original": "Causes <mag> points of poison damage for <dur> seconds.",
-    "string": "在<dur>秒内造成<mag>点毒素伤害。",
+    "string": "造成<mag>点毒素伤害，持续<dur>秒。",
     "status": "TranslationComplete",
     "form_id": "0517F265|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -1909,7 +1909,7 @@
   },
   {
     "original": "Causes <mag> points of poison damage for <dur> seconds.",
-    "string": "在<dur>秒内造成<mag>点毒素伤害。",
+    "string": "造成<mag>点毒素伤害，持续<dur>秒。",
     "status": "TranslationComplete",
     "form_id": "0518E5B1|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -1990,7 +1990,7 @@
   },
   {
     "original": "For <dur> seconds, opponents in melee range take <8> points of poison damage per second.",
-    "string": "在<dur>秒内，近战范围内的对手每秒受到<8>点毒素伤害。",
+    "string": "在 <dur> 秒内，近战范围内的对手每秒受到 <8> 点毒素伤害。",
     "status": "TranslationComplete",
     "form_id": "051B1D55|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -2296,7 +2296,7 @@
   },
   {
     "original": "Dragonfire",
-    "string": "龙火",
+    "string": "龙焰",
     "status": "TranslationComplete",
     "form_id": "051EEA79|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2305,7 +2305,7 @@
   },
   {
     "original": "Channel a gout of dragon fire that deals <mag> fire damage per second. Targets on fire take extra damage.",
-    "string": "引导一股龙焰，每秒造成<mag>点火焰伤害。着火的目标会受到额外伤害。",
+    "string": "引导一股龙焰，每秒造成 <mag> 点火焰伤害。着火的目标会受到额外伤害。",
     "status": "TranslationComplete",
     "form_id": "051EEA79|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -2323,7 +2323,7 @@
   },
   {
     "original": "Channel a blast of frozen air that deals <mag> frost damage to health and stamina per second.",
-    "string": "引导一股冻结气流，每秒对生命和耐力造成<mag>点寒霜伤害。",
+    "string": "引导一股冰冻气流，每秒对生命和耐力造成 <mag> 点寒霜伤害。",
     "status": "TranslationComplete",
     "form_id": "051F3B7B|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -2341,7 +2341,7 @@
   },
   {
     "original": "Drains magicka from all surrounding enemies while charging; when released, creates a <mag> point electric explosion centered on the caster. Damage increases based on the magicka drained while charging.",
-    "string": "蓄力时吸取周围所有敌人的魔力；释放时，以施法者为中心制造<mag>点闪电爆炸。伤害随蓄力期间吸取的魔力提高。",
+    "string": "蓄力时吸取周围所有敌人的魔力；释放时以施法者为中心引发雷电爆炸，造成 <mag> 点伤害。蓄力时吸取的魔力越多，伤害越高。",
     "status": "TranslationComplete",
     "form_id": "051F8C84|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -2413,7 +2413,7 @@
   },
   {
     "original": "Burns the target for <mag> points. Targets on fire take extra damage.",
-    "string": "灼烧目标，造成<mag>点伤害。着火的目标会受到额外伤害。",
+    "string": "灼烧目标，造成<mag>点伤害。着火目标会受到额外伤害。",
     "status": "TranslationComplete",
     "form_id": "05202EA5|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -2467,7 +2467,7 @@
   },
   {
     "original": "A bolt of lightning that does <mag> points of shock damage to Health and half that to Magicka.",
-    "string": "一道闪电对生命造成<mag>点闪电伤害，并对其魔力造成一半伤害。",
+    "string": "一道闪电，对生命造成 <mag> 点闪电伤害，并对魔力造成一半伤害。",
     "status": "TranslationComplete",
     "form_id": "0520D0C7|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -2521,7 +2521,7 @@
   },
   {
     "original": "Flare",
-    "string": "闪耀",
+    "string": "耀斑",
     "status": "TranslationComplete",
     "form_id": "052214D9|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2530,7 +2530,7 @@
   },
   {
     "original": "Silently ignites the target for <mag> fire damage. Deals <2x> damage if undetected.",
-    "string": "悄无声息地点燃目标，造成<mag>点火焰伤害。未被发现时造成<2x>伤害。",
+    "string": "悄无声息地点燃目标，造成 <mag> 点火焰伤害。未被发现时造成 <2x> 伤害。",
     "status": "TranslationComplete",
     "form_id": "052214D9|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -2557,7 +2557,7 @@
   },
   {
     "original": "Silently zaps the target for <mag> shock damage. Deals <2x> damage if undetected.\n",
-    "string": "悄无声息地电击目标，造成<mag>点闪电伤害。未被发现时造成<2x>伤害。\n",
+    "string": "悄无声息地电击目标，造成 <mag> 点闪电伤害。未被发现时造成 <2x> 伤害。\n",
     "status": "TranslationComplete",
     "form_id": "052214F5|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -2584,7 +2584,7 @@
   },
   {
     "original": "A tiny sliver of ice that silently inflicts <mag> frost damage. Deals <2x> damage if undetected.\n",
-    "string": "一枚微小的冰片悄无声息地造成<mag>点寒霜伤害。未被发现时造成<2x>伤害。\n",
+    "string": "一片细小冰片，悄无声息地造成 <mag> 点寒霜伤害。未被发现时造成 <2x> 伤害。\n",
     "status": "TranslationComplete",
     "form_id": "05221501|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -2638,7 +2638,7 @@
   },
   {
     "original": "Stealth Projectile Equip Ab",
-    "string": "潜行投射物装备能力",
+    "string": "隐匿身形投射物装备能力",
     "status": "TranslationComplete",
     "form_id": "05221515|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2674,7 +2674,7 @@
   },
   {
     "original": "Silently deals <mag> frost damage to the touched target.\n",
-    "string": "悄无声息地对触碰到的目标造成<mag>点寒霜伤害。\n",
+    "string": "悄无声息地对触碰到的目标造成 <mag> 点寒霜伤害。\n",
     "status": "TranslationComplete",
     "form_id": "0523FB26|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -2737,7 +2737,7 @@
   },
   {
     "original": "Silently deals <mag> shock damage to the touched target.",
-    "string": "悄无声息地对触碰到的目标造成<mag>点闪电伤害。",
+    "string": "悄无声息地对触碰到的目标造成 <mag> 点闪电伤害。",
     "status": "TranslationComplete",
     "form_id": "0523FB2E|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -2800,7 +2800,7 @@
   },
   {
     "original": "Creates a greatsword of pure flame for <dur> seconds. Power attacks send out a wave of fire.",
-    "string": "创造一把纯火焰巨剑，持续<dur>秒。重击会释放一道火焰波。",
+    "string": "创造一把纯焰巨剑，持续 <dur> 秒。蓄力攻击会发出火焰波。",
     "status": "TranslationComplete",
     "form_id": "0523FB3D|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -2809,7 +2809,7 @@
   },
   {
     "original": "Flame Wave Horiz",
-    "string": "火焰波（水平）",
+    "string": "横向火浪",
     "status": "TranslationComplete",
     "form_id": "05244C44|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2818,7 +2818,7 @@
   },
   {
     "original": "Flame Wave Vert",
-    "string": "火焰波（垂直）",
+    "string": "纵向火浪",
     "status": "TranslationComplete",
     "form_id": "05244C45|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2881,7 +2881,7 @@
   },
   {
     "original": "Bound Woodcutter's Axe",
-    "string": "束缚伐木斧",
+    "string": "凝聚伐木斧",
     "status": "TranslationComplete",
     "form_id": "0524EE67|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2899,7 +2899,7 @@
   },
   {
     "original": "Bound Woodcutter's Axe",
-    "string": "束缚伐木斧",
+    "string": "凝聚伐木斧",
     "status": "TranslationComplete",
     "form_id": "0524EE68|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2908,7 +2908,7 @@
   },
   {
     "original": "Bound Tool Helper - Axe",
-    "string": "束缚工具助手 - 斧",
+    "string": "凝聚工具助手 - 斧",
     "status": "TranslationComplete",
     "form_id": "0524EE70|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2917,7 +2917,7 @@
   },
   {
     "original": "Bound Wood Axe FX",
-    "string": "束缚木斧特效",
+    "string": "凝聚木斧特效",
     "status": "TranslationComplete",
     "form_id": "05253F73|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2926,7 +2926,7 @@
   },
   {
     "original": "Bound Tool Helper - PickAxe",
-    "string": "束缚工具助手 - 鹤嘴锄",
+    "string": "凝聚工具助手 - 鹤嘴锄",
     "status": "TranslationComplete",
     "form_id": "05253F79|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2935,7 +2935,7 @@
   },
   {
     "original": "Bound PickAxe FX",
-    "string": "束缚鹤嘴锄特效",
+    "string": "凝聚鹤嘴锄特效",
     "status": "TranslationComplete",
     "form_id": "05253F7F|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2944,7 +2944,7 @@
   },
   {
     "original": "Bound Pickaxe",
-    "string": "束缚鹤嘴锄",
+    "string": "凝聚鹤嘴锄",
     "status": "TranslationComplete",
     "form_id": "05253F83|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2962,7 +2962,7 @@
   },
   {
     "original": "Bound Pickaxe",
-    "string": "束缚鹤嘴锄",
+    "string": "凝聚鹤嘴锄",
     "status": "TranslationComplete",
     "form_id": "05253F84|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2971,7 +2971,7 @@
   },
   {
     "original": "Bound Pickaxe",
-    "string": "束缚鹤嘴锄",
+    "string": "凝聚鹤嘴锄",
     "status": "TranslationComplete",
     "form_id": "05253F8A|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2980,7 +2980,7 @@
   },
   {
     "original": "Bound Pickaxe",
-    "string": "束缚鹤嘴锄",
+    "string": "凝聚鹤嘴锄",
     "status": "TranslationComplete",
     "form_id": "05253F8B|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2989,7 +2989,7 @@
   },
   {
     "original": "Bound Tool Helper - PickAxe",
-    "string": "束缚工具助手 - 鹤嘴锄",
+    "string": "凝聚工具助手 - 鹤嘴锄",
     "status": "TranslationComplete",
     "form_id": "05253F91|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -3043,7 +3043,7 @@
   },
   {
     "original": "Summons a Sabre Cat Familiar permanently. While active, your Sabrecat Familiar boosts your attack damage by +<mag>%.",
-    "string": "永久召唤剑齿虎使魔。存在期间，你的剑齿虎使魔使你的攻击伤害提高+<mag>%。",
+    "string": "永久召唤一只剑齿虎使魔。激活期间，你的剑齿虎使魔使你攻击伤害提高 +<mag>%。",
     "status": "TranslationComplete",
     "form_id": "0525909D|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -3061,7 +3061,7 @@
   },
   {
     "original": "Summons a Bear Familiar permanently. While active, your Bear Familiar grants you +<mag> armor.",
-    "string": "永久召唤熊使魔。存在期间，你的熊使魔为你提供+<mag>点护甲。",
+    "string": "永久召唤一只熊使魔。激活期间，你的熊使魔为你提供 +<mag> 点护甲。",
     "status": "TranslationComplete",
     "form_id": "0525909E|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -3079,7 +3079,7 @@
   },
   {
     "original": "Summons a Troll Familiar permanently. While active, your Troll Familiar boosts your health regen by +<mag>%.",
-    "string": "永久召唤巨魔使魔。存在期间，你的巨魔使魔使你的生命再生提高+<mag>%。",
+    "string": "永久召唤一只巨魔使魔。激活期间，你的巨魔使魔使生命恢复提高 +<mag>%。",
     "status": "TranslationComplete",
     "form_id": "0525909F|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -3106,7 +3106,7 @@
   },
   {
     "original": "Cast separately with your left and right hands to place linked portals at the target locations. You can travel between the portals at will. Casting again will move the portal for that hand. (Portals last <3> days)\n",
-    "string": "分别用左右手施放，可在目标位置放置相连的传送门。你可随意在传送门之间穿梭。再次施放会移动该手的传送门。（传送门持续<3>天）\n",
+    "string": "分别用左右手施放，在目标位置放置相连的传送门。你可以随意在传送门之间穿梭。再次施放会移动对应那只手的传送门。（传送门持续 <3> 天）\n",
     "status": "TranslationComplete",
     "form_id": "052632BE|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -3133,7 +3133,7 @@
   },
   {
     "original": "Transform into a snow bear for <dur> seconds. While transformed, you have extra armor and frost resistance, and can roar to frighten enemies. (Use voice power to revert)",
-    "string": "变形为雪熊，持续<dur>秒。变形期间你获得额外护甲和寒霜抗性，并能咆哮惊吓敌人。（使用语音功率恢复原形）",
+    "string": "变身为雪熊，持续 <dur> 秒。变身期间，你获得额外护甲和寒霜抗性，并能咆哮吓退敌人。（使用能力以恢复原形）",
     "status": "TranslationComplete",
     "form_id": "0527C7DE|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -3169,7 +3169,7 @@
   },
   {
     "original": "Transform into a sabrecat for <dur> seconds. While transformed, your claws shred armor and cause bleeding. (Use voice power to revert)",
-    "string": "变形为剑齿虎，持续<dur>秒。变形期间你的利爪能撕裂护甲并造成流血。（使用语音功率恢复原形）",
+    "string": "变身为剑齿虎，持续 <dur> 秒。变身期间，你的利爪会撕裂护甲并造成流血。（使用能力以恢复原形）",
     "status": "TranslationComplete",
     "form_id": "052A5008|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -3187,7 +3187,7 @@
   },
   {
     "original": "Transform into a wolf for <dur> seconds. While transformed, you can howl to summon nearby wolves to your aid. (Use voice power to revert)",
-    "string": "变形为狼，持续<dur>秒。变形期间你能嚎叫以召唤附近的狼前来相助。（使用语音功率恢复原形）",
+    "string": "变身为狼，持续 <dur> 秒。变身期间，你可以嗥叫召唤附近的狼来协助你。（使用能力以恢复原形）",
     "status": "TranslationComplete",
     "form_id": "052AA113|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -3304,7 +3304,7 @@
   },
   {
     "original": "A shard of ice that does <mag> frost damage and causes a patch of deadly icicles to form beneath the target.",
-    "string": "一枚冰晶碎片造成<mag>点寒霜伤害，并在目标下方生成一片致命的冰锥。",
+    "string": "一枚冰碎片，造成 <mag> 点寒霜伤害，并在目标下方形成一片致命冰锥。",
     "status": "TranslationComplete",
     "form_id": "052C875D|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -3358,7 +3358,7 @@
   },
   {
     "original": "For <dur> seconds, you gain <mag>% frost resistance and nearby enemies have their frost resistance reduced by <33>%. ",
-    "string": "在<dur>秒内，你获得<mag>%寒霜抗性，附近敌人的寒霜抗性降低<33>%。 ",
+    "string": "在 <dur> 秒内，你获得 <mag>% 寒霜抗性，且附近敌人的寒霜抗性降低 <33>%。 ",
     "status": "TranslationComplete",
     "form_id": "052C876D|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -3394,7 +3394,7 @@
   },
   {
     "original": "For <dur> seconds, you gain <mag>% fire resistance and absorb <30>% of the magicka from hostile fire spells.",
-    "string": "在<dur>秒内，你获得<mag>%火焰抗性，并吸取敌方火焰法术<30>%的魔力。",
+    "string": "在 <dur> 秒内，你获得 <mag>% 火焰抗性，并吸收敌对火焰法术中 <30>% 的魔力。",
     "status": "TranslationComplete",
     "form_id": "052CD87E|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -3412,7 +3412,7 @@
   },
   {
     "original": "For <dur> seconds, you gain <mag>% shock resistance and your weapon attacks deal <15> shock damage.\n",
-    "string": "在<dur>秒内，你获得<mag>%闪电抗性，武器攻击造成<15>点闪电伤害。\n",
+    "string": "在 <dur> 秒内，你获得 <mag>% 闪电抗性，且武器攻击造成 <15> 点闪电伤害。\n",
     "status": "TranslationComplete",
     "form_id": "052D7A88|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -3484,7 +3484,7 @@
   },
   {
     "original": "Silently deals <mag> frost damage to the touched target.\n",
-    "string": "悄无声息地对触碰到的目标造成<mag>点寒霜伤害。\n",
+    "string": "悄无声息地对触碰到的目标造成 <mag> 点寒霜伤害。\n",
     "status": "TranslationComplete",
     "form_id": "052D7AA4|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -3556,7 +3556,7 @@
   },
   {
     "original": "Ignites the target, dealing <mag> fire damage per second for <dur> seconds. Damage increases with the target's remaining health.\n",
-    "string": "点燃目标，每秒造成<mag>点火焰伤害，持续<dur>秒。伤害随目标剩余生命提高。\n",
+    "string": "点燃目标，持续 <dur> 秒，每秒造成 <mag> 点火焰伤害。伤害随目标剩余生命提高。\n",
     "status": "TranslationComplete",
     "form_id": "052DCBB8|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -3646,7 +3646,7 @@
   },
   {
     "original": "Create a phantom rabbit at the target location for <dur> seconds that will distract enemies and lead them in a random direction. Phantoms do no damage and cannot be harmed.\n",
-    "string": "在目标位置创造一个幻影兔子，持续<dur>秒。它会吸引敌人并把他们引向随机方向。幻影不造成伤害且无法受到伤害。\n",
+    "string": "在目标位置创造一个幻影兔子，持续 <dur> 秒，会分散敌人注意力并引向随机方向。幻影不造成伤害且无法被伤害。\n",
     "status": "TranslationComplete",
     "form_id": "052F6105|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -3682,7 +3682,7 @@
   },
   {
     "original": "Create a phantom mudcrab at the target location for <dur> seconds that will spawn additional phantom mudcrabs when attacked. Phantoms do no damage and cannot be harmed.\n\n",
-    "string": "在目标位置创造一个幻影泥沼蟹，持续<dur>秒。被攻击时它会生成更多幻影泥沼蟹。幻影不造成伤害且无法受到伤害。\n\n",
+    "string": "在目标位置创造一个幻影泥沼蟹，持续 <dur> 秒，被攻击时会生成更多幻影泥沼蟹。幻影不造成伤害且无法被伤害。\n\n",
     "status": "TranslationComplete",
     "form_id": "052FB223|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -3925,7 +3925,7 @@
   },
   {
     "original": "Creatures and people up to level <mag> will follow you and fight for you for <120> seconds. ",
-    "string": "等级不超过<mag>的生物和人将追随你并为你作战<120>秒。 ",
+    "string": "不高于 <mag> 级的生物和人物会跟随你并为你战斗 <120> 秒。 ",
     "status": "TranslationComplete",
     "form_id": "0530F68F|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -3970,7 +3970,7 @@
   },
   {
     "original": "Creatures and people up to level <mag> will follow you and fight for you until released. Only 1 target can be enthralled at a time.",
-    "string": "等级不超过<mag>的生物和人将追随你并为你作战，直到被解除。同一时间只能奴役1个目标。",
+    "string": "不高于 <mag> 级的生物和人物会跟随你并为你战斗，直到被释放。同时只能奴役 1 个目标。",
     "status": "TranslationComplete",
     "form_id": "053147A1|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -4060,7 +4060,7 @@
   },
   {
     "original": "A ball of green flames that ignites the target, dealing <mag> damage per sec. for <dur> seconds and leaving a trail of fire.",
-    "string": "一团绿色火焰点燃目标，每秒造成<mag>点伤害，持续<dur>秒，并留下火焰轨迹。",
+    "string": "一个绿色火球点燃目标，在 <dur> 秒内每秒造成 <mag> 点伤害，并留下一道火焰轨迹。",
     "status": "TranslationComplete",
     "form_id": "0532DCE2|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -4267,7 +4267,7 @@
   },
   {
     "original": "The target is forced to attack a phantom decoy for <dur> seconds. The decoy does no damage, but any harm it takes is transferred to the target instead.\n",
-    "string": "目标被迫攻击幻影诱饵<dur>秒。诱饵不造成伤害，但它受到的伤害都会转移给目标。\n",
+    "string": "目标被迫攻击一个幻影诱饵 <dur> 秒。诱饵不造成伤害，但受到的任何伤害都会转移给目标。\n",
     "status": "TranslationComplete",
     "form_id": "05337F2E|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -4312,7 +4312,7 @@
   },
   {
     "original": "Create a phantom treasure chest at the target location for <dur> seconds that will attract and pacify all nearby people up to level <mag>.\n",
-    "string": "在目标位置创造一个幻影宝箱，持续<dur>秒。它会吸引并安抚附近所有等级不超过<mag>的人。\n",
+    "string": "在目标位置创造一个幻影宝箱，持续 <dur> 秒，会吸引并安抚附近所有不高于 <mag> 级的人物。\n",
     "status": "TranslationComplete",
     "form_id": "0533D050|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -4339,7 +4339,7 @@
   },
   {
     "original": "People up to level <mag> nearby won't fight for <dur> seconds.",
-    "string": "附近等级不超过<mag>的人将在<dur>秒内不进行战斗。",
+    "string": "附近不高于 <mag> 级的人物在 <dur> 秒内不会战斗。",
     "status": "TranslationComplete",
     "form_id": "0533D05E|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -4546,7 +4546,7 @@
   },
   {
     "original": "Conjure Dremora Sorceress",
-    "string": "召唤魔人女巫",
+    "string": "召唤魔人女术士",
     "status": "TranslationComplete",
     "form_id": "0538E105|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -4555,7 +4555,7 @@
   },
   {
     "original": "Summons a Dremora Sorceress for <dur> seconds. The Sorceress wields fire magic and summons flame atronachs.",
-    "string": "召唤魔人女巫，持续<dur>秒。女巫使用火焰法术并会召唤火焰侍灵。",
+    "string": "召唤一名魔人女术士，持续 <dur> 秒。她能施展火焰魔法并召唤火焰侍灵。",
     "status": "TranslationComplete",
     "form_id": "0538E105|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -4681,7 +4681,7 @@
   },
   {
     "original": "For <dur> seconds, you gain <mag>% fire resistance and absorb <30>% of the magicka from hostile fire spells.",
-    "string": "在<dur>秒内，你获得<mag>%火焰抗性，并吸取敌方火焰法术<30>%的魔力。",
+    "string": "在 <dur> 秒内，你获得 <mag>% 火焰抗性，并吸收敌对火焰法术中 <30>% 的魔力。",
     "status": "TranslationComplete",
     "form_id": "0538E131|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -4699,7 +4699,7 @@
   },
   {
     "original": "For <dur> seconds, you gain <mag>% frost resistance and nearby enemies have their frost resistance reduced by <33>%. ",
-    "string": "在<dur>秒内，你获得<mag>%寒霜抗性，附近敌人的寒霜抗性降低<33>%。 ",
+    "string": "在 <dur> 秒内，你获得 <mag>% 寒霜抗性，且附近敌人的寒霜抗性降低 <33>%。 ",
     "status": "TranslationComplete",
     "form_id": "0538E132|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -4717,7 +4717,7 @@
   },
   {
     "original": "For <dur> seconds, you gain <mag>% shock resistance and your weapon attacks deal <15> shock damage.\n",
-    "string": "在<dur>秒内，你获得<mag>%闪电抗性，武器攻击造成<15>点闪电伤害。\n",
+    "string": "在 <dur> 秒内，你获得 <mag>% 闪电抗性，且武器攻击造成 <15> 点闪电伤害。\n",
     "status": "TranslationComplete",
     "form_id": "0538E135|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -4753,7 +4753,7 @@
   },
   {
     "original": "A shard of ice that does <mag> frost damage and causes a patch of deadly icicles to form beneath the target.",
-    "string": "一枚冰晶碎片造成<mag>点寒霜伤害，并在目标下方生成一片致命的冰锥。",
+    "string": "一枚冰碎片，造成 <mag> 点寒霜伤害，并在目标下方形成一片致命冰锥。",
     "status": "TranslationComplete",
     "form_id": "0538E13D|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -5059,7 +5059,7 @@
   },
   {
     "original": "A stream of sunlight that deals <mag> damage per second to undead.",
-    "string": "一道阳光对亡灵每秒造成<mag>点伤害。",
+    "string": "一道阳光，每秒对亡灵造成 <mag> 点伤害。",
     "status": "TranslationComplete",
     "form_id": "053E9410|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -5077,7 +5077,7 @@
   },
   {
     "original": "Spray on the ground, it creates a wall of sun fire that does <50> damage per second to undead.",
-    "string": "喷向地面，制造一道阳炎火墙，每秒对亡灵造成<50>点伤害。",
+    "string": "喷洒在地面上，创造一道阳炎火墙，每秒对亡灵造成 <50> 点伤害。",
     "status": "TranslationComplete",
     "form_id": "053E9413|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -5131,7 +5131,7 @@
   },
   {
     "original": "Cast on a corpse to implant it with a <Chaurus> egg that will hatch in <dur> seconds. Hatched creatures are allied with you.",
-    "string": "对尸体施放，植入一枚<查鲁斯>卵，将在<dur>秒后孵化。孵化出的生物会与你结盟。",
+    "string": "对尸体施放，植入一颗 <查鲁斯> 卵，<dur> 秒后孵化。孵化出的生物与你结盟。",
     "status": "TranslationComplete",
     "form_id": "0542B151|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -5167,7 +5167,7 @@
   },
   {
     "original": "Summons a Horse Familiar for <dur> seconds that can be ridden. While active, your Horse Familiar grants you +<mag> Stamina.",
-    "string": "召唤可骑乘的马使魔，持续<dur>秒。存在期间，你的马使魔为你提供+<mag>点耐力。",
+    "string": "召唤一只可骑乘的马使魔，持续 <dur> 秒。激活期间，你的马使魔为你提供 +<mag> 点耐力。",
     "status": "TranslationComplete",
     "form_id": "0545DB71|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -5203,7 +5203,7 @@
   },
   {
     "original": "Summons a Horse Familiar permanently that can be ridden. While active, your Horse Familiar grants you +<mag> Stamina.",
-    "string": "永久召唤可骑乘的马使魔。存在期间，你的马使魔为你提供+<mag>点耐力。",
+    "string": "永久召唤一只可骑乘的马使魔。激活期间，你的马使魔为你提供 +<mag> 点耐力。",
     "status": "TranslationComplete",
     "form_id": "0545DB76|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -5275,7 +5275,7 @@
   },
   {
     "original": "Bound Shield Ench",
-    "string": "束缚盾牌附魔",
+    "string": "凝聚盾牌附魔",
     "status": "TranslationComplete",
     "form_id": "050106B7|LostGrimoire.esp",
     "type": "ENCH FULL",
@@ -5356,7 +5356,7 @@
   },
   {
     "original": "Bound Staff Effect",
-    "string": "束缚法杖效果",
+    "string": "凝聚法杖效果",
     "status": "TranslationComplete",
     "form_id": "050C6D2A|LostGrimoire.esp",
     "type": "ENCH FULL",
@@ -5365,7 +5365,7 @@
   },
   {
     "original": "Conjure Dremora Sorceress",
-    "string": "召唤魔人女巫",
+    "string": "召唤魔人女术士",
     "status": "TranslationComplete",
     "form_id": "050D604C|LostGrimoire.esp",
     "type": "ENCH FULL",
@@ -5590,7 +5590,7 @@
   },
   {
     "original": "Flare",
-    "string": "闪耀",
+    "string": "耀斑",
     "status": "TranslationComplete",
     "form_id": "052214EF|LostGrimoire.esp",
     "type": "ENCH FULL",
@@ -5635,7 +5635,7 @@
   },
   {
     "original": "Bound Wood Axe FX",
-    "string": "束缚木斧特效",
+    "string": "凝聚木斧特效",
     "status": "TranslationComplete",
     "form_id": "0524EE6A|LostGrimoire.esp",
     "type": "ENCH FULL",
@@ -5644,7 +5644,7 @@
   },
   {
     "original": "Bound PickAxe FX",
-    "string": "束缚鹤嘴锄特效",
+    "string": "凝聚鹤嘴锄特效",
     "status": "TranslationComplete",
     "form_id": "05253F80|LostGrimoire.esp",
     "type": "ENCH FULL",
@@ -5815,7 +5815,7 @@
   },
   {
     "original": "Bound Crown",
-    "string": "束缚王冠",
+    "string": "凝聚王冠",
     "status": "TranslationComplete",
     "form_id": "050C6D1B|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -5842,7 +5842,7 @@
   },
   {
     "original": "Bound Shield",
-    "string": "束缚盾牌",
+    "string": "凝聚护盾",
     "status": "TranslationComplete",
     "form_id": "050106BC|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -5851,7 +5851,7 @@
   },
   {
     "original": "Bound Shield Bash Spell",
-    "string": "束缚盾击法术",
+    "string": "凝聚护盾盾击法术",
     "status": "TranslationComplete",
     "form_id": "050106BF|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -5878,7 +5878,7 @@
   },
   {
     "original": "Bound Chest",
-    "string": "束缚宝箱",
+    "string": "凝聚宝箱",
     "status": "TranslationComplete",
     "form_id": "0501A8FA|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -5887,7 +5887,7 @@
   },
   {
     "original": "Familiar Visuals",
-    "string": "使魔视觉",
+    "string": "使魔视觉效果",
     "status": "TranslationComplete",
     "form_id": "05038F10|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6229,7 +6229,7 @@
   },
   {
     "original": "Bound Staff",
-    "string": "束缚法杖",
+    "string": "凝聚法杖",
     "status": "TranslationComplete",
     "form_id": "050CBE32|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6238,7 +6238,7 @@
   },
   {
     "original": "Dremora Sorceress Ability",
-    "string": "魔人女巫能力",
+    "string": "魔人女术士能力",
     "status": "TranslationComplete",
     "form_id": "050D6043|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6247,7 +6247,7 @@
   },
   {
     "original": "Conjure Dremora Sorceress",
-    "string": "召唤魔人女巫",
+    "string": "召唤魔人女术士",
     "status": "TranslationComplete",
     "form_id": "050D6046|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6832,7 +6832,7 @@
   },
   {
     "original": "Flare",
-    "string": "闪耀",
+    "string": "耀斑",
     "status": "TranslationComplete",
     "form_id": "052214DA|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6868,7 +6868,7 @@
   },
   {
     "original": "Stealth Projectile Equip Ab",
-    "string": "潜行投射物装备能力",
+    "string": "隐匿身形投射物装备能力",
     "status": "TranslationComplete",
     "form_id": "05221516|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6922,7 +6922,7 @@
   },
   {
     "original": "Flame Wave Horiz",
-    "string": "火焰波（水平）",
+    "string": "横向火浪",
     "status": "TranslationComplete",
     "form_id": "05244C46|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6931,7 +6931,7 @@
   },
   {
     "original": "Flame Wave Vert",
-    "string": "火焰波（垂直）",
+    "string": "纵向火浪",
     "status": "TranslationComplete",
     "form_id": "05244C48|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6958,7 +6958,7 @@
   },
   {
     "original": "Bound Woodcutter's Axe",
-    "string": "束缚伐木斧",
+    "string": "凝聚伐木斧",
     "status": "TranslationComplete",
     "form_id": "0524EE6C|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6967,7 +6967,7 @@
   },
   {
     "original": "Bound Tools Helper - Wood Axe",
-    "string": "束缚工具助手 - 木斧",
+    "string": "凝聚工具助手 - 木斧",
     "status": "TranslationComplete",
     "form_id": "05253F72|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6976,7 +6976,7 @@
   },
   {
     "original": "Bound Tools Helper - PIckAxe",
-    "string": "束缚工具助手 - 鹤嘴锄",
+    "string": "凝聚工具助手 - 鹤嘴锄",
     "status": "TranslationComplete",
     "form_id": "05253F7A|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6985,7 +6985,7 @@
   },
   {
     "original": "Bound Pickaxe",
-    "string": "束缚鹤嘴锄",
+    "string": "凝聚鹤嘴锄",
     "status": "TranslationComplete",
     "form_id": "05253F85|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -7894,7 +7894,7 @@
   },
   {
     "original": "Conjure Dremora Sorceress",
-    "string": "召唤魔人女巫",
+    "string": "召唤魔人女术士",
     "status": "TranslationComplete",
     "form_id": "0538E106|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -8074,7 +8074,7 @@
   },
   {
     "original": "Bound Staff",
-    "string": "束缚法杖",
+    "string": "凝聚法杖",
     "status": "TranslationComplete",
     "form_id": "0538E140|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -8452,7 +8452,7 @@
   },
   {
     "original": "Scroll of Bound Woodcutter's Axe",
-    "string": "束缚伐木斧卷轴",
+    "string": "凝聚伐木斧卷轴",
     "status": "TranslationComplete",
     "form_id": "053565DA|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -8470,7 +8470,7 @@
   },
   {
     "original": "Scroll of Conjure Dremora Sorceress",
-    "string": "召唤魔人女巫卷轴",
+    "string": "召唤魔人女术士卷轴",
     "status": "TranslationComplete",
     "form_id": "050D6049|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -8803,7 +8803,7 @@
   },
   {
     "original": "Scroll of Flare",
-    "string": "闪耀卷轴",
+    "string": "耀斑卷轴",
     "status": "TranslationComplete",
     "form_id": "052214F1|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -9172,7 +9172,7 @@
   },
   {
     "original": "Scroll of Bound Crown",
-    "string": "束缚王冠卷轴",
+    "string": "凝聚王冠卷轴",
     "status": "TranslationComplete",
     "form_id": "053565CC|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -9190,7 +9190,7 @@
   },
   {
     "original": "Scroll of Bound Shield",
-    "string": "束缚盾牌卷轴",
+    "string": "凝聚护盾卷轴",
     "status": "TranslationComplete",
     "form_id": "053565D6|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -9199,7 +9199,7 @@
   },
   {
     "original": "Scroll of Bound Pickaxe",
-    "string": "束缚鹤嘴锄卷轴",
+    "string": "凝聚鹤嘴锄卷轴",
     "status": "TranslationComplete",
     "form_id": "053565D8|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -9217,7 +9217,7 @@
   },
   {
     "original": "Scroll of Bound Staff",
-    "string": "束缚法杖卷轴",
+    "string": "凝聚法杖卷轴",
     "status": "TranslationComplete",
     "form_id": "053565DC|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -9442,7 +9442,7 @@
   },
   {
     "original": "Dremora Sorceress Armor",
-    "string": "魔人女巫护甲",
+    "string": "魔人女术士护甲",
     "status": "TranslationComplete",
     "form_id": "050D603A|LostGrimoire.esp",
     "type": "ARMO FULL",
@@ -9478,7 +9478,7 @@
   },
   {
     "original": "Bound Crown",
-    "string": "束缚王冠",
+    "string": "凝聚王冠",
     "status": "TranslationComplete",
     "form_id": "050C6D14|LostGrimoire.esp",
     "type": "ARMO FULL",
@@ -9487,7 +9487,7 @@
   },
   {
     "original": "Bound Shield",
-    "string": "束缚盾牌",
+    "string": "凝聚护盾",
     "status": "TranslationComplete",
     "form_id": "050106B8|LostGrimoire.esp",
     "type": "ARMO FULL",
@@ -9523,7 +9523,7 @@
   },
   {
     "original": "Dremora Sorceress Circlet",
-    "string": "魔人女巫头环",
+    "string": "魔人女术士头环",
     "status": "TranslationComplete",
     "form_id": "050D6041|LostGrimoire.esp",
     "type": "ARMO FULL",
@@ -9541,7 +9541,7 @@
   },
   {
     "original": "Bound Shield",
-    "string": "束缚盾牌",
+    "string": "凝聚护盾",
     "status": "TranslationComplete",
     "form_id": "050106B6|LostGrimoire.esp",
     "type": "ARMO FULL",
@@ -10207,7 +10207,7 @@
   },
   {
     "original": "Spell Tome: Bound Woodcutter's Axe",
-    "string": "法术书：束缚伐木斧",
+    "string": "法术书：凝聚伐木斧",
     "status": "TranslationComplete",
     "form_id": "05253F75|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -10216,7 +10216,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nBound Woodcutter's Axe",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n束缚伐木斧",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n凝聚伐木斧",
     "status": "TranslationComplete",
     "form_id": "05253F75|LostGrimoire.esp",
     "type": "BOOK DESC",
@@ -10225,7 +10225,7 @@
   },
   {
     "original": "Spell Tome: Bound Pickaxe",
-    "string": "法术书：束缚鹤嘴锄",
+    "string": "法术书：凝聚鹤嘴锄",
     "status": "TranslationComplete",
     "form_id": "05253F8E|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -10234,7 +10234,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nBound Pickaxe",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n束缚鹤嘴锄",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n凝聚鹤嘴锄",
     "status": "TranslationComplete",
     "form_id": "05253F8E|LostGrimoire.esp",
     "type": "BOOK DESC",
@@ -10891,7 +10891,7 @@
   },
   {
     "original": "Spell Tome: Bound Shield",
-    "string": "法术书：束缚盾牌",
+    "string": "法术书：凝聚盾牌",
     "status": "TranslationComplete",
     "form_id": "050106BE|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -10900,7 +10900,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nBound Shield",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n束缚盾牌",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n凝聚盾牌",
     "status": "TranslationComplete",
     "form_id": "050106BE|LostGrimoire.esp",
     "type": "BOOK DESC",
@@ -10909,7 +10909,7 @@
   },
   {
     "original": "Spell Tome: Bound Chest",
-    "string": "法术书：束缚宝箱",
+    "string": "法术书：凝聚宝箱",
     "status": "TranslationComplete",
     "form_id": "0501F9F6|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -10918,7 +10918,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nBound Chest",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n束缚宝箱",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n凝聚宝箱",
     "status": "TranslationComplete",
     "form_id": "0501F9F6|LostGrimoire.esp",
     "type": "BOOK DESC",
@@ -11233,7 +11233,7 @@
   },
   {
     "original": "Spell Tome: Bound Crown",
-    "string": "法术书：束缚王冠",
+    "string": "法术书：凝聚王冠",
     "status": "TranslationComplete",
     "form_id": "050C6D1D|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -11242,7 +11242,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nBound Crown",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n束缚王冠",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n凝聚王冠",
     "status": "TranslationComplete",
     "form_id": "050C6D1D|LostGrimoire.esp",
     "type": "BOOK DESC",
@@ -11251,7 +11251,7 @@
   },
   {
     "original": "Spell Tome: Bound Staff",
-    "string": "法术书：束缚法杖",
+    "string": "法术书：凝聚法杖",
     "status": "TranslationComplete",
     "form_id": "050CBE34|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -11260,7 +11260,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nBound Staff",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n束缚法杖",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n凝聚法杖",
     "status": "TranslationComplete",
     "form_id": "050CBE34|LostGrimoire.esp",
     "type": "BOOK DESC",
@@ -11269,7 +11269,7 @@
   },
   {
     "original": "Spell Tome: Conjure Dremora Sorceress",
-    "string": "法术书：召唤魔人女巫",
+    "string": "法术书：召唤魔人女术士",
     "status": "TranslationComplete",
     "form_id": "050D6048|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -11278,7 +11278,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nConjure Dremora Sorceress",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n召唤魔人女巫",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n召唤魔人女术士",
     "status": "TranslationComplete",
     "form_id": "050D6048|LostGrimoire.esp",
     "type": "BOOK DESC",
@@ -11737,7 +11737,7 @@
   },
   {
     "original": "Bound Chest",
-    "string": "束缚宝箱",
+    "string": "凝聚宝箱",
     "status": "TranslationComplete",
     "form_id": "0501A8F3|LostGrimoire.esp",
     "type": "CONT FULL",
@@ -11773,7 +11773,7 @@
   },
   {
     "original": "Bound Wood Axe Token",
-    "string": "束缚木斧代币",
+    "string": "凝聚木斧代币",
     "status": "TranslationComplete",
     "form_id": "0524EE71|LostGrimoire.esp",
     "type": "MISC FULL",
@@ -11791,7 +11791,7 @@
   },
   {
     "original": "Bound Wood Axe Token",
-    "string": "束缚木斧代币",
+    "string": "凝聚木斧代币",
     "status": "TranslationComplete",
     "form_id": "05253F78|LostGrimoire.esp",
     "type": "MISC FULL",
@@ -11890,7 +11890,7 @@
   },
   {
     "original": "Bound Staff",
-    "string": "束缚法杖",
+    "string": "凝聚法杖",
     "status": "TranslationComplete",
     "form_id": "050C6D28|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -11899,7 +11899,7 @@
   },
   {
     "original": "Staff of the Dremora Sorceress",
-    "string": "魔人女巫法杖",
+    "string": "魔人女术士法杖",
     "status": "TranslationComplete",
     "form_id": "050D604B|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12142,7 +12142,7 @@
   },
   {
     "original": "Bound Woodcutter's Axe",
-    "string": "束缚伐木斧",
+    "string": "凝聚伐木斧",
     "status": "TranslationComplete",
     "form_id": "0524EE66|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12151,7 +12151,7 @@
   },
   {
     "original": "Bound Woodcutter's Axe",
-    "string": "束缚伐木斧",
+    "string": "凝聚伐木斧",
     "status": "TranslationComplete",
     "form_id": "0524EE69|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12160,7 +12160,7 @@
   },
   {
     "original": "Bound Pickaxe",
-    "string": "束缚鹤嘴锄",
+    "string": "凝聚鹤嘴锄",
     "status": "TranslationComplete",
     "form_id": "05253F7C|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12169,7 +12169,7 @@
   },
   {
     "original": "Bound Pickaxe",
-    "string": "束缚鹤嘴锄",
+    "string": "凝聚鹤嘴锄",
     "status": "TranslationComplete",
     "form_id": "05253F82|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12178,7 +12178,7 @@
   },
   {
     "original": "Bound Pickaxe",
-    "string": "束缚鹤嘴锄",
+    "string": "凝聚鹤嘴锄",
     "status": "TranslationComplete",
     "form_id": "05253F89|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12187,7 +12187,7 @@
   },
   {
     "original": "Bound Pickaxe",
-    "string": "束缚鹤嘴锄",
+    "string": "凝聚鹤嘴锄",
     "status": "TranslationComplete",
     "form_id": "05253F8D|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12529,7 +12529,7 @@
   },
   {
     "original": "Dremora Sorceress",
-    "string": "魔人女巫",
+    "string": "魔人女术士",
     "status": "TranslationComplete",
     "form_id": "050D603E|LostGrimoire.esp",
     "type": "NPC_ FULL",
@@ -12682,7 +12682,7 @@
   },
   {
     "original": "Dremora Sorceress",
-    "string": "魔人女巫",
+    "string": "魔人女术士",
     "status": "TranslationComplete",
     "form_id": "0538E104|LostGrimoire.esp",
     "type": "NPC_ FULL",
@@ -13096,7 +13096,7 @@
   },
   {
     "original": "Bound Chest Exp",
-    "string": "束缚宝箱 - 爆炸效果",
+    "string": "凝聚宝箱 - 爆炸效果",
     "status": "TranslationComplete",
     "form_id": "052BE55C|LostGrimoire.esp",
     "type": "EXPL FULL",
@@ -13213,7 +13213,7 @@
   },
   {
     "original": "Familiar Display Boost",
-    "string": "使魔显示提升",
+    "string": "使魔显示加成",
     "status": "TranslationComplete",
     "form_id": "05374C02|LostGrimoire.esp",
     "type": "PERK FULL",
@@ -14185,7 +14185,7 @@
   },
   {
     "original": "Staggers targets and knocks over loose objects.",
-    "string": "使目标失衡并撞倒松散的物体。",
+    "string": "使目标失衡并撞倒未固定的物体。",
     "status": "TranslationComplete",
     "form_id": "050617E9|LostGrimoire.esp",
     "type": "SHOU DESC",
@@ -14329,7 +14329,7 @@
   },
   {
     "original": "Silver Staff of the Dremora Sorceress",
-    "string": "魔人女巫法杖-银制",
+    "string": "魔人女术士法杖-银制",
     "status": "TranslationComplete",
     "form_id": "07000001|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15202,7 +15202,7 @@
   },
   {
     "original": "Daedric Staff of the Dremora Sorceress",
-    "string": "魔人女巫法杖-迪德拉",
+    "string": "魔人女术士法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "07000062|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15211,7 +15211,7 @@
   },
   {
     "original": "Dreugh Staff of the Dremora Sorceress",
-    "string": "魔人女巫法杖-蟹灵",
+    "string": "魔人女术士法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "07000063|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15220,7 +15220,7 @@
   },
   {
     "original": "Ebony Staff of the Dremora Sorceress",
-    "string": "魔人女巫法杖-黑檀",
+    "string": "魔人女术士法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "07000064|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15229,7 +15229,7 @@
   },
   {
     "original": "Glass Staff of the Dremora Sorceress",
-    "string": "魔人女巫法杖-玻璃",
+    "string": "魔人女术士法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "07000065|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15247,7 +15247,7 @@
   },
   {
     "original": "Steel Staff of the Dremora Sorceress",
-    "string": "魔人女巫法杖-钢制",
+    "string": "魔人女术士法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "07000067|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15256,7 +15256,7 @@
   },
   {
     "original": "Wooden Staff of the Dremora Sorceress",
-    "string": "魔人女巫法杖-木制",
+    "string": "魔人女术士法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000068|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15265,7 +15265,7 @@
   },
   {
     "original": "Wooden Staff of the Dremora Sorceress",
-    "string": "魔人女巫法杖-木制",
+    "string": "魔人女术士法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000069|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",

@@ -730,7 +730,7 @@
   },
   {
     "original": "Perk Impact Stagger",
-    "string": "专长毁灭冲击失衡",
+    "string": "专长冲击失衡",
     "status": "TranslationComplete",
     "form_id": "000153D3|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -1828,7 +1828,7 @@
   },
   {
     "original": "Fortify One-handed",
-    "string": "强化单手武器",
+    "string": "强化单手",
     "status": "TranslationComplete",
     "form_id": "0008BB2B|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -2413,7 +2413,7 @@
   },
   {
     "original": "Intense Flames Fear",
-    "string": "炽烈火焰恐惧",
+    "string": "强烈火焰恐惧",
     "status": "TranslationComplete",
     "form_id": "000F392D|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -2422,7 +2422,7 @@
   },
   {
     "original": "Intense Flames Fear",
-    "string": "炽烈火焰恐惧",
+    "string": "强烈火焰恐惧",
     "status": "TranslationComplete",
     "form_id": "000F392F|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -2431,7 +2431,7 @@
   },
   {
     "original": "Intense Flames Rout",
-    "string": "炽烈火焰溃退",
+    "string": "强烈火焰溃退",
     "status": "TranslationComplete",
     "form_id": "000F3930|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -2449,7 +2449,7 @@
   },
   {
     "original": "Deep Freeze Paralyze",
-    "string": "深度冻结麻痹",
+    "string": "深度冰冻麻痹",
     "status": "TranslationComplete",
     "form_id": "000F3932|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -2458,7 +2458,7 @@
   },
   {
     "original": "Deep Freeze Paralyze",
-    "string": "深度冻结麻痹",
+    "string": "深度冰冻麻痹",
     "status": "TranslationComplete",
     "form_id": "000F3934|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -2467,7 +2467,7 @@
   },
   {
     "original": "Deep Freeze Paralyze",
-    "string": "深度冻结麻痹",
+    "string": "深度冰冻麻痹",
     "status": "TranslationComplete",
     "form_id": "000F3935|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -2881,7 +2881,7 @@
   },
   {
     "original": "For <dur> seconds, undead in melee range take <15> points sun damage per second.",
-    "string": "在 <dur> 秒内，近战范围内的亡灵每秒受到 <15> 点阳光伤害。",
+    "string": "在 <dur> 秒内，近战范围内的亡灵每秒受到 <15> 点太阳伤害。",
     "status": "TranslationComplete",
     "form_id": "02008A5C|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -3187,7 +3187,7 @@
   },
   {
     "original": "Bound Shield",
-    "string": "束缚护盾",
+    "string": "凝聚护盾",
     "status": "TranslationComplete",
     "form_id": "050106BA|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -3205,7 +3205,7 @@
   },
   {
     "original": "Bound Shield",
-    "string": "束缚护盾",
+    "string": "凝聚护盾",
     "status": "TranslationComplete",
     "form_id": "050106BB|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -3322,7 +3322,7 @@
   },
   {
     "original": "Ray of Light",
-    "string": "光芒射线",
+    "string": "光之射线",
     "status": "TranslationComplete",
     "form_id": "0507AD19|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -3385,7 +3385,7 @@
   },
   {
     "original": "Transform into a bristleback for <dur> seconds. While transformed, your have extra armor and can lunge to knock down enemies. (Use voice power to revert)",
-    "string": "变身为刚背兽，持续 <dur> 秒。变身期间，你获得额外护甲，并能猛冲撞倒敌人。（使用能力以恢复原形）",
+    "string": "变身为鬃背兽，持续 <dur> 秒。变身期间，你获得额外护甲，并能猛冲撞倒敌人。（使用能力以恢复原形）",
     "status": "TranslationComplete",
     "form_id": "05084F75|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -3502,7 +3502,7 @@
   },
   {
     "original": "Unbound Atronach",
-    "string": "解缚侍灵",
+    "string": "无束侍灵",
     "status": "TranslationComplete",
     "form_id": "050E5375|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -3520,7 +3520,7 @@
   },
   {
     "original": "Force Wave",
-    "string": "原力波",
+    "string": "力场波",
     "status": "TranslationComplete",
     "form_id": "050F97C3|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -3538,7 +3538,7 @@
   },
   {
     "original": "Blasting Rune",
-    "string": "爆破符文",
+    "string": "爆裂符文",
     "status": "TranslationComplete",
     "form_id": "051364BD|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -3556,7 +3556,7 @@
   },
   {
     "original": "Concussive Blast",
-    "string": "震荡爆裂",
+    "string": "震荡冲击",
     "status": "TranslationComplete",
     "form_id": "051364C9|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -3574,7 +3574,7 @@
   },
   {
     "original": "Earthquake",
-    "string": "地震",
+    "string": "地震术",
     "status": "TranslationComplete",
     "form_id": "051364E0|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -3601,7 +3601,7 @@
   },
   {
     "original": "Sunburst Rune",
-    "string": "日爆符文",
+    "string": "阳炎爆发符文",
     "status": "TranslationComplete",
     "form_id": "0513B5ED|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -3610,7 +3610,7 @@
   },
   {
     "original": "Cast on a nearby surface, it explodes for <mag> points of sun damage when undead enemies come near and sets them on fire.",
-    "string": "对着附近表面施放，亡灵敌人靠近时会爆炸，造成 <mag> 点阳光伤害并点燃它们。",
+    "string": "对着附近表面施放，亡灵敌人靠近时会爆炸，造成 <mag> 点太阳伤害并点燃它们。",
     "status": "TranslationComplete",
     "form_id": "0513B5ED|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -3637,7 +3637,7 @@
   },
   {
     "original": "Dread Cocoon",
-    "string": "恐惧虫茧",
+    "string": "骇人虫茧",
     "status": "TranslationComplete",
     "form_id": "0514A91A|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -3655,7 +3655,7 @@
   },
   {
     "original": "Scaled Cocoon",
-    "string": "鳞皮虫茧",
+    "string": "鳞片虫茧",
     "status": "TranslationComplete",
     "form_id": "0514A91D|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -3673,7 +3673,7 @@
   },
   {
     "original": "Scaled Cocoon",
-    "string": "鳞皮虫茧",
+    "string": "鳞片虫茧",
     "status": "TranslationComplete",
     "form_id": "0514A927|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -3691,7 +3691,7 @@
   },
   {
     "original": "Dread Cocoon",
-    "string": "恐惧虫茧",
+    "string": "骇人虫茧",
     "status": "TranslationComplete",
     "form_id": "0514A92A|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -3700,7 +3700,7 @@
   },
   {
     "original": "Rite of the Old Gods",
-    "string": "古老众神的仪式",
+    "string": "古神仪式",
     "status": "TranslationComplete",
     "form_id": "0514A935|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -3709,7 +3709,7 @@
   },
   {
     "original": "For <dur> seconds, your poison and disease spells ignore all resistances and can affect any type of enemy; Cocoon spells can be used on any type of corpse.",
-    "string": "在 <dur> 秒内，你的毒素和疾病法术无视所有抗性，可影响任何类型的敌人；茧法术可用于任何类型的尸体。",
+    "string": "在 <dur> 秒内，你的毒素和疾病法术无视所有抗性，可影响任何类型的敌人；虫茧法术可用于任何类型的尸体。",
     "status": "TranslationComplete",
     "form_id": "0514A935|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -3727,7 +3727,7 @@
   },
   {
     "original": "Wall of Light",
-    "string": "光明之墙",
+    "string": "光墙",
     "status": "TranslationComplete",
     "form_id": "0514FA4A|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -3736,7 +3736,7 @@
   },
   {
     "original": "Spray on the ground, it creates a wall of sun fire that does <50> damage per second to undead.",
-    "string": "喷洒在地面上，创造一道太阳火墙，每秒对亡灵造成 <50> 点伤害。",
+    "string": "喷洒在地面上，创造一道阳炎火墙，每秒对亡灵造成 <50> 点伤害。",
     "status": "TranslationComplete",
     "form_id": "0514FA4A|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -3808,7 +3808,7 @@
   },
   {
     "original": "<mag> sun damage per second.",
-    "string": "每秒 <mag> 点阳光伤害。",
+    "string": "每秒 <mag> 点太阳伤害。",
     "status": "TranslationComplete",
     "form_id": "0515EDA9|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -3835,7 +3835,7 @@
   },
   {
     "original": "Wild Growth",
-    "string": "野蛮生长",
+    "string": "疯狂生长",
     "status": "TranslationComplete",
     "form_id": "0517F267|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -3898,7 +3898,7 @@
   },
   {
     "original": "Channel a gout of dragon fire that deals <mag> fire damage per second. Targets on fire take extra damage.",
-    "string": "引导一股龙息，每秒造成 <mag> 点火焰伤害。着火的目标会受到额外伤害。",
+    "string": "引导一股龙焰，每秒造成 <mag> 点火焰伤害。着火的目标会受到额外伤害。",
     "status": "TranslationComplete",
     "form_id": "051EEA79|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -3907,7 +3907,7 @@
   },
   {
     "original": "Howling Gale",
-    "string": "嗥叫疾风",
+    "string": "呼啸狂风",
     "status": "TranslationComplete",
     "form_id": "051F3B7B|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -3925,7 +3925,7 @@
   },
   {
     "original": "Thunder Blast",
-    "string": "雷霆爆发",
+    "string": "雷霆冲击",
     "status": "TranslationComplete",
     "form_id": "051F8C84|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -4015,7 +4015,7 @@
   },
   {
     "original": "Icicle",
-    "string": "冰柱",
+    "string": "冰锥",
     "status": "TranslationComplete",
     "form_id": "05221501|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -4033,7 +4033,7 @@
   },
   {
     "original": "Icicle - Extra",
-    "string": "冰柱-额外",
+    "string": "冰锥 - 额外效果",
     "status": "TranslationComplete",
     "form_id": "05221504|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -4060,7 +4060,7 @@
   },
   {
     "original": "Cold Snap",
-    "string": "骤寒",
+    "string": "骤冷",
     "status": "TranslationComplete",
     "form_id": "0523FB26|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -4078,7 +4078,7 @@
   },
   {
     "original": "Electrocute",
-    "string": "电击",
+    "string": "电击术",
     "status": "TranslationComplete",
     "form_id": "0523FB2E|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -4096,7 +4096,7 @@
   },
   {
     "original": "Electrocute",
-    "string": "电击",
+    "string": "电击术",
     "status": "TranslationComplete",
     "form_id": "0523FB30|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -4105,7 +4105,7 @@
   },
   {
     "original": "Create Fire-Brand",
-    "string": "制造火焰烙印",
+    "string": "制作燃火烙印",
     "status": "TranslationComplete",
     "form_id": "0523FB3D|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -4141,7 +4141,7 @@
   },
   {
     "original": "Ice-Breaker - Ice Spear",
-    "string": "破冰者-寒冰长矛",
+    "string": "碎冰者 - 冰矛",
     "status": "TranslationComplete",
     "form_id": "05249D53|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -4168,7 +4168,7 @@
   },
   {
     "original": "Faithful Sabre Cat Familiar",
-    "string": "忠诚剑齿虎使魔",
+    "string": "忠诚的剑齿虎使魔",
     "status": "TranslationComplete",
     "form_id": "0525909D|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -4186,7 +4186,7 @@
   },
   {
     "original": "Faithful Bear Familiar",
-    "string": "忠诚熊使魔",
+    "string": "忠诚的熊使魔",
     "status": "TranslationComplete",
     "form_id": "0525909E|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -4204,7 +4204,7 @@
   },
   {
     "original": "Faithful Troll Familiar",
-    "string": "忠诚巨魔使魔",
+    "string": "忠诚的巨魔使魔",
     "status": "TranslationComplete",
     "form_id": "0525909F|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -4294,7 +4294,7 @@
   },
   {
     "original": "Icicle Seed",
-    "string": "冰柱种子",
+    "string": "冰锥种子",
     "status": "TranslationComplete",
     "form_id": "052C875D|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -4303,7 +4303,7 @@
   },
   {
     "original": "A shard of ice that does <mag> frost damage and causes a patch of deadly icicles to form beneath the target.",
-    "string": "一枚冰碎片，造成 <mag> 点寒霜伤害，并在目标下方形成一片致命冰柱。",
+    "string": "一枚冰碎片，造成 <mag> 点寒霜伤害，并在目标下方形成一片致命冰锥。",
     "status": "TranslationComplete",
     "form_id": "052C875D|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -4312,7 +4312,7 @@
   },
   {
     "original": "Icy Veil",
-    "string": "冰霜帷幕",
+    "string": "寒冰面纱",
     "status": "TranslationComplete",
     "form_id": "052C876D|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -4384,7 +4384,7 @@
   },
   {
     "original": "Burn Down",
-    "string": "燃尽",
+    "string": "焚毁",
     "status": "TranslationComplete",
     "form_id": "052DCBB8|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -4402,7 +4402,7 @@
   },
   {
     "original": "Lucky Rabbitt Ab",
-    "string": "幸运兔子能力",
+    "string": "幸运兔能力",
     "status": "TranslationComplete",
     "form_id": "052F6103|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -4411,7 +4411,7 @@
   },
   {
     "original": "Phantom Rabbit",
-    "string": "幻影兔",
+    "string": "幻影兔子",
     "status": "TranslationComplete",
     "form_id": "052F6105|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -4456,7 +4456,7 @@
   },
   {
     "original": "Ensnare",
-    "string": "诱捕",
+    "string": "缠绕",
     "status": "TranslationComplete",
     "form_id": "0530F68F|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -4474,7 +4474,7 @@
   },
   {
     "original": "Ensnare",
-    "string": "诱捕",
+    "string": "缠绕",
     "status": "TranslationComplete",
     "form_id": "0531479D|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -4510,7 +4510,7 @@
   },
   {
     "original": "Make Ally",
-    "string": "标记为盟友",
+    "string": "化敌为友",
     "status": "TranslationComplete",
     "form_id": "053198B6|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -4645,7 +4645,7 @@
   },
   {
     "original": "Icy Veil",
-    "string": "冰霜帷幕",
+    "string": "寒冰面纱",
     "status": "TranslationComplete",
     "form_id": "0538E132|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -4681,7 +4681,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "甲壳虫茧",
+    "string": "几丁质茧",
     "status": "TranslationComplete",
     "form_id": "0542B151|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -4699,7 +4699,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "甲壳虫茧",
+    "string": "几丁质茧",
     "status": "TranslationComplete",
     "form_id": "0542B152|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -4726,7 +4726,7 @@
   },
   {
     "original": "Faithful Horse Familiar",
-    "string": "忠诚马使魔",
+    "string": "忠诚的马使魔",
     "status": "TranslationComplete",
     "form_id": "0545DB76|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -7111,7 +7111,7 @@
   },
   {
     "original": "Intense Flames Rout",
-    "string": "炽烈火焰溃退",
+    "string": "强烈火焰溃退",
     "status": "TranslationComplete",
     "form_id": "06000988|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12052,7 +12052,7 @@
   },
   {
     "original": "Conjure Potent Dremora Sorceress",
-    "string": "召唤强效魔人女巫",
+    "string": "召唤强效魔人女术士",
     "status": "TranslationComplete",
     "form_id": "06217BD5|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12124,7 +12124,7 @@
   },
   {
     "original": "Call for Sisters",
-    "string": "召唤姐妹",
+    "string": "呼唤姐妹",
     "status": "TranslationComplete",
     "form_id": "06217BDC|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12439,7 +12439,7 @@
   },
   {
     "original": "Wall of Light",
-    "string": "光明之墙",
+    "string": "光墙",
     "status": "TranslationComplete",
     "form_id": "0629C3C0|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12457,7 +12457,7 @@
   },
   {
     "original": "Sunburst Rune",
-    "string": "日爆符文",
+    "string": "阳炎爆发符文",
     "status": "TranslationComplete",
     "form_id": "0629C3C2|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12466,7 +12466,7 @@
   },
   {
     "original": "Ray of Light",
-    "string": "光芒射线",
+    "string": "光之射线",
     "status": "TranslationComplete",
     "form_id": "0629C3C3|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12511,7 +12511,7 @@
   },
   {
     "original": "Scaled Cocoon",
-    "string": "鳞皮虫茧",
+    "string": "鳞片虫茧",
     "status": "TranslationComplete",
     "form_id": "062A14E1|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12520,7 +12520,7 @@
   },
   {
     "original": "Scaled Cocoon",
-    "string": "鳞皮虫茧",
+    "string": "鳞片虫茧",
     "status": "TranslationComplete",
     "form_id": "062A14E2|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12529,7 +12529,7 @@
   },
   {
     "original": "Scaled Cocoon",
-    "string": "鳞皮虫茧",
+    "string": "鳞片虫茧",
     "status": "TranslationComplete",
     "form_id": "062A14E3|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12538,7 +12538,7 @@
   },
   {
     "original": "Scaled Cocoon",
-    "string": "鳞皮虫茧",
+    "string": "鳞片虫茧",
     "status": "TranslationComplete",
     "form_id": "062A14E4|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12547,7 +12547,7 @@
   },
   {
     "original": "Scaled Cocoon",
-    "string": "鳞皮虫茧",
+    "string": "鳞片虫茧",
     "status": "TranslationComplete",
     "form_id": "062A14E5|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12556,7 +12556,7 @@
   },
   {
     "original": "Scaled Cocoon",
-    "string": "鳞皮虫茧",
+    "string": "鳞片虫茧",
     "status": "TranslationComplete",
     "form_id": "062A14E6|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12565,7 +12565,7 @@
   },
   {
     "original": "Scaled Cocoon",
-    "string": "鳞皮虫茧",
+    "string": "鳞片虫茧",
     "status": "TranslationComplete",
     "form_id": "062A14E7|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12637,7 +12637,7 @@
   },
   {
     "original": "Dread Cocoon",
-    "string": "恐惧虫茧",
+    "string": "骇人虫茧",
     "status": "TranslationComplete",
     "form_id": "062A14F1|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12646,7 +12646,7 @@
   },
   {
     "original": "Dread Cocoon",
-    "string": "恐惧虫茧",
+    "string": "骇人虫茧",
     "status": "TranslationComplete",
     "form_id": "062A14F2|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12655,7 +12655,7 @@
   },
   {
     "original": "Dread Cocoon",
-    "string": "恐惧虫茧",
+    "string": "骇人虫茧",
     "status": "TranslationComplete",
     "form_id": "062A14F3|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12664,7 +12664,7 @@
   },
   {
     "original": "Dread Cocoon",
-    "string": "恐惧虫茧",
+    "string": "骇人虫茧",
     "status": "TranslationComplete",
     "form_id": "062A14F4|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12673,7 +12673,7 @@
   },
   {
     "original": "Dread Cocoon",
-    "string": "恐惧虫茧",
+    "string": "骇人虫茧",
     "status": "TranslationComplete",
     "form_id": "062A14F5|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12682,7 +12682,7 @@
   },
   {
     "original": "Dread Cocoon",
-    "string": "恐惧虫茧",
+    "string": "骇人虫茧",
     "status": "TranslationComplete",
     "form_id": "062A14F6|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12691,7 +12691,7 @@
   },
   {
     "original": "Dread Cocoon",
-    "string": "恐惧虫茧",
+    "string": "骇人虫茧",
     "status": "TranslationComplete",
     "form_id": "062A14F7|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12700,7 +12700,7 @@
   },
   {
     "original": "Scaled Cocoon",
-    "string": "鳞皮虫茧",
+    "string": "鳞片虫茧",
     "status": "TranslationComplete",
     "form_id": "062A14F8|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12718,7 +12718,7 @@
   },
   {
     "original": "Scaled Cocoon",
-    "string": "鳞皮虫茧",
+    "string": "鳞片虫茧",
     "status": "TranslationComplete",
     "form_id": "062A14F9|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12727,7 +12727,7 @@
   },
   {
     "original": "Scaled Cocoon",
-    "string": "鳞皮虫茧",
+    "string": "鳞片虫茧",
     "status": "TranslationComplete",
     "form_id": "062A14FA|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12736,7 +12736,7 @@
   },
   {
     "original": "Scaled Cocoon",
-    "string": "鳞皮虫茧",
+    "string": "鳞片虫茧",
     "status": "TranslationComplete",
     "form_id": "062A14FB|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12745,7 +12745,7 @@
   },
   {
     "original": "Scaled Cocoon",
-    "string": "鳞皮虫茧",
+    "string": "鳞片虫茧",
     "status": "TranslationComplete",
     "form_id": "062A14FC|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12754,7 +12754,7 @@
   },
   {
     "original": "Scaled Cocoon",
-    "string": "鳞皮虫茧",
+    "string": "鳞片虫茧",
     "status": "TranslationComplete",
     "form_id": "062A14FD|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12763,7 +12763,7 @@
   },
   {
     "original": "Scaled Cocoon",
-    "string": "鳞皮虫茧",
+    "string": "鳞片虫茧",
     "status": "TranslationComplete",
     "form_id": "062A14FE|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12772,7 +12772,7 @@
   },
   {
     "original": "Scaled Cocoon",
-    "string": "鳞皮虫茧",
+    "string": "鳞片虫茧",
     "status": "TranslationComplete",
     "form_id": "062A14FF|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12781,7 +12781,7 @@
   },
   {
     "original": "Scaled Cocoon",
-    "string": "鳞皮虫茧",
+    "string": "鳞片虫茧",
     "status": "TranslationComplete",
     "form_id": "062A1500|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12880,7 +12880,7 @@
   },
   {
     "original": "Dread Cocoon",
-    "string": "恐惧虫茧",
+    "string": "骇人虫茧",
     "status": "TranslationComplete",
     "form_id": "062A150A|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12898,7 +12898,7 @@
   },
   {
     "original": "Dread Cocoon",
-    "string": "恐惧虫茧",
+    "string": "骇人虫茧",
     "status": "TranslationComplete",
     "form_id": "062A150B|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12907,7 +12907,7 @@
   },
   {
     "original": "Dread Cocoon",
-    "string": "恐惧虫茧",
+    "string": "骇人虫茧",
     "status": "TranslationComplete",
     "form_id": "062A150C|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12916,7 +12916,7 @@
   },
   {
     "original": "Dread Cocoon",
-    "string": "恐惧虫茧",
+    "string": "骇人虫茧",
     "status": "TranslationComplete",
     "form_id": "062A150D|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12925,7 +12925,7 @@
   },
   {
     "original": "Dread Cocoon",
-    "string": "恐惧虫茧",
+    "string": "骇人虫茧",
     "status": "TranslationComplete",
     "form_id": "062A150E|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12934,7 +12934,7 @@
   },
   {
     "original": "Dread Cocoon",
-    "string": "恐惧虫茧",
+    "string": "骇人虫茧",
     "status": "TranslationComplete",
     "form_id": "062A150F|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12943,7 +12943,7 @@
   },
   {
     "original": "Dread Cocoon",
-    "string": "恐惧虫茧",
+    "string": "骇人虫茧",
     "status": "TranslationComplete",
     "form_id": "062A1510|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12952,7 +12952,7 @@
   },
   {
     "original": "Dread Cocoon",
-    "string": "恐惧虫茧",
+    "string": "骇人虫茧",
     "status": "TranslationComplete",
     "form_id": "062A1511|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12961,7 +12961,7 @@
   },
   {
     "original": "Dread Cocoon",
-    "string": "恐惧虫茧",
+    "string": "骇人虫茧",
     "status": "TranslationComplete",
     "form_id": "062A1512|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12970,7 +12970,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "甲壳虫茧",
+    "string": "几丁质茧",
     "status": "TranslationComplete",
     "form_id": "062AB71A|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12979,7 +12979,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "甲壳虫茧",
+    "string": "几丁质茧",
     "status": "TranslationComplete",
     "form_id": "062AB71B|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12988,7 +12988,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "甲壳虫茧",
+    "string": "几丁质茧",
     "status": "TranslationComplete",
     "form_id": "062AB71C|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12997,7 +12997,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "甲壳虫茧",
+    "string": "几丁质茧",
     "status": "TranslationComplete",
     "form_id": "062AB71D|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -13006,7 +13006,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "甲壳虫茧",
+    "string": "几丁质茧",
     "status": "TranslationComplete",
     "form_id": "062AB71E|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -13015,7 +13015,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "甲壳虫茧",
+    "string": "几丁质茧",
     "status": "TranslationComplete",
     "form_id": "062AB71F|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -13024,7 +13024,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "甲壳虫茧",
+    "string": "几丁质茧",
     "status": "TranslationComplete",
     "form_id": "062AB720|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -13033,7 +13033,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "甲壳虫茧",
+    "string": "几丁质茧",
     "status": "TranslationComplete",
     "form_id": "062AB721|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -13051,7 +13051,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "甲壳虫茧",
+    "string": "几丁质茧",
     "status": "TranslationComplete",
     "form_id": "062AB722|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -13060,7 +13060,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "甲壳虫茧",
+    "string": "几丁质茧",
     "status": "TranslationComplete",
     "form_id": "062AB723|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -13069,7 +13069,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "甲壳虫茧",
+    "string": "几丁质茧",
     "status": "TranslationComplete",
     "form_id": "062AB724|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -13078,7 +13078,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "甲壳虫茧",
+    "string": "几丁质茧",
     "status": "TranslationComplete",
     "form_id": "062AB725|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -13087,7 +13087,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "甲壳虫茧",
+    "string": "几丁质茧",
     "status": "TranslationComplete",
     "form_id": "062AB726|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -13096,7 +13096,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "甲壳虫茧",
+    "string": "几丁质茧",
     "status": "TranslationComplete",
     "form_id": "062AB727|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -13105,7 +13105,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "甲壳虫茧",
+    "string": "几丁质茧",
     "status": "TranslationComplete",
     "form_id": "062AB728|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -13114,7 +13114,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "甲壳虫茧",
+    "string": "几丁质茧",
     "status": "TranslationComplete",
     "form_id": "062AB729|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -13330,7 +13330,7 @@
   },
   {
     "original": "Blasting Rune",
-    "string": "爆破符文",
+    "string": "爆裂符文",
     "status": "TranslationComplete",
     "form_id": "063253E1|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -13348,7 +13348,7 @@
   },
   {
     "original": "Sunburst Rune",
-    "string": "日爆符文",
+    "string": "阳炎爆发符文",
     "status": "TranslationComplete",
     "form_id": "063253E2|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -13357,7 +13357,7 @@
   },
   {
     "original": "Cast on a nearby surface, it explodes for <mag> points of sun damage when undead enemies come near and sets them on fire.",
-    "string": "对着附近表面施放，亡灵敌人靠近时会爆炸，造成 <mag> 点阳光伤害并点燃它们。",
+    "string": "对着附近表面施放，亡灵敌人靠近时会爆炸，造成 <mag> 点太阳伤害并点燃它们。",
     "status": "TranslationComplete",
     "form_id": "063253E2|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -14329,7 +14329,7 @@
   },
   {
     "original": "Intense Flames Rout",
-    "string": "炽烈火焰溃退",
+    "string": "强烈火焰溃退",
     "status": "TranslationComplete",
     "form_id": "0639EDA9|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -14338,7 +14338,7 @@
   },
   {
     "original": "Intense Flames Fear",
-    "string": "炽烈火焰恐惧",
+    "string": "强烈火焰恐惧",
     "status": "TranslationComplete",
     "form_id": "0639EDAD|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -14347,7 +14347,7 @@
   },
   {
     "original": "Deep Freeze Paralyze",
-    "string": "深度冻结麻痹",
+    "string": "深度冰冻麻痹",
     "status": "TranslationComplete",
     "form_id": "0639EDAE|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -14383,7 +14383,7 @@
   },
   {
     "original": "Deep Freeze Paralyze",
-    "string": "深度冻结麻痹",
+    "string": "深度冰冻麻痹",
     "status": "TranslationComplete",
     "form_id": "0639EDB4|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -17650,7 +17650,7 @@
   },
   {
     "original": "Faithful Horse Familiar",
-    "string": "忠诚马使魔",
+    "string": "忠诚的马使魔",
     "status": "TranslationComplete",
     "form_id": "065438B5|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -17659,7 +17659,7 @@
   },
   {
     "original": "Animate Bound Weapon",
-    "string": "活化束缚武器",
+    "string": "活化凝聚武器",
     "status": "TranslationComplete",
     "form_id": "065489BF|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -18091,7 +18091,7 @@
   },
   {
     "original": "Sunburst Rune",
-    "string": "日爆符文",
+    "string": "阳炎爆发符文",
     "status": "TranslationComplete",
     "form_id": "065BD4C2|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -18100,7 +18100,7 @@
   },
   {
     "original": "Cast on a nearby surface, it explodes for <mag> points of sun damage when undead enemies come near and sets them on fire.",
-    "string": "对着附近表面施放，亡灵敌人靠近时会爆炸，造成 <mag> 点阳光伤害并点燃它们。",
+    "string": "对着附近表面施放，亡灵敌人靠近时会爆炸，造成 <mag> 点太阳伤害并点燃它们。",
     "status": "TranslationComplete",
     "form_id": "065BD4C2|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -18127,7 +18127,7 @@
   },
   {
     "original": "Sunburst Rune",
-    "string": "日爆符文",
+    "string": "阳炎爆发符文",
     "status": "TranslationComplete",
     "form_id": "065BD4C5|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -18136,7 +18136,7 @@
   },
   {
     "original": "Cast on a nearby surface, it explodes for <mag> points of sun damage when undead enemies come near and sets them on fire.",
-    "string": "对着附近表面施放，亡灵敌人靠近时会爆炸，造成 <mag> 点阳光伤害并点燃它们。",
+    "string": "对着附近表面施放，亡灵敌人靠近时会爆炸，造成 <mag> 点太阳伤害并点燃它们。",
     "status": "TranslationComplete",
     "form_id": "065BD4C5|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -18667,7 +18667,7 @@
   },
   {
     "original": "Ray of Light",
-    "string": "光芒射线",
+    "string": "光之射线",
     "status": "TranslationComplete",
     "form_id": "0507AD3E|PathsOfEmpyrean.esp",
     "type": "ENCH FULL",
@@ -18703,7 +18703,7 @@
   },
   {
     "original": "Scaled Cocoon",
-    "string": "鳞皮虫茧",
+    "string": "鳞片虫茧",
     "status": "TranslationComplete",
     "form_id": "0514A92B|PathsOfEmpyrean.esp",
     "type": "ENCH FULL",
@@ -18721,7 +18721,7 @@
   },
   {
     "original": "Wall of Light",
-    "string": "光明之墙",
+    "string": "光墙",
     "status": "TranslationComplete",
     "form_id": "0514A92F|PathsOfEmpyrean.esp",
     "type": "ENCH FULL",
@@ -18739,7 +18739,7 @@
   },
   {
     "original": "Heal Arcane",
-    "string": "治疗奥术生物",
+    "string": "奥术治愈",
     "status": "TranslationComplete",
     "form_id": "05154B67|PathsOfEmpyrean.esp",
     "type": "ENCH FULL",
@@ -18748,7 +18748,7 @@
   },
   {
     "original": "Wild Growth",
-    "string": "野蛮生长",
+    "string": "疯狂生长",
     "status": "TranslationComplete",
     "form_id": "0518E5AB|PathsOfEmpyrean.esp",
     "type": "ENCH FULL",
@@ -18784,7 +18784,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "甲壳虫茧",
+    "string": "几丁质茧",
     "status": "TranslationComplete",
     "form_id": "0542B156|PathsOfEmpyrean.esp",
     "type": "ENCH FULL",
@@ -19063,7 +19063,7 @@
   },
   {
     "original": "Sunburst Rune",
-    "string": "日爆符文",
+    "string": "阳炎爆发符文",
     "status": "TranslationComplete",
     "form_id": "063253E3|PathsOfEmpyrean.esp",
     "type": "ENCH FULL",
@@ -19072,7 +19072,7 @@
   },
   {
     "original": "Blasting Rune",
-    "string": "爆破符文",
+    "string": "爆裂符文",
     "status": "TranslationComplete",
     "form_id": "063253E5|PathsOfEmpyrean.esp",
     "type": "ENCH FULL",
@@ -20476,7 +20476,7 @@
   },
   {
     "original": "Ray of Light",
-    "string": "光芒射线",
+    "string": "光之射线",
     "status": "TranslationComplete",
     "form_id": "0507AD1B|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -20512,7 +20512,7 @@
   },
   {
     "original": "Sunburst Rune",
-    "string": "日爆符文",
+    "string": "阳炎爆发符文",
     "status": "TranslationComplete",
     "form_id": "0513B5EE|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -20530,7 +20530,7 @@
   },
   {
     "original": "Dread Cocoon",
-    "string": "恐惧虫茧",
+    "string": "骇人虫茧",
     "status": "TranslationComplete",
     "form_id": "0514A91B|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -20539,7 +20539,7 @@
   },
   {
     "original": "Scaled Cocoon",
-    "string": "鳞皮虫茧",
+    "string": "鳞片虫茧",
     "status": "TranslationComplete",
     "form_id": "0514A91E|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -20557,7 +20557,7 @@
   },
   {
     "original": "Wall of Light",
-    "string": "光明之墙",
+    "string": "光墙",
     "status": "TranslationComplete",
     "form_id": "0514FA4B|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -20575,7 +20575,7 @@
   },
   {
     "original": "Heal Arcane",
-    "string": "治疗奥术生物",
+    "string": "奥术治愈",
     "status": "TranslationComplete",
     "form_id": "05154B62|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -20602,7 +20602,7 @@
   },
   {
     "original": "Wild Growth",
-    "string": "野蛮生长",
+    "string": "疯狂生长",
     "status": "TranslationComplete",
     "form_id": "0517F26D|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -20620,7 +20620,7 @@
   },
   {
     "original": "Faithful Sabre Cat Familiar",
-    "string": "忠诚剑齿虎使魔",
+    "string": "忠诚的剑齿虎使魔",
     "status": "TranslationComplete",
     "form_id": "052590A2|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -20629,7 +20629,7 @@
   },
   {
     "original": "Faithful Bear Familiar",
-    "string": "忠诚熊使魔",
+    "string": "忠诚的熊使魔",
     "status": "TranslationComplete",
     "form_id": "052590A4|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -20638,7 +20638,7 @@
   },
   {
     "original": "Faithful Troll Familiar",
-    "string": "忠诚巨魔使魔",
+    "string": "忠诚的巨魔使魔",
     "status": "TranslationComplete",
     "form_id": "052590A6|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -20674,7 +20674,7 @@
   },
   {
     "original": "Make Ally",
-    "string": "标记为盟友",
+    "string": "化敌为友",
     "status": "TranslationComplete",
     "form_id": "0530F692|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -20755,7 +20755,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "甲壳虫茧",
+    "string": "几丁质茧",
     "status": "TranslationComplete",
     "form_id": "0542B153|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -20764,7 +20764,7 @@
   },
   {
     "original": "Faithful Horse Familiar",
-    "string": "忠诚马使魔",
+    "string": "忠诚的马使魔",
     "status": "TranslationComplete",
     "form_id": "0545DB77|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -20845,7 +20845,7 @@
   },
   {
     "original": "Invigorate",
-    "string": "鼓舞",
+    "string": "振奋",
     "status": "TranslationComplete",
     "form_id": "060009C4|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -21241,7 +21241,7 @@
   },
   {
     "original": "Lithomancy",
-    "string": "晶石术",
+    "string": "石语术",
     "status": "TranslationComplete",
     "form_id": "06000A2F|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23644,7 +23644,7 @@
   },
   {
     "original": "Call for Sisters",
-    "string": "召唤姐妹",
+    "string": "呼唤姐妹",
     "status": "TranslationComplete",
     "form_id": "06217BE9|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23734,7 +23734,7 @@
   },
   {
     "original": "Scaled Cocoon",
-    "string": "鳞皮虫茧",
+    "string": "鳞片虫茧",
     "status": "TranslationComplete",
     "form_id": "062A14D5|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23752,7 +23752,7 @@
   },
   {
     "original": "Dread Cocoon",
-    "string": "恐惧虫茧",
+    "string": "骇人虫茧",
     "status": "TranslationComplete",
     "form_id": "062A14D9|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23770,7 +23770,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "甲壳虫茧",
+    "string": "几丁质茧",
     "status": "TranslationComplete",
     "form_id": "062AB72A|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23950,7 +23950,7 @@
   },
   {
     "original": "Polymorph Sabrecat Claws - Power",
-    "string": "变形剑齿虎利爪-能力",
+    "string": "变形剑齿虎利爪 - 重击",
     "status": "TranslationComplete",
     "form_id": "06348B52|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -24067,7 +24067,7 @@
   },
   {
     "original": "Acrobat",
-    "string": "杂技演员",
+    "string": "杂技师",
     "status": "TranslationComplete",
     "form_id": "0638FA0E|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -26407,7 +26407,7 @@
   },
   {
     "original": "Scroll of Fox Transformation",
-    "string": "狐狸变形卷轴",
+    "string": "狐狸变身卷轴",
     "status": "TranslationComplete",
     "form_id": "05084F5F|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26416,7 +26416,7 @@
   },
   {
     "original": "Scroll of Horse Transformation",
-    "string": "马变形卷轴",
+    "string": "马匹变身卷轴",
     "status": "TranslationComplete",
     "form_id": "05084F61|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26425,7 +26425,7 @@
   },
   {
     "original": "Scroll of Bristleback Transformation",
-    "string": "鬃背兽变形卷轴",
+    "string": "鬃背兽变身卷轴",
     "status": "TranslationComplete",
     "form_id": "05084F79|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26434,7 +26434,7 @@
   },
   {
     "original": "Scroll of Frostbite Spider Transformation",
-    "string": "霜噬蜘蛛变形卷轴",
+    "string": "霜噬蜘蛛变身卷轴",
     "status": "TranslationComplete",
     "form_id": "050993AC|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26443,7 +26443,7 @@
   },
   {
     "original": "Scroll of Chaurus Hunter Transformation",
-    "string": "查鲁斯猎手变形卷轴",
+    "string": "查鲁斯猎手变身卷轴",
     "status": "TranslationComplete",
     "form_id": "050993AE|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26479,7 +26479,7 @@
   },
   {
     "original": "Scroll of Conjure Dremora Sorceress",
-    "string": "召唤魔人女巫卷轴",
+    "string": "召唤魔人女术士卷轴",
     "status": "TranslationComplete",
     "form_id": "050D6049|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26506,7 +26506,7 @@
   },
   {
     "original": "Scroll of Unbound Atronach",
-    "string": "解缚侍灵卷轴",
+    "string": "无束侍灵卷轴",
     "status": "TranslationComplete",
     "form_id": "050E5382|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26524,7 +26524,7 @@
   },
   {
     "original": "Scroll of Supercharge Minion",
-    "string": "超级充能仆从卷轴",
+    "string": "强化充能仆从卷轴",
     "status": "TranslationComplete",
     "form_id": "050EF5B5|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26533,7 +26533,7 @@
   },
   {
     "original": "Scroll of Force Wave",
-    "string": "力量波卷轴",
+    "string": "力场波卷轴",
     "status": "TranslationComplete",
     "form_id": "050F97C8|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26560,7 +26560,7 @@
   },
   {
     "original": "Scroll of Extract Ore",
-    "string": "提取矿石卷轴",
+    "string": "开采矿石卷轴",
     "status": "TranslationComplete",
     "form_id": "0511CF8F|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26569,7 +26569,7 @@
   },
   {
     "original": "Scroll of Night Vision",
-    "string": "夜视术卷轴",
+    "string": "夜视卷轴",
     "status": "TranslationComplete",
     "form_id": "051313B6|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26578,7 +26578,7 @@
   },
   {
     "original": "Scroll of Blasting Rune",
-    "string": "爆破符文卷轴",
+    "string": "爆裂符文卷轴",
     "status": "TranslationComplete",
     "form_id": "051364C1|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26587,7 +26587,7 @@
   },
   {
     "original": "Scroll of Concussive Blast",
-    "string": "震荡爆裂卷轴",
+    "string": "震荡冲击卷轴",
     "status": "TranslationComplete",
     "form_id": "051364CD|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26596,7 +26596,7 @@
   },
   {
     "original": "Scroll of Earthquake",
-    "string": "地震卷轴",
+    "string": "地震术卷轴",
     "status": "TranslationComplete",
     "form_id": "051364E5|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26605,7 +26605,7 @@
   },
   {
     "original": "Scroll of Sunburst Rune",
-    "string": "日耀符文卷轴",
+    "string": "阳炎爆发符文卷轴",
     "status": "TranslationComplete",
     "form_id": "0513B5F1|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26614,7 +26614,7 @@
   },
   {
     "original": "Scroll of Webbed Cocoon",
-    "string": "结网茧卷轴",
+    "string": "蛛网虫茧卷轴",
     "status": "TranslationComplete",
     "form_id": "0514A908|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26623,7 +26623,7 @@
   },
   {
     "original": "Scroll of Scaled Cocoon",
-    "string": "鳞甲茧卷轴",
+    "string": "鳞片虫茧卷轴",
     "status": "TranslationComplete",
     "form_id": "0514A922|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26632,7 +26632,7 @@
   },
   {
     "original": "Scroll of Dread Cocoon",
-    "string": "恐惧茧卷轴",
+    "string": "骇人虫茧卷轴",
     "status": "TranslationComplete",
     "form_id": "0514A924|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26641,7 +26641,7 @@
   },
   {
     "original": "Scroll of Rite of the Old Gods",
-    "string": "古老众神的仪式卷轴",
+    "string": "古神仪式卷轴",
     "status": "TranslationComplete",
     "form_id": "0514A93A|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26659,7 +26659,7 @@
   },
   {
     "original": "Scroll of Heal Arcane",
-    "string": "治疗奥术生物卷轴",
+    "string": "奥术治愈卷轴",
     "status": "TranslationComplete",
     "form_id": "05154B65|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26704,7 +26704,7 @@
   },
   {
     "original": "Scroll of Poison Seed",
-    "string": "剧毒种子卷轴",
+    "string": "毒素种子卷轴",
     "status": "TranslationComplete",
     "form_id": "0517F24F|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26713,7 +26713,7 @@
   },
   {
     "original": "Scroll of Wild Growth",
-    "string": "野性生长卷轴",
+    "string": "疯狂生长卷轴",
     "status": "TranslationComplete",
     "form_id": "0518E5A9|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26722,7 +26722,7 @@
   },
   {
     "original": "Scroll of Horrid Affliction",
-    "string": "可怖苦难卷轴",
+    "string": "恐怖折磨卷轴",
     "status": "TranslationComplete",
     "form_id": "051ACC39|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26740,7 +26740,7 @@
   },
   {
     "original": "Scroll of Toxic Cloud",
-    "string": "剧毒云卷轴",
+    "string": "毒性云雾卷轴",
     "status": "TranslationComplete",
     "form_id": "051B6E7C|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26749,7 +26749,7 @@
   },
   {
     "original": "Scroll of Poison Bolt",
-    "string": "剧毒箭卷轴",
+    "string": "毒素箭卷轴",
     "status": "TranslationComplete",
     "form_id": "051CB2D1|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26758,7 +26758,7 @@
   },
   {
     "original": "Scroll of Divine Benediction",
-    "string": "神圣祝祷卷轴",
+    "string": "圣灵祝福卷轴",
     "status": "TranslationComplete",
     "form_id": "051D5517|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26767,7 +26767,7 @@
   },
   {
     "original": "Scroll of Divine Guardian",
-    "string": "神圣守护者卷轴",
+    "string": "圣灵守护者卷轴",
     "status": "TranslationComplete",
     "form_id": "051DA654|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26776,7 +26776,7 @@
   },
   {
     "original": "Scroll of Divine Aegis",
-    "string": "神圣庇护卷轴",
+    "string": "圣灵庇护卷轴",
     "status": "TranslationComplete",
     "form_id": "051DA661|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26785,7 +26785,7 @@
   },
   {
     "original": "Scroll of Bestow Gift",
-    "string": "赐予天赋卷轴",
+    "string": "赐予礼物卷轴",
     "status": "TranslationComplete",
     "form_id": "051DA667|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26812,7 +26812,7 @@
   },
   {
     "original": "Scroll of Icicle",
-    "string": "冰柱卷轴",
+    "string": "冰锥卷轴",
     "status": "TranslationComplete",
     "form_id": "05221505|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26830,7 +26830,7 @@
   },
   {
     "original": "Scroll of Cold Snap",
-    "string": "寒潮卷轴",
+    "string": "骤冷卷轴",
     "status": "TranslationComplete",
     "form_id": "0523FB2D|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26839,7 +26839,7 @@
   },
   {
     "original": "Scroll of Electrocute",
-    "string": "电击卷轴",
+    "string": "电击术卷轴",
     "status": "TranslationComplete",
     "form_id": "0523FB36|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26857,7 +26857,7 @@
   },
   {
     "original": "Scroll of Flameheart",
-    "string": "烈焰之心卷轴",
+    "string": "炎心卷轴",
     "status": "TranslationComplete",
     "form_id": "0525E1AF|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26875,7 +26875,7 @@
   },
   {
     "original": "Scroll of Arctic Fortress",
-    "string": "北极堡垒卷轴",
+    "string": "极寒堡垒卷轴",
     "status": "TranslationComplete",
     "form_id": "0525E1B2|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26884,7 +26884,7 @@
   },
   {
     "original": "Scroll of Snow Bear Transformation",
-    "string": "雪熊变形卷轴",
+    "string": "雪熊变身卷轴",
     "status": "TranslationComplete",
     "form_id": "052818F1|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26893,7 +26893,7 @@
   },
   {
     "original": "Scroll of Wolf Transformation",
-    "string": "狼变形卷轴",
+    "string": "狼变身卷轴",
     "status": "TranslationComplete",
     "form_id": "052AA126|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26902,7 +26902,7 @@
   },
   {
     "original": "Scroll of Sabrecat Transformation",
-    "string": "剑齿虎变形卷轴",
+    "string": "剑齿虎变身卷轴",
     "status": "TranslationComplete",
     "form_id": "052AA128|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26911,7 +26911,7 @@
   },
   {
     "original": "Scroll of Switcheroo",
-    "string": "调包卷轴",
+    "string": "调换卷轴",
     "status": "TranslationComplete",
     "form_id": "052B9453|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26920,7 +26920,7 @@
   },
   {
     "original": "Scroll of Icicle Seed",
-    "string": "冰柱种子卷轴",
+    "string": "冰锥种子卷轴",
     "status": "TranslationComplete",
     "form_id": "052C8762|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26929,7 +26929,7 @@
   },
   {
     "original": "Scroll of Icy Veil",
-    "string": "冰霜帷幕卷轴",
+    "string": "寒冰面纱卷轴",
     "status": "TranslationComplete",
     "form_id": "052C8773|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26965,7 +26965,7 @@
   },
   {
     "original": "Scroll of Burn Down",
-    "string": "燃尽卷轴",
+    "string": "焚毁卷轴",
     "status": "TranslationComplete",
     "form_id": "052DCBBF|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26974,7 +26974,7 @@
   },
   {
     "original": "Scroll of Disorient",
-    "string": "迷失卷轴",
+    "string": "迷乱卷轴",
     "status": "TranslationComplete",
     "form_id": "052F0FD6|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26983,7 +26983,7 @@
   },
   {
     "original": "Scroll of Phantom Rabbit",
-    "string": "幻影兔卷轴",
+    "string": "幻影兔子卷轴",
     "status": "TranslationComplete",
     "form_id": "052F6118|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -27055,7 +27055,7 @@
   },
   {
     "original": "Scroll of Ensnare",
-    "string": "诱捕卷轴",
+    "string": "缠绕卷轴",
     "status": "TranslationComplete",
     "form_id": "053147AE|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -27082,7 +27082,7 @@
   },
   {
     "original": "Scroll of Frostburst Crystal",
-    "string": "寒霜爆发水晶卷轴",
+    "string": "霜爆水晶卷轴",
     "status": "TranslationComplete",
     "form_id": "05332DF9|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -27091,7 +27091,7 @@
   },
   {
     "original": "Scroll of Soothing Aura",
-    "string": "舒缓光环卷轴",
+    "string": "安抚光环卷轴",
     "status": "TranslationComplete",
     "form_id": "05337F15|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -27109,7 +27109,7 @@
   },
   {
     "original": "Scroll of Enraging Aura",
-    "string": "激怒光环卷轴",
+    "string": "狂怒光环卷轴",
     "status": "TranslationComplete",
     "form_id": "05337F2C|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -27136,7 +27136,7 @@
   },
   {
     "original": "Scroll of the Trickster",
-    "string": "诡计者卷轴",
+    "string": "诡术师卷轴",
     "status": "TranslationComplete",
     "form_id": "053472A7|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -27145,7 +27145,7 @@
   },
   {
     "original": "Scroll of Glamour",
-    "string": "魅惑卷轴",
+    "string": "魅影卷轴",
     "status": "TranslationComplete",
     "form_id": "053514BA|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -27154,7 +27154,7 @@
   },
   {
     "original": "Scroll of Bound Crown",
-    "string": "束缚王冠卷轴",
+    "string": "凝聚王冠卷轴",
     "status": "TranslationComplete",
     "form_id": "053565CC|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -27217,7 +27217,7 @@
   },
   {
     "original": "Scroll of Chitinous Cocoon",
-    "string": "甲壳茧卷轴",
+    "string": "几丁质茧卷轴",
     "status": "TranslationComplete",
     "form_id": "0542B15A|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -29620,7 +29620,7 @@
   },
   {
     "original": "Bound Shield",
-    "string": "束缚护盾",
+    "string": "凝聚护盾",
     "status": "TranslationComplete",
     "form_id": "050106B6|PathsOfEmpyrean.esp",
     "type": "ARMO FULL",
@@ -29629,7 +29629,7 @@
   },
   {
     "original": "Bound Shield",
-    "string": "束缚护盾",
+    "string": "凝聚护盾",
     "status": "TranslationComplete",
     "form_id": "050106B8|PathsOfEmpyrean.esp",
     "type": "ARMO FULL",
@@ -29638,7 +29638,7 @@
   },
   {
     "original": "Bound Crown",
-    "string": "束缚王冠",
+    "string": "凝聚王冠",
     "status": "TranslationComplete",
     "form_id": "050C6D14|PathsOfEmpyrean.esp",
     "type": "ARMO FULL",
@@ -33382,7 +33382,7 @@
   },
   {
     "original": "Bound Light Shield",
-    "string": "束缚轻型盾牌",
+    "string": "凝聚轻型盾牌",
     "status": "TranslationComplete",
     "form_id": "06539683|PathsOfEmpyrean.esp",
     "type": "ARMO FULL",
@@ -33391,7 +33391,7 @@
   },
   {
     "original": "Bound Light Shield",
-    "string": "束缚轻型盾牌",
+    "string": "凝聚轻型盾牌",
     "status": "TranslationComplete",
     "form_id": "06539684|PathsOfEmpyrean.esp",
     "type": "ARMO FULL",
@@ -33742,7 +33742,7 @@
   },
   {
     "original": "QA Chest",
-    "string": "测试箱子",
+    "string": "测试宝箱",
     "status": "TranslationComplete",
     "form_id": "05084F55|PathsOfEmpyrean.esp",
     "type": "CONT FULL",
@@ -33751,7 +33751,7 @@
   },
   {
     "original": "QA Chest",
-    "string": "测试箱子",
+    "string": "测试宝箱",
     "status": "TranslationComplete",
     "form_id": "06000A64|PathsOfEmpyrean.esp",
     "type": "CONT FULL",
@@ -33769,7 +33769,7 @@
   },
   {
     "original": "QA Chest",
-    "string": "测试箱子",
+    "string": "测试宝箱",
     "status": "TranslationComplete",
     "form_id": "06029046|PathsOfEmpyrean.esp",
     "type": "CONT FULL",
@@ -35002,7 +35002,7 @@
   },
   {
     "original": "Memorize: Scroll of Extract Ore",
-    "string": "记忆：提取矿石卷轴",
+    "string": "记忆：开采矿石卷轴",
     "status": "TranslationComplete",
     "form_id": "06250132|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35029,7 +35029,7 @@
   },
   {
     "original": "Memorize: Scroll of Snow Bear Transformation",
-    "string": "记忆：雪熊变形卷轴",
+    "string": "记忆：雪熊变身卷轴",
     "status": "TranslationComplete",
     "form_id": "0625013E|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35038,7 +35038,7 @@
   },
   {
     "original": "Memorize: Scroll of Chaurus Hunter Transformation",
-    "string": "记忆：查鲁斯猎手变形卷轴",
+    "string": "记忆：查鲁斯猎手变身卷轴",
     "status": "TranslationComplete",
     "form_id": "06250142|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35047,7 +35047,7 @@
   },
   {
     "original": "Memorize: Scroll of Bestow Gift",
-    "string": "记忆：赐予天赋卷轴",
+    "string": "记忆：赐予礼物卷轴",
     "status": "TranslationComplete",
     "form_id": "06250146|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35065,7 +35065,7 @@
   },
   {
     "original": "Memorize: Scroll of Force Wave",
-    "string": "记忆：原力波卷轴",
+    "string": "记忆：力场波卷轴",
     "status": "TranslationComplete",
     "form_id": "0625014E|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35074,7 +35074,7 @@
   },
   {
     "original": "Memorize: Scroll of Switcheroo",
-    "string": "记忆：调包卷轴",
+    "string": "记忆：调换卷轴",
     "status": "TranslationComplete",
     "form_id": "06250152|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35092,7 +35092,7 @@
   },
   {
     "original": "Memorize: Scroll of Blasting Rune",
-    "string": "记忆：爆破符文卷轴",
+    "string": "记忆：爆裂符文卷轴",
     "status": "TranslationComplete",
     "form_id": "0625015A|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35110,7 +35110,7 @@
   },
   {
     "original": "Memorize: Scroll of Night Vision",
-    "string": "记忆：夜视术卷轴",
+    "string": "记忆：夜视卷轴",
     "status": "TranslationComplete",
     "form_id": "06250162|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35119,7 +35119,7 @@
   },
   {
     "original": "Memorize: Scroll of Bristleback Transformation",
-    "string": "记忆：鬃背兽变形卷轴",
+    "string": "记忆：鬃背兽变身卷轴",
     "status": "TranslationComplete",
     "form_id": "06250166|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35128,7 +35128,7 @@
   },
   {
     "original": "Memorize: Scroll of Fox Transformation",
-    "string": "记忆：狐狸变形卷轴",
+    "string": "记忆：狐狸变身卷轴",
     "status": "TranslationComplete",
     "form_id": "0625016A|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35137,7 +35137,7 @@
   },
   {
     "original": "Memorize: Scroll of Wolf Transformation",
-    "string": "记忆：狼变形卷轴",
+    "string": "记忆：狼变身卷轴",
     "status": "TranslationComplete",
     "form_id": "0625016E|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35155,7 +35155,7 @@
   },
   {
     "original": "Memorize: Scroll of Concussive Blast",
-    "string": "记忆：震荡爆裂卷轴",
+    "string": "记忆：震荡冲击卷轴",
     "status": "TranslationComplete",
     "form_id": "06250176|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35164,7 +35164,7 @@
   },
   {
     "original": "Memorize: Scroll of Horse Transformation",
-    "string": "记忆：马变形卷轴",
+    "string": "记忆：马匹变身卷轴",
     "status": "TranslationComplete",
     "form_id": "0625017A|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35173,7 +35173,7 @@
   },
   {
     "original": "Memorize: Scroll of Sabrecat Transformation",
-    "string": "记忆：剑齿虎变形卷轴",
+    "string": "记忆：剑齿虎变身卷轴",
     "status": "TranslationComplete",
     "form_id": "0625017E|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35182,7 +35182,7 @@
   },
   {
     "original": "Memorize: Scroll of Frostbite Spider Transformation",
-    "string": "记忆：霜噬蜘蛛变形卷轴",
+    "string": "记忆：霜噬蜘蛛变身卷轴",
     "status": "TranslationComplete",
     "form_id": "06250182|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35200,7 +35200,7 @@
   },
   {
     "original": "Memorize: Scroll of Unbound Atronach",
-    "string": "记忆：解缚侍灵卷轴",
+    "string": "记忆：无束侍灵卷轴",
     "status": "TranslationComplete",
     "form_id": "0625018A|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35326,7 +35326,7 @@
   },
   {
     "original": "Memorize: Scroll of Supercharge Minion",
-    "string": "记忆：超级充能仆从卷轴",
+    "string": "记忆：强化充能仆从卷轴",
     "status": "TranslationComplete",
     "form_id": "062501C2|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35344,7 +35344,7 @@
   },
   {
     "original": "Memorize: Scroll of Icicle",
-    "string": "记忆：冰柱卷轴",
+    "string": "记忆：冰锥卷轴",
     "status": "TranslationComplete",
     "form_id": "062501CA|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35362,7 +35362,7 @@
   },
   {
     "original": "Memorize: Scroll of Arctic Fortress",
-    "string": "记忆：北极堡垒卷轴",
+    "string": "记忆：极寒堡垒卷轴",
     "status": "TranslationComplete",
     "form_id": "062501D2|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35371,7 +35371,7 @@
   },
   {
     "original": "Memorize: Scroll of Flameheart",
-    "string": "记忆：烈焰之心卷轴",
+    "string": "记忆：炎心卷轴",
     "status": "TranslationComplete",
     "form_id": "062501D6|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35389,7 +35389,7 @@
   },
   {
     "original": "Memorize: Scroll of Burn Down",
-    "string": "记忆：焚尽卷轴",
+    "string": "记忆：焚毁卷轴",
     "status": "TranslationComplete",
     "form_id": "062501DE|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35416,7 +35416,7 @@
   },
   {
     "original": "Memorize: Scroll of Icicle Seed",
-    "string": "记忆：冰刺之种卷轴",
+    "string": "记忆：冰锥种子卷轴",
     "status": "TranslationComplete",
     "form_id": "062501EA|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35425,7 +35425,7 @@
   },
   {
     "original": "Memorize: Scroll of Icy Veil",
-    "string": "记忆：寒冰之幕卷轴",
+    "string": "记忆：寒冰面纱卷轴",
     "status": "TranslationComplete",
     "form_id": "062501EE|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35443,7 +35443,7 @@
   },
   {
     "original": "Memorize: Scroll of Cold Snap",
-    "string": "记忆：骤寒卷轴",
+    "string": "记忆：骤冷卷轴",
     "status": "TranslationComplete",
     "form_id": "062501F6|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35452,7 +35452,7 @@
   },
   {
     "original": "Memorize: Scroll of Electrocute",
-    "string": "记忆：雷击术卷轴",
+    "string": "记忆：电击术卷轴",
     "status": "TranslationComplete",
     "form_id": "062501FA|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35479,7 +35479,7 @@
   },
   {
     "original": "Memorize: Scroll of Frostburst Crystal",
-    "string": "记忆：寒霜爆发水晶卷轴",
+    "string": "记忆：霜爆水晶卷轴",
     "status": "TranslationComplete",
     "form_id": "06250206|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35497,7 +35497,7 @@
   },
   {
     "original": "Memorize: Scroll of Disorient",
-    "string": "记忆：神志不清卷轴",
+    "string": "记忆：迷乱卷轴",
     "status": "TranslationComplete",
     "form_id": "0625020E|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35533,7 +35533,7 @@
   },
   {
     "original": "Memorize: Scroll of Glamour",
-    "string": "记忆：魅惑卷轴",
+    "string": "记忆：魅影卷轴",
     "status": "TranslationComplete",
     "form_id": "0625021E|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35542,7 +35542,7 @@
   },
   {
     "original": "Memorize: Scroll of the Trickster",
-    "string": "记忆：诡计者卷轴",
+    "string": "记忆：诡术师卷轴",
     "status": "TranslationComplete",
     "form_id": "06250222|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35569,7 +35569,7 @@
   },
   {
     "original": "Memorize: Scroll of Soothing Aura",
-    "string": "记忆：舒缓光环卷轴",
+    "string": "记忆：安抚光环卷轴",
     "status": "TranslationComplete",
     "form_id": "0625022E|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35587,7 +35587,7 @@
   },
   {
     "original": "Memorize: Scroll of Ensnare",
-    "string": "记忆：诱捕卷轴",
+    "string": "记忆：缠绕卷轴",
     "status": "TranslationComplete",
     "form_id": "06250236|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35632,7 +35632,7 @@
   },
   {
     "original": "Memorize: Scroll of Enraging Aura",
-    "string": "记忆：激怒光环卷轴",
+    "string": "记忆：狂怒光环卷轴",
     "status": "TranslationComplete",
     "form_id": "0625024A|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35668,7 +35668,7 @@
   },
   {
     "original": "Memorize: Scroll of Dread Cocoon",
-    "string": "记忆：恐惧虫茧卷轴",
+    "string": "记忆：骇人虫茧卷轴",
     "status": "TranslationComplete",
     "form_id": "0625025A|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35686,7 +35686,7 @@
   },
   {
     "original": "Memorize: Scroll of Rite of the Old Gods",
-    "string": "记忆：古老众神之仪式卷轴",
+    "string": "记忆：古神仪式卷轴",
     "status": "TranslationComplete",
     "form_id": "06250262|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35704,7 +35704,7 @@
   },
   {
     "original": "Memorize: Scroll of Toxic Cloud",
-    "string": "记忆：剧毒云卷轴",
+    "string": "记忆：毒性云雾卷轴",
     "status": "TranslationComplete",
     "form_id": "0625026A|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35713,7 +35713,7 @@
   },
   {
     "original": "Memorize: Scroll of Divine Benediction",
-    "string": "记忆：圣灵祝祷卷轴",
+    "string": "记忆：圣灵祝福卷轴",
     "status": "TranslationComplete",
     "form_id": "0625026E|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35722,7 +35722,7 @@
   },
   {
     "original": "Memorize: Scroll of Scaled Cocoon",
-    "string": "记忆：鳞皮虫茧卷轴",
+    "string": "记忆：鳞片虫茧卷轴",
     "status": "TranslationComplete",
     "form_id": "06250272|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35731,7 +35731,7 @@
   },
   {
     "original": "Memorize: Scroll of Sunburst Rune",
-    "string": "记忆：日爆符文卷轴",
+    "string": "记忆：阳炎爆发符文卷轴",
     "status": "TranslationComplete",
     "form_id": "06250276|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35740,7 +35740,7 @@
   },
   {
     "original": "Memorize: Scroll of Wild Growth",
-    "string": "记忆：野蛮生长卷轴",
+    "string": "记忆：疯狂生长卷轴",
     "status": "TranslationComplete",
     "form_id": "0625027A|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35758,7 +35758,7 @@
   },
   {
     "original": "Memorize: Scroll of Divine Aegis",
-    "string": "记忆：圣灵神盾卷轴",
+    "string": "记忆：圣灵庇护卷轴",
     "status": "TranslationComplete",
     "form_id": "06250282|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35767,7 +35767,7 @@
   },
   {
     "original": "Memorize: Scroll of Heal Arcane",
-    "string": "记忆：治疗奥术生物卷轴",
+    "string": "记忆：奥术治愈卷轴",
     "status": "TranslationComplete",
     "form_id": "06250286|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35794,7 +35794,7 @@
   },
   {
     "original": "Memorize: Scroll of Webbed Cocoon",
-    "string": "记忆：结网茧卷轴",
+    "string": "记忆：蛛网虫茧卷轴",
     "status": "TranslationComplete",
     "form_id": "06250292|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35821,7 +35821,7 @@
   },
   {
     "original": "Memorize: Scroll of Horrid Affliction",
-    "string": "记忆：可怖苦难卷轴",
+    "string": "记忆：恐怖折磨卷轴",
     "status": "TranslationComplete",
     "form_id": "0625029E|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35830,7 +35830,7 @@
   },
   {
     "original": "Memorize: Scroll of Poison Bolt",
-    "string": "记忆：剧毒箭卷轴",
+    "string": "记忆：毒素箭卷轴",
     "status": "TranslationComplete",
     "form_id": "062502A2|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -36487,7 +36487,7 @@
   },
   {
     "original": "Memorize: Scroll of Chitinous Cocoon",
-    "string": "记忆：甲壳虫茧卷轴",
+    "string": "记忆：几丁质茧卷轴",
     "status": "TranslationComplete",
     "form_id": "062AB72C|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -41059,7 +41059,7 @@
   },
   {
     "original": "Staff of Sunburst Runes",
-    "string": "日爆符文法杖",
+    "string": "阳炎爆发符文法杖",
     "status": "TranslationComplete",
     "form_id": "063253E8|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -41068,7 +41068,7 @@
   },
   {
     "original": "Staff of Blasting Runes",
-    "string": "爆破符文法杖",
+    "string": "爆裂符文法杖",
     "status": "TranslationComplete",
     "form_id": "063253E9|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -44479,7 +44479,7 @@
   },
   {
     "original": "Cocoon Reaper",
-    "string": "茧内收割者",
+    "string": "虫茧：查鲁斯收割者",
     "status": "TranslationComplete",
     "form_id": "0514A90F|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -44488,7 +44488,7 @@
   },
   {
     "original": "Cocoon Ash Hopper",
-    "string": "茧灰烬跳虫",
+    "string": "虫茧：灰烬跳虫",
     "status": "TranslationComplete",
     "form_id": "0514A919|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -44506,7 +44506,7 @@
   },
   {
     "original": "Flameheart",
-    "string": "烈焰之心",
+    "string": "炎心",
     "status": "TranslationComplete",
     "form_id": "05202E9E|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -44695,7 +44695,7 @@
   },
   {
     "original": "Cocoon Ash Hopper",
-    "string": "茧灰烬跳虫",
+    "string": "虫茧：灰烬跳虫",
     "status": "TranslationComplete",
     "form_id": "062A14DB|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -44722,7 +44722,7 @@
   },
   {
     "original": "Cocoon Spider",
-    "string": "茧内蜘蛛",
+    "string": "虫茧：蜘蛛",
     "status": "TranslationComplete",
     "form_id": "0514A8FD|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -44758,7 +44758,7 @@
   },
   {
     "original": "Cocoon Ash Hopper",
-    "string": "茧灰烬跳虫",
+    "string": "虫茧：灰烬跳虫",
     "status": "TranslationComplete",
     "form_id": "062A14DC|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -44776,7 +44776,7 @@
   },
   {
     "original": "Faithful Sabre Cat Familiar",
-    "string": "忠诚剑齿虎使魔",
+    "string": "忠诚的剑齿虎使魔",
     "status": "TranslationComplete",
     "form_id": "05259095|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -44785,7 +44785,7 @@
   },
   {
     "original": "Faithful Troll Familiar",
-    "string": "忠诚巨魔使魔",
+    "string": "忠诚的巨魔使魔",
     "status": "TranslationComplete",
     "form_id": "05259096|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -44794,7 +44794,7 @@
   },
   {
     "original": "Faithful Bear Familiar",
-    "string": "忠诚熊使魔",
+    "string": "忠诚的熊使魔",
     "status": "TranslationComplete",
     "form_id": "05259097|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -44803,7 +44803,7 @@
   },
   {
     "original": "Phantom Rabbit",
-    "string": "幻影兔",
+    "string": "幻影兔子",
     "status": "TranslationComplete",
     "form_id": "052F6102|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -44830,7 +44830,7 @@
   },
   {
     "original": "Invisible Body",
-    "string": "隐形身体",
+    "string": "隐形躯体",
     "status": "TranslationComplete",
     "form_id": "0530034F|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -44839,7 +44839,7 @@
   },
   {
     "original": "Cocoon Chaurus",
-    "string": "茧查鲁斯",
+    "string": "虫茧：查鲁斯",
     "status": "TranslationComplete",
     "form_id": "0542604E|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -44848,7 +44848,7 @@
   },
   {
     "original": "Cocoon Hunter",
-    "string": "茧内猎人",
+    "string": "虫茧：查鲁斯猎手",
     "status": "TranslationComplete",
     "form_id": "0542B150|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -44866,7 +44866,7 @@
   },
   {
     "original": "Faithful Horse Familiar",
-    "string": "忠诚马使魔",
+    "string": "忠诚的马使魔",
     "status": "TranslationComplete",
     "form_id": "0545DB70|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -45361,7 +45361,7 @@
   },
   {
     "original": "Potent Dremora Sorceress",
-    "string": "强效魔人女巫",
+    "string": "强效魔人女术士",
     "status": "TranslationComplete",
     "form_id": "06217BBD|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -45523,7 +45523,7 @@
   },
   {
     "original": "Cocoon Spider",
-    "string": "茧内蜘蛛",
+    "string": "虫茧：蜘蛛",
     "status": "TranslationComplete",
     "form_id": "062A14DD|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -45532,7 +45532,7 @@
   },
   {
     "original": "Cocoon Spider",
-    "string": "茧内蜘蛛",
+    "string": "虫茧：蜘蛛",
     "status": "TranslationComplete",
     "form_id": "062A14DE|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -45541,7 +45541,7 @@
   },
   {
     "original": "Cocoon Reaper",
-    "string": "茧内收割者",
+    "string": "虫茧：查鲁斯收割者",
     "status": "TranslationComplete",
     "form_id": "062A14DF|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -45550,7 +45550,7 @@
   },
   {
     "original": "Cocoon Reaper",
-    "string": "茧内收割者",
+    "string": "虫茧：查鲁斯收割者",
     "status": "TranslationComplete",
     "form_id": "062A14E0|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -45559,7 +45559,7 @@
   },
   {
     "original": "Cocoon Chaurus",
-    "string": "茧查鲁斯",
+    "string": "虫茧：查鲁斯",
     "status": "TranslationComplete",
     "form_id": "062AB716|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -45568,7 +45568,7 @@
   },
   {
     "original": "Cocoon Chaurus",
-    "string": "茧查鲁斯",
+    "string": "虫茧：查鲁斯",
     "status": "TranslationComplete",
     "form_id": "062AB717|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -45577,7 +45577,7 @@
   },
   {
     "original": "Cocoon Hunter",
-    "string": "茧内猎人",
+    "string": "虫茧：查鲁斯猎手",
     "status": "TranslationComplete",
     "form_id": "062AB718|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -45586,7 +45586,7 @@
   },
   {
     "original": "Cocoon Hunter",
-    "string": "茧内猎人",
+    "string": "虫茧：查鲁斯猎手",
     "status": "TranslationComplete",
     "form_id": "062AB719|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -45667,7 +45667,7 @@
   },
   {
     "original": "Animated Bound Weapon",
-    "string": "活化束缚武器",
+    "string": "活化凝聚武器",
     "status": "TranslationComplete",
     "form_id": "065489BA|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -46882,7 +46882,7 @@
   },
   {
     "original": "...",
-    "string": "...",
+    "string": "……",
     "status": "TranslationComplete",
     "form_id": "060427AC|PathsOfEmpyrean.esp",
     "type": "INFO NAM1",
@@ -46900,7 +46900,7 @@
   },
   {
     "original": "...",
-    "string": "...",
+    "string": "……",
     "status": "TranslationComplete",
     "form_id": "060427AE|PathsOfEmpyrean.esp",
     "type": "INFO NAM1",
@@ -46918,7 +46918,7 @@
   },
   {
     "original": "...",
-    "string": "...",
+    "string": "……",
     "status": "TranslationComplete",
     "form_id": "06042794|PathsOfEmpyrean.esp",
     "type": "INFO NAM1",
@@ -46927,7 +46927,7 @@
   },
   {
     "original": "...",
-    "string": "...",
+    "string": "……",
     "status": "TranslationComplete",
     "form_id": "060427AD|PathsOfEmpyrean.esp",
     "type": "INFO NAM1",
@@ -46945,7 +46945,7 @@
   },
   {
     "original": "...",
-    "string": "...",
+    "string": "……",
     "status": "TranslationComplete",
     "form_id": "060F68F2|PathsOfEmpyrean.esp",
     "type": "INFO NAM1",
@@ -46963,7 +46963,7 @@
   },
   {
     "original": "...",
-    "string": "...",
+    "string": "……",
     "status": "TranslationComplete",
     "form_id": "060427AF|PathsOfEmpyrean.esp",
     "type": "INFO NAM1",
@@ -46990,7 +46990,7 @@
   },
   {
     "original": "...",
-    "string": "...",
+    "string": "……",
     "status": "TranslationComplete",
     "form_id": "060427CE|PathsOfEmpyrean.esp",
     "type": "INFO NAM1",
@@ -47008,7 +47008,7 @@
   },
   {
     "original": "...",
-    "string": "...",
+    "string": "……",
     "status": "TranslationComplete",
     "form_id": "060427D1|PathsOfEmpyrean.esp",
     "type": "INFO NAM1",
@@ -47026,7 +47026,7 @@
   },
   {
     "original": "...",
-    "string": "...",
+    "string": "……",
     "status": "TranslationComplete",
     "form_id": "060427D4|PathsOfEmpyrean.esp",
     "type": "INFO NAM1",
@@ -47044,7 +47044,7 @@
   },
   {
     "original": "...",
-    "string": "...",
+    "string": "……",
     "status": "TranslationComplete",
     "form_id": "0605C4FC|PathsOfEmpyrean.esp",
     "type": "INFO NAM1",
@@ -47062,7 +47062,7 @@
   },
   {
     "original": "...",
-    "string": "...",
+    "string": "……",
     "status": "TranslationComplete",
     "form_id": "0605C4FF|PathsOfEmpyrean.esp",
     "type": "INFO NAM1",
@@ -47080,7 +47080,7 @@
   },
   {
     "original": "...",
-    "string": "...",
+    "string": "……",
     "status": "TranslationComplete",
     "form_id": "0605C502|PathsOfEmpyrean.esp",
     "type": "INFO NAM1",
@@ -47098,7 +47098,7 @@
   },
   {
     "original": "...",
-    "string": "...",
+    "string": "……",
     "status": "TranslationComplete",
     "form_id": "0605C505|PathsOfEmpyrean.esp",
     "type": "INFO NAM1",
@@ -47116,7 +47116,7 @@
   },
   {
     "original": "...",
-    "string": "...",
+    "string": "……",
     "status": "TranslationComplete",
     "form_id": "0605C512|PathsOfEmpyrean.esp",
     "type": "INFO NAM1",
@@ -47134,7 +47134,7 @@
   },
   {
     "original": "...",
-    "string": "...",
+    "string": "……",
     "status": "TranslationComplete",
     "form_id": "0605C516|PathsOfEmpyrean.esp",
     "type": "INFO NAM1",
@@ -47152,7 +47152,7 @@
   },
   {
     "original": "...",
-    "string": "...",
+    "string": "……",
     "status": "TranslationComplete",
     "form_id": "0605C51A|PathsOfEmpyrean.esp",
     "type": "INFO NAM1",
@@ -47170,7 +47170,7 @@
   },
   {
     "original": "...",
-    "string": "...",
+    "string": "……",
     "status": "TranslationComplete",
     "form_id": "0605C520|PathsOfEmpyrean.esp",
     "type": "INFO NAM1",
@@ -47188,7 +47188,7 @@
   },
   {
     "original": "...",
-    "string": "...",
+    "string": "……",
     "status": "TranslationComplete",
     "form_id": "06061641|PathsOfEmpyrean.esp",
     "type": "INFO NAM1",
@@ -47206,7 +47206,7 @@
   },
   {
     "original": "...",
-    "string": "...",
+    "string": "……",
     "status": "TranslationComplete",
     "form_id": "06075BBD|PathsOfEmpyrean.esp",
     "type": "INFO NAM1",
@@ -47224,7 +47224,7 @@
   },
   {
     "original": "...",
-    "string": "...",
+    "string": "……",
     "status": "TranslationComplete",
     "form_id": "06075BC0|PathsOfEmpyrean.esp",
     "type": "INFO NAM1",
@@ -47278,7 +47278,7 @@
   },
   {
     "original": "...",
-    "string": "...",
+    "string": "……",
     "status": "TranslationComplete",
     "form_id": "060AF765|PathsOfEmpyrean.esp",
     "type": "INFO NAM1",
@@ -47296,7 +47296,7 @@
   },
   {
     "original": "...",
-    "string": "...",
+    "string": "……",
     "status": "TranslationComplete",
     "form_id": "060AF768|PathsOfEmpyrean.esp",
     "type": "INFO NAM1",
@@ -47305,7 +47305,7 @@
   },
   {
     "original": "...",
-    "string": "...",
+    "string": "……",
     "status": "TranslationComplete",
     "form_id": "060AF76B|PathsOfEmpyrean.esp",
     "type": "INFO NAM1",
@@ -47323,7 +47323,7 @@
   },
   {
     "original": "...",
-    "string": "...",
+    "string": "……",
     "status": "TranslationComplete",
     "form_id": "060AF76D|PathsOfEmpyrean.esp",
     "type": "INFO NAM1",
@@ -47341,7 +47341,7 @@
   },
   {
     "original": "...",
-    "string": "...",
+    "string": "……",
     "status": "TranslationComplete",
     "form_id": "060AF76F|PathsOfEmpyrean.esp",
     "type": "INFO NAM1",
@@ -47377,7 +47377,7 @@
   },
   {
     "original": "...",
-    "string": "...",
+    "string": "……",
     "status": "TranslationComplete",
     "form_id": "060B4880|PathsOfEmpyrean.esp",
     "type": "INFO NAM1",
@@ -47395,7 +47395,7 @@
   },
   {
     "original": "...",
-    "string": "...",
+    "string": "……",
     "status": "TranslationComplete",
     "form_id": "060E238D|PathsOfEmpyrean.esp",
     "type": "INFO NAM1",
@@ -47413,7 +47413,7 @@
   },
   {
     "original": "...",
-    "string": "...",
+    "string": "……",
     "status": "TranslationComplete",
     "form_id": "060F17D6|PathsOfEmpyrean.esp",
     "type": "INFO NAM1",
@@ -47422,7 +47422,7 @@
   },
   {
     "original": "...",
-    "string": "...",
+    "string": "……",
     "status": "TranslationComplete",
     "form_id": "060F17D9|PathsOfEmpyrean.esp",
     "type": "INFO NAM1",
@@ -47440,7 +47440,7 @@
   },
   {
     "original": "...",
-    "string": "...",
+    "string": "……",
     "status": "TranslationComplete",
     "form_id": "060F17DB|PathsOfEmpyrean.esp",
     "type": "INFO NAM1",
@@ -47458,7 +47458,7 @@
   },
   {
     "original": "...",
-    "string": "...",
+    "string": "……",
     "status": "TranslationComplete",
     "form_id": "060F17DD|PathsOfEmpyrean.esp",
     "type": "INFO NAM1",
@@ -47476,7 +47476,7 @@
   },
   {
     "original": "...",
-    "string": "...",
+    "string": "……",
     "status": "TranslationComplete",
     "form_id": "060F68F0|PathsOfEmpyrean.esp",
     "type": "INFO NAM1",
@@ -47494,7 +47494,7 @@
   },
   {
     "original": "...",
-    "string": "...",
+    "string": "……",
     "status": "TranslationComplete",
     "form_id": "060FBA09|PathsOfEmpyrean.esp",
     "type": "INFO NAM1",
@@ -47512,7 +47512,7 @@
   },
   {
     "original": "...",
-    "string": "...",
+    "string": "……",
     "status": "TranslationComplete",
     "form_id": "06130CFC|PathsOfEmpyrean.esp",
     "type": "INFO NAM1",
@@ -47521,7 +47521,7 @@
   },
   {
     "original": "...",
-    "string": "...",
+    "string": "……",
     "status": "TranslationComplete",
     "form_id": "060E2389|PathsOfEmpyrean.esp",
     "type": "INFO NAM1",
@@ -47548,7 +47548,7 @@
   },
   {
     "original": "...",
-    "string": "...",
+    "string": "……",
     "status": "TranslationComplete",
     "form_id": "062F7A6A|PathsOfEmpyrean.esp",
     "type": "INFO NAM1",
@@ -47566,7 +47566,7 @@
   },
   {
     "original": "...",
-    "string": "...",
+    "string": "……",
     "status": "TranslationComplete",
     "form_id": "06352D60|PathsOfEmpyrean.esp",
     "type": "INFO NAM1",
@@ -47665,7 +47665,7 @@
   },
   {
     "original": "Polymorph Wolf Howl Quest",
-    "string": "变形狼嗥叫任务",
+    "string": "变形狼吼任务",
     "status": "TranslationComplete",
     "form_id": "052B4341|PathsOfEmpyrean.esp",
     "type": "QUST FULL",
@@ -48952,7 +48952,7 @@
   },
   {
     "original": "Bound weapons do more damage; bound armor and shields provide more protection.",
-    "string": "束缚武器伤害更高；束缚护甲和盾牌提供更强防护。",
+    "string": "凝聚武器伤害更高；凝聚护甲和盾牌提供更强防护。",
     "status": "TranslationComplete",
     "form_id": "000640B3|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -49510,7 +49510,7 @@
   },
   {
     "original": "Bound weapons and bound shields will banish summoned creatures and turn raised ones when attacking or bashing.",
-    "string": "束缚武器和束缚盾牌在攻击或盾击时会放逐被召唤生物，并转化被复生生物。",
+    "string": "凝聚武器和凝聚盾牌在攻击或盾击时会放逐被召唤生物，并转化被复生生物。",
     "status": "TranslationComplete",
     "form_id": "000D799C|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -49528,7 +49528,7 @@
   },
   {
     "original": "Bound weapons and bound shields cast Soul Trap on targets when attacking or bashing.",
-    "string": "束缚武器和束缚护盾在攻击或盾击时会对目标施放摄魂陷阱。",
+    "string": "凝聚武器和凝聚护盾在攻击或盾击时会对目标施放摄魂陷阱。",
     "status": "TranslationComplete",
     "form_id": "000D799E|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -49591,7 +49591,7 @@
   },
   {
     "original": "Disintegrate",
-    "string": "分解",
+    "string": "粉身碎骨",
     "status": "TranslationComplete",
     "form_id": "000F3F0E|PathsOfEmpyrean.esp",
     "type": "PERK FULL",
@@ -49987,7 +49987,7 @@
   },
   {
     "original": "Activation Blocker",
-    "string": "激活阻挡器",
+    "string": "激活屏蔽器",
     "status": "TranslationComplete",
     "form_id": "05084F53|PathsOfEmpyrean.esp",
     "type": "PERK FULL",
@@ -50428,7 +50428,7 @@
   },
   {
     "original": "Bonecraft",
-    "string": "骨制工艺",
+    "string": "骨艺",
     "status": "TranslationComplete",
     "form_id": "06000BA3|PathsOfEmpyrean.esp",
     "type": "PERK FULL",
@@ -50968,7 +50968,7 @@
   },
   {
     "original": "Bound weapons and bound shields absorb 10 Health, Magicka, and Stamina on every hit or bash.",
-    "string": "束缚武器和束缚盾牌每次命中或盾击会吸收 10 点生命、魔力和耐力。",
+    "string": "凝聚武器和凝聚盾牌每次命中或盾击会吸收 10 点生命、魔力和耐力。",
     "status": "TranslationComplete",
     "form_id": "06000BCB|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -50986,7 +50986,7 @@
   },
   {
     "original": "Power attacking with a bound weapon or bashing with a bound shield sends out a wave of arcane energy that damages nearby foes and causes them to stagger.",
-    "string": "用束缚武器发动强力攻击或用束缚盾牌盾击会释放一道奥术能量波，伤害附近敌人并使其踉跄。",
+    "string": "用凝聚武器发动强力攻击或用凝聚盾牌盾击会释放一道奥术能量波，伤害附近敌人并使其踉跄。",
     "status": "TranslationComplete",
     "form_id": "06000BCE|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -51004,7 +51004,7 @@
   },
   {
     "original": "If you have a bound item equipped, you have a 50% chance to turn ethereal for 2 seconds while an opponent is power attacking.",
-    "string": "装备束缚物品时，若敌人正在强力攻击，你有 50% 几率进入虚灵状态 2 秒。",
+    "string": "装备凝聚物品时，若敌人正在强力攻击，你有 50% 几率进入虚灵状态 2 秒。",
     "status": "TranslationComplete",
     "form_id": "06000BCF|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -51571,7 +51571,7 @@
   },
   {
     "original": "Anomalies",
-    "string": "异常现象",
+    "string": "异常",
     "status": "TranslationComplete",
     "form_id": "06000BF5|PathsOfEmpyrean.esp",
     "type": "PERK FULL",
@@ -53488,7 +53488,7 @@
   },
   {
     "original": "Mug",
-    "string": "蓄意抢劫",
+    "string": "抢劫",
     "status": "TranslationComplete",
     "form_id": "060B71AE|PathsOfEmpyrean.esp",
     "type": "PERK FULL",
@@ -53596,7 +53596,7 @@
   },
   {
     "original": "Vanish",
-    "string": "消失",
+    "string": "隐匿",
     "status": "TranslationComplete",
     "form_id": "060B71C2|PathsOfEmpyrean.esp",
     "type": "PERK FULL",
@@ -54064,7 +54064,7 @@
   },
   {
     "original": "Kinetic damage spells such as Force Wave and Earthquake are 1% stronger per Alteration skill level.",
-    "string": "每级变化技能使原力波、地震等动能伤害法术的强度提高 1%。",
+    "string": "每级变化技能使力场波、地震等动能伤害法术的强度提高 1%。",
     "status": "TranslationComplete",
     "form_id": "06156F13|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -55324,7 +55324,7 @@
   },
   {
     "original": "Enemies within 30 feet are 50% weaker to poison and disease. Cocoon spells can be used on the corpses of undead creatures. (Does not affect machines)",
-    "string": "30 英尺内的敌人对毒素和疾病的抗性降低 50%。茧法术可用于亡灵生物的尸体。（对机械体无效）",
+    "string": "30 英尺内的敌人对毒素和疾病的抗性降低 50%。虫茧法术可用于亡灵生物的尸体。（对机械体无效）",
     "status": "TranslationComplete",
     "form_id": "062A14D1|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -55342,7 +55342,7 @@
   },
   {
     "original": "Cocoon spells hatch twice as fast and produce 2-3 creatures, but hatched creatures are only half as strong.  (Cannot have both Infestation and Incubation)",
-    "string": "茧法术孵化速度快一倍并产生 2-3 个生物，但孵化出的生物只有一半强度。（不能同时拥有侵染和孵化）",
+    "string": "虫茧法术孵化速度快一倍并产生 2-3 个生物，但孵化出的生物只有一半强度。（不能同时拥有侵染和孵化）",
     "status": "TranslationComplete",
     "form_id": "062A14D2|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -55360,7 +55360,7 @@
   },
   {
     "original": "Cocoon spells take twice as long to hatch, but the hatched creature is much stronger and has the intelligence and loyalty to follow you. (Cannot have both Infestation and Incubation)",
-    "string": "茧法术孵化所需时间翻倍，但孵化出的生物更强大，并拥有足够的智力和忠诚来跟随你。（不能同时拥有侵染和孵化）",
+    "string": "虫茧法术孵化所需时间翻倍，但孵化出的生物更强大，并拥有足够的智力和忠诚来跟随你。（不能同时拥有侵染和孵化）",
     "status": "TranslationComplete",
     "form_id": "062A14D3|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -55378,7 +55378,7 @@
   },
   {
     "original": "Creatures hatched from Cocoon spells will implant an egg into any enemy they kill, which will then hatch into another Cocoon creature.",
-    "string": "从茧法术中孵化的生物会在其杀死的任何敌人身上植入一枚卵，随后孵化出另一个茧生物。",
+    "string": "从虫茧法术中孵化的生物会在其杀死的任何敌人身上植入一枚卵，随后孵化出另一个茧生物。",
     "status": "TranslationComplete",
     "form_id": "062A14D4|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -55468,7 +55468,7 @@
   },
   {
     "original": "Allies affected by Courage spells rapidly regenerate Health during combat. Calm and Enthrall spells last twice as long.",
-    "string": "受勇气法术影响的盟友在战斗中快速恢复生命。安抚和魅惑法术持续时间翻倍。",
+    "string": "受勇气法术影响的盟友在战斗中快速恢复生命。安抚和魅影法术持续时间翻倍。",
     "status": "TranslationComplete",
     "form_id": "062FCB6E|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -55999,7 +55999,7 @@
   },
   {
     "original": "Vanish",
-    "string": "消失",
+    "string": "隐匿",
     "status": "TranslationComplete",
     "form_id": "063EAD13|PathsOfEmpyrean.esp",
     "type": "PERK FULL",
@@ -56584,7 +56584,7 @@
   },
   {
     "original": "Dual casting a bound weapon will summon it independently and able to attack on its own. You can only have 1 animated bound weapon at a time.",
-    "string": "双手施放束缚武器会将其独立召唤，使其能够自行攻击。你同一时间只能拥有 1 把活化的束缚武器。",
+    "string": "双手施放凝聚武器会将其独立召唤，使其能够自行攻击。你同一时间只能拥有 1 把活化的凝聚武器。",
     "status": "TranslationComplete",
     "form_id": "065489B9|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -57466,7 +57466,7 @@
   },
   {
     "original": "Hydraulics",
-    "string": "液压装置",
+    "string": "液压",
     "status": "TranslationComplete",
     "form_id": "060384D6|PathsOfEmpyrean.esp",
     "type": "MESG ITXT",
@@ -57484,7 +57484,7 @@
   },
   {
     "original": "Generator",
-    "string": "发电机",
+    "string": "发生器",
     "status": "TranslationComplete",
     "form_id": "060384D6|PathsOfEmpyrean.esp",
     "type": "MESG ITXT",
@@ -58573,7 +58573,7 @@
   },
   {
     "original": "Wild Shape - Chaurus Hunter\r\n\r\nWhile in Chaurus Hunter form, enemies killed by your stinger attack have Chitinous Cocoon cast on them.",
-    "string": "野性形态 - 查鲁斯猎手\r\n\r\n处于查鲁斯猎手形态时，被你尾刺攻击杀死的敌人会被施加甲壳茧。",
+    "string": "野性形态 - 查鲁斯猎手\r\n\r\n处于查鲁斯猎手形态时，被你尾刺攻击杀死的敌人会被施加几丁质茧。",
     "status": "TranslationComplete",
     "form_id": "0633981B|PathsOfEmpyrean.esp",
     "type": "MESG DESC",
@@ -58591,7 +58591,7 @@
   },
   {
     "original": "Wild Shape - Bristleback\r\n\r\nWhile in Bristleback form, your tusk attacks gore the target and cause heavy bleeding, and your rough hide reflects 15%% of the damage you take.",
-    "string": "野性形态 - 刚背兽\r\n\r\n处于刚背兽形态时，獠牙攻击会刺穿目标并造成大量流血，粗糙的兽皮会反射你受到伤害的 15%%。",
+    "string": "野性形态 - 鬃背兽\r\n\r\n处于鬃背兽形态时，獠牙攻击会刺穿目标并造成大量流血，粗糙的兽皮会反射你受到伤害的 15%%。",
     "status": "TranslationComplete",
     "form_id": "0633981D|PathsOfEmpyrean.esp",
     "type": "MESG DESC",
