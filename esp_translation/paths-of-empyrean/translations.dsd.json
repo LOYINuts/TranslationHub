@@ -289,7 +289,7 @@
   },
   {
     "original": "Bone Walker",
-    "string": "骨质行者",
+    "string": "白骨行者",
     "status": "TranslationComplete",
     "form_id": "060249CC|PathsOfEmpyrean.esp",
     "type": "RACE FULL",
@@ -703,7 +703,7 @@
   },
   {
     "original": "A blast of cold that does <mag> points of damage per second to Health and Stamina.",
-    "string": "寒流对生命和耐力造成每秒<mag>点伤害。",
+    "string": "一股寒流，每秒对生命和耐力造成 <mag> 点伤害。",
     "status": "TranslationComplete",
     "form_id": "00013CAA|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -919,7 +919,7 @@
   },
   {
     "original": "Heals the caster <mag> points per second.",
-    "string": "每秒治疗施法者<mag>点。",
+    "string": "每秒为施法者恢复 <mag> 点生命。",
     "status": "TranslationComplete",
     "form_id": "0001CEA4|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -955,7 +955,7 @@
   },
   {
     "original": "Heals the caster <mag> points.",
-    "string": "治疗施法者<mag>点。",
+    "string": "为施法者恢复 <mag> 点生命。",
     "status": "TranslationComplete",
     "form_id": "0001CEA6|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -991,7 +991,7 @@
   },
   {
     "original": "A bolt of lightning that does <mag> points of shock damage to Health and half that to Magicka.",
-    "string": "一道闪电对目标造成 <mag> 点闪电伤害，并对魔力造成一半伤害。",
+    "string": "一道闪电，对生命造成 <mag> 点闪电伤害，并对魔力造成一半伤害。",
     "status": "TranslationComplete",
     "form_id": "0001CEA8|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -2134,7 +2134,7 @@
   },
   {
     "original": "Heals the caster <mag> points.",
-    "string": "治疗施法者<mag>点。",
+    "string": "为施法者恢复 <mag> 点生命。",
     "status": "TranslationComplete",
     "form_id": "000B62F0|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -2332,7 +2332,7 @@
   },
   {
     "original": "Target takes <mag> points of shock damage per second to Health, and half that to Magicka.",
-    "string": "每秒对目标造成 <mag> 点闪电生命伤害，并对魔力造成一半伤害。",
+    "string": "每秒对目标的生命造成 <mag> 点闪电伤害，并对魔力造成一半伤害。",
     "status": "TranslationComplete",
     "form_id": "000D22FA|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -2638,7 +2638,7 @@
   },
   {
     "original": "A blast of cold that does <mag> points of damage per second to Health and Stamina.",
-    "string": "寒流对生命和耐力造成每秒<mag>点伤害。",
+    "string": "一股寒流，每秒对生命和耐力造成 <mag> 点伤害。",
     "status": "TranslationComplete",
     "form_id": "0010CBDE|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -2845,7 +2845,7 @@
   },
   {
     "original": "Summons a Boneman Archer from the Soul Cairn for <dur> seconds wherever the caster is pointing.",
-    "string": "在施法者指定的位置从灵魂石冢召唤一个骸骨仆从，持续<dur>秒。",
+    "string": "在施法者指定的位置从灵魂石冢召唤一个骸骨仆从弓手，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "020045BC|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -3187,7 +3187,7 @@
   },
   {
     "original": "Bound Shield",
-    "string": "凝聚护盾",
+    "string": "束缚护盾",
     "status": "TranslationComplete",
     "form_id": "050106BA|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -3205,7 +3205,7 @@
   },
   {
     "original": "Bound Shield",
-    "string": "凝聚护盾",
+    "string": "束缚护盾",
     "status": "TranslationComplete",
     "form_id": "050106BB|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -3241,7 +3241,7 @@
   },
   {
     "original": "Summons a Bear Familiar for <dur> seconds. While active, your Bear Familiar grants you +<mag> armor.",
-    "string": "召唤一只熊之使魔，持续 <dur> 秒。激活期间，你的熊之使魔为你提供 +<mag> 点护甲。",
+    "string": "召唤一只熊使魔，持续 <dur> 秒。激活期间，你的熊使魔为你提供 +<mag> 点护甲。",
     "status": "TranslationComplete",
     "form_id": "0503E027|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -3277,7 +3277,7 @@
   },
   {
     "original": "Summons a Wolf Familiar for <dur> seconds. While active, your Wolf Familiar boosts your speed by +<mag>%. ",
-    "string": "召唤一只狼之使魔，持续 <dur> 秒。激活期间，你的狼之使魔使你速度提高 +<mag>%。 ",
+    "string": "召唤一只狼使魔，持续 <dur> 秒。激活期间，你的狼使魔使你速度提高 +<mag>%。",
     "status": "TranslationComplete",
     "form_id": "0503E029|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -3313,7 +3313,7 @@
   },
   {
     "original": "Summons a Winged Twilight for <dur> seconds that wields storm magic and attacks with a powerful shriek. Summons help from her sisters when injured.",
-    "string": "召唤一只翼暮魔，持续 <dur> 秒，它使用风暴魔法并用强力尖啸攻击。受伤时会召唤姐妹协助。",
+    "string": "召唤一只曙暮翼魔，持续 <dur> 秒，它使用风暴魔法并用强力尖啸攻击。受伤时会召唤姐妹协助。",
     "status": "TranslationComplete",
     "form_id": "050617EC|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -3628,7 +3628,7 @@
   },
   {
     "original": "Cast on a corpse to implant it with a <Frostbite Spider> egg that will hatch in <dur> seconds. Hatched creatures are allied with you.",
-    "string": "对尸体施放，植入一颗 <Frostbite Spider> 卵，<dur> 秒后孵化。孵化出的生物与你结盟。",
+    "string": "对尸体施放，植入一颗 <霜噬蜘蛛> 卵，<dur> 秒后孵化。孵化出的生物与你结盟。",
     "status": "TranslationComplete",
     "form_id": "0514A8F5|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -3646,7 +3646,7 @@
   },
   {
     "original": "Cast on a corpse to implant it with a <Chaurus Reaper> egg that will hatch in <dur> seconds. Hatched creatures are allied with you.",
-    "string": "对尸体施放，植入一颗 <Chaurus Reaper> 卵，<dur> 秒后孵化。孵化出的生物与你结盟。",
+    "string": "对尸体施放，植入一颗 <查鲁斯收割者> 卵，<dur> 秒后孵化。孵化出的生物与你结盟。",
     "status": "TranslationComplete",
     "form_id": "0514A91A|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -3664,7 +3664,7 @@
   },
   {
     "original": "Cast on a corpse to implant it with an <Ash Hopper> egg that will hatch in <dur> seconds. Hatched creatures are allied with you.",
-    "string": "对尸体施放，植入一颗 <Ash Hopper> 卵，<dur> 秒后孵化。孵化出的生物与你结盟。",
+    "string": "对尸体施放，植入一颗 <灰烬跳虫> 卵，<dur> 秒后孵化。孵化出的生物与你结盟。",
     "status": "TranslationComplete",
     "form_id": "0514A91D|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -3970,7 +3970,7 @@
   },
   {
     "original": "A bolt of lightning that does <mag> points of shock damage to Health and half that to Magicka.",
-    "string": "一道闪电对目标造成 <mag> 点闪电伤害，并对魔力造成一半伤害。",
+    "string": "一道闪电，对生命造成 <mag> 点闪电伤害，并对魔力造成一半伤害。",
     "status": "TranslationComplete",
     "form_id": "0520D0C7|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -4159,7 +4159,7 @@
   },
   {
     "original": "Summons a Wolf Familiar permanently. While active, your Wolf Familiar boosts your speed by +<mag>%. ",
-    "string": "永久召唤一只狼之使魔。激活期间，你的狼之使魔使你速度提高 +<mag>%。 ",
+    "string": "永久召唤一只狼使魔。激活期间，你的狼使魔使你速度提高 +<mag>%。",
     "status": "TranslationComplete",
     "form_id": "0525909B|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -4195,7 +4195,7 @@
   },
   {
     "original": "Summons a Bear Familiar permanently. While active, your Bear Familiar grants you +<mag> armor.",
-    "string": "永久召唤一只熊之使魔。激活期间，你的熊之使魔为你提供 +<mag> 点护甲。",
+    "string": "永久召唤一只熊使魔。激活期间，你的熊使魔为你提供 +<mag> 点护甲。",
     "status": "TranslationComplete",
     "form_id": "0525909E|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -4690,7 +4690,7 @@
   },
   {
     "original": "Cast on a corpse to implant it with a <Chaurus> egg that will hatch in <dur> seconds. Hatched creatures are allied with you.",
-    "string": "对尸体施放，植入一颗 <Chaurus> 卵，<dur> 秒后孵化。孵化出的生物与你结盟。",
+    "string": "对尸体施放，植入一颗 <查鲁斯> 卵，<dur> 秒后孵化。孵化出的生物与你结盟。",
     "status": "TranslationComplete",
     "form_id": "0542B151|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -4717,7 +4717,7 @@
   },
   {
     "original": "Summons a Horse Familiar for <dur> seconds that can be ridden. While active, your Horse Familiar grants you +<mag> Stamina.",
-    "string": "召唤一只可骑乘的马之使魔，持续 <dur> 秒。激活期间，你的马之使魔为你提供 +<mag> 点耐力。",
+    "string": "召唤一只可骑乘的马使魔，持续 <dur> 秒。激活期间，你的马使魔为你提供 +<mag> 点耐力。",
     "status": "TranslationComplete",
     "form_id": "0545DB71|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -4735,7 +4735,7 @@
   },
   {
     "original": "Summons a Horse Familiar permanently that can be ridden. While active, your Horse Familiar grants you +<mag> Stamina.",
-    "string": "永久召唤一只可骑乘的马之使魔。激活期间，你的马之使魔为你提供 +<mag> 点耐力。",
+    "string": "永久召唤一只可骑乘的马使魔。激活期间，你的马使魔为你提供 +<mag> 点耐力。",
     "status": "TranslationComplete",
     "form_id": "0545DB76|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -4924,7 +4924,7 @@
   },
   {
     "original": "Call of the Master",
-    "string": "大师之唤",
+    "string": "大师的呼唤",
     "status": "TranslationComplete",
     "form_id": "06000887|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -5410,7 +5410,7 @@
   },
   {
     "original": "Plague Carrier",
-    "string": "瘟疫载体",
+    "string": "瘟疫携带者",
     "status": "TranslationComplete",
     "form_id": "060008C9|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -6949,7 +6949,7 @@
   },
   {
     "original": "Magnetic Presence",
-    "string": "磁力场",
+    "string": "磁力存在",
     "status": "TranslationComplete",
     "form_id": "0600097B|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -6967,7 +6967,7 @@
   },
   {
     "original": "Aura of Doom",
-    "string": "厄运光环",
+    "string": "末日光环",
     "status": "TranslationComplete",
     "form_id": "0600097C|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -7273,7 +7273,7 @@
   },
   {
     "original": "Totem of Akatosh",
-    "string": "阿卡托什的图腾",
+    "string": "阿卡托什图腾",
     "status": "TranslationComplete",
     "form_id": "06000999|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -7291,7 +7291,7 @@
   },
   {
     "original": "Totem of Arkay",
-    "string": "阿尔凯的图腾",
+    "string": "阿尔凯图腾",
     "status": "TranslationComplete",
     "form_id": "0600099A|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -7309,7 +7309,7 @@
   },
   {
     "original": "Totem of Dibella",
-    "string": "迪贝拉的图腾",
+    "string": "迪贝拉图腾",
     "status": "TranslationComplete",
     "form_id": "0600099B|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -7327,7 +7327,7 @@
   },
   {
     "original": "Totem of Julianos",
-    "string": "尤里安诺斯的图腾",
+    "string": "尤里安诺斯图腾",
     "status": "TranslationComplete",
     "form_id": "0600099C|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -7345,7 +7345,7 @@
   },
   {
     "original": "Totem of Kynareth",
-    "string": "凯娜瑞丝的图腾",
+    "string": "凯娜瑞丝图腾",
     "status": "TranslationComplete",
     "form_id": "0600099D|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -7363,7 +7363,7 @@
   },
   {
     "original": "Totem of Mara",
-    "string": "玛拉的图腾",
+    "string": "玛拉图腾",
     "status": "TranslationComplete",
     "form_id": "0600099E|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -7381,7 +7381,7 @@
   },
   {
     "original": "Totem of Nocturnal",
-    "string": "诺克图娜尔的图腾",
+    "string": "诺克图娜尔图腾",
     "status": "TranslationComplete",
     "form_id": "0600099F|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -7399,7 +7399,7 @@
   },
   {
     "original": "Totem of Stendarr",
-    "string": "斯丹达尔的图腾",
+    "string": "斯丹达尔图腾",
     "status": "TranslationComplete",
     "form_id": "060009A0|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -7417,7 +7417,7 @@
   },
   {
     "original": "Totem of Talos",
-    "string": "塔洛斯的图腾",
+    "string": "塔洛斯图腾",
     "status": "TranslationComplete",
     "form_id": "060009A1|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -7435,7 +7435,7 @@
   },
   {
     "original": "Totem of Zenithar",
-    "string": "泽尼萨尔的图腾",
+    "string": "泽尼萨尔图腾",
     "status": "TranslationComplete",
     "form_id": "060009A2|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -7453,7 +7453,7 @@
   },
   {
     "original": "Totem of Auriel",
-    "string": "奥瑞埃尔的图腾",
+    "string": "奥瑞埃尔图腾",
     "status": "TranslationComplete",
     "form_id": "060009A3|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -7471,7 +7471,7 @@
   },
   {
     "original": "Totem of Boethiah",
-    "string": "波耶西亚的图腾",
+    "string": "波耶西亚图腾",
     "status": "TranslationComplete",
     "form_id": "060009A4|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -7489,7 +7489,7 @@
   },
   {
     "original": "Totem of Azura",
-    "string": "阿祖拉的图腾",
+    "string": "阿祖拉图腾",
     "status": "TranslationComplete",
     "form_id": "060009A5|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -7507,7 +7507,7 @@
   },
   {
     "original": "Totem of Mephala",
-    "string": "梅法拉的图腾",
+    "string": "梅法拉图腾",
     "status": "TranslationComplete",
     "form_id": "060009A6|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -8119,7 +8119,7 @@
   },
   {
     "original": "Gain <100> gold daily. Once per day, you will be saved from death.",
-    "string": "每天获得 <100> 金币。每天一次，你将从死亡中被拯救。",
+    "string": "每天获得 <100> 金币。每天一次，你将从死亡中被救回。",
     "status": "TranslationComplete",
     "form_id": "0600FBB2|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -8371,7 +8371,7 @@
   },
   {
     "original": "Power Core",
-    "string": "能量核心",
+    "string": "动力核心",
     "status": "TranslationComplete",
     "form_id": "0602E20B|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -9658,7 +9658,7 @@
   },
   {
     "original": "For <dur> seconds, opponents in melee range take <8> points fire damage per second. Targets on fire take extra damage.",
-    "string": "近战范围内的敌人每秒受到 <8>点伤害，持续<dur>秒。着火目标会受到额外伤害。",
+    "string": "在 <dur> 秒内，近战范围内的敌人每秒受到 <8> 点火焰伤害。着火的目标会受到额外伤害。",
     "status": "TranslationComplete",
     "form_id": "0607FCD4|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -9775,7 +9775,7 @@
   },
   {
     "original": "Toggles the \"Blood Ritual\" state. While active, spells require Health to cast instead of Magicka. Cast again to end the effect.",
-    "string": "切换“血之仪式”状态。激活期间，法术需要消耗生命而非魔力。再次施放以结束效果。",
+    "string": "切换“鲜血仪式”状态。激活期间，法术需要消耗生命而非魔力。再次施放以结束效果。",
     "status": "TranslationComplete",
     "form_id": "0609412A|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -12250,7 +12250,7 @@
   },
   {
     "original": "Dragon's Immortality",
-    "string": "巨龙不朽",
+    "string": "龙之不朽",
     "status": "TranslationComplete",
     "form_id": "06292135|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12709,7 +12709,7 @@
   },
   {
     "original": "Cast on a corpse to implant it with an <Ash Hopper> egg that will hatch in <dur> seconds. Hatched creatures are allied with you.",
-    "string": "对尸体施放，植入一颗 <Ash Hopper> 卵，<dur> 秒后孵化。孵化出的生物与你结盟。",
+    "string": "对尸体施放，植入一颗 <灰烬跳虫> 卵，<dur> 秒后孵化。孵化出的生物与你结盟。",
     "status": "TranslationComplete",
     "form_id": "062A14F8|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -12799,7 +12799,7 @@
   },
   {
     "original": "Cast on a corpse to implant it with a <Frostbite Spider> egg that will hatch in <dur> seconds. Hatched creatures are allied with you.",
-    "string": "对尸体施放，植入一颗 <Frostbite Spider> 卵，<dur> 秒后孵化。孵化出的生物与你结盟。",
+    "string": "对尸体施放，植入一颗 <霜噬蜘蛛> 卵，<dur> 秒后孵化。孵化出的生物与你结盟。",
     "status": "TranslationComplete",
     "form_id": "062A1501|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -12889,7 +12889,7 @@
   },
   {
     "original": "Cast on a corpse to implant it with a <Chaurus Reaper> egg that will hatch in <dur> seconds. Hatched creatures are allied with you.",
-    "string": "对尸体施放，植入一颗 <Chaurus Reaper> 卵，<dur> 秒后孵化。孵化出的生物与你结盟。",
+    "string": "对尸体施放，植入一颗 <查鲁斯收割者> 卵，<dur> 秒后孵化。孵化出的生物与你结盟。",
     "status": "TranslationComplete",
     "form_id": "062A150A|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -13042,7 +13042,7 @@
   },
   {
     "original": "Cast on a corpse to implant it with a <Chaurus> egg that will hatch in <dur> seconds. Hatched creatures are allied with you.",
-    "string": "对尸体施放，植入一颗 <Chaurus> 卵，<dur> 秒后孵化。孵化出的生物与你结盟。",
+    "string": "对尸体施放，植入一颗 <查鲁斯> 卵，<dur> 秒后孵化。孵化出的生物与你结盟。",
     "status": "TranslationComplete",
     "form_id": "062AB721|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -13384,7 +13384,7 @@
   },
   {
     "original": "While active, cast the spell you wish to master to transform it into a lesser power. If no spell is cast, your previously mastered spell will be cleared. (Cannot be used in combat)",
-    "string": "激活期间，施放你想精通法术以将其转化为次级能力。若没有施放法术，之前精通的法术将被清除。（战斗中无法使用）",
+    "string": "激活期间，施放你想掌握的法术，将其转化为次级能力。若没有施放法术，之前掌握的法术将被清除。（战斗中无法使用）",
     "status": "TranslationComplete",
     "form_id": "0632F5FC|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -16165,7 +16165,7 @@
   },
   {
     "original": "A bolt of lightning that does <mag> points of shock damage to Health and half that to Magicka.",
-    "string": "一道闪电对目标造成 <mag> 点闪电伤害，并对魔力造成一半伤害。",
+    "string": "一道闪电，对生命造成 <mag> 点闪电伤害，并对魔力造成一半伤害。",
     "status": "TranslationComplete",
     "form_id": "064F788E|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -17119,7 +17119,7 @@
   },
   {
     "original": "Power Core",
-    "string": "能量核心",
+    "string": "动力核心",
     "status": "TranslationComplete",
     "form_id": "06515F2E|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -17128,7 +17128,7 @@
   },
   {
     "original": "Power Core",
-    "string": "能量核心",
+    "string": "动力核心",
     "status": "TranslationComplete",
     "form_id": "06515F2E|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -17677,7 +17677,7 @@
   },
   {
     "original": "Once after resting, you can open a portal to Oblivion for <dur> seconds. Random friendly Atronachs, Daedra, and Familiars will periodically come through the portal to aid you. ",
-    "string": "休息后一次，你可以开启一道湮灭传送门，持续 <dur> 秒。随机的友方侍灵、迪德拉和使魔会周期性穿过传送门协助你。 ",
+    "string": "每次休息后可施放一次，开启一道湮灭传送门，持续 <dur> 秒。随机的友方侍灵、迪德拉和使魔会周期性地穿过传送门来协助你。",
     "status": "TranslationComplete",
     "form_id": "0654DAD7|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -17740,7 +17740,7 @@
   },
   {
     "original": "**Masterwork**",
-    "string": "**精工**",
+    "string": "**大师级**",
     "status": "TranslationComplete",
     "form_id": "0655CE12|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -17767,7 +17767,7 @@
   },
   {
     "original": "Once after resting, you can awaken <5>-<7> ancient Hallowed Dead from the earth around you for <dur> seconds. ",
-    "string": "休息后一次，你可以从周围大地唤醒 <5>-<7> 名远古圣洁亡者，持续 <dur> 秒。 ",
+    "string": "每次休息后可施放一次，从周围大地唤醒 <5>-<7> 名远古的神圣死者，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "06561F1B|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -18667,7 +18667,7 @@
   },
   {
     "original": "Ray of Light",
-    "string": "光之射线",
+    "string": "光芒射线",
     "status": "TranslationComplete",
     "form_id": "0507AD3E|PathsOfEmpyrean.esp",
     "type": "ENCH FULL",
@@ -18703,7 +18703,7 @@
   },
   {
     "original": "Scaled Cocoon",
-    "string": "鳞甲茧",
+    "string": "鳞皮虫茧",
     "status": "TranslationComplete",
     "form_id": "0514A92B|PathsOfEmpyrean.esp",
     "type": "ENCH FULL",
@@ -18712,7 +18712,7 @@
   },
   {
     "original": "Webbed Cocoon",
-    "string": "结网茧",
+    "string": "蛛网虫茧",
     "status": "TranslationComplete",
     "form_id": "0514A92D|PathsOfEmpyrean.esp",
     "type": "ENCH FULL",
@@ -18721,7 +18721,7 @@
   },
   {
     "original": "Wall of Light",
-    "string": "光之墙",
+    "string": "光明之墙",
     "status": "TranslationComplete",
     "form_id": "0514A92F|PathsOfEmpyrean.esp",
     "type": "ENCH FULL",
@@ -18730,7 +18730,7 @@
   },
   {
     "original": "Arcanic Healing",
-    "string": "奥术治愈术",
+    "string": "奥术治疗",
     "status": "TranslationComplete",
     "form_id": "0514FA5B|PathsOfEmpyrean.esp",
     "type": "ENCH FULL",
@@ -18739,7 +18739,7 @@
   },
   {
     "original": "Heal Arcane",
-    "string": "治愈奥术",
+    "string": "治疗奥术生物",
     "status": "TranslationComplete",
     "form_id": "05154B67|PathsOfEmpyrean.esp",
     "type": "ENCH FULL",
@@ -18748,7 +18748,7 @@
   },
   {
     "original": "Wild Growth",
-    "string": "野性生长",
+    "string": "野蛮生长",
     "status": "TranslationComplete",
     "form_id": "0518E5AB|PathsOfEmpyrean.esp",
     "type": "ENCH FULL",
@@ -18784,7 +18784,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "甲壳茧",
+    "string": "甲壳虫茧",
     "status": "TranslationComplete",
     "form_id": "0542B156|PathsOfEmpyrean.esp",
     "type": "ENCH FULL",
@@ -18811,7 +18811,7 @@
   },
   {
     "original": "Dragon's Immortality",
-    "string": "龙的不朽",
+    "string": "龙之不朽",
     "status": "TranslationComplete",
     "form_id": "060009B4|PathsOfEmpyrean.esp",
     "type": "ENCH FULL",
@@ -18919,7 +18919,7 @@
   },
   {
     "original": "Conjure Boneman",
-    "string": "骸骨仆从",
+    "string": "召唤骸骨仆从",
     "status": "TranslationComplete",
     "form_id": "0628D00E|PathsOfEmpyrean.esp",
     "type": "ENCH FULL",
@@ -18982,7 +18982,7 @@
   },
   {
     "original": "Dragon's Immortality",
-    "string": "龙的不朽",
+    "string": "龙之不朽",
     "status": "TranslationComplete",
     "form_id": "06292138|PathsOfEmpyrean.esp",
     "type": "ENCH FULL",
@@ -19063,7 +19063,7 @@
   },
   {
     "original": "Sunburst Rune",
-    "string": "日耀符文",
+    "string": "日爆符文",
     "status": "TranslationComplete",
     "form_id": "063253E3|PathsOfEmpyrean.esp",
     "type": "ENCH FULL",
@@ -19567,7 +19567,7 @@
   },
   {
     "original": "Muffled Movement",
-    "string": "闷声移动",
+    "string": "轻声移动",
     "status": "TranslationComplete",
     "form_id": "0009379D|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -20521,7 +20521,7 @@
   },
   {
     "original": "Webbed Cocoon",
-    "string": "结网茧",
+    "string": "蛛网虫茧",
     "status": "TranslationComplete",
     "form_id": "0514A905|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -20530,7 +20530,7 @@
   },
   {
     "original": "Dread Cocoon",
-    "string": "恐惧茧",
+    "string": "恐惧虫茧",
     "status": "TranslationComplete",
     "form_id": "0514A91B|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -20539,7 +20539,7 @@
   },
   {
     "original": "Scaled Cocoon",
-    "string": "鳞甲茧",
+    "string": "鳞皮虫茧",
     "status": "TranslationComplete",
     "form_id": "0514A91E|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -20674,7 +20674,7 @@
   },
   {
     "original": "Make Ally",
-    "string": "制造盟友",
+    "string": "标记为盟友",
     "status": "TranslationComplete",
     "form_id": "0530F692|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -21034,7 +21034,7 @@
   },
   {
     "original": "Searing Pain",
-    "string": "灼烧痛苦",
+    "string": "灼痛",
     "status": "TranslationComplete",
     "form_id": "060009F3|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -21358,7 +21358,7 @@
   },
   {
     "original": "Summon Meteor Shower",
-    "string": "召唤流星阵",
+    "string": "召唤流星雨",
     "status": "TranslationComplete",
     "form_id": "06000A47|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -21511,7 +21511,7 @@
   },
   {
     "original": "Philosopher's Stone",
-    "string": "哲学家的石制",
+    "string": "贤者之石",
     "status": "TranslationComplete",
     "form_id": "0600FBB4|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -21529,7 +21529,7 @@
   },
   {
     "original": "Dragonblood Masterwork",
-    "string": "龙血精工",
+    "string": "龙血大师级",
     "status": "TranslationComplete",
     "form_id": "06014C69|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -21862,7 +21862,7 @@
   },
   {
     "original": "Power Core",
-    "string": "能量核心",
+    "string": "动力核心",
     "status": "TranslationComplete",
     "form_id": "0602E20D|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -22987,7 +22987,7 @@
   },
   {
     "original": "Daring Fingersmith",
-    "string": "大胆神偷",
+    "string": "大胆扒手",
     "status": "TranslationComplete",
     "form_id": "0614A23D|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23032,7 +23032,7 @@
   },
   {
     "original": "Power Shot",
-    "string": "强力之箭",
+    "string": "强力射击",
     "status": "TranslationComplete",
     "form_id": "061662BA|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23482,7 +23482,7 @@
   },
   {
     "original": "Living Armor",
-    "string": "鲜活护甲",
+    "string": "活性护甲",
     "status": "TranslationComplete",
     "form_id": "061E4ECF|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23518,7 +23518,7 @@
   },
   {
     "original": "Stone Wall",
-    "string": "石制墙",
+    "string": "石墙",
     "status": "TranslationComplete",
     "form_id": "061E4EDD|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23734,7 +23734,7 @@
   },
   {
     "original": "Scaled Cocoon",
-    "string": "鳞甲茧",
+    "string": "鳞皮虫茧",
     "status": "TranslationComplete",
     "form_id": "062A14D5|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23743,7 +23743,7 @@
   },
   {
     "original": "Webbed Cocoon",
-    "string": "结网茧",
+    "string": "蛛网虫茧",
     "status": "TranslationComplete",
     "form_id": "062A14D7|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23752,7 +23752,7 @@
   },
   {
     "original": "Dread Cocoon",
-    "string": "恐惧茧",
+    "string": "恐惧虫茧",
     "status": "TranslationComplete",
     "form_id": "062A14D9|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -24004,7 +24004,7 @@
   },
   {
     "original": "Break Psychic Bond",
-    "string": "破心灵羁绊",
+    "string": "打破心灵羁绊",
     "status": "TranslationComplete",
     "form_id": "0637B5C3|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -25219,7 +25219,7 @@
   },
   {
     "original": "Hero of Ages",
-    "string": "时代的英雄",
+    "string": "万世英雄",
     "status": "TranslationComplete",
     "form_id": "06450585|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -25552,7 +25552,7 @@
   },
   {
     "original": "Skirmisher's Targe",
-    "string": "散兵的圆盾",
+    "string": "散兵圆盾",
     "status": "TranslationComplete",
     "form_id": "0653E78B|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -26659,7 +26659,7 @@
   },
   {
     "original": "Scroll of Heal Arcane",
-    "string": "奥术治愈术卷轴",
+    "string": "治疗奥术生物卷轴",
     "status": "TranslationComplete",
     "form_id": "05154B65|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -27694,7 +27694,7 @@
   },
   {
     "original": "Bone Servant",
-    "string": "骨质仆从",
+    "string": "白骨仆从",
     "status": "TranslationComplete",
     "form_id": "0606B876|PathsOfEmpyrean.esp",
     "type": "TACT FULL",
@@ -33535,7 +33535,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nConjure Wolf Familiar",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n召唤狼之使魔",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n召唤狼使魔",
     "status": "TranslationComplete",
     "form_id": "0009E2AB|PathsOfEmpyrean.esp",
     "type": "BOOK DESC",
@@ -33580,7 +33580,7 @@
   },
   {
     "original": "<font face=\"$HandwrittenFont\" size=\"16\">\r\nNotes on Lithomancy\r\n\r\nThrough experimentation, I have discovered that various enchantments are more potent when placed on items with certain types of gemstones. The synergies are as follows:\r\n\r\nDiamond - All enchantments\r\n\r\nRuby - Health, Resist Fie, all Warrior skills, Destruction, Light Armor\r\n\r\nSapphire - Magic, Resist Frost, all Mage skills, Block, Sneak\r\n\r\nEmerald - Stamina, Resist Poison, all Stealth skills, Archery, Alteration\r\n\r\nAmethyst - Resist Shock, Conjuration, Illusion, Alchemy, Sneak, Lockpicking, One-Handed\r\n\r\nGarnet - Resist Disease, Restoration, Two-Handed, Heavy Armor, Smithing, Pickpocket\r\n\r\n(Addendum: Moonstone and Onyx appear to have the same synergies as Amethyst and Garnet, respectively)\r\n",
-    "string": "<font face=\"$HandwrittenFont\" size=\"16\">\r\n石语术笔记\r\n\r\n通过实验，我发现某些附魔放置在镶有特定类型宝石的物品上时效果更强。协同关系如下：\r\n\r\n钻石 - 所有附魔\r\n\r\n红宝石 - 生命、抗火、所有战士技能、毁灭系、轻甲\r\n\r\n蓝宝石 - 魔法、抗霜、所有法师技能、格挡、潜行\r\n\r\n绿宝石 - 耐力、抗毒、所有潜行技能、箭术、变化系\r\n\r\n紫水晶 - 抗电、召唤系、幻术系、炼金术、潜行、开锁、单手武器\r\n\r\n石榴石 - 抗病、恢复系、双手武器、重甲、锻造、扒窃\r\n\r\n（补遗：月石与缟玛瑙似乎分别与紫水晶和石榴石具有相同的协同效果）\r\n",
+    "string": "<font face=\"$HandwrittenFont\" size=\"16\">\r\n石语术笔记\r\n\r\n通过实验，我发现某些附魔放置在镶有特定宝石的物品上时效果更强。协同关系如下：\r\n\r\n钻石 - 所有附魔\r\n\r\n红宝石 - 生命、抗火、所有战士技能、毁灭系、轻甲\r\n\r\n蓝宝石 - 魔力、抗霜、所有法师技能、格挡、潜行\r\n\r\n绿宝石 - 耐力、抗毒、所有潜行技能、箭术、变化系\r\n\r\n紫水晶 - 抗电、召唤系、幻术系、炼金术、潜行、开锁、单手武器\r\n\r\n石榴石 - 抗病、恢复系、双手武器、重甲、锻造、扒窃\r\n\r\n（补遗：月石与缟玛瑙似乎分别与紫水晶和石榴石具有相同的协同效果）\r\n",
     "status": "TranslationComplete",
     "form_id": "06000A63|PathsOfEmpyrean.esp",
     "type": "BOOK DESC",
@@ -38890,7 +38890,7 @@
   },
   {
     "original": "Shuts down hostile automatons for <15> seconds. While equipped, constructed automatons can be given commands.",
-    "string": "使敌对机械体停机 <15> 秒。装备期间，可以命令制造的机械体。",
+    "string": "使敌对自动机械停机 <15> 秒。装备时，可以向自制的自动机械下达命令。",
     "status": "TranslationComplete",
     "form_id": "06023FA9|PathsOfEmpyrean.esp",
     "type": "WEAP DESC",
@@ -44956,7 +44956,7 @@
   },
   {
     "original": "Alchemist's Satchel",
-    "string": "炼金术士的行囊",
+    "string": "炼金术士行囊",
     "status": "TranslationComplete",
     "form_id": "0605BD67|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -45712,7 +45712,7 @@
   },
   {
     "original": "Bone Warrior",
-    "string": "骨制战士",
+    "string": "白骨战士",
     "status": "TranslationComplete",
     "form_id": "06576393|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -45730,7 +45730,7 @@
   },
   {
     "original": "Bone Archer",
-    "string": "骨制弓手",
+    "string": "白骨弓手",
     "status": "TranslationComplete",
     "form_id": "06576396|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -48610,7 +48610,7 @@
   },
   {
     "original": "Able to move at full speed with a drawn shortbow.",
-    "string": "拉出短弓时可以全速移动。",
+    "string": "拉开短弓时可以全速移动。",
     "status": "TranslationComplete",
     "form_id": "00058F63|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -48664,7 +48664,7 @@
   },
   {
     "original": "Arrows that hit your shield are deflected and do no damage. If blocking with a weapon, you can bash or attack incoming arrows to knock them out of the air.",
-    "string": "命中你盾牌的箭矢会被偏转且不造成伤害。如果你用武器格挡，可以盾击或攻击来袭箭矢将其击落。",
+    "string": "命中你盾牌的箭矢会被偏转且不造成伤害。如果你用武器格挡，可以挥击或攻击来袭的箭矢将其击落。",
     "status": "TranslationComplete",
     "form_id": "00058F68|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -48880,7 +48880,7 @@
   },
   {
     "original": "Calmed opponents will ignore crimes and attacks against allies. Calm and Enthrall spells are more effective against higher level opponents.",
-    "string": "被安抚的对手会无视针对盟友的犯罪和攻击。安抚和魅惑法术对更高等级的对手更有效。",
+    "string": "被安抚的对手会无视针对盟友的犯罪和攻击。安抚和奴役法术对更高等级的对手更有效。",
     "status": "TranslationComplete",
     "form_id": "00059B77|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -49231,7 +49231,7 @@
   },
   {
     "original": "Bleed Out",
-    "string": "失血而亡",
+    "string": "流血出局",
     "status": "TranslationComplete",
     "form_id": "000C3679|PathsOfEmpyrean.esp",
     "type": "PERK FULL",
@@ -49528,7 +49528,7 @@
   },
   {
     "original": "Bound weapons and bound shields cast Soul Trap on targets when attacking or bashing.",
-    "string": "束缚武器和束缚盾牌在攻击或盾击时会对目标施放灵魂陷阱。",
+    "string": "束缚武器和束缚护盾在攻击或盾击时会对目标施放摄魂陷阱。",
     "status": "TranslationComplete",
     "form_id": "000D799E|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -49600,7 +49600,7 @@
   },
   {
     "original": "Shock damage disintegrates targets if their Health is low.",
-    "string": "如果目标生命值低下，闪电攻击会粉碎目标。",
+    "string": "如果目标生命值低下，闪电伤害会使其瓦解。",
     "status": "TranslationComplete",
     "form_id": "000F3F0E|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -49807,7 +49807,7 @@
   },
   {
     "original": "Disarming Presence",
-    "string": "缴械威压",
+    "string": "缴械气场",
     "status": "TranslationComplete",
     "form_id": "001090A2|PathsOfEmpyrean.esp",
     "type": "PERK FULL",
@@ -50068,7 +50068,7 @@
   },
   {
     "original": "Poisons applied to weapons last for 1 additional hit per every 20 levels of Alchemy. Creature venom can be further distilled into virulent poisons.",
-    "string": "涂在武器上的毒药每 20 级炼金技能额外持续 1 次命中。生物毒液可进一步蒸馏成剧毒。",
+    "string": "每 20 级炼金技能，涂抹在武器上的毒药可额外生效 1 次命中。生物毒液可进一步蒸馏成剧毒。",
     "status": "TranslationComplete",
     "form_id": "0600081E|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -50140,7 +50140,7 @@
   },
   {
     "original": "Can create Glass, Ebony, and Stalhrim armor and weapons at forges, and improve them twice as much.",
-    "string": "可以在锻炉制作玻璃、乌木和魔冰护甲与武器，并将其强化效果翻倍。",
+    "string": "可以在锻炉制作玻璃、黑檀和魔冰护甲与武器，并将其强化效果翻倍。",
     "status": "TranslationComplete",
     "form_id": "060008A7|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -50311,7 +50311,7 @@
   },
   {
     "original": "A Dwarven Control Rod can be crafted at the forge that will temporarily shut down hostile automatons when used. While wielding the Control Rod, your automatons can be ordered to carry items, attack a target, guard a location, or to initiate their self-destruct sequence to unleash a powerful explosion.",
-    "string": "可以在锻炉制作矮人控制杆，使用后可暂时关闭敌对机械体。持握控制杆时，可以命令你的机械体携带物品、攻击目标、守卫某处，或启动自毁程序释放强力爆炸。",
+    "string": "可以在锻炉制作矮人控制权杖，使用后可暂时关闭敌对机械体。持握控制权杖时，可以命令你的机械体携带物品、攻击目标、守卫某处，或启动自毁程序释放强力爆炸。",
     "status": "TranslationComplete",
     "form_id": "060008E2|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -50365,7 +50365,7 @@
   },
   {
     "original": "Dragon souls can be sacrificed at an Arcane Enchanter to enchant weapons with Dragon's Wrath, or armor and clothing with Dragon's Immortality. Each item you wish to enchant requires spending a dragon soul. ",
-    "string": "可以在奥术附魔台献祭龙魂，为武器附上“龙之怒”，或为护甲和衣物附上“龙之不朽”。每件要附魔的物品都需要消耗一个龙魂。 ",
+    "string": "可以在奥术附魔台献祭龙魂，为武器附上“龙之怒火”，或为护甲和衣物附上“龙之不朽”。每件要附魔的物品都需要消耗一个龙魂。",
     "status": "TranslationComplete",
     "form_id": "06000B9E|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -50401,7 +50401,7 @@
   },
   {
     "original": "Delicate Touch",
-    "string": "巧手",
+    "string": "灵巧之触",
     "status": "TranslationComplete",
     "form_id": "06000BA0|PathsOfEmpyrean.esp",
     "type": "PERK FULL",
@@ -50527,7 +50527,7 @@
   },
   {
     "original": "Powerful Bone Goliaths and Bone Dragons can be created from collected bones and filled soul gems. Bone Dragons will guard the location where they are summoned.",
-    "string": "可以用收集的骨头和已填充灵魂石制作强大的骸骨魔像和骸骨龙。骸骨龙会守卫其被召唤的位置。",
+    "string": "可以用收集的骨头和已填充灵魂石制作强大的白骨巨像和骨龙。骨龙会守卫其被召唤的位置。",
     "status": "TranslationComplete",
     "form_id": "06000BA6|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -50725,7 +50725,7 @@
   },
   {
     "original": "Spell Eater",
-    "string": "噬法者",
+    "string": "法术吞噬者",
     "status": "TranslationComplete",
     "form_id": "06000BB4|PathsOfEmpyrean.esp",
     "type": "PERK FULL",
@@ -50770,7 +50770,7 @@
   },
   {
     "original": "While Blood Ritual is active, your maximum Health is increased by 100% of your Magicka pool and spells cost 35% less Health to cast.",
-    "string": "血之仪式激活期间，你的最大生命提高魔力池的 100%，施放法术消耗的生命降低 35%。",
+    "string": "鲜血仪式激活期间，你的最大生命提高魔力池的 100%，施放法术消耗的生命降低 35%。",
     "status": "TranslationComplete",
     "form_id": "06000BB6|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -50842,7 +50842,7 @@
   },
   {
     "original": "Fire and Sun spells are 25% stronger against undead; Turn Undead spells are 50% stronger and cause the target to burn with holy fire.",
-    "string": "火焰法术和日光法术对亡灵的强度提高 25%；驱亡法术强度提高 50%，并使目标燃烧圣火。",
+    "string": "火焰法术和日光法术对亡灵的强度提高 25%；驱赶亡灵法术强度提高 50%，并使目标燃烧圣火。",
     "status": "TranslationComplete",
     "form_id": "06000BC0|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -50950,7 +50950,7 @@
   },
   {
     "original": "Undead below 25% health turn to ash when hit by a Fire, Sun, or Turn Undead spell.",
-    "string": "生命低于 25% 的亡灵被火焰、日光或驱亡法术命中时会化为灰烬。",
+    "string": "生命低于 25% 的亡灵被火焰、日光或驱赶亡灵法术命中时会化为灰烬。",
     "status": "TranslationComplete",
     "form_id": "06000BCA|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -50995,7 +50995,7 @@
   },
   {
     "original": "Ghost Dance",
-    "string": "鬼舞",
+    "string": "鬼魂之舞",
     "status": "TranslationComplete",
     "form_id": "06000BCF|PathsOfEmpyrean.esp",
     "type": "PERK FULL",
@@ -51004,7 +51004,7 @@
   },
   {
     "original": "If you have a bound item equipped, you have a 50% chance to turn ethereal for 2 seconds while an opponent is power attacking.",
-    "string": "装备凝聚物品时，若敌人正在重击，你有 50% 几率进入虚灵状态 2 秒。",
+    "string": "装备束缚物品时，若敌人正在强力攻击，你有 50% 几率进入虚灵状态 2 秒。",
     "status": "TranslationComplete",
     "form_id": "06000BCF|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -51022,7 +51022,7 @@
   },
   {
     "original": "Created skeletons can be given Fire Salts, Frost Salts, or Void Salts to imbue them with Fire, Frost, or Shock magic. Each type of skeleton will manifest their elemental magic in a different way. Skeletons can only be imbued with 1 type of elemental magic at a time.",
-    "string": "可以为制造的骷髅提供火盐、霜盐或虚空盐，使其注入火焰、寒霜或闪电魔法。每种骷髅会以不同方式显现其元素魔法。骷髅同一时间只能注入 1 种元素魔法。",
+    "string": "可以为制造的骷髅提供火盐、霜盐或虚无盐，使其注入火焰、寒霜或闪电魔法。每种骷髅会以不同方式显现其元素魔法。骷髅同一时间只能注入 1 种元素魔法。",
     "status": "TranslationComplete",
     "form_id": "06000BD1|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -51184,7 +51184,7 @@
   },
   {
     "original": "Calm spells cause the target to drop their guard, reducing armor by 80 points and magic resistance by 25%. Calm and Enthrall spells are more effective against higher level opponents.",
-    "string": "安抚法术会使目标放松警惕，降低 80 点护甲和 25% 魔法抗性。安抚和魅惑法术对更高等级的对手更有效。",
+    "string": "安抚法术会使目标放松警惕，降低 80 点护甲和 25% 魔法抗性。安抚和奴役法术对更高等级的对手更有效。",
     "status": "TranslationComplete",
     "form_id": "06000BDA|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -51202,7 +51202,7 @@
   },
   {
     "original": "Calm and Enthrall spells allow you to freely trade items with the target by speaking with them. Enthralled targets have +100 Health while under your control. Calm and Enthrall spells are more effective against higher level opponents.",
-    "string": "安抚和魅惑法术允许你通过与目标交谈自由交易物品。被魅惑的目标受你控制期间获得 +100 生命。安抚和魅惑法术对更高等级的对手更有效。",
+    "string": "安抚和奴役法术允许你通过与目标交谈自由交易物品。被奴役的目标受你控制期间获得 +100 生命。安抚和奴役法术对更高等级的对手更有效。",
     "status": "TranslationComplete",
     "form_id": "06000BDB|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -51868,7 +51868,7 @@
   },
   {
     "original": "Targets killed by your frost magic will have their spirits transformed into hungry ice wraiths that attack your enemies.",
-    "string": "被你的寒霜魔法杀死的目标，其灵魂会转化为饥饿的冰霜幽魂攻击你的敌人。",
+    "string": "被你的寒霜魔法杀死的目标，其灵魂会转化为饥饿的冰怒灵攻击你的敌人。",
     "status": "TranslationComplete",
     "form_id": "06000C07|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -52372,7 +52372,7 @@
   },
   {
     "original": "While Blood Ritual is active, your Health is restored by 50% of the max Health of creatures and people that are killed by your spells. Cannot drain Health from undead, daedra, machines, or dragons.",
-    "string": "血之仪式激活期间，被你的法术杀死的生物和人物的最大生命会为你恢复相当于其 50% 的生命。无法从亡灵、迪德拉、机械体或龙身上吸取生命。",
+    "string": "鲜血仪式激活期间，被你的法术杀死的生物和人物的最大生命会为你恢复相当于其 50% 的生命。无法从亡灵、迪德拉、机械体或龙身上吸取生命。",
     "status": "TranslationComplete",
     "form_id": "06000C32|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -52408,7 +52408,7 @@
   },
   {
     "original": "While Blood Ritual is active, your spells are 1% more powerful for each 10 points of Health you have lost.",
-    "string": "血之仪式激活期间，你每损失 10 点生命，法术强度提高 1%。",
+    "string": "鲜血仪式激活期间，你每损失 10 点生命，法术强度提高 1%。",
     "status": "TranslationComplete",
     "form_id": "06000C34|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -52633,7 +52633,7 @@
   },
   {
     "original": "Dragonblood Masterwork",
-    "string": "龙血杰作",
+    "string": "龙血大师级",
     "status": "TranslationComplete",
     "form_id": "06014C65|PathsOfEmpyrean.esp",
     "type": "PERK FULL",
@@ -52642,7 +52642,7 @@
   },
   {
     "original": "Dragon souls can be sacrificed at the forge. For each dragon soul sacrificed, you can temper 1 weapon or armor to Masterwork level. Masterwork tempered items are 50% stronger and enchantments placed upon them are 25% more powerful.\n",
-    "string": "可以在锻炉献祭龙魂。每献祭一个龙魂，你可以将 1 件武器或护甲强化至精工等级。精工强化物品强度提高 50%，施加其上的附魔效果提高 25%。\n",
+    "string": "可以在锻炉献祭龙魂。每献祭一个龙魂，你可以将 1 件武器或护甲强化至大师级。大师级强化物品强度提高 50%，施加其上的附魔效果提高 25%。",
     "status": "TranslationComplete",
     "form_id": "06014C65|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -52705,7 +52705,7 @@
   },
   {
     "original": "Your flawless mastery of disguise also allows you to hide among Vampires, Draugr, Falmer, and Dwarven Automatons.",
-    "string": "你对伪装的完美掌握还允许你混入吸血鬼、尸鬼、雪精灵和矮人机械体之中。",
+    "string": "你对伪装的完美掌握还允许你混入吸血鬼、尸鬼、伐莫和矮人机械体之中。",
     "status": "TranslationComplete",
     "form_id": "06024560|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -52768,7 +52768,7 @@
   },
   {
     "original": "Grim Harvest",
-    "string": "冷酷收割",
+    "string": "冷酷收获",
     "status": "TranslationComplete",
     "form_id": "0602914C|PathsOfEmpyrean.esp",
     "type": "PERK FULL",
@@ -52966,7 +52966,7 @@
   },
   {
     "original": "Exotic and powerful creatures such as Spiders, Chaurus, Mammoths, Trolls, Spriggans, Gargoyles, and Ice Wraiths can also be tamed.",
-    "string": "蜘蛛、查鲁斯、猛犸象、巨魔、木灵、石像鬼和冰霜幽魂等奇异而强大的生物也可以被驯服。",
+    "string": "蜘蛛、查鲁斯、猛犸、巨魔、木灵、石像鬼和冰怒灵等奇异而强大的生物也可以被驯服。",
     "status": "TranslationComplete",
     "form_id": "0604278D|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -53056,7 +53056,7 @@
   },
   {
     "original": "Wearing a full set of faction gear disguises you as a member of that faction, allowing you to walk among them freely. Starting combat or getting caught taking items will reveal you. Works on Bandits, Forsworn, Stormcloaks, Imperials, Thalmor, Cultists, Dawnguard, Necromancers, and Warlocks.",
-    "string": "穿着全套阵营装备会将你伪装成该阵营成员，让你能自由行走于其中。开始战斗或偷窃物品被抓会暴露你。对强盗、弃誓者、风暴斗篷、帝国军团、梭莫、邪教徒、黎明守卫、死灵法师和术士有效。",
+    "string": "穿着全套阵营装备会将你伪装成该阵营成员，让你能自由行走于其中。开始战斗或偷窃物品被抓会暴露你。对强盗、弃誓者、风暴斗篷、帝国军团、梭默、教徒、黎明守卫、死灵法师和术士有效。",
     "status": "TranslationComplete",
     "form_id": "06060E7A|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -53173,7 +53173,7 @@
   },
   {
     "original": "Instruments played during battle have special effects on nearby creatures and people. The higher your Speech skill, the more powerful the effect. (Flute mesmerizes enemies, Drum weakens enemies, Lute rallies and buffs allies)",
-    "string": "战斗中演奏乐器会对附近的生物和人物产生特殊效果。口才技能越高，效果越强。（笛子使敌人着迷，鼓削弱敌人，鲁特琴鼓舞并强化盟友）",
+    "string": "战斗中演奏乐器会对附近的生物和人物产生特殊效果。口才技能越高，效果越强。（长笛使敌人着迷，鼓削弱敌人，鲁特琴鼓舞并强化盟友）",
     "status": "TranslationComplete",
     "form_id": "06075309|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -53218,7 +53218,7 @@
   },
   {
     "original": "Clarion Call",
-    "string": "号角召唤",
+    "string": "号角呼唤",
     "status": "TranslationComplete",
     "form_id": "06075344|PathsOfEmpyrean.esp",
     "type": "PERK FULL",
@@ -53434,7 +53434,7 @@
   },
   {
     "original": "Rallying Thunder",
-    "string": "召集雷霆",
+    "string": "召集雷鸣",
     "status": "TranslationComplete",
     "form_id": "060B20A1|PathsOfEmpyrean.esp",
     "type": "PERK FULL",
@@ -53740,7 +53740,7 @@
   },
   {
     "original": "Targets killed by a fatal sneak attack will have a chance to have a soul gem filled with their soul on their corpse, unless already Soul Trapped. Chance decreases with the strength of the soul.",
-    "string": "被致命潜行攻击杀死的目标，其尸体有几率出现一颗装有该目标灵魂的已填充灵魂石，除非已被灵魂陷阱捕获。几率随灵魂强度提高而降低。",
+    "string": "被致命潜行攻击杀死的目标，其尸体有几率出现一颗装有该目标灵魂的已填充灵魂石，除非已被摄魂陷阱捕获。几率随灵魂强度提高而降低。",
     "status": "TranslationComplete",
     "form_id": "060C64F9|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -53830,7 +53830,7 @@
   },
   {
     "original": "Dragon's Hoard",
-    "string": "巨龙宝藏",
+    "string": "龙的宝藏",
     "status": "TranslationComplete",
     "form_id": "060DFA1A|PathsOfEmpyrean.esp",
     "type": "PERK FULL",
@@ -54046,7 +54046,7 @@
   },
   {
     "original": "You can attempt to pickpocket anything with pockets, such as Falmer, Draugr, Dragon Priests, Hagravens, Giants, Rieklings, Seekers, and Lurkers.",
-    "string": "你可以尝试扒窃任何有口袋的目标，例如雪精灵、尸鬼、龙祭司、鹰身女妖、巨人、雪地精、寻找者和潜伏者。",
+    "string": "你可以尝试扒窃任何有口袋的目标，例如伐莫、尸鬼、龙祭司、乌鸦鬼婆、巨人、瑞克灵、探求者和深潜者。",
     "status": "TranslationComplete",
     "form_id": "0614A231|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -54172,7 +54172,7 @@
   },
   {
     "original": "Bashing with a bow or crossbow staggers all but the largest targets. After stunning an enemy with a bash, your bow draw speed and crossbow reload speed are increased by 30% for 4 seconds.",
-    "string": "用弓或弩盾击会使除体型最大者外的所有目标踉跄。用盾击使敌人眩晕后，你的弓拉弓速度和弩装填速度提高 30%，持续 4 秒。",
+    "string": "用弓或弩敲击会使除体型最大者外的所有目标踉跄。敲击使敌人眩晕后，你的弓拉弓速度和弩装填速度提高 30%，持续 4 秒。",
     "status": "TranslationComplete",
     "form_id": "0615C09B|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -54406,7 +54406,7 @@
   },
   {
     "original": "Shortbows do +30% damage when shot as soon as they are fully drawn (+15% more if flanking). Longbows have a 15% knock-down chance that increases with draw time. Crossbows can have up to 2 Arbalester upgrades.",
-    "string": "短弓完全拉满后立即射击可造成 +30% 伤害（侧翼攻击时额外 +15%）。长弓有 15% 击倒几率，随拉弓时间提高。弩最多可拥有 2 个弩师升级。",
+    "string": "短弓完全拉满后立即射击可造成 +30% 伤害（侧翼攻击时额外 +15%）。长弓有 15% 击倒几率，随拉弓时间提高。弩最多可拥有 2 个弩炮手升级。",
     "status": "TranslationComplete",
     "form_id": "061662BF|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -54451,7 +54451,7 @@
   },
   {
     "original": "Squeaky Clean",
-    "string": "一尘不染",
+    "string": "洁净如新",
     "status": "TranslationComplete",
     "form_id": "06177BF2|PathsOfEmpyrean.esp",
     "type": "PERK FULL",
@@ -54829,7 +54829,7 @@
   },
   {
     "original": "Spiked Knuckles",
-    "string": "尖刺指虎",
+    "string": "尖刺指节",
     "status": "TranslationComplete",
     "form_id": "061D0AB4|PathsOfEmpyrean.esp",
     "type": "PERK FULL",
@@ -55135,7 +55135,7 @@
   },
   {
     "original": "During the witching hour (12 - 3am) you can use a Black soul gem to enchant a weapon with Animus. Weapons enchanted with Animus gain a semblance of life and fight independently without needing a wielder. ",
-    "string": "在巫术时刻（凌晨 12 点至 3 点），你可以使用黑色灵魂石为武器附上 Animus。附有 Animus 的武器会获得一丝生命，无需持握者即可独立战斗。 ",
+    "string": "在巫术时刻（凌晨 12 点至 3 点），你可以使用黑色灵魂石为武器附上灵魄。附有灵魄的武器会获得一丝生命，无需持握者即可独立战斗。",
     "status": "TranslationComplete",
     "form_id": "0625A5BE|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -55162,7 +55162,7 @@
   },
   {
     "original": "Delicate Touch",
-    "string": "巧手",
+    "string": "灵巧之触",
     "status": "TranslationComplete",
     "form_id": "0627DCFA|PathsOfEmpyrean.esp",
     "type": "PERK FULL",
@@ -55270,7 +55270,7 @@
   },
   {
     "original": "Your Sun spells will harm all monsters that afflict the land, not just undead - including Daedra, Werewolves, Hagravens, and Dragons. Paladin will now cause all monsters to burn with holy fire; Dust to Dust will now turn all monsters to ash.",
-    "string": "你的日光法术会伤害所有祸害大地的怪物，而不仅是亡灵——包括迪德拉、狼人、鹰身女妖和龙。圣骑士现在会使所有怪物燃烧圣火；尘归尘现在会使所有怪物化为灰烬。",
+    "string": "你的日光法术会伤害所有祸害大地的怪物，而不仅是亡灵——包括迪德拉、狼人、乌鸦鬼婆和龙。圣骑士现在会使所有怪物燃烧圣火；尘归尘现在会使所有怪物化为灰烬。",
     "status": "TranslationComplete",
     "form_id": "0629C3B9|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -55315,7 +55315,7 @@
   },
   {
     "original": "Cycle of Decay",
-    "string": "腐朽循环",
+    "string": "腐朽的循环",
     "status": "TranslationComplete",
     "form_id": "062A14D1|PathsOfEmpyrean.esp",
     "type": "PERK FULL",
@@ -55855,7 +55855,7 @@
   },
   {
     "original": "Elusive Zephyr",
-    "string": "难捉之风",
+    "string": "飘忽和风",
     "status": "TranslationComplete",
     "form_id": "0638FA13|PathsOfEmpyrean.esp",
     "type": "PERK FULL",
@@ -55891,7 +55891,7 @@
   },
   {
     "original": "Swift Escape",
-    "string": "迅捷脱身",
+    "string": "迅捷逃脱",
     "status": "TranslationComplete",
     "form_id": "0638FA24|PathsOfEmpyrean.esp",
     "type": "PERK FULL",
@@ -55927,7 +55927,7 @@
   },
   {
     "original": "Adrenaline Rush",
-    "string": "肾上腺素激增",
+    "string": "肾上腺素激发",
     "status": "TranslationComplete",
     "form_id": "0638FA2D|PathsOfEmpyrean.esp",
     "type": "PERK FULL",
@@ -56872,7 +56872,7 @@
   },
   {
     "original": "Dual casting a Conjuration spell overcharges the spell, allowing it to last longer.",
-    "string": "双手施法使用召唤系法术，使其威力增大以延长召唤时间。",
+    "string": "双手施放召唤系法术会强化法术效果，使其持续时间延长。",
     "status": "TranslationComplete",
     "form_id": "000153CE|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -56890,7 +56890,7 @@
   },
   {
     "original": "The art of combat using one-handed weapons, such as daggers, swords, maces and war axes. Those trained in this skill deliver deadlier blows.",
-    "string": "使用匕首、剑、钉锤和战斧等单手武器的战斗技巧。那些经过训练的人能够发出更致命的打击。",
+    "string": "使用匕首、剑、钉锤和战斧等单手武器的战斗技巧。受过这项技能训练的人能造成更致命的打击。",
     "status": "TranslationComplete",
     "form_id": "0000044C|PathsOfEmpyrean.esp",
     "type": "AVIF DESC",
@@ -56908,7 +56908,7 @@
   },
   {
     "original": "The art of combat using two-handed weapons, such as greatswords, battle axes, and warhammers. Those trained in this skill deliver deadlier blows.",
-    "string": "使用巨剑、巨斧、战锤等双手武器的战斗技巧。那些经过训练的人能够发出更致命的打击。",
+    "string": "使用巨剑、巨斧和战锤等双手武器的战斗技巧。受过这项技能训练的人能造成更致命的打击。",
     "status": "TranslationComplete",
     "form_id": "0000044D|PathsOfEmpyrean.esp",
     "type": "AVIF DESC",
@@ -56926,7 +56926,7 @@
   },
   {
     "original": "An Archer is trained in the use of bows and arrows. The greater the skill, the more deadly the shot.",
-    "string": "经过训练的弓箭手技能等级越高，箭法越致命。",
+    "string": "弓箭手受训使用弓和箭。技能越高，射击越致命。",
     "status": "TranslationComplete",
     "form_id": "0000044E|PathsOfEmpyrean.esp",
     "type": "AVIF DESC",
@@ -56944,7 +56944,7 @@
   },
   {
     "original": "The art of blocking an enemy's blows with a shield or weapon. Blocking reduces the damage and staggering from physical attacks.",
-    "string": "用盾牌或武器阻挡敌人攻击的技巧。格挡可以减少物理攻击造成的伤害和失衡。",
+    "string": "用盾牌或武器格挡敌人攻击的技巧。格挡可降低物理攻击造成的伤害和失衡。",
     "status": "TranslationComplete",
     "form_id": "0000044F|PathsOfEmpyrean.esp",
     "type": "AVIF DESC",
@@ -56980,7 +56980,7 @@
   },
   {
     "original": "Those trained to use Heavy Armor make more effective use of Iron, Steel, Dwarven, Orcish, Ebony, and Daedric armors.",
-    "string": "受过重甲训练的人能更有效地运用铁制、钢制、矮人、兽人、黑檀和迪德拉护甲。",
+    "string": "受过重甲训练的人能更有效地使用铁制、钢制、矮人、兽人、黑檀和迪德拉护甲。",
     "status": "TranslationComplete",
     "form_id": "00000451|PathsOfEmpyrean.esp",
     "type": "AVIF DESC",
@@ -56998,7 +56998,7 @@
   },
   {
     "original": "Those trained to use Light Armor make more effective use of Hide, Leather, Elven, and Glass armors.",
-    "string": "受过轻甲训练的人能更有效地运用皮制、革制、精灵、玻璃护甲。",
+    "string": "受过轻甲训练的人能更有效地使用皮制、革制、精灵和玻璃护甲。",
     "status": "TranslationComplete",
     "form_id": "00000452|PathsOfEmpyrean.esp",
     "type": "AVIF DESC",
@@ -57016,7 +57016,7 @@
   },
   {
     "original": "The stealthy art of picking an unsuspecting target's pockets. A skilled pickpocket is less likely to be caught and is more likely to find valuables.",
-    "string": "偷取毫无戒心的目标的鬼把戏。熟练的扒手不容易被抓住，而且更容易找到贵重物品。",
+    "string": "偷取毫无戒心者随身物品的潜行技艺。熟练的扒手更不容易被抓，也更可能找到贵重物品。",
     "status": "TranslationComplete",
     "form_id": "00000453|PathsOfEmpyrean.esp",
     "type": "AVIF DESC",
@@ -57034,7 +57034,7 @@
   },
   {
     "original": "The art of Lockpicking is used to open locked doors and containers faster and with fewer broken lockpicks.",
-    "string": "开锁技巧有助于更快打开上锁的门和容器，且开锁器损耗更小。",
+    "string": "开锁技艺可让你更快打开上锁的门和容器，并减少开锁器损坏。",
     "status": "TranslationComplete",
     "form_id": "00000454|PathsOfEmpyrean.esp",
     "type": "AVIF DESC",
@@ -57052,7 +57052,7 @@
   },
   {
     "original": "Sneaking is the art of moving unseen and unheard. Highly skilled sneaks can even hide in plain sight.",
-    "string": "潜行是一项无声无形移动的技艺。娴熟的潜行者甚至可以在光天化日之下隐遁无形。",
+    "string": "潜行是悄无声息、不被看见地移动的技艺。高超的潜行者甚至能藏在众目睽睽之下。",
     "status": "TranslationComplete",
     "form_id": "00000455|PathsOfEmpyrean.esp",
     "type": "AVIF DESC",
@@ -57088,7 +57088,7 @@
   },
   {
     "original": "This skill of persuasion can be used to get better prices from merchants, and persuade others to do as you ask.",
-    "string": "说服技巧可以从商家处得到更好的价格，并说服别人按你的想法去做。",
+    "string": "说服技能可让你从商人处获得更优惠的价格，并说服他人按你的要求行事。",
     "status": "TranslationComplete",
     "form_id": "00000457|PathsOfEmpyrean.esp",
     "type": "AVIF DESC",
@@ -57106,7 +57106,7 @@
   },
   {
     "original": "The School of Alteration involves the manipulation of the physical world and its natural properties. This skill makes it easier to cast spells like Waterbreathing, magical protection, and Paralysis.",
-    "string": "变化学派涉及对物质世界及其自然属性的操纵。该技能能够更容易地施放水下呼吸、魔法保护和麻痹术之类的法术。",
+    "string": "变化系涉及操纵物质世界及其自然属性。提升此技能可更容易施放水下呼吸、魔法防护和麻痹术等法术。",
     "status": "TranslationComplete",
     "form_id": "00000458|PathsOfEmpyrean.esp",
     "type": "AVIF DESC",
@@ -57124,7 +57124,7 @@
   },
   {
     "original": "The School of Conjuration governs raising the dead and summoning creations from Oblivion. This skill makes it easier to cast these spells as well as Soul Trap and bindings. ",
-    "string": "召唤学派能够复活死者并召唤湮灭造物。该技能能够更容易地施放摄魂陷阱和凝聚武器之类的法术。 ",
+    "string": "召唤系掌管复活死者以及从湮灭召唤造物。提升此技能可更容易施放这些法术，以及摄魂陷阱和凝聚武器。 ",
     "status": "TranslationComplete",
     "form_id": "00000459|PathsOfEmpyrean.esp",
     "type": "AVIF DESC",
@@ -57142,7 +57142,7 @@
   },
   {
     "original": "The School of Destruction involves harnessing the energies of fire, frost, and shock. This skill makes it easier to cast spells like Fireball, Ice Spike, and Lightning Bolt.",
-    "string": "毁灭系涉及驾驭火焰、寒霜与闪电的能量。此技能使你更容易施放火球术、冰刺术和闪电箭等法术。",
+    "string": "毁灭系涉及驾驭火焰、寒霜和闪电的能量。提升此技能可更容易施放火球术、冰刺术和闪电箭等法术。",
     "status": "TranslationComplete",
     "form_id": "0000045A|PathsOfEmpyrean.esp",
     "type": "AVIF DESC",
@@ -57160,7 +57160,7 @@
   },
   {
     "original": "The School of Illusion involves manipulating the mind of the enemy. This skill makes it easier to cast spells like Fear, Calm and Invisibility.",
-    "string": "幻术学派涉及对敌人思维的操纵。该技能能够更容易地施放恐惧、平静和隐身术之类的法术。",
+    "string": "幻术系涉及操纵敌人的心智。提升此技能可更容易施放恐惧术、平静术和隐身术等法术。",
     "status": "TranslationComplete",
     "form_id": "0000045B|PathsOfEmpyrean.esp",
     "type": "AVIF DESC",
@@ -57178,7 +57178,7 @@
   },
   {
     "original": "The School of Restoration involves control over life forces. This skill makes it easier to cast spells like Healing, Turn Undead, and magical Wards.",
-    "string": "恢复学派涉及对生命力量的控制。该技能能够更容易地施放诸如治疗、驱赶亡灵和魔法结界之类的法术。",
+    "string": "恢复系涉及对生命力量的控制。提升此技能可更容易施放治疗术、驱赶亡灵和魔法结界等法术。",
     "status": "TranslationComplete",
     "form_id": "0000045C|PathsOfEmpyrean.esp",
     "type": "AVIF DESC",
@@ -57196,7 +57196,7 @@
   },
   {
     "original": "The more powerful the enchanter, the stronger the magic he can bind to his weapons and armor.",
-    "string": "附魔师越强大，则附着在他武器和护甲上的魔法效果越强。",
+    "string": "附魔师越强大，能附着在武器和护甲上的魔法就越强。",
     "status": "TranslationComplete",
     "form_id": "0000045D|PathsOfEmpyrean.esp",
     "type": "AVIF DESC",
@@ -57313,7 +57313,7 @@
   },
   {
     "original": "Bone Walkers require the following items to create:\r\n\r\n1 Filled Lesser Soul Gem or higher\r\nTroll Skull (1x)\r\nBone - Ribcage (1x)\r\nBone - Arm (2x)\r\nBone - Leg (2x)\r\nBone - Hand (2x)\r\nBone - Feet (2x)",
-    "string": "骨质行者需要以下物品才能创造：\r\n\r\n1 个充能的次级灵魂石或更高\r\n巨魔头骨 (1x)\r\n骨骼 - 胸腔 (1x)\r\n骨骼 - 手臂 (2x)\r\n骨骼 - 腿 (2x)\r\n骨骼 - 手 (2x)\r\n骨骼 - 足 (2x)",
+    "string": "白骨行者需要以下物品才能创造：\r\n\r\n1 个充能的次级灵魂石或更高\r\n巨魔头骨 (1x)\r\n胸骨 (1x)\r\n臂骨 (2x)\r\n腿骨 (2x)\r\n手骨 (2x)\r\n足骨 (2x)",
     "status": "TranslationComplete",
     "form_id": "060249D5|PathsOfEmpyrean.esp",
     "type": "MESG DESC",
@@ -57628,7 +57628,7 @@
   },
   {
     "original": "Bone Goliaths require the following items to create:\r\n\r\n1 Filled Greater Soul Gem or higher\r\nTroll Skull (1x)\r\nDragon Bones (2x)\r\nBone - Ribcage (1x)\r\nBone - Arm (2x)\r\nBone - Leg (2x)\r\nBone - Hand (2x)\r\nBone - Feet (2x)",
-    "string": "骨质歌利亚需要以下物品才能创造：\r\n\r\n1 个充能的大灵魂石或更高\r\n巨魔头骨 (1x)\r\n龙骨 (2x)\r\n骨骼 - 胸腔 (1x)\r\n骨骼 - 手臂 (2x)\r\n骨骼 - 腿 (2x)\r\n骨骼 - 手 (2x)\r\n骨骼 - 足 (2x)",
+    "string": "白骨巨像需要以下物品才能创造：\r\n\r\n1 个充能的大灵魂石或更高\r\n巨魔头骨 (1x)\r\n龙骨 (2x)\r\n胸骨 (1x)\r\n臂骨 (2x)\r\n腿骨 (2x)\r\n手骨 (2x)\r\n足骨 (2x)",
     "status": "TranslationComplete",
     "form_id": "0605C506|PathsOfEmpyrean.esp",
     "type": "MESG DESC",
@@ -58402,7 +58402,7 @@
   },
   {
     "original": "Sacrifice a Dragon Soul to empower this forge?\r\n\r\nOnce empowered, you will be able to temper 1 weapon or armor to Masterwork level.",
-    "string": "献祭一颗龙魂来强化这座熔炉吗？\r\n\r\n强化后，你可以将 1 件武器或护甲回火至精工等级。",
+    "string": "献祭一颗龙魂来强化这座熔炉吗？\r\n\r\n强化后，你可以将 1 件武器或护甲回火至大师级。",
     "status": "TranslationComplete",
     "form_id": "0625F6E6|PathsOfEmpyrean.esp",
     "type": "MESG DESC",
@@ -58735,7 +58735,7 @@
   },
   {
     "original": "Bone Servants require the following items to create:\r\n\r\n1 Filled Petty Soul Gem or higher\r\nBone - Skull (1x)\r\nBone - Ribcage (1x)\r\nBone - Arm (2x)\r\nBone - Leg (2x)\r\nBone - Hand (2x)\r\nBone - Feet (2x)",
-    "string": "骨质仆从需要以下物品才能创造：\r\n\r\n1 个充能的微小灵魂石或更高\r\n骨骼 - 头骨 (1x)\r\n骨骼 - 胸腔 (1x)\r\n骨骼 - 手臂 (2x)\r\n骨骼 - 腿 (2x)\r\n骨骼 - 手 (2x)\r\n骨骼 - 足 (2x)",
+    "string": "白骨仆从需要以下物品才能创造：\r\n\r\n1 个充能的微小灵魂石或更高\r\n头骨 (1x)\r\n胸骨 (1x)\r\n臂骨 (2x)\r\n腿骨 (2x)\r\n手骨 (2x)\r\n足骨 (2x)",
     "status": "TranslationComplete",
     "form_id": "06000C5E|PathsOfEmpyrean.esp",
     "type": "MESG DESC",
@@ -59302,7 +59302,7 @@
   },
   {
     "original": "Bone Horses require the following items to create:\r\n\r\n1 Filled Common Soul Gem or higher\r\nHorse Bones (3x)\r\nHorse Skull (1x)\r\n",
-    "string": "骨质战马需要以下物品才能创造：\r\n\r\n1 个充能的普通灵魂石或更高\r\n马骨 (3x)\r\n马头骨 (1x)\r\n",
+    "string": "骨马需要以下物品才能创造：\r\n\r\n1 个充能的普通灵魂石或更高\r\n马骨 (3x)\r\n马头骨 (1x)\r\n",
     "status": "TranslationComplete",
     "form_id": "06000C60|PathsOfEmpyrean.esp",
     "type": "MESG DESC",
@@ -59374,7 +59374,7 @@
   },
   {
     "original": "Bone Dragons require the following items to create:\r\n\r\n1 Filled Grand Soul Gem\r\nDragon Bones (5x)\r\n",
-    "string": "骨质巨龙需要以下物品才能创造：\r\n\r\n1 个充能的特大灵魂石\r\n龙骨 (5x)\r\n",
+    "string": "骨龙需要以下物品才能创造：\r\n\r\n1 个充能的特大灵魂石\r\n龙骨 (5x)\r\n",
     "status": "TranslationComplete",
     "form_id": "06000C61|PathsOfEmpyrean.esp",
     "type": "MESG DESC",
@@ -67528,7 +67528,7 @@
   },
   {
     "original": "A blast of cold that does <mag> points of damage per second to Health and Stamina.",
-    "string": "寒流对生命和耐力造成每秒<mag>点伤害。",
+    "string": "一股寒流，每秒对生命和耐力造成 <mag> 点伤害。",
     "status": "TranslationComplete",
     "form_id": "0500081E|PoE-CCArcaneAccessories-Patch.esp",
     "type": "MGEF DNAM",
@@ -74395,7 +74395,7 @@
   },
   {
     "original": "Summons a Haunting Spirit for <dur> seconds. When killed, the spirit steals <10> points from the skills of its killer and transfers them to the caster for a short time.",
-    "string": "召唤一个萦绕之灵，持续<dur>秒。 当其被杀从杀死它的目标处偷取<10>点技能，并短暂转移到施法者身上。",
+    "string": "召唤一个萦绕之灵，持续 <dur> 秒。它被杀时会从凶手身上偷取 <10> 点技能，并短暂转移给施法者。",
     "status": "TranslationComplete",
     "form_id": "05000810|PoE-CCNecroGrimoire-Patch.esp",
     "type": "MGEF DNAM",
@@ -74422,7 +74422,7 @@
   },
   {
     "original": "Summons an Ancient Deathpriest that wields powerful magic and commands the undead for <dur> seconds. When killed, the Deathpriest splits into <3> Tortured Shades.",
-    "string": "召唤可以使用强大魔法、操纵亡灵的古代死亡祭司，持续<dur>秒。当其被杀死，分裂成<3>被折磨的阴影。",
+    "string": "召唤一名古代死亡祭司，持续 <dur> 秒，他会使用强大的魔法并操纵亡灵。死亡祭司被杀后会分裂成 <3> 个被折磨的阴影。",
     "status": "TranslationComplete",
     "form_id": "05000833|PoE-CCNecroGrimoire-Patch.esp",
     "type": "MGEF DNAM",
@@ -74458,7 +74458,7 @@
   },
   {
     "original": "Summons a Cursed Spectre for <dur> seconds that drains health and magicka from enemies. ",
-    "string": "召唤一个被诅咒的幽灵，持续<dur>秒。可以吸取敌人的生命与魔力。 ",
+    "string": "召唤一个被诅咒的幽灵，持续 <dur> 秒，能从敌人身上吸取生命和魔力。",
     "status": "TranslationComplete",
     "form_id": "05000843|PoE-CCNecroGrimoire-Patch.esp",
     "type": "MGEF DNAM",
@@ -74494,7 +74494,7 @@
   },
   {
     "original": "Summons a Tomb Guardian for <dur> seconds that conjures a Shade when it kills an enemy.",
-    "string": "召唤一个墓穴守卫，每杀死一个敌人召唤一个暗影，持续<dur>秒。",
+    "string": "召唤一个墓穴守卫，持续 <dur> 秒，它每杀死一个敌人就会召唤一个暗影。",
     "status": "TranslationComplete",
     "form_id": "05000821|PoE-CCNecroGrimoire-Patch.esp",
     "type": "MGEF DNAM",
