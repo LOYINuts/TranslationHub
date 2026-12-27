@@ -14185,7 +14185,7 @@
   },
   {
     "original": "Staggers targets and knocks over loose objects.",
-    "string": "使目标失衡并撞倒未固定的物体。",
+    "string": "使目标失衡并撞倒松散的物体。",
     "status": "TranslationComplete",
     "form_id": "050617E9|LostGrimoire.esp",
     "type": "SHOU DESC",
