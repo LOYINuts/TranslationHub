@@ -1,0 +1,35 @@
+{
+  "module_name": "Lost Grimoire SSE - zh_CN",
+  "display_name": "Lost Grimoire SSE - zh_CN",
+  "version": "1.9",
+  "nexus_id": "4455",
+  "description": "Lost Grimoire SSE 简体中文 ESP 汉化。请先安装原版模组，再用本汉化覆盖对应 ESP；可选安装 Survival Mode Spells 与 CC Staves 补丁汉化。",
+  "archives": {
+    "main": "F:/games/MO2data/MYSSE/downloads/Lost Grimoire 4455 1.9 2026-12-27T08-22Z JrECNYlmU.zip",
+    "survival": "F:/games/MO2data/MYSSE/downloads/Addon - Survival Mode Spells 4455 1.2 2026-06-17T22-10Z FpnkHZldF.zip",
+    "ccstaves": "F:/games/MO2data/MYSSE/downloads/Patch - CC Staves 4455 1.2 2026-06-17T22-09Z 587RqTurK.zip"
+  },
+  "plugins": {
+    "LostGrimoire.esp": {"archive": "main", "folder": ""},
+    "LostGrimoire-SurvivalMode-Patch.esp": {"archive": "survival", "folder": ""},
+    "LostGrimoire-CCStaves-Patch.esp": {"archive": "ccstaves", "folder": ""}
+  },
+  "required": ["LostGrimoire.esp"],
+  "optional": [
+    {
+      "plugin": "LostGrimoire-SurvivalMode-Patch.esp",
+      "folder": "patches/survival",
+      "name": "Survival Mode Spells",
+      "description": "Survival Mode Spells 补丁汉化（LostGrimoire-SurvivalMode-Patch.esp）。已安装该补丁时默认勾选。",
+      "dependency": "LostGrimoire-SurvivalMode-Patch.esp"
+    },
+    {
+      "plugin": "LostGrimoire-CCStaves-Patch.esp",
+      "folder": "patches/ccstaves",
+      "name": "CC Staves",
+      "description": "Creation Club Staves 补丁汉化（LostGrimoire-CCStaves-Patch.esp）。已安装该补丁时默认勾选。",
+      "dependency": "LostGrimoire-CCStaves-Patch.esp"
+    }
+  ],
+  "output_fomod": "F:/archive/FOMOD/Lost Grimoire SSE - zh_CN"
+}
