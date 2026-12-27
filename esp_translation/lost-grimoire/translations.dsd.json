@@ -208,7 +208,7 @@
   },
   {
     "original": "Appear spectral for <dur> seconds, improving sneaking by <20>% and increasing the power of fear spells by <15>%.",
-    "string": "化为幽魂形态<dur>秒，潜行提高<20>%，恐惧法术强度提高<15>%。",
+    "string": "化为幽魂形态<dur>秒，潜行提高<20>%，恐惧术强度提高<15>%。",
     "status": "TranslationComplete",
     "form_id": "05000D61|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -217,7 +217,7 @@
   },
   {
     "original": "Unsummon FX",
-    "string": "解除召唤特效",
+    "string": "反召唤特效",
     "status": "TranslationComplete",
     "form_id": "05006487|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -406,7 +406,7 @@
   },
   {
     "original": "Your Troll Familiar grants you +<mag>% health regeneration.",
-    "string": "你的巨魔使魔使你的生命恢复速度提高+<mag>%。",
+    "string": "你的巨魔使魔使你的生命再生提高+<mag>%。",
     "status": "TranslationComplete",
     "form_id": "05038F20|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -442,7 +442,7 @@
   },
   {
     "original": "Summons a Troll Familiar for <dur> seconds. While active, your Troll Familiar boosts your health regeneration by +<mag>%.",
-    "string": "召唤巨魔使魔，持续<dur>秒。存在期间，你的巨魔使魔使你的生命恢复速度提高+<mag>%。",
+    "string": "召唤巨魔使魔，持续<dur>秒。存在期间，你的巨魔使魔使你的生命再生提高+<mag>%。",
     "status": "TranslationComplete",
     "form_id": "0503E028|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -595,7 +595,7 @@
   },
   {
     "original": "Unrelenting Force Weak",
-    "string": "不卸之力（弱）",
+    "string": "冷酷之力（弱）",
     "status": "TranslationComplete",
     "form_id": "050617E8|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -631,7 +631,7 @@
   },
   {
     "original": "Unsummon Actor",
-    "string": "解除召唤角色",
+    "string": "反召唤角色",
     "status": "TranslationComplete",
     "form_id": "05070AF9|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -667,7 +667,7 @@
   },
   {
     "original": "Cast on an ally while holding a self-targeted spell in your other hand to cast that spell on them. Consumes magicka equal to the selected spell cost.",
-    "string": "当另一只手持有自身目标法术时，对友方施放，使其获得该法术效果。消耗等同于所选法术消耗的魔力。",
+    "string": "当另一只手持有以自身为目标的法术时，对友方施放，可将该法术改施于友方。消耗等同于所选法术消耗的魔力。",
     "status": "TranslationComplete",
     "form_id": "0507AD10|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -703,7 +703,7 @@
   },
   {
     "original": "Transform into a horse for <dur> seconds. While transformed, you can sprint like the wind and jump over obstacles. (Use voice power to revert)",
-    "string": "变形为马，持续<dur>秒。变形期间你能疾驰如风并跃过障碍。（使用龙吼能力恢复原形）",
+    "string": "变形为马，持续<dur>秒。变形期间你能疾驰如风并跃过障碍。（使用语音功率恢复原形）",
     "status": "TranslationComplete",
     "form_id": "0507FE43|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -739,7 +739,7 @@
   },
   {
     "original": "Transform into a fox for <dur> seconds. While transformed, you are hard to detect and most creatures and people will ignore you. (Use voice power to revert)",
-    "string": "变形为狐狸，持续<dur>秒。变形期间你难以被察觉，大多数生物和人会无视你。（使用龙吼能力恢复原形）",
+    "string": "变形为狐狸，持续<dur>秒。变形期间你难以被察觉，大多数生物和人会无视你。（使用语音功率恢复原形）",
     "status": "TranslationComplete",
     "form_id": "05084F5A|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -766,7 +766,7 @@
   },
   {
     "original": "Transform into a bristleback for <dur> seconds. While transformed, your have extra armor and can lunge to knock down enemies. (Use voice power to revert)",
-    "string": "变形为鬃背兽，持续<dur>秒。变形期间你获得额外护甲，可猛冲撞倒敌人。（使用龙吼能力恢复原形）",
+    "string": "变形为鬃背兽，持续<dur>秒。变形期间你获得额外护甲，可猛冲撞倒敌人。（使用语音功率恢复原形）",
     "status": "TranslationComplete",
     "form_id": "05084F75|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -811,7 +811,7 @@
   },
   {
     "original": "Transform into a frostbite spider for <dur> seconds. While transformed, you are resistant to poison, your attacks deal poison damage, and you can spit acid. (Use voice power to revert)",
-    "string": "变形为霜噬蜘蛛，持续<dur>秒。变形期间你对毒素有抗性，攻击造成毒素伤害，并能喷吐酸液。（使用龙吼能力恢复原形）",
+    "string": "变形为霜噬蜘蛛，持续<dur>秒。变形期间你对毒素有抗性，攻击造成毒素伤害，并能喷吐酸液。（使用语音功率恢复原形）",
     "status": "TranslationComplete",
     "form_id": "050993A2|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -829,7 +829,7 @@
   },
   {
     "original": "Transform into a chaurus hunter for <dur> seconds.  While transformed, you can spit acid and deliver lethal stings, you are resistant to magic, and your wings allow you to float.  (Use voice power to revert)",
-    "string": "变形为查鲁斯猎手，持续<dur>秒。变形期间你能喷吐酸液并进行致命刺击，对魔法有抗性，翅膀还能让你漂浮。（使用龙吼能力恢复原形）",
+    "string": "变形为查鲁斯猎手，持续<dur>秒。变形期间你能喷吐酸液并进行致命刺击，对魔法有抗性，翅膀还能让你漂浮。（使用语音功率恢复原形）",
     "status": "TranslationComplete",
     "form_id": "050993A7|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -1153,7 +1153,7 @@
   },
   {
     "original": "Unsummon Atronach",
-    "string": "解除召唤侍灵",
+    "string": "反召唤侍灵",
     "status": "TranslationComplete",
     "form_id": "050E537A|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -1234,7 +1234,7 @@
   },
   {
     "original": "Greater Telekinesis",
-    "string": "高等念力",
+    "string": "高等念动术",
     "status": "TranslationComplete",
     "form_id": "050F97CE|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -1324,7 +1324,7 @@
   },
   {
     "original": "Create a copy of an item in your inventory. Cannot copy Divine or Daedric artifacts.",
-    "string": "复制物品栏中的一件物品。无法复制神圣或迪德拉神器。",
+    "string": "复制物品栏中的一件物品。无法复制圣灵或迪德拉神器。",
     "status": "TranslationComplete",
     "form_id": "05117E7F|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -1414,7 +1414,7 @@
   },
   {
     "original": "Greater Telekinesis",
-    "string": "高等念力",
+    "string": "高等念动术",
     "status": "TranslationComplete",
     "form_id": "051364D4|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -1729,7 +1729,7 @@
   },
   {
     "original": "Cure yourself of all diseases and curses, including vampirism and lycanthropy.",
-    "string": "治愈自身所有疾病和诅咒，包括吸血鬼症和狼化症。",
+    "string": "治愈自身所有疾病和诅咒，包括吸血鬼化和兽化症。",
     "status": "TranslationComplete",
     "form_id": "05154B88|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -2143,7 +2143,7 @@
   },
   {
     "original": "Divine Benediction - Fortify Health",
-    "string": "神圣祝福 - 强化生命",
+    "string": "圣灵祝福 - 强化生命",
     "status": "TranslationComplete",
     "form_id": "051D54FD|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2152,7 +2152,7 @@
   },
   {
     "original": "Blesses the target with <mag>% faster regeneration for health, magicka, and stamina for <dur> seconds. Cannot be cast if you have committed murder.",
-    "string": "赐予目标祝福，使其生命、魔力和耐力恢复速度提高<mag>%，持续<dur>秒。犯下谋杀罪时无法施放。",
+    "string": "赐予目标祝福，使其生命、魔力和耐力的再生速度提高<mag>%，持续<dur>秒。犯下谋杀罪时无法施放。",
     "status": "TranslationComplete",
     "form_id": "051D54FD|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -2161,7 +2161,7 @@
   },
   {
     "original": "Divine Benediction - Fortify Magicka",
-    "string": "神圣祝福 - 强化魔力",
+    "string": "圣灵祝福 - 强化魔力",
     "status": "TranslationComplete",
     "form_id": "051D54FE|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2170,7 +2170,7 @@
   },
   {
     "original": "Divine Benediction - Fortify Stamina",
-    "string": "神圣祝福 - 强化耐力",
+    "string": "圣灵祝福 - 强化耐力",
     "status": "TranslationComplete",
     "form_id": "051D54FF|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2179,7 +2179,7 @@
   },
   {
     "original": "Divine Benediction Fail",
-    "string": "神圣祝福失败",
+    "string": "圣灵祝福失败",
     "status": "TranslationComplete",
     "form_id": "051D5501|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2188,7 +2188,7 @@
   },
   {
     "original": "Divine Guardian FX",
-    "string": "神圣守护者特效",
+    "string": "圣灵守护者特效",
     "status": "TranslationComplete",
     "form_id": "051D5509|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2197,7 +2197,7 @@
   },
   {
     "original": "Divine Guardian",
-    "string": "神圣守护者",
+    "string": "圣灵守护者",
     "status": "TranslationComplete",
     "form_id": "051D550E|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2215,7 +2215,7 @@
   },
   {
     "original": "Divine Benediction - Restore Health",
-    "string": "神圣祝福 - 恢复生命",
+    "string": "圣灵祝福 - 生命恢复",
     "status": "TranslationComplete",
     "form_id": "051D5510|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2224,7 +2224,7 @@
   },
   {
     "original": "Divine Guardian Fail",
-    "string": "神圣守护者失败",
+    "string": "圣灵守护者失败",
     "status": "TranslationComplete",
     "form_id": "051D5514|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2233,7 +2233,7 @@
   },
   {
     "original": "Divine Guardian Timer",
-    "string": "神圣守护者计时器",
+    "string": "圣灵守护者计时器",
     "status": "TranslationComplete",
     "form_id": "051D5520|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2242,7 +2242,7 @@
   },
   {
     "original": "Divine Aegis - Fortify Armor",
-    "string": "神圣庇护 - 强化护甲",
+    "string": "圣灵庇护 - 强化护甲",
     "status": "TranslationComplete",
     "form_id": "051DA65A|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2260,7 +2260,7 @@
   },
   {
     "original": "Divine Aegis - Magic Resist",
-    "string": "神圣庇护 - 魔法抗性",
+    "string": "圣灵庇护 - 魔法抗性",
     "status": "TranslationComplete",
     "form_id": "051DA65B|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2278,7 +2278,7 @@
   },
   {
     "original": "Divine Aegis Fail",
-    "string": "神圣庇护失败",
+    "string": "圣灵庇护失败",
     "status": "TranslationComplete",
     "form_id": "051DA65C|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2683,7 +2683,7 @@
   },
   {
     "original": "Freezing Touch - Extra",
-    "string": "冰霜之触 - 额外效果",
+    "string": "冰冻之触 - 额外效果",
     "status": "TranslationComplete",
     "form_id": "0523FB29|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2701,7 +2701,7 @@
   },
   {
     "original": "Freezing Touch - Stealth Paralyze",
-    "string": "冰霜之触 - 潜行麻痹",
+    "string": "冰冻之触 - 潜行麻痹术",
     "status": "TranslationComplete",
     "form_id": "0523FB2A|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2719,7 +2719,7 @@
   },
   {
     "original": "Freezing Touch - Deep Freeze",
-    "string": "冰霜之触 - 深度冰冻",
+    "string": "冰冻之触 - 深度冻结",
     "status": "TranslationComplete",
     "form_id": "0523FB2B|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2926,7 +2926,7 @@
   },
   {
     "original": "Bound Tool Helper - PickAxe",
-    "string": "束缚工具助手 - 镐",
+    "string": "束缚工具助手 - 鹤嘴锄",
     "status": "TranslationComplete",
     "form_id": "05253F79|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2935,7 +2935,7 @@
   },
   {
     "original": "Bound PickAxe FX",
-    "string": "束缚镐特效",
+    "string": "束缚鹤嘴锄特效",
     "status": "TranslationComplete",
     "form_id": "05253F7F|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2944,7 +2944,7 @@
   },
   {
     "original": "Bound Pickaxe",
-    "string": "束缚镐",
+    "string": "束缚鹤嘴锄",
     "status": "TranslationComplete",
     "form_id": "05253F83|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2953,7 +2953,7 @@
   },
   {
     "original": "Creates a magic pickaxe for <dur> seconds. Sheathe it to dispel.",
-    "string": "创造一把魔法镐，持续<dur>秒。收起即可解除。",
+    "string": "创造一把魔法鹤嘴锄，持续<dur>秒。收起即可解除。",
     "status": "TranslationComplete",
     "form_id": "05253F83|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -2962,7 +2962,7 @@
   },
   {
     "original": "Bound Pickaxe",
-    "string": "束缚镐",
+    "string": "束缚鹤嘴锄",
     "status": "TranslationComplete",
     "form_id": "05253F84|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2971,7 +2971,7 @@
   },
   {
     "original": "Bound Pickaxe",
-    "string": "束缚镐",
+    "string": "束缚鹤嘴锄",
     "status": "TranslationComplete",
     "form_id": "05253F8A|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2980,7 +2980,7 @@
   },
   {
     "original": "Bound Pickaxe",
-    "string": "束缚镐",
+    "string": "束缚鹤嘴锄",
     "status": "TranslationComplete",
     "form_id": "05253F8B|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2989,7 +2989,7 @@
   },
   {
     "original": "Bound Tool Helper - PickAxe",
-    "string": "束缚工具助手 - 镐",
+    "string": "束缚工具助手 - 鹤嘴锄",
     "status": "TranslationComplete",
     "form_id": "05253F91|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -3079,7 +3079,7 @@
   },
   {
     "original": "Summons a Troll Familiar permanently. While active, your Troll Familiar boosts your health regen by +<mag>%.",
-    "string": "永久召唤巨魔使魔。存在期间，你的巨魔使魔使你的生命恢复速度提高+<mag>%。",
+    "string": "永久召唤巨魔使魔。存在期间，你的巨魔使魔使你的生命再生提高+<mag>%。",
     "status": "TranslationComplete",
     "form_id": "0525909F|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -3133,7 +3133,7 @@
   },
   {
     "original": "Transform into a snow bear for <dur> seconds. While transformed, you have extra armor and frost resistance, and can roar to frighten enemies. (Use voice power to revert)",
-    "string": "变形为雪熊，持续<dur>秒。变形期间你获得额外护甲和寒霜抗性，并能咆哮惊吓敌人。（使用龙吼能力恢复原形）",
+    "string": "变形为雪熊，持续<dur>秒。变形期间你获得额外护甲和寒霜抗性，并能咆哮惊吓敌人。（使用语音功率恢复原形）",
     "status": "TranslationComplete",
     "form_id": "0527C7DE|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -3169,7 +3169,7 @@
   },
   {
     "original": "Transform into a sabrecat for <dur> seconds. While transformed, your claws shred armor and cause bleeding. (Use voice power to revert)",
-    "string": "变形为剑齿虎，持续<dur>秒。变形期间你的利爪能撕裂护甲并造成流血。（使用龙吼能力恢复原形）",
+    "string": "变形为剑齿虎，持续<dur>秒。变形期间你的利爪能撕裂护甲并造成流血。（使用语音功率恢复原形）",
     "status": "TranslationComplete",
     "form_id": "052A5008|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -3187,7 +3187,7 @@
   },
   {
     "original": "Transform into a wolf for <dur> seconds. While transformed, you can howl to summon nearby wolves to your aid. (Use voice power to revert)",
-    "string": "变形为狼，持续<dur>秒。变形期间你能嚎叫以召唤附近的狼前来相助。（使用龙吼能力恢复原形）",
+    "string": "变形为狼，持续<dur>秒。变形期间你能嚎叫以召唤附近的狼前来相助。（使用语音功率恢复原形）",
     "status": "TranslationComplete",
     "form_id": "052AA113|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -3421,7 +3421,7 @@
   },
   {
     "original": "GRIM FF Contact Test",
-    "string": "失落魔典友伤碰撞测试",
+    "string": "失落魔典误伤碰撞测试",
     "status": "TranslationComplete",
     "form_id": "052D7A8C|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -3583,7 +3583,7 @@
   },
   {
     "original": "Creates a bow of pure electricity for <dur> seconds that shoots chain lightning bolts.",
-    "string": "创造一把纯雷电之弓，持续<dur>秒，可射出连锁闪电。",
+    "string": "创造一把纯雷电之弓，持续<dur>秒，可射出闪电链。",
     "status": "TranslationComplete",
     "form_id": "052E6DC9|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -4186,7 +4186,7 @@
   },
   {
     "original": "Persuasion attempts are <15>% easier. Calm spells are <30>% stronger against targets within 30 feet. Lasts <dur> seconds.",
-    "string": "说服尝试难度降低<15>%。安抚法术对30英尺内的目标强度提高<30>%。持续<dur>秒。",
+    "string": "说服尝试难度降低<15>%。安抚术对30英尺内的目标强度提高<30>%。持续<dur>秒。",
     "status": "TranslationComplete",
     "form_id": "05337F10|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -4204,7 +4204,7 @@
   },
   {
     "original": "Intimidation attempts are <50>% more likely to succeed. Fear spells are <30>% stronger against targets within 30 feet. Lasts <dur> seconds.",
-    "string": "威吓尝试成功率提高<50>%。恐惧法术对30英尺内的目标强度提高<30>%。持续<dur>秒。",
+    "string": "恐吓尝试成功率提高<50>%。恐惧术对30英尺内的目标强度提高<30>%。持续<dur>秒。",
     "status": "TranslationComplete",
     "form_id": "05337F18|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -4222,7 +4222,7 @@
   },
   {
     "original": "Nearby allies have their combat skills increased by <20> points. Fury spells are <30>% stronger against targets within 30 feet. Lasts <dur> seconds.\n",
-    "string": "附近盟友的战斗技能提高<20>点。愤怒法术对30英尺内的目标强度提高<30>%。持续<dur>秒。\n",
+    "string": "附近盟友的战斗技能提高<20>点。愤怒术对30英尺内的目标强度提高<30>%。持续<dur>秒。\n",
     "status": "TranslationComplete",
     "form_id": "05337F21|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -4231,7 +4231,7 @@
   },
   {
     "original": "Fortify One-handed",
-    "string": "强化单手",
+    "string": "强化单手武器",
     "status": "TranslationComplete",
     "form_id": "05337F27|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -4276,7 +4276,7 @@
   },
   {
     "original": "Phantom Doppelganger Ab",
-    "string": "幻影分身能力",
+    "string": "幻影二重身能力",
     "status": "TranslationComplete",
     "form_id": "05337F30|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -4285,7 +4285,7 @@
   },
   {
     "original": "Phantom Doppelganger",
-    "string": "幻影分身",
+    "string": "幻影二重身",
     "status": "TranslationComplete",
     "form_id": "0533D038|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -4294,7 +4294,7 @@
   },
   {
     "original": "The target is attacked by their phantom doppelganger for <dur> seconds. \n",
-    "string": "目标会被其幻影分身攻击<dur>秒。 \n",
+    "string": "目标会被其幻影二重身攻击<dur>秒。 \n",
     "status": "TranslationComplete",
     "form_id": "0533D038|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -4978,7 +4978,7 @@
   },
   {
     "original": "Create Workbench Ab FX",
-    "string": "制作工作台能力特效",
+    "string": "创造制作台能力特效",
     "status": "TranslationComplete",
     "form_id": "053D4FEC|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -4987,7 +4987,7 @@
   },
   {
     "original": "Create Workbench Anvil Ab",
-    "string": "制作工作台铁砧能力",
+    "string": "创造制作台铁砧能力",
     "status": "TranslationComplete",
     "form_id": "053D4FED|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -4996,7 +4996,7 @@
   },
   {
     "original": "Create Workbench Timer",
-    "string": "制作工作台计时器",
+    "string": "创造制作台计时器",
     "status": "TranslationComplete",
     "form_id": "053D4FF0|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -5005,7 +5005,7 @@
   },
   {
     "original": "Create Workbench",
-    "string": "制作工作台",
+    "string": "创造制作台",
     "status": "TranslationComplete",
     "form_id": "053D4FF7|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -5014,7 +5014,7 @@
   },
   {
     "original": "Materialize a facsimile of a crafting workbench of your choice at the target location for <dur> seconds.\n",
-    "string": "在目标位置具现一张你选择的制作工作台复制品，持续<dur>秒。\n",
+    "string": "在目标位置具现一张你选择的制作台复制品，持续<dur>秒。\n",
     "status": "TranslationComplete",
     "form_id": "053D4FF7|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -5023,7 +5023,7 @@
   },
   {
     "original": "Create Workbench Cookingpot Ab",
-    "string": "制作工作台烹饪器具能力",
+    "string": "创造制作台烹饪器具能力",
     "status": "TranslationComplete",
     "form_id": "053D5005|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -5086,7 +5086,7 @@
   },
   {
     "original": "Create Workbench Ab",
-    "string": "制作工作台能力",
+    "string": "创造制作台能力",
     "status": "TranslationComplete",
     "form_id": "053F8737|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -5095,7 +5095,7 @@
   },
   {
     "original": "Create Workbench Tanning Rack Ab",
-    "string": "制作工作台制皮架能力",
+    "string": "创造制作台制皮架能力",
     "status": "TranslationComplete",
     "form_id": "05402945|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -5122,7 +5122,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "甲壳虫茧",
+    "string": "几丁质茧",
     "status": "TranslationComplete",
     "form_id": "0542B151|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -5140,7 +5140,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "甲壳虫茧",
+    "string": "几丁质茧",
     "status": "TranslationComplete",
     "form_id": "0542B152|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -5149,7 +5149,7 @@
   },
   {
     "original": "Divine Spells Monitor",
-    "string": "神圣法术监控",
+    "string": "圣灵法术监控",
     "status": "TranslationComplete",
     "form_id": "0544E864|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -5266,7 +5266,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "甲壳虫茧",
+    "string": "几丁质茧",
     "status": "TranslationComplete",
     "form_id": "0542B156|LostGrimoire.esp",
     "type": "ENCH FULL",
@@ -5554,7 +5554,7 @@
   },
   {
     "original": "Divine Benediction",
-    "string": "神圣祝福",
+    "string": "圣灵祝福",
     "status": "TranslationComplete",
     "form_id": "051D551A|LostGrimoire.esp",
     "type": "ENCH FULL",
@@ -5563,7 +5563,7 @@
   },
   {
     "original": "Divine Guardian",
-    "string": "神圣守护者",
+    "string": "圣灵守护者",
     "status": "TranslationComplete",
     "form_id": "051DA657|LostGrimoire.esp",
     "type": "ENCH FULL",
@@ -5572,7 +5572,7 @@
   },
   {
     "original": "Divine Aegis",
-    "string": "神圣庇护",
+    "string": "圣灵庇护",
     "status": "TranslationComplete",
     "form_id": "051DA664|LostGrimoire.esp",
     "type": "ENCH FULL",
@@ -5644,7 +5644,7 @@
   },
   {
     "original": "Bound PickAxe FX",
-    "string": "束缚镐特效",
+    "string": "束缚鹤嘴锄特效",
     "status": "TranslationComplete",
     "form_id": "05253F80|LostGrimoire.esp",
     "type": "ENCH FULL",
@@ -5869,7 +5869,7 @@
   },
   {
     "original": "GRIM Test Spell FF Self",
-    "string": "失落魔典测试法术友伤自身",
+    "string": "失落魔典测试法术误伤自身",
     "status": "TranslationComplete",
     "form_id": "0501A8E5|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6166,7 +6166,7 @@
   },
   {
     "original": "Create Workbench Tanningl Ab",
-    "string": "制作工作台制皮架能力",
+    "string": "创造制作台制皮架能力",
     "status": "TranslationComplete",
     "form_id": "05402946|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6175,7 +6175,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "甲壳虫茧",
+    "string": "几丁质茧",
     "status": "TranslationComplete",
     "form_id": "0542B153|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6184,7 +6184,7 @@
   },
   {
     "original": "Divine Spells Monitor",
-    "string": "神圣法术监控",
+    "string": "圣灵法术监控",
     "status": "TranslationComplete",
     "form_id": "0544E867|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6283,7 +6283,7 @@
   },
   {
     "original": "Unsummon Unbound Atronach",
-    "string": "解除召唤无束侍灵",
+    "string": "反召唤无束侍灵",
     "status": "TranslationComplete",
     "form_id": "050E537B|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6337,7 +6337,7 @@
   },
   {
     "original": "Greater Telekinesis",
-    "string": "高等念力",
+    "string": "高等念动术",
     "status": "TranslationComplete",
     "form_id": "050F97CF|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6670,7 +6670,7 @@
   },
   {
     "original": "Divine Benediction",
-    "string": "神圣祝福",
+    "string": "圣灵祝福",
     "status": "TranslationComplete",
     "form_id": "051D5500|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6679,7 +6679,7 @@
   },
   {
     "original": "Divine Guardian FX",
-    "string": "神圣守护者特效",
+    "string": "圣灵守护者特效",
     "status": "TranslationComplete",
     "form_id": "051D5507|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6688,7 +6688,7 @@
   },
   {
     "original": "Divine Guardian",
-    "string": "神圣守护者",
+    "string": "圣灵守护者",
     "status": "TranslationComplete",
     "form_id": "051D5515|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6697,7 +6697,7 @@
   },
   {
     "original": "Divine Guardian Timer",
-    "string": "神圣守护者计时器",
+    "string": "圣灵守护者计时器",
     "status": "TranslationComplete",
     "form_id": "051D5521|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6706,7 +6706,7 @@
   },
   {
     "original": "Divine Aegis",
-    "string": "神圣庇护",
+    "string": "圣灵庇护",
     "status": "TranslationComplete",
     "form_id": "051DA65D|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6976,7 +6976,7 @@
   },
   {
     "original": "Bound Tools Helper - PIckAxe",
-    "string": "束缚工具助手 - 镐",
+    "string": "束缚工具助手 - 鹤嘴锄",
     "status": "TranslationComplete",
     "form_id": "05253F7A|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6985,7 +6985,7 @@
   },
   {
     "original": "Bound Pickaxe",
-    "string": "束缚镐",
+    "string": "束缚鹤嘴锄",
     "status": "TranslationComplete",
     "form_id": "05253F85|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -7336,7 +7336,7 @@
   },
   {
     "original": "GRIM Test Spell FF Contact",
-    "string": "失落魔典测试法术友伤碰撞",
+    "string": "失落魔典测试法术误伤碰撞",
     "status": "TranslationComplete",
     "form_id": "052D7A8D|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -7696,7 +7696,7 @@
   },
   {
     "original": "Phantom Doppelganger Ab",
-    "string": "幻影分身能力",
+    "string": "幻影二重身能力",
     "status": "TranslationComplete",
     "form_id": "05337F32|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -7705,7 +7705,7 @@
   },
   {
     "original": "Phantom Doppelganger",
-    "string": "幻影分身",
+    "string": "幻影二重身",
     "status": "TranslationComplete",
     "form_id": "0533D034|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -8245,7 +8245,7 @@
   },
   {
     "original": "Create Workbench Anvil Ab",
-    "string": "制作工作台铁砧能力",
+    "string": "创造制作台铁砧能力",
     "status": "TranslationComplete",
     "form_id": "053D4FEF|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -8254,7 +8254,7 @@
   },
   {
     "original": "Create Workbench Timer",
-    "string": "制作工作台计时器",
+    "string": "创造制作台计时器",
     "status": "TranslationComplete",
     "form_id": "053D4FF2|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -8263,7 +8263,7 @@
   },
   {
     "original": "Create Workbench",
-    "string": "制作工作台",
+    "string": "创造制作台",
     "status": "TranslationComplete",
     "form_id": "053D4FFC|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -8272,7 +8272,7 @@
   },
   {
     "original": "Create Workbench Cookingpot Ab",
-    "string": "制作工作台烹饪器具能力",
+    "string": "创造制作台烹饪器具能力",
     "status": "TranslationComplete",
     "form_id": "053D5007|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -8308,7 +8308,7 @@
   },
   {
     "original": "Create Workbench Ab",
-    "string": "制作工作台能力",
+    "string": "创造制作台能力",
     "status": "TranslationComplete",
     "form_id": "053F8738|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -8740,7 +8740,7 @@
   },
   {
     "original": "Scroll of Chitinous Cocoon",
-    "string": "甲壳虫茧卷轴",
+    "string": "几丁质茧卷轴",
     "status": "TranslationComplete",
     "form_id": "0542B15A|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -8767,7 +8767,7 @@
   },
   {
     "original": "Scroll of Divine Benediction",
-    "string": "神圣祝福卷轴",
+    "string": "圣灵祝福卷轴",
     "status": "TranslationComplete",
     "form_id": "051D5517|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -8776,7 +8776,7 @@
   },
   {
     "original": "Scroll of Divine Guardian",
-    "string": "神圣守护者卷轴",
+    "string": "圣灵守护者卷轴",
     "status": "TranslationComplete",
     "form_id": "051DA654|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -8785,7 +8785,7 @@
   },
   {
     "original": "Scroll of Divine Aegis",
-    "string": "神圣庇护卷轴",
+    "string": "圣灵庇护卷轴",
     "status": "TranslationComplete",
     "form_id": "051DA661|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -9199,7 +9199,7 @@
   },
   {
     "original": "Scroll of Bound Pickaxe",
-    "string": "束缚镐卷轴",
+    "string": "束缚鹤嘴锄卷轴",
     "status": "TranslationComplete",
     "form_id": "053565D8|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -9280,7 +9280,7 @@
   },
   {
     "original": "Masser Dimensional Door",
-    "string": "马瑟次元门",
+    "string": "马瑟尔次元门",
     "status": "TranslationComplete",
     "form_id": "052632B4|LostGrimoire.esp",
     "type": "ACTI FULL",
@@ -9352,7 +9352,7 @@
   },
   {
     "original": "Secunda Dimensional Door",
-    "string": "塞昆达次元门",
+    "string": "塞坤达次元门",
     "status": "TranslationComplete",
     "form_id": "052632B7|LostGrimoire.esp",
     "type": "ACTI FULL",
@@ -9631,7 +9631,7 @@
   },
   {
     "original": "Spell Tome: Chitinous Cocoon",
-    "string": "法术书：甲壳虫茧",
+    "string": "法术书：几丁质茧",
     "status": "TranslationComplete",
     "form_id": "0542B155|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -9640,7 +9640,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nChitinous Cocoon",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n甲壳虫茧",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n几丁质茧",
     "status": "TranslationComplete",
     "form_id": "0542B155|LostGrimoire.esp",
     "type": "BOOK DESC",
@@ -9901,7 +9901,7 @@
   },
   {
     "original": "Spell Tome: Divine Benediction",
-    "string": "法术书：神圣祝福",
+    "string": "法术书：圣灵祝福",
     "status": "TranslationComplete",
     "form_id": "051D5504|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -9910,7 +9910,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nDivine Benediction",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n神圣祝福",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n圣灵祝福",
     "status": "TranslationComplete",
     "form_id": "051D5504|LostGrimoire.esp",
     "type": "BOOK DESC",
@@ -9919,7 +9919,7 @@
   },
   {
     "original": "Spell Tome: Divine Guardian",
-    "string": "法术书：神圣守护者",
+    "string": "法术书：圣灵守护者",
     "status": "TranslationComplete",
     "form_id": "051D551D|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -9928,7 +9928,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nDivine Guardian",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n神圣守护者",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n圣灵守护者",
     "status": "TranslationComplete",
     "form_id": "051D551D|LostGrimoire.esp",
     "type": "BOOK DESC",
@@ -9937,7 +9937,7 @@
   },
   {
     "original": "Spell Tome: Divine Aegis",
-    "string": "法术书：神圣庇护",
+    "string": "法术书：圣灵庇护",
     "status": "TranslationComplete",
     "form_id": "051DA65F|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -9946,7 +9946,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nDivine Aegis",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n神圣庇护",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n圣灵庇护",
     "status": "TranslationComplete",
     "form_id": "051DA65F|LostGrimoire.esp",
     "type": "BOOK DESC",
@@ -10225,7 +10225,7 @@
   },
   {
     "original": "Spell Tome: Bound Pickaxe",
-    "string": "法术书：束缚镐",
+    "string": "法术书：束缚鹤嘴锄",
     "status": "TranslationComplete",
     "form_id": "05253F8E|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -10234,7 +10234,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nBound Pickaxe",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n束缚镐",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n束缚鹤嘴锄",
     "status": "TranslationComplete",
     "form_id": "05253F8E|LostGrimoire.esp",
     "type": "BOOK DESC",
@@ -11179,7 +11179,7 @@
   },
   {
     "original": "Spell Tome: Transmogrify",
-    "string": "法术书：变形：",
+    "string": "法术书：变形",
     "status": "TranslationComplete",
     "form_id": "050A86C0|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -11467,7 +11467,7 @@
   },
   {
     "original": "Spell Tome: Greater Telekinesis",
-    "string": "法术书：高等念力",
+    "string": "法术书：高等念动术",
     "status": "TranslationComplete",
     "form_id": "051364D5|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -11476,7 +11476,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nGreater Telekinesis",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n高等念力",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n高等念动术",
     "status": "TranslationComplete",
     "form_id": "051364D5|LostGrimoire.esp",
     "type": "BOOK DESC",
@@ -11818,7 +11818,7 @@
   },
   {
     "original": "Workbench",
-    "string": "工作台",
+    "string": "制作台",
     "status": "TranslationComplete",
     "form_id": "053F8733|LostGrimoire.esp",
     "type": "FURN FULL",
@@ -11863,7 +11863,7 @@
   },
   {
     "original": "Staff of Transmogrify",
-    "string": "变形之杖",
+    "string": "变形法杖",
     "status": "TranslationComplete",
     "form_id": "050A86C4|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -11872,7 +11872,7 @@
   },
   {
     "original": "Staff of Teleportation",
-    "string": "传送之杖",
+    "string": "传送法杖",
     "status": "TranslationComplete",
     "form_id": "050AD7E5|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -11881,7 +11881,7 @@
   },
   {
     "original": "Staff of Detonate Minion",
-    "string": "引爆仆从之杖",
+    "string": "引爆仆从法杖",
     "status": "TranslationComplete",
     "form_id": "050C6D0F|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -11926,7 +11926,7 @@
   },
   {
     "original": "Staff of Supercharge Minion",
-    "string": "强化充能仆从之杖",
+    "string": "强化充能仆从法杖",
     "status": "TranslationComplete",
     "form_id": "050EF5B7|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -11935,7 +11935,7 @@
   },
   {
     "original": "Staff of Force Wave",
-    "string": "力场波之杖",
+    "string": "力场波法杖",
     "status": "TranslationComplete",
     "form_id": "050F97CC|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -11953,7 +11953,7 @@
   },
   {
     "original": "Staff of Concussive Blast",
-    "string": "震荡冲击之杖",
+    "string": "震荡冲击法杖",
     "status": "TranslationComplete",
     "form_id": "051364D2|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -11962,7 +11962,7 @@
   },
   {
     "original": "Staff of Scaled Cocoon",
-    "string": "鳞片虫茧之杖",
+    "string": "鳞片虫茧法杖",
     "status": "TranslationComplete",
     "form_id": "0514A931|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -11971,7 +11971,7 @@
   },
   {
     "original": "Staff of Webbed Cocoon",
-    "string": "蛛网虫茧之杖",
+    "string": "蛛网虫茧法杖",
     "status": "TranslationComplete",
     "form_id": "0514A932|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -11989,7 +11989,7 @@
   },
   {
     "original": "Staff of Arcanic Healing",
-    "string": "奥术治疗之杖",
+    "string": "奥术治疗法杖",
     "status": "TranslationComplete",
     "form_id": "05154B5D|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -11998,7 +11998,7 @@
   },
   {
     "original": "Staff of Heal Arcane",
-    "string": "奥术治疗之杖",
+    "string": "奥术治疗法杖",
     "status": "TranslationComplete",
     "form_id": "05154B69|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12007,7 +12007,7 @@
   },
   {
     "original": "Staff of Split Lifeforce",
-    "string": "分裂生命力之杖",
+    "string": "分裂生命力法杖",
     "status": "TranslationComplete",
     "form_id": "05154B73|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12016,7 +12016,7 @@
   },
   {
     "original": "Staff of Exchange Lifeforce",
-    "string": "交换生命力之杖",
+    "string": "交换生命力法杖",
     "status": "TranslationComplete",
     "form_id": "05154B7E|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12025,7 +12025,7 @@
   },
   {
     "original": "Staff of Poison Seed",
-    "string": "毒素种子之杖",
+    "string": "毒素种子法杖",
     "status": "TranslationComplete",
     "form_id": "0517F253|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12034,7 +12034,7 @@
   },
   {
     "original": "Staff of Wild Growth",
-    "string": "疯狂生长之杖",
+    "string": "疯狂生长法杖",
     "status": "TranslationComplete",
     "form_id": "0518E5AD|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12043,7 +12043,7 @@
   },
   {
     "original": "Staff of Black Swarm",
-    "string": "黑色虫群之杖",
+    "string": "黑色虫群法杖",
     "status": "TranslationComplete",
     "form_id": "051ACC3F|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12052,7 +12052,7 @@
   },
   {
     "original": "Staff of Horrid Affliction",
-    "string": "恐怖折磨之杖",
+    "string": "恐怖折磨法杖",
     "status": "TranslationComplete",
     "form_id": "051ACC40|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12061,7 +12061,7 @@
   },
   {
     "original": "Staff of Poison Bolt",
-    "string": "毒素箭之杖",
+    "string": "毒素箭法杖",
     "status": "TranslationComplete",
     "form_id": "051CB2D5|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12070,7 +12070,7 @@
   },
   {
     "original": "Staff of Divine Benediction",
-    "string": "神圣祝福之杖",
+    "string": "圣灵祝福法杖",
     "status": "TranslationComplete",
     "form_id": "051D5518|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12079,7 +12079,7 @@
   },
   {
     "original": "Staff of Divine Guardian",
-    "string": "神圣守护者之杖",
+    "string": "圣灵守护者法杖",
     "status": "TranslationComplete",
     "form_id": "051DA655|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12088,7 +12088,7 @@
   },
   {
     "original": "Staff of Divine Aegis",
-    "string": "神圣庇护之杖",
+    "string": "圣灵庇护法杖",
     "status": "TranslationComplete",
     "form_id": "051DA662|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12097,7 +12097,7 @@
   },
   {
     "original": "Staff of Flare",
-    "string": "闪耀之杖",
+    "string": "闪耀法杖",
     "status": "TranslationComplete",
     "form_id": "052214F3|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12106,7 +12106,7 @@
   },
   {
     "original": "Staff of Zap",
-    "string": "电击之杖",
+    "string": "电击法杖",
     "status": "TranslationComplete",
     "form_id": "052214FD|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12160,7 +12160,7 @@
   },
   {
     "original": "Bound Pickaxe",
-    "string": "束缚镐",
+    "string": "束缚鹤嘴锄",
     "status": "TranslationComplete",
     "form_id": "05253F7C|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12169,7 +12169,7 @@
   },
   {
     "original": "Bound Pickaxe",
-    "string": "束缚镐",
+    "string": "束缚鹤嘴锄",
     "status": "TranslationComplete",
     "form_id": "05253F82|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12178,7 +12178,7 @@
   },
   {
     "original": "Bound Pickaxe",
-    "string": "束缚镐",
+    "string": "束缚鹤嘴锄",
     "status": "TranslationComplete",
     "form_id": "05253F89|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12187,7 +12187,7 @@
   },
   {
     "original": "Bound Pickaxe",
-    "string": "束缚镐",
+    "string": "束缚鹤嘴锄",
     "status": "TranslationComplete",
     "form_id": "05253F8D|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12196,7 +12196,7 @@
   },
   {
     "original": "Fake Pickaxe",
-    "string": "假镐",
+    "string": "假鹤嘴锄",
     "status": "TranslationComplete",
     "form_id": "05253F8F|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12205,7 +12205,7 @@
   },
   {
     "original": "Adv Fake Pickaxe",
-    "string": "高级假镐",
+    "string": "高级假鹤嘴锄",
     "status": "TranslationComplete",
     "form_id": "05253F90|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12214,7 +12214,7 @@
   },
   {
     "original": "Staff of Switcheroo",
-    "string": "调换之杖",
+    "string": "调换法杖",
     "status": "TranslationComplete",
     "form_id": "052B9457|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12223,7 +12223,7 @@
   },
   {
     "original": "Staff of Icicle Seed",
-    "string": "冰锥种子之杖",
+    "string": "冰锥种子法杖",
     "status": "TranslationComplete",
     "form_id": "052C8766|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12232,7 +12232,7 @@
   },
   {
     "original": "Staff of Crackling Static",
-    "string": "噼啪静电之杖",
+    "string": "噼啪静电法杖",
     "status": "TranslationComplete",
     "form_id": "052DCBB6|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12241,7 +12241,7 @@
   },
   {
     "original": "Staff of Burn Down",
-    "string": "焚毁之杖",
+    "string": "焚毁法杖",
     "status": "TranslationComplete",
     "form_id": "052DCBC4|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12259,7 +12259,7 @@
   },
   {
     "original": "Staff of Disorient",
-    "string": "迷乱之杖",
+    "string": "迷乱法杖",
     "status": "TranslationComplete",
     "form_id": "052F0FDA|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12286,7 +12286,7 @@
   },
   {
     "original": "Staff of Psychic Pain",
-    "string": "心灵痛苦之杖",
+    "string": "心灵痛苦法杖",
     "status": "TranslationComplete",
     "form_id": "05300348|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12295,7 +12295,7 @@
   },
   {
     "original": "Staff of Exhaustion",
-    "string": "力竭法杖",
+    "string": "疲劳法杖",
     "status": "TranslationComplete",
     "form_id": "05305479|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12331,7 +12331,7 @@
   },
   {
     "original": "Staff of Hellfire",
-    "string": "地狱火之杖",
+    "string": "地狱火法杖",
     "status": "TranslationComplete",
     "form_id": "0531E9CF|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12349,7 +12349,7 @@
   },
   {
     "original": "Staff of Alluring Whispers",
-    "string": "魅惑低语之杖",
+    "string": "魅惑低语法杖",
     "status": "TranslationComplete",
     "form_id": "05337F0D|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12367,7 +12367,7 @@
   },
   {
     "original": "Staff of Phantom Treasure",
-    "string": "幻影宝藏之杖",
+    "string": "幻影宝藏法杖",
     "status": "TranslationComplete",
     "form_id": "05342186|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12394,7 +12394,7 @@
   },
   {
     "original": "Staff of Chitinous Cocoon",
-    "string": "甲壳虫茧之杖",
+    "string": "几丁质茧法杖",
     "status": "TranslationComplete",
     "form_id": "0542B158|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12448,7 +12448,7 @@
   },
   {
     "original": "Divine Arrow",
-    "string": "神圣箭矢",
+    "string": "圣灵箭矢",
     "status": "TranslationComplete",
     "form_id": "051D5526|LostGrimoire.esp",
     "type": "AMMO FULL",
@@ -12592,7 +12592,7 @@
   },
   {
     "original": "Divine Guardian",
-    "string": "神圣守护者",
+    "string": "圣灵守护者",
     "status": "TranslationComplete",
     "form_id": "051D5506|LostGrimoire.esp",
     "type": "NPC_ FULL",
@@ -12601,7 +12601,7 @@
   },
   {
     "original": "Divine Guardian",
-    "string": "神圣守护者",
+    "string": "圣灵守护者",
     "status": "TranslationComplete",
     "form_id": "051D550D|LostGrimoire.esp",
     "type": "NPC_ FULL",
@@ -13141,7 +13141,7 @@
   },
   {
     "original": "Activation Blocker",
-    "string": "激活阻止器",
+    "string": "激活屏蔽器",
     "status": "TranslationComplete",
     "form_id": "05084F53|LostGrimoire.esp",
     "type": "PERK FULL",
@@ -13159,7 +13159,7 @@
   },
   {
     "original": "GRIM Summons No Friendly Fire",
-    "string": "失落魔典召唤无友伤",
+    "string": "失落魔典召唤无误伤",
     "status": "TranslationComplete",
     "form_id": "0514A8F3|LostGrimoire.esp",
     "type": "PERK FULL",
@@ -13222,7 +13222,7 @@
   },
   {
     "original": "Divine Spells Monitor Perk",
-    "string": "神圣法术监控专长",
+    "string": "圣灵法术监控专长",
     "status": "TranslationComplete",
     "form_id": "0544E863|LostGrimoire.esp",
     "type": "PERK FULL",
@@ -13267,7 +13267,7 @@
   },
   {
     "original": "<Alias=Target2>'s Divine Guardian",
-    "string": "<Alias=Target2>的神圣守护者",
+    "string": "<Alias=Target2>的圣灵守护者",
     "status": "TranslationComplete",
     "form_id": "051DA63E|LostGrimoire.esp",
     "type": "MESG FULL",
@@ -13348,7 +13348,7 @@
   },
   {
     "original": "Press [Shout] to dispel barrier.",
-    "string": "按[呼喊]解除屏障。",
+    "string": "按[龙吼]解除屏障。",
     "status": "TranslationComplete",
     "form_id": "053B18A5|LostGrimoire.esp",
     "type": "MESG DESC",
@@ -13366,7 +13366,7 @@
   },
   {
     "original": "Choose a crafting workbench to replicate:",
-    "string": "选择要复制的制作工作台：",
+    "string": "选择要复制的制作台：",
     "status": "TranslationComplete",
     "form_id": "053D4FFA|LostGrimoire.esp",
     "type": "MESG DESC",
@@ -13420,7 +13420,7 @@
   },
   {
     "original": "Choose a crafting workbench to replicate:",
-    "string": "选择要复制的制作工作台：",
+    "string": "选择要复制的制作台：",
     "status": "TranslationComplete",
     "form_id": "053D4FFB|LostGrimoire.esp",
     "type": "MESG DESC",
@@ -13510,7 +13510,7 @@
   },
   {
     "original": "You have been cured of Vampirism!",
-    "string": "你的吸血鬼症已被治愈！",
+    "string": "你的吸血鬼化已治愈！",
     "status": "TranslationComplete",
     "form_id": "05154B89|LostGrimoire.esp",
     "type": "MESG DESC",
@@ -13519,7 +13519,7 @@
   },
   {
     "original": "Press [Shout] to revert.",
-    "string": "按[呼喊]恢复原形。",
+    "string": "按[龙吼]恢复原形。",
     "status": "TranslationComplete",
     "form_id": "05108B3A|LostGrimoire.esp",
     "type": "MESG DESC",
@@ -13528,7 +13528,7 @@
   },
   {
     "original": "Choose a crafting workbench to replicate:",
-    "string": "选择要复制的制作工作台：",
+    "string": "选择要复制的制作台：",
     "status": "TranslationComplete",
     "form_id": "053D4FF9|LostGrimoire.esp",
     "type": "MESG DESC",
@@ -13555,7 +13555,7 @@
   },
   {
     "original": "Armor Workbench",
-    "string": "护甲工作台",
+    "string": "护甲制作台",
     "status": "TranslationComplete",
     "form_id": "053D4FF9|LostGrimoire.esp",
     "type": "MESG ITXT",
@@ -13591,7 +13591,7 @@
   },
   {
     "original": "You have been cured of Lycanthropy!",
-    "string": "你的狼化症已被治愈！",
+    "string": "你的兽化症已治愈！",
     "status": "TranslationComplete",
     "form_id": "05154B8A|LostGrimoire.esp",
     "type": "MESG DESC",
@@ -13600,7 +13600,7 @@
   },
   {
     "original": "<Alias=Target3>'s Divine Guardian",
-    "string": "<Alias=Target3>的神圣守护者",
+    "string": "<Alias=Target3>的圣灵守护者",
     "status": "TranslationComplete",
     "form_id": "051DA647|LostGrimoire.esp",
     "type": "MESG FULL",
@@ -13753,7 +13753,7 @@
   },
   {
     "original": "Cannot duplicate Divine or Daedric artifacts.",
-    "string": "无法复制神圣或迪德拉神器。",
+    "string": "无法复制圣灵或迪德拉神器。",
     "status": "TranslationComplete",
     "form_id": "05117E80|LostGrimoire.esp",
     "type": "MESG DESC",
@@ -13762,7 +13762,7 @@
   },
   {
     "original": "Your conscience is clear.\r\n\r\nYou will once again be able to cast Divine spells.",
-    "string": "你的良心清白。\r\n\r\n你将能再次施放神圣法术。",
+    "string": "你的良心清白。\r\n\r\n你将能再次施放圣灵法术。",
     "status": "TranslationComplete",
     "form_id": "0544E86A|LostGrimoire.esp",
     "type": "MESG DESC",
@@ -13906,7 +13906,7 @@
   },
   {
     "original": "<Alias=Target1>'s Divine Guardian",
-    "string": "<Alias=Target1>的神圣守护者",
+    "string": "<Alias=Target1>的圣灵守护者",
     "status": "TranslationComplete",
     "form_id": "051D551F|LostGrimoire.esp",
     "type": "MESG FULL",
@@ -13960,7 +13960,7 @@
   },
   {
     "original": "<Alias=Target4>'s Divine Guardian",
-    "string": "<Alias=Target4>的神圣守护者",
+    "string": "<Alias=Target4>的圣灵守护者",
     "status": "TranslationComplete",
     "form_id": "051DA648|LostGrimoire.esp",
     "type": "MESG FULL",
@@ -13969,7 +13969,7 @@
   },
   {
     "original": "<Alias=Target5>'s Divine Guardian",
-    "string": "<Alias=Target5>的神圣守护者",
+    "string": "<Alias=Target5>的圣灵守护者",
     "status": "TranslationComplete",
     "form_id": "051DA649|LostGrimoire.esp",
     "type": "MESG FULL",
@@ -13987,7 +13987,7 @@
   },
   {
     "original": "<Alias=Target6>'s Divine Guardian",
-    "string": "<Alias=Target6>的神圣守护者",
+    "string": "<Alias=Target6>的圣灵守护者",
     "status": "TranslationComplete",
     "form_id": "051DA64A|LostGrimoire.esp",
     "type": "MESG FULL",
@@ -13996,7 +13996,7 @@
   },
   {
     "original": "<Alias=Target7>'s Divine Guardian",
-    "string": "<Alias=Target7>的神圣守护者",
+    "string": "<Alias=Target7>的圣灵守护者",
     "status": "TranslationComplete",
     "form_id": "051DA64B|LostGrimoire.esp",
     "type": "MESG FULL",
@@ -14005,7 +14005,7 @@
   },
   {
     "original": "<Alias=Target8>'s Divine Guardian",
-    "string": "<Alias=Target8>的神圣守护者",
+    "string": "<Alias=Target8>的圣灵守护者",
     "status": "TranslationComplete",
     "form_id": "051DA64C|LostGrimoire.esp",
     "type": "MESG FULL",
@@ -14230,7 +14230,7 @@
   },
   {
     "original": "Immune to cold temperatures and freezing water for 60 seconds.",
-    "string": "60秒内免疫寒冷温度和冰水。",
+    "string": "60秒内免疫寒冷温度和冷水。",
     "status": "TranslationComplete",
     "form_id": "07000002|LostGrimoire-SurvivalMode-Patch.esp",
     "type": "MGEF DNAM",
@@ -14257,7 +14257,7 @@
   },
   {
     "original": "Immune to cold temperatures and freezing water for 60 seconds.",
-    "string": "60秒内免疫寒冷温度和冰水。",
+    "string": "60秒内免疫寒冷温度和冷水。",
     "status": "TranslationComplete",
     "form_id": "07000004|LostGrimoire-SurvivalMode-Patch.esp",
     "type": "SPEL DESC",
@@ -14329,7 +14329,7 @@
   },
   {
     "original": "Silver Staff of the Dremora Sorceress",
-    "string": "银制魔人女巫法杖",
+    "string": "魔人女巫法杖-银制",
     "status": "TranslationComplete",
     "form_id": "07000001|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14338,7 +14338,7 @@
   },
   {
     "original": "Daedric Staff of Ore Extraction",
-    "string": "迪德拉矿石提取法杖",
+    "string": "矿石提取法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "07000002|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14347,7 +14347,7 @@
   },
   {
     "original": "Dreugh Staff of Ore Extraction",
-    "string": "蟹灵矿石提取法杖",
+    "string": "矿石提取法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "07000003|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14356,7 +14356,7 @@
   },
   {
     "original": "Ebony Staff of Ore Extraction",
-    "string": "黑檀矿石提取法杖",
+    "string": "矿石提取法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "07000004|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14365,7 +14365,7 @@
   },
   {
     "original": "Glass Staff of Ore Extraction",
-    "string": "玻璃矿石提取法杖",
+    "string": "矿石提取法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "07000005|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14374,7 +14374,7 @@
   },
   {
     "original": "Silver Staff of Ore Extraction",
-    "string": "银制矿石提取法杖",
+    "string": "矿石提取法杖-银制",
     "status": "TranslationComplete",
     "form_id": "07000006|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14383,7 +14383,7 @@
   },
   {
     "original": "Steel Staff of Ore Extraction",
-    "string": "钢制矿石提取法杖",
+    "string": "矿石提取法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "07000007|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14392,7 +14392,7 @@
   },
   {
     "original": "Wooden Staff of Ore Extraction",
-    "string": "木制矿石提取法杖",
+    "string": "矿石提取法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000008|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14401,7 +14401,7 @@
   },
   {
     "original": "Wooden Staff of Ore Extraction",
-    "string": "木制矿石提取法杖",
+    "string": "矿石提取法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000009|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14410,7 +14410,7 @@
   },
   {
     "original": "Daedric Staff of Unlocking",
-    "string": "迪德拉解锁法杖",
+    "string": "解锁法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "0700000A|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14419,7 +14419,7 @@
   },
   {
     "original": "Dreugh Staff of Unlocking",
-    "string": "蟹灵解锁法杖",
+    "string": "解锁法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "0700000B|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14428,7 +14428,7 @@
   },
   {
     "original": "Ebony Staff of Unlocking",
-    "string": "黑檀解锁法杖",
+    "string": "解锁法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "0700000C|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14437,7 +14437,7 @@
   },
   {
     "original": "Glass Staff of Unlocking",
-    "string": "玻璃解锁法杖",
+    "string": "解锁法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "0700000D|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14446,7 +14446,7 @@
   },
   {
     "original": "Silver Staff of Unlocking",
-    "string": "银制解锁法杖",
+    "string": "解锁法杖-银制",
     "status": "TranslationComplete",
     "form_id": "0700000E|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14455,7 +14455,7 @@
   },
   {
     "original": "Steel Staff of Unlocking",
-    "string": "钢制解锁法杖",
+    "string": "解锁法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "0700000F|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14464,7 +14464,7 @@
   },
   {
     "original": "Wooden Staff of Unlocking",
-    "string": "木制解锁法杖",
+    "string": "解锁法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000010|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14473,7 +14473,7 @@
   },
   {
     "original": "Wooden Staff of Unlocking",
-    "string": "木制解锁法杖",
+    "string": "解锁法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000011|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14482,7 +14482,7 @@
   },
   {
     "original": "Daedric Staff of Force Wave",
-    "string": "迪德拉力场波法杖",
+    "string": "力场波法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "07000012|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14491,7 +14491,7 @@
   },
   {
     "original": "Dreugh Staff of Force Wave",
-    "string": "蟹灵力场波法杖",
+    "string": "力场波法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "07000013|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14500,7 +14500,7 @@
   },
   {
     "original": "Ebony Staff of Force Wave",
-    "string": "黑檀力场波法杖",
+    "string": "力场波法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "07000014|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14509,7 +14509,7 @@
   },
   {
     "original": "Glass Staff of Force Wave",
-    "string": "玻璃力场波法杖",
+    "string": "力场波法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "07000015|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14518,7 +14518,7 @@
   },
   {
     "original": "Silver Staff of Force Wave",
-    "string": "银制力场波法杖",
+    "string": "力场波法杖-银制",
     "status": "TranslationComplete",
     "form_id": "07000016|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14527,7 +14527,7 @@
   },
   {
     "original": "Steel Staff of Force Wave",
-    "string": "钢制力场波法杖",
+    "string": "力场波法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "07000017|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14536,7 +14536,7 @@
   },
   {
     "original": "Wooden Staff of Force Wave",
-    "string": "木制力场波法杖",
+    "string": "力场波法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000018|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14545,7 +14545,7 @@
   },
   {
     "original": "Wooden Staff of Force Wave",
-    "string": "木制力场波法杖",
+    "string": "力场波法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000019|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14554,7 +14554,7 @@
   },
   {
     "original": "Daedric Staff of Switcheroo",
-    "string": "迪德拉调换法杖",
+    "string": "调换法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "0700001A|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14563,7 +14563,7 @@
   },
   {
     "original": "Dreugh Staff of Switcheroo",
-    "string": "蟹灵调换法杖",
+    "string": "调换法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "0700001B|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14572,7 +14572,7 @@
   },
   {
     "original": "Ebony Staff of Switcheroo",
-    "string": "黑檀调换法杖",
+    "string": "调换法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "0700001C|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14581,7 +14581,7 @@
   },
   {
     "original": "Glass Staff of Switcheroo",
-    "string": "玻璃调换法杖",
+    "string": "调换法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "0700001D|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14590,7 +14590,7 @@
   },
   {
     "original": "Silver Staff of Switcheroo",
-    "string": "银制调换法杖",
+    "string": "调换法杖-银制",
     "status": "TranslationComplete",
     "form_id": "0700001E|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14599,7 +14599,7 @@
   },
   {
     "original": "Steel Staff of Switcheroo",
-    "string": "钢制调换法杖",
+    "string": "调换法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "0700001F|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14608,7 +14608,7 @@
   },
   {
     "original": "Wooden Staff of Switcheroo",
-    "string": "木制调换法杖",
+    "string": "调换法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000020|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14617,7 +14617,7 @@
   },
   {
     "original": "Wooden Staff of Switcheroo",
-    "string": "木制调换法杖",
+    "string": "调换法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000021|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14626,7 +14626,7 @@
   },
   {
     "original": "Daedric Staff of Transmogrify",
-    "string": "迪德拉变形法杖",
+    "string": "变形法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "07000022|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14635,7 +14635,7 @@
   },
   {
     "original": "Dreugh Staff of Transmogrify",
-    "string": "蟹灵变形法杖",
+    "string": "变形法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "07000023|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14644,7 +14644,7 @@
   },
   {
     "original": "Ebony Staff of Transmogrify",
-    "string": "黑檀变形法杖",
+    "string": "变形法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "07000024|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14653,7 +14653,7 @@
   },
   {
     "original": "Glass Staff of Transmogrify",
-    "string": "玻璃变形法杖",
+    "string": "变形法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "07000025|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14662,7 +14662,7 @@
   },
   {
     "original": "Silver Staff of Transmogrify",
-    "string": "银制变形法杖",
+    "string": "变形法杖-银制",
     "status": "TranslationComplete",
     "form_id": "07000026|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14671,7 +14671,7 @@
   },
   {
     "original": "Steel Staff of Transmogrify",
-    "string": "钢制变形法杖",
+    "string": "变形法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "07000027|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14680,7 +14680,7 @@
   },
   {
     "original": "Wooden Staff of Transmogrify",
-    "string": "木制变形法杖",
+    "string": "变形法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000028|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14689,7 +14689,7 @@
   },
   {
     "original": "Wooden Staff of Transmogrify",
-    "string": "木制变形法杖",
+    "string": "变形法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000029|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14698,7 +14698,7 @@
   },
   {
     "original": "Daedric Staff of Teleportation",
-    "string": "迪德拉传送法杖",
+    "string": "传送法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "0700002A|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14707,7 +14707,7 @@
   },
   {
     "original": "Dreugh Staff of Teleportation",
-    "string": "蟹灵传送法杖",
+    "string": "传送法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "0700002B|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14716,7 +14716,7 @@
   },
   {
     "original": "Ebony Staff of Teleportation",
-    "string": "黑檀传送法杖",
+    "string": "传送法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "0700002C|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14725,7 +14725,7 @@
   },
   {
     "original": "Glass Staff of Teleportation",
-    "string": "玻璃传送法杖",
+    "string": "传送法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "0700002D|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14734,7 +14734,7 @@
   },
   {
     "original": "Silver Staff of Teleportation",
-    "string": "银制传送法杖",
+    "string": "传送法杖-银制",
     "status": "TranslationComplete",
     "form_id": "0700002E|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14743,7 +14743,7 @@
   },
   {
     "original": "Steel Staff of Teleportation",
-    "string": "钢制传送法杖",
+    "string": "传送法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "0700002F|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14752,7 +14752,7 @@
   },
   {
     "original": "Wooden Staff of Teleportation",
-    "string": "木制传送法杖",
+    "string": "传送法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000030|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14761,7 +14761,7 @@
   },
   {
     "original": "Wooden Staff of Teleportation",
-    "string": "木制传送法杖",
+    "string": "传送法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000031|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14770,7 +14770,7 @@
   },
   {
     "original": "Daedric Staff of Concussive Blast",
-    "string": "迪德拉震荡冲击法杖",
+    "string": "震荡冲击法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "07000032|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14779,7 +14779,7 @@
   },
   {
     "original": "Dreugh Staff of Concussive Blast",
-    "string": "蟹灵震荡冲击法杖",
+    "string": "震荡冲击法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "07000033|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14788,7 +14788,7 @@
   },
   {
     "original": "Ebony Staff of Concussive Blast",
-    "string": "黑檀震荡冲击法杖",
+    "string": "震荡冲击法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "07000034|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14797,7 +14797,7 @@
   },
   {
     "original": "Glass Staff of Concussive Blast",
-    "string": "玻璃震荡冲击法杖",
+    "string": "震荡冲击法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "07000035|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14806,7 +14806,7 @@
   },
   {
     "original": "Silver Staff of Concussive Blast",
-    "string": "银制震荡冲击法杖",
+    "string": "震荡冲击法杖-银制",
     "status": "TranslationComplete",
     "form_id": "07000036|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14815,7 +14815,7 @@
   },
   {
     "original": "Steel Staff of Concussive Blast",
-    "string": "钢制震荡冲击法杖",
+    "string": "震荡冲击法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "07000037|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14824,7 +14824,7 @@
   },
   {
     "original": "Wooden Staff of Concussive Blast",
-    "string": "木制震荡冲击法杖",
+    "string": "震荡冲击法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000038|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14833,7 +14833,7 @@
   },
   {
     "original": "Wooden Staff of Concussive Blast",
-    "string": "木制震荡冲击法杖",
+    "string": "震荡冲击法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000039|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14842,7 +14842,7 @@
   },
   {
     "original": "Daedric Staff of the Unbound Atronach",
-    "string": "迪德拉无束侍灵法杖",
+    "string": "无束侍灵法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "0700003A|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14851,7 +14851,7 @@
   },
   {
     "original": "Dreugh Staff of the Unbound Atronach",
-    "string": "蟹灵无束侍灵法杖",
+    "string": "无束侍灵法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "0700003B|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14860,7 +14860,7 @@
   },
   {
     "original": "Ebony Staff of the Unbound Atronach",
-    "string": "黑檀无束侍灵法杖",
+    "string": "无束侍灵法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "0700003C|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14869,7 +14869,7 @@
   },
   {
     "original": "Glass Staff of the Unbound Atronach",
-    "string": "玻璃无束侍灵法杖",
+    "string": "无束侍灵法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "0700003D|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14878,7 +14878,7 @@
   },
   {
     "original": "Silver Staff of the Unbound Atronach",
-    "string": "银制无束侍灵法杖",
+    "string": "无束侍灵法杖-银制",
     "status": "TranslationComplete",
     "form_id": "0700003E|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14887,7 +14887,7 @@
   },
   {
     "original": "Steel Staff of the Unbound Atronach",
-    "string": "钢制无束侍灵法杖",
+    "string": "无束侍灵法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "0700003F|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14896,7 +14896,7 @@
   },
   {
     "original": "Wooden Staff of the Unbound Atronach",
-    "string": "木制无束侍灵法杖",
+    "string": "无束侍灵法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000040|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14905,7 +14905,7 @@
   },
   {
     "original": "Wooden Staff of the Unbound Atronach",
-    "string": "木制无束侍灵法杖",
+    "string": "无束侍灵法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000041|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14914,7 +14914,7 @@
   },
   {
     "original": "Daedric Staff of Detonate Minion",
-    "string": "迪德拉引爆仆从法杖",
+    "string": "引爆仆从法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "07000042|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14923,7 +14923,7 @@
   },
   {
     "original": "Dreugh Staff of Detonate Minion",
-    "string": "蟹灵引爆仆从法杖",
+    "string": "引爆仆从法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "07000043|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14932,7 +14932,7 @@
   },
   {
     "original": "Ebony Staff of Detonate Minion",
-    "string": "黑檀引爆仆从法杖",
+    "string": "引爆仆从法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "07000044|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14941,7 +14941,7 @@
   },
   {
     "original": "Glass Staff of Detonate Minion",
-    "string": "玻璃引爆仆从法杖",
+    "string": "引爆仆从法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "07000045|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14950,7 +14950,7 @@
   },
   {
     "original": "Silver Staff of Detonate Minion",
-    "string": "银制引爆仆从法杖",
+    "string": "引爆仆从法杖-银制",
     "status": "TranslationComplete",
     "form_id": "07000046|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14959,7 +14959,7 @@
   },
   {
     "original": "Steel Staff of Detonate Minion",
-    "string": "钢制引爆仆从法杖",
+    "string": "引爆仆从法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "07000047|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14968,7 +14968,7 @@
   },
   {
     "original": "Wooden Staff of Detonate Minion",
-    "string": "木制引爆仆从法杖",
+    "string": "引爆仆从法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000048|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14977,7 +14977,7 @@
   },
   {
     "original": "Wooden Staff of Detonate Minion",
-    "string": "木制引爆仆从法杖",
+    "string": "引爆仆从法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000049|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14986,7 +14986,7 @@
   },
   {
     "original": "Daedric Staff of the Sabrecat Familiar",
-    "string": "迪德拉剑齿虎使魔法杖",
+    "string": "剑齿虎使魔法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "0700004A|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14995,7 +14995,7 @@
   },
   {
     "original": "Dreugh Staff of the Sabrecat Familiar",
-    "string": "蟹灵剑齿虎使魔法杖",
+    "string": "剑齿虎使魔法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "0700004B|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15004,7 +15004,7 @@
   },
   {
     "original": "Ebony Staff of the Sabrecat Familiar",
-    "string": "黑檀剑齿虎使魔法杖",
+    "string": "剑齿虎使魔法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "0700004C|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15013,7 +15013,7 @@
   },
   {
     "original": "Glass Staff of the Sabrecat Familiar",
-    "string": "玻璃剑齿虎使魔法杖",
+    "string": "剑齿虎使魔法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "0700004D|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15022,7 +15022,7 @@
   },
   {
     "original": "Silver Staff of the Sabrecat Familiar",
-    "string": "银制剑齿虎使魔法杖",
+    "string": "剑齿虎使魔法杖-银制",
     "status": "TranslationComplete",
     "form_id": "0700004E|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15031,7 +15031,7 @@
   },
   {
     "original": "Steel Staff of the Sabrecat Familiar",
-    "string": "钢制剑齿虎使魔法杖",
+    "string": "剑齿虎使魔法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "0700004F|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15040,7 +15040,7 @@
   },
   {
     "original": "Wooden Staff of the Sabrecat Familiar",
-    "string": "木制剑齿虎使魔法杖",
+    "string": "剑齿虎使魔法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000050|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15049,7 +15049,7 @@
   },
   {
     "original": "Wooden Staff of the Sabrecat Familiar",
-    "string": "木制剑齿虎使魔法杖",
+    "string": "剑齿虎使魔法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000051|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15058,7 +15058,7 @@
   },
   {
     "original": "Daedric Staff of the Dremora Berserker",
-    "string": "迪德拉魔人狂战士法杖",
+    "string": "魔人狂战士法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "07000052|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15067,7 +15067,7 @@
   },
   {
     "original": "Dreugh Staff of the Dremora Berserker",
-    "string": "蟹灵魔人狂战士法杖",
+    "string": "魔人狂战士法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "07000053|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15076,7 +15076,7 @@
   },
   {
     "original": "Ebony Staff of the Dremora Berserker",
-    "string": "黑檀魔人狂战士法杖",
+    "string": "魔人狂战士法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "07000054|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15085,7 +15085,7 @@
   },
   {
     "original": "Glass Staff of the Dremora Berserker",
-    "string": "玻璃魔人狂战士法杖",
+    "string": "魔人狂战士法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "07000055|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15094,7 +15094,7 @@
   },
   {
     "original": "Silver Staff of the Dremora Berserker",
-    "string": "银制魔人狂战士法杖",
+    "string": "魔人狂战士法杖-银制",
     "status": "TranslationComplete",
     "form_id": "07000056|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15103,7 +15103,7 @@
   },
   {
     "original": "Steel Staff of the Dremora Berserker",
-    "string": "钢制魔人狂战士法杖",
+    "string": "魔人狂战士法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "07000057|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15112,7 +15112,7 @@
   },
   {
     "original": "Wooden Staff of the Dremora Berserker",
-    "string": "木制魔人狂战士法杖",
+    "string": "魔人狂战士法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000058|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15121,7 +15121,7 @@
   },
   {
     "original": "Wooden Staff of the Dremora Berserker",
-    "string": "木制魔人狂战士法杖",
+    "string": "魔人狂战士法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000059|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15130,7 +15130,7 @@
   },
   {
     "original": "Daedric Staff of the Bear Familiar",
-    "string": "迪德拉熊使魔法杖",
+    "string": "熊使魔法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "0700005A|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15139,7 +15139,7 @@
   },
   {
     "original": "Dreugh Staff of the Bear Familiar",
-    "string": "蟹灵熊使魔法杖",
+    "string": "熊使魔法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "0700005B|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15148,7 +15148,7 @@
   },
   {
     "original": "Ebony Staff of the Bear Familiar",
-    "string": "黑檀熊使魔法杖",
+    "string": "熊使魔法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "0700005C|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15157,7 +15157,7 @@
   },
   {
     "original": "Glass Staff of the Bear Familiar",
-    "string": "玻璃熊使魔法杖",
+    "string": "熊使魔法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "0700005D|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15166,7 +15166,7 @@
   },
   {
     "original": "Silver Staff of the Bear Familiar",
-    "string": "银制熊使魔法杖",
+    "string": "熊使魔法杖-银制",
     "status": "TranslationComplete",
     "form_id": "0700005E|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15175,7 +15175,7 @@
   },
   {
     "original": "Steel Staff of the Bear Familiar",
-    "string": "钢制熊使魔法杖",
+    "string": "熊使魔法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "0700005F|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15184,7 +15184,7 @@
   },
   {
     "original": "Wooden Staff of the Bear Familiar",
-    "string": "木制熊使魔法杖",
+    "string": "熊使魔法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000060|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15193,7 +15193,7 @@
   },
   {
     "original": "Wooden Staff of the Bear Familiar",
-    "string": "木制熊使魔法杖",
+    "string": "熊使魔法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000061|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15202,7 +15202,7 @@
   },
   {
     "original": "Daedric Staff of the Dremora Sorceress",
-    "string": "迪德拉魔人女巫法杖",
+    "string": "魔人女巫法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "07000062|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15211,7 +15211,7 @@
   },
   {
     "original": "Dreugh Staff of the Dremora Sorceress",
-    "string": "蟹灵魔人女巫法杖",
+    "string": "魔人女巫法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "07000063|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15220,7 +15220,7 @@
   },
   {
     "original": "Ebony Staff of the Dremora Sorceress",
-    "string": "黑檀魔人女巫法杖",
+    "string": "魔人女巫法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "07000064|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15229,7 +15229,7 @@
   },
   {
     "original": "Glass Staff of the Dremora Sorceress",
-    "string": "玻璃魔人女巫法杖",
+    "string": "魔人女巫法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "07000065|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15238,7 +15238,7 @@
   },
   {
     "original": "Glass Staff of the Phantom Rabbit",
-    "string": "玻璃幻影兔子法杖",
+    "string": "幻影兔子法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "07000066|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15247,7 +15247,7 @@
   },
   {
     "original": "Steel Staff of the Dremora Sorceress",
-    "string": "钢制魔人女巫法杖",
+    "string": "魔人女巫法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "07000067|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15256,7 +15256,7 @@
   },
   {
     "original": "Wooden Staff of the Dremora Sorceress",
-    "string": "木制魔人女巫法杖",
+    "string": "魔人女巫法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000068|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15265,7 +15265,7 @@
   },
   {
     "original": "Wooden Staff of the Dremora Sorceress",
-    "string": "木制魔人女巫法杖",
+    "string": "魔人女巫法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000069|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15274,7 +15274,7 @@
   },
   {
     "original": "Daedric Staff of the Troll Familiar",
-    "string": "迪德拉巨魔使魔法杖",
+    "string": "巨魔使魔法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "0700006A|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15283,7 +15283,7 @@
   },
   {
     "original": "Dreugh Staff of the Troll Familiar",
-    "string": "蟹灵巨魔使魔法杖",
+    "string": "巨魔使魔法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "0700006B|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15292,7 +15292,7 @@
   },
   {
     "original": "Ebony Staff of the Troll Familiar",
-    "string": "黑檀巨魔使魔法杖",
+    "string": "巨魔使魔法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "0700006C|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15301,7 +15301,7 @@
   },
   {
     "original": "Glass Staff of the Troll Familiar",
-    "string": "玻璃巨魔使魔法杖",
+    "string": "巨魔使魔法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "0700006D|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15310,7 +15310,7 @@
   },
   {
     "original": "Silver Staff of the Troll Familiar",
-    "string": "银制巨魔使魔法杖",
+    "string": "巨魔使魔法杖-银制",
     "status": "TranslationComplete",
     "form_id": "0700006E|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15319,7 +15319,7 @@
   },
   {
     "original": "Steel Staff of the Troll Familiar",
-    "string": "钢制巨魔使魔法杖",
+    "string": "巨魔使魔法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "0700006F|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15328,7 +15328,7 @@
   },
   {
     "original": "Wooden Staff of the Troll Familiar",
-    "string": "木制巨魔使魔法杖",
+    "string": "巨魔使魔法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000070|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15337,7 +15337,7 @@
   },
   {
     "original": "Wooden Staff of the Troll Familiar",
-    "string": "木制巨魔使魔法杖",
+    "string": "巨魔使魔法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000071|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15346,7 +15346,7 @@
   },
   {
     "original": "Daedric Staff of Supercharge Minion",
-    "string": "迪德拉强化充能仆从法杖",
+    "string": "强化充能仆从法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "07000072|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15355,7 +15355,7 @@
   },
   {
     "original": "Dreugh Staff of Supercharge Minion",
-    "string": "蟹灵强化充能仆从法杖",
+    "string": "强化充能仆从法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "07000073|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15364,7 +15364,7 @@
   },
   {
     "original": "Ebony Staff of Supercharge Minion",
-    "string": "黑檀强化充能仆从法杖",
+    "string": "强化充能仆从法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "07000074|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15373,7 +15373,7 @@
   },
   {
     "original": "Glass Staff of Supercharge Minion",
-    "string": "玻璃强化充能仆从法杖",
+    "string": "强化充能仆从法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "07000075|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15382,7 +15382,7 @@
   },
   {
     "original": "Silver Staff of Supercharge Minion",
-    "string": "银制强化充能仆从法杖",
+    "string": "强化充能仆从法杖-银制",
     "status": "TranslationComplete",
     "form_id": "07000076|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15391,7 +15391,7 @@
   },
   {
     "original": "Steel Staff of Supercharge Minion",
-    "string": "钢制强化充能仆从法杖",
+    "string": "强化充能仆从法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "07000077|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15400,7 +15400,7 @@
   },
   {
     "original": "Wooden Staff of Supercharge Minion",
-    "string": "木制强化充能仆从法杖",
+    "string": "强化充能仆从法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000078|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15409,7 +15409,7 @@
   },
   {
     "original": "Wooden Staff of Supercharge Minion",
-    "string": "木制强化充能仆从法杖",
+    "string": "强化充能仆从法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000079|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15418,7 +15418,7 @@
   },
   {
     "original": "Daedric Staff of Flare",
-    "string": "迪德拉闪耀法杖",
+    "string": "闪耀法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "0700007A|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15427,7 +15427,7 @@
   },
   {
     "original": "Dreugh Staff of Flare",
-    "string": "蟹灵闪耀法杖",
+    "string": "闪耀法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "0700007B|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15436,7 +15436,7 @@
   },
   {
     "original": "Ebony Staff of Flare",
-    "string": "黑檀闪耀法杖",
+    "string": "闪耀法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "0700007C|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15445,7 +15445,7 @@
   },
   {
     "original": "Glass Staff of Flare",
-    "string": "玻璃闪耀法杖",
+    "string": "闪耀法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "0700007D|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15454,7 +15454,7 @@
   },
   {
     "original": "Silver Staff of Flare",
-    "string": "银制闪耀法杖",
+    "string": "闪耀法杖-银制",
     "status": "TranslationComplete",
     "form_id": "0700007E|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15463,7 +15463,7 @@
   },
   {
     "original": "Steel Staff of Flare",
-    "string": "钢制闪耀法杖",
+    "string": "闪耀法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "0700007F|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15472,7 +15472,7 @@
   },
   {
     "original": "Wooden Staff of Flare",
-    "string": "木制闪耀法杖",
+    "string": "闪耀法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000080|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15481,7 +15481,7 @@
   },
   {
     "original": "Wooden Staff of Flare",
-    "string": "木制闪耀法杖",
+    "string": "闪耀法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000081|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15490,7 +15490,7 @@
   },
   {
     "original": "Daedric Staff of Icicles",
-    "string": "迪德拉冰锥法杖",
+    "string": "冰锥法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "07000082|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15499,7 +15499,7 @@
   },
   {
     "original": "Dreugh Staff of Icicles",
-    "string": "蟹灵冰锥法杖",
+    "string": "冰锥法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "07000083|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15508,7 +15508,7 @@
   },
   {
     "original": "Ebony Staff of Icicles",
-    "string": "黑檀冰锥法杖",
+    "string": "冰锥法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "07000084|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15517,7 +15517,7 @@
   },
   {
     "original": "Glass Staff of Icicles",
-    "string": "玻璃冰锥法杖",
+    "string": "冰锥法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "07000085|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15526,7 +15526,7 @@
   },
   {
     "original": "Silver Staff of Icicles",
-    "string": "银制冰锥法杖",
+    "string": "冰锥法杖-银制",
     "status": "TranslationComplete",
     "form_id": "07000086|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15535,7 +15535,7 @@
   },
   {
     "original": "Steel Staff of Icicles",
-    "string": "钢制冰锥法杖",
+    "string": "冰锥法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "07000087|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15544,7 +15544,7 @@
   },
   {
     "original": "Wooden Staff of Icicles",
-    "string": "木制冰锥法杖",
+    "string": "冰锥法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000088|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15553,7 +15553,7 @@
   },
   {
     "original": "Wooden Staff of Icicles",
-    "string": "木制冰锥法杖",
+    "string": "冰锥法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000089|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15562,7 +15562,7 @@
   },
   {
     "original": "Daedric Staff of Zap",
-    "string": "迪德拉电击法杖",
+    "string": "电击法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "0700008A|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15571,7 +15571,7 @@
   },
   {
     "original": "Dreugh Staff of Zap",
-    "string": "蟹灵电击法杖",
+    "string": "电击法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "0700008B|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15580,7 +15580,7 @@
   },
   {
     "original": "Ebony Staff of Zap",
-    "string": "黑檀电击法杖",
+    "string": "电击法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "0700008C|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15589,7 +15589,7 @@
   },
   {
     "original": "Glass Staff of Zap",
-    "string": "玻璃电击法杖",
+    "string": "电击法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "0700008D|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15598,7 +15598,7 @@
   },
   {
     "original": "Silver Staff of Zap",
-    "string": "银制电击法杖",
+    "string": "电击法杖-银制",
     "status": "TranslationComplete",
     "form_id": "0700008E|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15607,7 +15607,7 @@
   },
   {
     "original": "Steel Staff of Zap",
-    "string": "钢制电击法杖",
+    "string": "电击法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "0700008F|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15616,7 +15616,7 @@
   },
   {
     "original": "Wooden Staff of Zap",
-    "string": "木制电击法杖",
+    "string": "电击法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000090|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15625,7 +15625,7 @@
   },
   {
     "original": "Wooden Staff of Zap",
-    "string": "木制电击法杖",
+    "string": "电击法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000091|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15634,7 +15634,7 @@
   },
   {
     "original": "Daedric Staff of Burn Down",
-    "string": "迪德拉焚毁法杖",
+    "string": "焚毁法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "07000092|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15643,7 +15643,7 @@
   },
   {
     "original": "Dreugh Staff of Burn Down",
-    "string": "蟹灵焚毁法杖",
+    "string": "焚毁法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "07000093|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15652,7 +15652,7 @@
   },
   {
     "original": "Ebony Staff of Burn Down",
-    "string": "黑檀焚毁法杖",
+    "string": "焚毁法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "07000094|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15661,7 +15661,7 @@
   },
   {
     "original": "Glass Staff of Burn Down",
-    "string": "玻璃焚毁法杖",
+    "string": "焚毁法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "07000095|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15670,7 +15670,7 @@
   },
   {
     "original": "Silver Staff of Burn Down",
-    "string": "银制焚毁法杖",
+    "string": "焚毁法杖-银制",
     "status": "TranslationComplete",
     "form_id": "07000096|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15679,7 +15679,7 @@
   },
   {
     "original": "Steel Staff of Burn Down",
-    "string": "钢制焚毁法杖",
+    "string": "焚毁法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "07000097|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15688,7 +15688,7 @@
   },
   {
     "original": "Wooden Staff of Burn Down",
-    "string": "木制焚毁法杖",
+    "string": "焚毁法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000098|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15697,7 +15697,7 @@
   },
   {
     "original": "Wooden Staff of Burn Down",
-    "string": "木制焚毁法杖",
+    "string": "焚毁法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000099|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15706,7 +15706,7 @@
   },
   {
     "original": "Daedric Staff of Crackling Static",
-    "string": "迪德拉噼啪静电法杖",
+    "string": "噼啪静电法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "0700009A|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15715,7 +15715,7 @@
   },
   {
     "original": "Dreugh Staff of Crackling Static",
-    "string": "蟹灵噼啪静电法杖",
+    "string": "噼啪静电法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "0700009B|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15724,7 +15724,7 @@
   },
   {
     "original": "Ebony Staff of Crackling Static",
-    "string": "黑檀噼啪静电法杖",
+    "string": "噼啪静电法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "0700009C|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15733,7 +15733,7 @@
   },
   {
     "original": "Glass Staff of Crackling Static",
-    "string": "玻璃噼啪静电法杖",
+    "string": "噼啪静电法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "0700009D|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15742,7 +15742,7 @@
   },
   {
     "original": "Silver Staff of Crackling Static",
-    "string": "银制噼啪静电法杖",
+    "string": "噼啪静电法杖-银制",
     "status": "TranslationComplete",
     "form_id": "0700009E|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15751,7 +15751,7 @@
   },
   {
     "original": "Steel Staff of Crackling Static",
-    "string": "钢制噼啪静电法杖",
+    "string": "噼啪静电法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "0700009F|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15760,7 +15760,7 @@
   },
   {
     "original": "Wooden Staff of Crackling Static",
-    "string": "木制噼啪静电法杖",
+    "string": "噼啪静电法杖-木制",
     "status": "TranslationComplete",
     "form_id": "070000A0|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15769,7 +15769,7 @@
   },
   {
     "original": "Wooden Staff of Crackling Static",
-    "string": "木制噼啪静电法杖",
+    "string": "噼啪静电法杖-木制",
     "status": "TranslationComplete",
     "form_id": "070000A1|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15778,7 +15778,7 @@
   },
   {
     "original": "Daedric Staff of Icicle Seed",
-    "string": "迪德拉冰锥种子法杖",
+    "string": "冰锥种子法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "070000A2|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15787,7 +15787,7 @@
   },
   {
     "original": "Dreugh Staff of Icicle Seed",
-    "string": "蟹灵冰锥种子法杖",
+    "string": "冰锥种子法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "070000A3|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15796,7 +15796,7 @@
   },
   {
     "original": "Ebony Staff of Icicle Seed",
-    "string": "黑檀冰锥种子法杖",
+    "string": "冰锥种子法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "070000A4|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15805,7 +15805,7 @@
   },
   {
     "original": "Glass Staff of Icicle Seed",
-    "string": "玻璃冰锥种子法杖",
+    "string": "冰锥种子法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "070000A5|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15814,7 +15814,7 @@
   },
   {
     "original": "Silver Staff of Icicle Seed",
-    "string": "银制冰锥种子法杖",
+    "string": "冰锥种子法杖-银制",
     "status": "TranslationComplete",
     "form_id": "070000A6|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15823,7 +15823,7 @@
   },
   {
     "original": "Steel Staff of Icicle Seed",
-    "string": "钢制冰锥种子法杖",
+    "string": "冰锥种子法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "070000A7|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15832,7 +15832,7 @@
   },
   {
     "original": "Wooden Staff of Icicle Seed",
-    "string": "木制冰锥种子法杖",
+    "string": "冰锥种子法杖-木制",
     "status": "TranslationComplete",
     "form_id": "070000A8|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15841,7 +15841,7 @@
   },
   {
     "original": "Wooden Staff of Icicle Seed",
-    "string": "木制冰锥种子法杖",
+    "string": "冰锥种子法杖-木制",
     "status": "TranslationComplete",
     "form_id": "070000A9|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15850,7 +15850,7 @@
   },
   {
     "original": "Daedric Staff of Hellfire",
-    "string": "迪德拉地狱火法杖",
+    "string": "地狱火法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "070000AA|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15859,7 +15859,7 @@
   },
   {
     "original": "Dreugh Staff of Hellfire",
-    "string": "蟹灵地狱火法杖",
+    "string": "地狱火法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "070000AB|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15868,7 +15868,7 @@
   },
   {
     "original": "Ebony Staff of Hellfire",
-    "string": "黑檀地狱火法杖",
+    "string": "地狱火法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "070000AC|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15877,7 +15877,7 @@
   },
   {
     "original": "Glass Staff of Hellfire",
-    "string": "玻璃地狱火法杖",
+    "string": "地狱火法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "070000AD|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15886,7 +15886,7 @@
   },
   {
     "original": "Silver Staff of Hellfire",
-    "string": "银制地狱火法杖",
+    "string": "地狱火法杖-银制",
     "status": "TranslationComplete",
     "form_id": "070000AE|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15895,7 +15895,7 @@
   },
   {
     "original": "Steel Staff of Hellfire",
-    "string": "钢制地狱火法杖",
+    "string": "地狱火法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "070000AF|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15904,7 +15904,7 @@
   },
   {
     "original": "Wooden Staff of Hellfire",
-    "string": "木制地狱火法杖",
+    "string": "地狱火法杖-木制",
     "status": "TranslationComplete",
     "form_id": "070000B0|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15913,7 +15913,7 @@
   },
   {
     "original": "Wooden Staff of Hellfire",
-    "string": "木制地狱火法杖",
+    "string": "地狱火法杖-木制",
     "status": "TranslationComplete",
     "form_id": "070000B1|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15922,7 +15922,7 @@
   },
   {
     "original": "Daedric Staff of Overcharging",
-    "string": "迪德拉过载法杖",
+    "string": "过载法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "070000B2|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15931,7 +15931,7 @@
   },
   {
     "original": "Dreugh Staff of Overcharging",
-    "string": "蟹灵过载法杖",
+    "string": "过载法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "070000B3|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15940,7 +15940,7 @@
   },
   {
     "original": "Ebony Staff of Overcharging",
-    "string": "黑檀过载法杖",
+    "string": "过载法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "070000B4|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15949,7 +15949,7 @@
   },
   {
     "original": "Glass Staff of Overcharging",
-    "string": "玻璃过载法杖",
+    "string": "过载法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "070000B5|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15958,7 +15958,7 @@
   },
   {
     "original": "Silver Staff of Overcharging",
-    "string": "银制过载法杖",
+    "string": "过载法杖-银制",
     "status": "TranslationComplete",
     "form_id": "070000B6|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15967,7 +15967,7 @@
   },
   {
     "original": "Steel Staff of Overcharging",
-    "string": "钢制过载法杖",
+    "string": "过载法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "070000B7|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15976,7 +15976,7 @@
   },
   {
     "original": "Wooden Staff of Overcharging",
-    "string": "木制过载法杖",
+    "string": "过载法杖-木制",
     "status": "TranslationComplete",
     "form_id": "070000B8|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15985,7 +15985,7 @@
   },
   {
     "original": "Wooden Staff of Overcharging",
-    "string": "木制过载法杖",
+    "string": "过载法杖-木制",
     "status": "TranslationComplete",
     "form_id": "070000B9|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15994,7 +15994,7 @@
   },
   {
     "original": "Daedric Staff of Frostburst Crystals",
-    "string": "迪德拉霜爆水晶法杖",
+    "string": "霜爆水晶法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "070000BA|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16003,7 +16003,7 @@
   },
   {
     "original": "Dreugh Staff of Frostburst Crystals",
-    "string": "蟹灵霜爆水晶法杖",
+    "string": "霜爆水晶法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "070000BB|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16012,7 +16012,7 @@
   },
   {
     "original": "Ebony Staff of Frostburst Crystals",
-    "string": "黑檀霜爆水晶法杖",
+    "string": "霜爆水晶法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "070000BC|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16021,7 +16021,7 @@
   },
   {
     "original": "Glass Staff of Frostburst Crystals",
-    "string": "玻璃霜爆水晶法杖",
+    "string": "霜爆水晶法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "070000BD|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16030,7 +16030,7 @@
   },
   {
     "original": "Silver Staff of Frostburst Crystals",
-    "string": "银制霜爆水晶法杖",
+    "string": "霜爆水晶法杖-银制",
     "status": "TranslationComplete",
     "form_id": "070000BE|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16039,7 +16039,7 @@
   },
   {
     "original": "Steel Staff of Frostburst Crystals",
-    "string": "钢制霜爆水晶法杖",
+    "string": "霜爆水晶法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "070000BF|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16048,7 +16048,7 @@
   },
   {
     "original": "Wooden Staff of Frostburst Crystals",
-    "string": "木制霜爆水晶法杖",
+    "string": "霜爆水晶法杖-木制",
     "status": "TranslationComplete",
     "form_id": "070000C0|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16057,7 +16057,7 @@
   },
   {
     "original": "Wooden Staff of Frostburst Crystals",
-    "string": "木制霜爆水晶法杖",
+    "string": "霜爆水晶法杖-木制",
     "status": "TranslationComplete",
     "form_id": "070000C1|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16066,7 +16066,7 @@
   },
   {
     "original": "Daedric Staff of Disorient",
-    "string": "迪德拉迷乱法杖",
+    "string": "迷乱法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "070000C2|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16075,7 +16075,7 @@
   },
   {
     "original": "Dreugh Staff of Disorient",
-    "string": "蟹灵迷乱法杖",
+    "string": "迷乱法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "070000C3|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16084,7 +16084,7 @@
   },
   {
     "original": "Ebony Staff of Disorient",
-    "string": "黑檀迷乱法杖",
+    "string": "迷乱法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "070000C4|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16093,7 +16093,7 @@
   },
   {
     "original": "Glass Staff of Disorient",
-    "string": "玻璃迷乱法杖",
+    "string": "迷乱法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "070000C5|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16102,7 +16102,7 @@
   },
   {
     "original": "Silver Staff of Disorient",
-    "string": "银制迷乱法杖",
+    "string": "迷乱法杖-银制",
     "status": "TranslationComplete",
     "form_id": "070000C6|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16111,7 +16111,7 @@
   },
   {
     "original": "Steel Staff of Disorient",
-    "string": "钢制迷乱法杖",
+    "string": "迷乱法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "070000C7|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16120,7 +16120,7 @@
   },
   {
     "original": "Wooden Staff of Disorient",
-    "string": "木制迷乱法杖",
+    "string": "迷乱法杖-木制",
     "status": "TranslationComplete",
     "form_id": "070000C8|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16129,7 +16129,7 @@
   },
   {
     "original": "Wooden Staff of Disorient",
-    "string": "木制迷乱法杖",
+    "string": "迷乱法杖-木制",
     "status": "TranslationComplete",
     "form_id": "070000C9|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16138,7 +16138,7 @@
   },
   {
     "original": "Daedric Staff of the Phantom Rabbit",
-    "string": "迪德拉幻影兔子法杖",
+    "string": "幻影兔子法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "070000CA|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16147,7 +16147,7 @@
   },
   {
     "original": "Dreugh Staff of the Phantom Rabbit",
-    "string": "蟹灵幻影兔子法杖",
+    "string": "幻影兔子法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "070000CB|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16156,7 +16156,7 @@
   },
   {
     "original": "Ebony Staff of the Direwolf Familiar",
-    "string": "黑檀恐狼使魔法杖",
+    "string": "恐狼使魔法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "070000CC|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16165,7 +16165,7 @@
   },
   {
     "original": "Ebony Staff of the Phantom Rabbit",
-    "string": "黑檀幻影兔子法杖",
+    "string": "幻影兔子法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "070000CD|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16174,7 +16174,7 @@
   },
   {
     "original": "Silver Staff of the Phantom Rabbit",
-    "string": "银制幻影兔子法杖",
+    "string": "幻影兔子法杖-银制",
     "status": "TranslationComplete",
     "form_id": "070000CE|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16183,7 +16183,7 @@
   },
   {
     "original": "Steel Staff of the Phantom Rabbit",
-    "string": "钢制幻影兔子法杖",
+    "string": "幻影兔子法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "070000CF|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16192,7 +16192,7 @@
   },
   {
     "original": "Wooden Staff of the Phantom Rabbit",
-    "string": "木制幻影兔子法杖",
+    "string": "幻影兔子法杖-木制",
     "status": "TranslationComplete",
     "form_id": "070000D0|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16201,7 +16201,7 @@
   },
   {
     "original": "Wooden Staff of the Phantom Rabbit",
-    "string": "木制幻影兔子法杖",
+    "string": "幻影兔子法杖-木制",
     "status": "TranslationComplete",
     "form_id": "070000D1|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16210,7 +16210,7 @@
   },
   {
     "original": "Daedric Staff of Alluring Whispers",
-    "string": "迪德拉魅惑低语法杖",
+    "string": "魅惑低语法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "070000D2|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16219,7 +16219,7 @@
   },
   {
     "original": "Dreugh Staff of Alluring Whispers",
-    "string": "蟹灵魅惑低语法杖",
+    "string": "魅惑低语法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "070000D3|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16228,7 +16228,7 @@
   },
   {
     "original": "Ebony Staff of Alluring Whispers",
-    "string": "黑檀魅惑低语法杖",
+    "string": "魅惑低语法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "070000D4|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16237,7 +16237,7 @@
   },
   {
     "original": "Glass Staff of Alluring Whispers",
-    "string": "玻璃魅惑低语法杖",
+    "string": "魅惑低语法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "070000D5|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16246,7 +16246,7 @@
   },
   {
     "original": "Silver Staff of Alluring Whispers",
-    "string": "银制魅惑低语法杖",
+    "string": "魅惑低语法杖-银制",
     "status": "TranslationComplete",
     "form_id": "070000D6|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16255,7 +16255,7 @@
   },
   {
     "original": "Steel Staff of Alluring Whispers",
-    "string": "钢制魅惑低语法杖",
+    "string": "魅惑低语法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "070000D7|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16264,7 +16264,7 @@
   },
   {
     "original": "Wooden Staff of Alluring Whispers",
-    "string": "木制魅惑低语法杖",
+    "string": "魅惑低语法杖-木制",
     "status": "TranslationComplete",
     "form_id": "070000D8|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16273,7 +16273,7 @@
   },
   {
     "original": "Wooden Staff of Alluring Whispers",
-    "string": "木制魅惑低语法杖",
+    "string": "魅惑低语法杖-木制",
     "status": "TranslationComplete",
     "form_id": "070000D9|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16282,7 +16282,7 @@
   },
   {
     "original": "Daedric Staff of the Phantom Mudcrab",
-    "string": "迪德拉幻影泥沼蟹法杖",
+    "string": "幻影泥沼蟹法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "070000DA|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16291,7 +16291,7 @@
   },
   {
     "original": "Dreugh Staff of the Phantom Mudcrab",
-    "string": "蟹灵幻影泥沼蟹法杖",
+    "string": "幻影泥沼蟹法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "070000DB|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16300,7 +16300,7 @@
   },
   {
     "original": "Ebony Staff of the Phantom Mudcrab",
-    "string": "黑檀幻影泥沼蟹法杖",
+    "string": "幻影泥沼蟹法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "070000DC|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16309,7 +16309,7 @@
   },
   {
     "original": "Glass Staff of the Phantom Mudcrab",
-    "string": "玻璃幻影泥沼蟹法杖",
+    "string": "幻影泥沼蟹法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "070000DD|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16318,7 +16318,7 @@
   },
   {
     "original": "Silver Staff of the Phantom Mudcrab",
-    "string": "银制幻影泥沼蟹法杖",
+    "string": "幻影泥沼蟹法杖-银制",
     "status": "TranslationComplete",
     "form_id": "070000DE|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16327,7 +16327,7 @@
   },
   {
     "original": "Steel Staff of the Phantom Mudcrab",
-    "string": "钢制幻影泥沼蟹法杖",
+    "string": "幻影泥沼蟹法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "070000DF|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16336,7 +16336,7 @@
   },
   {
     "original": "Wooden Staff of the Phantom Mudcrab",
-    "string": "木制幻影泥沼蟹法杖",
+    "string": "幻影泥沼蟹法杖-木制",
     "status": "TranslationComplete",
     "form_id": "070000E0|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16345,7 +16345,7 @@
   },
   {
     "original": "Wooden Staff of the Phantom Mudcrab",
-    "string": "木制幻影泥沼蟹法杖",
+    "string": "幻影泥沼蟹法杖-木制",
     "status": "TranslationComplete",
     "form_id": "070000E1|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16354,7 +16354,7 @@
   },
   {
     "original": "Daedric Staff of Psychic Pain",
-    "string": "迪德拉心灵痛苦法杖",
+    "string": "心灵痛苦法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "070000E2|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16363,7 +16363,7 @@
   },
   {
     "original": "Dreugh Staff of Psychic Pain",
-    "string": "蟹灵心灵痛苦法杖",
+    "string": "心灵痛苦法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "070000E3|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16372,7 +16372,7 @@
   },
   {
     "original": "Ebony Staff of Psychic Pain",
-    "string": "黑檀心灵痛苦法杖",
+    "string": "心灵痛苦法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "070000E4|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16381,7 +16381,7 @@
   },
   {
     "original": "Glass Staff of Psychic Pain",
-    "string": "玻璃心灵痛苦法杖",
+    "string": "心灵痛苦法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "070000E5|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16390,7 +16390,7 @@
   },
   {
     "original": "Silver Staff of Psychic Pain",
-    "string": "银制心灵痛苦法杖",
+    "string": "心灵痛苦法杖-银制",
     "status": "TranslationComplete",
     "form_id": "070000E6|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16399,7 +16399,7 @@
   },
   {
     "original": "Steel Staff of Psychic Pain",
-    "string": "钢制心灵痛苦法杖",
+    "string": "心灵痛苦法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "070000E7|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16408,7 +16408,7 @@
   },
   {
     "original": "Wooden Staff of Psychic Pain",
-    "string": "木制心灵痛苦法杖",
+    "string": "心灵痛苦法杖-木制",
     "status": "TranslationComplete",
     "form_id": "070000E8|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16417,7 +16417,7 @@
   },
   {
     "original": "Wooden Staff of Psychic Pain",
-    "string": "木制心灵痛苦法杖",
+    "string": "心灵痛苦法杖-木制",
     "status": "TranslationComplete",
     "form_id": "070000E9|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16426,7 +16426,7 @@
   },
   {
     "original": "Daedric Staff of Ensnaring",
-    "string": "迪德拉缠绕法杖",
+    "string": "缠绕法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "070000EA|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16435,7 +16435,7 @@
   },
   {
     "original": "Ebony Staff of Ensnaring",
-    "string": "黑檀缠绕法杖",
+    "string": "缠绕法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "070000EB|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16444,7 +16444,7 @@
   },
   {
     "original": "Dreugh Staff of Ensnaring",
-    "string": "蟹灵缠绕法杖",
+    "string": "缠绕法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "070000EC|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16453,7 +16453,7 @@
   },
   {
     "original": "Glass Staff of Ensnaring",
-    "string": "玻璃缠绕法杖",
+    "string": "缠绕法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "070000ED|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16462,7 +16462,7 @@
   },
   {
     "original": "Silver Staff of Ensnaring",
-    "string": "银制缠绕法杖",
+    "string": "缠绕法杖-银制",
     "status": "TranslationComplete",
     "form_id": "070000EE|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16471,7 +16471,7 @@
   },
   {
     "original": "Steel Staff of Ensnaring",
-    "string": "钢制缠绕法杖",
+    "string": "缠绕法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "070000EF|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16480,7 +16480,7 @@
   },
   {
     "original": "Wooden Staff of Ensnaring",
-    "string": "木制缠绕法杖",
+    "string": "缠绕法杖-木制",
     "status": "TranslationComplete",
     "form_id": "070000F0|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16489,7 +16489,7 @@
   },
   {
     "original": "Wooden Staff of Ensnaring",
-    "string": "木制缠绕法杖",
+    "string": "缠绕法杖-木制",
     "status": "TranslationComplete",
     "form_id": "070000F1|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16498,7 +16498,7 @@
   },
   {
     "original": "Daedric Staff of Exhaustion",
-    "string": "迪德拉力竭法杖",
+    "string": "疲劳法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "070000F2|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16507,7 +16507,7 @@
   },
   {
     "original": "Dreugh Staff of Exhaustion",
-    "string": "蟹灵力竭法杖",
+    "string": "疲劳法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "070000F3|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16516,7 +16516,7 @@
   },
   {
     "original": "Ebony Staff of Exhaustion",
-    "string": "黑檀力竭法杖",
+    "string": "疲劳法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "070000F4|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16525,7 +16525,7 @@
   },
   {
     "original": "Glass Staff of Exhaustion",
-    "string": "玻璃力竭法杖",
+    "string": "疲劳法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "070000F5|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16534,7 +16534,7 @@
   },
   {
     "original": "Silver Staff of Exhaustion",
-    "string": "银制力竭法杖",
+    "string": "疲劳法杖-银制",
     "status": "TranslationComplete",
     "form_id": "070000F6|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16543,7 +16543,7 @@
   },
   {
     "original": "Steel Staff of Exhaustion",
-    "string": "钢制力竭法杖",
+    "string": "疲劳法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "070000F7|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16552,7 +16552,7 @@
   },
   {
     "original": "Wooden Staff of Exhaustion",
-    "string": "木制力竭法杖",
+    "string": "疲劳法杖-木制",
     "status": "TranslationComplete",
     "form_id": "070000F8|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16561,7 +16561,7 @@
   },
   {
     "original": "Wooden Staff of Exhaustion",
-    "string": "木制力竭法杖",
+    "string": "疲劳法杖-木制",
     "status": "TranslationComplete",
     "form_id": "070000F9|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16570,7 +16570,7 @@
   },
   {
     "original": "Daedric Staff of Phantom Treasure",
-    "string": "迪德拉幻影宝藏法杖",
+    "string": "幻影宝藏法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "070000FA|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16579,7 +16579,7 @@
   },
   {
     "original": "Dreugh Staff of Phantom Treasure",
-    "string": "蟹灵幻影宝藏法杖",
+    "string": "幻影宝藏法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "070000FB|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16588,7 +16588,7 @@
   },
   {
     "original": "Ebony Staff of Phantom Treasure",
-    "string": "黑檀幻影宝藏法杖",
+    "string": "幻影宝藏法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "070000FC|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16597,7 +16597,7 @@
   },
   {
     "original": "Glass Staff of Phantom Treasure",
-    "string": "玻璃幻影宝藏法杖",
+    "string": "幻影宝藏法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "070000FD|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16606,7 +16606,7 @@
   },
   {
     "original": "Silver Staff of Phantom Treasure",
-    "string": "银制幻影宝藏法杖",
+    "string": "幻影宝藏法杖-银制",
     "status": "TranslationComplete",
     "form_id": "070000FE|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16615,7 +16615,7 @@
   },
   {
     "original": "Steel Staff of Phantom Treasure",
-    "string": "钢制幻影宝藏法杖",
+    "string": "幻影宝藏法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "070000FF|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16624,7 +16624,7 @@
   },
   {
     "original": "Wooden Staff of Phantom Treasure",
-    "string": "木制幻影宝藏法杖",
+    "string": "幻影宝藏法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000100|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16633,7 +16633,7 @@
   },
   {
     "original": "Wooden Staff of Phantom Treasure",
-    "string": "木制幻影宝藏法杖",
+    "string": "幻影宝藏法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000101|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16642,7 +16642,7 @@
   },
   {
     "original": "Daedric Staff of Silencing",
-    "string": "迪德拉沉默法杖",
+    "string": "沉默法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "07000102|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16651,7 +16651,7 @@
   },
   {
     "original": "Dreugh Staff of Silencing",
-    "string": "蟹灵沉默法杖",
+    "string": "沉默法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "07000103|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16660,7 +16660,7 @@
   },
   {
     "original": "Ebony Staff of Silencing",
-    "string": "黑檀沉默法杖",
+    "string": "沉默法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "07000104|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16669,7 +16669,7 @@
   },
   {
     "original": "Glass Staff of Silencing",
-    "string": "玻璃沉默法杖",
+    "string": "沉默法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "07000105|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16678,7 +16678,7 @@
   },
   {
     "original": "Silver Staff of Silencing",
-    "string": "银制沉默法杖",
+    "string": "沉默法杖-银制",
     "status": "TranslationComplete",
     "form_id": "07000106|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16687,7 +16687,7 @@
   },
   {
     "original": "Steel Staff of Silencing",
-    "string": "钢制沉默法杖",
+    "string": "沉默法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "07000107|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16696,7 +16696,7 @@
   },
   {
     "original": "Wooden Staff of Silencing",
-    "string": "木制沉默法杖",
+    "string": "沉默法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000108|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16705,7 +16705,7 @@
   },
   {
     "original": "Wooden Staff of Silencing",
-    "string": "木制沉默法杖",
+    "string": "沉默法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000109|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16714,7 +16714,7 @@
   },
   {
     "original": "Daedric Staff of the Phantom Decoy",
-    "string": "迪德拉幻影诱饵法杖",
+    "string": "幻影诱饵法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "0700010A|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16723,7 +16723,7 @@
   },
   {
     "original": "Dreugh Staff of the Phantom Decoy",
-    "string": "蟹灵幻影诱饵法杖",
+    "string": "幻影诱饵法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "0700010B|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16732,7 +16732,7 @@
   },
   {
     "original": "Ebony Staff of the Phantom Decoy",
-    "string": "黑檀幻影诱饵法杖",
+    "string": "幻影诱饵法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "0700010C|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16741,7 +16741,7 @@
   },
   {
     "original": "Glass Staff of the Phantom Decoy",
-    "string": "玻璃幻影诱饵法杖",
+    "string": "幻影诱饵法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "0700010D|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16750,7 +16750,7 @@
   },
   {
     "original": "Silver Staff of the Phantom Decoy",
-    "string": "银制幻影诱饵法杖",
+    "string": "幻影诱饵法杖-银制",
     "status": "TranslationComplete",
     "form_id": "0700010E|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16759,7 +16759,7 @@
   },
   {
     "original": "Steel Staff of the Phantom Decoy",
-    "string": "钢制幻影诱饵法杖",
+    "string": "幻影诱饵法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "0700010F|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16768,7 +16768,7 @@
   },
   {
     "original": "Wooden Staff of the Phantom Decoy",
-    "string": "木制幻影诱饵法杖",
+    "string": "幻影诱饵法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000110|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16777,7 +16777,7 @@
   },
   {
     "original": "Wooden Staff of the Phantom Decoy",
-    "string": "木制幻影诱饵法杖",
+    "string": "幻影诱饵法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000111|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16786,7 +16786,7 @@
   },
   {
     "original": "Daedric Staff of Black Swarm",
-    "string": "迪德拉黑色虫群法杖",
+    "string": "黑色虫群法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "07000112|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16795,7 +16795,7 @@
   },
   {
     "original": "Dreugh Staff of Black Swarm",
-    "string": "蟹灵黑色虫群法杖",
+    "string": "黑色虫群法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "07000113|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16804,7 +16804,7 @@
   },
   {
     "original": "Ebony Staff of Black Swarm",
-    "string": "黑檀黑色虫群法杖",
+    "string": "黑色虫群法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "07000114|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16813,7 +16813,7 @@
   },
   {
     "original": "Glass Staff of Black Swarm",
-    "string": "玻璃黑色虫群法杖",
+    "string": "黑色虫群法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "07000115|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16822,7 +16822,7 @@
   },
   {
     "original": "Silver Staff of Black Swarm",
-    "string": "银制黑色虫群法杖",
+    "string": "黑色虫群法杖-银制",
     "status": "TranslationComplete",
     "form_id": "07000116|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16831,7 +16831,7 @@
   },
   {
     "original": "Steel Staff of Black Swarm",
-    "string": "钢制黑色虫群法杖",
+    "string": "黑色虫群法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "07000117|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16840,7 +16840,7 @@
   },
   {
     "original": "Wooden Staff of Black Swarm",
-    "string": "木制黑色虫群法杖",
+    "string": "黑色虫群法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000118|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16849,7 +16849,7 @@
   },
   {
     "original": "Wooden Staff of Black Swarm",
-    "string": "木制黑色虫群法杖",
+    "string": "黑色虫群法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000119|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16858,7 +16858,7 @@
   },
   {
     "original": "Daedric Staff of Poison Seed",
-    "string": "迪德拉毒素种子法杖",
+    "string": "毒素种子法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "0700011A|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16867,7 +16867,7 @@
   },
   {
     "original": "Dreugh Staff of Poison Seed",
-    "string": "蟹灵毒素种子法杖",
+    "string": "毒素种子法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "0700011B|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16876,7 +16876,7 @@
   },
   {
     "original": "Ebony Staff of Poison Seed",
-    "string": "黑檀毒素种子法杖",
+    "string": "毒素种子法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "0700011C|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16885,7 +16885,7 @@
   },
   {
     "original": "Glass Staff of Poison Seed",
-    "string": "玻璃毒素种子法杖",
+    "string": "毒素种子法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "0700011D|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16894,7 +16894,7 @@
   },
   {
     "original": "Silver Staff of Poison Seed",
-    "string": "银制毒素种子法杖",
+    "string": "毒素种子法杖-银制",
     "status": "TranslationComplete",
     "form_id": "0700011E|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16903,7 +16903,7 @@
   },
   {
     "original": "Steel Staff of Poison Seed",
-    "string": "钢制毒素种子法杖",
+    "string": "毒素种子法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "0700011F|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16912,7 +16912,7 @@
   },
   {
     "original": "Wooden Staff of Poison Seed",
-    "string": "木制毒素种子法杖",
+    "string": "毒素种子法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000120|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16921,7 +16921,7 @@
   },
   {
     "original": "Wooden Staff of Poison Seed",
-    "string": "木制毒素种子法杖",
+    "string": "毒素种子法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000121|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16930,7 +16930,7 @@
   },
   {
     "original": "Daedric Staff of Sunlight",
-    "string": "迪德拉阳光法杖",
+    "string": "阳光法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "07000122|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16939,7 +16939,7 @@
   },
   {
     "original": "Dreugh Staff of Sunlight",
-    "string": "蟹灵阳光法杖",
+    "string": "阳光法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "07000123|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16948,7 +16948,7 @@
   },
   {
     "original": "Ebony Staff of Sunlight",
-    "string": "黑檀阳光法杖",
+    "string": "阳光法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "07000124|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16957,7 +16957,7 @@
   },
   {
     "original": "Glass Staff of Sunlight",
-    "string": "玻璃阳光法杖",
+    "string": "阳光法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "07000125|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16966,7 +16966,7 @@
   },
   {
     "original": "Silver Staff of Sunlight",
-    "string": "银制阳光法杖",
+    "string": "阳光法杖-银制",
     "status": "TranslationComplete",
     "form_id": "07000126|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16975,7 +16975,7 @@
   },
   {
     "original": "Steel Staff of Sunlight",
-    "string": "钢制阳光法杖",
+    "string": "阳光法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "07000127|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16984,7 +16984,7 @@
   },
   {
     "original": "Wooden Staff of Sunlight",
-    "string": "木制阳光法杖",
+    "string": "阳光法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000128|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16993,7 +16993,7 @@
   },
   {
     "original": "Wooden Staff of Sunlight",
-    "string": "木制阳光法杖",
+    "string": "阳光法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000129|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17002,7 +17002,7 @@
   },
   {
     "original": "Daedric Staff of Arcanic Healing",
-    "string": "迪德拉奥术治疗法杖",
+    "string": "奥术治疗法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "0700012A|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17011,7 +17011,7 @@
   },
   {
     "original": "Dreugh Staff of Arcanic Healing",
-    "string": "蟹灵奥术治疗法杖",
+    "string": "奥术治疗法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "0700012B|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17020,7 +17020,7 @@
   },
   {
     "original": "Ebony Staff of Arcanic Healing",
-    "string": "黑檀奥术治疗法杖",
+    "string": "奥术治疗法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "0700012C|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17029,7 +17029,7 @@
   },
   {
     "original": "Glass Staff of Arcanic Healing",
-    "string": "玻璃奥术治疗法杖",
+    "string": "奥术治疗法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "0700012D|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17038,7 +17038,7 @@
   },
   {
     "original": "Silver Staff of Arcanic Healing",
-    "string": "银制奥术治疗法杖",
+    "string": "奥术治疗法杖-银制",
     "status": "TranslationComplete",
     "form_id": "0700012E|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17047,7 +17047,7 @@
   },
   {
     "original": "Steel Staff of Arcanic Healing",
-    "string": "钢制奥术治疗法杖",
+    "string": "奥术治疗法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "0700012F|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17056,7 +17056,7 @@
   },
   {
     "original": "Wooden Staff of Arcanic Healing",
-    "string": "木制奥术治疗法杖",
+    "string": "奥术治疗法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000130|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17065,7 +17065,7 @@
   },
   {
     "original": "Wooden Staff of Arcanic Healing",
-    "string": "木制奥术治疗法杖",
+    "string": "奥术治疗法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000131|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17074,7 +17074,7 @@
   },
   {
     "original": "Daedric Staff of Divine Benediction",
-    "string": "迪德拉神圣祝福法杖",
+    "string": "圣灵祝福法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "07000132|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17083,7 +17083,7 @@
   },
   {
     "original": "Dreugh Staff of Divine Benediction",
-    "string": "蟹灵神圣祝福法杖",
+    "string": "圣灵祝福法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "07000133|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17092,7 +17092,7 @@
   },
   {
     "original": "Ebony Staff of Divine Benediction",
-    "string": "黑檀神圣祝福法杖",
+    "string": "圣灵祝福法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "07000134|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17101,7 +17101,7 @@
   },
   {
     "original": "Glass Staff of Divine Benediction",
-    "string": "玻璃神圣祝福法杖",
+    "string": "圣灵祝福法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "07000135|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17110,7 +17110,7 @@
   },
   {
     "original": "Silver Staff of Divine Benediction",
-    "string": "银制神圣祝福法杖",
+    "string": "圣灵祝福法杖-银制",
     "status": "TranslationComplete",
     "form_id": "07000136|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17119,7 +17119,7 @@
   },
   {
     "original": "Steel Staff of Divine Benediction",
-    "string": "钢制神圣祝福法杖",
+    "string": "圣灵祝福法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "07000137|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17128,7 +17128,7 @@
   },
   {
     "original": "Wooden Staff of Divine Benediction",
-    "string": "木制神圣祝福法杖",
+    "string": "圣灵祝福法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000138|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17137,7 +17137,7 @@
   },
   {
     "original": "Wooden Staff of Divine Benediction",
-    "string": "木制神圣祝福法杖",
+    "string": "圣灵祝福法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000139|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17146,7 +17146,7 @@
   },
   {
     "original": "Daedric Staff of Scaled Cocoon",
-    "string": "迪德拉鳞片虫茧法杖",
+    "string": "鳞片虫茧法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "0700013A|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17155,7 +17155,7 @@
   },
   {
     "original": "Dreugh Staff of Scaled Cocoon",
-    "string": "蟹灵鳞片虫茧法杖",
+    "string": "鳞片虫茧法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "0700013B|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17164,7 +17164,7 @@
   },
   {
     "original": "Ebony Staff of Scaled Cocoon",
-    "string": "黑檀鳞片虫茧法杖",
+    "string": "鳞片虫茧法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "0700013C|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17173,7 +17173,7 @@
   },
   {
     "original": "Glass Staff of Scaled Cocoon",
-    "string": "玻璃鳞片虫茧法杖",
+    "string": "鳞片虫茧法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "0700013D|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17182,7 +17182,7 @@
   },
   {
     "original": "Silver Staff of Scaled Cocoon",
-    "string": "银制鳞片虫茧法杖",
+    "string": "鳞片虫茧法杖-银制",
     "status": "TranslationComplete",
     "form_id": "0700013E|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17191,7 +17191,7 @@
   },
   {
     "original": "Steel Staff of Scaled Cocoon",
-    "string": "钢制鳞片虫茧法杖",
+    "string": "鳞片虫茧法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "0700013F|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17200,7 +17200,7 @@
   },
   {
     "original": "Wooden Staff of Scaled Cocoon",
-    "string": "木制鳞片虫茧法杖",
+    "string": "鳞片虫茧法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000140|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17209,7 +17209,7 @@
   },
   {
     "original": "Wooden Staff of Scaled Cocoon",
-    "string": "木制鳞片虫茧法杖",
+    "string": "鳞片虫茧法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000141|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17218,7 +17218,7 @@
   },
   {
     "original": "Daedric Staff of Wild Growth",
-    "string": "迪德拉疯狂生长法杖",
+    "string": "疯狂生长法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "07000142|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17227,7 +17227,7 @@
   },
   {
     "original": "Dreugh Staff of Wild Growth",
-    "string": "蟹灵疯狂生长法杖",
+    "string": "疯狂生长法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "07000143|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17236,7 +17236,7 @@
   },
   {
     "original": "Ebony Staff of Wild Growth",
-    "string": "黑檀疯狂生长法杖",
+    "string": "疯狂生长法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "07000144|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17245,7 +17245,7 @@
   },
   {
     "original": "Glass Staff of Wild Growth",
-    "string": "玻璃疯狂生长法杖",
+    "string": "疯狂生长法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "07000145|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17254,7 +17254,7 @@
   },
   {
     "original": "Silver Staff of Wild Growth",
-    "string": "银制疯狂生长法杖",
+    "string": "疯狂生长法杖-银制",
     "status": "TranslationComplete",
     "form_id": "07000146|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17263,7 +17263,7 @@
   },
   {
     "original": "Steel Staff of Wild Growth",
-    "string": "钢制疯狂生长法杖",
+    "string": "疯狂生长法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "07000147|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17272,7 +17272,7 @@
   },
   {
     "original": "Wooden Staff of Wild Growth",
-    "string": "木制疯狂生长法杖",
+    "string": "疯狂生长法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000148|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17281,7 +17281,7 @@
   },
   {
     "original": "Wooden Staff of Wild Growth",
-    "string": "木制疯狂生长法杖",
+    "string": "疯狂生长法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000149|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17290,7 +17290,7 @@
   },
   {
     "original": "Daedric Staff of Divine Aegis",
-    "string": "迪德拉神圣庇护法杖",
+    "string": "圣灵庇护法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "0700014A|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17299,7 +17299,7 @@
   },
   {
     "original": "Dreugh Staff of Divine Aegis",
-    "string": "蟹灵神圣庇护法杖",
+    "string": "圣灵庇护法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "0700014B|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17308,7 +17308,7 @@
   },
   {
     "original": "Ebony Staff of Divine Aegis",
-    "string": "黑檀神圣庇护法杖",
+    "string": "圣灵庇护法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "0700014C|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17317,7 +17317,7 @@
   },
   {
     "original": "Glass Staff of Divine Aegis",
-    "string": "玻璃神圣庇护法杖",
+    "string": "圣灵庇护法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "0700014D|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17326,7 +17326,7 @@
   },
   {
     "original": "Silver Staff of Divine Aegis",
-    "string": "银制神圣庇护法杖",
+    "string": "圣灵庇护法杖-银制",
     "status": "TranslationComplete",
     "form_id": "0700014E|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17335,7 +17335,7 @@
   },
   {
     "original": "Steel Staff of Divine Aegis",
-    "string": "钢制神圣庇护法杖",
+    "string": "圣灵庇护法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "0700014F|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17344,7 +17344,7 @@
   },
   {
     "original": "Wooden Staff of Divine Aegis",
-    "string": "木制神圣庇护法杖",
+    "string": "圣灵庇护法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000150|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17353,7 +17353,7 @@
   },
   {
     "original": "Wooden Staff of Divine Aegis",
-    "string": "木制神圣庇护法杖",
+    "string": "圣灵庇护法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000151|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17362,7 +17362,7 @@
   },
   {
     "original": "Daedric Staff of Heal Arcane",
-    "string": "迪德拉奥术治疗法杖",
+    "string": "奥术治疗法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "07000152|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17371,7 +17371,7 @@
   },
   {
     "original": "Dreugh Staff of Heal Arcane",
-    "string": "蟹灵奥术治疗法杖",
+    "string": "奥术治疗法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "07000153|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17380,7 +17380,7 @@
   },
   {
     "original": "Ebony Staff of Heal Arcane",
-    "string": "黑檀奥术治疗法杖",
+    "string": "奥术治疗法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "07000154|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17389,7 +17389,7 @@
   },
   {
     "original": "Glass Staff of Heal Arcane",
-    "string": "玻璃奥术治疗法杖",
+    "string": "奥术治疗法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "07000155|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17398,7 +17398,7 @@
   },
   {
     "original": "Silver Staff of Heal Arcane",
-    "string": "银制奥术治疗法杖",
+    "string": "奥术治疗法杖-银制",
     "status": "TranslationComplete",
     "form_id": "07000156|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17407,7 +17407,7 @@
   },
   {
     "original": "Steel Staff of Heal Arcane",
-    "string": "钢制奥术治疗法杖",
+    "string": "奥术治疗法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "07000157|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17416,7 +17416,7 @@
   },
   {
     "original": "Wooden Staff of Heal Arcane",
-    "string": "木制奥术治疗法杖",
+    "string": "奥术治疗法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000158|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17425,7 +17425,7 @@
   },
   {
     "original": "Wooden Staff of Heal Arcane",
-    "string": "木制奥术治疗法杖",
+    "string": "奥术治疗法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000159|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17434,7 +17434,7 @@
   },
   {
     "original": "Daedric Staff of Split Lifeforce",
-    "string": "迪德拉分裂生命力法杖",
+    "string": "分裂生命力法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "0700015A|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17443,7 +17443,7 @@
   },
   {
     "original": "Dreugh Staff of Split Lifeforce",
-    "string": "蟹灵分裂生命力法杖",
+    "string": "分裂生命力法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "0700015B|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17452,7 +17452,7 @@
   },
   {
     "original": "Ebony Staff of Split Lifeforce",
-    "string": "黑檀分裂生命力法杖",
+    "string": "分裂生命力法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "0700015C|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17461,7 +17461,7 @@
   },
   {
     "original": "Glass Staff of Split Lifeforce",
-    "string": "玻璃分裂生命力法杖",
+    "string": "分裂生命力法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "0700015D|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17470,7 +17470,7 @@
   },
   {
     "original": "Silver Staff of Split Lifeforce",
-    "string": "银制分裂生命力法杖",
+    "string": "分裂生命力法杖-银制",
     "status": "TranslationComplete",
     "form_id": "0700015E|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17479,7 +17479,7 @@
   },
   {
     "original": "Steel Staff of Split Lifeforce",
-    "string": "钢制分裂生命力法杖",
+    "string": "分裂生命力法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "0700015F|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17488,7 +17488,7 @@
   },
   {
     "original": "Wooden Staff of Split Lifeforce",
-    "string": "木制分裂生命力法杖",
+    "string": "分裂生命力法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000160|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17497,7 +17497,7 @@
   },
   {
     "original": "Wooden Staff of Split Lifeforce",
-    "string": "木制分裂生命力法杖",
+    "string": "分裂生命力法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000161|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17506,7 +17506,7 @@
   },
   {
     "original": "Daedric Staff of Webbed Cocoon",
-    "string": "迪德拉蛛网虫茧法杖",
+    "string": "蛛网虫茧法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "07000162|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17515,7 +17515,7 @@
   },
   {
     "original": "Dreugh Staff of Webbed Cocoon",
-    "string": "蟹灵蛛网虫茧法杖",
+    "string": "蛛网虫茧法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "07000163|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17524,7 +17524,7 @@
   },
   {
     "original": "Ebony Staff of Webbed Cocoon",
-    "string": "黑檀蛛网虫茧法杖",
+    "string": "蛛网虫茧法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "07000164|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17533,7 +17533,7 @@
   },
   {
     "original": "Glass Staff of Webbed Cocoon",
-    "string": "玻璃蛛网虫茧法杖",
+    "string": "蛛网虫茧法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "07000165|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17542,7 +17542,7 @@
   },
   {
     "original": "Silver Staff of Webbed Cocoon",
-    "string": "银制蛛网虫茧法杖",
+    "string": "蛛网虫茧法杖-银制",
     "status": "TranslationComplete",
     "form_id": "07000166|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17551,7 +17551,7 @@
   },
   {
     "original": "Steel Staff of Webbed Cocoon",
-    "string": "钢制蛛网虫茧法杖",
+    "string": "蛛网虫茧法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "07000167|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17560,7 +17560,7 @@
   },
   {
     "original": "Wooden Staff of Webbed Cocoon",
-    "string": "木制蛛网虫茧法杖",
+    "string": "蛛网虫茧法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000168|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17569,7 +17569,7 @@
   },
   {
     "original": "Wooden Staff of Webbed Cocoon",
-    "string": "木制蛛网虫茧法杖",
+    "string": "蛛网虫茧法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000169|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17578,7 +17578,7 @@
   },
   {
     "original": "Daedric Staff of Divine Guardian",
-    "string": "迪德拉神圣守护者法杖",
+    "string": "圣灵守护者法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "0700016A|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17587,7 +17587,7 @@
   },
   {
     "original": "Dreugh Staff of Divine Guardian",
-    "string": "蟹灵神圣守护者法杖",
+    "string": "圣灵守护者法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "0700016B|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17596,7 +17596,7 @@
   },
   {
     "original": "Ebony Staff of Divine Guardian",
-    "string": "黑檀神圣守护者法杖",
+    "string": "圣灵守护者法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "0700016C|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17605,7 +17605,7 @@
   },
   {
     "original": "Glass Staff of Divine Guardian",
-    "string": "玻璃神圣守护者法杖",
+    "string": "圣灵守护者法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "0700016D|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17614,7 +17614,7 @@
   },
   {
     "original": "Silver Staff of Divine Guardian",
-    "string": "银制神圣守护者法杖",
+    "string": "圣灵守护者法杖-银制",
     "status": "TranslationComplete",
     "form_id": "0700016E|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17623,7 +17623,7 @@
   },
   {
     "original": "Steel Staff of Divine Guardian",
-    "string": "钢制神圣守护者法杖",
+    "string": "圣灵守护者法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "0700016F|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17632,7 +17632,7 @@
   },
   {
     "original": "Wooden Staff of Divine Guardian",
-    "string": "木制神圣守护者法杖",
+    "string": "圣灵守护者法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000170|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17641,7 +17641,7 @@
   },
   {
     "original": "Wooden Staff of Divine Guardian",
-    "string": "木制神圣守护者法杖",
+    "string": "圣灵守护者法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000171|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17650,7 +17650,7 @@
   },
   {
     "original": "Daedric Staff of Exchange Lifeforce",
-    "string": "迪德拉交换生命力法杖",
+    "string": "交换生命力法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "07000172|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17659,7 +17659,7 @@
   },
   {
     "original": "Dreugh Staff of Exchange Lifeforce",
-    "string": "蟹灵交换生命力法杖",
+    "string": "交换生命力法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "07000173|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17668,7 +17668,7 @@
   },
   {
     "original": "Ebony Staff of Exchange Lifeforce",
-    "string": "黑檀交换生命力法杖",
+    "string": "交换生命力法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "07000174|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17677,7 +17677,7 @@
   },
   {
     "original": "Glass Staff of Exchange Lifeforce",
-    "string": "玻璃交换生命力法杖",
+    "string": "交换生命力法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "07000175|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17686,7 +17686,7 @@
   },
   {
     "original": "Silver Staff of Exchange Lifeforce",
-    "string": "银制交换生命力法杖",
+    "string": "交换生命力法杖-银制",
     "status": "TranslationComplete",
     "form_id": "07000176|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17695,7 +17695,7 @@
   },
   {
     "original": "Steel Staff of Exchange Lifeforce",
-    "string": "钢制交换生命力法杖",
+    "string": "交换生命力法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "07000177|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17704,7 +17704,7 @@
   },
   {
     "original": "Wooden Staff of Exchange Lifeforce",
-    "string": "木制交换生命力法杖",
+    "string": "交换生命力法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000178|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17713,7 +17713,7 @@
   },
   {
     "original": "Wooden Staff of Exchange Lifeforce",
-    "string": "木制交换生命力法杖",
+    "string": "交换生命力法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000179|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17722,7 +17722,7 @@
   },
   {
     "original": "Daedric Staff of Horrid Affliction",
-    "string": "迪德拉恐怖折磨法杖",
+    "string": "恐怖折磨法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "0700017A|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17731,7 +17731,7 @@
   },
   {
     "original": "Dreugh Staff of Horrid Affliction",
-    "string": "蟹灵恐怖折磨法杖",
+    "string": "恐怖折磨法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "0700017B|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17740,7 +17740,7 @@
   },
   {
     "original": "Ebony Staff of Horrid Affliction",
-    "string": "黑檀恐怖折磨法杖",
+    "string": "恐怖折磨法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "0700017C|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17749,7 +17749,7 @@
   },
   {
     "original": "Glass Staff of Horrid Affliction",
-    "string": "玻璃恐怖折磨法杖",
+    "string": "恐怖折磨法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "0700017D|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17758,7 +17758,7 @@
   },
   {
     "original": "Silver Staff of Horrid Affliction",
-    "string": "银制恐怖折磨法杖",
+    "string": "恐怖折磨法杖-银制",
     "status": "TranslationComplete",
     "form_id": "0700017E|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17767,7 +17767,7 @@
   },
   {
     "original": "Steel Staff of Horrid Affliction",
-    "string": "钢制恐怖折磨法杖",
+    "string": "恐怖折磨法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "0700017F|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17776,7 +17776,7 @@
   },
   {
     "original": "Wooden Staff of Horrid Affliction",
-    "string": "木制恐怖折磨法杖",
+    "string": "恐怖折磨法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000180|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17785,7 +17785,7 @@
   },
   {
     "original": "Wooden Staff of Horrid Affliction",
-    "string": "木制恐怖折磨法杖",
+    "string": "恐怖折磨法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000181|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17794,7 +17794,7 @@
   },
   {
     "original": "Daedric Staff of Poison Bolt",
-    "string": "迪德拉毒素箭法杖",
+    "string": "毒素箭法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "07000182|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17803,7 +17803,7 @@
   },
   {
     "original": "Dreugh Staff of Poison Bolt",
-    "string": "蟹灵毒素箭法杖",
+    "string": "毒素箭法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "07000183|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17812,7 +17812,7 @@
   },
   {
     "original": "Ebony Staff of Poison Bolt",
-    "string": "黑檀毒素箭法杖",
+    "string": "毒素箭法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "07000184|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17821,7 +17821,7 @@
   },
   {
     "original": "Glass Staff of Poison Bolt",
-    "string": "玻璃毒素箭法杖",
+    "string": "毒素箭法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "07000185|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17830,7 +17830,7 @@
   },
   {
     "original": "Silver Staff of Poison Bolt",
-    "string": "银制毒素箭法杖",
+    "string": "毒素箭法杖-银制",
     "status": "TranslationComplete",
     "form_id": "07000186|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17839,7 +17839,7 @@
   },
   {
     "original": "Steel Staff of Poison Bolt",
-    "string": "钢制毒素箭法杖",
+    "string": "毒素箭法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "07000187|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17848,7 +17848,7 @@
   },
   {
     "original": "Wooden Staff of Poison Bolt",
-    "string": "木制毒素箭法杖",
+    "string": "毒素箭法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000188|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17857,7 +17857,7 @@
   },
   {
     "original": "Wooden Staff of Poison Bolt",
-    "string": "木制毒素箭法杖",
+    "string": "毒素箭法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000189|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17866,7 +17866,7 @@
   },
   {
     "original": "Daedric Staff of Sunlight Wall",
-    "string": "迪德拉阳光墙法杖",
+    "string": "阳光墙法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "0700018A|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17875,7 +17875,7 @@
   },
   {
     "original": "Dreugh Staff of Sunlight Wall",
-    "string": "蟹灵阳光墙法杖",
+    "string": "阳光墙法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "0700018B|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17884,7 +17884,7 @@
   },
   {
     "original": "Ebony Staff of Sunlight Wall",
-    "string": "黑檀阳光墙法杖",
+    "string": "阳光墙法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "0700018C|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17893,7 +17893,7 @@
   },
   {
     "original": "Glass Staff of Sunlight Wall",
-    "string": "玻璃阳光墙法杖",
+    "string": "阳光墙法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "0700018D|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17902,7 +17902,7 @@
   },
   {
     "original": "Silver Staff of Sunlight Wall",
-    "string": "银制阳光墙法杖",
+    "string": "阳光墙法杖-银制",
     "status": "TranslationComplete",
     "form_id": "0700018E|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17911,7 +17911,7 @@
   },
   {
     "original": "Steel Staff of Sunlight Wall",
-    "string": "钢制阳光墙法杖",
+    "string": "阳光墙法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "0700018F|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17920,7 +17920,7 @@
   },
   {
     "original": "Wooden Staff of Sunlight Wall",
-    "string": "木制阳光墙法杖",
+    "string": "阳光墙法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000190|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17929,7 +17929,7 @@
   },
   {
     "original": "Wooden Staff of Sunlight Wall",
-    "string": "木制阳光墙法杖",
+    "string": "阳光墙法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000191|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17938,7 +17938,7 @@
   },
   {
     "original": "Daedric Staff of the Direwolf Familiar",
-    "string": "迪德拉恐狼使魔法杖",
+    "string": "恐狼使魔法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "07000192|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17947,7 +17947,7 @@
   },
   {
     "original": "Dreugh Staff of the Direwolf Familiar",
-    "string": "蟹灵恐狼使魔法杖",
+    "string": "恐狼使魔法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "07000193|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17956,7 +17956,7 @@
   },
   {
     "original": "Glass Staff of the Direwolf Familiar",
-    "string": "玻璃恐狼使魔法杖",
+    "string": "恐狼使魔法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "07000194|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17965,7 +17965,7 @@
   },
   {
     "original": "Silver Staff of the Direwolf Familiar",
-    "string": "银制恐狼使魔法杖",
+    "string": "恐狼使魔法杖-银制",
     "status": "TranslationComplete",
     "form_id": "07000195|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17974,7 +17974,7 @@
   },
   {
     "original": "Steel Staff of the Direwolf Familiar",
-    "string": "钢制恐狼使魔法杖",
+    "string": "恐狼使魔法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "07000196|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17983,7 +17983,7 @@
   },
   {
     "original": "Wooden Staff of the Direwolf Familiar",
-    "string": "木制恐狼使魔法杖",
+    "string": "恐狼使魔法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000197|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17992,7 +17992,7 @@
   },
   {
     "original": "Wooden Staff of the Direwolf Familiar",
-    "string": "木制恐狼使魔法杖",
+    "string": "恐狼使魔法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000198|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
