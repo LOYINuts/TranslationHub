@@ -22987,7 +22987,7 @@
   },
   {
     "original": "Daring Fingersmith",
-    "string": "大胆扒包贼",
+    "string": "大胆神偷",
     "status": "TranslationComplete",
     "form_id": "0614A23D|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -43048,7 +43048,7 @@
   },
   {
     "original": "Daedric Longbow of the Inferno",
-    "string": "迪德拉长弓-炼狱",
+    "string": "迪德拉长弓-地狱火",
     "status": "TranslationComplete",
     "form_id": "0656C27E|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -43345,7 +43345,7 @@
   },
   {
     "original": "Stalhrim Longbow of the Inferno",
-    "string": "魔冰长弓-炼狱",
+    "string": "魔冰长弓-地狱火",
     "status": "TranslationComplete",
     "form_id": "0656C2A8|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -43615,7 +43615,7 @@
   },
   {
     "original": "Ebony Longbow of the Inferno",
-    "string": "黑檀长弓-炼狱",
+    "string": "黑檀长弓-地狱火",
     "status": "TranslationComplete",
     "form_id": "0656C2D2|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -54037,7 +54037,7 @@
   },
   {
     "original": "Daring Fingersmith",
-    "string": "大胆扒包贼",
+    "string": "大胆神偷",
     "status": "TranslationComplete",
     "form_id": "0614A231|PathsOfEmpyrean.esp",
     "type": "PERK FULL",
@@ -54433,7 +54433,7 @@
   },
   {
     "original": "Daring Fingersmith",
-    "string": "大胆扒包贼",
+    "string": "大胆神偷",
     "status": "TranslationComplete",
     "form_id": "06177BE9|PathsOfEmpyrean.esp",
     "type": "PERK FULL",
@@ -63856,7 +63856,7 @@
   },
   {
     "original": "Daedric Spear of the Inferno",
-    "string": "迪德拉长矛-炼狱",
+    "string": "迪德拉长矛-地狱火",
     "status": "TranslationComplete",
     "form_id": "06000137|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -64234,7 +64234,7 @@
   },
   {
     "original": "Ebony Spear of the Inferno",
-    "string": "黑檀长矛-炼狱",
+    "string": "黑檀长矛-地狱火",
     "status": "TranslationComplete",
     "form_id": "06000161|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -64612,7 +64612,7 @@
   },
   {
     "original": "Stalhrim Spear of the Inferno",
-    "string": "魔冰长矛-炼狱",
+    "string": "魔冰长矛-地狱火",
     "status": "TranslationComplete",
     "form_id": "0600018B|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -80344,7 +80344,7 @@
   },
   {
     "original": "Daedric Spear of the Inferno",
-    "string": "迪德拉长矛-炼狱",
+    "string": "迪德拉长矛-地狱火",
     "status": "TranslationComplete",
     "form_id": "07000137|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -80722,7 +80722,7 @@
   },
   {
     "original": "Ebony Spear of the Inferno",
-    "string": "黑檀长矛-炼狱",
+    "string": "黑檀长矛-地狱火",
     "status": "TranslationComplete",
     "form_id": "07000161|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -81100,7 +81100,7 @@
   },
   {
     "original": "Stalhrim Spear of the Inferno",
-    "string": "魔冰长矛-炼狱",
+    "string": "魔冰长矛-地狱火",
     "status": "TranslationComplete",
     "form_id": "0700018B|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
