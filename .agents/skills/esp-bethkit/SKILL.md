@@ -31,6 +31,7 @@ description: Export, translate, and write back embedded strings in Skyrim ESP/ES
 - 构建：`build_esp_fomod(manifest, dsd_path, layout, write_xml, label, mirror=None)`，`layout` 为 `{插件: 暂存子目录}`，`mirror(folder, stage)` 复制静态树（missives 的 `interface/`）
 - 源 / CLI：`resolve_sources` / `live_entries`；`run_cli(PROJECT, build, label)`，带 `<dir>` 的 `cc_tweaks` 自 parse 后调 `dispatch`
 - manifest 两种：单归档 `archive`+`plugins`；多归档 `archives`+`required`/`optional`（见 `cc_tweaks`）
+- 同名插件有多份二进制用 `variants`（每项 `folder`/`stage`，多归档时加 `archive`），共用一套译文，见 `paths-of-empyrean` 的 Spears
 - 例外：`tools/build_veldun_ui_fomod.py`（tab/ini/DSD/tween 多文件）与 `tools/build_dialogue_esp.py`（独立对话流程）自建 FOMOD XML，不走 `fomod_io`
 
 ## DSD 译文库（`translations.dsd.json`）

@@ -15,6 +15,9 @@ manifest 支持两种归档布局：
 
   * 单归档：``archive`` + ``plugins``（``插件 -> 解压子目录``）
   * 多归档：``archives``（``键 -> 7z``）+ ``plugins``（``插件 -> {archive, folder}``）
+
+同名插件的多份二进制可用 ``variants`` 声明：每项含 ``archive`` / ``folder`` /
+``stage``，构建时共用同一套译文、分别写回并放入对应的暂存目录。
 """
 
 from __future__ import annotations
@@ -35,7 +38,6 @@ from esp_io import (
     dsd_accept_command,
     dsd_changed_command,
     dsd_check_command,
-    dsd_plugin,
     dsd_report,
     dsd_sync_command,
     extract_dsd_entries,
@@ -273,24 +275,72 @@ def _extract(seven: str, archive: str, dest: Path) -> None:
     )
 
 
-def resolve_sources(
+def _unpack_archives(
     manifest: dict, seven: str, extracted_root: Path
 ) -> dict[str, Path]:
-    """解包 manifest 的归档，返回 ``插件 -> 解压后的 ESP 路径``。"""
     if "archives" in manifest:
         group_dirs: dict[str, Path] = {}
         for key, archive in manifest["archives"].items():
             group_dirs[key] = extracted_root / key
             _extract(seven, archive, group_dirs[key])
-        return {
-            plugin: group_dirs[info["archive"]] / info.get("folder", "") / plugin
-            for plugin, info in manifest["plugins"].items()
-        }
+        return group_dirs
     base = extracted_root / "src"
     _extract(seven, manifest["archive"], base)
+    return {"": base}
+
+
+def _source_path(group_dirs: dict[str, Path], info: dict, plugin: str) -> Path:
+    archive = info.get("archive", "")
+    if archive not in group_dirs:
+        raise SystemExit(f"{plugin}: 未知归档键 {archive!r}")
+    return group_dirs[archive] / info.get("folder", "") / plugin
+
+
+def _sources_from_dirs(manifest: dict, group_dirs: dict[str, Path]) -> dict[str, Path]:
+    if "archives" in manifest:
+        return {
+            plugin: _source_path(group_dirs, info, plugin)
+            for plugin, info in manifest["plugins"].items()
+        }
+    base = group_dirs[""]
     return {
         plugin: base / folder / plugin for plugin, folder in manifest["plugins"].items()
     }
+
+
+def _variants_from_dirs(
+    manifest: dict, group_dirs: dict[str, Path]
+) -> dict[str, list[tuple[str, Path]]]:
+    variants: dict[str, list[tuple[str, Path]]] = {}
+    for plugin, specs in manifest.get("variants", {}).items():
+        targets: list[tuple[str, Path]] = []
+        for spec in specs:
+            stage = spec.get("stage")
+            if not isinstance(stage, str) or not stage:
+                raise SystemExit(f"{plugin}: variant 缺少 stage")
+            targets.append((stage, _source_path(group_dirs, spec, plugin)))
+        variants[plugin] = targets
+    return variants
+
+
+def _entries_by_source(
+    sources: dict[str, Path],
+    variants: dict[str, list[tuple[str, Path]]],
+) -> dict[Path, list[dict]]:
+    result: dict[Path, list[dict]] = {}
+    for plugin, source in sources.items():
+        targets = variants.get(plugin) or [("", source)]
+        for _, target in targets:
+            result[target] = extract_dsd_entries({plugin: target})
+    return result
+
+
+def resolve_sources(
+    manifest: dict, seven: str, extracted_root: Path
+) -> dict[str, Path]:
+    """解包 manifest 的归档，返回 ``插件 -> 解压后的 ESP 路径``。"""
+    group_dirs = _unpack_archives(manifest, seven, extracted_root)
+    return _sources_from_dirs(manifest, group_dirs)
 
 
 def live_entries(manifest: dict) -> list[dict]:
@@ -298,7 +348,11 @@ def live_entries(manifest: dict) -> list[dict]:
     seven = find_seven_zip()
     extracted_root = Path(tempfile.mkdtemp(prefix="fomod_src_"))
     try:
-        return extract_dsd_entries(resolve_sources(manifest, seven, extracted_root))
+        group_dirs = _unpack_archives(manifest, seven, extracted_root)
+        sources = _sources_from_dirs(manifest, group_dirs)
+        variants = _variants_from_dirs(manifest, group_dirs)
+        by_source = _entries_by_source(sources, variants)
+        return [entry for rows in by_source.values() for entry in rows]
     finally:
         shutil.rmtree(extracted_root, ignore_errors=True)
 
@@ -343,27 +397,32 @@ def build_esp_fomod(
     stage = work_dir / "stage"
     stage.mkdir()
     try:
-        sources = resolve_sources(manifest, seven, extracted_root)
-        live = extract_dsd_entries(sources)
+        group_dirs = _unpack_archives(manifest, seven, extracted_root)
+        sources = _sources_from_dirs(manifest, group_dirs)
+        variants = _variants_from_dirs(manifest, group_dirs)
+        entries_by_source = _entries_by_source(sources, variants)
+        live = [entry for rows in entries_by_source.values() for entry in rows]
         if not _check_ready(live, entries):
             return 1
 
         seen = matched = mismatch = expected = 0
         mirrored: set[str] = set()
         for plugin, folder in layout.items():
-            plugin_expected = sum(1 for entry in live if dsd_plugin(entry) == plugin)
-            expected += plugin_expected
-            result = write_translated_plugin(plugin, sources[plugin], out_dir, entries)
-            check_import_result(result, plugin_expected)
-            seen += result["seen"]
-            matched += result["matched"]
-            mismatch += result["mismatch"]
-            dst = stage / folder / plugin
-            dst.parent.mkdir(parents=True, exist_ok=True)
-            shutil.copy2(out_dir / plugin, dst)
-            if mirror and folder not in mirrored:
-                mirror(folder, stage)
-                mirrored.add(folder)
+            targets = variants.get(plugin) or [(folder, sources[plugin])]
+            for target_folder, source in targets:
+                plugin_expected = len(entries_by_source[source])
+                expected += plugin_expected
+                result = write_translated_plugin(plugin, source, out_dir, entries)
+                check_import_result(result, plugin_expected)
+                seen += result["seen"]
+                matched += result["matched"]
+                mismatch += result["mismatch"]
+                dst = stage / target_folder / plugin
+                dst.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(out_dir / plugin, dst)
+                if mirror and target_folder not in mirrored:
+                    mirror(target_folder, stage)
+                    mirrored.add(target_folder)
 
         log.info(
             "bethkit: seen=%d matched=%d mismatch=%d expected=%d",
