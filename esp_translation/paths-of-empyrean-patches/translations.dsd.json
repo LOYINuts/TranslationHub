@@ -61246,7 +61246,7 @@
   },
   {
     "original": "Bound Shield",
-    "string": "凝聚护盾",
+    "string": "凝聚盾牌",
     "status": "TranslationComplete",
     "form_id": "07DC48D9|PoE-Mysticism-Patch.esp",
     "type": "MGEF FULL",
@@ -61255,7 +61255,7 @@
   },
   {
     "original": "Summons a Bound Shield for <dur> seconds.",
-    "string": "召唤一面凝聚盾，持续 <dur> 秒。",
+    "string": "召唤一面凝聚盾牌，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "07DC48D9|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",

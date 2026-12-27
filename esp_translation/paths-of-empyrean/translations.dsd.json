@@ -3187,7 +3187,7 @@
   },
   {
     "original": "Bound Shield",
-    "string": "凝聚护盾",
+    "string": "凝聚盾牌",
     "status": "TranslationComplete",
     "form_id": "050106BA|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -3205,7 +3205,7 @@
   },
   {
     "original": "Bound Shield",
-    "string": "凝聚护盾",
+    "string": "凝聚盾牌",
     "status": "TranslationComplete",
     "form_id": "050106BB|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -20413,7 +20413,7 @@
   },
   {
     "original": "Bound Shield Bash Spell",
-    "string": "凝聚护盾盾击法术",
+    "string": "凝聚盾牌盾击法术",
     "status": "TranslationComplete",
     "form_id": "050106BF|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -27172,7 +27172,7 @@
   },
   {
     "original": "Scroll of Bound Shield",
-    "string": "凝聚护盾卷轴",
+    "string": "凝聚盾牌卷轴",
     "status": "TranslationComplete",
     "form_id": "053565D6|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -29620,7 +29620,7 @@
   },
   {
     "original": "Bound Shield",
-    "string": "凝聚护盾",
+    "string": "凝聚盾牌",
     "status": "TranslationComplete",
     "form_id": "050106B6|PathsOfEmpyrean.esp",
     "type": "ARMO FULL",
@@ -29629,7 +29629,7 @@
   },
   {
     "original": "Bound Shield",
-    "string": "凝聚护盾",
+    "string": "凝聚盾牌",
     "status": "TranslationComplete",
     "form_id": "050106B8|PathsOfEmpyrean.esp",
     "type": "ARMO FULL",
@@ -36514,7 +36514,7 @@
   },
   {
     "original": "Memorize: Scroll of Bound Shield",
-    "string": "记忆：凝聚护盾卷轴",
+    "string": "记忆：凝聚盾牌卷轴",
     "status": "TranslationComplete",
     "form_id": "062AB738|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -49510,7 +49510,7 @@
   },
   {
     "original": "Bound weapons and bound shields will banish summoned creatures and turn raised ones when attacking or bashing.",
-    "string": "凝聚武器和凝聚护盾在攻击或盾击时会放逐被召唤生物，并转化被复生生物。",
+    "string": "凝聚武器和凝聚盾牌在攻击或盾击时会放逐被召唤生物，并转化被复生生物。",
     "status": "TranslationComplete",
     "form_id": "000D799C|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -49528,7 +49528,7 @@
   },
   {
     "original": "Bound weapons and bound shields cast Soul Trap on targets when attacking or bashing.",
-    "string": "凝聚武器和凝聚护盾在攻击或盾击时会对目标施放摄魂陷阱。",
+    "string": "凝聚武器和凝聚盾牌在攻击或盾击时会对目标施放摄魂陷阱。",
     "status": "TranslationComplete",
     "form_id": "000D799E|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -50968,7 +50968,7 @@
   },
   {
     "original": "Bound weapons and bound shields absorb 10 Health, Magicka, and Stamina on every hit or bash.",
-    "string": "凝聚武器和凝聚护盾每次命中或盾击会吸收 10 点生命、魔力和耐力。",
+    "string": "凝聚武器和凝聚盾牌每次命中或盾击会吸收 10 点生命、魔力和耐力。",
     "status": "TranslationComplete",
     "form_id": "06000BCB|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -50986,7 +50986,7 @@
   },
   {
     "original": "Power attacking with a bound weapon or bashing with a bound shield sends out a wave of arcane energy that damages nearby foes and causes them to stagger.",
-    "string": "用凝聚武器发动强力攻击或用凝聚护盾盾击会释放一道奥术能量波，伤害附近敌人并使其踉跄。",
+    "string": "用凝聚武器发动强力攻击或用凝聚盾牌盾击会释放一道奥术能量波，伤害附近敌人并使其踉跄。",
     "status": "TranslationComplete",
     "form_id": "06000BCE|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
