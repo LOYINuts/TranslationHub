@@ -1,0 +1,693 @@
+{
+  "module_name": "Paths of Empyrean - Official Patch Hub - zh_CN",
+  "display_name": "Paths of Empyrean - Official Patch Hub - zh_CN",
+  "version": "1.8.1",
+  "nexus_id": "195614",
+  "description": "Paths of Empyrean 官方补丁中心简体中文 ESP 汉化。请先安装原版 Patch Hub，再按所安装的补丁选择对应汉化 ESP。",
+  "archive": "F:/games/MO2data/MYSSE/downloads/Paths of Empyrean Patches v1.8.1 195614 1.8.1 2026-12-12T15-24Z 587Rq1gUg.zip",
+  "output_fomod": "F:/archive/FOMOD/Paths of Empyrean - Official Patch Hub - zh_CN",
+  "plugins": {
+    "PoE - BFCO Compatibility.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/BFCO",
+    "PoE - Sacrilege.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/Sacrilege",
+    "PoE Dawnguard Arsenal.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/DawnguardArsenal",
+    "PoE Holy Templar Magic Patch.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/Holy Templar Magic",
+    "PoE MCO Patch.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/MCO_BFCO",
+    "PoE Rare Curios - Bolts Expanded Patch.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/Rare Curios - Bolts Expanded",
+    "PoE Saints n Seducers Bolts.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/SaintsandSeducersBolts",
+    "PoE-AetherialTomesPatch.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/Aetherial Tomes",
+    "PoE-Apocalypse-Patch.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/Apocalypse",
+    "PoE-ArcanumFixedPatch.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/Arcanum",
+    "PoE-Arclight-patch.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/Arclight",
+    "PoE-BFCO-Patch.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/MCO_BFCO/BFCO Patch",
+    "PoE-BeyondSkyrimBruma-Patch.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/BSBruma",
+    "PoE-CACO-Patch.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/CACO",
+    "PoE-CovenOfCrones-Patch.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/Coven of Crones",
+    "PoE-ElementalMasteryMagic.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/Elemental Mastery Magic",
+    "PoE-ExtendedCutSaintsAndSeducers-Patch.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/ExtendedCutSaintsandSeducers",
+    "PoE-Fate Cards Standalone-Patch.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/Fate Cards Standalone",
+    "PoE-FlamesofColdharbour-patch.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/Flames of Coldharbour",
+    "PoE-ForgottenMagicRedone-Patch.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/Forgotten Magic Redone",
+    "PoE-FullyHarvestHangingCarcasses-Patch.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/Fully Harvest Hanging Carcasses and Coin Purses",
+    "PoE-GodsAndWorship-Patch.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/GodsAndWorship",
+    "PoE-HeartOfTheReach-Patch.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/Heart of the Reach",
+    "PoE-HeavyArmory-Patch.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/HeavyArmory",
+    "PoE-Hunterborn-Patch.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/Hunterborn",
+    "PoE-Immersive Sounds Compendium.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/ImmersiveSoundsCompendium",
+    "PoE-InconsequentialIncantations-Patch.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/Inconsequential Incantations",
+    "PoE-Lunaris-patch.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/Lunaris",
+    "PoE-MMBatsandRats.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/MihailGiantBatsAndRats",
+    "PoE-MMBulette.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/MihailBulettes",
+    "PoE-MMCthuloid.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/MihailCthuluhoids",
+    "PoE-MMDaedroth.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/MihailDaedroths",
+    "PoE-MMDeadlandsXivilais.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/MihailDeadlandsXivilais",
+    "PoE-MMDraugrExpansion.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/MihailDraugrExpansion",
+    "PoE-MMDurzogs.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/MihailDurzogs",
+    "PoE-MMElementalGolems.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/MihailElementalGolems",
+    "PoE-MMFatLeech.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/MihailBloedzuigers",
+    "PoE-MMFleshAtronachs.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/MihailFleshAtronach",
+    "PoE-MMFogling.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/MihailFoglings",
+    "PoE-MMGargoylesandWerebats.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/MihailGargoylesAndWerebats",
+    "PoE-MMGhostsandSouls.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/MihailGhostsAndSouls",
+    "PoE-MMGhouls.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/MihailGhouls",
+    "PoE-MMGiantFamily.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/MihailFemaleGiantsandYounglings",
+    "PoE-MMGrahlsandFrostGiants.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/MihailGrahlsandFrostGiants",
+    "PoE-MMGryphonBear.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/MihailGryphonBear",
+    "PoE-MMHavocrelsandRuinachs.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/MihailHavocrelsandRuinachs",
+    "PoE-MMHiveGuardians.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/MihailHiveGuardians",
+    "PoE-MMHungers.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/MihailHungers",
+    "PoE-MMIceTitansandSeaGiants.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/MihailSeaGiantsIceTitans",
+    "PoE-MMIndrik.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/MihailIndriks",
+    "PoE-MMKagoutiandGuar.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/MihailKagoutisandGuars",
+    "PoE-MMMegalania.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/MihailMegalania",
+    "PoE-MMMimicsandOozes.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/MihailMimicOozes",
+    "PoE-MMMindFlayer.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/MihailMindflayers",
+    "PoE-MMMinotaurs.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/MihailMinotaurs",
+    "PoE-MMOgresandEttins.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/MihailOgresEttins",
+    "PoE-MMOwlBear.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/MihailOwlbears",
+    "PoE-MMSkeletalRevenants.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/MihailSkeletalRevenants",
+    "PoE-MMSkinnedHound.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/MihailZombieDogsSkinnedHounds",
+    "PoE-MMWamasu.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/MihailWamasu",
+    "PoE-MMWatcher.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/MihailWatchersVigilants",
+    "PoE-MMWillotheWisp.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/MihailWillOWispsAndSprites",
+    "PoE-MMWraithsandSpectres.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/MihailWraithsAndSpectres",
+    "PoE-MMZombies.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/MihailZombies",
+    "PoE-Miasma-Patch.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/Miasma",
+    "PoE-Mysticism-Patch.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/Mysticism",
+    "PoE-Natura-Patch.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/Natura",
+    "PoE-Necrom-patch.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/Necrom",
+    "PoE-Necrotic-patch.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/Necrotic",
+    "PoE-Pilgrim-Patch.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/Pilgrim",
+    "PoE-Sacrosanct Compatibility Patch.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/Sacrosanct",
+    "PoE-ShadowSpellPackage-Patch.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/Shadow Spell Package",
+    "PoE-SiegeAtIcemoth-Patch.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/Siege at Icemoth",
+    "PoE-SleepwalkingIntoANightmare-Patch.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/Sleepwalking Into A Nightmare",
+    "PoE-Stellaris-patch.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/Stellaris",
+    "PoE-StormCallingMagic2-Patch.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/Storm Calling Magic 2",
+    "PoE-USSEP-Patch.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/USSEP",
+    "PoE-Vulcano-patch.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/Vulcano",
+    "PoE-Wyrmstooth-Patch.esp": "PathsOfEmpyreanPATCHES_FOMODSetup/patches/Wyrmstooth"
+  },
+  "fomod_steps": [
+    {
+      "name": "补丁 / Patches",
+      "groups": [
+        {
+          "name": "战斗 / Combat",
+          "type": "SelectAtMostOne",
+          "plugins": [
+            {
+              "plugin": "PoE - BFCO Compatibility.esp",
+              "name": "MCO or BCFO",
+              "requires": [
+                "SCSI-ACTbfco-Main.esp"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "已验证创作 / Verified Creations",
+          "type": "SelectAny",
+          "plugins": [
+            {
+              "plugin": "PoE-CovenOfCrones-Patch.esp",
+              "name": "Coven of Crones",
+              "requires": [
+                "cronemod.esm"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "生物 / Creatures",
+          "type": "SelectAny",
+          "plugins": [
+            {
+              "plugin": "PoE-MMFatLeech.esp",
+              "name": "Bloedzuigers- Mihail Monsters and Animals",
+              "requires": [
+                "mihailfatleech.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-MMBulette.esp",
+              "name": "Bulettes- Mihail Monsters and Animals",
+              "requires": [
+                "mihailbulette.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-MMCthuloid.esp",
+              "name": "Cthulhoids- Mihail Monsters and Animals",
+              "requires": [
+                "mihailcthulhoid.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-MMDaedroth.esp",
+              "name": "Daedroths- Mihail Monsters and Animals",
+              "requires": [
+                "mihaildaedroth.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-MMDeadlandsXivilais.esp",
+              "name": "Deadlands Xivilais- Mihail Monsters and Animals",
+              "requires": [
+                "mihaildeadlandsxivilais.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-MMDraugrExpansion.esp",
+              "name": "Draugr Expansion- Mihail Monsters and Animals",
+              "requires": [
+                "mihaildraugrexpansion.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-MMDurzogs.esp",
+              "name": "Durzogs - Mihail Monsters and Animals",
+              "requires": [
+                "mihaildurzogs.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-MMElementalGolems.esp",
+              "name": "Elemental Golems- Mihail Monsters and Animals",
+              "requires": [
+                "mihailelementalgolems.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-MMGiantFamily.esp",
+              "name": "Female Giants and Younglings- Mihail Monsters and Animals",
+              "requires": [
+                "mihailgiantfamily.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-MMFleshAtronachs.esp",
+              "name": "Flesh Atronachs- Mihail Monsters and Animals",
+              "requires": [
+                "mihailfleshatronach.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-MMFogling.esp",
+              "name": "Foglings- Mihail Monsters and Animals",
+              "requires": [
+                "mihailfogling.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-MMGargoylesandWerebats.esp",
+              "name": "Gargoyles and Werebats- Mihail Monsters and Animals",
+              "requires": [
+                "mihailgargoylesandwerebats.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-MMGhostsandSouls.esp",
+              "name": "Ghosts and Souls- Mihail Monsters and Animals",
+              "requires": [
+                "mihailghostsandsouls.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-MMGhouls.esp",
+              "name": "Ghouls- Mihail Monsters and Animals",
+              "requires": [
+                "mihailghouls.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-MMBatsandRats.esp",
+              "name": "Giant Bats and Rats- Mihail Monsters and Animals",
+              "requires": [
+                "mihailbatsandrats.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-MMGrahlsandFrostGiants.esp",
+              "name": "Grahls and Frost Giants - Mihail Monsters and Animals",
+              "requires": [
+                "mihailgrahlsandfrostgiants.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-MMGryphonBear.esp",
+              "name": "Gryphon Bear- Mihail Monsters and Animals",
+              "requires": [
+                "mihailgryphonbear.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-MMHavocrelsandRuinachs.esp",
+              "name": "Havocrels and Ruinachs- Mihail Monsters and Animals",
+              "requires": [
+                "mihailhavocrelsandruinachs.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-MMHiveGuardians.esp",
+              "name": "Hive Guardians- Mihail Monsters and Animals",
+              "requires": [
+                "mihailhiveguardians.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-MMHungers.esp",
+              "name": "Hungers- Mihail Monsters and Animals",
+              "requires": [
+                "mihailhungers.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-MMIndrik.esp",
+              "name": "Indriks- Mihail Monsters and Animals",
+              "requires": [
+                "mihailindrik.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-MMKagoutiandGuar.esp",
+              "name": "Kagoutis and Guars- Mihail Monsters and Animals",
+              "requires": [
+                "mihailkagoutiandguar.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-MMMegalania.esp",
+              "name": "Megalania- Mihail Monsters and Animals",
+              "requires": [
+                "mihailmegalania.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-MMMimicsandOozes.esp",
+              "name": "Mimics and Oozes- Mihail Monsters and Animals",
+              "requires": [
+                "mihailmimicsandoozes.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-MMMindFlayer.esp",
+              "name": "Mind Flayers- Mihail Monsters and Animals",
+              "requires": [
+                "mihailmindflayer.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-MMMinotaurs.esp",
+              "name": "Minotaurs - Mihail Monsters and Animals",
+              "requires": [
+                "mihailminotaurs.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-MMOgresandEttins.esp",
+              "name": "Ogres and Ettins- Mihail Monsters and Animals",
+              "requires": [
+                "mihailogresandettins.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-MMOwlBear.esp",
+              "name": "Owlbears- Mihail Monsters and Animals",
+              "requires": [
+                "mihailowlbear.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-MMIceTitansandSeaGiants.esp",
+              "name": "Sea Giants and Ice Titans- Mihail Monsters and Animals",
+              "requires": [
+                "mihailicetitansandseagiants.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-MMSkeletalRevenants.esp",
+              "name": "Skeletal Revenants- Mihail Monsters and Animals",
+              "requires": [
+                "mihailskeletalrevenants.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-MMWamasu.esp",
+              "name": "Wamasu- Mihail Monsters and Animals",
+              "requires": [
+                "mihailwamasu.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-MMWatcher.esp",
+              "name": "Watchers and Vigilants- Mihail Monsters and Animals",
+              "requires": [
+                "mihailwatcher.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-MMWillotheWisp.esp",
+              "name": "Will-o-the-Wisps and Sprites- Mihail Monsters and Animals",
+              "requires": [
+                "mihailwillothewisp.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-MMWraithsandSpectres.esp",
+              "name": "Wraiths and Spectres - Mihail Monsters and Animals",
+              "requires": [
+                "mihailwraithsandspectres.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-MMZombies.esp",
+              "name": "Zombies- Mihail Monsters and Animals",
+              "requires": [
+                "mihailzombies.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-MMSkinnedHound.esp",
+              "name": "Zombie Dogs and Skinned Hounds- Mihail Monsters and Animals",
+              "requires": [
+                "mihailskinnedhound.esp"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "魔法与法术 / Magic and Spells",
+          "type": "SelectAny",
+          "plugins": [
+            {
+              "plugin": "PoE-AetherialTomesPatch.esp",
+              "name": "Aetherial Tomes",
+              "requires": [
+                "AetherialTomes.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-Apocalypse-Patch.esp",
+              "name": "Apocalypse",
+              "requires": [
+                "Apocalypse - Magic of Skyrim.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-ArcanumFixedPatch.esp",
+              "name": "Arcanum Fixed",
+              "requires": [
+                "Arcanum.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-Arclight-patch.esp",
+              "name": "Arclight",
+              "requires": [
+                "Arclight.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-ElementalMasteryMagic.esp",
+              "name": "Elemental Mastery Magic",
+              "requires": [
+                "KittySpellPack02.esl"
+              ]
+            },
+            {
+              "plugin": "PoE-FlamesofColdharbour-patch.esp",
+              "name": "Flames of Coldharbour",
+              "requires": [
+                "Flames of Coldharbour.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-ForgottenMagicRedone-Patch.esp",
+              "name": "Forgotten Magic Redone SE",
+              "requires": [
+                "ForgottenMagic_Redone.esp"
+              ]
+            },
+            {
+              "plugin": "PoE Holy Templar Magic Patch.esp",
+              "name": "Holy Templar Magic",
+              "requires": [
+                "Lightpower.esl"
+              ]
+            },
+            {
+              "plugin": "PoE-InconsequentialIncantations-Patch.esp",
+              "name": "Inconsequential Incantations - Minor Immersive Spells",
+              "requires": [
+                "Inconsequential_Incantations.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-Lunaris-patch.esp",
+              "name": "Lunaris",
+              "requires": [
+                "Lunaris.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-Mysticism-Patch.esp",
+              "name": "Mysticism",
+              "requires": [
+                "MysticismMagic.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-Natura-Patch.esp",
+              "name": "Natura",
+              "requires": [
+                "Natura.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-Necrom-patch.esp",
+              "name": "Necrom",
+              "requires": [
+                "Necrom.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-Necrotic-patch.esp",
+              "name": "Necrotic",
+              "requires": [
+                "Necrotic.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-ShadowSpellPackage-Patch.esp",
+              "name": "Shadow Spell Package",
+              "requires": [
+                "ShadowSpellPackage.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-Stellaris-patch.esp",
+              "name": "Stellaris",
+              "requires": [
+                "Stellaris.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-StormCallingMagic2-Patch.esp",
+              "name": "Storm Calling Magic 2",
+              "requires": [
+                "StormCalling.esl"
+              ]
+            },
+            {
+              "plugin": "PoE-Vulcano-patch.esp",
+              "name": "Vulcano",
+              "requires": [
+                "Vulcano.esp"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "其他 / Other",
+          "type": "SelectAny",
+          "plugins": [
+            {
+              "plugin": "PoE-BeyondSkyrimBruma-Patch.esp",
+              "name": "Beyond Skyrim - Bruma (2.0+)",
+              "requires": [
+                "BSHeartland.esm"
+              ]
+            },
+            {
+              "plugin": "PoE-CACO-Patch.esp",
+              "name": "Complete Alchemy and Cooking Overhaul (CACO)",
+              "requires": [
+                "Complete Alchemy & Cooking Overhaul.esp"
+              ]
+            },
+            {
+              "plugin": "PoE Dawnguard Arsenal.esp",
+              "name": "Dawnguard Arsenal SSE",
+              "requires": [
+                "DawnguardArsenal.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-Fate Cards Standalone-Patch.esp",
+              "name": "Fate Cards Standalone",
+              "requires": [
+                "Fate Cards Standalone.esm"
+              ]
+            },
+            {
+              "plugin": "PoE-FullyHarvestHangingCarcasses-Patch.esp",
+              "name": "Fully Harvest Hanging Carcasses and Coin Purses",
+              "requires": [
+                "Fully Harvest Hanging Carcasses.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-GodsAndWorship-Patch.esp",
+              "name": "Gods and Worship",
+              "requires": [
+                "GodsAndWorship.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-HeartOfTheReach-Patch.esp",
+              "name": "Heart of the Reach",
+              "requires": [
+                "HeartOfTheReach.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-HeavyArmory-Patch.esp",
+              "name": "Heavy Armory - New Weapons (6.4+)",
+              "requires": [
+                "PrvtI_HeavyArmory.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-Hunterborn-Patch.esp",
+              "name": "Hunterborn",
+              "requires": [
+                "Hunterborn.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-Immersive Sounds Compendium.esp",
+              "name": "Immersive Sounds Compendium",
+              "requires": [
+                "Immersive Sounds - Compendium.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-Miasma-Patch.esp",
+              "name": "Miasma",
+              "requires": [
+                "Miasma.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-Pilgrim-Patch.esp",
+              "name": "Pilgrim",
+              "requires": [
+                "Pilgrim.esp"
+              ]
+            },
+            {
+              "plugin": "PoE Rare Curios - Bolts Expanded Patch.esp",
+              "name": "Rare Curios - Bolts Expanded",
+              "requires": [
+                "RareCuriosBoltsExpanded.esp"
+              ]
+            },
+            {
+              "plugin": "PoE - Sacrilege.esp",
+              "name": "Sacrilege",
+              "requires": [
+                "Sacrilege - Minimalistic Vampires of Skyrim.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-Sacrosanct Compatibility Patch.esp",
+              "name": "Sacrosanct - Vampires of Skyrim",
+              "requires": [
+                "Sacrosanct - Vampires of Skyrim.esp"
+              ]
+            },
+            {
+              "plugin": "PoE Saints n Seducers Bolts.esp",
+              "name": "Saints and Seducers Bolts",
+              "requires": [
+                "MadnessBolts.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-SiegeAtIcemoth-Patch.esp",
+              "name": "Siege at Icemoth",
+              "requires": [
+                "Siege at Icemoth.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-ExtendedCutSaintsAndSeducers-Patch.esp",
+              "name": "Skyrim Extended Cut - Saints and Seducers",
+              "requires": [
+                "Skyrim Extended Cut - Saints and Seducers.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-SleepwalkingIntoANightmare-Patch.esp",
+              "name": "Sleepwalking Into A Nightmare",
+              "requires": [
+                "NightmarePlane.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-USSEP-Patch.esp",
+              "name": "Unofficial Skyrim Special Edition Patch (USSEP)",
+              "requires": [
+                "unofficial skyrim special edition patch.esp"
+              ]
+            },
+            {
+              "plugin": "PoE-Wyrmstooth-Patch.esp",
+              "name": "Wyrmstooth",
+              "requires": [
+                "Wyrmstooth.esp"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "额外兼容补丁 / Extra Patches",
+      "groups": [
+        {
+          "name": "额外兼容补丁 / Extra",
+          "type": "SelectAtMostOne",
+          "plugins": [
+            {
+              "plugin": "PoE MCO Patch.esp",
+              "name": "PoE MCO Patch",
+              "requires": [
+                "PathsOfEmpyrean.esp"
+              ],
+              "description_note": "官方包内附带的额外兼容补丁。"
+            },
+            {
+              "plugin": "PoE-BFCO-Patch.esp",
+              "name": "PoE-BFCO-Patch",
+              "requires": [
+                "PathsOfEmpyrean.esp"
+              ],
+              "description_note": "官方包内附带的额外兼容补丁。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

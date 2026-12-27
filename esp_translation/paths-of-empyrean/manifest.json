@@ -1,0 +1,381 @@
+{
+  "module_name": "Paths of Empyrean - zh_CN",
+  "display_name": "Paths of Empyrean - zh_CN",
+  "version": "2.0",
+  "nexus_id": "58656",
+  "description": "Paths of Empyrean 简体中文 ESP 汉化。请先安装原版模组，再用本汉化覆盖对应 ESP；可按原安装选项选择官方附加组件与创作俱乐部补丁。",
+  "archive": "F:/games/MO2data/MYSSE/downloads/Paths of Empyrean 1.9 58656 2.0 2026-12-27T08-51Z gbrZ4yT3K.zip",
+  "output_fomod": "F:/archive/FOMOD/Paths of Empyrean - Roleplay Perk Overhaul - zh_CN",
+  "plugins": {
+    "PathsOfEmpyrean.esp": "PathsOfEmpyrean_FOMODSetup/_Main",
+    "PoE-Addon-MissingShields.esp": "PathsOfEmpyrean_FOMODSetup/Addons/MissingShields",
+    "PoE-Addon-Spears.esp": "PathsOfEmpyrean_FOMODSetup/Addons/Spears/Main",
+    "PoE-CCAdvancedCrossbows-Patch.esp": "PathsOfEmpyrean_FOMODSetup/Patches/CCAdvancedCrossbows",
+    "PoE-CCAltArmorDaedricMail-Patch.esp": "PathsOfEmpyrean_FOMODSetup/Patches/CCAltArmorDaedricMail",
+    "PoE-CCAltArmorDaedricPlate-Patch.esp": "PathsOfEmpyrean_FOMODSetup/Patches/CCAltArmorDaedricPlate",
+    "PoE-CCAltArmorDragonplate-Patch.esp": "PathsOfEmpyrean_FOMODSetup/Patches/CCAltArmorDragonplate",
+    "PoE-CCAltArmorDragonscale-Patch.esp": "PathsOfEmpyrean_FOMODSetup/Patches/CCAltArmorDragonscale",
+    "PoE-CCAltArmorDwarven-Patch.esp": "PathsOfEmpyrean_FOMODSetup/Patches/CAltArmorDwarven",
+    "PoE-CCAltArmorDwarvenMail-Patch.esp": "PathsOfEmpyrean_FOMODSetup/Patches/CCAltArmorDwarvenMail",
+    "PoE-CCAltArmorEbony-Patch.esp": "PathsOfEmpyrean_FOMODSetup/Patches/CCAltArmorEbony",
+    "PoE-CCAltArmorElven-Patch.esp": "PathsOfEmpyrean_FOMODSetup/Patches/CAltArmorElven",
+    "PoE-CCAltArmorIron-Patch.esp": "PathsOfEmpyrean_FOMODSetup/Patches/CCAltArmorIron",
+    "PoE-CCAltArmorLeather-Patch.esp": "PathsOfEmpyrean_FOMODSetup/Patches/CCAltArmorLeather",
+    "PoE-CCAltArmorOrcish-Patch.esp": "PathsOfEmpyrean_FOMODSetup/Patches/CCAltArmorOrcish",
+    "PoE-CCAltArmorOrcishScaled-Patch.esp": "PathsOfEmpyrean_FOMODSetup/Patches/CCAltArmorOrcishScaled",
+    "PoE-CCAltArmorSilver-Patch.esp": "PathsOfEmpyrean_FOMODSetup/Patches/CCAltArmorSilver",
+    "PoE-CCAltArmorStalhrim-Patch.esp": "PathsOfEmpyrean_FOMODSetup/Patches/CCAltArmorStalhrim",
+    "PoE-CCAltArmorSteel-Patch.esp": "PathsOfEmpyrean_FOMODSetup/Patches/CCAltArmorSteel",
+    "PoE-CCArcaneAccessories-Patch.esp": "PathsOfEmpyrean_FOMODSetup/Patches/CCArcaneAccessories",
+    "PoE-CCCivilWarChampions-Patch.esp": "PathsOfEmpyrean_FOMODSetup/Patches/CCCivilWarChampions",
+    "PoE-CCCurios-Patch.esp": "PathsOfEmpyrean_FOMODSetup/Patches/CCCurios",
+    "PoE-CCDeadMansDread-Patch.esp": "PathsOfEmpyrean_FOMODSetup/Patches/CCDeadMansDread",
+    "PoE-CCDivineCrusader-Patch.esp": "PathsOfEmpyrean_FOMODSetup/Patches/CCDivineCrusader",
+    "PoE-CCExpandedCrossbowPack-Patch.esp": "PathsOfEmpyrean_FOMODSetup/Patches/CCExpandedCrossbowPack",
+    "PoE-CCFearsomeFists-Patch.esp": "PathsOfEmpyrean_FOMODSetup/Patches/CCFearsomeFists",
+    "PoE-CCFishing-Patch.esp": "PathsOfEmpyrean_FOMODSetup/Patches/CCFishing",
+    "PoE-CCForgottenSeasons-Patch.esp": "PathsOfEmpyrean_FOMODSetup/Patches/CCForgottenSeasons",
+    "PoE-CCGhostsOfTheTribunal-Patch.esp": "PathsOfEmpyrean_FOMODSetup/Patches/CCGhostsOfTheTribunal",
+    "PoE-CCLordsMail-Patch.esp": "PathsOfEmpyrean_FOMODSetup/Patches/CCLordsMail",
+    "PoE-CCNecroGrimoire-Patch.esp": "PathsOfEmpyrean_FOMODSetup/Patches/CCNecroGrimoire",
+    "PoE-CCNetchLeatherArmor-Patch.esp": "PathsOfEmpyrean_FOMODSetup/Patches/CCNetchLeatherArmor",
+    "PoE-CCPlagueOfTheDead-Patch.esp": "PathsOfEmpyrean_FOMODSetup/Patches/CCPlagueOfTheDead",
+    "PoE-CCRedguardElite-Patch.esp": "PathsOfEmpyrean_FOMODSetup/Patches/CCRedguardElite",
+    "PoE-CCSaintsAndSeducers-Patch.esp": "PathsOfEmpyrean_FOMODSetup/Patches/CCSaintsAndSeducers",
+    "PoE-CCSpellKnightArmor-Patch.esp": "PathsOfEmpyrean_FOMODSetup/Patches/CCSpellKnightArmor",
+    "PoE-CCSurvivalMode-Patch.esp": "PathsOfEmpyrean_FOMODSetup/Patches/CCSurvivalMode",
+    "PoE-CCTheCause-Patch.esp": "PathsOfEmpyrean_FOMODSetup/Patches/CCTheCause",
+    "PoE-CCVigilEnforcerArmor-Patch.esp": "PathsOfEmpyrean_FOMODSetup/Patches/CCVigilEnforcerArmor"
+  },
+  "variants": {
+    "PoE-Addon-Spears.esp": [
+      {
+        "folder": "PathsOfEmpyrean_FOMODSetup/Addons/Spears/Main",
+        "stage": "plugins/variant-0"
+      },
+      {
+        "folder": "PathsOfEmpyrean_FOMODSetup/Addons/Spears/OAR",
+        "stage": "plugins/variant-1"
+      }
+    ]
+  },
+  "fomod_steps": [
+    {
+      "name": "核心 / Core",
+      "groups": [
+        {
+          "name": "核心 / Core",
+          "type": "SelectAll",
+          "plugins": [
+            {
+              "plugin": "PathsOfEmpyrean.esp",
+              "name": "Paths of Empyrean",
+              "requires": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "官方附加组件 / Official Addons",
+      "groups": [
+        {
+          "name": "附加组件：长矛 / Addon - Spears",
+          "type": "SelectAtMostOne",
+          "plugins": [
+            {
+              "plugin": "PoE-Addon-Spears.esp",
+              "name": "Spears (OAR)",
+              "requires": [
+                "Skyrim.esm"
+              ],
+              "stage": "plugins/variant-1"
+            },
+            {
+              "plugin": "PoE-Addon-Spears.esp",
+              "name": "Spears (No OAR)",
+              "requires": [],
+              "stage": "plugins/variant-0"
+            }
+          ]
+        },
+        {
+          "name": "附加组件：缺失盾牌 / Addon - Missing Shields",
+          "type": "SelectAtMostOne",
+          "plugins": [
+            {
+              "plugin": "PoE-Addon-MissingShields.esp",
+              "name": "Missing Shields",
+              "requires": [
+                "Skyrim.esm"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "创作俱乐部补丁 / Patches - Creation Club",
+      "groups": [
+        {
+          "name": "创作俱乐部补丁 / Creation Club",
+          "type": "SelectAny",
+          "plugins": [
+            {
+              "plugin": "PoE-CCSurvivalMode-Patch.esp",
+              "name": "Survival Mode",
+              "requires": [
+                "ccqdrsse001-survivalmode.esl"
+              ]
+            },
+            {
+              "plugin": "PoE-CCFishing-Patch.esp",
+              "name": "Fishing",
+              "requires": [
+                "ccbgssse001-fish.esm"
+              ]
+            },
+            {
+              "plugin": "PoE-CCCurios-Patch.esp",
+              "name": "Curios",
+              "requires": [
+                "ccbgssse037-curios.esl"
+              ]
+            },
+            {
+              "plugin": "PoE-CCSaintsAndSeducers-Patch.esp",
+              "name": "Saints and Seducers",
+              "requires": [
+                "ccbgssse025-advdsgs.esm"
+              ]
+            },
+            {
+              "plugin": "PoE-CCAltArmorDaedricMail-Patch.esp",
+              "name": "Alternative Armors - Daedric Mail",
+              "requires": [
+                "ccbgssse051-ba_daedricmail.esl"
+              ]
+            },
+            {
+              "plugin": "PoE-CCAltArmorDaedricPlate-Patch.esp",
+              "name": "Alternative Armors - Daedric Plate",
+              "requires": [
+                "ccbgssse050-ba_daedric.esl"
+              ]
+            },
+            {
+              "plugin": "PoE-CCAltArmorDragonplate-Patch.esp",
+              "name": "Alternative Armors - Dragon Plate",
+              "requires": [
+                "ccbgssse059-ba_dragonplate.esl"
+              ]
+            },
+            {
+              "plugin": "PoE-CCAltArmorDragonscale-Patch.esp",
+              "name": "Alternative Armors - Dragonscale",
+              "requires": [
+                "ccbgssse060-ba_dragonscale.esl"
+              ]
+            },
+            {
+              "plugin": "PoE-CCAltArmorDwarvenMail-Patch.esp",
+              "name": "Alternative Armors - Dwarven Mail",
+              "requires": [
+                "ccbgssse062-ba_dwarvenmail.esl"
+              ]
+            },
+            {
+              "plugin": "PoE-CCAltArmorDwarven-Patch.esp",
+              "name": "Alternative Armors - Dwarven Plate",
+              "requires": [
+                "ccbgssse061-ba_dwarven.esl"
+              ]
+            },
+            {
+              "plugin": "PoE-CCAltArmorEbony-Patch.esp",
+              "name": "Alternative Armors - Ebony Plate",
+              "requires": [
+                "ccbgssse063-ba_ebony.esl"
+              ]
+            },
+            {
+              "plugin": "PoE-CCAltArmorElven-Patch.esp",
+              "name": "Alternative Armors - Elven Hunter",
+              "requires": [
+                "ccbgssse064-ba_elven.esl"
+              ]
+            },
+            {
+              "plugin": "PoE-CCAltArmorIron-Patch.esp",
+              "name": "Alternative Armors - Iron",
+              "requires": [
+                "ccbgssse052-ba_iron.esl"
+              ]
+            },
+            {
+              "plugin": "PoE-CCAltArmorLeather-Patch.esp",
+              "name": "Alternative Armors - Leather",
+              "requires": [
+                "ccbgssse053-ba_leather.esl"
+              ]
+            },
+            {
+              "plugin": "PoE-CCAltArmorOrcish-Patch.esp",
+              "name": "Alternative Armors - Orcish Plate",
+              "requires": [
+                "ccbgssse054-ba_orcish.esl"
+              ]
+            },
+            {
+              "plugin": "PoE-CCAltArmorOrcishScaled-Patch.esp",
+              "name": "Alternative Armors - Orcish Scaled",
+              "requires": [
+                "ccbgssse055-ba_orcishscaled.esl"
+              ]
+            },
+            {
+              "plugin": "PoE-CCAltArmorSilver-Patch.esp",
+              "name": "Alternative Armors - Silver",
+              "requires": [
+                "ccbgssse056-ba_silver.esl"
+              ]
+            },
+            {
+              "plugin": "PoE-CCAltArmorStalhrim-Patch.esp",
+              "name": "Alternative Armors - Stalhrim Fur",
+              "requires": [
+                "ccbgssse057-ba_stalhrim.esl"
+              ]
+            },
+            {
+              "plugin": "PoE-CCAltArmorSteel-Patch.esp",
+              "name": "Alternative Armors - Steel Solider",
+              "requires": [
+                "ccbgssse058-ba_steel.esl"
+              ]
+            },
+            {
+              "plugin": "PoE-CCAdvancedCrossbows-Patch.esp",
+              "name": "Advanced Crossbows",
+              "requires": [
+                "ccbgssse043-crosselv.esl"
+              ]
+            },
+            {
+              "plugin": "PoE-CCArcaneAccessories-Patch.esp",
+              "name": "Arcane Accessories",
+              "requires": [
+                "ccbgssse014-spellpack01.esl"
+              ]
+            },
+            {
+              "plugin": "PoE-CCTheCause-Patch.esp",
+              "name": "The Cause",
+              "requires": [
+                "ccbgssse067-daedinv.esm"
+              ]
+            },
+            {
+              "plugin": "PoE-CCCivilWarChampions-Patch.esp",
+              "name": "Civil War Champions",
+              "requires": [
+                "ccffbsse001-imperialdragon.esl"
+              ]
+            },
+            {
+              "plugin": "PoE-CCDeadMansDread-Patch.esp",
+              "name": "Dead Man's Dread",
+              "requires": [
+                "ccbgssse031-advcyrus.esm"
+              ]
+            },
+            {
+              "plugin": "PoE-CCDivineCrusader-Patch.esp",
+              "name": "Divine Crusader",
+              "requires": [
+                "ccmtysse001-knightsofthenine.esl"
+              ]
+            },
+            {
+              "plugin": "PoE-CCExpandedCrossbowPack-Patch.esp",
+              "name": "Expanded Crossbow Pack",
+              "requires": [
+                "ccffbsse002-crossbowpack.esl"
+              ]
+            },
+            {
+              "plugin": "PoE-CCFearsomeFists-Patch.esp",
+              "name": "Fearsome Fists",
+              "requires": [
+                "cccbhsse001-gaunt.esl"
+              ]
+            },
+            {
+              "plugin": "PoE-CCForgottenSeasons-Patch.esp",
+              "name": "Forgotten Seasons",
+              "requires": [
+                "cctwbsse001-puzzledungeon.esm"
+              ]
+            },
+            {
+              "plugin": "PoE-CCGhostsOfTheTribunal-Patch.esp",
+              "name": "Ghosts of the Tribunal",
+              "requires": [
+                "ccasvsse001-almsivi.esm"
+              ]
+            },
+            {
+              "plugin": "PoE-CCLordsMail-Patch.esp",
+              "name": "Lord's Mail",
+              "requires": [
+                "ccbgssse021-lordsmail.esl"
+              ]
+            },
+            {
+              "plugin": "PoE-CCNecroGrimoire-Patch.esp",
+              "name": "Necromantic Grimoire",
+              "requires": [
+                "ccvsvsse003-necroarts.esl"
+              ]
+            },
+            {
+              "plugin": "PoE-CCNetchLeatherArmor-Patch.esp",
+              "name": "Netch Leather Armor",
+              "requires": [
+                "ccbgssse041-netchleather.esl"
+              ]
+            },
+            {
+              "plugin": "PoE-CCPlagueOfTheDead-Patch.esp",
+              "name": "Plague of the Dead",
+              "requires": [
+                "ccbgssse003-zombies.esl"
+              ]
+            },
+            {
+              "plugin": "PoE-CCRedguardElite-Patch.esp",
+              "name": "Redguard Elite Armaments",
+              "requires": [
+                "ccedhsse003-redguard.esl"
+              ]
+            },
+            {
+              "plugin": "PoE-CCSpellKnightArmor-Patch.esp",
+              "name": "Spell Knight Armor",
+              "requires": [
+                "ccedhsse002-splkntset.esl"
+              ]
+            },
+            {
+              "plugin": "PoE-CCVigilEnforcerArmor-Patch.esp",
+              "name": "Vigil Enforcer Armor",
+              "requires": [
+                "ccmtysse002-ve.esl"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
