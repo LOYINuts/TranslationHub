@@ -22,6 +22,12 @@ import fomod_io
 ROOT = Path(__file__).resolve().parent.parent
 CORE_PLUGIN = "PathsOfEmpyrean.esp"
 
+# files/ 下这些 DESC 跟着对应补丁插件走，其余文件（含 SKSE/）跟着核心插件走。
+PATCH_FILES = {
+    "PoE-CCAdvancedCrossbows-Patch_DESC.ini": "PoE-CCAdvancedCrossbows-Patch.esp",
+    "PoE-CCExpandedCrossbowPack-Patch_DESC.ini": "PoE-CCExpandedCrossbowPack-Patch.esp",
+}
+
 
 def layout_for(manifest: dict) -> dict[str, str]:
     return {
@@ -96,34 +102,51 @@ def write_xml(stage: Path, manifest: dict) -> None:
 
 def make_mirror(project: Path, manifest: dict):
     interface = project / "interface"
-    if not interface.is_dir():
+    files = project / "files"
+    if not interface.is_dir() and not files.is_dir():
         return None
 
     core_folder = layout_for(manifest)[CORE_PLUGIN]
+    layout = layout_for(manifest)
 
     def mirror(folder: str, stage: Path) -> None:
-        if folder != core_folder:
-            return
         dest_root = stage / folder
-        for src in interface.rglob("*"):
+        if folder == core_folder and interface.is_dir():
+            for src in interface.rglob("*"):
+                if not src.is_file():
+                    continue
+                dest = dest_root / src.relative_to(project)
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(src, dest)
+            translations = dest_root / "interface" / "translations"
+            if translations.is_dir():
+                for text in translations.iterdir():
+                    for suffix, other_suffix in (
+                        ("_english.txt", "_chinese.txt"),
+                        ("_chinese.txt", "_english.txt"),
+                    ):
+                        if text.name.endswith(suffix):
+                            pair = text.with_name(
+                                text.name[: -len(suffix)] + other_suffix
+                            )
+                            if not pair.exists():
+                                shutil.copy2(text, pair)
+                            break
+        if not files.is_dir():
+            return
+        for src in files.rglob("*"):
             if not src.is_file():
                 continue
-            dest = dest_root / src.relative_to(project)
+            rel = src.relative_to(files).as_posix()
+            owner = PATCH_FILES.get(rel)
+            if owner is None:
+                if folder != core_folder:
+                    continue
+            elif layout.get(owner) != folder:
+                continue
+            dest = dest_root / rel
             dest.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(src, dest)
-        translations = dest_root / "interface" / "translations"
-        if not translations.is_dir():
-            return
-        for text in translations.iterdir():
-            for suffix, other_suffix in (
-                ("_english.txt", "_chinese.txt"),
-                ("_chinese.txt", "_english.txt"),
-            ):
-                if text.name.endswith(suffix):
-                    pair = text.with_name(text.name[: -len(suffix)] + other_suffix)
-                    if not pair.exists():
-                        shutil.copy2(text, pair)
-                    break
 
     return mirror
 

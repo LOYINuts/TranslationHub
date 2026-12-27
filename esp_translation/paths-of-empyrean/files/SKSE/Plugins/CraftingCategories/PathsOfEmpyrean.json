@@ -1,0 +1,146 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Exit-9B/CraftingCategories/main/docs/CraftingCategories.schema.json",
+  "sections": {
+    "$Traps": {
+	  "priority": 50,
+	  "keywords": [ "SF_K_Trap" ],
+      "icon": {
+        "source": "skyui/icons_item_psychosteve.swf",
+        "label": "misc_beartrap"
+      }
+    },
+	"$Automatons": {
+	  "priority": 60,
+	  "keywords": [ "IWP_K_DwarvenAutomaton" ],
+      "icon": {
+        "source": "skyui/icons_item_psychosteve.swf",
+        "label": "misc_dwarvenscrap"
+      }
+    },
+	"$SoulGems": {
+      "priority": 0,
+      "keywords": [
+        "VendorItemSoulGem"
+      ],
+      "icon": {
+        "source": "skyui/icons_item_psychosteve.swf",
+        "label": "misc_soulgem"
+      }
+    },
+	"$Research": {
+      "priority": 10,
+      "keywords": [
+        "PoE_K_ScrollScribeTemplate"
+      ],
+      "icon": {
+        "source": "skyui/icons_item_psychosteve.swf",
+        "label": "default_book"
+      }
+    },
+	"$Scrolls": {
+      "priority": 20,
+      "keywords": [
+        "VendorItemScroll"
+      ],
+      "icon": {
+        "source": "skyui/icons_item_psychosteve.swf",
+        "label": "default_scroll"
+      }
+    },
+	"$BooksPaper": {
+      "priority": 30,
+      "keywords": [
+        "VendorItemBook"
+      ],
+      "icon": {
+        "source": "skyui/icons_item_psychosteve.swf",
+        "label": "book_note"
+      }
+    },
+	"$Skeletons": {
+      "priority": 0,
+      "keywords": [
+        "PoE_K_CraftingSkeleton"
+      ],
+      "icon": {
+        "source": "skyui/icons_item_psychosteve.swf",
+        "label": "misc_remains"
+      }
+    }
+  },
+  "categories": {
+    "$Faction": {
+      "section": "$WEAPONS & ARMOR",
+      "keywords": [ 
+		"ArmorMaterialImperialHeavy",
+        "ArmorMaterialImperialLight",
+        "ArmorMaterialImperialStudded",
+        "WeapMaterialImperial",
+		"ArmorMaterialStormcloak",
+		"ArmorMaterialBearStormcloak",
+		"DLC1ArmorMaterialDawnguard",
+		"WAF_MaterialFaction",
+		"WAF_WeapMaterialFaction",
+		"WAF_WeapMaterialBlades",
+		"WAF_DLC1WeapMaterialDawnguard"
+		]
+    },
+	"$Silver": {
+      "section": "$WEAPONS & ARMOR",
+      "keywords": [ 
+		"WeapMaterialSilver",
+		"WAF_MaterialSilver"
+		]
+    },
+	"$Nordic": {
+      "section": "$WEAPONS & ARMOR",
+      "keywords": [
+        "DLC2ArmorMaterialNordicHeavy",
+        "DLC2ArmorMaterialNordicLight",
+        "DLC2WeaponMaterialNordic",
+		"WAF_MaterialNordic",
+		"WeapMaterialDraugr",
+		"WeapMaterialDraugrHoned",
+		"WAF_ArmorMaterialDraugr"
+      ]
+    },
+	"$Forsworn": {
+      "section": "$WEAPONS & ARMOR",
+      "keywords": [ 
+		"WAF_WeapMaterialForsworn",
+		"ArmorMaterialForsworn"
+		]
+    },
+	"$Falmer": {
+      "section": "$WEAPONS & ARMOR",
+      "keywords": [ 
+		"ArmorMaterialFalmer", 
+		"WeapMaterialFalmer", 
+		"WeapMaterialFalmerHoned",
+		"DLC1ArmorMaterialFalmerHardened",
+		"DLC1ArmorMaterielFalmerHeavy",
+		"DLC1ArmorMaterielFalmerHeavyOriginal"
+		]
+    },
+	"变化系": {
+      "section": "$Scrolls",
+      "keywords": [ "PoE_K_MagicSkillAlteration" ]
+    },
+	"召唤系": {
+      "section": "$Scrolls",
+      "keywords": [ "PoE_K_MagicSkillConjuration" ]
+    },
+	"毁灭系": {
+      "section": "$Scrolls",
+      "keywords": [ "PoE_K_MagicSkillDestruction" ]
+    },
+	"幻术系": {
+      "section": "$Scrolls",
+      "keywords": [ "PoE_K_MagicSkillIllusion" ]
+    },
+	"恢复系": {
+      "section": "$Scrolls",
+      "keywords": [ "PoE_K_MagicSkillRestoration" ]
+    },
+  }
+}

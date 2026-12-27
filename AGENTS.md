@@ -79,6 +79,8 @@ ESP 读写校验在 `tools/esp_io.py`，FOMOD 组装（解包→写回→暂存�
 （插件→解压子目录），部分打包另写 `translated`（插件→输出目录）；多归档用 `archives` +
 `required`/`optional`（见 `cc_tweaks`）；同名插件有多份二进制用 `variants`（每项
 `folder`/`stage`，可加 `archive`，共用一套译文，见 `paths-of-empyrean` 的 Spears）。
+非 ESP 文本由构建脚本的 `mirror` 拷进对应插件暂存目录：`interface/`、`files/` 下的
+`*_DESC.ini`、SKSE 插件 ini/json（见 `paths-of-empyrean`，CC 补丁 DESC 随各自补丁插件）。
 命令 `--check` / `--changed` / `--sync --yes` / `--accept-source` / `--build`；写回必须
 `inline_encoding="utf-8"`，保留原文尾部空白，空串/纯空白为缺译，译文等于原文视为保留英文（仅警告），
 `FACT`/`HDPT`/`CLAS` 不翻。产物先写暂存目录再 `pack_7z`/

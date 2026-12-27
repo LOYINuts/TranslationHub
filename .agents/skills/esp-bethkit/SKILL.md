@@ -29,6 +29,7 @@ description: Export, translate, and write back embedded strings in Skyrim ESP/ES
 
 - XML：`attr` / `type_required` / `type_dependency` / `render_plugin` / `render_group` / `config_xml` / `info_xml`（及 `write_*`）；`render_plugin(files=[(source, priority)] | None, flags=…)`
 - 构建：`build_esp_fomod(manifest, dsd_path, layout, write_xml, label, mirror=None)`，`layout` 为 `{插件: 暂存子目录}`，`mirror(folder, stage)` 复制静态树（missives 的 `interface/`）
+- 非 ESP 文本同样走 `mirror`：`paths-of-empyrean` 把 `interface/translations`、`files/*_DESC.ini`、SKSE 插件 ini/json 按插件分落到 `plugins/<nnn>/`（CC 补丁 DESC 随补丁插件）
 - 源 / CLI：`resolve_sources` / `live_entries`；`run_cli(PROJECT, build, label)`，带 `<dir>` 的 `cc_tweaks` 自 parse 后调 `dispatch`
 - manifest 两种：单归档 `archive`+`plugins`；多归档 `archives`+`required`/`optional`（见 `cc_tweaks`）
 - 同名插件有多份二进制用 `variants`（每项 `folder`/`stage`，多归档时加 `archive`），共用一套译文，见 `paths-of-empyrean` 的 Spears
