@@ -4780,7 +4780,7 @@
   },
   {
     "original": "Target takes <mag> points of shock damage per second to Health, and half that to Magicka.",
-    "string": "每秒对目标造成 <mag> 点闪电生命伤害，并对魔力造成一半伤害。",
+    "string": "每秒对目标的生命造成 <mag> 点闪电伤害，并对魔力造成一半伤害。",
     "status": "TranslationComplete",
     "form_id": "000D22FA|PoE-AetherialTomesPatch.esp",
     "type": "MGEF DNAM",
@@ -4888,7 +4888,7 @@
   },
   {
     "original": "For <dur> seconds, undead in melee range take <15> points sun damage per second.",
-    "string": "在 <dur> 秒内，近战范围内的亡灵每秒受到 <15> 点阳光伤害。",
+    "string": "在 <dur> 秒内，近战范围内的亡灵每秒受到 <15> 点太阳伤害。",
     "status": "TranslationComplete",
     "form_id": "02008A5C|PoE-AetherialTomesPatch.esp",
     "type": "MGEF DNAM",
@@ -8281,7 +8281,7 @@
   },
   {
     "original": "Summons a Dremora Churl for <dur> seconds. When killed, a Dremora Churl is summoned under control of the killer.",
-    "string": "召唤一名魔人仆役，持续 <dur> 秒。被击杀后，会召唤一名受击杀者控制的魔人仆役。",
+    "string": "召唤一名下民级魔人，持续 <dur> 秒。被击杀后，会召唤一名受击杀者控制的下民级魔人。",
     "status": "TranslationComplete",
     "form_id": "07012358|PoE-Apocalypse-Patch.esp",
     "type": "MGEF DNAM",
@@ -13276,7 +13276,7 @@
   },
   {
     "original": "Creatures and people up to level <mag> flee from combat for <dur> seconds.",
-    "string": "<mag>级以内的生物和人从战斗中逃跑<dur>秒。",
+    "string": "等级不超过<mag>的生物和人逃离战斗<dur>秒。",
     "status": "TranslationComplete",
     "form_id": "0515DEC5|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -14383,7 +14383,7 @@
   },
   {
     "original": "Magnetic Flux",
-    "string": "磁力流动",
+    "string": "磁力涌流",
     "status": "TranslationComplete",
     "form_id": "052FD2CD|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -14419,7 +14419,7 @@
   },
   {
     "original": "Magnetic Flux",
-    "string": "磁力流动",
+    "string": "磁力涌流",
     "status": "TranslationComplete",
     "form_id": "053209F1|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -14428,7 +14428,7 @@
   },
   {
     "original": "Magnetizes the target, causing them to take <15%> bonus shock damage for <dur> seconds. Whenever a unit with Flux is struck by another shock spell, nearby units take <4> damage and are afflicted with Flux.",
-    "string": "磁化目标，使其在 <dur> 秒内受到 <15%> 额外闪电伤害。每当带有 Flux 的单位被另一道闪电法术命中时，附近单位受到 <4> 点伤害并感染 Flux。",
+    "string": "磁化目标，使其在 <dur> 秒内受到 <15%> 额外闪电伤害。每当带有磁力涌流的单位被另一道闪电法术命中时，附近单位受到 <4> 点伤害并染上磁力涌流。",
     "status": "TranslationComplete",
     "form_id": "053209F1|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -14626,7 +14626,7 @@
   },
   {
     "original": "Heals the caster <mag> points.",
-    "string": "治疗施法者<mag>点。",
+    "string": "为施法者恢复 <mag> 点生命。",
     "status": "TranslationComplete",
     "form_id": "05349238|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -14815,7 +14815,7 @@
   },
   {
     "original": "A blast of cold that does <mag> points of damage per second to Health and Stamina.",
-    "string": "寒流对生命和耐力造成每秒<mag>点伤害。",
+    "string": "一股寒流，每秒对生命和耐力造成 <mag> 点伤害。",
     "status": "TranslationComplete",
     "form_id": "05376B72|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -14995,7 +14995,7 @@
   },
   {
     "original": "Magnetic Flux",
-    "string": "磁力流动",
+    "string": "磁力涌流",
     "status": "TranslationComplete",
     "form_id": "053B88B0|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -15148,7 +15148,7 @@
   },
   {
     "original": "A bolt of lightning that does <mag> points of shock damage to Health and half that to Magicka.",
-    "string": "一道闪电对目标造成 <mag> 点闪电伤害，并对魔力造成一半伤害。",
+    "string": "一道闪电，对生命造成 <mag> 点闪电伤害，并对魔力造成一半伤害。",
     "status": "TranslationComplete",
     "form_id": "053FA5EE|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -15427,7 +15427,7 @@
   },
   {
     "original": "A bolt of lightning that does <mag> points of shock damage to Health and half that to Magicka.",
-    "string": "一道闪电对目标造成 <mag> 点闪电伤害，并对魔力造成一半伤害。",
+    "string": "一道闪电，对生命造成 <mag> 点闪电伤害，并对魔力造成一半伤害。",
     "status": "TranslationComplete",
     "form_id": "054BFD90|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -16795,7 +16795,7 @@
   },
   {
     "original": "Your max health is reduced by <mag> .",
-    "string": "你的最大生命降低 <mag> 。",
+    "string": "你的最大生命降低 <mag>。",
     "status": "TranslationComplete",
     "form_id": "0565B4D9|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -17416,7 +17416,7 @@
   },
   {
     "original": "Heals the caster <mag> points.",
-    "string": "治疗施法者<mag>点。",
+    "string": "为施法者恢复 <mag> 点生命。",
     "status": "TranslationComplete",
     "form_id": "056D4D9F|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -19873,7 +19873,7 @@
   },
   {
     "original": "A blast of cold that does <mag> points of damage per second to Health and Stamina.",
-    "string": "寒流对生命和耐力造成每秒<mag>点伤害。",
+    "string": "一股寒流，每秒对生命和耐力造成 <mag> 点伤害。",
     "status": "TranslationComplete",
     "form_id": "058C0D56|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -21097,7 +21097,7 @@
   },
   {
     "original": "A bolt of lightning that does <mag> points of shock damage to Health and half that to Magicka.",
-    "string": "一道闪电对目标造成 <mag> 点闪电伤害，并对魔力造成一半伤害。",
+    "string": "一道闪电，对生命造成 <mag> 点闪电伤害，并对魔力造成一半伤害。",
     "status": "TranslationComplete",
     "form_id": "059A4D80|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -23374,7 +23374,7 @@
   },
   {
     "original": "Creatures and people up to level <mag> flee from combat for <dur> seconds.",
-    "string": "<mag>级以内的生物和人从战斗中逃跑<dur>秒。",
+    "string": "等级不超过<mag>的生物和人逃离战斗<dur>秒。",
     "status": "TranslationComplete",
     "form_id": "05AAC375|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -23671,7 +23671,7 @@
   },
   {
     "original": "Creatures and people up to level <mag> flee from combat for <dur> seconds.",
-    "string": "<mag>级以内的生物和人从战斗中逃跑<dur>秒。",
+    "string": "等级不超过<mag>的生物和人逃离战斗<dur>秒。",
     "status": "TranslationComplete",
     "form_id": "05ACA9B1|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -26200,7 +26200,7 @@
   },
   {
     "original": "Heals the caster <mag> points.",
-    "string": "治疗施法者<mag>点。",
+    "string": "为施法者恢复 <mag> 点生命。",
     "status": "TranslationComplete",
     "form_id": "05C0ECD4|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -26299,7 +26299,7 @@
   },
   {
     "original": "Heals the caster <mag> points.",
-    "string": "治疗施法者<mag>点。",
+    "string": "为施法者恢复 <mag> 点生命。",
     "status": "TranslationComplete",
     "form_id": "05C286E0|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -26371,7 +26371,7 @@
   },
   {
     "original": "Heals the caster <mag> points.",
-    "string": "治疗施法者<mag>点。",
+    "string": "为施法者恢复 <mag> 点生命。",
     "status": "TranslationComplete",
     "form_id": "05C2D808|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -27190,7 +27190,7 @@
   },
   {
     "original": "Heals the caster <mag> points.",
-    "string": "治疗施法者<mag>点。",
+    "string": "为施法者恢复 <mag> 点生命。",
     "status": "TranslationComplete",
     "form_id": "05C8452A|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -27271,7 +27271,7 @@
   },
   {
     "original": "Creatures and people up to level <mag> flee from combat for <dur> seconds.",
-    "string": "<mag>级以内的生物和人从战斗中逃跑<dur>秒。",
+    "string": "等级不超过<mag>的生物和人逃离战斗<dur>秒。",
     "status": "TranslationComplete",
     "form_id": "05CBC34B|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -27442,7 +27442,7 @@
   },
   {
     "original": "Reduces a random magical skill <(Alchemy, Alteration, Conjuration, Destruction, Enchanting, Illusion, Restoration)> from the target by <50> points for dur seconds. For each magical skill they have below <25>, they lose <mag> health per second for <dur> seconds.",
-    "string": "使目标随机一项魔法技能 <(Alchemy, Alteration, Conjuration, Destruction, Enchanting, Illusion, Restoration)> 降低 <50> 点，持续 dur 秒。其每有一项魔法技能低于 <25>，就会在 <dur> 秒内每秒失去 <mag> 点生命。",
+    "string": "使目标随机一项魔法技能 <(炼金、变化系、召唤系、毁灭系、附魔、幻术系、恢复系)> 降低 <50> 点，持续 <dur> 秒。其每有一项魔法技能低于 <25>，就会在 <dur> 秒内每秒失去 <mag> 点生命。",
     "status": "TranslationComplete",
     "form_id": "05CDAA1A|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -28990,7 +28990,7 @@
   },
   {
     "original": "A blast of cold that does <mag> points of damage per second to Health and Stamina.",
-    "string": "寒流对生命和耐力造成每秒<mag>点伤害。",
+    "string": "一股寒流，每秒对生命和耐力造成 <mag> 点伤害。",
     "status": "TranslationComplete",
     "form_id": "05DD83A8|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -29008,7 +29008,7 @@
   },
   {
     "original": "A blast of cold that does <mag> points of damage per second to Health and Stamina.",
-    "string": "寒流对生命和耐力造成每秒<mag>点伤害。",
+    "string": "一股寒流，每秒对生命和耐力造成 <mag> 点伤害。",
     "status": "TranslationComplete",
     "form_id": "05DD83A9|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -29026,7 +29026,7 @@
   },
   {
     "original": "A blast of cold that does <mag> points of damage per second to Health and Stamina.",
-    "string": "寒流对生命和耐力造成每秒<mag>点伤害。",
+    "string": "一股寒流，每秒对生命和耐力造成 <mag> 点伤害。",
     "status": "TranslationComplete",
     "form_id": "05DD83AA|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -29044,7 +29044,7 @@
   },
   {
     "original": "A blast of cold that does <mag> points of damage per second to Health and Stamina.",
-    "string": "寒流对生命和耐力造成每秒<mag>点伤害。",
+    "string": "一股寒流，每秒对生命和耐力造成 <mag> 点伤害。",
     "status": "TranslationComplete",
     "form_id": "05DD83AB|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -29062,7 +29062,7 @@
   },
   {
     "original": "A blast of cold that does <mag> points of damage per second to Health and Stamina.",
-    "string": "寒流对生命和耐力造成每秒<mag>点伤害。",
+    "string": "一股寒流，每秒对生命和耐力造成 <mag> 点伤害。",
     "status": "TranslationComplete",
     "form_id": "05DD83AC|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -29080,7 +29080,7 @@
   },
   {
     "original": "A blast of cold that does <mag> points of damage per second to Health and Stamina.",
-    "string": "寒流对生命和耐力造成每秒<mag>点伤害。",
+    "string": "一股寒流，每秒对生命和耐力造成 <mag> 点伤害。",
     "status": "TranslationComplete",
     "form_id": "05DD83AD|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -29251,7 +29251,7 @@
   },
   {
     "original": "Concentrate to summon bound swords that deal <6> physical damage per second and apply bound weapon perks in a 20 foot area around you. You gain another sword every <2> seconds, up to <6>.",
-    "string": "聚气以在你周围 20 英尺范围内召唤束缚剑，每秒造成 <6> 点物理伤害并施加束缚武器特技。每 <2> 秒获得一把额外的剑，最多 <6> 把。",
+    "string": "聚气以在你周围 20 英尺范围内召唤束缚剑，每秒造成 <6> 点物理伤害并施加束缚武器专长。每 <2> 秒获得一把额外的剑，最多 <6> 把。",
     "status": "TranslationComplete",
     "form_id": "05DF1978|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -29557,7 +29557,7 @@
   },
   {
     "original": "Summons a Putrid Imp for <dur> seconds wherever the caster is pointing. Its <Putrid Fire> deals <3> fire damage per second for <10> seconds. Whenever an enemy burning from <Putrid Fire> takes damage not from the Imp, its attacker loses <10> magicka and the target takes <10> fire damage.",
-    "string": "在施法者所指之处召唤一只腐败小鬼，持续 <dur> 秒。它的 <腐败火焰> 每秒造成 <3> 点火焰伤害，持续 <10> 秒。每当受到 <腐败火焰> 灼烧的敌人受到非来自该小鬼的伤害时，攻击者失去 <10> 点魔力，目标受到 <10> 点火焰伤害。",
+    "string": "在施法者所指之处召唤一只腐朽小鬼，持续 <dur> 秒。它的 <腐败火焰> 每秒造成 <3> 点火焰伤害，持续 <10> 秒。每当受到 <腐败火焰> 灼烧的敌人受到非来自该小鬼的伤害时，攻击者失去 <10> 点魔力，目标受到 <10> 点火焰伤害。",
     "status": "TranslationComplete",
     "form_id": "05E33860|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -29719,7 +29719,7 @@
   },
   {
     "original": "Its attacks burn units hit for <mag> magical damage for <dur> seconds. Forward power attacks throw the axe, striking enemies in front of you and applying bound weapon perks. Sheathe it to dispel.",
-    "string": "它的攻击会使命中的单位在 <dur> 秒内受到 <mag> 点魔法灼烧伤害。向前强力攻击会掷出斧头，击中你前方的敌人并施加束缚武器特技。收起武器可驱散。",
+    "string": "它的攻击会使命中的单位在 <dur> 秒内受到 <mag> 点魔法灼烧伤害。向前强力攻击会掷出斧头，击中你前方的敌人并施加束缚武器专长。收起武器可驱散。",
     "status": "TranslationComplete",
     "form_id": "05E47D06|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -30142,7 +30142,7 @@
   },
   {
     "original": "For <dur> seconds, opponents in melee range take <8> points fire damage per second. Targets on fire take extra damage.",
-    "string": "近战范围内的敌人每秒受到 <8>点伤害，持续<dur>秒。着火目标会受到额外伤害。",
+    "string": "在 <dur> 秒内，近战范围内的敌人每秒受到 <8> 点火焰伤害。着火的目标会受到额外伤害。",
     "status": "TranslationComplete",
     "form_id": "05E70653|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -30160,7 +30160,7 @@
   },
   {
     "original": "For <dur> seconds, opponents in melee range take <8> points fire damage per second. Targets on fire take extra damage.",
-    "string": "近战范围内的敌人每秒受到 <8>点伤害，持续<dur>秒。着火目标会受到额外伤害。",
+    "string": "在 <dur> 秒内，近战范围内的敌人每秒受到 <8> 点火焰伤害。着火的目标会受到额外伤害。",
     "status": "TranslationComplete",
     "form_id": "05E70658|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -30772,7 +30772,7 @@
   },
   {
     "original": "For <dur> seconds, opponents in melee range take <8> points fire damage per second. Targets on fire take extra damage.",
-    "string": "近战范围内的敌人每秒受到 <8>点伤害，持续<dur>秒。着火目标会受到额外伤害。",
+    "string": "在 <dur> 秒内，近战范围内的敌人每秒受到 <8> 点火焰伤害。着火的目标会受到额外伤害。",
     "status": "TranslationComplete",
     "form_id": "05EA323B|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -30817,7 +30817,7 @@
   },
   {
     "original": "An Incandescent Archon has been unleashed. It attacks enemies with a barrage of fireballs, with a chance to release a wave of fire as well. Every <5th> fireball sends out a minature sun instead.",
-    "string": "一只炽白执政官已被释放。它会以连串火球攻击敌人，并有几率同时释放火焰波。每第 <5th> 颗火球会改为释放一颗微型太阳。",
+    "string": "一只炽白阿尔孔已被释放。它会以连串火球攻击敌人，并有几率同时释放火焰波。每第 <5th> 颗火球会改为释放一颗微型太阳。",
     "status": "TranslationComplete",
     "form_id": "05EA3241|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -30835,7 +30835,7 @@
   },
   {
     "original": "Melds two allied atronachs of the same element, transforming them into either an <Incandescent Archon>, a <Brumal Archon>, or a <Tempestuous Archon> for <dur> seconds. You may only possess one Archon at a time.",
-    "string": "融合两个同元素的友方侍灵，将其转化为 <炽白阿尔孔>、<寒冬阿尔孔> 或 <狂烈阿尔孔> 之一，持续 <dur> 秒。你同一时间只能拥有一只执政官。",
+    "string": "融合两个同元素的友方侍灵，将其转化为 <炽白阿尔孔>、<寒冬阿尔孔> 或 <狂烈阿尔孔> 之一，持续 <dur> 秒。你同一时间只能拥有一只阿尔孔。",
     "status": "TranslationComplete",
     "form_id": "05EA3242|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -30925,7 +30925,7 @@
   },
   {
     "original": "A blast of cold that does <mag> points of damage per second to Health and Stamina.",
-    "string": "寒流对生命和耐力造成每秒<mag>点伤害。",
+    "string": "一股寒流，每秒对生命和耐力造成 <mag> 点伤害。",
     "status": "TranslationComplete",
     "form_id": "05EAD499|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -30943,7 +30943,7 @@
   },
   {
     "original": "A blast of cold that does <mag> points of damage per second to Health and Stamina.",
-    "string": "寒流对生命和耐力造成每秒<mag>点伤害。",
+    "string": "一股寒流，每秒对生命和耐力造成 <mag> 点伤害。",
     "status": "TranslationComplete",
     "form_id": "05EAD49A|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -30979,7 +30979,7 @@
   },
   {
     "original": "A Brumal Archon has been unleashed. In addition to being resiliant to damage, icicles spawn underneath nearby enemies and its power attacks leave behind blizzards that deal damage over time.",
-    "string": "一只寒冬执政官已被释放。除了对伤害具有抗性外，冰柱会在附近敌人脚下生成，其强力攻击还会留下造成持续伤害的暴风雪。",
+    "string": "一只寒冬阿尔孔已被释放。除了对伤害具有抗性外，冰柱会在附近敌人脚下生成，其强力攻击还会留下造成持续伤害的暴风雪。",
     "status": "TranslationComplete",
     "form_id": "05EB25C6|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -31015,7 +31015,7 @@
   },
   {
     "original": "A Tempestuous Archon has been unleashed. It attacks with a mix of powerful lightning spells and devastating physical strikes.",
-    "string": "一个暴烈执政官已被释放。它以强力的闪电法术和毁灭性的物理打击混合攻击。",
+    "string": "一个狂烈阿尔孔已被释放。它以强力的闪电法术和毁灭性的物理打击混合攻击。",
     "status": "TranslationComplete",
     "form_id": "05EB25D6|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -31060,7 +31060,7 @@
   },
   {
     "original": "A blast of cold that does <mag> points of damage per second to Health and Stamina.",
-    "string": "寒流对生命和耐力造成每秒<mag>点伤害。",
+    "string": "一股寒流，每秒对生命和耐力造成 <mag> 点伤害。",
     "status": "TranslationComplete",
     "form_id": "05EB25DB|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -31105,7 +31105,7 @@
   },
   {
     "original": "A blast of cold that does <mag> points of damage per second to Health and Stamina.",
-    "string": "寒流对生命和耐力造成每秒<mag>点伤害。",
+    "string": "一股寒流，每秒对生命和耐力造成 <mag> 点伤害。",
     "status": "TranslationComplete",
     "form_id": "05EB76FE|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -31213,7 +31213,7 @@
   },
   {
     "original": "The Aurora Archon protects you. You gain <mag>% magic resistance.",
-    "string": "极光执政官保护你。你获得 <mag>% 魔法抗性。",
+    "string": "极光阿尔孔保护你。你获得 <mag>% 魔法抗性。",
     "status": "TranslationComplete",
     "form_id": "05EC1953|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -31231,7 +31231,7 @@
   },
   {
     "original": "The Aurora Archon assaults you. You lose <mag>% magic resistance.",
-    "string": "极光执政官袭击你。你失去 <mag>% 魔法抗性。",
+    "string": "极光阿尔孔袭击你。你失去 <mag>% 魔法抗性。",
     "status": "TranslationComplete",
     "form_id": "05EC1954|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -31276,7 +31276,7 @@
   },
   {
     "original": "A Brumal Archon has been unleashed. In addition to being resiliant to damage, icicles spawn underneath nearby enemies and its power attacks leave behind blizzards that deal damage over time.",
-    "string": "一只寒冬执政官已被释放。除了对伤害具有抗性外，冰柱会在附近敌人脚下生成，其强力攻击还会留下造成持续伤害的暴风雪。",
+    "string": "一只寒冬阿尔孔已被释放。除了对伤害具有抗性外，冰柱会在附近敌人脚下生成，其强力攻击还会留下造成持续伤害的暴风雪。",
     "status": "TranslationComplete",
     "form_id": "05EC196D|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -32725,7 +32725,7 @@
   },
   {
     "original": "Absorb the essence of target corpse, granting you their racial abilities for <dur> seconds and disintegrating the body to ash. You may cast Essence Extraction on a summoned or undead unit to bestow this essence upon them for <dur> seconds.",
-    "string": "吸收目标尸体的精华，在 <dur> 秒内获得其种族能力，并将尸体分解为灰烬。你也可以对被召唤或亡灵单位施放 Essence Extraction，将该精华赋予它们，持续 <dur> 秒。",
+    "string": "吸收目标尸体的精华，在 <dur> 秒内获得其种族能力，并将尸体分解为灰烬。你也可以对被召唤或亡灵单位施放精华提取，将该精华赋予它们，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "05F59C5F|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -32860,7 +32860,7 @@
   },
   {
     "original": "Every third attack sends out a spinning projectile that deals <mag> magic damage per second and reduces armor and magic resistance for <dur> seconds, while applying bound weapon perks.",
-    "string": "每第三次攻击会射出一枚旋转投射物，每秒造成 <mag> 点魔法伤害，并在 <dur> 秒内降低护甲和魔法抗性，同时施加束缚武器特技。",
+    "string": "每第三次攻击会射出一枚旋转投射物，每秒造成 <mag> 点魔法伤害，并在 <dur> 秒内降低护甲和魔法抗性，同时施加束缚武器专长。",
     "status": "TranslationComplete",
     "form_id": "05F6E0FD|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -33355,7 +33355,7 @@
   },
   {
     "original": "Bend reality to conjure an endless stream of bound weapons. Concentrate to spawn portals around you and fire a barrage of bound weapons, dealing variable amounts of damage and applying bound weapon perks.",
-    "string": "扭曲现实，召唤无穷无尽的束缚武器。聚气在你周围生成传送门，并齐射束缚武器，造成随机的伤害并施加束缚武器特技。",
+    "string": "扭曲现实，召唤无穷无尽的束缚武器。聚气在你周围生成传送门，并齐射束缚武器，造成随机的伤害并施加束缚武器专长。",
     "status": "TranslationComplete",
     "form_id": "05FBF360|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -33517,7 +33517,7 @@
   },
   {
     "original": "Bend reality to rapidly conjure an endless stream of bound weapons. Concentrate to spawn portals around you and fire a barrage of bound weapons, dealing variable amounts of damage and applying bound weapon perks.",
-    "string": "扭曲现实，迅速召唤无穷无尽的束缚武器。聚气在你周围生成传送门，并齐射束缚武器，造成随机的伤害并施加束缚武器特技。",
+    "string": "扭曲现实，迅速召唤无穷无尽的束缚武器。聚气在你周围生成传送门，并齐射束缚武器，造成随机的伤害并施加束缚武器专长。",
     "status": "TranslationComplete",
     "form_id": "05FCE6EB|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -46810,7 +46810,7 @@
   },
   {
     "original": "Emperor Parasol Moss",
-    "string": "帝王伞苔",
+    "string": "御伞苔",
     "status": "TranslationComplete",
     "form_id": "0401FF64|PoE-CACO-Patch.esp",
     "type": "TREE FULL",
@@ -46819,7 +46819,7 @@
   },
   {
     "original": "Emperor Parasol Moss",
-    "string": "帝王伞苔",
+    "string": "御伞苔",
     "status": "TranslationComplete",
     "form_id": "0401FF65|PoE-CACO-Patch.esp",
     "type": "TREE FULL",
@@ -46828,7 +46828,7 @@
   },
   {
     "original": "Emperor Parasol Moss",
-    "string": "帝王伞苔",
+    "string": "御伞苔",
     "status": "TranslationComplete",
     "form_id": "0401FF66|PoE-CACO-Patch.esp",
     "type": "TREE FULL",
@@ -48403,7 +48403,7 @@
   },
   {
     "original": "NOTE: the priority of these perk entries DOES matter!\r\n\r\n101 - Scalpel label (prevent when sleeping/unconscious...must be dead)\r\n100 - Extract Blood (allow while sleeping/unconscious)\r\n53-50 Creature Bloods\r\n28 - Scalpel = Nord Heart/ blood\r\n27 - Scalpel = Khajiit Eyes / blood\r\n26 - Scalpel = Imperial Heart/ blood\r\n24 - Scalpel = Breton Heart/blood\r\n22 - Scalpel = Argonian Scales/blood\r\n21 - Scalpel = Redguard Heart / blood\r\n20 - Extractor = Redguard Blood\r\n19 - Extractor = Orc blood\r\n18 - Extractor = Nord blood\r\n17 - Extractor = Khajiit blood\r\n16 - Extractor = Imperial blood\r\n15 - Extractor = Dunmer heart/blood\r\n14 - Extractor = Breton blood\r\n13 - Extractor = Bosmer heart/blood\r\n12 - Extractor = Argonian blood\r\n11 - Extractor = Altmer heart/blood\r\n10 - Scalpel = Orc Liver\r\n9 - Scalpel = Elven Heart (Altmer/Bosmer/Dunmer)\r\n8 - Dagger = Hominid Flesh\r\n1-2 Adds \"Cancel\" option to vampire Feed menu after harvesting blood with extractor.",
-    "string": "注意：这些特技条目的优先级确实重要！\r\n\r\n101 - 手术刀标签（睡眠/昏迷时阻止……必须已死亡）\r\n100 - 提取血液（允许在睡眠/昏迷时）\r\n53-50 生物血液\r\n28 - 手术刀 = 诺德人心脏/血液\r\n27 - 手术刀 = 虎人眼睛/血液\r\n26 - 手术刀 = 帝国人心脏/血液\r\n24 - 手术刀 = 布莱顿人心脏/血液\r\n22 - 手术刀 = 亚龙人鳞片/血液\r\n21 - 手术刀 = 红卫人心脏/血液\r\n20 - 提取器 = 红卫人血液\r\n19 - 提取器 = 兽人血液\r\n18 - 提取器 = 诺德人血液\r\n17 - 提取器 = 虎人血液\r\n16 - 提取器 = 帝国人血液\r\n15 - 提取器 = 暗精灵心脏/血液\r\n14 - 提取器 = 布莱顿人血液\r\n13 - 提取器 = 木精灵心脏/血液\r\n12 - 提取器 = 亚龙人血液\r\n11 - 提取器 = 高精灵心脏/血液\r\n10 - 手术刀 = 兽人肝脏\r\n9 - 手术刀 = 精灵心脏（高精灵/木精灵/暗精灵）\r\n8 - 匕首 = 人形生物血肉\r\n1-2 在用提取器采集血液后，为吸血鬼进食菜单添加“取消”选项。",
+    "string": "注意：这些专长条目的优先级确实重要！\r\n\r\n101 - 手术刀标签（睡眠/昏迷时阻止……必须已死亡）\r\n100 - 提取血液（允许在睡眠/昏迷时）\r\n53-50 生物血液\r\n28 - 手术刀 = 诺德人心脏/血液\r\n27 - 手术刀 = 虎人眼睛/血液\r\n26 - 手术刀 = 帝国人心脏/血液\r\n24 - 手术刀 = 布莱顿人心脏/血液\r\n22 - 手术刀 = 亚龙人鳞片/血液\r\n21 - 手术刀 = 红卫人心脏/血液\r\n20 - 提取器 = 红卫人血液\r\n19 - 提取器 = 兽人血液\r\n18 - 提取器 = 诺德人血液\r\n17 - 提取器 = 虎人血液\r\n16 - 提取器 = 帝国人血液\r\n15 - 提取器 = 暗精灵心脏/血液\r\n14 - 提取器 = 布莱顿人血液\r\n13 - 提取器 = 木精灵心脏/血液\r\n12 - 提取器 = 亚龙人血液\r\n11 - 提取器 = 高精灵心脏/血液\r\n10 - 手术刀 = 兽人肝脏\r\n9 - 手术刀 = 精灵心脏（高精灵/木精灵/暗精灵）\r\n8 - 匕首 = 人形生物血肉\r\n1-2 在用提取器采集血液后，为吸血鬼进食菜单添加“取消”选项。",
     "status": "TranslationComplete",
     "form_id": "070F8C7A|PoE-CACO-Patch.esp",
     "type": "PERK DESC",
@@ -48466,7 +48466,7 @@
   },
   {
     "original": "handles penalties and bonuses for using mortar and pestles\r\n\r\n0 - penalty for not using tabletop alchemy lab, no perk\r\n1 - penalty for not using tabletop alchemy lab, with perk\r\n2 - bonus for having higher quality mortar & pestles",
-    "string": "处理使用研钵和研杵时的惩罚与加成\r\n\r\n0 - 未使用桌面炼金实验室的惩罚，无特技\r\n1 - 未使用桌面炼金实验室的惩罚，有特技\r\n2 - 拥有更高质量的研钵和研杵时的加成",
+    "string": "处理使用研钵和研杵时的惩罚与加成\r\n\r\n0 - 未使用桌面炼金实验室的惩罚，无专长\r\n1 - 未使用桌面炼金实验室的惩罚，有专长\r\n2 - 拥有更高质量的研钵和研杵时的加成",
     "status": "TranslationComplete",
     "form_id": "07237FDC|PoE-CACO-Patch.esp",
     "type": "PERK DESC",
@@ -52804,7 +52804,7 @@
   },
   {
     "original": "A bolt of lightning that does <mag> points of shock damage to Health and half that to Magicka.",
-    "string": "一道闪电对目标造成 <mag> 点闪电伤害，并对魔力造成一半伤害。",
+    "string": "一道闪电，对生命造成 <mag> 点闪电伤害，并对魔力造成一半伤害。",
     "status": "TranslationComplete",
     "form_id": "0001CEA8|PoE-Immersive Sounds Compendium.esp",
     "type": "MGEF DNAM",
@@ -53146,7 +53146,7 @@
   },
   {
     "original": "Summons a Frost Atronach permanently.",
-    "string": "召唤一个永久的冰霜侍灵",
+    "string": "召唤一个永久的冰霜侍灵。",
     "status": "TranslationComplete",
     "form_id": "0007E5D3|PoE-Immersive Sounds Compendium.esp",
     "type": "MGEF DNAM",
@@ -53317,7 +53317,7 @@
   },
   {
     "original": "Target takes <mag> points of shock damage per second to Health, and half that to Magicka.",
-    "string": "每秒对目标造成 <mag> 点闪电生命伤害，并对魔力造成一半伤害。",
+    "string": "每秒对目标的生命造成 <mag> 点闪电伤害，并对魔力造成一半伤害。",
     "status": "TranslationComplete",
     "form_id": "000D22FA|PoE-Immersive Sounds Compendium.esp",
     "type": "MGEF DNAM",
@@ -58042,7 +58042,7 @@
   },
   {
     "original": "A blast of cold that does <mag> points of damage per second to Health and Stamina.",
-    "string": "寒流对生命和耐力造成每秒<mag>点伤害。",
+    "string": "一股寒流，每秒对生命和耐力造成 <mag> 点伤害。",
     "status": "TranslationComplete",
     "form_id": "00013CAA|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -58195,7 +58195,7 @@
   },
   {
     "original": "Heals the caster <mag> points per second.",
-    "string": "每秒治疗施法者<mag>点。",
+    "string": "每秒为施法者恢复 <mag> 点生命。",
     "status": "TranslationComplete",
     "form_id": "0001CEA4|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -58249,7 +58249,7 @@
   },
   {
     "original": "A bolt of lightning that does <mag> points of shock damage to Health and half that to Magicka.",
-    "string": "一道闪电对目标造成 <mag> 点闪电伤害，并对魔力造成一半伤害。",
+    "string": "一道闪电，对生命造成 <mag> 点闪电伤害，并对魔力造成一半伤害。",
     "status": "TranslationComplete",
     "form_id": "0001CEA8|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -58987,7 +58987,7 @@
   },
   {
     "original": "Summons a Frost Atronach permanently.",
-    "string": "召唤一个永久的冰霜侍灵",
+    "string": "召唤一个永久的冰霜侍灵。",
     "status": "TranslationComplete",
     "form_id": "0007E5D3|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -59446,7 +59446,7 @@
   },
   {
     "original": "Target takes <mag> points of shock damage per second to Health, and half that to Magicka.",
-    "string": "每秒对目标造成 <mag> 点闪电生命伤害，并对魔力造成一半伤害。",
+    "string": "每秒对目标的生命造成 <mag> 点闪电伤害，并对魔力造成一半伤害。",
     "status": "TranslationComplete",
     "form_id": "000D22FA|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -59581,7 +59581,7 @@
   },
   {
     "original": "A blast of cold that does <mag> points of damage per second to Health and Stamina.",
-    "string": "寒流对生命和耐力造成每秒<mag>点伤害。",
+    "string": "一股寒流，每秒对生命和耐力造成 <mag> 点伤害。",
     "status": "TranslationComplete",
     "form_id": "0010CBDE|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -59734,7 +59734,7 @@
   },
   {
     "original": "Summons a Boneman Archer from the Soul Cairn for <dur> seconds wherever the caster is pointing.",
-    "string": "在施法者指定的位置从灵魂石冢召唤一个骸骨仆从弓手，持续<dur>秒。",
+    "string": "在施法者指定的位置从灵魂石冢召唤一个骸骨仆从弓手，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "020045BC|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -59752,7 +59752,7 @@
   },
   {
     "original": "For <dur> seconds, undead in melee range take <15> points sun damage per second.",
-    "string": "在 <dur> 秒内，近战范围内的亡灵每秒受到 <15> 点阳光伤害。",
+    "string": "在 <dur> 秒内，近战范围内的亡灵每秒受到 <15> 点太阳伤害。",
     "status": "TranslationComplete",
     "form_id": "02008A5C|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -59950,7 +59950,7 @@
   },
   {
     "original": "Summons a Winged Twilight for <dur> seconds that wields storm magic and attacks with a powerful shriek. Summons help from her sisters when injured.",
-    "string": "召唤一只翼暮魔，持续 <dur> 秒，它使用风暴魔法并用强力尖啸攻击。受伤时会召唤姐妹协助。",
+    "string": "召唤一只曙暮翼魔，持续 <dur> 秒，它使用风暴魔法并用强力尖啸攻击。受伤时会召唤姐妹协助。",
     "status": "TranslationComplete",
     "form_id": "050617EC|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -60058,7 +60058,7 @@
   },
   {
     "original": "Cast on a nearby surface, it explodes for <mag> points of sun damage when undead enemies come near and sets them on fire.",
-    "string": "对着附近表面施放，亡灵敌人靠近时会爆炸，造成 <mag> 点阳光伤害并点燃它们。",
+    "string": "对着附近表面施放，亡灵敌人靠近时会爆炸，造成 <mag> 点太阳伤害并点燃它们。",
     "status": "TranslationComplete",
     "form_id": "0513B5ED|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -60103,7 +60103,7 @@
   },
   {
     "original": "For <dur> seconds, your poison and disease spells ignore all resistances and can affect any type of enemy; Cocoon spells can be used on any type of corpse.",
-    "string": "在 <dur> 秒内，你的毒素和疾病法术无视所有抗性，可影响任何类型的敌人；茧法术可用于任何类型的尸体。",
+    "string": "在 <dur> 秒内，你的毒素和疾病法术无视所有抗性，可影响任何类型的敌人；虫茧法术可用于任何类型的尸体。",
     "status": "TranslationComplete",
     "form_id": "0514A935|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -60130,7 +60130,7 @@
   },
   {
     "original": "Summon a blazing miniature sun for <dur> seconds that turns night into day and burns nearby undead for <mag> damage per second.",
-    "string": "召唤一个炽热的小型太阳，持续 <dur> 秒，将夜晚变为白昼，并每秒灼烧附近亡灵 <mag> 点伤害。",
+    "string": "召唤一轮炽烈的小型太阳，持续<dur>秒，将夜晚化为白昼，并对附近亡灵每秒造成<mag>点伤害。",
     "status": "TranslationComplete",
     "form_id": "0515EDA4|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -60148,7 +60148,7 @@
   },
   {
     "original": "<mag> sun damage per second.",
-    "string": "每秒 <mag> 点阳光伤害。",
+    "string": "每秒 <mag> 点太阳伤害。",
     "status": "TranslationComplete",
     "form_id": "0515EDA9|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -60202,7 +60202,7 @@
   },
   {
     "original": "Fills the area around the caster with toxic gas that deals <mag> poison damage per second. Lasts <dur> seconds.",
-    "string": "用毒气充满施法者周围区域，每秒造成 <mag> 点毒素伤害。持续 <dur> 秒。",
+    "string": "用毒气充满施法者周围区域，每秒造成<mag>点毒素伤害。持续<dur>秒。",
     "status": "TranslationComplete",
     "form_id": "051B6E77|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -60220,7 +60220,7 @@
   },
   {
     "original": "Channel a gout of dragon fire that deals <mag> fire damage per second. Targets on fire take extra damage.",
-    "string": "引导一股龙息，每秒造成 <mag> 点火焰伤害。着火的目标会受到额外伤害。",
+    "string": "引导一股龙焰，每秒造成 <mag> 点火焰伤害。着火的目标会受到额外伤害。",
     "status": "TranslationComplete",
     "form_id": "051EEA79|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -65359,7 +65359,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nConjure Wolf Familiar",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n召唤狼之使魔",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n召唤狼使魔",
     "status": "TranslationComplete",
     "form_id": "0009E2AB|PoE-Mysticism-Patch.esp",
     "type": "BOOK DESC",
@@ -72361,7 +72361,7 @@
   },
   {
     "original": "The School of Conjuration governs raising the dead and summoning creations from Oblivion. This skill makes it easier to cast these spells as well as Soul Trap and bindings. ",
-    "string": "召唤学派能够复活死者并召唤湮灭造物。该技能能够更容易地施放摄魂陷阱和凝聚武器之类的法术。 ",
+    "string": "召唤系掌管复活死者以及从湮灭召唤造物。提升此技能可更容易施放这些法术，以及摄魂陷阱和凝聚武器。 ",
     "status": "TranslationComplete",
     "form_id": "00000459|PoE-Pilgrim-Patch.esp",
     "type": "AVIF DESC",
@@ -72379,7 +72379,7 @@
   },
   {
     "original": "The School of Restoration involves control over life forces. This skill makes it easier to cast spells like Healing, Turn Undead, and magical Wards.",
-    "string": "恢复学派涉及对生命力量的控制。该技能能够更容易地施放诸如治疗、驱赶亡灵和魔法结界之类的法术。",
+    "string": "恢复系涉及对生命力量的控制。提升此技能可更容易施放治疗术、驱赶亡灵和魔法结界等法术。",
     "status": "TranslationComplete",
     "form_id": "0000045C|PoE-Pilgrim-Patch.esp",
     "type": "AVIF DESC",

@@ -1720,7 +1720,7 @@
   },
   {
     "original": "Summons a Frost Atronach permanently.",
-    "string": "召唤一个永久的冰霜侍灵",
+    "string": "召唤一个永久的冰霜侍灵。",
     "status": "TranslationComplete",
     "form_id": "0007E5D3|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -36784,7 +36784,7 @@
   },
   {
     "original": "Emperor Parasol Moss",
-    "string": "帝王伞苔",
+    "string": "御伞苔",
     "status": "TranslationComplete",
     "form_id": "0401FF64|PathsOfEmpyrean.esp",
     "type": "TREE FULL",
@@ -36883,7 +36883,7 @@
   },
   {
     "original": "Emperor Parasol Moss",
-    "string": "帝王伞苔",
+    "string": "御伞苔",
     "status": "TranslationComplete",
     "form_id": "0401FF65|PathsOfEmpyrean.esp",
     "type": "TREE FULL",
@@ -36892,7 +36892,7 @@
   },
   {
     "original": "Emperor Parasol Moss",
-    "string": "帝王伞苔",
+    "string": "御伞苔",
     "status": "TranslationComplete",
     "form_id": "0401FF66|PathsOfEmpyrean.esp",
     "type": "TREE FULL",
@@ -52444,7 +52444,7 @@
   },
   {
     "original": "Common types of weapons, armor, and clothing can be broken down at the smelter or tanning rack, if you have the associated crafting perk.",
-    "string": "如果你拥有对应的制作特技，可以在熔炉或制革架分解常见类型的武器、护甲和衣物。",
+    "string": "如果你拥有对应的制作专长，可以在熔炉或制革架分解常见类型的武器、护甲和衣物。",
     "status": "TranslationComplete",
     "form_id": "06000C63|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -56530,7 +56530,7 @@
   },
   {
     "original": "0 =  BLOCK perk Taunt\r\n1 = CON Perk The Relentless",
-    "string": "0 = 格挡特技 嘲讽\r\n1 = 召唤特技 无情者",
+    "string": "0 = 格挡专长 嘲讽\r\n1 = 召唤专长 无情者",
     "status": "TranslationComplete",
     "form_id": "0653E78E|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -76834,7 +76834,7 @@
   },
   {
     "original": "Masterwork Steel Spell Knight Armor",
-    "string": "大师级钢制法咒骑士护甲",
+    "string": "大师级钢制咒术骑士护甲",
     "status": "TranslationComplete",
     "form_id": "07000801|PoE-CCSpellKnightArmor-Patch.esp",
     "type": "ARMO FULL",
@@ -76843,7 +76843,7 @@
   },
   {
     "original": "Masterwork Steel Spell Knight Boots",
-    "string": "大师级钢制法咒骑士靴子",
+    "string": "大师级钢制咒术骑士靴子",
     "status": "TranslationComplete",
     "form_id": "07000806|PoE-CCSpellKnightArmor-Patch.esp",
     "type": "ARMO FULL",
@@ -76852,7 +76852,7 @@
   },
   {
     "original": "Masterwork Iron Spell Knight Helmet",
-    "string": "大师级铁制法咒骑士盔",
+    "string": "大师级铁制咒术骑士盔",
     "status": "TranslationComplete",
     "form_id": "0700080B|PoE-CCSpellKnightArmor-Patch.esp",
     "type": "ARMO FULL",
@@ -76861,7 +76861,7 @@
   },
   {
     "original": "Masterwork Iron Spell Knight Boots",
-    "string": "大师级铁制法咒骑士靴子",
+    "string": "大师级铁制咒术骑士靴子",
     "status": "TranslationComplete",
     "form_id": "07000810|PoE-CCSpellKnightArmor-Patch.esp",
     "type": "ARMO FULL",
@@ -76870,7 +76870,7 @@
   },
   {
     "original": "Masterwork Ebony Spell Knight Gauntlets",
-    "string": "大师级黑檀法咒骑士腕甲",
+    "string": "大师级黑檀咒术骑士腕甲",
     "status": "TranslationComplete",
     "form_id": "07000815|PoE-CCSpellKnightArmor-Patch.esp",
     "type": "ARMO FULL",
@@ -76879,7 +76879,7 @@
   },
   {
     "original": "Masterwork Ebony Spell Knight Armor",
-    "string": "大师级黑檀法咒骑士护甲",
+    "string": "大师级黑檀咒术骑士护甲",
     "status": "TranslationComplete",
     "form_id": "0700081A|PoE-CCSpellKnightArmor-Patch.esp",
     "type": "ARMO FULL",
@@ -76888,7 +76888,7 @@
   },
   {
     "original": "Masterwork Ebony Spell Knight Boots",
-    "string": "大师级黑檀法咒骑士靴子",
+    "string": "大师级黑檀咒术骑士靴子",
     "status": "TranslationComplete",
     "form_id": "0700081F|PoE-CCSpellKnightArmor-Patch.esp",
     "type": "ARMO FULL",
@@ -76897,7 +76897,7 @@
   },
   {
     "original": "Masterwork Ebony Spell Knight Helmet",
-    "string": "大师级黑檀法咒骑士盔",
+    "string": "大师级黑檀咒术骑士盔",
     "status": "TranslationComplete",
     "form_id": "07000824|PoE-CCSpellKnightArmor-Patch.esp",
     "type": "ARMO FULL",
@@ -76906,7 +76906,7 @@
   },
   {
     "original": "Masterwork Steel Spell Knight Helmet",
-    "string": "大师级钢制法咒骑士盔",
+    "string": "大师级钢制咒术骑士盔",
     "status": "TranslationComplete",
     "form_id": "07000829|PoE-CCSpellKnightArmor-Patch.esp",
     "type": "ARMO FULL",
@@ -76915,7 +76915,7 @@
   },
   {
     "original": "Masterwork Iron Spell Knight Gauntlets",
-    "string": "大师级铁制法咒骑士腕甲",
+    "string": "大师级铁制咒术骑士腕甲",
     "status": "TranslationComplete",
     "form_id": "0700082E|PoE-CCSpellKnightArmor-Patch.esp",
     "type": "ARMO FULL",
@@ -76924,7 +76924,7 @@
   },
   {
     "original": "Masterwork Steel Spell Knight Gauntlets",
-    "string": "大师级钢制法咒骑士腕甲",
+    "string": "大师级钢制咒术骑士腕甲",
     "status": "TranslationComplete",
     "form_id": "07000833|PoE-CCSpellKnightArmor-Patch.esp",
     "type": "ARMO FULL",
@@ -76933,7 +76933,7 @@
   },
   {
     "original": "Masterwork Iron Spell Knight Armor",
-    "string": "大师级铁制法咒骑士护甲",
+    "string": "大师级铁制咒术骑士护甲",
     "status": "TranslationComplete",
     "form_id": "07000838|PoE-CCSpellKnightArmor-Patch.esp",
     "type": "ARMO FULL",
@@ -76942,7 +76942,7 @@
   },
   {
     "original": "Ebony Spell Knight Boots",
-    "string": "黑檀法咒骑士靴子",
+    "string": "黑檀咒术骑士靴子",
     "status": "TranslationComplete",
     "form_id": "0500089C|PoE-CCSpellKnightArmor-Patch.esp",
     "type": "ARMO FULL",
@@ -76951,7 +76951,7 @@
   },
   {
     "original": "Ebony Spell Knight Armor",
-    "string": "黑檀法咒骑士护甲",
+    "string": "黑檀咒术骑士护甲",
     "status": "TranslationComplete",
     "form_id": "0500089D|PoE-CCSpellKnightArmor-Patch.esp",
     "type": "ARMO FULL",
@@ -76960,7 +76960,7 @@
   },
   {
     "original": "Ebony Spell Knight Gauntlets",
-    "string": "黑檀法咒骑士腕甲",
+    "string": "黑檀咒术骑士腕甲",
     "status": "TranslationComplete",
     "form_id": "0500089E|PoE-CCSpellKnightArmor-Patch.esp",
     "type": "ARMO FULL",
@@ -76969,7 +76969,7 @@
   },
   {
     "original": "Ebony Spell Knight Helmet",
-    "string": "黑檀法咒骑士盔",
+    "string": "黑檀咒术骑士盔",
     "status": "TranslationComplete",
     "form_id": "0500089F|PoE-CCSpellKnightArmor-Patch.esp",
     "type": "ARMO FULL",
@@ -76978,7 +76978,7 @@
   },
   {
     "original": "Ebony Spell Knight Boots",
-    "string": "黑檀法咒骑士靴子",
+    "string": "黑檀咒术骑士靴子",
     "status": "TranslationComplete",
     "form_id": "050008A0|PoE-CCSpellKnightArmor-Patch.esp",
     "type": "ARMO FULL",
@@ -76987,7 +76987,7 @@
   },
   {
     "original": "Ebony Spell Knight Armor",
-    "string": "黑檀法咒骑士护甲",
+    "string": "黑檀咒术骑士护甲",
     "status": "TranslationComplete",
     "form_id": "050008A1|PoE-CCSpellKnightArmor-Patch.esp",
     "type": "ARMO FULL",
@@ -76996,7 +76996,7 @@
   },
   {
     "original": "Ebony Spell Knight Gauntlets",
-    "string": "黑檀法咒骑士腕甲",
+    "string": "黑檀咒术骑士腕甲",
     "status": "TranslationComplete",
     "form_id": "050008A2|PoE-CCSpellKnightArmor-Patch.esp",
     "type": "ARMO FULL",
@@ -77005,7 +77005,7 @@
   },
   {
     "original": "Ebony Spell Knight Helmet",
-    "string": "黑檀法咒骑士盔",
+    "string": "黑檀咒术骑士盔",
     "status": "TranslationComplete",
     "form_id": "050008A3|PoE-CCSpellKnightArmor-Patch.esp",
     "type": "ARMO FULL",
@@ -77014,7 +77014,7 @@
   },
   {
     "original": "Steel Spell Knight Boots",
-    "string": "钢制法咒骑士靴子",
+    "string": "钢制咒术骑士靴子",
     "status": "TranslationComplete",
     "form_id": "05000D73|PoE-CCSpellKnightArmor-Patch.esp",
     "type": "ARMO FULL",
@@ -77023,7 +77023,7 @@
   },
   {
     "original": "Steel Spell Knight Armor",
-    "string": "钢制法咒骑士护甲",
+    "string": "钢制咒术骑士护甲",
     "status": "TranslationComplete",
     "form_id": "05000D74|PoE-CCSpellKnightArmor-Patch.esp",
     "type": "ARMO FULL",
@@ -77032,7 +77032,7 @@
   },
   {
     "original": "Steel Spell Knight Gauntlets",
-    "string": "钢制法咒骑士腕甲",
+    "string": "钢制咒术骑士腕甲",
     "status": "TranslationComplete",
     "form_id": "05000D75|PoE-CCSpellKnightArmor-Patch.esp",
     "type": "ARMO FULL",
@@ -77041,7 +77041,7 @@
   },
   {
     "original": "Steel Spell Knight Helmet",
-    "string": "钢制法咒骑士盔",
+    "string": "钢制咒术骑士盔",
     "status": "TranslationComplete",
     "form_id": "05000D76|PoE-CCSpellKnightArmor-Patch.esp",
     "type": "ARMO FULL",
@@ -77050,7 +77050,7 @@
   },
   {
     "original": "Iron Spell Knight Boots",
-    "string": "铁制法咒骑士靴子",
+    "string": "铁制咒术骑士靴子",
     "status": "TranslationComplete",
     "form_id": "05000D77|PoE-CCSpellKnightArmor-Patch.esp",
     "type": "ARMO FULL",
@@ -77059,7 +77059,7 @@
   },
   {
     "original": "Iron Spell Knight Armor",
-    "string": "铁制法咒骑士护甲",
+    "string": "铁制咒术骑士护甲",
     "status": "TranslationComplete",
     "form_id": "05000D78|PoE-CCSpellKnightArmor-Patch.esp",
     "type": "ARMO FULL",
@@ -77068,7 +77068,7 @@
   },
   {
     "original": "Iron Spell Knight Gauntlets",
-    "string": "铁制法咒骑士腕甲",
+    "string": "铁制咒术骑士腕甲",
     "status": "TranslationComplete",
     "form_id": "05000D79|PoE-CCSpellKnightArmor-Patch.esp",
     "type": "ARMO FULL",
@@ -77077,7 +77077,7 @@
   },
   {
     "original": "Iron Spell Knight Helmet",
-    "string": "铁制法咒骑士盔",
+    "string": "铁制咒术骑士盔",
     "status": "TranslationComplete",
     "form_id": "05000D7A|PoE-CCSpellKnightArmor-Patch.esp",
     "type": "ARMO FULL",
@@ -77086,7 +77086,7 @@
   },
   {
     "original": "Ebony Spell Knight Boots",
-    "string": "黑檀法咒骑士靴子",
+    "string": "黑檀咒术骑士靴子",
     "status": "TranslationComplete",
     "form_id": "05000D7B|PoE-CCSpellKnightArmor-Patch.esp",
     "type": "ARMO FULL",
@@ -77095,7 +77095,7 @@
   },
   {
     "original": "Ebony Spell Knight Armor",
-    "string": "黑檀法咒骑士护甲",
+    "string": "黑檀咒术骑士护甲",
     "status": "TranslationComplete",
     "form_id": "05000D7C|PoE-CCSpellKnightArmor-Patch.esp",
     "type": "ARMO FULL",
@@ -77104,7 +77104,7 @@
   },
   {
     "original": "Ebony Spell Knight Gauntlets",
-    "string": "黑檀法咒骑士腕甲",
+    "string": "黑檀咒术骑士腕甲",
     "status": "TranslationComplete",
     "form_id": "05000D7D|PoE-CCSpellKnightArmor-Patch.esp",
     "type": "ARMO FULL",
@@ -77113,7 +77113,7 @@
   },
   {
     "original": "Ebony Spell Knight Helmet",
-    "string": "黑檀法咒骑士盔",
+    "string": "黑檀咒术骑士盔",
     "status": "TranslationComplete",
     "form_id": "05000D7E|PoE-CCSpellKnightArmor-Patch.esp",
     "type": "ARMO FULL",
