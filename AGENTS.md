@@ -79,7 +79,7 @@ ESP 读写校验在 `tools/esp_io.py`，FOMOD 组装（解包→写回→暂存�
 （插件→解压子目录），部分打包另写 `translated`（插件→输出目录）；多归档用 `archives` +
 `required`/`optional`（见 `cc_tweaks`）。命令 `--check` / `--changed` / `--sync --yes` /
 `--accept-source` / `--build`；写回必须 `inline_encoding="utf-8"`，保留原文尾部空白，空串/纯空白为
-缺译，译文等于原文视为保留英文（仅警告），`HDPT`/`CLAS` 不翻。产物先写暂存目录再 `pack_7z`/
+缺译，译文等于原文视为保留英文（仅警告），`FACT`/`HDPT`/`CLAS` 不翻。产物先写暂存目录再 `pack_7z`/
 `publish_dir`；FOMOD 落 `F:/archive/FOMOD/<name>`，7z 落 `<archive_root>/<name>.7z`。完成后
 `uv run ruff format .` → `uv run tools/check_all.py` → 实跑构建脚本 → 提交并 `git push`。
 

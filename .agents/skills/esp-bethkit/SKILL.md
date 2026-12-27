@@ -46,7 +46,7 @@ DSD 数组，每模块一份，只改 `string`：
 - 键 `(form_id, type, index)`；`type` 为 `记录 字段`。
 - `index` 对齐 DSD：`QUST NNAM`/`MESG ITXT`/`PERK EPF2`/`PERK EPFD`/`INFO NAM1` 取记录内派生值（目标编号/按钮序号/响应号，由 `esp_io.StringIndexes` 计算），其余类型按同字段出现序号 0 起、单值 `null`（DSD 会忽略这些 index），译文库因此可直接被 DSD 读取；`QUST CNAM` 靠 `original` 匹配，仍用序号。
 - `status` 只看 `string` 是否为空（空 → `TranslationRequired`），不参与构建；`original` 由 `--sync`/`--accept-source` 维护。
-- `HDPT`/`CLAS` 不翻也不入库；同类记录按条独立，不按原文合并。
+- `FACT`/`HDPT`/`CLAS` 不翻也不入库；同类记录按条独立，不按原文合并。
 
 ## 约定
 
