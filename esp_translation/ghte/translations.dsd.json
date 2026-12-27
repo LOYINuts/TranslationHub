@@ -289,7 +289,7 @@
   },
   {
     "original": "Deals <mag> points of shock damage to targets, except to non-hostile Daedra and Undead, whom are healed for <half> the amount.",
-    "string": "对目标造成 <mag> 点闪电伤害，但对非敌对的魔族与亡灵改为治疗其 <half> 的数值。",
+    "string": "对目标造成 <mag> 点闪电伤害，但对非敌对的魔族与亡灵改为治疗其 <一半> 的数值。",
     "status": "TranslationComplete",
     "form_id": "06000D83|CC Gallows Hall - Tweaks and Enhancements.esp",
     "type": "MGEF DNAM",

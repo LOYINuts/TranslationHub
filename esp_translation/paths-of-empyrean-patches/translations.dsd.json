@@ -11557,7 +11557,7 @@
   },
   {
     "original": "If you have <4> stacks of <Death's Favor>, casting <Aberrent Opus> on a corpse will consume all your stacks and reanimate it for <dur> seconds and permanently grant the corpse <100> bonus health, stamina, and magicka, as well as <50%> bonus damage, up to <1000> and <400%>, respectively. This reanimated corpse does not disintegrate into ash.",
-    "string": "若你有 <4> 层 <Death's Favor>，对尸体施放 <Aberrent Opus> 会消耗你所有层数，将其复生 <dur> 秒，并永久赋予该尸体 <100> 点额外生命、耐力和魔力，以及 <50%> 额外伤害，分别最多叠加至 <1000> 和 <400%>。被复生的尸体不会分解为灰烬。",
+    "string": "若你有 <4> 层 <死亡的恩惠>，对尸体施放 <畸变作品> 会消耗你所有层数，将其复生 <dur> 秒，并永久赋予该尸体 <100> 点额外生命、耐力和魔力，以及 <50%> 额外伤害，分别最多叠加至 <1000> 和 <400%>。被复生的尸体不会分解为灰烬。",
     "status": "TranslationComplete",
     "form_id": "050105EA|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -11575,7 +11575,7 @@
   },
   {
     "original": "Absorb the power of a corpse, disintegrating it to ash and granting yourself <Dark Favor>, increasing your magicka regen by <mag>% for <dur> seconds.",
-    "string": "吸收尸体的力量，将其分解为灰烬，并给予你 <Dark Favor>，在 <dur> 秒内使你的魔力恢复提高 <mag>%。",
+    "string": "吸收尸体的力量，将其分解为灰烬，并给予你 <黑暗恩惠>，在 <dur> 秒内使你的魔力恢复提高 <mag>%。",
     "status": "TranslationComplete",
     "form_id": "05015710|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -11773,7 +11773,7 @@
   },
   {
     "original": "A blast that deals <mag> magic damage. If <Magus Dart> kills an enemy, you have a <5%> chance to permanently recieve <Magus Acuity>, up to <10> times.",
-    "string": "一次冲击，造成 <mag> 点魔法伤害。若 <Magus Dart> 击杀敌人，你有 <5%> 几率永久获得 <Magus Acuity>，最多 <10> 次。",
+    "string": "一次冲击，造成 <mag> 点魔法伤害。若 <魔导师飞镖> 击杀敌人，你有 <5%> 几率永久获得 <魔导师敏锐>，最多 <10> 次。",
     "status": "TranslationComplete",
     "form_id": "0504314B|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -11872,7 +11872,7 @@
   },
   {
     "original": "If you fall below <30%> max Health while wearing an amulet of the Divines, you are healed <mag> points and <Divine Pardon> dispels.",
-    "string": "如果你在佩戴圣灵护符时生命降到最大生命的 <30%> 以下，你会被治疗 <mag> 点，且 <Divine Pardon> 驱散。",
+    "string": "如果你在佩戴圣灵护符时生命降到最大生命的 <30%> 以下，你会被治疗 <mag> 点，且 <神圣赦免> 驱散。",
     "status": "TranslationComplete",
     "form_id": "0504D39C|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -11962,7 +11962,7 @@
   },
   {
     "original": "Blesses the ground within 30 feet of you for <dur> seconds, causing living units within to heal for <10> points per second while dealing <10> magic damage per second to undead units within the area. Your restoration spells are <25%> more effective against units affected by <Hallowed Sanctuary>.",
-    "string": "祝福你周围 30 英尺内的地面，持续 <dur> 秒，使范围内活体单位每秒恢复 <10> 点生命，并对区域内的亡灵单位每秒造成 <10> 点魔法伤害。你的恢复法术对受 <Hallowed Sanctuary> 影响的单位效果提高 <25%>。",
+    "string": "祝福你周围 30 英尺内的地面，持续 <dur> 秒，使范围内活体单位每秒恢复 <10> 点生命，并对区域内的亡灵单位每秒造成 <10> 点魔法伤害。你的恢复法术对受 <神圣圣所> 影响的单位效果提高 <25%>。",
     "status": "TranslationComplete",
     "form_id": "050575E9|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -12025,7 +12025,7 @@
   },
   {
     "original": "For <dur> seconds, all allies within 15 feet are healed for <5> points per second. While active, you build up <Righteousness> whenever you attack, cast a healing spell, or sprint.",
-    "string": "在 <dur> 秒内，15 英尺内的所有盟友每秒恢复 <5> 点生命。激活期间，每当你攻击、施放治疗法术或冲刺，会积累 <Righteousness>。",
+    "string": "在 <dur> 秒内，15 英尺内的所有盟友每秒恢复 <5> 点生命。激活期间，每当你攻击、施放治疗法术或冲刺，会积累 <正义>。",
     "status": "TranslationComplete",
     "form_id": "0505C716|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -12088,7 +12088,7 @@
   },
   {
     "original": "Deals <mag> magic damage per second to the target for <dur> seconds. During this time, they are <Branded>, and all effects that would restore health to them are reduced by <100> points.",
-    "string": "在 <dur> 秒内每秒对目标造成 <mag> 点魔法伤害。在此期间，目标处于 <Branded> 状态，且所有为其恢复生命的效果降低 <100> 点。",
+    "string": "在 <dur> 秒内每秒对目标造成 <mag> 点魔法伤害。在此期间，目标处于 <烙印> 状态，且所有为其恢复生命的效果降低 <100> 点。",
     "status": "TranslationComplete",
     "form_id": "0505C725|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -12124,7 +12124,7 @@
   },
   {
     "original": "Continuously concentrate on a unit to enrapture them, <Calming> them for <dur> seconds regardless of level after a channel time. The amount of time required is equal to <25%> of the target's level plus <5> seconds.",
-    "string": "持续对一个单位聚气以使其着迷，引导一段时间后无视等级使其 <Calming>，持续 <dur> 秒。所需时间等于目标等级的 <25%> 加 <5> 秒。",
+    "string": "持续对一个单位聚气以使其着迷，引导一段时间后无视等级使其 <安抚>，持续 <dur> 秒。所需时间等于目标等级的 <25%> 加 <5> 秒。",
     "status": "TranslationComplete",
     "form_id": "0506184B|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -12205,7 +12205,7 @@
   },
   {
     "original": "Overloads the target's nerves, causing them to take <10> bonus magical damage from the next <6> hits for <dur> seconds. If they are hit <6> times within the first <10> seconds of the spell, <Pain Magnification> is automatically recast on the target.",
-    "string": "使目标的神经过载，在 <dur> 秒内其接下来受到 <6> 次命中时额外受到 <10> 点魔法伤害。若在法术生效后的前 <10> 秒内被命中 <6> 次，则自动对目标再次施放 <Pain Magnification>。",
+    "string": "使目标的神经过载，在 <dur> 秒内其接下来受到 <6> 次命中时额外受到 <10> 点魔法伤害。若在法术生效后的前 <10> 秒内被命中 <6> 次，则自动对目标再次施放 <痛苦放大>。",
     "status": "TranslationComplete",
     "form_id": "05066980|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -12223,7 +12223,7 @@
   },
   {
     "original": "Overloads the target's nerves, causing them to take <10> bonus magical damage from the next <6> hits for <dur> seconds. If they are hit <6> times within the first <10> seconds of the spell, <Pain Magnification> is automatically recast on the target.",
-    "string": "使目标的神经过载，在 <dur> 秒内其接下来受到 <6> 次命中时额外受到 <10> 点魔法伤害。若在法术生效后的前 <10> 秒内被命中 <6> 次，则自动对目标再次施放 <Pain Magnification>。",
+    "string": "使目标的神经过载，在 <dur> 秒内其接下来受到 <6> 次命中时额外受到 <10> 点魔法伤害。若在法术生效后的前 <10> 秒内被命中 <6> 次，则自动对目标再次施放 <痛苦放大>。",
     "status": "TranslationComplete",
     "form_id": "05066981|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -12295,7 +12295,7 @@
   },
   {
     "original": "<Blinds> all units in a 15 foot area and reduces their attack damage by <10>% for <dur> seconds. <Blinded> units have a significantly harder time detecting you while out of combat. This effect does not alert enemies, or draw their attention.",
-    "string": "使 15 英尺范围内的所有单位 <Blinds>，并在 <dur> 秒内使其攻击伤害降低 <10>%。<Blinded> 单位在非战斗状态下明显更难察觉你。此效果不会惊动敌人或吸引其注意。",
+    "string": "使 15 英尺范围内的所有单位 <致盲>，并在 <dur> 秒内使其攻击伤害降低 <10>%。<致盲> 单位在非战斗状态下明显更难察觉你。此效果不会惊动敌人或吸引其注意。",
     "status": "TranslationComplete",
     "form_id": "0506BAAC|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -12430,7 +12430,7 @@
   },
   {
     "original": "For <dur> seconds, your <Fear, Calm,> and <Frenzy> spells have no level restrictions, but last only <25%> as long.",
-    "string": "在 <dur> 秒内，你的 <Fear, Calm,> 和 <Frenzy> 法术没有等级限制，但持续时间仅为原来的 <25%>。",
+    "string": "在 <dur> 秒内，你的 <恐惧>、<安抚> 和 <狂乱> 法术没有等级限制，但持续时间仅为原来的 <25%>。",
     "status": "TranslationComplete",
     "form_id": "05075D03|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -12448,7 +12448,7 @@
   },
   {
     "original": "A burst of pure energy for <mag> points unaspected magic damage in a 45 foot area. <Arkh Dinok> is removed after casting. ",
-    "string": "一股纯粹能量爆发，在 45 英尺范围内造成 <mag> 点无属性魔法伤害。施放后移除 <Arkh Dinok>。 ",
+    "string": "一股纯粹能量爆发，在 45 英尺范围内造成 <mag> 点无属性魔法伤害。施放后移除 <阿克迪诺克>。 ",
     "status": "TranslationComplete",
     "form_id": "0507F181|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -12520,7 +12520,7 @@
   },
   {
     "original": "Destruction spells are <mag><%> stronger for <dur> seconds. If <Trance of the Dovahzofaas> is already active, instantly ends <Trance of the Dovahzofaas> and equips the spell <Arkh Dinok> for a single cast within <15> seconds.",
-    "string": "在 <dur> 秒内，毁灭法术增强 <mag><%>。若 <Trance of the Dovahzofaas> 已激活，会立即结束 <Trance of the Dovahzofaas>，并在 <15> 秒内装备法术 <Arkh Dinok> 供施放一次。",
+    "string": "在 <dur> 秒内，毁灭法术增强 <mag><%>。若 <多瓦佐法斯的恍惚> 已激活，会立即结束 <多瓦佐法斯的恍惚>，并在 <15> 秒内装备法术 <阿克迪诺克> 供施放一次。",
     "status": "TranslationComplete",
     "form_id": "05098691|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -12547,7 +12547,7 @@
   },
   {
     "original": "Imbued with draconic essence. Lasts until <Trance of the Dreadwyrm> expires. ",
-    "string": "灌入龙族精华。持续至 <Trance of the Dreadwyrm> 结束。 ",
+    "string": "灌入龙族精华。持续至 <恐惧巨龙的恍惚> 结束。 ",
     "status": "TranslationComplete",
     "form_id": "0509D79A|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -12619,7 +12619,7 @@
   },
   {
     "original": "Imbued with draconic essence. Cannot become ethereal while this effect is active. Lasts until <Trance of the Dreadwyrm> expires. ",
-    "string": "灌入龙族精华。此效果激活期间无法变为虚体。持续至 <Trance of the Dreadwyrm> 结束。 ",
+    "string": "灌入龙族精华。此效果激活期间无法变为虚体。持续至 <恐惧巨龙的恍惚> 结束。 ",
     "status": "TranslationComplete",
     "form_id": "050ACAB2|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -12637,7 +12637,7 @@
   },
   {
     "original": "Imbued with draconic essence. Cannot become ethereal while this effect is active. Lasts until <Trance of the Dreadwyrm> expires. ",
-    "string": "灌入龙族精华。此效果激活期间无法变为虚体。持续至 <Trance of the Dreadwyrm> 结束。 ",
+    "string": "灌入龙族精华。此效果激活期间无法变为虚体。持续至 <恐惧巨龙的恍惚> 结束。 ",
     "status": "TranslationComplete",
     "form_id": "050ACAB5|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -12655,7 +12655,7 @@
   },
   {
     "original": "Imbued with draconic essence. Lasts until <Trance of the Dreadwyrm> expires. ",
-    "string": "灌入龙族精华。持续至 <Trance of the Dreadwyrm> 结束。 ",
+    "string": "灌入龙族精华。持续至 <恐惧巨龙的恍惚> 结束。 ",
     "status": "TranslationComplete",
     "form_id": "050B1BB7|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -12682,7 +12682,7 @@
   },
   {
     "original": "Destruction spells are <mag>% stronger for <dur> seconds. If <Trance of the Dreadwyrm> is already active, instantly ends <Trance of the Dreadwyrm> and equips the spell <Akh Morn> for a single cast within 7 seconds, ",
-    "string": "在 <dur> 秒内，毁灭法术增强 <mag>%。若 <Trance of the Dreadwyrm> 已激活，会立即结束 <Trance of the Dreadwyrm>，并在 7 秒内装备法术 <Akh Morn> 供施放一次， ",
+    "string": "在 <dur> 秒内，毁灭法术增强 <mag>%。若 <恐惧巨龙的恍惚> 已激活，会立即结束 <恐惧巨龙的恍惚>，并在 7 秒内装备法术 <阿克晨> 供施放一次， ",
     "status": "TranslationComplete",
     "form_id": "050B1BBC|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -12700,7 +12700,7 @@
   },
   {
     "original": "Imbued with draconic essence. Lasts until <Trance of the Dreadwyrm> expires. ",
-    "string": "灌入龙族精华。持续至 <Trance of the Dreadwyrm> 结束。 ",
+    "string": "灌入龙族精华。持续至 <恐惧巨龙的恍惚> 结束。 ",
     "status": "TranslationComplete",
     "form_id": "050C5FC6|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -12745,7 +12745,7 @@
   },
   {
     "original": "Unbinds the dragon souls within you, releasing <1> dragon soul and summoning a <Soulbound Drake> for <120> seconds. Repeat until the caster has less than <1> dragon soul, or <3 Soulbound Drakes> have been summoned. ",
-    "string": "释放你体内的龙魂，消耗 <1> 个龙魂并召唤一只 <Soulbound Drake>，持续 <120> 秒。重复施放直至施法者少于 <1> 个龙魂，或已召唤 <3 Soulbound Drakes>。 ",
+    "string": "释放你体内的龙魂，消耗 <1> 个龙魂并召唤一只 <缚魂龙兽>，持续 <120> 秒。重复施放直至施法者少于 <1> 个龙魂，或已召唤 <3 只缚魂龙兽>。 ",
     "status": "TranslationComplete",
     "form_id": "050E45EB|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -12763,7 +12763,7 @@
   },
   {
     "original": "Imbued with draconic essence. Lasts until <Trance of the Dreadwyrm> expires. ",
-    "string": "灌入龙族精华。持续至 <Trance of the Dreadwyrm> 结束。 ",
+    "string": "灌入龙族精华。持续至 <恐惧巨龙的恍惚> 结束。 ",
     "status": "TranslationComplete",
     "form_id": "050E45EF|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -12790,7 +12790,7 @@
   },
   {
     "original": "For <dur> seconds, casting an elemental spell generates a <Reagent> of that element. If the caster has <3> <Reagents> active, generates an Invocation for one cast.",
-    "string": "在 <dur> 秒内，施放元素法术会生成一个该元素的 <Reagent>。若施法者有 <3> 个生效的 <Reagents>，则生成一个供单次施放的祈唤。",
+    "string": "在 <dur> 秒内，施放元素法术会生成一个该元素的 <试剂>。若施法者有 <3> 个生效的 <试剂>，则生成一个供单次施放的祈唤。",
     "status": "TranslationComplete",
     "form_id": "050F3902|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -13015,7 +13015,7 @@
   },
   {
     "original": "Destruction spells are <mag>% stronger for <dur> seconds. If <Trance of the Dreadwyrm> is already active, instantly ends <Trance of the Dreadwyrm> and equips the spell <Akh Morn> for a single cast within 7 seconds.",
-    "string": "在 <dur> 秒内，毁灭法术增强 <mag>%。若 <Trance of the Dreadwyrm> 已激活，会立即结束 <Trance of the Dreadwyrm>，并在 7 秒内装备法术 <Akh Morn> 供施放一次。",
+    "string": "在 <dur> 秒内，毁灭法术增强 <mag>%。若 <恐惧巨龙的恍惚> 已激活，会立即结束 <恐惧巨龙的恍惚>，并在 7 秒内装备法术 <阿克晨> 供施放一次。",
     "status": "TranslationComplete",
     "form_id": "05107D52|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -13168,7 +13168,7 @@
   },
   {
     "original": "Deals <mag> points of frost damage to Health and Stamina in a line. Leaves a trail of <Icy Vortices> that last <80> seconds.",
-    "string": "对一条直线上的生命和耐力造成 <mag> 点寒霜伤害。留下一道持续 <80> 秒的 <Icy Vortices> 轨迹。",
+    "string": "对一条直线上的生命和耐力造成 <mag> 点寒霜伤害。留下一道持续 <80> 秒的 <冰霜漩涡> 轨迹。",
     "status": "TranslationComplete",
     "form_id": "05144995|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -13258,7 +13258,7 @@
   },
   {
     "original": "A maddening chill that deals <mag> frost damage to the health and stamina of all units nearby and inflicts <Fury> for <8> seconds. Upon expiring, affected targets shatter, taking damage equal to <20%> of their missing health (max <150>). ",
-    "string": "一股疯狂寒意，对附近所有单位的生命和耐力造成 <mag> 点寒霜伤害，并施加 <Fury>，持续 <8> 秒。效果结束时，受影响目标碎裂，受到相当于其已损失生命 <20%> 的伤害（最多 <150>）。 ",
+    "string": "一股疯狂寒意，对附近所有单位的生命和耐力造成 <mag> 点寒霜伤害，并施加 <愤怒>，持续 <8> 秒。效果结束时，受影响目标碎裂，受到相当于其已损失生命 <20%> 的伤害（最多 <150>）。 ",
     "status": "TranslationComplete",
     "form_id": "0515DEC4|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -13645,7 +13645,7 @@
   },
   {
     "original": "While equipped, casting another spell in combat generates a <Storm> counter, up to <70>, reset on unequip. Deals <mag> shock damage + <2%> current Health <(Max 60)>, repeated once for each <Storm> counter. ",
-    "string": "装备期间，在战斗中施放其他法术会生成一层 <Storm> 计数，最多 <70> 层，卸下时重置。造成 <mag> 点闪电伤害 + 当前生命 <2%> <(Max 60)>，每层 <Storm> 计数重复一次。 ",
+    "string": "装备期间，在战斗中施放其他法术会生成一层 <风暴> 计数，最多 <70> 层，卸下时重置。造成 <mag> 点闪电伤害 + 当前生命 <2%> <(Max 60)>，每层 <风暴> 计数重复一次。 ",
     "status": "TranslationComplete",
     "form_id": "051E1965|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -13663,7 +13663,7 @@
   },
   {
     "original": "You gain a <Storm> counter whenever you cast a spell that is not <Pulse of the Storm> in combat. Resets upon unequip. ",
-    "string": "在战斗中每当你施放不是 <Pulse of the Storm> 的法术时，你获得一层 <Storm> 计数。卸下时重置。 ",
+    "string": "在战斗中每当你施放不是 <风暴脉动> 的法术时，你获得一层 <风暴> 计数。卸下时重置。 ",
     "status": "TranslationComplete",
     "form_id": "051EBB6C|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -13681,7 +13681,7 @@
   },
   {
     "original": "While <Pulse of the Storm> is equipped, all spells cost <50%> less, and Magicka does not regenerate. You gain a <Storm> counter and lose <12%> of your Max Magicka when you cast another spell. <Pulse of the Storm> fires a thunderbolt that deals <mag> damage to health and half that to magicka in a <5> foot area, copied once for each <Storm> counter. Your <Storm> count then becomes <0>. When unequipped, your Magicka becomes <0>, and your <Storm> counter is reset. ",
-    "string": "装备 <Pulse of the Storm> 时，所有法术消耗降低 <50%>，但魔力不会自然恢复。你每施放另一个法术，会获得一层 <Storm> 计数并失去 <12%> 最大魔力。<Pulse of the Storm> 会发射一道雷电，在 <5> 英尺范围内对生命造成 <mag> 点伤害、对魔力造成一半伤害，每个 <Storm> 计数额外复制一次。随后你的 <Storm> 计数变为 <0>。卸下时，你的魔力变为 <0>，且 <Storm> 计数重置。 ",
+    "string": "装备 <风暴脉动> 时，所有法术消耗降低 <50%>，但魔力不会自然恢复。你每施放另一个法术，会获得一层 <风暴> 计数并失去 <12%> 最大魔力。<风暴脉动> 会发射一道雷电，在 <5> 英尺范围内对生命造成 <mag> 点伤害、对魔力造成一半伤害，每个 <风暴> 计数额外复制一次。随后你的 <风暴> 计数变为 <0>。卸下时，你的魔力变为 <0>，且 <风暴> 计数重置。 ",
     "status": "TranslationComplete",
     "form_id": "051F5D76|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -15013,7 +15013,7 @@
   },
   {
     "original": "Hurls a flaming orb that deals <mag> fire damage. If the target is affected by a healing potion or spell, <Punishing Fire> deals triple damage and dispels all healing effects.",
-    "string": "投掷一颗火焰法球，造成 <mag> 点火焰伤害。若目标受治疗药水或法术影响，<Punishing Fire> 造成三倍伤害并驱散所有治疗效果。",
+    "string": "投掷一颗火焰法球，造成 <mag> 点火焰伤害。若目标受治疗药水或法术影响，<惩罚烈焰> 造成三倍伤害并驱散所有治疗效果。",
     "status": "TranslationComplete",
     "form_id": "053B88B1|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -15967,7 +15967,7 @@
   },
   {
     "original": "A burst of pure energy for <mag> points unaspected damage. <Akh Morn> is removed after casting. ",
-    "string": "一股纯粹能量爆发，造成 <mag> 点无属性伤害。施放后移除 <Akh Morn>。 ",
+    "string": "一股纯粹能量爆发，造成 <mag> 点无属性伤害。施放后移除 <阿克晨>。 ",
     "status": "TranslationComplete",
     "form_id": "05572438|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -16129,7 +16129,7 @@
   },
   {
     "original": "Charges the target for <dur> seconds. Whenever it's hit with another shock spell, the target takes between <3> and <mag> shock damage over <3> seconds, based on your destruction level.<(3s Cooldown)>.",
-    "string": "为目标充能，持续 <dur> 秒。每当其被另一道闪电法术命中，会根据你的毁灭技能等级，在 <3> 秒内受到 <3> 至 <mag> 点闪电伤害<(3s Cooldown)>。",
+    "string": "为目标充能，持续 <dur> 秒。每当其被另一道闪电法术命中，会根据你的毁灭技能等级，在 <3> 秒内受到 <3> 至 <mag> 点闪电伤害<(冷却3秒)>。",
     "status": "TranslationComplete",
     "form_id": "055BE46A|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -16201,7 +16201,7 @@
   },
   {
     "original": "Units hit are <Electrolyzed> for <dur> seconds. ",
-    "string": "被击中的单位会处于 <Electrolyzed> 状态，持续 <dur> 秒。 ",
+    "string": "被击中的单位会处于 <带电> 状态，持续 <dur> 秒。 ",
     "status": "TranslationComplete",
     "form_id": "055C3579|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -16219,7 +16219,7 @@
   },
   {
     "original": "Magnetizes the target for <dur> seconds, dealing <mag> shock damage to health and half as much to magicka per second. While active, every third shock spell against the target deals <12%> of their current health as bonus shock damage <(Max 240)><(9s cooldown)>.",
-    "string": "在 <dur> 秒内磁化目标，每秒对生命造成 <mag> 点闪电伤害，并对魔力造成一半伤害。激活期间，每第三个命中目标的闪电法术会额外造成其当前生命 <12%> 的闪电伤害 <(Max 240)><(9s cooldown)>。",
+    "string": "在 <dur> 秒内磁化目标，每秒对生命造成 <mag> 点闪电伤害，并对魔力造成一半伤害。激活期间，每第三个命中目标的闪电法术会额外造成其当前生命 <12%> 的闪电伤害 <(Max 240)><(冷却9秒)>。",
     "status": "TranslationComplete",
     "form_id": "055C357A|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -16345,7 +16345,7 @@
   },
   {
     "original": "Currently Hailing. <Hakon's Hailstorm> cannot be cast. ",
-    "string": "当前正在下冰雹。<Hakon's Hailstorm> 无法施放。 ",
+    "string": "当前正在下冰雹。<哈肯的冰雹风暴> 无法施放。 ",
     "status": "TranslationComplete",
     "form_id": "055E1BA7|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -16399,7 +16399,7 @@
   },
   {
     "original": "An icy storm lasting <30> seconds that deals <10> frost damage and reduces frost and magic resist by <4%> for <10> seconds per second. Upon losing <50%> frost resist, enemies are frozen, taking <250> frost damage <(20s Cooldown)>.",
-    "string": "一场持续 <30> 秒的冰暴，每秒造成 <10> 点寒霜伤害，并使寒霜抗性和魔法抗性降低 <4%>，持续 <10> 秒。失去 <50%> 寒霜抗性后，敌人会被冻结并受到 <250> 点寒霜伤害 <(20s Cooldown)>。",
+    "string": "一场持续 <30> 秒的冰暴，每秒造成 <10> 点寒霜伤害，并使寒霜抗性和魔法抗性降低 <4%>，持续 <10> 秒。失去 <50%> 寒霜抗性后，敌人会被冻结并受到 <250> 点寒霜伤害 <(冷却20秒)>。",
     "status": "TranslationComplete",
     "form_id": "055F0EBB|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -16750,7 +16750,7 @@
   },
   {
     "original": "Places a charge on the target for <dur> seconds. Whenever it's hit with another shock spell, the target loses <3%> of its current health <(Max 30)><(1s Cooldown)>.",
-    "string": "在目标身上放置一个充能，持续 <dur> 秒。每当其被另一道闪电法术命中，目标失去当前生命的 <3%> <(Max 30)><(1s Cooldown)>。",
+    "string": "在目标身上放置一个充能，持续 <dur> 秒。每当其被另一道闪电法术命中，目标失去当前生命的 <3%> <(Max 30)><(冷却1秒)>。",
     "status": "TranslationComplete",
     "form_id": "05632C2F|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -16768,7 +16768,7 @@
   },
   {
     "original": "Combine all three elements to summon a <Twisting Tempest>, a <Frozen Maelstrom>, and a <Sol Invictus>.",
-    "string": "结合三种元素，召唤一个 <Twisting Tempest>、一个 <Frozen Maelstrom> 和一个 <Sol Invictus>。",
+    "string": "结合三种元素，召唤一个 <扭曲疾风>、一个 <冰封大漩涡> 和一个 <索尔不败>。",
     "status": "TranslationComplete",
     "form_id": "05632C38|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -17371,7 +17371,7 @@
   },
   {
     "original": "Heals the target <mag> points per second and grants <20%> bonus movement speed for <dur> seconds. If you have less than <50%> health, <Vital Surge> is cast on you as well.",
-    "string": "每秒为目标治疗 <mag> 点，并在 <dur> 秒内给予 <20%> 额外移动速度。若你的生命低于 <50%>，也会对你施放 <Vital Surge>。",
+    "string": "每秒为目标治疗 <mag> 点，并在 <dur> 秒内给予 <20%> 额外移动速度。若你的生命低于 <50%>，也会对你施放 <生命涌动>。",
     "status": "TranslationComplete",
     "form_id": "056CFC97|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -17515,7 +17515,7 @@
   },
   {
     "original": "A blast of fire that does <mag> points of damage per second for <dur> seconds in a 10 foot area. Casting <Embermage's Fireblast> reduces your Maximum Magicka by <25> for <30> seconds. ",
-    "string": "在 10 英尺范围内制造火焰爆炸，在 <dur> 秒内每秒造成 <mag> 点伤害。施放 <Embermage's Fireblast> 会使你的最大魔力降低 <25>，持续 <30> 秒。 ",
+    "string": "在 10 英尺范围内制造火焰爆炸，在 <dur> 秒内每秒造成 <mag> 点伤害。施放 <余烬法师的火焰冲击> 会使你的最大魔力降低 <25>，持续 <30> 秒。 ",
     "status": "TranslationComplete",
     "form_id": "056DEFC2|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -18775,7 +18775,7 @@
   },
   {
     "original": "A plague that deals <mag> disease damage per second for <dur> seconds. Then the target bursts, taking damage equal to <15%> of their missing health, becoming <immune> for <dur> seconds and spreading the plague to nearby units. ",
-    "string": "一场瘟疫，在 <dur> 秒内每秒造成 <mag> 点疾病伤害。随后目标爆裂，受到相当于其已损失生命 <15%> 的伤害，变为 <immune> 状态 <dur> 秒，并将瘟疫传播给附近单位。 ",
+    "string": "一场瘟疫，在 <dur> 秒内每秒造成 <mag> 点疾病伤害。随后目标爆裂，受到相当于其已损失生命 <15%> 的伤害，变为 <免疫> 状态 <dur> 秒，并将瘟疫传播给附近单位。 ",
     "status": "TranslationComplete",
     "form_id": "05776F05|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -19126,7 +19126,7 @@
   },
   {
     "original": "You take <mag> fire damage per second for <dur> seconds. When this effect finishes, equip the spell <Covenant of Light> for a single cast within <7> seconds. ",
-    "string": "你每秒受到 <mag> 点火焰伤害，持续 <dur> 秒。此效果结束时，在 <7> 秒内装备法术 <Covenant of Light> 以供单次施放。 ",
+    "string": "你每秒受到 <mag> 点火焰伤害，持续 <dur> 秒。此效果结束时，在 <7> 秒内装备法术 <光之誓约> 以供单次施放。 ",
     "status": "TranslationComplete",
     "form_id": "05833006|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -19162,7 +19162,7 @@
   },
   {
     "original": "A ball of divine flame that deals <mag> fire damage. Upon hitting an enemy, equip <Sacrament of Divinity> for a single cast within <7> seconds. ",
-    "string": "一个神圣火焰球，造成 <mag> 点火焰伤害。命中敌人时，在 <7> 秒内装备 <Sacrament of Divinity> 以供单次施放。 ",
+    "string": "一个神圣火焰球，造成 <mag> 点火焰伤害。命中敌人时，在 <7> 秒内装备 <神性的圣礼> 以供单次施放。 ",
     "status": "TranslationComplete",
     "form_id": "05833011|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -19198,7 +19198,7 @@
   },
   {
     "original": "A spark of penitent light that deals reduces the target's magic resistance by <mag> for <dur> seconds. Upon hitting an enemy, equip <Revelation of the Divines> for a single cast within <14> seconds. ",
-    "string": "一束忏悔之光，使目标的魔法抗性降低 <mag>，持续 <dur> 秒。命中敌人后，可在 <14> 秒内装备 <Revelation of the Divines> 施放一次。 ",
+    "string": "一束忏悔之光，使目标的魔法抗性降低 <mag>，持续 <dur> 秒。命中敌人后，可在 <14> 秒内装备 <圣灵的启示> 施放一次。 ",
     "status": "TranslationComplete",
     "form_id": "0583301B|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -19234,7 +19234,7 @@
   },
   {
     "original": "A burst of divine energy for <mag> points unaspected magic damage in a 40 foot area around you, burning units for the same amount over <10> seconds. <Revelation of the Divines> is removed after casting. ",
-    "string": "一股神圣能量在自身周围 40 英尺范围内造成 <mag> 点无属性魔法伤害，并在 <10> 秒内灼烧单位，造成等量伤害。施放后会移除 <Revelation of the Divines>。 ",
+    "string": "一股神圣能量在自身周围 40 英尺范围内造成 <mag> 点无属性魔法伤害，并在 <10> 秒内灼烧单位，造成等量伤害。施放后会移除 <圣灵的启示>。 ",
     "status": "TranslationComplete",
     "form_id": "0583D223|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -19306,7 +19306,7 @@
   },
   {
     "original": "Deals <mag> shock damage per second for <dur> seconds. When this effect ends, if the target was hit by <10> or more instances of shock damage during this time, it takes damage equal to <15%> of its missing health <(Max 1500)> and <Fission Cascade> spreads to all nearby units. ",
-    "string": "在 <dur> 秒内每秒造成 <mag> 点闪电伤害。效果结束时，若目标在此期间受到 <10> 次或更多闪电伤害，则受到相当于其已损失生命 <15%> 的伤害 <(Max 1500)>，且 <Fission Cascade> 会传播到附近所有单位。 ",
+    "string": "在 <dur> 秒内每秒造成 <mag> 点闪电伤害。效果结束时，若目标在此期间受到 <10> 次或更多闪电伤害，则受到相当于其已损失生命 <15%> 的伤害 <(Max 1500)>，且 <裂变连锁> 会传播到附近所有单位。 ",
     "status": "TranslationComplete",
     "form_id": "0585673B|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -19324,7 +19324,7 @@
   },
   {
     "original": "Deals <mag> shock damage per second for <dur> seconds. When this effect ends, if the target was hit by <10> or more instances of shock damage during this time, it takes damage equal to <15%> of its missing health <(Max 1500)> and <Fission Cascade> spreads to all nearby units. ",
-    "string": "在 <dur> 秒内每秒造成 <mag> 点闪电伤害。效果结束时，若目标在此期间受到 <10> 次或更多闪电伤害，则受到相当于其已损失生命 <15%> 的伤害 <(Max 1500)>，且 <Fission Cascade> 会传播到附近所有单位。 ",
+    "string": "在 <dur> 秒内每秒造成 <mag> 点闪电伤害。效果结束时，若目标在此期间受到 <10> 次或更多闪电伤害，则受到相当于其已损失生命 <15%> 的伤害 <(Max 1500)>，且 <裂变连锁> 会传播到附近所有单位。 ",
     "status": "TranslationComplete",
     "form_id": "05856741|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -19342,7 +19342,7 @@
   },
   {
     "original": "Deals <mag> shock damage per second for <dur> seconds. Upon ending, target loses health equal to <30%> of damage taken during this time. If it exceeds <500>, <Atomize> is refreshed. ",
-    "string": "每秒造成 <mag> 点闪电伤害，持续 <dur> 秒。结束时，目标失去相当于此期间所受伤 <30%> 的生命。若超过 <500>，刷新 <Atomize>。 ",
+    "string": "每秒造成 <mag> 点闪电伤害，持续 <dur> 秒。结束时，目标失去相当于此期间所受伤 <30%> 的生命。若超过 <500>，刷新 <原子化>。 ",
     "status": "TranslationComplete",
     "form_id": "0585B845|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -19414,7 +19414,7 @@
   },
   {
     "original": "A blast of plasma that deals <mag> shock damage in a 15 foot area, and leaves behind a <Plasma Field>. Units inside the <Plasma Field> take heavy fire damage whenever they're hit by a shock spell. ",
-    "string": "一团等离子爆炸，在 15 英尺范围内造成 <mag> 点闪电伤害，并留下一片 <Plasma Field>。位于 <Plasma Field> 内的单位每次被闪电法术命中时都会受到大量火焰伤害。 ",
+    "string": "一团等离子爆炸，在 15 英尺范围内造成 <mag> 点闪电伤害，并留下一片 <等离子场>。位于 <等离子场> 内的单位每次被闪电法术命中时都会受到大量火焰伤害。 ",
     "status": "TranslationComplete",
     "form_id": "05865A56|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -19432,7 +19432,7 @@
   },
   {
     "original": "Deals <mag> points of frost damage to Health and Stamina in a line. Leaves a trail of <Icy Vortices> that last <80> seconds, and inflicts enemies hit with <Crippling Chill>.",
-    "string": "对一条直线上的生命和耐力造成 <mag> 点寒霜伤害。留下一道持续 <80> 秒的 <Icy Vortices> 轨迹，并对命中敌人施加 <Crippling Chill>。",
+    "string": "对一条直线上的生命和耐力造成 <mag> 点寒霜伤害。留下一道持续 <80> 秒的 <冰霜漩涡> 轨迹，并对命中敌人施加 <致残寒冷>。",
     "status": "TranslationComplete",
     "form_id": "05865A5A|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -20701,7 +20701,7 @@
   },
   {
     "original": "A blast of force that deals <mag> shock damage. When it strikes a target, <Resounding Thunder> has a <50%> chance of automatically being recast from your position. ",
-    "string": "一次力之冲击，造成 <mag> 点闪电伤害。命中目标时，<Resounding Thunder> 有 <50%> 几率从你的位置自动再次施放。 ",
+    "string": "一次力之冲击，造成 <mag> 点闪电伤害。命中目标时，<回响雷鸣> 有 <50%> 几率从你的位置自动再次施放。 ",
     "status": "TranslationComplete",
     "form_id": "0596300E|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -20773,7 +20773,7 @@
   },
   {
     "original": "A blast of thunder that deals <mag> shock damage. Striking a unit grants you a stack of <Resonance> for <5> seconds. <Resounding Thunder> sends out an additional wave for each stack of <Resonance>.",
-    "string": "一阵雷鸣爆炸，造成 <mag> 点闪电伤害。命中单位会赋予你一层 <Resonance>，持续 <5> 秒。<Resounding Thunder> 会因每层 <Resonance> 额外释放一道冲击波。",
+    "string": "一阵雷鸣爆炸，造成 <mag> 点闪电伤害。命中单位会赋予你一层 <共鸣>，持续 <5> 秒。<回响雷鸣> 会因每层 <共鸣> 额外释放一道冲击波。",
     "status": "TranslationComplete",
     "form_id": "05968120|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -20953,7 +20953,7 @@
   },
   {
     "original": "Deals <mag> shock damage per second for <dur> seconds. Upon ending, target loses health equal to <30%> of damage taken during this time. If it exceeds <500>, <Atomize> is refreshed. ",
-    "string": "每秒造成 <mag> 点闪电伤害，持续 <dur> 秒。结束时，目标失去相当于此期间所受伤 <30%> 的生命。若超过 <500>，刷新 <Atomize>。 ",
+    "string": "每秒造成 <mag> 点闪电伤害，持续 <dur> 秒。结束时，目标失去相当于此期间所受伤 <30%> 的生命。若超过 <500>，刷新 <原子化>。 ",
     "status": "TranslationComplete",
     "form_id": "0598B84A|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -21079,7 +21079,7 @@
   },
   {
     "original": "A blast of storm energy that deals <mag> shock damage to all units within 50 feet. Summons two <Eye of the Storm> clouds at the location of all units hit. ",
-    "string": "一次风暴能量冲击，对 50 英尺内的所有单位造成 <mag> 点闪电伤害。在所有命中单位的位置召唤两朵 <Eye of the Storm> 云。 ",
+    "string": "一次风暴能量冲击，对 50 英尺内的所有单位造成 <mag> 点闪电伤害。在所有命中单位的位置召唤两朵 <风暴之眼> 云。 ",
     "status": "TranslationComplete",
     "form_id": "0599FC74|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -21133,7 +21133,7 @@
   },
   {
     "original": "Summons four <Eye of the Storm> storm clouds at the target location for <16> seconds. ",
-    "string": "在目标位置召唤四朵 <Eye of the Storm> 风暴云，持续 <16> 秒。 ",
+    "string": "在目标位置召唤四朵 <风暴之眼> 风暴云，持续 <16> 秒。 ",
     "status": "TranslationComplete",
     "form_id": "059A9E86|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -21169,7 +21169,7 @@
   },
   {
     "original": "<mag><%> for <5> seconds. <Sutra of Perseverence> cannot trigger while this bonus is active. ",
-    "string": "在 <5> 秒内为 <mag><%>。<Sutra of Perseverence> 在此加成激活期间无法触发。 ",
+    "string": "在 <5> 秒内为 <mag><%>。<坚忍经> 在此加成激活期间无法触发。 ",
     "status": "TranslationComplete",
     "form_id": "059B9194|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -21925,7 +21925,7 @@
   },
   {
     "original": "Deals <mag> magical damage per second to the target and half as much to yourself for <dur> seconds. If the target would die under <Attrition>, all stacks of <Attrition> are instantly purged from you. ",
-    "string": "在 <dur> 秒内每秒对目标造成 <mag> 点魔法伤害，并对自己造成一半伤害。若目标将在 <Attrition> 效果下死亡，你身上的所有 <Attrition> 层数会立即清除。 ",
+    "string": "在 <dur> 秒内每秒对目标造成 <mag> 点魔法伤害，并对自己造成一半伤害。若目标将在 <消耗> 效果下死亡，你身上的所有 <消耗> 层数会立即清除。 ",
     "status": "TranslationComplete",
     "form_id": "05A1954F|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -22105,7 +22105,7 @@
   },
   {
     "original": "Summons a zone of psychic energy for <30> seconds that restores <5> magicka per second to all units within and increases their attack damage by <10%>. Units under a <Calm>, <Fear,> or <Frenzy> spell instead lose <100> armor and <25%> magic resist.",
-    "string": "召唤一片持续 <30> 秒的心灵能量区域，每秒为区域内所有单位恢复 <5> 点魔力，并使其攻击伤害提高 <10%>。处于 <Calm>、<Fear,> 或 <Frenzy> 法术下的单位则改为失去 <100> 点护甲和 <25%> 魔法抗性。",
+    "string": "召唤一片持续 <30> 秒的心灵能量区域，每秒为区域内所有单位恢复 <5> 点魔力，并使其攻击伤害提高 <10%>。处于 <安抚>、<恐惧> 或 <狂乱> 法术下的单位则改为失去 <100> 点护甲和 <25%> 魔法抗性。",
     "status": "TranslationComplete",
     "form_id": "05A2376D|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -22150,7 +22150,7 @@
   },
   {
     "original": "Increases your magicka regeneration by <mag><%> for <dur> seconds and grants you one of three powerful effects at random. <Ponder> cannot be recast until this effect wears off. ",
-    "string": "在 <dur> 秒内使你的魔力恢复提高 <mag><%>，并随机给予你三种强力效果之一。此效果消退前无法再次施放 <Ponder>。 ",
+    "string": "在 <dur> 秒内使你的魔力恢复提高 <mag><%>，并随机给予你三种强力效果之一。此效果消退前无法再次施放 <沉思>。 ",
     "status": "TranslationComplete",
     "form_id": "05A2D976|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -22636,7 +22636,7 @@
   },
   {
     "original": "Burns the target for <mag> fire damage per second for <dur> seconds. If the target casts a spell, there is a <90%> chance that another stack of <Ignite Memories> will be applied, and a <10%> chance that all stacks will be purged..",
-    "string": "在 <dur> 秒内每秒灼烧目标，造成 <mag> 点火焰伤害。若目标施放法术，有 <90%> 几率再施加一层 <Ignite Memories>，并有 <10%> 几率清除所有层数。",
+    "string": "在 <dur> 秒内每秒灼烧目标，造成 <mag> 点火焰伤害。若目标施放法术，有 <90%> 几率再施加一层 <点燃记忆>，并有 <10%> 几率清除所有层数。",
     "status": "TranslationComplete",
     "form_id": "05A603DF|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -23356,7 +23356,7 @@
   },
   {
     "original": "Dispels all <Fear>, <Calm>, <Frenzy>, <Armor>, <Healing>, <Elemental>, <Paralysis>, and <Cloak> spells from the target. For each type of spell dispelled this way, they take <mag> magical damage per second for <dur> seconds.",
-    "string": "驱散目标身上所有 <Fear>、<Calm>、<Frenzy>、<Armor>、<Healing>、<Elemental>、<Paralysis> 和 <Cloak> 法术。每以此方式驱散一种法术，目标在 <dur> 秒内每秒受到 <mag> 点魔法伤害。",
+    "string": "驱散目标身上所有 <恐惧>、<安抚>、<狂乱>、<护甲>、<治愈>、<元素>、<麻痹> 和 <斗篷> 法术。每以此方式驱散一种法术，目标在 <dur> 秒内每秒受到 <mag> 点魔法伤害。",
     "status": "TranslationComplete",
     "form_id": "05AA7271|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -23698,7 +23698,7 @@
   },
   {
     "original": "Curses the target with fleeting mortality for <dur> seconds. While active, every <5> seconds, the target loses health equal to <40%> of the damage they've taken since <Memento Mori> began <(Max 1000)> ",
-    "string": "在 <dur> 秒内以短暂终朽诅咒目标。激活期间，每 <5> 秒，目标失去相当于自 <Memento Mori> 开始以来所受伤害 <40%> 的生命 <(Max 1000)>。 ",
+    "string": "在 <dur> 秒内以短暂终朽诅咒目标。激活期间，每 <5> 秒，目标失去相当于自 <遗物莫里> 开始以来所受伤害 <40%> 的生命 <(Max 1000)>。 ",
     "status": "TranslationComplete",
     "form_id": "05AD9CBE|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -23734,7 +23734,7 @@
   },
   {
     "original": "Curses the target with mortality for <dur> seconds. While active, every <7> seconds, the target takes magical damage equal to <25%> of the damage they've taken since <Memento Mori> began <(Max 300)>.",
-    "string": "在 <dur> 秒内以终朽诅咒目标。激活期间，每 <7> 秒，目标会受到相当于自 <Memento Mori> 开始以来所受伤害 <25%> 的魔法伤害 <(Max 300)>。",
+    "string": "在 <dur> 秒内以终朽诅咒目标。激活期间，每 <7> 秒，目标会受到相当于自 <遗物莫里> 开始以来所受伤害 <25%> 的魔法伤害 <(Max 300)>。",
     "status": "TranslationComplete",
     "form_id": "05AD9CD9|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -24202,7 +24202,7 @@
   },
   {
     "original": "which activate and home in on enemies within range, dealing <mag> damage per second for <dur> seconds each. <Feared>, <Calmed>, and <Frenzied> units take double damage. ",
-    "string": "它们会激活并追踪范围内的敌人，每秒造成 <mag> 点伤害，每个持续 <dur> 秒。<Feared>、<Calmed> 和 <Frenzied> 单位受到双倍伤害。 ",
+    "string": "它们会激活并追踪范围内的敌人，每秒造成 <mag> 点伤害，每个持续 <dur> 秒。<恐惧>、<安抚> 和 <狂乱> 单位受到双倍伤害。 ",
     "status": "TranslationComplete",
     "form_id": "05B2FE6F|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -24562,7 +24562,7 @@
   },
   {
     "original": "Conjures a seeking orb of envy for each unit within 75 feet that deals <mag> magical damage per second for <dur> seconds. <Feared>, <Calmed>, and <Frenzied> units take double damage. ",
-    "string": "为 75 英尺内每个单位召唤一个追踪的嫉妒法球，每秒造成 <mag> 点魔法伤害，持续 <dur> 秒。<Feared>、<Calmed> 和 <Frenzied> 单位受到双倍伤害。 ",
+    "string": "为 75 英尺内每个单位召唤一个追踪的嫉妒法球，每秒造成 <mag> 点魔法伤害，持续 <dur> 秒。<恐惧>、<安抚> 和 <狂乱> 单位受到双倍伤害。 ",
     "status": "TranslationComplete",
     "form_id": "05B493C6|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -24733,7 +24733,7 @@
   },
   {
     "original": "For <dur> seconds, casting an elemental spell generates a <Reagent> of that element. If the caster has <3> <Reagents> active, cast <Glorious Invocation> again to generate an Invocation for one cast.",
-    "string": "在 <dur> 秒内，施放元素法术会生成一个对应元素的 <Reagent>。若施法者已有 <3> 个激活的 <Reagents>，再次施放 <Glorious Invocation> 可生成一次性的祈唤。",
+    "string": "在 <dur> 秒内，施放元素法术会生成一个对应元素的 <试剂>。若施法者已有 <3> 个激活的 <试剂>，再次施放 <光荣祈唤> 可生成一次性的祈唤。",
     "status": "TranslationComplete",
     "form_id": "05B586E7|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -25345,7 +25345,7 @@
   },
   {
     "original": "Each stack increases the damage of <Magus Dart> by <mag>. Once the tenth stack is acquired, you learn <Magus Barrage>.",
-    "string": "每层使 <Magus Dart> 的伤害提高 <mag>。达到第十层时，你学会 <Magus Barrage>。",
+    "string": "每层使 <魔导师飞镖> 的伤害提高 <mag>。达到第十层时，你学会 <魔导师弹幕>。",
     "status": "TranslationComplete",
     "form_id": "05BB8AC9|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -25489,7 +25489,7 @@
   },
   {
     "original": "Inflicts horrific pain on all units in a 15 foot radius, dealing <mag> damage per second for <dur> seconds. This duration doesn't run out so long as the target's under the effects of a <Fear>, <Frenzy>, or <Calm> spell. ",
-    "string": "使 15 英尺半径内的所有单位遭受剧痛，在 <dur> 秒内每秒造成 <mag> 点伤害。只要目标处于 <Fear>、<Frenzy> 或 <Calm> 法术效果下，此持续时间不会结束。 ",
+    "string": "使 15 英尺半径内的所有单位遭受剧痛，在 <dur> 秒内每秒造成 <mag> 点伤害。只要目标处于 <恐惧>、<狂乱> 或 <安抚> 法术效果下，此持续时间不会结束。 ",
     "status": "TranslationComplete",
     "form_id": "05BC2CEA|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -25507,7 +25507,7 @@
   },
   {
     "original": "Inflicts horrific pain on all units in a 15 foot radius, dealing <mag> damage per second for <dur> seconds. This duration doesn't run out so long as the target's under the effects of a <Fear>, <Frenzy>, or <Calm> spell. ",
-    "string": "使 15 英尺半径内的所有单位遭受剧痛，在 <dur> 秒内每秒造成 <mag> 点伤害。只要目标处于 <Fear>、<Frenzy> 或 <Calm> 法术效果下，此持续时间不会结束。 ",
+    "string": "使 15 英尺半径内的所有单位遭受剧痛，在 <dur> 秒内每秒造成 <mag> 点伤害。只要目标处于 <恐惧>、<狂乱> 或 <安抚> 法术效果下，此持续时间不会结束。 ",
     "status": "TranslationComplete",
     "form_id": "05BC2CEC|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -25642,7 +25642,7 @@
   },
   {
     "original": "Extort a feared unit for all their gold plus a bonus based on their level, with a chance to fail based on their level, relieving them of their fear. You may only <Expropriate> a unit once per week. ",
-    "string": "向一个恐惧中的单位勒索其全部金币，并根据其等级获得额外金币，有基于其等级的失败几率，同时解除其恐惧。每个单位每周只能被 <Expropriate> 一次。 ",
+    "string": "向一个恐惧中的单位勒索其全部金币，并根据其等级获得额外金币，有基于其等级的失败几率，同时解除其恐惧。每个单位每周只能被 <剥夺> 一次。 ",
     "status": "TranslationComplete",
     "form_id": "05BCCF0E|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -25660,7 +25660,7 @@
   },
   {
     "original": "Cannot be <Expropriated> again for one week.  ",
-    "string": "一周内无法再次被 <Expropriated>。  ",
+    "string": "一周内无法再次被 <剥夺>。  ",
     "status": "TranslationComplete",
     "form_id": "05BCCF10|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -25714,7 +25714,7 @@
   },
   {
     "original": "Concentrate to generate a stack of <Focus> every <2> seconds, increasing the power of your illusion spells by <mag><%> for <dur> seconds. Being hit dispels all <Focus> stacks. ",
-    "string": "专注以每 <2> 秒生成一层 <Focus>，在 <dur> 秒内使你的幻术系法术威力提高 <mag><%>。受到攻击会驱散所有 <Focus> 层数。 ",
+    "string": "专注以每 <2> 秒生成一层 <专注>，在 <dur> 秒内使你的幻术系法术威力提高 <mag><%>。受到攻击会驱散所有 <专注> 层数。 ",
     "status": "TranslationComplete",
     "form_id": "05BD2022|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -25732,7 +25732,7 @@
   },
   {
     "original": "and reducing your movement speed by <mag><%> for <dur> seconds. Being hit dispels all <Focus> stacks. ",
-    "string": "并在 <dur> 秒内使你的移动速度降低 <mag><%>。受到攻击会驱散所有 <Focus> 层数。 ",
+    "string": "并在 <dur> 秒内使你的移动速度降低 <mag><%>。受到攻击会驱散所有 <专注> 层数。 ",
     "status": "TranslationComplete",
     "form_id": "05BD2023|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -26353,7 +26353,7 @@
   },
   {
     "original": "the target is inflicted with <Eldritch Corruption> for <dur> seconds, then takes <mag> poison damage",
-    "string": "目标被施加 <Eldritch Corruption>，持续 <dur> 秒，然后受到 <mag> 点毒素伤害",
+    "string": "目标被施加 <诡异腐化>，持续 <dur> 秒，然后受到 <mag> 点毒素伤害",
     "status": "TranslationComplete",
     "form_id": "05C286EE|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -26425,7 +26425,7 @@
   },
   {
     "original": "Regular attacks deal <mag> poison damage and have a <25%> chance to inflict <Eldritch Corruption>.",
-    "string": "普通攻击造成 <mag> 点毒素伤害，并有 <25%> 几率施加 <Eldritch Corruption>。",
+    "string": "普通攻击造成 <mag> 点毒素伤害，并有 <25%> 几率施加 <诡异腐化>。",
     "status": "TranslationComplete",
     "form_id": "05C51453|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -26443,7 +26443,7 @@
   },
   {
     "original": "Power attacks deal <mag> poison damage to targets under the effect of <Eldritch Corruption>.",
-    "string": "蓄力攻击对受 <Eldritch Corruption> 影响的目标造成 <mag> 点毒素伤害。",
+    "string": "蓄力攻击对受 <诡异腐化> 影响的目标造成 <mag> 点毒素伤害。",
     "status": "TranslationComplete",
     "form_id": "05C51454|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -26470,7 +26470,7 @@
   },
   {
     "original": "Burns the target for <mag> fire damage per second for <dur> seconds. This burn is <400%> more effective against <Seekers> and <Lurkers>.",
-    "string": "每秒灼烧目标 <mag> 点火焰伤害，持续 <dur> 秒。此灼烧对 <Seekers> 和 <Lurkers> 的效果提高 <400%>。",
+    "string": "每秒灼烧目标 <mag> 点火焰伤害，持续 <dur> 秒。此灼烧对 <探寻者> 和 <潜伏者> 的效果提高 <400%>。",
     "status": "TranslationComplete",
     "form_id": "05C51461|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -26587,7 +26587,7 @@
   },
   {
     "original": "and your poison resistance by <mag><%>. Casting a spell afflicts you with <Eldritch Corruption> and <Mora's Corruption>, then you take <20> poison damage for each stack of <Mora's Corruption>.",
-    "string": "并使你的毒素抗性 <mag><%>。施放法术会使你感染 <Eldritch Corruption> 和 <Mora's Corruption>，随后每层 <Mora's Corruption> 使你受到 <20> 点毒素伤害。",
+    "string": "并使你的毒素抗性 <mag><%>。施放法术会使你感染 <诡异腐化> 和 <莫拉的腐化>，随后每层 <莫拉的腐化> 使你受到 <20> 点毒素伤害。",
     "status": "TranslationComplete",
     "form_id": "05C5658C|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -27055,7 +27055,7 @@
   },
   {
     "original": "Increases your Magicka by <mag> points. Grants you the power <Brainstorm>. ",
-    "string": "使你的魔力提高 <mag> 点。赐予你 <Brainstorm> 能力。 ",
+    "string": "使你的魔力提高 <mag> 点。赐予你 <头脑风暴> 能力。 ",
     "status": "TranslationComplete",
     "form_id": "05C7F3D0|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -27073,7 +27073,7 @@
   },
   {
     "original": "Increases the power of your illusion spells by <mag><%>. Every <30> seconds, being hit by a spell grants you <Declaration of Naught> for <dur> seconds, deflecting incoming spells back at their casters, plus a copy.",
-    "string": "使你的幻术法术强度提高 <mag><%>。每 <30> 秒，被法术命中会赋予你 <Declaration of Naught>，持续 <dur> 秒，将袭来的法术反弹给施法者，并额外生成一个复制。",
+    "string": "使你的幻术法术强度提高 <mag><%>。每 <30> 秒，被法术命中会赋予你 <虚无的宣言>，持续 <dur> 秒，将袭来的法术反弹给施法者，并额外生成一个复制。",
     "status": "TranslationComplete",
     "form_id": "05C7F3D3|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -27307,7 +27307,7 @@
   },
   {
     "original": "Instantly grants you <5> stacks of <Focus> and prevents <Focus> from being lost upon taking damage for <dur> seconds. ",
-    "string": "立即给予你 <5> 层 <Focus>，并在 <dur> 秒内防止受到伤害时失去 <Focus>。 ",
+    "string": "立即给予你 <5> 层 <专注>，并在 <dur> 秒内防止受到伤害时失去 <专注>。 ",
     "status": "TranslationComplete",
     "form_id": "05CCB6A4|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -27388,7 +27388,7 @@
   },
   {
     "original": "A blast of Apocryphic energy that deals <mag> magic damage to health, stamina, and magikca in a 15 foot area and applies <Eldritch Corruption> to all units hit. ",
-    "string": "一次异典能量冲击，在 15 英尺范围内对生命、耐力和魔力造成 <mag> 点魔法伤害，并对所有命中单位施加 <Eldritch Corruption>。 ",
+    "string": "一次异典能量冲击，在 15 英尺范围内对生命、耐力和魔力造成 <mag> 点魔法伤害，并对所有命中单位施加 <诡异腐化>。 ",
     "status": "TranslationComplete",
     "form_id": "05CD58F6|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -27424,7 +27424,7 @@
   },
   {
     "original": "Heals the caster <mag> points plus <0-100> points at random. Afflicts you with <Eldritch Corruption> and a stack of <Mora's Corruption>, then you take <20> poison damage for each stack of <Mora's Corruption>.",
-    "string": "为施法者恢复 <mag> 点生命，再随机恢复 <0-100> 点。使你感染 <Eldritch Corruption> 并叠加一层 <Mora's Corruption>，随后每层 <Mora's Corruption> 使你受到 <20> 点毒素伤害。",
+    "string": "为施法者恢复 <mag> 点生命，再随机恢复 <0-100> 点。使你感染 <诡异腐化> 并叠加一层 <莫拉的腐化>，随后每层 <莫拉的腐化> 使你受到 <20> 点毒素伤害。",
     "status": "TranslationComplete",
     "form_id": "05CD58FC|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -27478,7 +27478,7 @@
   },
   {
     "original": "A blast of mesmeric energy that randomly applies <Fear>, <Frenzy> or <Calm> to all units in a 20 foot area up to level <mag> for <dur> seconds.",
-    "string": "一道催眠能量冲击，随机对 20 英尺范围内所有不高于 <mag> 级的单位施加 <Fear>、<Frenzy> 或 <Calm>，持续 <dur> 秒。",
+    "string": "一道催眠能量冲击，随机对 20 英尺范围内所有不高于 <mag> 级的单位施加 <恐惧>、<狂乱> 或 <安抚>，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "05CDFB49|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -27667,7 +27667,7 @@
   },
   {
     "original": "For <dur> seconds, you gain <mag>% bonus health and stamina regeneration. If you would die during this time, instead you are revived with full health, and <Second Chance> is dispelled.",
-    "string": "在 <dur> 秒内，你获得 <mag>% 额外生命和耐力恢复。在此期间若你将要死亡，则会改为以满生命复活，并驱散 <Second Chance>。",
+    "string": "在 <dur> 秒内，你获得 <mag>% 额外生命和耐力恢复。在此期间若你将要死亡，则会改为以满生命复活，并驱散 <第二次机会>。",
     "status": "TranslationComplete",
     "form_id": "05D1C90E|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -27712,7 +27712,7 @@
   },
   {
     "original": "Heals the target to full health. For <10> seconds, if the target takes any amount of damage, they lose all the health healed by <Battlefield Suture>, falling back to their original health.",
-    "string": "将目标治疗至满生命。在 <10> 秒内，若目标受到任何伤害，将失去 <Battlefield Suture> 所恢复的全部生命，回到原来的生命值。",
+    "string": "将目标治疗至满生命。在 <10> 秒内，若目标受到任何伤害，将失去 <战场缝合> 所恢复的全部生命，回到原来的生命值。",
     "status": "TranslationComplete",
     "form_id": "05D2BC6E|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -27937,7 +27937,7 @@
   },
   {
     "original": "For <dur> seconds, negates up to <mag> points of spell damage or effects. If at least one spell hits you while <Countermand> is active, you regain <100> magicka. Otherwise, <Countermand> has no effect for <25> seconds.",
-    "string": "在 <dur> 秒内抵消最多 <mag> 点法术伤害或效果。若 <Countermand> 激活期间至少有一个法术命中你，你恢复 <100> 点魔力。否则，<Countermand> 在 <25> 秒内无效。",
+    "string": "在 <dur> 秒内抵消最多 <mag> 点法术伤害或效果。若 <反制令> 激活期间至少有一个法术命中你，你恢复 <100> 点魔力。否则，<反制令> 在 <25> 秒内无效。",
     "status": "TranslationComplete",
     "form_id": "05D40100|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -28153,7 +28153,7 @@
   },
   {
     "original": "Activate this power to negate up to <mag> points of spell damage or effects for <dur> seconds. If at least one spell hits you while <Countersquall> is active, you regain <100> magicka. Otherwise, <Countersquall> has no effect for <25> seconds.",
-    "string": "激活此能力，在 <dur> 秒内抵消最多 <mag> 点法术伤害或效果。若 <Countersquall> 激活期间至少有一个法术命中你，你恢复 <100> 点魔力。否则，<Countersquall> 在 <25> 秒内无效。",
+    "string": "激活此能力，在 <dur> 秒内抵消最多 <mag> 点法术伤害或效果。若 <反制风暴> 激活期间至少有一个法术命中你，你恢复 <100> 点魔力。否则，<反制风暴> 在 <25> 秒内无效。",
     "status": "TranslationComplete",
     "form_id": "05D638FE|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -28198,7 +28198,7 @@
   },
   {
     "original": "You've become more skilled at wielding <Magus Dart>.",
-    "string": "你在挥舞 <Magus Dart> 方面更加熟练了。",
+    "string": "你在挥舞 <魔导师飞镖> 方面更加熟练了。",
     "status": "TranslationComplete",
     "form_id": "05D81FD4|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -28216,7 +28216,7 @@
   },
   {
     "original": "You're starting to acquire skill at wielding <Magus Dart>.",
-    "string": "你开始掌握挥舞 <Magus Dart> 的技巧。",
+    "string": "你开始掌握挥舞 <魔导师飞镖> 的技巧。",
     "status": "TranslationComplete",
     "form_id": "05D81FD5|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -28234,7 +28234,7 @@
   },
   {
     "original": "Your proficency at casting <Magus Dart> has risen.",
-    "string": "你施放 <Magus Dart> 的熟练度提高了。",
+    "string": "你施放 <魔导师飞镖> 的熟练度提高了。",
     "status": "TranslationComplete",
     "form_id": "05D81FD6|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -28252,7 +28252,7 @@
   },
   {
     "original": "You're slowly starting to understand <Magus Dart>.",
-    "string": "你开始慢慢理解 <Magus Dart> 了。",
+    "string": "你开始慢慢理解 <魔导师飞镖> 了。",
     "status": "TranslationComplete",
     "form_id": "05D81FD7|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -28270,7 +28270,7 @@
   },
   {
     "original": "You've become somewhat proficent in the art of <Magus Darting>.",
-    "string": "你在 <Magus Darting> 的技艺上已略有心得。",
+    "string": "你在 <魔导师飞镖> 的技艺上已略有心得。",
     "status": "TranslationComplete",
     "form_id": "05D81FD8|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -28288,7 +28288,7 @@
   },
   {
     "original": "You demonstrate aptitude at utilizing <Magus Dart>.",
-    "string": "你展现出运用 <Magus Dart> 的才能。",
+    "string": "你展现出运用 <魔导师飞镖> 的才能。",
     "status": "TranslationComplete",
     "form_id": "05D81FD9|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -28306,7 +28306,7 @@
   },
   {
     "original": "You've become something of a <Magus Dart> expert.",
-    "string": "你已成为 <Magus Dart> 的某种专家。",
+    "string": "你已成为 <魔导师飞镖> 的某种专家。",
     "status": "TranslationComplete",
     "form_id": "05D81FDA|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -28324,7 +28324,7 @@
   },
   {
     "original": "Casting <Magus Dart> has become second nature to you.",
-    "string": "施放 <Magus Dart> 对你来说已如呼吸般自然。",
+    "string": "施放 <魔导师飞镖> 对你来说已如呼吸般自然。",
     "status": "TranslationComplete",
     "form_id": "05D81FDB|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -28342,7 +28342,7 @@
   },
   {
     "original": "You have nearly mastered <Magus Dart>, and feel you're on the edge of an epiphany.",
-    "string": "你已几乎精通 <Magus Dart>，感觉自己正处于顿悟的边缘。",
+    "string": "你已几乎精通 <魔导师飞镖>，感觉自己正处于顿悟的边缘。",
     "status": "TranslationComplete",
     "form_id": "05D81FDC|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -28360,7 +28360,7 @@
   },
   {
     "original": "You are a master of the spell <Magus Dart>. Your deep understanding of the spell allows you to cast <Magus Barrage>.",
-    "string": "你是法术 <Magus Dart> 的大师。你对法术的深刻理解让你可以施放 <Magus Barrage>。",
+    "string": "你是法术 <魔导师飞镖> 的大师。你对法术的深刻理解让你可以施放 <魔导师弹幕>。",
     "status": "TranslationComplete",
     "form_id": "05D81FDD|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -28540,7 +28540,7 @@
   },
   {
     "original": "and applies <Scorchmark>, dealing <mag> damage per second for <dur> seconds.",
-    "string": "并施加 <Scorchmark>，持续 <dur> 秒，每秒造成 <mag> 点伤害。",
+    "string": "并施加 <灼痕>，持续 <dur> 秒，每秒造成 <mag> 点伤害。",
     "status": "TranslationComplete",
     "form_id": "05DA06CD|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -28558,7 +28558,7 @@
   },
   {
     "original": "The beam leaves <3> globs of slag per second that burst after <3> seconds, each dealing <10> fire damage and knocking units up <(30s cooldown)>. This damage is increased by <mag> against <Scorchmarked> units.",
-    "string": "光束每秒留下 <3> 团熔渣，在 <3> 秒后爆裂，每团造成 <10> 点火焰伤害并将单位击飞 <(30s cooldown)>。对 <Scorchmarked> 单位造成的伤害提高 <mag>。",
+    "string": "光束每秒留下 <3> 团熔渣，在 <3> 秒后爆裂，每团造成 <10> 点火焰伤害并将单位击飞 <(冷却30秒)>。对 <灼痕> 单位造成的伤害提高 <mag>。",
     "status": "TranslationComplete",
     "form_id": "05DA06CE|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -28621,7 +28621,7 @@
   },
   {
     "original": "For <dur> seconds, every third bow shot sends out a volley of <(3 - 7)> <Firebolts>, based on your illusion level.",
-    "string": "在 <dur> 秒内，每隔三次射箭会根据你的幻术等级发出一轮 <(3 - 7)> 个 <Firebolts>。",
+    "string": "在 <dur> 秒内，每隔三次射箭会根据你的幻术等级发出一轮 <(3 - 7)> 个 <火焰箭>。",
     "status": "TranslationComplete",
     "form_id": "05DAA921|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -28639,7 +28639,7 @@
   },
   {
     "original": "For <dur> seconds, every third bow shot sends out a volley of <(3 - 7)> <Ice Spikes>, based on your illusion level.",
-    "string": "在 <dur> 秒内，每隔三次射箭会根据你的幻术等级发出一轮 <(3 - 7)> 个 <Ice Spikes>。",
+    "string": "在 <dur> 秒内，每隔三次射箭会根据你的幻术等级发出一轮 <(3 - 7)> 个 <冰刺>。",
     "status": "TranslationComplete",
     "form_id": "05DAA926|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -28657,7 +28657,7 @@
   },
   {
     "original": "For <dur> seconds, every fifth bow shot sends out a volley of <(3 - 7)> <Fireballs>, based on your illusion level.",
-    "string": "在 <dur> 秒内，每隔五次射箭会根据你的幻术等级发出一轮 <(3 - 7)> 个 <Fireballs>。",
+    "string": "在 <dur> 秒内，每隔五次射箭会根据你的幻术等级发出一轮 <(3 - 7)> 个 <火球>。",
     "status": "TranslationComplete",
     "form_id": "05DAFA4E|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -28675,7 +28675,7 @@
   },
   {
     "original": "For <dur> seconds, every fifth bow shot sends out a volley of <(3 - 7)> <Icy Spears>, based on your illusion level.",
-    "string": "在 <dur> 秒内，每隔五次射箭会根据你的幻术等级发出一轮 <(3 - 7)> 个 <Icy Spears>。",
+    "string": "在 <dur> 秒内，每隔五次射箭会根据你的幻术等级发出一轮 <(3 - 7)> 个 <冰矛>。",
     "status": "TranslationComplete",
     "form_id": "05DAFA4F|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -28693,7 +28693,7 @@
   },
   {
     "original": "For <dur> seconds, every other bow shot sends out a <Lightning Bolt>.",
-    "string": "在 <dur> 秒内，每隔一次射箭就会发出一道 <Lightning Bolt>。",
+    "string": "在 <dur> 秒内，每隔一次射箭就会发出一道 <闪电箭>。",
     "status": "TranslationComplete",
     "form_id": "05DAFA54|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -28711,7 +28711,7 @@
   },
   {
     "original": "For <dur> seconds, firing a bow sends out <a> <Thunderbolt>.",
-    "string": "在 <dur> 秒内，射箭会发出一道 <a> <Thunderbolt>。",
+    "string": "在 <dur> 秒内，射箭会发出一道 <霹雳术>。",
     "status": "TranslationComplete",
     "form_id": "05DAFA57|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -28918,7 +28918,7 @@
   },
   {
     "original": "For <dur> seconds, your next <3> bow shots fire out additional spectral arrows that deal <mag> magical damage. If all three shots strike a target, <Relentless Precision> is recast on yourself, you regain <mag> stamina, and <Relentless Precision> deals double damage for <dur> seconds.",
-    "string": "在 <dur> 秒内，你接下来的 <3> 次弓箭射击会额外射出造成 <mag> 点魔法伤害的幽灵箭。若三箭全部命中同一目标，则对你再次施放 <Relentless Precision>，恢复 <mag> 点耐力，且 <Relentless Precision> 在 <dur> 秒内造成双倍伤害。",
+    "string": "在 <dur> 秒内，你接下来的 <3> 次弓箭射击会额外射出造成 <mag> 点魔法伤害的幽灵箭。若三箭全部命中同一目标，则对你再次施放 <无情精准>，恢复 <mag> 点耐力，且 <无情精准> 在 <dur> 秒内造成双倍伤害。",
     "status": "TranslationComplete",
     "form_id": "05DD326D|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -29557,7 +29557,7 @@
   },
   {
     "original": "Summons a Putrid Imp for <dur> seconds wherever the caster is pointing. Its <Putrid Fire> deals <3> fire damage per second for <10> seconds. Whenever an enemy burning from <Putrid Fire> takes damage not from the Imp, its attacker loses <10> magicka and the target takes <10> fire damage.",
-    "string": "在施法者所指之处召唤一只腐败小鬼，持续 <dur> 秒。它的 <Putrid Fire> 每秒造成 <3> 点火焰伤害，持续 <10> 秒。每当受到 <Putrid Fire> 灼烧的敌人受到非来自该小鬼的伤害时，攻击者失去 <10> 点魔力，目标受到 <10> 点火焰伤害。",
+    "string": "在施法者所指之处召唤一只腐败小鬼，持续 <dur> 秒。它的 <腐败火焰> 每秒造成 <3> 点火焰伤害，持续 <10> 秒。每当受到 <腐败火焰> 灼烧的敌人受到非来自该小鬼的伤害时，攻击者失去 <10> 点魔力，目标受到 <10> 点火焰伤害。",
     "status": "TranslationComplete",
     "form_id": "05E33860|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -30610,7 +30610,7 @@
   },
   {
     "original": "Binds the spirit of an elemental atronach into a bound weapon. It becomes either a <Burning Edge>, a <Frozen Maul>, or a <Storm Bow> spell that you may cast for free. <Atronach Binding> has a <75%> chance to fail on enemy atronachs. ",
-    "string": "将元素侍灵的灵魂束缚为一件束缚武器。它会变成 <Burning Edge>、<Frozen Maul> 或 <Storm Bow> 法术之一，你可以免费施放。<Atronach Binding> 对敌方侍灵有 <75%> 的失败几率。 ",
+    "string": "将元素侍灵的灵魂束缚为一件束缚武器。它会变成 <燃烧锋刃>、<冰封摩尔> 或 <风暴弓> 法术之一，你可以免费施放。<侍灵束缚> 对敌方侍灵有 <75%> 的失败几率。 ",
     "status": "TranslationComplete",
     "form_id": "05E8ED93|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -30835,7 +30835,7 @@
   },
   {
     "original": "Melds two allied atronachs of the same element, transforming them into either an <Incandescent Archon>, a <Brumal Archon>, or a <Tempestuous Archon> for <dur> seconds. You may only possess one Archon at a time.",
-    "string": "融合两个同元素的友方侍灵，将其转化为 <Incandescent Archon>、<Brumal Archon> 或 <Tempestuous Archon> 之一，持续 <dur> 秒。你同一时间只能拥有一只执政官。",
+    "string": "融合两个同元素的友方侍灵，将其转化为 <炽白阿尔孔>、<寒冬阿尔孔> 或 <狂烈阿尔孔> 之一，持续 <dur> 秒。你同一时间只能拥有一只执政官。",
     "status": "TranslationComplete",
     "form_id": "05EA3242|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -30862,7 +30862,7 @@
   },
   {
     "original": "Cast <Unleash Archon> on another fire atronach to summon an  <Incandescent Archon>.",
-    "string": "对另一只火焰侍灵施放 <Unleash Archon> 以召唤一只 <Incandescent Archon>。",
+    "string": "对另一只火焰侍灵施放 <释放阿尔孔> 以召唤一只 <炽白阿尔孔>。",
     "status": "TranslationComplete",
     "form_id": "05EAD482|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -30880,7 +30880,7 @@
   },
   {
     "original": "Cast <Unleash Archon> on another frost atronach to summon a <Brumal Archon>.",
-    "string": "对另一只冰霜侍灵施放 <Unleash Archon> 以召唤一只 <Brumal Archon>。",
+    "string": "对另一只冰霜侍灵施放 <释放阿尔孔> 以召唤一只 <寒冬阿尔孔>。",
     "status": "TranslationComplete",
     "form_id": "05EAD483|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -30898,7 +30898,7 @@
   },
   {
     "original": "Cast <Unleash Archon> on another storm atronach to summon a <Tempestuous Archon>.",
-    "string": "对另一只风暴侍灵施放 <Unleash Archon> 以召唤一只 <Tempestuous Archon>。",
+    "string": "对另一只风暴侍灵施放 <释放阿尔孔> 以召唤一只 <狂烈阿尔孔>。",
     "status": "TranslationComplete",
     "form_id": "05EAD484|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -31627,7 +31627,7 @@
   },
   {
     "original": "For <dur> seconds, the target loses <mag>% magic resist and takes <5> magical damage whenever they are struck. If their attacker is a daedra, this damage is tripled and <Daedric Resonance's> duration is reset. If they die during this duration, fills a soul gem.",
-    "string": "在 <dur> 秒内，目标失去 <mag>% 魔法抗性，且每次被命中受到 <5> 点魔法伤害。若攻击者为迪德拉，此伤害变为三倍，并重置 <Daedric Resonance's> 的持续时间。若目标在此期间死亡，会填充一颗灵魂石。",
+    "string": "在 <dur> 秒内，目标失去 <mag>% 魔法抗性，且每次被命中受到 <5> 点魔法伤害。若攻击者为迪德拉，此伤害变为三倍，并重置 <迪德拉共鸣> 的持续时间。若目标在此期间死亡，会填充一颗灵魂石。",
     "status": "TranslationComplete",
     "form_id": "05EFE724|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -31654,7 +31654,7 @@
   },
   {
     "original": "For <dur> seconds, the target loses <mag>% magic resist and takes <5> magical damage whenever they are struck. If their attacker is a daedra, this damage is tripled and <Daedric Resonance's> duration is reset.",
-    "string": "在 <dur> 秒内，目标失去 <mag>% 魔法抗性，且每次被命中受到 <5> 点魔法伤害。若攻击者为迪德拉，此伤害变为三倍，并重置 <Daedric Resonance's> 的持续时间。",
+    "string": "在 <dur> 秒内，目标失去 <mag>% 魔法抗性，且每次被命中受到 <5> 点魔法伤害。若攻击者为迪德拉，此伤害变为三倍，并重置 <迪德拉共鸣> 的持续时间。",
     "status": "TranslationComplete",
     "form_id": "05F03849|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -31978,7 +31978,7 @@
   },
   {
     "original": "Creates a 15 foot radius pool of noxious slime for <30> seconds. All living units within the ooze are slowed and take <15> poison damage per second, while undead units regain <15> health per second and move faster. Whenever any unit covered in ooze dies, another pool of <Necrotic Ooze> is formed around their corpse.",
-    "string": "制造一滩 15 英尺半径的剧毒黏液，持续 <30> 秒。黏液中的所有活体单位会被减速，每秒受到 <15> 点毒素伤害；亡灵单位则每秒恢复 <15> 点生命并移动更快。每当任何沾满黏液的死亡，其尸体周围会形成另一滩 <Necrotic Ooze>。",
+    "string": "制造一滩 15 英尺半径的剧毒黏液，持续 <30> 秒。黏液中的所有活体单位会被减速，每秒受到 <15> 点毒素伤害；亡灵单位则每秒恢复 <15> 点生命并移动更快。每当任何沾满黏液的死亡，其尸体周围会形成另一滩 <死灵软泥>。",
     "status": "TranslationComplete",
     "form_id": "05F2C195|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -33040,7 +33040,7 @@
   },
   {
     "original": "Concentrate to drain <10%> of your current health per second and heal the target undead unit for that amount plus <mag> health per second. Maintaining <Vigor Mortis> for <6> seconds grants the target <Unholy Strength>,",
-    "string": "聚气每秒吸取你当前生命的 <10%>，并为目标亡灵单位每秒恢复等量加 <mag> 点生命。维持 <Vigor Mortis> 达 <6> 秒会使目标获得 <Unholy Strength>，",
+    "string": "聚气每秒吸取你当前生命的 <10%>，并为目标亡灵单位每秒恢复等量加 <mag> 点生命。维持 <活力死亡> 达 <6> 秒会使目标获得 <邪恶之力>，",
     "status": "TranslationComplete",
     "form_id": "05FA0C55|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -33112,7 +33112,7 @@
   },
   {
     "original": "Whenever a unit under the effect of <Fires of Undeath> dies, they are reanimated under your control for <dur> seconds.",
-    "string": "每当受 <Fires of Undeath> 影响的单位死亡时，它会在 <dur> 秒内被复活并受你控制。",
+    "string": "每当受 <不死的火焰> 影响的单位死亡时，它会在 <dur> 秒内被复活并受你控制。",
     "status": "TranslationComplete",
     "form_id": "05FA0C63|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -33265,7 +33265,7 @@
   },
   {
     "original": "and summon a <Skeleton> warrior or archer at random for <dur> seconds.",
-    "string": "并在 <dur> 秒内随机召唤一具 <Skeleton> 战士或弓手。",
+    "string": "并在 <dur> 秒内随机召唤一具 <骷髅> 战士或弓手。",
     "status": "TranslationComplete",
     "form_id": "05FAFFF9|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -44929,7 +44929,7 @@
   },
   {
     "original": "The helmet of one of Garridan Stalrous's devotees, enchanted with a permanent <light> effect.",
-    "string": "加里丹·斯塔勒斯一位信徒的头盔，附有永久的 <light> 效果。",
+    "string": "加里丹·斯塔勒斯一位信徒的头盔，附有永久的 <光照> 效果。",
     "status": "TranslationComplete",
     "form_id": "06078DFE|PoE-BeyondSkyrimBruma-Patch.esp",
     "type": "ARMO DESC",
@@ -44992,7 +44992,7 @@
   },
   {
     "original": "When bashing, deals <chaos damage> to the target.",
-    "string": "用盾击时，对目标造成 <chaos damage>。",
+    "string": "用盾击时，对目标造成 <混乱伤害>。",
     "status": "TranslationComplete",
     "form_id": "06093AA1|PoE-BeyondSkyrimBruma-Patch.esp",
     "type": "ARMO DESC",
@@ -60076,7 +60076,7 @@
   },
   {
     "original": "Cast on a corpse to implant it with a <Chaurus Reaper> egg that will hatch in <dur> seconds. Hatched creatures are allied with you.",
-    "string": "对尸体施放，植入一颗 <Chaurus Reaper> 卵，<dur> 秒后孵化。孵化出的生物与你结盟。",
+    "string": "对尸体施放，植入一颗 <查鲁斯收割者> 卵，<dur> 秒后孵化。孵化出的生物与你结盟。",
     "status": "TranslationComplete",
     "form_id": "0514A91A|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -72424,7 +72424,7 @@
   },
   {
     "original": "Bolts deal <mag> sun damage for <dur> seconds to undead and may increase thirst or trigger <Wassail>.",
-    "string": "弩箭在 <dur> 秒内对亡灵造成 <mag> 点阳光伤害，并可能增加口渴或触发 <Wassail>。",
+    "string": "弩箭在 <dur> 秒内对亡灵造成 <mag> 点阳光伤害，并可能增加口渴或触发 <狂欢>。",
     "status": "TranslationComplete",
     "form_id": "07153EB0|PoE-Sacrosanct Compatibility Patch.esp",
     "type": "MGEF DNAM",
