@@ -284,5 +284,7 @@
   "HitIndicators.IncomingShowTip": "两半随敌人拉弓或蓄力而收拢，蓄满时合拢，射出时向内一收。先为中性色，就绪后转为警示色",
   "HitIndicators.IncomingTip": "侦测范围外的标记，指向正朝你飞来的箭矢、弩矢、法术或吐息",
   "Look.ExtensionsChargedTip": "扩展与其他模组的状态条，以及发现后的侦测标记",
-  "Look.ExtensionsReleasedTip": "扩展与其他模组的状态条"
+  "Look.ExtensionsReleasedTip": "扩展与其他模组的状态条",
+  "HitIndicators.HitDuration": "持续时间",
+  "HitIndicators.HitDurationTip": "标记与特效的持续时间"
 }

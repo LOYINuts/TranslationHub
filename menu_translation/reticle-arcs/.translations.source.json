@@ -125,6 +125,8 @@
       "HitIndicators.BlockedHits": "Blocked",
       "HitIndicators.BlockedHitsTip": "A dull, split mark when the target blocks, even with Ranged or Melee off",
       "HitIndicators.Flourishes": "None|Glint|Shockwave|Burst",
+      "HitIndicators.HitDuration": "Duration",
+      "HitIndicators.HitDurationTip": "How long the marks and flourishes last",
       "HitIndicators.HitStyle": "Style",
       "HitIndicators.HitStyleTip": "A mark around the crosshair when a hit lands",
       "HitIndicators.HitStyles": "None|Ticks|Arcs|Chevrons|Ring|Diamond|Notches|Dots|Rays|Parentheses",
