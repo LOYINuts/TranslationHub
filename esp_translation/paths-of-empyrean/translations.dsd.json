@@ -2836,7 +2836,7 @@
   },
   {
     "original": "Conjure Boneman",
-    "string": "骸骨仆从",
+    "string": "召唤骸骨仆从",
     "status": "TranslationComplete",
     "form_id": "020045BC|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -9622,7 +9622,7 @@
   },
   {
     "original": "Conjure Potent Wolf Familiar",
-    "string": "召唤强效狼使魔",
+    "string": "召唤强力狼使魔",
     "status": "TranslationComplete",
     "form_id": "0607FCCC|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -9631,7 +9631,7 @@
   },
   {
     "original": "Conjure Potent Seeker",
-    "string": "召唤强效探求者",
+    "string": "召唤强力探求者",
     "status": "TranslationComplete",
     "form_id": "0607FCCE|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -9640,7 +9640,7 @@
   },
   {
     "original": "Potent Ash Guardian",
-    "string": "强效灰烬守护者",
+    "string": "强力灰烬守护者",
     "status": "TranslationComplete",
     "form_id": "0607FCD2|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -9667,7 +9667,7 @@
   },
   {
     "original": "Conjure Potent Dremora Lord",
-    "string": "召唤强效魔人领主",
+    "string": "召唤强力魔人领主",
     "status": "TranslationComplete",
     "form_id": "0607FCD5|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -11989,7 +11989,7 @@
   },
   {
     "original": "Conjure Potent Wolf Familiar",
-    "string": "召唤强效狼使魔",
+    "string": "召唤强力狼使魔",
     "status": "TranslationComplete",
     "form_id": "06217BCE|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -11998,7 +11998,7 @@
   },
   {
     "original": "Conjure Potent Mammoth Familiar",
-    "string": "召唤强效猛犸使魔",
+    "string": "召唤强力猛犸使魔",
     "status": "TranslationComplete",
     "form_id": "06217BCF|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12007,7 +12007,7 @@
   },
   {
     "original": "Conjure Potent Lurker",
-    "string": "召唤强效深潜者",
+    "string": "召唤强力深潜者",
     "status": "TranslationComplete",
     "form_id": "06217BD0|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12016,7 +12016,7 @@
   },
   {
     "original": "Conjure Potent Winged Twilight",
-    "string": "召唤强效曙暮翼魔",
+    "string": "召唤强力曙暮翼魔",
     "status": "TranslationComplete",
     "form_id": "06217BD1|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12025,7 +12025,7 @@
   },
   {
     "original": "Conjure Potent Sabrecat Familiar",
-    "string": "召唤强效剑齿虎使魔",
+    "string": "召唤强力剑齿虎使魔",
     "status": "TranslationComplete",
     "form_id": "06217BD2|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12034,7 +12034,7 @@
   },
   {
     "original": "Conjure Potent Dremora Berserker",
-    "string": "召唤强效魔人狂战士",
+    "string": "召唤强力魔人狂战士",
     "status": "TranslationComplete",
     "form_id": "06217BD3|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12043,7 +12043,7 @@
   },
   {
     "original": "Conjure Potent Bear Familiar",
-    "string": "召唤强效熊使魔",
+    "string": "召唤强力熊使魔",
     "status": "TranslationComplete",
     "form_id": "06217BD4|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12052,7 +12052,7 @@
   },
   {
     "original": "Conjure Potent Dremora Sorceress",
-    "string": "召唤强效魔人女术士",
+    "string": "召唤强力魔人女术士",
     "status": "TranslationComplete",
     "form_id": "06217BD5|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12061,7 +12061,7 @@
   },
   {
     "original": "Conjure Potent Troll Familiar",
-    "string": "召唤强效巨魔使魔",
+    "string": "召唤强力巨魔使魔",
     "status": "TranslationComplete",
     "form_id": "06217BD6|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12070,7 +12070,7 @@
   },
   {
     "original": "Faithful Potent Bear Familiar",
-    "string": "忠诚强效熊使魔",
+    "string": "忠诚强力熊使魔",
     "status": "TranslationComplete",
     "form_id": "06217BD7|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12079,7 +12079,7 @@
   },
   {
     "original": "Faithful Potent Sabre Cat Familiar",
-    "string": "忠诚强效剑齿虎使魔",
+    "string": "忠诚强力剑齿虎使魔",
     "status": "TranslationComplete",
     "form_id": "06217BD8|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12088,7 +12088,7 @@
   },
   {
     "original": "Faithful Potent Troll Familiar",
-    "string": "忠诚强效巨魔使魔",
+    "string": "忠诚强力巨魔使魔",
     "status": "TranslationComplete",
     "form_id": "06217BD9|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12097,7 +12097,7 @@
   },
   {
     "original": "Faithful Potent Wolf Familiar",
-    "string": "忠诚强效狼使魔",
+    "string": "忠诚强力狼使魔",
     "status": "TranslationComplete",
     "form_id": "06217BDA|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -18919,7 +18919,7 @@
   },
   {
     "original": "Conjure Boneman",
-    "string": "骸骨仆从",
+    "string": "召唤骸骨仆从",
     "status": "TranslationComplete",
     "form_id": "0628D00E|PathsOfEmpyrean.esp",
     "type": "ENCH FULL",
@@ -23590,7 +23590,7 @@
   },
   {
     "original": "Potent Bear Familiar",
-    "string": "强效熊使魔",
+    "string": "强力熊使魔",
     "status": "TranslationComplete",
     "form_id": "06217BE3|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23599,7 +23599,7 @@
   },
   {
     "original": "Potent Mammoth Familiar",
-    "string": "强效猛犸使魔",
+    "string": "强力猛犸使魔",
     "status": "TranslationComplete",
     "form_id": "06217BE4|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23608,7 +23608,7 @@
   },
   {
     "original": "Potent Sabrecat Familiar",
-    "string": "强效剑齿虎使魔",
+    "string": "强力剑齿虎使魔",
     "status": "TranslationComplete",
     "form_id": "06217BE5|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23617,7 +23617,7 @@
   },
   {
     "original": "Potent Troll Familiar",
-    "string": "强效巨魔使魔",
+    "string": "强力巨魔使魔",
     "status": "TranslationComplete",
     "form_id": "06217BE6|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23626,7 +23626,7 @@
   },
   {
     "original": "Potent Wolf Familiar",
-    "string": "强效狼使魔",
+    "string": "强力狼使魔",
     "status": "TranslationComplete",
     "form_id": "06217BE7|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -25615,7 +25615,7 @@
   },
   {
     "original": "Potent Horse Familiar",
-    "string": "强效马使魔",
+    "string": "强力马使魔",
     "status": "TranslationComplete",
     "form_id": "065438B6|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -27235,7 +27235,7 @@
   },
   {
     "original": "Scroll of Conjure Boneman",
-    "string": "骸骨仆从卷轴",
+    "string": "召唤骸骨仆从卷轴",
     "status": "TranslationComplete",
     "form_id": "06000C7D|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -34849,7 +34849,7 @@
   },
   {
     "original": "Memorize: Scroll of Conjure Boneman",
-    "string": "记忆：骸骨仆从卷轴",
+    "string": "记忆：召唤骸骨仆从卷轴",
     "status": "TranslationComplete",
     "form_id": "062500EE|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -44551,7 +44551,7 @@
   },
   {
     "original": "Potent Flame Thrall",
-    "string": "强效火焰奴仆",
+    "string": "强力火焰奴仆",
     "status": "TranslationComplete",
     "form_id": "000CDECC|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -44560,7 +44560,7 @@
   },
   {
     "original": "Potent Frost Thrall",
-    "string": "强效冰霜奴仆",
+    "string": "强力冰霜奴仆",
     "status": "TranslationComplete",
     "form_id": "000CDECD|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -44569,7 +44569,7 @@
   },
   {
     "original": "Potent Storm Thrall",
-    "string": "强效风暴奴仆",
+    "string": "强力风暴奴仆",
     "status": "TranslationComplete",
     "form_id": "000CDECE|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -44668,7 +44668,7 @@
   },
   {
     "original": "Potent Winged Twilight",
-    "string": "强效曙暮翼魔",
+    "string": "强力曙暮翼魔",
     "status": "TranslationComplete",
     "form_id": "06217BC8|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -44704,7 +44704,7 @@
   },
   {
     "original": "Potent Winged Twilight",
-    "string": "强效曙暮翼魔",
+    "string": "强力曙暮翼魔",
     "status": "TranslationComplete",
     "form_id": "06217BC9|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -45010,7 +45010,7 @@
   },
   {
     "original": "Potent Familiar",
-    "string": "强效使魔",
+    "string": "强力使魔",
     "status": "TranslationComplete",
     "form_id": "0607FCCB|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -45019,7 +45019,7 @@
   },
   {
     "original": "Potent Seeker",
-    "string": "强效探求者",
+    "string": "强力探求者",
     "status": "TranslationComplete",
     "form_id": "0607FCCD|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -45028,7 +45028,7 @@
   },
   {
     "original": "Potent Ash Guardian",
-    "string": "强效灰烬守护者",
+    "string": "强力灰烬守护者",
     "status": "TranslationComplete",
     "form_id": "0607FCCF|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -45037,7 +45037,7 @@
   },
   {
     "original": "Potent Dremora Lord",
-    "string": "强效魔人领主",
+    "string": "强力魔人领主",
     "status": "TranslationComplete",
     "form_id": "0607FCD3|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -45352,7 +45352,7 @@
   },
   {
     "original": "Potent Dremora Berserker",
-    "string": "强效魔人狂战士",
+    "string": "强力魔人狂战士",
     "status": "TranslationComplete",
     "form_id": "06217BBC|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -45361,7 +45361,7 @@
   },
   {
     "original": "Potent Dremora Sorceress",
-    "string": "强效魔人女术士",
+    "string": "强力魔人女术士",
     "status": "TranslationComplete",
     "form_id": "06217BBD|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -45370,7 +45370,7 @@
   },
   {
     "original": "Faithful Potent Bear Familiar",
-    "string": "忠诚强效熊使魔",
+    "string": "忠诚强力熊使魔",
     "status": "TranslationComplete",
     "form_id": "06217BBE|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -45379,7 +45379,7 @@
   },
   {
     "original": "Potent Bear Familiar",
-    "string": "强效熊使魔",
+    "string": "强力熊使魔",
     "status": "TranslationComplete",
     "form_id": "06217BBF|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -45388,7 +45388,7 @@
   },
   {
     "original": "Potent Mammoth Familiar",
-    "string": "强效猛犸使魔",
+    "string": "强力猛犸使魔",
     "status": "TranslationComplete",
     "form_id": "06217BC0|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -45397,7 +45397,7 @@
   },
   {
     "original": "Faithful Potent Sabre Cat Familiar",
-    "string": "忠诚强效剑齿虎使魔",
+    "string": "忠诚强力剑齿虎使魔",
     "status": "TranslationComplete",
     "form_id": "06217BC1|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -45415,7 +45415,7 @@
   },
   {
     "original": "Faithful Potent Troll Familiar",
-    "string": "忠诚强效巨魔使魔",
+    "string": "忠诚强力巨魔使魔",
     "status": "TranslationComplete",
     "form_id": "06217BC3|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -45424,7 +45424,7 @@
   },
   {
     "original": "Potent Troll Familiar",
-    "string": "强效巨魔使魔",
+    "string": "强力巨魔使魔",
     "status": "TranslationComplete",
     "form_id": "06217BC4|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -45433,7 +45433,7 @@
   },
   {
     "original": "Faithful Potent Wolf Familiar",
-    "string": "忠诚强效狼使魔",
+    "string": "忠诚强力狼使魔",
     "status": "TranslationComplete",
     "form_id": "06217BC5|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -45442,7 +45442,7 @@
   },
   {
     "original": "Potent Wolf Familiar",
-    "string": "强效狼使魔",
+    "string": "强力狼使魔",
     "status": "TranslationComplete",
     "form_id": "06217BC6|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -45451,7 +45451,7 @@
   },
   {
     "original": "Potent Lurker",
-    "string": "强效深潜者",
+    "string": "强力深潜者",
     "status": "TranslationComplete",
     "form_id": "06217BC7|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -45478,7 +45478,7 @@
   },
   {
     "original": "Potent Winged Twilight Matriarch",
-    "string": "强效曙暮翼魔女族长",
+    "string": "强力曙暮翼魔女族长",
     "status": "TranslationComplete",
     "form_id": "06217BCA|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -45649,7 +45649,7 @@
   },
   {
     "original": "Potent Horse Familiar",
-    "string": "强效马使魔",
+    "string": "强力马使魔",
     "status": "TranslationComplete",
     "form_id": "065438B1|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -45658,7 +45658,7 @@
   },
   {
     "original": "Faithful Potent Horse Familiar",
-    "string": "忠诚强效马使魔",
+    "string": "忠诚强力马使魔",
     "status": "TranslationComplete",
     "form_id": "065438B3|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -45793,7 +45793,7 @@
   },
   {
     "original": "Potent Sabre Cat Familiar",
-    "string": "强效剑齿虎使魔",
+    "string": "强力剑齿虎使魔",
     "status": "TranslationComplete",
     "form_id": "06217BC2|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -67591,7 +67591,7 @@
   },
   {
     "original": "Potent Pride of Hirstaang",
-    "string": "强效希斯塔昂之傲",
+    "string": "强力希斯塔昂之傲",
     "status": "TranslationComplete",
     "form_id": "08000003|PoE-CCArcaneAccessories-Patch.esp",
     "type": "MGEF FULL",
@@ -67663,7 +67663,7 @@
   },
   {
     "original": "Potent Bear",
-    "string": "强效熊",
+    "string": "强力熊",
     "status": "TranslationComplete",
     "form_id": "08000005|PoE-CCArcaneAccessories-Patch.esp",
     "type": "NPC_ FULL",
@@ -75655,7 +75655,7 @@
   },
   {
     "original": "Conjure Potent Dark Seducer Archer",
-    "string": "召唤强效黑暗诱惑者弓手",
+    "string": "召唤强力黑暗诱惑者弓手",
     "status": "TranslationComplete",
     "form_id": "08000001|PoE-CCSaintsAndSeducers-Patch.esp",
     "type": "MGEF FULL",
@@ -75664,7 +75664,7 @@
   },
   {
     "original": "Conjure Potent Dark Seducer Warrior",
-    "string": "召唤强效黑暗诱惑者战士",
+    "string": "召唤强力黑暗诱惑者战士",
     "status": "TranslationComplete",
     "form_id": "08000002|PoE-CCSaintsAndSeducers-Patch.esp",
     "type": "MGEF FULL",
@@ -75673,7 +75673,7 @@
   },
   {
     "original": "Conjure Potent Golden Saint Archer",
-    "string": "召唤强效黄金圣徒弓手",
+    "string": "召唤强力黄金圣徒弓手",
     "status": "TranslationComplete",
     "form_id": "08000003|PoE-CCSaintsAndSeducers-Patch.esp",
     "type": "MGEF FULL",
@@ -75682,7 +75682,7 @@
   },
   {
     "original": "Conjure Potent Golden Saint Warrior",
-    "string": "召唤强效黄金圣徒战士",
+    "string": "召唤强力黄金圣徒战士",
     "status": "TranslationComplete",
     "form_id": "08000004|PoE-CCSaintsAndSeducers-Patch.esp",
     "type": "MGEF FULL",
@@ -75691,7 +75691,7 @@
   },
   {
     "original": "Conjure Potent Staada",
-    "string": "召唤强效斯塔达",
+    "string": "召唤强力斯塔达",
     "status": "TranslationComplete",
     "form_id": "08000005|PoE-CCSaintsAndSeducers-Patch.esp",
     "type": "MGEF FULL",
@@ -76690,7 +76690,7 @@
   },
   {
     "original": "Potent Dark Seducer Archer",
-    "string": "强效黑暗诱惑者弓手",
+    "string": "强力黑暗诱惑者弓手",
     "status": "TranslationComplete",
     "form_id": "08000006|PoE-CCSaintsAndSeducers-Patch.esp",
     "type": "NPC_ FULL",
@@ -76699,7 +76699,7 @@
   },
   {
     "original": "Potent Dark Seducer Warrior",
-    "string": "强效黑暗诱惑者战士",
+    "string": "强力黑暗诱惑者战士",
     "status": "TranslationComplete",
     "form_id": "08000007|PoE-CCSaintsAndSeducers-Patch.esp",
     "type": "NPC_ FULL",
@@ -76708,7 +76708,7 @@
   },
   {
     "original": "Potent Golden Saint Archer",
-    "string": "强效黄金圣徒弓手",
+    "string": "强力黄金圣徒弓手",
     "status": "TranslationComplete",
     "form_id": "08000008|PoE-CCSaintsAndSeducers-Patch.esp",
     "type": "NPC_ FULL",
@@ -76717,7 +76717,7 @@
   },
   {
     "original": "Potent Golden Saint Warrior",
-    "string": "强效黄金圣徒战士",
+    "string": "强力黄金圣徒战士",
     "status": "TranslationComplete",
     "form_id": "08000009|PoE-CCSaintsAndSeducers-Patch.esp",
     "type": "NPC_ FULL",
@@ -76726,7 +76726,7 @@
   },
   {
     "original": "Potent Staada",
-    "string": "强效斯塔达",
+    "string": "强力斯塔达",
     "status": "TranslationComplete",
     "form_id": "0800000A|PoE-CCSaintsAndSeducers-Patch.esp",
     "type": "NPC_ FULL",
@@ -77347,7 +77347,7 @@
   },
   {
     "original": "Potent Daedric Horse",
-    "string": "强效迪德拉马",
+    "string": "强力迪德拉马",
     "status": "TranslationComplete",
     "form_id": "08000001|PoE-CCTheCause-Patch.esp",
     "type": "NPC_ FULL",

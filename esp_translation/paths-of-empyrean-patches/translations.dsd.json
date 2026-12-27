@@ -6904,7 +6904,7 @@
   },
   {
     "original": "Potent Sabre Cat Familiar",
-    "string": "强效剑齿虎使魔",
+    "string": "强力剑齿虎使魔",
     "status": "TranslationComplete",
     "form_id": "08000800|PoE-AetherialTomesPatch.esp",
     "type": "NPC_ FULL",
@@ -6913,7 +6913,7 @@
   },
   {
     "original": "Potent Spriggan",
-    "string": "强效木灵",
+    "string": "强力木灵",
     "status": "TranslationComplete",
     "form_id": "08000802|PoE-AetherialTomesPatch.esp",
     "type": "NPC_ FULL",
@@ -6922,7 +6922,7 @@
   },
   {
     "original": "Potent Bear Familiar",
-    "string": "强效熊使魔",
+    "string": "强力熊使魔",
     "status": "TranslationComplete",
     "form_id": "08000804|PoE-AetherialTomesPatch.esp",
     "type": "NPC_ FULL",
@@ -6931,7 +6931,7 @@
   },
   {
     "original": "Potent Spriggan Matron",
-    "string": "强效木灵婆",
+    "string": "强力木灵婆",
     "status": "TranslationComplete",
     "form_id": "08000806|PoE-AetherialTomesPatch.esp",
     "type": "NPC_ FULL",
@@ -6940,7 +6940,7 @@
   },
   {
     "original": "Potent Spriggan Earth Mother",
-    "string": "强效木灵地母",
+    "string": "强力木灵地母",
     "status": "TranslationComplete",
     "form_id": "08000808|PoE-AetherialTomesPatch.esp",
     "type": "NPC_ FULL",
@@ -6949,7 +6949,7 @@
   },
   {
     "original": "Potent Troll Familiar",
-    "string": "强效巨魔使魔",
+    "string": "强力巨魔使魔",
     "status": "TranslationComplete",
     "form_id": "0800080A|PoE-AetherialTomesPatch.esp",
     "type": "NPC_ FULL",
@@ -7669,7 +7669,7 @@
   },
   {
     "original": "Conjure Potent Dremora Honor Guard",
-    "string": "召唤强效魔人荣耀守卫",
+    "string": "召唤强力魔人荣耀守卫",
     "status": "TranslationComplete",
     "form_id": "08000003|PoE-Apocalypse-Patch.esp",
     "type": "MGEF FULL",
@@ -7714,7 +7714,7 @@
   },
   {
     "original": "Conjure Potent Dremora Champion",
-    "string": "召唤强效魔人勇士",
+    "string": "召唤强力魔人勇士",
     "status": "TranslationComplete",
     "form_id": "08000011|PoE-Apocalypse-Patch.esp",
     "type": "MGEF FULL",
@@ -8029,7 +8029,7 @@
   },
   {
     "original": "Conjure Potent Herne",
-    "string": "召唤强效赫恩",
+    "string": "召唤强力赫恩",
     "status": "TranslationComplete",
     "form_id": "08000005|PoE-Apocalypse-Patch.esp",
     "type": "MGEF FULL",
@@ -8056,7 +8056,7 @@
   },
   {
     "original": "Conjure Potent Xivilai Lord",
-    "string": "召唤强效希维莱领主",
+    "string": "召唤强力希维莱领主",
     "status": "TranslationComplete",
     "form_id": "08000006|PoE-Apocalypse-Patch.esp",
     "type": "MGEF FULL",
@@ -8083,7 +8083,7 @@
   },
   {
     "original": "Conjure Potent Dremora Assassin",
-    "string": "召唤强效魔人刺客",
+    "string": "召唤强力魔人刺客",
     "status": "TranslationComplete",
     "form_id": "08000007|PoE-Apocalypse-Patch.esp",
     "type": "MGEF FULL",
@@ -8119,7 +8119,7 @@
   },
   {
     "original": "Conjure Potent Kyrkrim",
-    "string": "召唤强效柯克瑞姆",
+    "string": "召唤强力柯克瑞姆",
     "status": "TranslationComplete",
     "form_id": "08000009|PoE-Apocalypse-Patch.esp",
     "type": "MGEF FULL",
@@ -8146,7 +8146,7 @@
   },
   {
     "original": "Conjure Potent Weeping Daedra",
-    "string": "召唤强效哭泣迪德拉",
+    "string": "召唤强力哭泣迪德拉",
     "status": "TranslationComplete",
     "form_id": "0800000A|PoE-Apocalypse-Patch.esp",
     "type": "MGEF FULL",
@@ -8155,7 +8155,7 @@
   },
   {
     "original": "Conjure Potent Cat Totem",
-    "string": "召唤强效猫图腾",
+    "string": "召唤强力猫图腾",
     "status": "TranslationComplete",
     "form_id": "0800000B|PoE-Apocalypse-Patch.esp",
     "type": "MGEF FULL",
@@ -8164,7 +8164,7 @@
   },
   {
     "original": "Conjure Potent Bear Totem",
-    "string": "召唤强效熊图腾",
+    "string": "召唤强力熊图腾",
     "status": "TranslationComplete",
     "form_id": "0800000C|PoE-Apocalypse-Patch.esp",
     "type": "MGEF FULL",
@@ -8290,7 +8290,7 @@
   },
   {
     "original": "Conjure Potent Dremora Churl",
-    "string": "召唤强效下民级魔人",
+    "string": "召唤强力下民级魔人",
     "status": "TranslationComplete",
     "form_id": "0800000E|PoE-Apocalypse-Patch.esp",
     "type": "MGEF FULL",
@@ -8317,7 +8317,7 @@
   },
   {
     "original": "Conjure Potent Dremora Pit Fighter",
-    "string": "召唤强效魔人深坑角斗士",
+    "string": "召唤强力魔人深坑角斗士",
     "status": "TranslationComplete",
     "form_id": "0800000F|PoE-Apocalypse-Patch.esp",
     "type": "MGEF FULL",
@@ -8344,7 +8344,7 @@
   },
   {
     "original": "Conjure Potent Xivilai Sorcerer",
-    "string": "召唤强效希维莱术士",
+    "string": "召唤强力希维莱术士",
     "status": "TranslationComplete",
     "form_id": "08000010|PoE-Apocalypse-Patch.esp",
     "type": "MGEF FULL",
@@ -11071,7 +11071,7 @@
   },
   {
     "original": "Potent Weeping Daedra",
-    "string": "强效哀泣迪德拉",
+    "string": "强力哀泣迪德拉",
     "status": "TranslationComplete",
     "form_id": "0800009C|PoE-Apocalypse-Patch.esp",
     "type": "NPC_ FULL",
@@ -11089,7 +11089,7 @@
   },
   {
     "original": "Potent Dremora Honor Guard",
-    "string": "强效魔人荣耀守卫",
+    "string": "强力魔人荣耀守卫",
     "status": "TranslationComplete",
     "form_id": "0800009D|PoE-Apocalypse-Patch.esp",
     "type": "NPC_ FULL",
@@ -11161,7 +11161,7 @@
   },
   {
     "original": "Potent Bear Totem",
-    "string": "强效熊图腾",
+    "string": "强力熊图腾",
     "status": "TranslationComplete",
     "form_id": "0800009F|PoE-Apocalypse-Patch.esp",
     "type": "NPC_ FULL",
@@ -11197,7 +11197,7 @@
   },
   {
     "original": "Potent Cat Totem",
-    "string": "强效猫图腾",
+    "string": "强力猫图腾",
     "status": "TranslationComplete",
     "form_id": "080000A0|PoE-Apocalypse-Patch.esp",
     "type": "NPC_ FULL",
@@ -11215,7 +11215,7 @@
   },
   {
     "original": "Potent Herne",
-    "string": "强效赫恩",
+    "string": "强力赫恩",
     "status": "TranslationComplete",
     "form_id": "080000A1|PoE-Apocalypse-Patch.esp",
     "type": "NPC_ FULL",
@@ -11242,7 +11242,7 @@
   },
   {
     "original": "Potent Dremora Churl",
-    "string": "强效下民级魔人",
+    "string": "强力下民级魔人",
     "status": "TranslationComplete",
     "form_id": "080000A2|PoE-Apocalypse-Patch.esp",
     "type": "NPC_ FULL",
@@ -11269,7 +11269,7 @@
   },
   {
     "original": "Potent Xivilai Lord",
-    "string": "强效希维莱领主",
+    "string": "强力希维莱领主",
     "status": "TranslationComplete",
     "form_id": "080000A3|PoE-Apocalypse-Patch.esp",
     "type": "NPC_ FULL",
@@ -11305,7 +11305,7 @@
   },
   {
     "original": "Potent Dremora Assassin",
-    "string": "强效魔人刺客",
+    "string": "强力魔人刺客",
     "status": "TranslationComplete",
     "form_id": "08000098|PoE-Apocalypse-Patch.esp",
     "type": "NPC_ FULL",
@@ -11341,7 +11341,7 @@
   },
   {
     "original": "Potent Xivilai Sorcerer",
-    "string": "强效希维莱术士",
+    "string": "强力希维莱术士",
     "status": "TranslationComplete",
     "form_id": "08000099|PoE-Apocalypse-Patch.esp",
     "type": "NPC_ FULL",
@@ -11368,7 +11368,7 @@
   },
   {
     "original": "Potent Kyrkrim",
-    "string": "强效柯克瑞姆",
+    "string": "强力柯克瑞姆",
     "status": "TranslationComplete",
     "form_id": "0800009A|PoE-Apocalypse-Patch.esp",
     "type": "NPC_ FULL",
@@ -11377,7 +11377,7 @@
   },
   {
     "original": "Potent Dremora Champion",
-    "string": "强效魔人勇士",
+    "string": "强力魔人勇士",
     "status": "TranslationComplete",
     "form_id": "0800009B|PoE-Apocalypse-Patch.esp",
     "type": "NPC_ FULL",
@@ -11395,7 +11395,7 @@
   },
   {
     "original": "Potent Dremora Pit Fighter",
-    "string": "强效魔人深坑角斗士",
+    "string": "强力魔人深坑角斗士",
     "status": "TranslationComplete",
     "form_id": "0800009E|PoE-Apocalypse-Patch.esp",
     "type": "NPC_ FULL",
@@ -33823,7 +33823,7 @@
   },
   {
     "original": "Conjure Potent Howlpack Alpha",
-    "string": "召唤强效嗥叫群阿尔法",
+    "string": "召唤强力嗥叫群阿尔法",
     "status": "TranslationComplete",
     "form_id": "08000C72|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -33841,7 +33841,7 @@
   },
   {
     "original": "Conjure Potent WMindwrack Spider",
-    "string": "召唤强效心灵折磨蜘蛛",
+    "string": "召唤强力心灵折磨蜘蛛",
     "status": "TranslationComplete",
     "form_id": "08000C73|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -43750,7 +43750,7 @@
   },
   {
     "original": "Potent Howlpack Alpha",
-    "string": "强效嗥叫群阿尔法",
+    "string": "强力嗥叫群阿尔法",
     "status": "TranslationComplete",
     "form_id": "08000C6F|PoE-ArcanumFixedPatch.esp",
     "type": "NPC_ FULL",
@@ -43759,7 +43759,7 @@
   },
   {
     "original": "Potent Mindwrack Spider",
-    "string": "强效心灵折磨蜘蛛",
+    "string": "强力心灵折磨蜘蛛",
     "status": "TranslationComplete",
     "form_id": "08000C70|PoE-ArcanumFixedPatch.esp",
     "type": "NPC_ FULL",
@@ -44101,7 +44101,7 @@
   },
   {
     "original": "Conjure Potent Arclight Atronach",
-    "string": "召唤强效弧光侍灵",
+    "string": "召唤强力弧光侍灵",
     "status": "TranslationComplete",
     "form_id": "07000977|PoE-Arclight-patch.esp",
     "type": "MGEF FULL",
@@ -44128,7 +44128,7 @@
   },
   {
     "original": "Conjure Potent Arclight Monarch",
-    "string": "召唤强效弧光君王",
+    "string": "召唤强力弧光君王",
     "status": "TranslationComplete",
     "form_id": "07000979|PoE-Arclight-patch.esp",
     "type": "MGEF FULL",
@@ -44461,7 +44461,7 @@
   },
   {
     "original": "Potent Arclight Atronach",
-    "string": "强效弧光侍灵",
+    "string": "强力弧光侍灵",
     "status": "TranslationComplete",
     "form_id": "0700097C|PoE-Arclight-patch.esp",
     "type": "NPC_ FULL",
@@ -44479,7 +44479,7 @@
   },
   {
     "original": "Potent Arclight Monarch",
-    "string": "强效弧光君王",
+    "string": "强力弧光君王",
     "status": "TranslationComplete",
     "form_id": "0700097E|PoE-Arclight-patch.esp",
     "type": "NPC_ FULL",
@@ -49303,7 +49303,7 @@
   },
   {
     "original": "Potent Gloom Spider",
-    "string": "强效幽暗蜘蛛",
+    "string": "强力幽暗蜘蛛",
     "status": "TranslationComplete",
     "form_id": "09000811|PoE-CovenOfCrones-Patch.esp",
     "type": "NPC_ FULL",
@@ -50374,7 +50374,7 @@
   },
   {
     "original": "Conjure Potent Cold Flame Atronach",
-    "string": "召唤强效寒冷火焰侍灵",
+    "string": "召唤强力寒冷火焰侍灵",
     "status": "TranslationComplete",
     "form_id": "0700094B|PoE-FlamesofColdharbour-patch.esp",
     "type": "MGEF FULL",
@@ -50401,7 +50401,7 @@
   },
   {
     "original": "Conjure Potent Cold Flame Monarch",
-    "string": "召唤强效寒冷火焰君王",
+    "string": "召唤强力寒冷火焰君王",
     "status": "TranslationComplete",
     "form_id": "0700094D|PoE-FlamesofColdharbour-patch.esp",
     "type": "MGEF FULL",
@@ -50725,7 +50725,7 @@
   },
   {
     "original": "Potent Cold Flame Monarch",
-    "string": "强效寒冷火焰君王",
+    "string": "强力寒冷火焰君王",
     "status": "TranslationComplete",
     "form_id": "07000951|PoE-FlamesofColdharbour-patch.esp",
     "type": "NPC_ FULL",
@@ -50734,7 +50734,7 @@
   },
   {
     "original": "Potent Cold Flame Atronach",
-    "string": "强效寒冷火焰侍灵",
+    "string": "强力寒冷火焰侍灵",
     "status": "TranslationComplete",
     "form_id": "07000952|PoE-FlamesofColdharbour-patch.esp",
     "type": "NPC_ FULL",
@@ -51760,7 +51760,7 @@
   },
   {
     "original": "Potent Alpha Wolf",
-    "string": "强效头狼",
+    "string": "强力头狼",
     "status": "TranslationComplete",
     "form_id": "0800088D|PoE-ForgottenMagicRedone-Patch.esp",
     "type": "NPC_ FULL",
@@ -51769,7 +51769,7 @@
   },
   {
     "original": "Potent Wolf",
-    "string": "强效狼",
+    "string": "强力狼",
     "status": "TranslationComplete",
     "form_id": "0800088F|PoE-ForgottenMagicRedone-Patch.esp",
     "type": "NPC_ FULL",
@@ -52147,7 +52147,7 @@
   },
   {
     "original": "Potent Swamp Spriggan",
-    "string": "强效沼泽木灵",
+    "string": "强力沼泽木灵",
     "status": "TranslationComplete",
     "form_id": "08000811|PoE-HeartOfTheReach-Patch.esp",
     "type": "NPC_ FULL",
@@ -54901,7 +54901,7 @@
   },
   {
     "original": "Potent Cthulhoid",
-    "string": "强效克苏鲁状",
+    "string": "强力克苏鲁状",
     "status": "TranslationComplete",
     "form_id": "08000800|PoE-MMCthuloid.esp",
     "type": "NPC_ FULL",
@@ -55351,7 +55351,7 @@
   },
   {
     "original": "Potent Daedroth",
-    "string": "强效魔鳄兽",
+    "string": "强力魔鳄兽",
     "status": "TranslationComplete",
     "form_id": "08000800|PoE-MMDaedroth.esp",
     "type": "NPC_ FULL",
@@ -55360,7 +55360,7 @@
   },
   {
     "original": "Potent Daedroth",
-    "string": "强效魔鳄兽",
+    "string": "强力魔鳄兽",
     "status": "TranslationComplete",
     "form_id": "08000802|PoE-MMDaedroth.esp",
     "type": "NPC_ FULL",
@@ -55369,7 +55369,7 @@
   },
   {
     "original": "Potent Dread Daedroth",
-    "string": "强效恐惧魔鳄兽",
+    "string": "强力恐惧魔鳄兽",
     "status": "TranslationComplete",
     "form_id": "08000804|PoE-MMDaedroth.esp",
     "type": "NPC_ FULL",
@@ -55378,7 +55378,7 @@
   },
   {
     "original": "Potent Dread Daedroth",
-    "string": "强效恐惧魔鳄兽",
+    "string": "强力恐惧魔鳄兽",
     "status": "TranslationComplete",
     "form_id": "08000806|PoE-MMDaedroth.esp",
     "type": "NPC_ FULL",
@@ -55387,7 +55387,7 @@
   },
   {
     "original": "Potent Lesser Daedroth Dreadclaw",
-    "string": "强效小型魔鳄兽恐惧之爪",
+    "string": "强力小型魔鳄兽恐惧之爪",
     "status": "TranslationComplete",
     "form_id": "08000808|PoE-MMDaedroth.esp",
     "type": "NPC_ FULL",
@@ -55396,7 +55396,7 @@
   },
   {
     "original": "Potent Lesser Daedroth Painbringer",
-    "string": "强效小型魔鳄兽痛苦使者",
+    "string": "强力小型魔鳄兽痛苦使者",
     "status": "TranslationComplete",
     "form_id": "0800080A|PoE-MMDaedroth.esp",
     "type": "NPC_ FULL",
@@ -55405,7 +55405,7 @@
   },
   {
     "original": "Potent Lesser Daedroth Deathdealer",
-    "string": "强效小型魔鳄兽死亡使者",
+    "string": "强力小型魔鳄兽死亡使者",
     "status": "TranslationComplete",
     "form_id": "0800080C|PoE-MMDaedroth.esp",
     "type": "NPC_ FULL",
@@ -55414,7 +55414,7 @@
   },
   {
     "original": "Potent Daedroth Titan",
-    "string": "强效魔鳄兽泰坦",
+    "string": "强力魔鳄兽泰坦",
     "status": "TranslationComplete",
     "form_id": "0800080E|PoE-MMDaedroth.esp",
     "type": "NPC_ FULL",
@@ -55423,7 +55423,7 @@
   },
   {
     "original": "Potent Revered Daedroth Titan",
-    "string": "强效尊崇魔鳄兽泰坦",
+    "string": "强力尊崇魔鳄兽泰坦",
     "status": "TranslationComplete",
     "form_id": "08000810|PoE-MMDaedroth.esp",
     "type": "NPC_ FULL",
@@ -55612,7 +55612,7 @@
   },
   {
     "original": "Potent Xivilai Ravager",
-    "string": "强效希维莱蹂躏者",
+    "string": "强力希维莱蹂躏者",
     "status": "TranslationComplete",
     "form_id": "08000800|PoE-MMDeadlandsXivilais.esp",
     "type": "NPC_ FULL",
@@ -55621,7 +55621,7 @@
   },
   {
     "original": "Potent Xivilai Immolator",
-    "string": "强效希维莱献祭者",
+    "string": "强力希维莱献祭者",
     "status": "TranslationComplete",
     "form_id": "08000802|PoE-MMDeadlandsXivilais.esp",
     "type": "NPC_ FULL",
@@ -55630,7 +55630,7 @@
   },
   {
     "original": "Potent Xivilai Tormentor",
-    "string": "强效希维莱折磨者",
+    "string": "强力希维莱折磨者",
     "status": "TranslationComplete",
     "form_id": "08000804|PoE-MMDeadlandsXivilais.esp",
     "type": "NPC_ FULL",
@@ -55639,7 +55639,7 @@
   },
   {
     "original": "Potent Xivilai Slaughter Priest",
-    "string": "强效希维莱屠杀祭司",
+    "string": "强力希维莱屠杀祭司",
     "status": "TranslationComplete",
     "form_id": "08000806|PoE-MMDeadlandsXivilais.esp",
     "type": "NPC_ FULL",
@@ -55828,7 +55828,7 @@
   },
   {
     "original": "Potent Fire Golem",
-    "string": "强效火焰魔像",
+    "string": "强力火焰魔像",
     "status": "TranslationComplete",
     "form_id": "08000800|PoE-MMElementalGolems.esp",
     "type": "NPC_ FULL",
@@ -55837,7 +55837,7 @@
   },
   {
     "original": "Potent Storm Golem",
-    "string": "强效风暴魔像",
+    "string": "强力风暴魔像",
     "status": "TranslationComplete",
     "form_id": "08000802|PoE-MMElementalGolems.esp",
     "type": "NPC_ FULL",
@@ -56044,7 +56044,7 @@
   },
   {
     "original": "Potent Mangled Flesh Atronach",
-    "string": "强效残破血肉侍灵",
+    "string": "强力残破血肉侍灵",
     "status": "TranslationComplete",
     "form_id": "08000800|PoE-MMFleshAtronachs.esp",
     "type": "NPC_ FULL",
@@ -56053,7 +56053,7 @@
   },
   {
     "original": "Potent Stitched Flesh Atronach",
-    "string": "强效缝合血肉侍灵",
+    "string": "强力缝合血肉侍灵",
     "status": "TranslationComplete",
     "form_id": "08000802|PoE-MMFleshAtronachs.esp",
     "type": "NPC_ FULL",
@@ -56062,7 +56062,7 @@
   },
   {
     "original": "Potent Mended Flesh Atronach",
-    "string": "强效修复血肉侍灵",
+    "string": "强力修复血肉侍灵",
     "status": "TranslationComplete",
     "form_id": "08000804|PoE-MMFleshAtronachs.esp",
     "type": "NPC_ FULL",
@@ -56269,7 +56269,7 @@
   },
   {
     "original": "Potent Gryphon Bear",
-    "string": "强效狮鹫熊",
+    "string": "强力狮鹫熊",
     "status": "TranslationComplete",
     "form_id": "08000800|PoE-MMGryphonBear.esp",
     "type": "NPC_ FULL",
@@ -56449,7 +56449,7 @@
   },
   {
     "original": "Potent Havocrel",
-    "string": "强效浩劫盲侍",
+    "string": "强力浩劫盲侍",
     "status": "TranslationComplete",
     "form_id": "08000800|PoE-MMHavocrelsandRuinachs.esp",
     "type": "NPC_ FULL",
@@ -56458,7 +56458,7 @@
   },
   {
     "original": "Potent Ruinach Demolisher",
-    "string": "强效墟主/鲁因拉克摧毁者",
+    "string": "强力墟主/鲁因拉克摧毁者",
     "status": "TranslationComplete",
     "form_id": "08000802|PoE-MMHavocrelsandRuinachs.esp",
     "type": "NPC_ FULL",
@@ -56467,7 +56467,7 @@
   },
   {
     "original": "Potent Ruinach Blazemaul",
-    "string": "强效墟主/鲁因拉克炽焰锤",
+    "string": "强力墟主/鲁因拉克炽焰锤",
     "status": "TranslationComplete",
     "form_id": "08000804|PoE-MMHavocrelsandRuinachs.esp",
     "type": "NPC_ FULL",
@@ -56566,7 +56566,7 @@
   },
   {
     "original": "Potent Hunger",
-    "string": "强效饥饿",
+    "string": "强力饥饿",
     "status": "TranslationComplete",
     "form_id": "08000800|PoE-MMHungers.esp",
     "type": "NPC_ FULL",
@@ -56773,7 +56773,7 @@
   },
   {
     "original": "Potent Indrik",
-    "string": "强效麟鹿",
+    "string": "强力麟鹿",
     "status": "TranslationComplete",
     "form_id": "08000801|PoE-MMIndrik.esp",
     "type": "NPC_ FULL",
@@ -57070,7 +57070,7 @@
   },
   {
     "original": "Potent Owlbear",
-    "string": "强效枭熊",
+    "string": "强力枭熊",
     "status": "TranslationComplete",
     "form_id": "08000800|PoE-MMOwlBear.esp",
     "type": "NPC_ FULL",
@@ -57079,7 +57079,7 @@
   },
   {
     "original": "Potent Owlbear",
-    "string": "强效枭熊",
+    "string": "强力枭熊",
     "status": "TranslationComplete",
     "form_id": "08000802|PoE-MMOwlBear.esp",
     "type": "NPC_ FULL",
@@ -57439,7 +57439,7 @@
   },
   {
     "original": "Potent Greater Skinned Hound",
-    "string": "强效大型剥皮猎犬",
+    "string": "强力大型剥皮猎犬",
     "status": "TranslationComplete",
     "form_id": "08000800|PoE-MMSkinnedHound.esp",
     "type": "NPC_ FULL",
@@ -57502,7 +57502,7 @@
   },
   {
     "original": "Potent Wamasu",
-    "string": "强效瓦马苏",
+    "string": "强力瓦马苏",
     "status": "TranslationComplete",
     "form_id": "08000800|PoE-MMWamasu.esp",
     "type": "NPC_ FULL",
@@ -57592,7 +57592,7 @@
   },
   {
     "original": "Potent Vigilant",
-    "string": "强效警戒者",
+    "string": "强力警戒者",
     "status": "TranslationComplete",
     "form_id": "08000800|PoE-MMWatcher.esp",
     "type": "NPC_ FULL",
@@ -57601,7 +57601,7 @@
   },
   {
     "original": "Potent Watcher",
-    "string": "强效观察者",
+    "string": "强力观察者",
     "status": "TranslationComplete",
     "form_id": "08000802|PoE-MMWatcher.esp",
     "type": "NPC_ FULL",
@@ -59725,7 +59725,7 @@
   },
   {
     "original": "Conjure Boneman",
-    "string": "骸骨仆从",
+    "string": "召唤骸骨仆从",
     "status": "TranslationComplete",
     "form_id": "020045BC|PoE-Mysticism-Patch.esp",
     "type": "MGEF FULL",
@@ -59734,7 +59734,7 @@
   },
   {
     "original": "Summons a Boneman Archer from the Soul Cairn for <dur> seconds wherever the caster is pointing.",
-    "string": "在施法者指定的位置从灵魂石冢召唤一个骸骨仆从，持续<dur>秒。",
+    "string": "在施法者指定的位置从灵魂石冢召唤一个骸骨仆从弓手，持续<dur>秒。",
     "status": "TranslationComplete",
     "form_id": "020045BC|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -61408,7 +61408,7 @@
   },
   {
     "original": "Conjure Potent Dremora Warrior",
-    "string": "召唤强效魔人战士",
+    "string": "召唤强力魔人战士",
     "status": "TranslationComplete",
     "form_id": "08000001|PoE-Mysticism-Patch.esp",
     "type": "MGEF FULL",
@@ -61417,7 +61417,7 @@
   },
   {
     "original": "Conjure Potent Dremora Warlock",
-    "string": "召唤强效魔人术士",
+    "string": "召唤强力魔人术士",
     "status": "TranslationComplete",
     "form_id": "08000002|PoE-Mysticism-Patch.esp",
     "type": "MGEF FULL",
@@ -61426,7 +61426,7 @@
   },
   {
     "original": "Conjure Potent High Seeker",
-    "string": "召唤强效高阶探求者",
+    "string": "召唤强力高阶探求者",
     "status": "TranslationComplete",
     "form_id": "08000003|PoE-Mysticism-Patch.esp",
     "type": "MGEF FULL",
@@ -66754,7 +66754,7 @@
   },
   {
     "original": "Potent High Seeker",
-    "string": "强效高阶探求者",
+    "string": "强力高阶探求者",
     "status": "TranslationComplete",
     "form_id": "080000A8|PoE-Mysticism-Patch.esp",
     "type": "NPC_ FULL",
@@ -66790,7 +66790,7 @@
   },
   {
     "original": "Potent Dremora Warrior",
-    "string": "强效魔人战士",
+    "string": "强力魔人战士",
     "status": "TranslationComplete",
     "form_id": "080000A6|PoE-Mysticism-Patch.esp",
     "type": "NPC_ FULL",
@@ -66799,7 +66799,7 @@
   },
   {
     "original": "Potent Dremora Warlock",
-    "string": "强效魔人术士",
+    "string": "强力魔人术士",
     "status": "TranslationComplete",
     "form_id": "080000A7|PoE-Mysticism-Patch.esp",
     "type": "NPC_ FULL",
@@ -67357,7 +67357,7 @@
   },
   {
     "original": "Call Potent Stone Atronach",
-    "string": "呼唤强效石制侍灵",
+    "string": "呼唤强力石制侍灵",
     "status": "TranslationComplete",
     "form_id": "070009E9|PoE-Natura-Patch.esp",
     "type": "MGEF FULL",
@@ -67384,7 +67384,7 @@
   },
   {
     "original": "Call Potent Stone Monarch",
-    "string": "呼唤强效石制君王",
+    "string": "呼唤强力石制君王",
     "status": "TranslationComplete",
     "form_id": "070009EB|PoE-Natura-Patch.esp",
     "type": "MGEF FULL",
@@ -67645,7 +67645,7 @@
   },
   {
     "original": "Call Potent Water Atronach",
-    "string": "呼唤强效水侍灵",
+    "string": "呼唤强力水侍灵",
     "status": "TranslationComplete",
     "form_id": "07000CC1|PoE-Natura-Patch.esp",
     "type": "MGEF FULL",
@@ -67672,7 +67672,7 @@
   },
   {
     "original": "Call Potent Water Monarch",
-    "string": "呼唤强效水君王",
+    "string": "呼唤强力水君王",
     "status": "TranslationComplete",
     "form_id": "07000CC3|PoE-Natura-Patch.esp",
     "type": "MGEF FULL",
@@ -67699,7 +67699,7 @@
   },
   {
     "original": "Call Potent Wind Atronach",
-    "string": "呼唤强效风侍灵",
+    "string": "呼唤强力风侍灵",
     "status": "TranslationComplete",
     "form_id": "07000CC5|PoE-Natura-Patch.esp",
     "type": "MGEF FULL",
@@ -67726,7 +67726,7 @@
   },
   {
     "original": "Call Potent Wind Monarch",
-    "string": "呼唤强效风君王",
+    "string": "呼唤强力风君王",
     "status": "TranslationComplete",
     "form_id": "07000CC7|PoE-Natura-Patch.esp",
     "type": "MGEF FULL",
@@ -70147,7 +70147,7 @@
   },
   {
     "original": "Potent Nature Spirit",
-    "string": "强效自然精魂",
+    "string": "强力自然精魂",
     "status": "TranslationComplete",
     "form_id": "08000803|PoE-Natura-Patch.esp",
     "type": "NPC_ FULL",
@@ -70183,7 +70183,7 @@
   },
   {
     "original": "Potent Stone Monarch",
-    "string": "强效石制君王",
+    "string": "强力石制君王",
     "status": "TranslationComplete",
     "form_id": "070009E7|PoE-Natura-Patch.esp",
     "type": "NPC_ FULL",
@@ -70192,7 +70192,7 @@
   },
   {
     "original": "Potent Stone Atronach",
-    "string": "强效石制侍灵",
+    "string": "强力石制侍灵",
     "status": "TranslationComplete",
     "form_id": "070009F3|PoE-Natura-Patch.esp",
     "type": "NPC_ FULL",
@@ -70219,7 +70219,7 @@
   },
   {
     "original": "Potent Water Atronach",
-    "string": "强效水侍灵",
+    "string": "强力水侍灵",
     "status": "TranslationComplete",
     "form_id": "07000CBC|PoE-Natura-Patch.esp",
     "type": "NPC_ FULL",
@@ -70228,7 +70228,7 @@
   },
   {
     "original": "Potent Wind Atronach",
-    "string": "强效风侍灵",
+    "string": "强力风侍灵",
     "status": "TranslationComplete",
     "form_id": "07000CBD|PoE-Natura-Patch.esp",
     "type": "NPC_ FULL",
@@ -70255,7 +70255,7 @@
   },
   {
     "original": "Potent Water Monarch",
-    "string": "强效水君王",
+    "string": "强力水君王",
     "status": "TranslationComplete",
     "form_id": "07000CC8|PoE-Natura-Patch.esp",
     "type": "NPC_ FULL",
@@ -70264,7 +70264,7 @@
   },
   {
     "original": "Potent Wind Monarch",
-    "string": "强效风君王",
+    "string": "强力风君王",
     "status": "TranslationComplete",
     "form_id": "07000CC9|PoE-Natura-Patch.esp",
     "type": "NPC_ FULL",
@@ -72577,7 +72577,7 @@
   },
   {
     "original": "Conjure Potent Shadow Atronach",
-    "string": "召唤强效影子侍灵",
+    "string": "召唤强力影子侍灵",
     "status": "TranslationComplete",
     "form_id": "0704E0E9|PoE-ShadowSpellPackage-Patch.esp",
     "type": "MGEF FULL",
@@ -72604,7 +72604,7 @@
   },
   {
     "original": "Conjure Potent Shadow Atronach",
-    "string": "召唤强效影子侍灵",
+    "string": "召唤强力影子侍灵",
     "status": "TranslationComplete",
     "form_id": "0704F11D|PoE-ShadowSpellPackage-Patch.esp",
     "type": "MGEF FULL",
@@ -72631,7 +72631,7 @@
   },
   {
     "original": "Conjure Potent Shadow Atronach",
-    "string": "召唤强效影子侍灵",
+    "string": "召唤强力影子侍灵",
     "status": "TranslationComplete",
     "form_id": "0704F11F|PoE-ShadowSpellPackage-Patch.esp",
     "type": "MGEF FULL",
@@ -72946,7 +72946,7 @@
   },
   {
     "original": "Potent Shadow Atronach",
-    "string": "强效影子侍灵",
+    "string": "强力影子侍灵",
     "status": "TranslationComplete",
     "form_id": "0704E0E7|PoE-ShadowSpellPackage-Patch.esp",
     "type": "NPC_ FULL",
@@ -72964,7 +72964,7 @@
   },
   {
     "original": "Potent Shadow Atronach",
-    "string": "强效影子侍灵",
+    "string": "强力影子侍灵",
     "status": "TranslationComplete",
     "form_id": "0704F119|PoE-ShadowSpellPackage-Patch.esp",
     "type": "NPC_ FULL",
@@ -72982,7 +72982,7 @@
   },
   {
     "original": "Potent Shadow Atronach",
-    "string": "强效影子侍灵",
+    "string": "强力影子侍灵",
     "status": "TranslationComplete",
     "form_id": "0704F11B|PoE-ShadowSpellPackage-Patch.esp",
     "type": "NPC_ FULL",
@@ -72991,7 +72991,7 @@
   },
   {
     "original": "Potent Shadow of Umbra' Keth",
-    "string": "强效'凯斯之强效影子",
+    "string": "强力'凯斯之强力影子",
     "status": "TranslationComplete",
     "form_id": "08000800|PoE-ShadowSpellPackage-Patch.esp",
     "type": "NPC_ FULL",
@@ -74611,7 +74611,7 @@
   },
   {
     "original": "Potent Astral Wyrm",
-    "string": "强效星界蚺龙",
+    "string": "强力星界蚺龙",
     "status": "TranslationComplete",
     "form_id": "08000825|PoE-Stellaris-patch.esp",
     "type": "NPC_ FULL",
@@ -74881,7 +74881,7 @@
   },
   {
     "original": "Potent Gloomstorm Atronach",
-    "string": "强效幽暗风暴侍灵",
+    "string": "强力幽暗风暴侍灵",
     "status": "TranslationComplete",
     "form_id": "08000800|PoE-StormCallingMagic2-Patch.esp",
     "type": "NPC_ FULL",
@@ -75331,7 +75331,7 @@
   },
   {
     "original": "Conjure Potent Molten Atronach",
-    "string": "召唤强效熔岩侍灵",
+    "string": "召唤强力熔岩侍灵",
     "status": "TranslationComplete",
     "form_id": "07000977|PoE-Vulcano-patch.esp",
     "type": "MGEF FULL",
@@ -75358,7 +75358,7 @@
   },
   {
     "original": "Conjure Potent Molten Monarch",
-    "string": "召唤强效熔岩君王",
+    "string": "召唤强力熔岩君王",
     "status": "TranslationComplete",
     "form_id": "07000979|PoE-Vulcano-patch.esp",
     "type": "MGEF FULL",
@@ -75745,7 +75745,7 @@
   },
   {
     "original": "Potent Molten Wyrm",
-    "string": "强效熔岩蚺龙",
+    "string": "强力熔岩蚺龙",
     "status": "TranslationComplete",
     "form_id": "08000800|PoE-Vulcano-patch.esp",
     "type": "NPC_ FULL",
@@ -75772,7 +75772,7 @@
   },
   {
     "original": "Potent Molten Atronach",
-    "string": "强效熔岩侍灵",
+    "string": "强力熔岩侍灵",
     "status": "TranslationComplete",
     "form_id": "0700097C|PoE-Vulcano-patch.esp",
     "type": "NPC_ FULL",
@@ -75790,7 +75790,7 @@
   },
   {
     "original": "Potent Molten Monarch",
-    "string": "强效熔岩君王",
+    "string": "强力熔岩君王",
     "status": "TranslationComplete",
     "form_id": "0700097E|PoE-Vulcano-patch.esp",
     "type": "NPC_ FULL",
@@ -76123,7 +76123,7 @@
   },
   {
     "original": "Potent Malentis' Simulacrum",
-    "string": "强效马伦蒂斯'拟像",
+    "string": "强力马伦蒂斯'拟像",
     "status": "TranslationComplete",
     "form_id": "0800080E|PoE-Wyrmstooth-Patch.esp",
     "type": "NPC_ FULL",
@@ -76132,7 +76132,7 @@
   },
   {
     "original": "Potent Mudcrab",
-    "string": "强效泥沼蟹",
+    "string": "强力泥沼蟹",
     "status": "TranslationComplete",
     "form_id": "08000810|PoE-Wyrmstooth-Patch.esp",
     "type": "NPC_ FULL",
