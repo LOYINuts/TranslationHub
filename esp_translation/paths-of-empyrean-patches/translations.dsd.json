@@ -12430,7 +12430,7 @@
   },
   {
     "original": "For <dur> seconds, your <Fear, Calm,> and <Frenzy> spells have no level restrictions, but last only <25%> as long.",
-    "string": "在 <dur> 秒内，你的 <恐惧>、<安抚> 和 <狂乱> 法术没有等级限制，但持续时间仅为原来的 <25%>。",
+    "string": "在 <dur> 秒内，你的 <恐惧，安抚> 和 <狂乱> 法术没有等级限制，但持续时间仅为原来的 <25%>。",
     "status": "TranslationComplete",
     "form_id": "05075D03|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
