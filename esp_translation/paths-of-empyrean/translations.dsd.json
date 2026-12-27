@@ -4150,7 +4150,7 @@
   },
   {
     "original": "Faithful Wolf Familiar",
-    "string": "忠诚狼使魔",
+    "string": "忠诚的狼使魔",
     "status": "TranslationComplete",
     "form_id": "0525909B|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -9334,7 +9334,7 @@
   },
   {
     "original": "Skele Goliath Hands FX - Fire",
-    "string": "骷髅歌利亚手特效-火焰",
+    "string": "骷髅巨像手特效-火焰",
     "status": "TranslationComplete",
     "form_id": "06066764|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -9343,7 +9343,7 @@
   },
   {
     "original": "Skele Goliath Hands FX - Frost",
-    "string": "骷髅歌利亚手特效-寒霜",
+    "string": "骷髅巨像手特效-寒霜",
     "status": "TranslationComplete",
     "form_id": "06066768|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -9352,7 +9352,7 @@
   },
   {
     "original": "Skele Goliath Hands FX - Shock",
-    "string": "骷髅歌利亚手特效-闪电",
+    "string": "骷髅巨像手特效-闪电",
     "status": "TranslationComplete",
     "form_id": "06066769|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -9379,7 +9379,7 @@
   },
   {
     "original": "Skele Goliath Glow Eyes",
-    "string": "骷髅歌利亚微光眼睛",
+    "string": "骷髅巨像微光眼睛",
     "status": "TranslationComplete",
     "form_id": "06066774|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -20611,7 +20611,7 @@
   },
   {
     "original": "Faithful Wolf Familiar",
-    "string": "忠诚狼使魔",
+    "string": "忠诚的狼使魔",
     "status": "TranslationComplete",
     "form_id": "052590A0|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -21853,7 +21853,7 @@
   },
   {
     "original": "Bone Goliath Claws",
-    "string": "骨制歌利亚利爪",
+    "string": "骨制巨像利爪",
     "status": "TranslationComplete",
     "form_id": "060249D8|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -22159,7 +22159,7 @@
   },
   {
     "original": "Bone Goliath Elemental Claws",
-    "string": "骨制歌利亚元素利爪",
+    "string": "骨制巨像元素利爪",
     "status": "TranslationComplete",
     "form_id": "06061637|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -22195,7 +22195,7 @@
   },
   {
     "original": "Skele Goliath Abilities",
-    "string": "骷髅歌利亚能力",
+    "string": "骷髅巨像能力",
     "status": "TranslationComplete",
     "form_id": "0606675D|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -28297,7 +28297,7 @@
   },
   {
     "original": "Mourner's Headscarf",
-    "string": "哀悼者的头巾",
+    "string": "送葬者的头巾",
     "status": "TranslationComplete",
     "form_id": "000646AB|PathsOfEmpyrean.esp",
     "type": "ARMO FULL",
@@ -28450,7 +28450,7 @@
   },
   {
     "original": "Alik'r Boots",
-    "string": "阿利克'尔靴子",
+    "string": "阿里克'尔靴子",
     "status": "TranslationComplete",
     "form_id": "0007BC15|PathsOfEmpyrean.esp",
     "type": "ARMO FULL",
@@ -28459,7 +28459,7 @@
   },
   {
     "original": "Alik'r Garb",
-    "string": "阿利克'尔服装",
+    "string": "阿里克'尔服装",
     "status": "TranslationComplete",
     "form_id": "0007BC19|PathsOfEmpyrean.esp",
     "type": "ARMO FULL",
@@ -28873,7 +28873,7 @@
   },
   {
     "original": "Alik'r Garb",
-    "string": "阿利克'尔服装",
+    "string": "阿里克'尔服装",
     "status": "TranslationComplete",
     "form_id": "000E0DD0|PathsOfEmpyrean.esp",
     "type": "ARMO FULL",
@@ -28891,7 +28891,7 @@
   },
   {
     "original": "Alik'r Boots",
-    "string": "阿利克'尔靴子",
+    "string": "阿里克'尔靴子",
     "status": "TranslationComplete",
     "form_id": "000E0DD4|PathsOfEmpyrean.esp",
     "type": "ARMO FULL",
@@ -32005,7 +32005,7 @@
   },
   {
     "original": "Quality Mourner's Headscarf",
-    "string": "优质哀悼者的头巾",
+    "string": "优质送葬者的头巾",
     "status": "TranslationComplete",
     "form_id": "0608ABBD|PathsOfEmpyrean.esp",
     "type": "ARMO FULL",
@@ -32014,7 +32014,7 @@
   },
   {
     "original": "Quality Mourner's Clothes",
-    "string": "优质哀悼者的衣服",
+    "string": "优质送葬者的衣服",
     "status": "TranslationComplete",
     "form_id": "0608ABC2|PathsOfEmpyrean.esp",
     "type": "ARMO FULL",
@@ -32113,7 +32113,7 @@
   },
   {
     "original": "Quality Alik'r Boots",
-    "string": "优质阿利克'尔靴子",
+    "string": "优质阿里克'尔靴子",
     "status": "TranslationComplete",
     "form_id": "0608ABF7|PathsOfEmpyrean.esp",
     "type": "ARMO FULL",
@@ -32122,7 +32122,7 @@
   },
   {
     "original": "Quality Alik'r Garb",
-    "string": "优质阿利克'尔服装",
+    "string": "优质阿里克'尔服装",
     "status": "TranslationComplete",
     "form_id": "0608ABFC|PathsOfEmpyrean.esp",
     "type": "ARMO FULL",
@@ -32221,7 +32221,7 @@
   },
   {
     "original": "Quality Alik'r Boots",
-    "string": "优质阿利克'尔靴子",
+    "string": "优质阿里克'尔靴子",
     "status": "TranslationComplete",
     "form_id": "0608AC36|PathsOfEmpyrean.esp",
     "type": "ARMO FULL",
@@ -32230,7 +32230,7 @@
   },
   {
     "original": "Quality Alik'r Garb",
-    "string": "优质阿利克'尔服装",
+    "string": "优质阿里克'尔服装",
     "status": "TranslationComplete",
     "form_id": "0608AC3B|PathsOfEmpyrean.esp",
     "type": "ARMO FULL",
@@ -34066,7 +34066,7 @@
   },
   {
     "original": "Bone Goliath (Black Soul)",
-    "string": "骨制歌利亚(黑色灵魂)",
+    "string": "骨制巨像(黑色灵魂)",
     "status": "TranslationComplete",
     "form_id": "065763C9|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -44767,7 +44767,7 @@
   },
   {
     "original": "Faithful Wolf Familiar",
-    "string": "忠诚狼使魔",
+    "string": "忠诚的狼使魔",
     "status": "TranslationComplete",
     "form_id": "05259092|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -44983,7 +44983,7 @@
   },
   {
     "original": "Black Soul Bone Goliath",
-    "string": "黑色灵魂骨制歌利亚",
+    "string": "黑色灵魂骨制巨像",
     "status": "TranslationComplete",
     "form_id": "0605C50E|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -68707,7 +68707,7 @@
   },
   {
     "original": "Masterwork Cyrus' Sabre",
-    "string": "大师级赛鲁斯'军刀",
+    "string": "大师级塞鲁斯之剑",
     "status": "TranslationComplete",
     "form_id": "07000835|PoE-CCDeadMansDread-Patch.esp",
     "type": "WEAP FULL",
@@ -73324,7 +73324,7 @@
   },
   {
     "original": "Masterwork Brawler's Iron Gauntlets",
-    "string": "大师级打手的铁制腕甲",
+    "string": "大师级拳师的铁制腕甲",
     "status": "TranslationComplete",
     "form_id": "07000801|PoE-CCFearsomeFists-Patch.esp",
     "type": "ARMO FULL",
@@ -73333,7 +73333,7 @@
   },
   {
     "original": "Masterwork Brawler's Leather Bracers",
-    "string": "大师级打手的革制护腕",
+    "string": "大师级拳师的革制护腕",
     "status": "TranslationComplete",
     "form_id": "07000806|PoE-CCFearsomeFists-Patch.esp",
     "type": "ARMO FULL",
@@ -73342,7 +73342,7 @@
   },
   {
     "original": "Masterwork Brawler's Steel Gauntlets",
-    "string": "大师级打手的钢制腕甲",
+    "string": "大师级拳师的钢制腕甲",
     "status": "TranslationComplete",
     "form_id": "0700080B|PoE-CCFearsomeFists-Patch.esp",
     "type": "ARMO FULL",
@@ -73351,7 +73351,7 @@
   },
   {
     "original": "Masterwork Brawler's Daedric Gauntlets",
-    "string": "大师级打手的迪德拉腕甲",
+    "string": "大师级拳师的迪德拉腕甲",
     "status": "TranslationComplete",
     "form_id": "07000810|PoE-CCFearsomeFists-Patch.esp",
     "type": "ARMO FULL",
@@ -73360,7 +73360,7 @@
   },
   {
     "original": "Masterwork Brawler's Orcish Gauntlets",
-    "string": "大师级打手的兽人腕甲",
+    "string": "大师级拳师的兽人腕甲",
     "status": "TranslationComplete",
     "form_id": "07000815|PoE-CCFearsomeFists-Patch.esp",
     "type": "ARMO FULL",
@@ -73369,7 +73369,7 @@
   },
   {
     "original": "Masterwork Brawler's Glass Gauntlets",
-    "string": "大师级打手的玻璃腕甲",
+    "string": "大师级拳师的玻璃腕甲",
     "status": "TranslationComplete",
     "form_id": "0700081A|PoE-CCFearsomeFists-Patch.esp",
     "type": "ARMO FULL",
@@ -73378,7 +73378,7 @@
   },
   {
     "original": "Masterwork Brawler's Steel Plate Gauntlets",
-    "string": "大师级打手的钢板腕甲",
+    "string": "大师级拳师的钢板腕甲",
     "status": "TranslationComplete",
     "form_id": "0700081F|PoE-CCFearsomeFists-Patch.esp",
     "type": "ARMO FULL",
@@ -73387,7 +73387,7 @@
   },
   {
     "original": "Masterwork Brawler's Elven Gauntlets",
-    "string": "大师级打手的精灵腕甲",
+    "string": "大师级拳师的精灵腕甲",
     "status": "TranslationComplete",
     "form_id": "07000824|PoE-CCFearsomeFists-Patch.esp",
     "type": "ARMO FULL",
@@ -73396,7 +73396,7 @@
   },
   {
     "original": "Masterwork Brawler's Ebony Gauntlets",
-    "string": "大师级打手的黑檀腕甲",
+    "string": "大师级拳师的黑檀腕甲",
     "status": "TranslationComplete",
     "form_id": "07000829|PoE-CCFearsomeFists-Patch.esp",
     "type": "ARMO FULL",
@@ -73405,7 +73405,7 @@
   },
   {
     "original": "Masterwork Brawler's Dwarven Gauntlets",
-    "string": "大师级打手的矮人腕甲",
+    "string": "大师级拳师的矮人腕甲",
     "status": "TranslationComplete",
     "form_id": "0700082E|PoE-CCFearsomeFists-Patch.esp",
     "type": "ARMO FULL",
@@ -73414,7 +73414,7 @@
   },
   {
     "original": "Masterwork Brawler's Dragonscale Gauntlets",
-    "string": "大师级打手的龙鳞腕甲",
+    "string": "大师级拳师的龙鳞腕甲",
     "status": "TranslationComplete",
     "form_id": "07000833|PoE-CCFearsomeFists-Patch.esp",
     "type": "ARMO FULL",
@@ -73423,7 +73423,7 @@
   },
   {
     "original": "Masterwork Brawler's Dragonplate Gauntlets",
-    "string": "大师级打手的龙骨腕甲",
+    "string": "大师级拳师的龙骨腕甲",
     "status": "TranslationComplete",
     "form_id": "07000838|PoE-CCFearsomeFists-Patch.esp",
     "type": "ARMO FULL",
@@ -73774,7 +73774,7 @@
   },
   {
     "original": "Masterwork Alik'ri Fishing Rod",
-    "string": "大师级阿利克'尔钓竿",
+    "string": "大师级阿里克'尔钓竿",
     "status": "TranslationComplete",
     "form_id": "050008A5|PoE-CCFishing-Patch.esp",
     "type": "WEAP FULL",
