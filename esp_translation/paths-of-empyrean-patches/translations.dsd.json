@@ -21169,7 +21169,7 @@
   },
   {
     "original": "<mag><%> for <5> seconds. <Sutra of Perseverence> cannot trigger while this bonus is active. ",
-    "string": "在 <5> 秒内为 <mag><%>。<坚忍经> 在此加成激活期间无法触发。 ",
+    "string": "<mag><%>，持续 <5> 秒。<坚毅的经文> 在此加成激活期间无法触发。 ",
     "status": "TranslationComplete",
     "form_id": "059B9194|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -26587,7 +26587,7 @@
   },
   {
     "original": "and your poison resistance by <mag><%>. Casting a spell afflicts you with <Eldritch Corruption> and <Mora's Corruption>, then you take <20> poison damage for each stack of <Mora's Corruption>.",
-    "string": "并使你的毒素抗性 <mag><%>。施放法术会使你感染 <诡异腐化> 和 <莫拉的腐化>，随后每层 <莫拉的腐化> 使你受到 <20> 点毒素伤害。",
+    "string": "并使你的毒素抗性降低 <mag><%>。施放法术会使你感染 <诡异腐化> 和 <莫拉的腐化>，随后每层 <莫拉的腐化> 使你受到 <20> 点毒素伤害。",
     "status": "TranslationComplete",
     "form_id": "05C5658C|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -31978,7 +31978,7 @@
   },
   {
     "original": "Creates a 15 foot radius pool of noxious slime for <30> seconds. All living units within the ooze are slowed and take <15> poison damage per second, while undead units regain <15> health per second and move faster. Whenever any unit covered in ooze dies, another pool of <Necrotic Ooze> is formed around their corpse.",
-    "string": "制造一滩 15 英尺半径的剧毒黏液，持续 <30> 秒。黏液中的所有活体单位会被减速，每秒受到 <15> 点毒素伤害；亡灵单位则每秒恢复 <15> 点生命并移动更快。每当任何沾满黏液的死亡，其尸体周围会形成另一滩 <死灵软泥>。",
+    "string": "制造一滩 15 英尺半径的剧毒黏液，持续 <30> 秒。黏液中的所有活体单位会被减速，每秒受到 <15> 点毒素伤害；亡灵单位则每秒恢复 <15> 点生命并移动更快。每当任何沾满黏液的单位死亡，其尸体周围会形成另一滩 <死灵软泥>。",
     "status": "TranslationComplete",
     "form_id": "05F2C195|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
