@@ -622,7 +622,7 @@
   },
   {
     "original": "Call for Sisters",
-    "string": "召唤姐妹",
+    "string": "呼唤姐妹",
     "status": "TranslationComplete",
     "form_id": "050668F3|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -856,7 +856,7 @@
   },
   {
     "original": "Transform the living target into a random harmless animal for <dur> seconds. If hit, they instantly transform back.",
-    "string": "将活体目标变形为一只随机无害动物，持续<dur>秒。受到攻击时会立刻变回原形。",
+    "string": "将活体目标随机变成一只无害的动物，持续<dur>秒。受到攻击时会立刻变回原形。",
     "status": "TranslationComplete",
     "form_id": "050A86BA|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -1477,7 +1477,7 @@
   },
   {
     "original": "Cast on a corpse to implant it with a <Frostbite Spider> egg that will hatch in <dur> seconds. Hatched creatures are allied with you.",
-    "string": "对尸体施放，植入一枚<Frostbite Spider>卵，将在<dur>秒后孵化。孵化出的生物会与你结盟。",
+    "string": "对尸体施放，植入一枚<霜噬蜘蛛>卵，将在<dur>秒后孵化。孵化出的生物会与你结盟。",
     "status": "TranslationComplete",
     "form_id": "0514A8F5|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -1495,7 +1495,7 @@
   },
   {
     "original": "Cast on a corpse to implant it with a <Chaurus Hunter> egg that will hatch in <dur> seconds. Hatched creatures are allied with you.",
-    "string": "对尸体施放，植入一枚<Chaurus Hunter>卵，将在<dur>秒后孵化。孵化出的生物会与你结盟。",
+    "string": "对尸体施放，植入一枚<查鲁斯猎手>卵，将在<dur>秒后孵化。孵化出的生物会与你结盟。",
     "status": "TranslationComplete",
     "form_id": "0514A91A|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -1513,7 +1513,7 @@
   },
   {
     "original": "Cast on a corpse to implant it with an <Ash Hopper> egg that will hatch in <dur> seconds. Hatched creatures are allied with you.",
-    "string": "对尸体施放，植入一枚<Ash Hopper>卵，将在<dur>秒后孵化。孵化出的生物会与你结盟。",
+    "string": "对尸体施放，植入一枚<灰烬跳虫>卵，将在<dur>秒后孵化。孵化出的生物会与你结盟。",
     "status": "TranslationComplete",
     "form_id": "0514A91D|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -1684,7 +1684,7 @@
   },
   {
     "original": "Cures all diseases and stops the effects of poison.",
-    "string": "治愈所有疾病并停止毒素效果。",
+    "string": "治愈所有疾病并终止毒素效果。",
     "status": "TranslationComplete",
     "form_id": "05154B80|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -1927,7 +1927,7 @@
   },
   {
     "original": "Infects the target with a virulent disease that deals <mag> damage every <5> seconds for <dur> seconds.",
-    "string": "使目标感染一种剧毒疾病，每<5>秒造成<mag>点伤害，持续<dur>秒。",
+    "string": "使目标感染一种恶性疾病，每<5>秒造成<mag>点伤害，持续<dur>秒。",
     "status": "TranslationComplete",
     "form_id": "0519D8F1|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -2053,7 +2053,7 @@
   },
   {
     "original": "Fills the area around the caster with toxic gas that deals <mag> poison damage per second. Lasts <dur> seconds.",
-    "string": "在施法者周围充满毒气，每秒造成<mag>点毒素伤害。持续<dur>秒。",
+    "string": "用毒气充满施法者周围区域，每秒造成<mag>点毒素伤害。持续<dur>秒。",
     "status": "TranslationComplete",
     "form_id": "051B6E77|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -2305,7 +2305,7 @@
   },
   {
     "original": "Channel a gout of dragon fire that deals <mag> fire damage per second. Targets on fire take extra damage.",
-    "string": "引导一股龙息火焰，每秒造成<mag>点火焰伤害。着火的目标会受到额外伤害。",
+    "string": "引导一股龙焰，每秒造成<mag>点火焰伤害。着火的目标会受到额外伤害。",
     "status": "TranslationComplete",
     "form_id": "051EEA79|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -2341,7 +2341,7 @@
   },
   {
     "original": "Drains magicka from all surrounding enemies while charging; when released, creates a <mag> point electric explosion centered on the caster. Damage increases based on the magicka drained while charging.",
-    "string": "蓄力时吸取周围所有敌人的魔力；释放时，以施法者为中心制造<mag>点电击爆炸。伤害随蓄力时吸取的魔力量提高。",
+    "string": "蓄力时吸取周围所有敌人的魔力；释放时，以施法者为中心制造<mag>点闪电爆炸。伤害随蓄力期间吸取的魔力提高。",
     "status": "TranslationComplete",
     "form_id": "051F8C84|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -2494,7 +2494,7 @@
   },
   {
     "original": "Freeze yourself into solid ice for <dur> seconds. While frozen, you cannot move or attack, but you are immune to harm and surrounded by a barrier of jagged ice that damages enemies.",
-    "string": "将自己冻成坚冰<dur>秒。冰冻期间无法移动或攻击，但免疫伤害，并被一圈尖锐冰霜屏障包围，伤害敌人。",
+    "string": "将自己冻成坚冰<dur>秒。冰冻期间无法移动或攻击，但免疫伤害，并被一圈尖锐的冰霜屏障环绕，对敌人造成伤害。",
     "status": "TranslationComplete",
     "form_id": "052172CC|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -2611,7 +2611,7 @@
   },
   {
     "original": "Silently turns the touched target into a living bomb, which explodes for <mag> fire damage in a <15> foot radius after <dur> seconds.",
-    "string": "悄无声息地将触碰到的目标变成活体炸弹，在<dur>秒后爆炸，对<15>英尺半径内造成<mag>点火焰伤害。",
+    "string": "悄无声息地将触碰到的目标变成活体炸弹，在<dur>秒后爆炸，对<15>英尺半径内的目标造成<mag>点火焰伤害。",
     "status": "TranslationComplete",
     "form_id": "0522150C|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -2728,7 +2728,7 @@
   },
   {
     "original": "Electrocute",
-    "string": "电击",
+    "string": "电击术",
     "status": "TranslationComplete",
     "form_id": "0523FB2E|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2746,7 +2746,7 @@
   },
   {
     "original": "Electrocute",
-    "string": "电击",
+    "string": "电击术",
     "status": "TranslationComplete",
     "form_id": "0523FB30|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2755,7 +2755,7 @@
   },
   {
     "original": "Electrocute - Extra",
-    "string": "电击 - 额外效果",
+    "string": "电击术 - 额外效果",
     "status": "TranslationComplete",
     "form_id": "0523FB31|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2773,7 +2773,7 @@
   },
   {
     "original": "Electrocute - Absorb Magicka",
-    "string": "电击 - 吸取魔力",
+    "string": "电击术 - 吸取魔力",
     "status": "TranslationComplete",
     "form_id": "0523FB32|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -3646,7 +3646,7 @@
   },
   {
     "original": "Create a phantom rabbit at the target location for <dur> seconds that will distract enemies and lead them in a random direction. Phantoms do no damage and cannot be harmed.\n",
-    "string": "在目标位置创造一个幻影兔子，持续<dur>秒。它会吸引敌人并把他们引向随机方向。幻影不造成伤害且无法被伤害。\n",
+    "string": "在目标位置创造一个幻影兔子，持续<dur>秒。它会吸引敌人并把他们引向随机方向。幻影不造成伤害且无法受到伤害。\n",
     "status": "TranslationComplete",
     "form_id": "052F6105|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -3682,7 +3682,7 @@
   },
   {
     "original": "Create a phantom mudcrab at the target location for <dur> seconds that will spawn additional phantom mudcrabs when attacked. Phantoms do no damage and cannot be harmed.\n\n",
-    "string": "在目标位置创造一个幻影泥沼蟹，持续<dur>秒。被攻击时它会生成更多幻影泥沼蟹。幻影不造成伤害且无法被伤害。\n\n",
+    "string": "在目标位置创造一个幻影泥沼蟹，持续<dur>秒。被攻击时它会生成更多幻影泥沼蟹。幻影不造成伤害且无法受到伤害。\n\n",
     "status": "TranslationComplete",
     "form_id": "052FB223|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -3817,7 +3817,7 @@
   },
   {
     "original": "Dispels all active magic effects on the target person or creature and interrupts spellcasting. The target cannot cast spells for <dur> seconds. ",
-    "string": "驱散目标身上所有活跃魔法效果并打断施法。目标在<dur>秒内无法施放法术。 ",
+    "string": "驱散目标人形或生物身上所有生效中的魔法效果并打断施法。目标在<dur>秒内无法施放法术。 ",
     "status": "TranslationComplete",
     "form_id": "05305467|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -4231,7 +4231,7 @@
   },
   {
     "original": "Fortify One-handed",
-    "string": "强化单手武器",
+    "string": "强化单手",
     "status": "TranslationComplete",
     "form_id": "05337F27|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -4240,7 +4240,7 @@
   },
   {
     "original": "Fortify Two-handed",
-    "string": "强化双手武器",
+    "string": "强化双手",
     "status": "TranslationComplete",
     "form_id": "05337F28|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -4339,7 +4339,7 @@
   },
   {
     "original": "People up to level <mag> nearby won't fight for <dur> seconds.",
-    "string": "附近等级不超过<mag>的人将不会战斗<dur>秒。",
+    "string": "附近等级不超过<mag>的人将在<dur>秒内不进行战斗。",
     "status": "TranslationComplete",
     "form_id": "0533D05E|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -4663,7 +4663,7 @@
   },
   {
     "original": "Infects the target with a virulent disease that deals <mag> damage every <5> seconds for <dur> seconds.",
-    "string": "使目标感染一种剧毒疾病，每<5>秒造成<mag>点伤害，持续<dur>秒。",
+    "string": "使目标感染一种恶性疾病，每<5>秒造成<mag>点伤害，持续<dur>秒。",
     "status": "TranslationComplete",
     "form_id": "0538E12A|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -5131,7 +5131,7 @@
   },
   {
     "original": "Cast on a corpse to implant it with a <Chaurus> egg that will hatch in <dur> seconds. Hatched creatures are allied with you.",
-    "string": "对尸体施放，植入一枚<Chaurus>卵，将在<dur>秒后孵化。孵化出的生物会与你结盟。",
+    "string": "对尸体施放，植入一枚<查鲁斯>卵，将在<dur>秒后孵化。孵化出的生物会与你结盟。",
     "status": "TranslationComplete",
     "form_id": "0542B151|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -5482,7 +5482,7 @@
   },
   {
     "original": "Heal Arcane",
-    "string": "奥术治疗",
+    "string": "奥术治愈",
     "status": "TranslationComplete",
     "form_id": "05154B67|LostGrimoire.esp",
     "type": "ENCH FULL",
@@ -6031,7 +6031,7 @@
   },
   {
     "original": "Call for Sisters",
-    "string": "召唤姐妹",
+    "string": "呼唤姐妹",
     "status": "TranslationComplete",
     "form_id": "05070AFC|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6499,7 +6499,7 @@
   },
   {
     "original": "Heal Arcane",
-    "string": "奥术治疗",
+    "string": "奥术治愈",
     "status": "TranslationComplete",
     "form_id": "05154B62|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6904,7 +6904,7 @@
   },
   {
     "original": "Electrocute",
-    "string": "电击",
+    "string": "电击术",
     "status": "TranslationComplete",
     "form_id": "0523FB33|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -8659,7 +8659,7 @@
   },
   {
     "original": "Scroll of Heal Arcane",
-    "string": "奥术治疗卷轴",
+    "string": "奥术治愈卷轴",
     "status": "TranslationComplete",
     "form_id": "05154B65|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -8848,7 +8848,7 @@
   },
   {
     "original": "Scroll of Electrocute",
-    "string": "电击卷轴",
+    "string": "电击术卷轴",
     "status": "TranslationComplete",
     "form_id": "0523FB36|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -9667,7 +9667,7 @@
   },
   {
     "original": "Spell Tome: Heal Arcane",
-    "string": "法术书：奥术治疗",
+    "string": "法术书：奥术治愈",
     "status": "TranslationComplete",
     "form_id": "05154B64|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -9676,7 +9676,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nHeal Arcane",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n奥术治疗",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n奥术治愈",
     "status": "TranslationComplete",
     "form_id": "05154B64|LostGrimoire.esp",
     "type": "BOOK DESC",
@@ -10153,7 +10153,7 @@
   },
   {
     "original": "Spell Tome: Electrocute",
-    "string": "法术书：电击",
+    "string": "法术书：电击术",
     "status": "TranslationComplete",
     "form_id": "0523FB34|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -10162,7 +10162,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nElectrocute",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n电击",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n电击术",
     "status": "TranslationComplete",
     "form_id": "0523FB34|LostGrimoire.esp",
     "type": "BOOK DESC",
@@ -11998,7 +11998,7 @@
   },
   {
     "original": "Staff of Heal Arcane",
-    "string": "奥术治疗法杖",
+    "string": "奥术治愈法杖",
     "status": "TranslationComplete",
     "form_id": "05154B69|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -13051,7 +13051,7 @@
   },
   {
     "original": "Detonate Exp",
-    "string": "引爆经验",
+    "string": "引爆 - 爆炸效果",
     "status": "TranslationComplete",
     "form_id": "050E0273|LostGrimoire.esp",
     "type": "EXPL FULL",
@@ -13060,7 +13060,7 @@
   },
   {
     "original": "Dimensional Door Exp",
-    "string": "次元门经验",
+    "string": "次元门 - 爆炸效果",
     "status": "TranslationComplete",
     "form_id": "052632BA|LostGrimoire.esp",
     "type": "EXPL FULL",
@@ -13069,7 +13069,7 @@
   },
   {
     "original": "Phantom Mudcrab Exp",
-    "string": "幻影泥沼蟹经验",
+    "string": "幻影泥沼蟹 - 爆炸效果",
     "status": "TranslationComplete",
     "form_id": "05342188|LostGrimoire.esp",
     "type": "EXPL FULL",
@@ -13078,7 +13078,7 @@
   },
   {
     "original": "Magic Barrier Exp",
-    "string": "魔法屏障经验",
+    "string": "魔法屏障 - 爆炸效果",
     "status": "TranslationComplete",
     "form_id": "05108B3E|LostGrimoire.esp",
     "type": "EXPL FULL",
@@ -13087,7 +13087,7 @@
   },
   {
     "original": "Supercharge Exp",
-    "string": "强化充能经验",
+    "string": "强化充能 - 爆炸效果",
     "status": "TranslationComplete",
     "form_id": "050EF5B1|LostGrimoire.esp",
     "type": "EXPL FULL",
@@ -13096,7 +13096,7 @@
   },
   {
     "original": "Bound Chest Exp",
-    "string": "束缚宝箱经验",
+    "string": "束缚宝箱 - 爆炸效果",
     "status": "TranslationComplete",
     "form_id": "052BE55C|LostGrimoire.esp",
     "type": "EXPL FULL",
@@ -13105,7 +13105,7 @@
   },
   {
     "original": "Lucky Rabbit Exp",
-    "string": "幸运兔经验",
+    "string": "幸运兔 - 爆炸效果",
     "status": "TranslationComplete",
     "form_id": "052F6100|LostGrimoire.esp",
     "type": "EXPL FULL",
@@ -13114,7 +13114,7 @@
   },
   {
     "original": "Teleport Exp",
-    "string": "传送经验",
+    "string": "传送 - 爆炸效果",
     "status": "TranslationComplete",
     "form_id": "050A86DD|LostGrimoire.esp",
     "type": "EXPL FULL",
@@ -13123,7 +13123,7 @@
   },
   {
     "original": "Phantom Treasure Exp",
-    "string": "幻影宝藏经验",
+    "string": "幻影宝藏 - 爆炸效果",
     "status": "TranslationComplete",
     "form_id": "052FB224|LostGrimoire.esp",
     "type": "EXPL FULL",
@@ -13132,7 +13132,7 @@
   },
   {
     "original": "Detonate Exp",
-    "string": "引爆经验",
+    "string": "引爆 - 爆炸效果",
     "status": "TranslationComplete",
     "form_id": "0548638A|LostGrimoire.esp",
     "type": "EXPL FULL",
@@ -13168,7 +13168,7 @@
   },
   {
     "original": "GRIM Silent Spells",
-    "string": "失落魔典静音法术",
+    "string": "失落魔典无声法术",
     "status": "TranslationComplete",
     "form_id": "05235925|LostGrimoire.esp",
     "type": "PERK FULL",
@@ -13726,7 +13726,7 @@
   },
   {
     "original": "You have committed murder, a terrible crime in the eyes of the Divines.\r\n\r\nIn punishment, they have turned their faces from you and denied you the power of their holiest spells.\r\n\r\nHowever, a substantial offering of coin might cleanse your sin...\r\n\r\nMurders Committed: %.0f\r\nPenance Owed: %.0f Gold",
-    "string": "你犯下了谋杀罪，这在圣灵眼中是可怕的罪行。\r\n\r\n作为惩罚，祂们已对你转面不顾，剥夺了你使用至圣法术的力量。\r\n\r\n不过，献上足够的金币也许能净化你的罪孽……\r\n\r\n已犯谋杀罪：%.0f\r\n应付赎罪金：%.0f金币",
+    "string": "你犯下了谋杀罪，这在圣灵眼中是可怕的罪行。\r\n\r\n作为惩罚，祂们已对你掩面不顾，剥夺了你使用至圣法术的力量。\r\n\r\n不过，献上足够的金币也许能净化你的罪孽……\r\n\r\n已犯谋杀罪：%.0f\r\n应付赎罪金：%.0f金币",
     "status": "TranslationComplete",
     "form_id": "0544E866|LostGrimoire.esp",
     "type": "MESG DESC",
@@ -13762,7 +13762,7 @@
   },
   {
     "original": "Your conscience is clear.\r\n\r\nYou will once again be able to cast Divine spells.",
-    "string": "你的良心清白。\r\n\r\n你将能再次施放圣灵法术。",
+    "string": "你已问心无愧。\r\n\r\n你将能再次施放圣灵法术。",
     "status": "TranslationComplete",
     "form_id": "0544E86A|LostGrimoire.esp",
     "type": "MESG DESC",
@@ -13771,7 +13771,7 @@
   },
   {
     "original": "You cannot smell any wolves nearby...",
-    "string": "你闻不到附近有狼……",
+    "string": "你嗅不到附近有狼的气味……",
     "status": "TranslationComplete",
     "form_id": "052B434E|LostGrimoire.esp",
     "type": "MESG DESC",
@@ -14230,7 +14230,7 @@
   },
   {
     "original": "Immune to cold temperatures and freezing water for 60 seconds.",
-    "string": "60秒内免疫寒冷温度和冷水。",
+    "string": "60秒内免疫寒冷环境与冰冷水域。",
     "status": "TranslationComplete",
     "form_id": "07000002|LostGrimoire-SurvivalMode-Patch.esp",
     "type": "MGEF DNAM",
@@ -14257,7 +14257,7 @@
   },
   {
     "original": "Immune to cold temperatures and freezing water for 60 seconds.",
-    "string": "60秒内免疫寒冷温度和冷水。",
+    "string": "60秒内免疫寒冷环境与冰冷水域。",
     "status": "TranslationComplete",
     "form_id": "07000004|LostGrimoire-SurvivalMode-Patch.esp",
     "type": "SPEL DESC",
@@ -17362,7 +17362,7 @@
   },
   {
     "original": "Daedric Staff of Heal Arcane",
-    "string": "奥术治疗法杖-迪德拉",
+    "string": "奥术治愈法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "07000152|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17371,7 +17371,7 @@
   },
   {
     "original": "Dreugh Staff of Heal Arcane",
-    "string": "奥术治疗法杖-蟹灵",
+    "string": "奥术治愈法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "07000153|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17380,7 +17380,7 @@
   },
   {
     "original": "Ebony Staff of Heal Arcane",
-    "string": "奥术治疗法杖-黑檀",
+    "string": "奥术治愈法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "07000154|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17389,7 +17389,7 @@
   },
   {
     "original": "Glass Staff of Heal Arcane",
-    "string": "奥术治疗法杖-玻璃",
+    "string": "奥术治愈法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "07000155|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17398,7 +17398,7 @@
   },
   {
     "original": "Silver Staff of Heal Arcane",
-    "string": "奥术治疗法杖-银制",
+    "string": "奥术治愈法杖-银制",
     "status": "TranslationComplete",
     "form_id": "07000156|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17407,7 +17407,7 @@
   },
   {
     "original": "Steel Staff of Heal Arcane",
-    "string": "奥术治疗法杖-钢制",
+    "string": "奥术治愈法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "07000157|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17416,7 +17416,7 @@
   },
   {
     "original": "Wooden Staff of Heal Arcane",
-    "string": "奥术治疗法杖-木制",
+    "string": "奥术治愈法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000158|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17425,7 +17425,7 @@
   },
   {
     "original": "Wooden Staff of Heal Arcane",
-    "string": "奥术治疗法杖-木制",
+    "string": "奥术治愈法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000159|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
