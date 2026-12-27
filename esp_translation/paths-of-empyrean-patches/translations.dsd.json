@@ -5221,7 +5221,7 @@
   },
   {
     "original": "Brilliant Light",
-    "string": "辉煌之光",
+    "string": "辉煌光",
     "status": "TranslationComplete",
     "form_id": "070008AC|PoE-AetherialTomesPatch.esp",
     "type": "MGEF FULL",
@@ -6454,7 +6454,7 @@
   },
   {
     "original": "Brilliant Light",
-    "string": "辉煌之光",
+    "string": "辉煌光",
     "status": "TranslationComplete",
     "form_id": "0800081C|PoE-AetherialTomesPatch.esp",
     "type": "MGEF FULL",
@@ -7417,7 +7417,7 @@
   },
   {
     "original": "Icicle - Extra",
-    "string": "冰柱-额外",
+    "string": "冰锥 - 额外效果",
     "status": "TranslationComplete",
     "form_id": "05221504|PoE-Apocalypse-Patch.esp",
     "type": "MGEF FULL",
@@ -8128,7 +8128,7 @@
   },
   {
     "original": "Conjure Weeping Daedra",
-    "string": "召唤哭泣迪德拉",
+    "string": "召唤哀泣迪德拉",
     "status": "TranslationComplete",
     "form_id": "0708FDF6|PoE-Apocalypse-Patch.esp",
     "type": "MGEF FULL",
@@ -8578,7 +8578,7 @@
   },
   {
     "original": "Starstorm",
-    "string": "星暴",
+    "string": "星陨风暴",
     "status": "TranslationComplete",
     "form_id": "070B8DCC|PoE-Apocalypse-Patch.esp",
     "type": "SPEL FULL",
@@ -12772,7 +12772,7 @@
   },
   {
     "original": "SummonMassBodyArtHolder",
-    "string": "群体召唤模型挂载",
+    "string": "召唤群体躯体法术载体",
     "status": "TranslationComplete",
     "form_id": "050F38F5|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -13924,7 +13924,7 @@
   },
   {
     "original": "Perk Impact Stagger",
-    "string": "专长毁灭冲击失衡",
+    "string": "专长冲击失衡",
     "status": "TranslationComplete",
     "form_id": "0526F5F7|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -15022,7 +15022,7 @@
   },
   {
     "original": "Perk Impact Stagger",
-    "string": "专长毁灭冲击失衡",
+    "string": "专长冲击失衡",
     "status": "TranslationComplete",
     "form_id": "053B88B7|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -19954,7 +19954,7 @@
   },
   {
     "original": "Perk Impact Stagger",
-    "string": "专长毁灭冲击失衡",
+    "string": "专长冲击失衡",
     "status": "TranslationComplete",
     "form_id": "058C5E6A|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -30304,7 +30304,7 @@
   },
   {
     "original": "Smouldering Edge",
-    "string": "闷燃锋刃",
+    "string": "闷烧锋刃",
     "status": "TranslationComplete",
     "form_id": "05E7F9DE|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -30340,7 +30340,7 @@
   },
   {
     "original": "Searing Edge",
-    "string": "灼热锋刃",
+    "string": "灼烧锋刃",
     "status": "TranslationComplete",
     "form_id": "05E7F9E1|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -30565,7 +30565,7 @@
   },
   {
     "original": "Tempest Bow",
-    "string": "狂风弓",
+    "string": "风暴弓",
     "status": "TranslationComplete",
     "form_id": "05E8ED74|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -34354,7 +34354,7 @@
   },
   {
     "original": "Mind's Desire",
-    "string": "意志的欲望",
+    "string": "心灵之欲",
     "status": "TranslationComplete",
     "form_id": "05075D05|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -35326,7 +35326,7 @@
   },
   {
     "original": "Mending Warmth",
-    "string": "修复温暖",
+    "string": "治愈温暖",
     "status": "TranslationComplete",
     "form_id": "0534412B|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -35443,7 +35443,7 @@
   },
   {
     "original": "Punishing Fire",
-    "string": "惩罚火焰",
+    "string": "惩罚烈焰",
     "status": "TranslationComplete",
     "form_id": "053B88B3|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -36433,7 +36433,7 @@
   },
   {
     "original": "Overwhelming Odds",
-    "string": "压倒几率",
+    "string": "压倒性优势",
     "status": "TranslationComplete",
     "form_id": "0571BC1A|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -36856,7 +36856,7 @@
   },
   {
     "original": "Covenant of Light",
-    "string": "光的誓约",
+    "string": "光之誓约",
     "status": "TranslationComplete",
     "form_id": "05833012|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -37549,7 +37549,7 @@
   },
   {
     "original": "Exalted Blade",
-    "string": "崇高刀锋",
+    "string": "崇高刀刃",
     "status": "TranslationComplete",
     "form_id": "059BE2D1|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -37765,7 +37765,7 @@
   },
   {
     "original": "Bull Rush",
-    "string": "公牛突进",
+    "string": "蛮牛冲撞",
     "status": "TranslationComplete",
     "form_id": "05A32A93|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -37972,7 +37972,7 @@
   },
   {
     "original": "Memory Drain",
-    "string": "记忆吸取",
+    "string": "记忆汲取",
     "status": "TranslationComplete",
     "form_id": "05A97F43|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -37981,7 +37981,7 @@
   },
   {
     "original": "Memory Drain",
-    "string": "记忆吸取",
+    "string": "记忆汲取",
     "status": "TranslationComplete",
     "form_id": "05A97F45|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -38053,7 +38053,7 @@
   },
   {
     "original": "Curse of Anguish",
-    "string": "苦痛的诅咒",
+    "string": "苦痛诅咒",
     "status": "TranslationComplete",
     "form_id": "05ABB697|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -38089,7 +38089,7 @@
   },
   {
     "original": "Soothing Aura",
-    "string": "舒缓光环",
+    "string": "安抚光环",
     "status": "TranslationComplete",
     "form_id": "05ACFAB6|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -38206,7 +38206,7 @@
   },
   {
     "original": "Curse of Despair",
-    "string": "绝望的诅咒",
+    "string": "绝望诅咒",
     "status": "TranslationComplete",
     "form_id": "05AE8FE6|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -38233,7 +38233,7 @@
   },
   {
     "original": "Twisting Tempest Self",
-    "string": "扭曲疾风自己",
+    "string": "扭曲疾风自身",
     "status": "TranslationComplete",
     "form_id": "05B02516|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -38683,7 +38683,7 @@
   },
   {
     "original": "Thought Reflection",
-    "string": "思想倒影",
+    "string": "思维映射",
     "status": "TranslationComplete",
     "form_id": "05B9026A|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -38944,7 +38944,7 @@
   },
   {
     "original": "Vow of Silence",
-    "string": "沉默的誓言",
+    "string": "沉默誓言",
     "status": "TranslationComplete",
     "form_id": "05BCCF0C|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -39025,7 +39025,7 @@
   },
   {
     "original": "Eyes of Kyne",
-    "string": "凯娜的眼睛",
+    "string": "凯娜之眼",
     "status": "TranslationComplete",
     "form_id": "05BE6451|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -39043,7 +39043,7 @@
   },
   {
     "original": "Jhunal's Thunder",
-    "string": "尤纳尔的雷鸣",
+    "string": "尤纳尔雷鸣",
     "status": "TranslationComplete",
     "form_id": "05BE645D|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -39052,7 +39052,7 @@
   },
   {
     "original": "Jhunal's Thunder",
-    "string": "尤纳尔的雷鸣",
+    "string": "尤纳尔雷鸣",
     "status": "TranslationComplete",
     "form_id": "05BE6460|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -39070,7 +39070,7 @@
   },
   {
     "original": "Jhunal's Thunder",
-    "string": "尤纳尔的雷鸣",
+    "string": "尤纳尔雷鸣",
     "status": "TranslationComplete",
     "form_id": "05BE648F|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -39079,7 +39079,7 @@
   },
   {
     "original": "Jhunal's Thunder",
-    "string": "尤纳尔的雷鸣",
+    "string": "尤纳尔雷鸣",
     "status": "TranslationComplete",
     "form_id": "05C04AB8|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -39124,7 +39124,7 @@
   },
   {
     "original": "Eldrich Reconstitution",
-    "string": "邪异重组",
+    "string": "诡异重组",
     "status": "TranslationComplete",
     "form_id": "05C0ECD5|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -39169,7 +39169,7 @@
   },
   {
     "original": "Eldrich Reconstitution",
-    "string": "邪异重组",
+    "string": "诡异重组",
     "status": "TranslationComplete",
     "form_id": "05C286E1|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -39205,7 +39205,7 @@
   },
   {
     "original": "Eldrich Reconstitution",
-    "string": "邪异重组",
+    "string": "诡异重组",
     "status": "TranslationComplete",
     "form_id": "05C2D809|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -39376,7 +39376,7 @@
   },
   {
     "original": "Conqueror's Spirit",
-    "string": "征服者的精魂",
+    "string": "征服者精魂",
     "status": "TranslationComplete",
     "form_id": "05C70030|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -39421,7 +39421,7 @@
   },
   {
     "original": "Eldrich Reconstitution",
-    "string": "邪异重组",
+    "string": "诡异重组",
     "status": "TranslationComplete",
     "form_id": "05C8452B|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -39637,7 +39637,7 @@
   },
   {
     "original": "Overwhelming Odds",
-    "string": "压倒几率",
+    "string": "压倒性优势",
     "status": "TranslationComplete",
     "form_id": "05D2BC6F|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -40123,7 +40123,7 @@
   },
   {
     "original": "Mind's Dilation",
-    "string": "意志的膨胀",
+    "string": "心灵膨胀",
     "status": "TranslationComplete",
     "form_id": "05DAA92C|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -41041,7 +41041,7 @@
   },
   {
     "original": "Tempest Bow",
-    "string": "狂风弓",
+    "string": "风暴弓",
     "status": "TranslationComplete",
     "form_id": "05E8ED78|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -42499,7 +42499,7 @@
   },
   {
     "original": "Song of the Damned",
-    "string": "受诅咒的歌",
+    "string": "亡者之歌",
     "status": "TranslationComplete",
     "form_id": "05FAFFFA|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -48322,7 +48322,7 @@
   },
   {
     "original": "Grim Harvest",
-    "string": "冷酷收割",
+    "string": "冷酷收获",
     "status": "TranslationComplete",
     "form_id": "0602914C|PoE-CACO-Patch.esp",
     "type": "PERK FULL",
@@ -54325,7 +54325,7 @@
   },
   {
     "original": "Lunar Fire",
-    "string": "月焰",
+    "string": "月火焰",
     "status": "TranslationComplete",
     "form_id": "070008B9|PoE-Lunaris-patch.esp",
     "type": "ENCH FULL",
@@ -54334,7 +54334,7 @@
   },
   {
     "original": "Lunar Bolt",
-    "string": "月之箭",
+    "string": "月箭",
     "status": "TranslationComplete",
     "form_id": "070008BA|PoE-Lunaris-patch.esp",
     "type": "ENCH FULL",
@@ -54541,7 +54541,7 @@
   },
   {
     "original": "Wall of Moonlight",
-    "string": "月光的墙",
+    "string": "月光之墙",
     "status": "TranslationComplete",
     "form_id": "070008CD|PoE-Lunaris-patch.esp",
     "type": "SPEL FULL",
@@ -54883,7 +54883,7 @@
   },
   {
     "original": "Conjure Cthulhoid",
-    "string": "召唤克苏鲁状",
+    "string": "召唤克苏鲁形生物",
     "status": "TranslationComplete",
     "form_id": "07000826|PoE-MMCthuloid.esp",
     "type": "SPEL FULL",
@@ -56404,7 +56404,7 @@
   },
   {
     "original": "Conjure Ruinach Demolisher",
-    "string": "召唤墟主/鲁因拉克摧毁者",
+    "string": "召唤墟主/鲁因拉克·毁灭者",
     "status": "TranslationComplete",
     "form_id": "07000877|PoE-MMHavocrelsandRuinachs.esp",
     "type": "SPEL FULL",
@@ -56413,7 +56413,7 @@
   },
   {
     "original": "Conjure Ruinach Blazemaul",
-    "string": "召唤墟主/鲁因拉克炽焰锤",
+    "string": "召唤墟主/鲁因拉克·炽焰锤",
     "status": "TranslationComplete",
     "form_id": "0700087A|PoE-MMHavocrelsandRuinachs.esp",
     "type": "SPEL FULL",
@@ -58069,7 +58069,7 @@
   },
   {
     "original": "Perk Impact Stagger",
-    "string": "专长毁灭冲击失衡",
+    "string": "专长冲击失衡",
     "status": "TranslationComplete",
     "form_id": "000153D3|PoE-Mysticism-Patch.esp",
     "type": "MGEF FULL",
@@ -60049,7 +60049,7 @@
   },
   {
     "original": "Sunburst Rune",
-    "string": "日爆符文",
+    "string": "阳炎爆发符文",
     "status": "TranslationComplete",
     "form_id": "0513B5ED|PoE-Mysticism-Patch.esp",
     "type": "MGEF FULL",
@@ -60067,7 +60067,7 @@
   },
   {
     "original": "Dread Cocoon",
-    "string": "恐惧虫茧",
+    "string": "骇人虫茧",
     "status": "TranslationComplete",
     "form_id": "0514A91A|PoE-Mysticism-Patch.esp",
     "type": "MGEF FULL",
@@ -60085,7 +60085,7 @@
   },
   {
     "original": "Dread Cocoon",
-    "string": "恐惧虫茧",
+    "string": "骇人虫茧",
     "status": "TranslationComplete",
     "form_id": "0514A92A|PoE-Mysticism-Patch.esp",
     "type": "MGEF FULL",
@@ -60094,7 +60094,7 @@
   },
   {
     "original": "Rite of the Old Gods",
-    "string": "古老众神的仪式",
+    "string": "古神仪式",
     "status": "TranslationComplete",
     "form_id": "0514A935|PoE-Mysticism-Patch.esp",
     "type": "MGEF FULL",
@@ -60193,7 +60193,7 @@
   },
   {
     "original": "Toxic Cloud",
-    "string": "剧毒云",
+    "string": "毒性云雾",
     "status": "TranslationComplete",
     "form_id": "051B6E77|PoE-Mysticism-Patch.esp",
     "type": "MGEF FULL",
@@ -60229,7 +60229,7 @@
   },
   {
     "original": "Howling Gale",
-    "string": "嗥叫疾风",
+    "string": "呼啸狂风",
     "status": "TranslationComplete",
     "form_id": "051F3B7B|PoE-Mysticism-Patch.esp",
     "type": "MGEF FULL",
@@ -60247,7 +60247,7 @@
   },
   {
     "original": "Thunder Blast",
-    "string": "雷霆爆发",
+    "string": "雷霆冲击",
     "status": "TranslationComplete",
     "form_id": "051F8C84|PoE-Mysticism-Patch.esp",
     "type": "MGEF FULL",
@@ -62281,7 +62281,7 @@
   },
   {
     "original": "Death Cloud",
-    "string": "死亡云",
+    "string": "死亡之云",
     "status": "TranslationComplete",
     "form_id": "07D2C9FA|PoE-Mysticism-Patch.esp",
     "type": "ENCH FULL",
@@ -62290,7 +62290,7 @@
   },
   {
     "original": "Deadly Poison Rune",
-    "string": "致命毒药符文",
+    "string": "奇效毒药符文",
     "status": "TranslationComplete",
     "form_id": "07D36C06|PoE-Mysticism-Patch.esp",
     "type": "ENCH FULL",
@@ -62308,7 +62308,7 @@
   },
   {
     "original": "Radiant Sunbeam",
-    "string": "光辉日光束",
+    "string": "光辉阳光束",
     "status": "TranslationComplete",
     "form_id": "07D4B03F|PoE-Mysticism-Patch.esp",
     "type": "ENCH FULL",
@@ -63037,7 +63037,7 @@
   },
   {
     "original": "Dread Cocoon",
-    "string": "恐惧茧",
+    "string": "骇人虫茧",
     "status": "TranslationComplete",
     "form_id": "0514A91B|PoE-Mysticism-Patch.esp",
     "type": "SPEL FULL",
@@ -63937,7 +63937,7 @@
   },
   {
     "original": "Scroll of Fox Transformation",
-    "string": "狐狸变形卷轴",
+    "string": "狐狸变身卷轴",
     "status": "TranslationComplete",
     "form_id": "05084F5F|PoE-Mysticism-Patch.esp",
     "type": "SCRL FULL",
@@ -63946,7 +63946,7 @@
   },
   {
     "original": "Scroll of Horse Transformation",
-    "string": "马变形卷轴",
+    "string": "马匹变身卷轴",
     "status": "TranslationComplete",
     "form_id": "05084F61|PoE-Mysticism-Patch.esp",
     "type": "SCRL FULL",
@@ -63955,7 +63955,7 @@
   },
   {
     "original": "Scroll of Bristleback Transformation",
-    "string": "鬃背兽变形卷轴",
+    "string": "鬃背兽变身卷轴",
     "status": "TranslationComplete",
     "form_id": "05084F79|PoE-Mysticism-Patch.esp",
     "type": "SCRL FULL",
@@ -63964,7 +63964,7 @@
   },
   {
     "original": "Scroll of Frostbite Spider Transformation",
-    "string": "霜噬蜘蛛变形卷轴",
+    "string": "霜噬蜘蛛变身卷轴",
     "status": "TranslationComplete",
     "form_id": "050993AC|PoE-Mysticism-Patch.esp",
     "type": "SCRL FULL",
@@ -63973,7 +63973,7 @@
   },
   {
     "original": "Scroll of Chaurus Hunter Transformation",
-    "string": "查鲁斯猎手变形卷轴",
+    "string": "查鲁斯猎手变身卷轴",
     "status": "TranslationComplete",
     "form_id": "050993AE|PoE-Mysticism-Patch.esp",
     "type": "SCRL FULL",
@@ -63991,7 +63991,7 @@
   },
   {
     "original": "Scroll of Earthquake",
-    "string": "地震卷轴",
+    "string": "地震术卷轴",
     "status": "TranslationComplete",
     "form_id": "051364E5|PoE-Mysticism-Patch.esp",
     "type": "SCRL FULL",
@@ -64000,7 +64000,7 @@
   },
   {
     "original": "Scroll of Dread Cocoon",
-    "string": "恐惧茧卷轴",
+    "string": "骇人虫茧卷轴",
     "status": "TranslationComplete",
     "form_id": "0514A924|PoE-Mysticism-Patch.esp",
     "type": "SCRL FULL",
@@ -64009,7 +64009,7 @@
   },
   {
     "original": "Scroll of Rite of the Old Gods",
-    "string": "古老众神的仪式卷轴",
+    "string": "古神仪式卷轴",
     "status": "TranslationComplete",
     "form_id": "0514A93A|PoE-Mysticism-Patch.esp",
     "type": "SCRL FULL",
@@ -64036,7 +64036,7 @@
   },
   {
     "original": "Scroll of Toxic Cloud",
-    "string": "剧毒云卷轴",
+    "string": "毒性云雾卷轴",
     "status": "TranslationComplete",
     "form_id": "051B6E7C|PoE-Mysticism-Patch.esp",
     "type": "SCRL FULL",
@@ -64054,7 +64054,7 @@
   },
   {
     "original": "Scroll of Flameheart",
-    "string": "烈焰之心卷轴",
+    "string": "炎心卷轴",
     "status": "TranslationComplete",
     "form_id": "0525E1AF|PoE-Mysticism-Patch.esp",
     "type": "SCRL FULL",
@@ -64072,7 +64072,7 @@
   },
   {
     "original": "Scroll of Arctic Fortress",
-    "string": "北极堡垒卷轴",
+    "string": "极寒堡垒卷轴",
     "status": "TranslationComplete",
     "form_id": "0525E1B2|PoE-Mysticism-Patch.esp",
     "type": "SCRL FULL",
@@ -64081,7 +64081,7 @@
   },
   {
     "original": "Scroll of Snow Bear Transformation",
-    "string": "雪熊变形卷轴",
+    "string": "雪熊变身卷轴",
     "status": "TranslationComplete",
     "form_id": "052818F1|PoE-Mysticism-Patch.esp",
     "type": "SCRL FULL",
@@ -64090,7 +64090,7 @@
   },
   {
     "original": "Scroll of Wolf Transformation",
-    "string": "狼变形卷轴",
+    "string": "狼变身卷轴",
     "status": "TranslationComplete",
     "form_id": "052AA126|PoE-Mysticism-Patch.esp",
     "type": "SCRL FULL",
@@ -64099,7 +64099,7 @@
   },
   {
     "original": "Scroll of Sabrecat Transformation",
-    "string": "剑齿虎变形卷轴",
+    "string": "剑齿虎变身卷轴",
     "status": "TranslationComplete",
     "form_id": "052AA128|PoE-Mysticism-Patch.esp",
     "type": "SCRL FULL",
@@ -64117,7 +64117,7 @@
   },
   {
     "original": "Scroll of the Trickster",
-    "string": "诡计者卷轴",
+    "string": "诡术师卷轴",
     "status": "TranslationComplete",
     "form_id": "053472A7|PoE-Mysticism-Patch.esp",
     "type": "SCRL FULL",
@@ -64126,7 +64126,7 @@
   },
   {
     "original": "Scroll of Glamour",
-    "string": "魅惑卷轴",
+    "string": "魅影卷轴",
     "status": "TranslationComplete",
     "form_id": "053514BA|PoE-Mysticism-Patch.esp",
     "type": "SCRL FULL",
@@ -68221,7 +68221,7 @@
   },
   {
     "original": "Wall of Locusts",
-    "string": "蝗虫群的墙",
+    "string": "蝗虫群之墙",
     "status": "TranslationComplete",
     "form_id": "07000D3A|PoE-Natura-Patch.esp",
     "type": "SPEL FULL",
@@ -70291,7 +70291,7 @@
   },
   {
     "original": "Eldritch Disruption Tooltip",
-    "string": "邪异扰乱提示",
+    "string": "诡异扰乱提示",
     "status": "TranslationComplete",
     "form_id": "08000802|PoE-Necrom-patch.esp",
     "type": "MGEF FULL",
@@ -70300,7 +70300,7 @@
   },
   {
     "original": "Eldritch Disruption 60",
-    "string": "邪异扰乱60",
+    "string": "诡异扰乱60",
     "status": "TranslationComplete",
     "form_id": "08000803|PoE-Necrom-patch.esp",
     "type": "MGEF FULL",
@@ -70309,7 +70309,7 @@
   },
   {
     "original": "Eldritch Disruption 40",
-    "string": "邪异扰乱40",
+    "string": "诡异扰乱40",
     "status": "TranslationComplete",
     "form_id": "08000804|PoE-Necrom-patch.esp",
     "type": "MGEF FULL",
@@ -70318,7 +70318,7 @@
   },
   {
     "original": "Eldritch Disruption 20",
-    "string": "邪异扰乱20",
+    "string": "诡异扰乱20",
     "status": "TranslationComplete",
     "form_id": "08000805|PoE-Necrom-patch.esp",
     "type": "MGEF FULL",
@@ -70642,7 +70642,7 @@
   },
   {
     "original": "Eldritch Disruption Tooltip",
-    "string": "邪异扰乱提示",
+    "string": "诡异扰乱提示",
     "status": "TranslationComplete",
     "form_id": "07000810|PoE-Necrom-patch.esp",
     "type": "MGEF FULL",
@@ -70804,7 +70804,7 @@
   },
   {
     "original": "Eldritch Disruption 20",
-    "string": "邪异扰乱20",
+    "string": "诡异扰乱20",
     "status": "TranslationComplete",
     "form_id": "0700099E|PoE-Necrom-patch.esp",
     "type": "MGEF FULL",
@@ -70813,7 +70813,7 @@
   },
   {
     "original": "Eldritch Disruption 40",
-    "string": "邪异扰乱40",
+    "string": "诡异扰乱40",
     "status": "TranslationComplete",
     "form_id": "0700099F|PoE-Necrom-patch.esp",
     "type": "MGEF FULL",
@@ -70822,7 +70822,7 @@
   },
   {
     "original": "Eldritch Disruption 60",
-    "string": "邪异扰乱60",
+    "string": "诡异扰乱60",
     "status": "TranslationComplete",
     "form_id": "070009A0|PoE-Necrom-patch.esp",
     "type": "MGEF FULL",
@@ -70840,7 +70840,7 @@
   },
   {
     "original": "Eldritch Bolt",
-    "string": "邪异箭",
+    "string": "诡异箭",
     "status": "TranslationComplete",
     "form_id": "070008C6|PoE-Necrom-patch.esp",
     "type": "ENCH FULL",
@@ -70849,7 +70849,7 @@
   },
   {
     "original": "Eldritch Orb",
-    "string": "邪异法球",
+    "string": "诡异法球",
     "status": "TranslationComplete",
     "form_id": "070008C7|PoE-Necrom-patch.esp",
     "type": "ENCH FULL",
@@ -70858,7 +70858,7 @@
   },
   {
     "original": "Eldritch Tentacle Rune",
-    "string": "邪异触手符文",
+    "string": "诡异触手符文",
     "status": "TranslationComplete",
     "form_id": "070008CA|PoE-Necrom-patch.esp",
     "type": "ENCH FULL",
@@ -70867,7 +70867,7 @@
   },
   {
     "original": "Eldritch Rune",
-    "string": "邪异符文",
+    "string": "诡异符文",
     "status": "TranslationComplete",
     "form_id": "070008CD|PoE-Necrom-patch.esp",
     "type": "ENCH FULL",
@@ -70876,7 +70876,7 @@
   },
   {
     "original": "Eldritch Tentacles",
-    "string": "邪异触手",
+    "string": "诡异触手",
     "status": "TranslationComplete",
     "form_id": "070008CE|PoE-Necrom-patch.esp",
     "type": "ENCH FULL",
@@ -70885,7 +70885,7 @@
   },
   {
     "original": "Eldritch Shred",
-    "string": "邪异撕碎",
+    "string": "诡异撕裂",
     "status": "TranslationComplete",
     "form_id": "070008CF|PoE-Necrom-patch.esp",
     "type": "ENCH FULL",
@@ -70894,7 +70894,7 @@
   },
   {
     "original": "Eldritch Flash",
-    "string": "邪异闪光",
+    "string": "诡异闪光",
     "status": "TranslationComplete",
     "form_id": "070008EF|PoE-Necrom-patch.esp",
     "type": "ENCH FULL",
@@ -71182,7 +71182,7 @@
   },
   {
     "original": "Memorize: Scroll of Eldritch Aura",
-    "string": "记忆：邪异光环卷轴",
+    "string": "记忆：诡异光环卷轴",
     "status": "TranslationComplete",
     "form_id": "08000827|PoE-Necrom-patch.esp",
     "type": "MISC FULL",
@@ -71200,7 +71200,7 @@
   },
   {
     "original": "Memorize: Scroll of Eldritch Grasp",
-    "string": "记忆：邪异握卷轴",
+    "string": "记忆：诡异握卷轴",
     "status": "TranslationComplete",
     "form_id": "0800082F|PoE-Necrom-patch.esp",
     "type": "MISC FULL",
@@ -71209,7 +71209,7 @@
   },
   {
     "original": "Memorize: Scroll of Eldritch Orb",
-    "string": "记忆：邪异法球卷轴",
+    "string": "记忆：诡异法球卷轴",
     "status": "TranslationComplete",
     "form_id": "08000833|PoE-Necrom-patch.esp",
     "type": "MISC FULL",
@@ -71218,7 +71218,7 @@
   },
   {
     "original": "Memorize: Scroll of Eldritch Injection",
-    "string": "记忆：邪异注射卷轴",
+    "string": "记忆：诡异注射卷轴",
     "status": "TranslationComplete",
     "form_id": "08000837|PoE-Necrom-patch.esp",
     "type": "MISC FULL",
@@ -71227,7 +71227,7 @@
   },
   {
     "original": "Memorize: Scroll of Eldritch Splash",
-    "string": "记忆：邪异飞溅卷轴",
+    "string": "记忆：诡异飞溅卷轴",
     "status": "TranslationComplete",
     "form_id": "0800083B|PoE-Necrom-patch.esp",
     "type": "MISC FULL",
@@ -71236,7 +71236,7 @@
   },
   {
     "original": "Memorize: Scroll of Eldritch Shred",
-    "string": "记忆：邪异撕碎卷轴",
+    "string": "记忆：诡异撕裂卷轴",
     "status": "TranslationComplete",
     "form_id": "0800083F|PoE-Necrom-patch.esp",
     "type": "MISC FULL",
@@ -71245,7 +71245,7 @@
   },
   {
     "original": "Memorize: Scroll of Eldritch Disruption",
-    "string": "记忆：邪异扰乱卷轴",
+    "string": "记忆：诡异扰乱卷轴",
     "status": "TranslationComplete",
     "form_id": "08000843|PoE-Necrom-patch.esp",
     "type": "MISC FULL",
@@ -71263,7 +71263,7 @@
   },
   {
     "original": "Memorize: Scroll of the Eldritch Tentacle Rune",
-    "string": "记忆：邪异触手符文卷轴",
+    "string": "记忆：诡异触手符文卷轴",
     "status": "TranslationComplete",
     "form_id": "0800084B|PoE-Necrom-patch.esp",
     "type": "MISC FULL",
@@ -71272,7 +71272,7 @@
   },
   {
     "original": "Memorize: Scroll of the Eldritch Rune",
-    "string": "记忆：邪异符文卷轴",
+    "string": "记忆：诡异符文卷轴",
     "status": "TranslationComplete",
     "form_id": "0800084F|PoE-Necrom-patch.esp",
     "type": "MISC FULL",
@@ -71281,7 +71281,7 @@
   },
   {
     "original": "Memorize: Scroll of Eldritch Flash",
-    "string": "记忆：邪异闪光卷轴",
+    "string": "记忆：诡异闪光卷轴",
     "status": "TranslationComplete",
     "form_id": "08000853|PoE-Necrom-patch.esp",
     "type": "MISC FULL",
@@ -73990,7 +73990,7 @@
   },
   {
     "original": "Astral Star Shower",
-    "string": "星界星辰阵",
+    "string": "星界星雨",
     "status": "TranslationComplete",
     "form_id": "070008F0|PoE-Stellaris-patch.esp",
     "type": "ENCH FULL",
@@ -74161,7 +74161,7 @@
   },
   {
     "original": "Wall of Astral Dust",
-    "string": "星界尘埃的墙",
+    "string": "星界尘埃之墙",
     "status": "TranslationComplete",
     "form_id": "07000837|PoE-Stellaris-patch.esp",
     "type": "SPEL FULL",
