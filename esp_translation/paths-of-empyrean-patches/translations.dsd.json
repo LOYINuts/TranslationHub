@@ -21142,7 +21142,7 @@
   },
   {
     "original": "Sutra of Perseverance",
-    "string": "坚忍之经",
+    "string": "坚毅之经",
     "status": "TranslationComplete",
     "form_id": "059B9192|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -21160,7 +21160,7 @@
   },
   {
     "original": "Sutra of Perseverance",
-    "string": "坚忍之经",
+    "string": "坚毅之经",
     "status": "TranslationComplete",
     "form_id": "059B9194|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -21169,7 +21169,7 @@
   },
   {
     "original": "<mag><%> for <5> seconds. <Sutra of Perseverence> cannot trigger while this bonus is active. ",
-    "string": "<mag><%>，持续 <5> 秒。<坚忍之经> 在此加成激活期间无法触发。 ",
+    "string": "<mag><%>，持续 <5> 秒。<坚毅之经> 在此加成激活期间无法触发。 ",
     "status": "TranslationComplete",
     "form_id": "059B9194|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -21178,7 +21178,7 @@
   },
   {
     "original": "Sutra of Perseverance",
-    "string": "坚忍之经",
+    "string": "坚毅之经",
     "status": "TranslationComplete",
     "form_id": "059B9195|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -21196,7 +21196,7 @@
   },
   {
     "original": "Sutra of Perseverance",
-    "string": "坚忍之经",
+    "string": "坚毅之经",
     "status": "TranslationComplete",
     "form_id": "059B9196|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -36613,7 +36613,7 @@
   },
   {
     "original": "Sutra of Perseverance",
-    "string": "坚忍之经",
+    "string": "坚毅之经",
     "status": "TranslationComplete",
     "form_id": "057537A7|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -37459,7 +37459,7 @@
   },
   {
     "original": "Sutra of Perseverance",
-    "string": "坚忍之经",
+    "string": "坚毅之经",
     "status": "TranslationComplete",
     "form_id": "059B9199|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -53668,7 +53668,7 @@
   },
   {
     "original": "Memorize: Scroll of Divine Perseverance",
-    "string": "记忆：圣灵坚毅卷轴",
+    "string": "记忆：神圣坚毅卷轴",
     "status": "TranslationComplete",
     "form_id": "09000830|PoE-InconsequentialIncantations-Patch.esp",
     "type": "MISC FULL",
