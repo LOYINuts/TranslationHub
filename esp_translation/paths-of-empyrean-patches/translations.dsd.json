@@ -27442,7 +27442,7 @@
   },
   {
     "original": "Reduces a random magical skill <(Alchemy, Alteration, Conjuration, Destruction, Enchanting, Illusion, Restoration)> from the target by <50> points for dur seconds. For each magical skill they have below <25>, they lose <mag> health per second for <dur> seconds.",
-    "string": "使目标随机一项魔法技能 <(炼金、变化系、召唤系、毁灭系、附魔、幻术系、恢复系)> 降低 <50> 点，持续 <dur> 秒。其每有一项魔法技能低于 <25>，就会在 <dur> 秒内每秒失去 <mag> 点生命。",
+    "string": "使目标随机一项魔法技能 <(炼金、变化系、召唤系、毁灭系、附魔、幻术系、恢复系)> 降低 <50> 点，持续 dur 秒。其每有一项魔法技能低于 <25>，就会在 <dur> 秒内每秒失去 <mag> 点生命。",
     "status": "TranslationComplete",
     "form_id": "05CDAA1A|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
