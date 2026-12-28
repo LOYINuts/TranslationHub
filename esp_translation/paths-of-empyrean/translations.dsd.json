@@ -3988,7 +3988,7 @@
   },
   {
     "original": "Silently ignites the target for <mag> fire damage. Deals <2x> damage if undetected.",
-    "string": "悄无声息地点燃目标，造成 <mag> 点火焰伤害。未被发现时造成 <2x> 伤害。",
+    "string": "悄无声息地点燃目标，造成 <mag> 点火焰伤害。未被发现时造成 <2倍> 伤害。",
     "status": "TranslationComplete",
     "form_id": "052214D9|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -4006,7 +4006,7 @@
   },
   {
     "original": "Silently zaps the target for <mag> shock damage. Deals <2x> damage if undetected.\n",
-    "string": "悄无声息地电击目标，造成 <mag> 点闪电伤害。未被发现时造成 <2x> 伤害。\n",
+    "string": "悄无声息地电击目标，造成 <mag> 点闪电伤害。未被发现时造成 <2倍> 伤害。\n",
     "status": "TranslationComplete",
     "form_id": "052214F5|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -4024,7 +4024,7 @@
   },
   {
     "original": "A tiny sliver of ice that silently inflicts <mag> frost damage. Deals <2x> damage if undetected.\n",
-    "string": "一片细小冰片，悄无声息地造成 <mag> 点寒霜伤害。未被发现时造成 <2x> 伤害。\n",
+    "string": "一片细小冰片，悄无声息地造成 <mag> 点寒霜伤害。未被发现时造成 <2倍> 伤害。\n",
     "status": "TranslationComplete",
     "form_id": "05221501|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -25687,7 +25687,7 @@
   },
   {
     "original": "<Spell Name Here>",
-    "string": "<Spell Name Here>",
+    "string": "<法术名称>",
     "status": "TranslationComplete",
     "form_id": "06567033|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",

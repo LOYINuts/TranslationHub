@@ -2530,7 +2530,7 @@
   },
   {
     "original": "Silently ignites the target for <mag> fire damage. Deals <2x> damage if undetected.",
-    "string": "悄无声息地点燃目标，造成 <mag> 点火焰伤害。未被发现时造成 <2x> 伤害。",
+    "string": "悄无声息地点燃目标，造成 <mag> 点火焰伤害。未被发现时造成 <2倍> 伤害。",
     "status": "TranslationComplete",
     "form_id": "052214D9|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -2557,7 +2557,7 @@
   },
   {
     "original": "Silently zaps the target for <mag> shock damage. Deals <2x> damage if undetected.\n",
-    "string": "悄无声息地电击目标，造成 <mag> 点闪电伤害。未被发现时造成 <2x> 伤害。\n",
+    "string": "悄无声息地电击目标，造成 <mag> 点闪电伤害。未被发现时造成 <2倍> 伤害。\n",
     "status": "TranslationComplete",
     "form_id": "052214F5|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -2584,7 +2584,7 @@
   },
   {
     "original": "A tiny sliver of ice that silently inflicts <mag> frost damage. Deals <2x> damage if undetected.\n",
-    "string": "一片细小冰片，悄无声息地造成 <mag> 点寒霜伤害。未被发现时造成 <2x> 伤害。\n",
+    "string": "一片细小冰片，悄无声息地造成 <mag> 点寒霜伤害。未被发现时造成 <2倍> 伤害。\n",
     "status": "TranslationComplete",
     "form_id": "05221501|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -2692,7 +2692,7 @@
   },
   {
     "original": "If undetected, deals <2x> damage",
-    "string": "未被发现时造成<2x>伤害",
+    "string": "未被发现时造成<2倍>伤害",
     "status": "TranslationComplete",
     "form_id": "0523FB29|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -2764,7 +2764,7 @@
   },
   {
     "original": "If undetected, deals <2x> damage",
-    "string": "未被发现时造成<2x>伤害",
+    "string": "未被发现时造成<2倍>伤害",
     "status": "TranslationComplete",
     "form_id": "0523FB31|LostGrimoire.esp",
     "type": "MGEF DNAM",
