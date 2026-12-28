@@ -806,3 +806,11 @@ upstream = "Open RaceMenu/interface/translations/openracemenu_english.txt"
 output = "interface/translations/openracemenu_chinese.txt"
 sep = "\t"
 encoding = "utf16-le-bom"
+
+[[line]]
+dir = "menu_translation/dialogue-menu-redesigned"
+source = "interface/translations/DialogueMenuRedesigned_english.txt"
+upstream = "Dialogue Menu Redesigned/interface/translations/DialogueMenuRedesigned_english.txt"
+output = "interface/translations/DialogueMenuRedesigned_chinese.txt"
+sep = "\t"
+encoding = "utf16-le-bom"
