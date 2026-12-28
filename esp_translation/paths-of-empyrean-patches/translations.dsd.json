@@ -12421,7 +12421,7 @@
   },
   {
     "original": "For <dur> seconds, your <Fear, Calm,> and <Frenzy> spells have no level restrictions, but last only <25%> as long.",
-    "string": "在 <dur> 秒内，你的 <恐惧，安抚> 和 <狂乱> 法术没有等级限制，但持续时间仅为原来的 <25%>。",
+    "string": "在 <dur> 秒内，你的 <恐惧, 安抚,> 和 <狂乱> 法术没有等级限制，但持续时间仅为原来的 <25%>。",
     "status": "TranslationComplete",
     "form_id": "05075D03|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -13573,7 +13573,7 @@
   },
   {
     "original": "A blast of magnetic energy that deals <mag> shock damage. Additionally deals damage equal to <7%> of the target's current health (<Max 80>) if the caster is wearing at least <1> piece of heavy armor. ",
-    "string": "一团磁能爆炸，造成 <mag> 点闪电伤害。若施法者至少穿着 <1> 件重甲，还会额外造成相当于目标当前生命 <7%> 的伤害（<Max 80>）。 ",
+    "string": "一团磁能爆炸，造成 <mag> 点闪电伤害。若施法者至少穿着 <1> 件重甲，还会额外造成相当于目标当前生命 <7%> 的伤害（<上限 80>）。 ",
     "status": "TranslationComplete",
     "form_id": "051CD542|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -13636,7 +13636,7 @@
   },
   {
     "original": "While equipped, casting another spell in combat generates a <Storm> counter, up to <70>, reset on unequip. Deals <mag> shock damage + <2%> current Health <(Max 60)>, repeated once for each <Storm> counter. ",
-    "string": "装备期间，在战斗中施放其他法术会生成一层 <风暴> 计数，最多 <70> 层，卸下时重置。造成 <mag> 点闪电伤害 + 当前生命 <2%> <(Max 60)>，每层 <风暴> 计数重复一次。 ",
+    "string": "装备期间，在战斗中施放其他法术会生成一层 <风暴> 计数，最多 <70> 层，卸下时重置。造成 <mag> 点闪电伤害 + 当前生命 <2%> <(上限 60)>，每层 <风暴> 计数重复一次。 ",
     "status": "TranslationComplete",
     "form_id": "051E1965|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -13969,7 +13969,7 @@
   },
   {
     "original": "Spectral chains that bounce between targets and paralyze enemies hit for <dur> seconds, dealing damage equal to <15%> of the their current health (<Max 300>)",
-    "string": "幽灵锁链在目标之间弹跳，麻痹命中的敌人 <dur> 秒，造成相当于其当前生命 <15%> 的伤害（<Max 300>）",
+    "string": "幽灵锁链在目标之间弹跳，麻痹命中的敌人 <dur> 秒，造成相当于其当前生命 <15%> 的伤害（<上限 300>）",
     "status": "TranslationComplete",
     "form_id": "05279815|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -14185,7 +14185,7 @@
   },
   {
     "original": "Concentrate to become a ball of electricity, moving <mag><%> faster, shocking nearby enemies for <8> damage per second. Whenever you pass by an enemy, they lose Health equal to <10%> of their maximum Health  <(Max 300>).",
-    "string": "聚气变为电球，移动速度提高 <mag><%>，每秒电击附近敌人造成 <8> 点伤害。每当你经过敌人，其失去相当于最大生命 <10%> 的生命 <(Max 300>)。",
+    "string": "聚气变为电球，移动速度提高 <mag><%>，每秒电击附近敌人造成 <8> 点伤害。每当你经过敌人，其失去相当于最大生命 <10%> 的生命 <(上限 300)>。",
     "status": "TranslationComplete",
     "form_id": "052C067F|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -14293,7 +14293,7 @@
   },
   {
     "original": "A blast of raw energy that deals <mag> plus <5%> of your current magicka as magic damage <(Max 50)>.",
-    "string": "一股原始能量冲击，造成 <mag> 点加上你当前魔力 <5%> 的魔法伤害 <(Max 50)>。",
+    "string": "一股原始能量冲击，造成 <mag> 点加上你当前魔力 <5%> 的魔法伤害 <(上限 50)>。",
     "status": "TranslationComplete",
     "form_id": "052D9BA3|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -15229,7 +15229,7 @@
   },
   {
     "original": "An explosion of pure Magicka for <mag> plus <10%> of your current magicka as magic damage in a 15 foot radius <(Max 200)>.",
-    "string": "一股纯粹魔力爆炸，在 15 英尺半径内造成 <mag> 点加上你当前魔力 <10%> 的魔法伤害 <(Max 200)>。",
+    "string": "一股纯粹魔力爆炸，在 15 英尺半径内造成 <mag> 点加上你当前魔力 <10%> 的魔法伤害 <(上限 200)>。",
     "status": "TranslationComplete",
     "form_id": "05446529|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -15877,7 +15877,7 @@
   },
   {
     "original": "Attacks deal <mag> bonus physical damage to the target. If that target was attacking or casting a spell, they also lose <7%> of their maximum life <(Max 100)>. ",
-    "string": "攻击对目标造成 <mag> 点额外物理伤害。若该目标正在攻击或施法，他们还会失去最大生命的 <7%> <(Max 100)>。 ",
+    "string": "攻击对目标造成 <mag> 点额外物理伤害。若该目标正在攻击或施法，他们还会失去最大生命的 <7%> <(上限 100)>。 ",
     "status": "TranslationComplete",
     "form_id": "05525E49|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -16210,7 +16210,7 @@
   },
   {
     "original": "Magnetizes the target for <dur> seconds, dealing <mag> shock damage to health and half as much to magicka per second. While active, every third shock spell against the target deals <12%> of their current health as bonus shock damage <(Max 240)><(9s cooldown)>.",
-    "string": "在 <dur> 秒内磁化目标，每秒对生命造成 <mag> 点闪电伤害，并对魔力造成一半伤害。激活期间，每第三个命中目标的闪电法术会额外造成其当前生命 <12%> 的闪电伤害 <(Max 240)><(冷却9秒)>。",
+    "string": "在 <dur> 秒内磁化目标，每秒对生命造成 <mag> 点闪电伤害，并对魔力造成一半伤害。激活期间，每第三个命中目标的闪电法术会额外造成其当前生命 <12%> 的闪电伤害 <(上限 240)><(冷却9秒)>。",
     "status": "TranslationComplete",
     "form_id": "055C357A|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -16300,7 +16300,7 @@
   },
   {
     "original": "A blast that deals <mag> plus <15%> of the target's current health <(Max 150)> as shock damage in a 7 foot area. Thunderbreak costs <40%> of your Max Magicka. If you have less, it costs <40%> of your Max Health. ",
-    "string": "一次爆炸，在 7 英尺范围内造成 <mag> 点加上目标当前生命 <15%> 的闪电伤害 <(Max 150)>。破雷消耗你最大魔力的 <40%>。若魔力不足，则改为消耗最大生命的 <40%>。 ",
+    "string": "一次爆炸，在 7 英尺范围内造成 <mag> 点加上目标当前生命 <15%> 的闪电伤害 <(上限 150)>。破雷消耗你最大魔力的 <40%>。若魔力不足，则改为消耗最大生命的 <40%>。 ",
     "status": "TranslationComplete",
     "form_id": "055DCA8E|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -16453,7 +16453,7 @@
   },
   {
     "original": "Summons a tornado in a 40 foot area for <30> seconds that reduces shock resist by <20%> and drags units caught in it towards the center. Units in the storm have a <60%> chance to be shocked for <60> plus <6%> of their current health <(Max 120)> as shock damage when they're hit by another shock spell.",
-    "string": "在 40 英尺范围内召唤持续 <30> 秒的龙卷风，使闪电抗性降低 <20%>，并将卷入其中的单位拉向中心。风暴中的单位被另一道闪电法术命中时，有 <60%> 几率受到 <60> 点加上其当前生命 <6%> 的闪电伤害 <(Max 120)>。",
+    "string": "在 40 英尺范围内召唤持续 <30> 秒的龙卷风，使闪电抗性降低 <20%>，并将卷入其中的单位拉向中心。风暴中的单位被另一道闪电法术命中时，有 <60%> 几率受到 <60> 点加上其当前生命 <6%> 的闪电伤害 <(上限 120)>。",
     "status": "TranslationComplete",
     "form_id": "056052CE|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -16723,7 +16723,7 @@
   },
   {
     "original": "The target takes <200%> bonus frost damage over <dur> seconds. If the target is hit by another frost effect, they lose life equal to <8%> of their missing stamina <(Max 40)>. ",
-    "string": "目标在 <dur> 秒内受到 <200%> 额外寒霜伤害。若目标被另一寒霜效果命中，它们失去相当于其损失耐力 <8%> 的生命 <(Max 40)>。 ",
+    "string": "目标在 <dur> 秒内受到 <200%> 额外寒霜伤害。若目标被另一寒霜效果命中，它们失去相当于其损失耐力 <8%> 的生命 <(上限 40)>。 ",
     "status": "TranslationComplete",
     "form_id": "05632C24|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -16741,7 +16741,7 @@
   },
   {
     "original": "Places a charge on the target for <dur> seconds. Whenever it's hit with another shock spell, the target loses <3%> of its current health <(Max 30)><(1s Cooldown)>.",
-    "string": "在目标身上放置一个充能，持续 <dur> 秒。每当其被另一道闪电法术命中，目标失去当前生命的 <3%> <(Max 30)><(冷却1秒)>。",
+    "string": "在目标身上放置一个充能，持续 <dur> 秒。每当其被另一道闪电法术命中，目标失去当前生命的 <3%> <(上限 30)><(冷却1秒)>。",
     "status": "TranslationComplete",
     "form_id": "05632C2F|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -16894,7 +16894,7 @@
   },
   {
     "original": "Summons a storm cloud at the target location for <25> seconds. Every second, it randomly shocks enemies within 25 feet, dealing <30> shock damage plus <7%> of their current health as damage <(Max 200)>.",
-    "string": "在目标位置召唤持续 <25> 秒的雷暴云。每秒随机电击 25 英尺内的敌人，造成 <30> 点闪电伤害，并附加其当前生命 <7%> 的伤害 <(Max 200)>。",
+    "string": "在目标位置召唤持续 <25> 秒的雷暴云。每秒随机电击 25 英尺内的敌人，造成 <30> 点闪电伤害，并附加其当前生命 <7%> 的伤害 <(上限 200)>。",
     "status": "TranslationComplete",
     "form_id": "0567EBFE|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -17335,7 +17335,7 @@
   },
   {
     "original": "Drains <50%> of your current health to heal the target for <mag> plus double that amount <(Max 300)>. ",
-    "string": "吸取你当前生命的 <50%>，为目标治疗 <mag> 点加上该数值的两倍 <(Max 300)>。 ",
+    "string": "吸取你当前生命的 <50%>，为目标治疗 <mag> 点加上该数值的两倍 <(上限 300)>。 ",
     "status": "TranslationComplete",
     "form_id": "056CFC95|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -17695,7 +17695,7 @@
   },
   {
     "original": "This weapon is cursed, dealing <mag> bonus magic damage per second for <dur> seconds. Each attack drains <4%> of the target's current health and <4%> of your own <(Max 40)>. ",
-    "string": "此武器受到诅咒，每秒造成 <mag> 点额外魔法伤害，持续 <dur> 秒。每次攻击吸取目标当前生命的 <4%> 和你自己的 <4%> <(Max 40)>。 ",
+    "string": "此武器受到诅咒，每秒造成 <mag> 点额外魔法伤害，持续 <dur> 秒。每次攻击吸取目标当前生命的 <4%> 和你自己的 <4%> <(上限 40)>。 ",
     "status": "TranslationComplete",
     "form_id": "056F84EA|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -17713,7 +17713,7 @@
   },
   {
     "original": "Curses your weapon, causing it to deal <75> bonus magical damage. Each attack drains <4%> of the target's current health and <4%> of your own <(Max 40)>. ",
-    "string": "诅咒你的武器，使其造成 <75> 点额外魔法伤害。每次攻击吸取目标当前生命的 <4%> 和你自己的 <4%> <(Max 40)>。 ",
+    "string": "诅咒你的武器，使其造成 <75> 点额外魔法伤害。每次攻击吸取目标当前生命的 <4%> 和你自己的 <4%> <(上限 40)>。 ",
     "status": "TranslationComplete",
     "form_id": "056F84F0|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -18487,7 +18487,7 @@
   },
   {
     "original": "You lose <50%> of your current health <(Max 300)>. All allies within 30 feet have their max health increased by <mag>, armor increased by <200>, and damage increased by <100%> for <dur> seconds. ",
-    "string": "你失去当前生命的 <50%> <(Max 300)>。30 英尺内的所有盟友最大生命提高 <mag>，护甲提高 <200>，伤害提高 <100%>，持续 <dur> 秒。 ",
+    "string": "你失去当前生命的 <50%> <(上限 300)>。30 英尺内的所有盟友最大生命提高 <mag>，护甲提高 <200>，伤害提高 <100%>，持续 <dur> 秒。 ",
     "status": "TranslationComplete",
     "form_id": "0575D9C2|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -19297,7 +19297,7 @@
   },
   {
     "original": "Deals <mag> shock damage per second for <dur> seconds. When this effect ends, if the target was hit by <10> or more instances of shock damage during this time, it takes damage equal to <15%> of its missing health <(Max 1500)> and <Fission Cascade> spreads to all nearby units. ",
-    "string": "在 <dur> 秒内每秒造成 <mag> 点闪电伤害。效果结束时，若目标在此期间受到 <10> 次或更多闪电伤害，则受到相当于其已损失生命 <15%> 的伤害 <(Max 1500)>，且 <裂变连锁> 会传播到附近所有单位。 ",
+    "string": "在 <dur> 秒内每秒造成 <mag> 点闪电伤害。效果结束时，若目标在此期间受到 <10> 次或更多闪电伤害，则受到相当于其已损失生命 <15%> 的伤害 <(上限 1500)>，且 <裂变连锁> 会传播到附近所有单位。 ",
     "status": "TranslationComplete",
     "form_id": "0585673B|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -19315,7 +19315,7 @@
   },
   {
     "original": "Deals <mag> shock damage per second for <dur> seconds. When this effect ends, if the target was hit by <10> or more instances of shock damage during this time, it takes damage equal to <15%> of its missing health <(Max 1500)> and <Fission Cascade> spreads to all nearby units. ",
-    "string": "在 <dur> 秒内每秒造成 <mag> 点闪电伤害。效果结束时，若目标在此期间受到 <10> 次或更多闪电伤害，则受到相当于其已损失生命 <15%> 的伤害 <(Max 1500)>，且 <裂变连锁> 会传播到附近所有单位。 ",
+    "string": "在 <dur> 秒内每秒造成 <mag> 点闪电伤害。效果结束时，若目标在此期间受到 <10> 次或更多闪电伤害，则受到相当于其已损失生命 <15%> 的伤害 <(上限 1500)>，且 <裂变连锁> 会传播到附近所有单位。 ",
     "status": "TranslationComplete",
     "form_id": "05856741|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -19477,7 +19477,7 @@
   },
   {
     "original": "Fires two bolts of lightning with a <1> second delay that deal <mag> plus <4%> of the target's current health <(Max 80)> as shock damage each.",
-    "string": "发射两道间隔 <1> 秒的闪电箭，每道造成 <mag> 点加上目标当前生命 <4%> 的闪电伤害 <(Max 80)>。",
+    "string": "发射两道间隔 <1> 秒的闪电箭，每道造成 <mag> 点加上目标当前生命 <4%> 的闪电伤害 <(上限 80)>。",
     "status": "TranslationComplete",
     "form_id": "0586AB66|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -20386,7 +20386,7 @@
   },
   {
     "original": "You lose <30%> of your current health <(Max 150)>. The targeted ally has their max health increased by <mag>, armor increased by <150>, and damage increased by <100%> for <dur> seconds. ",
-    "string": "你失去当前生命的 <30%> <(Max 150)>。目标盟友的最大生命提高 <mag>，护甲提高 <150>，伤害提高 <100%>，持续 <dur> 秒。 ",
+    "string": "你失去当前生命的 <30%> <(上限 150)>。目标盟友的最大生命提高 <mag>，护甲提高 <150>，伤害提高 <100%>，持续 <dur> 秒。 ",
     "status": "TranslationComplete",
     "form_id": "05902B0B|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -20602,7 +20602,7 @@
   },
   {
     "original": "Two bolts of lightning that deal <mag> shock damage each plus <4%> of the target's current health <(Max 40)>,",
-    "string": "两道闪电箭，每道造成 <mag> 点闪电伤害，加上目标当前生命的 <4%> <(Max 40)>，",
+    "string": "两道闪电箭，每道造成 <mag> 点闪电伤害，加上目标当前生命的 <4%> <(上限 40)>，",
     "status": "TranslationComplete",
     "form_id": "059305C6|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -20782,7 +20782,7 @@
   },
   {
     "original": "A ball of energy that deals <mag> plus <15%> of the target's max health <(Max 300)> as shock damage in a 20 foot area. Thunderraze costs <40%> of your Max Magicka. If you have less, it costs <40%> of your Max Health instead.  ",
-    "string": "一颗能量球，在 20 英尺范围内造成 <mag> 点加上目标最大生命 <15%> 的闪电伤害 <(Max 300)>。雷霆消耗你最大魔力的 <40%>。若魔力不足，则改为消耗最大生命的 <40%>。  ",
+    "string": "一颗能量球，在 20 英尺范围内造成 <mag> 点加上目标最大生命 <15%> 的闪电伤害 <(上限 300)>。雷霆消耗你最大魔力的 <40%>。若魔力不足，则改为消耗最大生命的 <40%>。  ",
     "status": "TranslationComplete",
     "form_id": "0596D227|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -21457,7 +21457,7 @@
   },
   {
     "original": "You lose <40%> of your current health <(Max 200)>.",
-    "string": "你失去当前生命的 <40%> <(Max 200)>。",
+    "string": "你失去当前生命的 <40%> <(上限 200)>。",
     "status": "TranslationComplete",
     "form_id": "059CD5DB|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -21790,7 +21790,7 @@
   },
   {
     "original": "A pillar of light that deals <mag> plus <15%> of the target's max health <(Max 500)> as magical damage per second, staggering units hit. Costs <15%> of your max magicka per second, but you are invulnerable while casting.",
-    "string": "一道光柱，每秒造成 <mag> 点加上目标最大生命 <15%> 的魔法伤害 <(Max 500)>，并使命中的单位失衡。每秒消耗你最大魔力的 <15%>，但施放期间你无敌。",
+    "string": "一道光柱，每秒造成 <mag> 点加上目标最大生命 <15%> 的魔法伤害 <(上限 500)>，并使命中的单位失衡。每秒消耗你最大魔力的 <15%>，但施放期间你无敌。",
     "status": "TranslationComplete",
     "form_id": "05A0A22E|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -23527,7 +23527,7 @@
   },
   {
     "original": "Damage reduced by <mag><X> for <dur> seconds. ",
-    "string": "伤害降低 <mag><X>，持续 <dur> 秒。 ",
+    "string": "伤害降低 <mag>，持续 <dur> 秒。 ",
     "status": "TranslationComplete",
     "form_id": "05ABB692|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -23689,7 +23689,7 @@
   },
   {
     "original": "Curses the target with fleeting mortality for <dur> seconds. While active, every <5> seconds, the target loses health equal to <40%> of the damage they've taken since <Memento Mori> began <(Max 1000)> ",
-    "string": "在 <dur> 秒内以短暂终朽诅咒目标。激活期间，每 <5> 秒，目标失去相当于自 <遗物莫里> 开始以来所受伤害 <40%> 的生命 <(Max 1000)>。 ",
+    "string": "在 <dur> 秒内以短暂终朽诅咒目标。激活期间，每 <5> 秒，目标失去相当于自 <遗物莫里> 开始以来所受伤害 <40%> 的生命 <(上限 1000)>。 ",
     "status": "TranslationComplete",
     "form_id": "05AD9CBE|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -23725,7 +23725,7 @@
   },
   {
     "original": "Curses the target with mortality for <dur> seconds. While active, every <7> seconds, the target takes magical damage equal to <25%> of the damage they've taken since <Memento Mori> began <(Max 300)>.",
-    "string": "在 <dur> 秒内以终朽诅咒目标。激活期间，每 <7> 秒，目标会受到相当于自 <遗物莫里> 开始以来所受伤害 <25%> 的魔法伤害 <(Max 300)>。",
+    "string": "在 <dur> 秒内以终朽诅咒目标。激活期间，每 <7> 秒，目标会受到相当于自 <遗物莫里> 开始以来所受伤害 <25%> 的魔法伤害 <(上限 300)>。",
     "status": "TranslationComplete",
     "form_id": "05AD9CD9|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -24985,7 +24985,7 @@
   },
   {
     "original": "You lose <80%> of your current health <(Max 320)>.",
-    "string": "你失去当前生命的 <80%> <(Max 320)>。",
+    "string": "你失去当前生命的 <80%> <(上限 320)>。",
     "status": "TranslationComplete",
     "form_id": "05B7BE59|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -25255,7 +25255,7 @@
   },
   {
     "original": "An orb of fraying sanity that deals <mag> magical damage plus <50%> of the difference between your current magicka and the target's current magicka in a 12 foot area <(Max 600)>.",
-    "string": "一个精神错乱法球，在 12 英尺范围内造成 <mag> 点魔法伤害，加上你当前魔力与目标当前魔力差值的一半数值的 <50%> <(Max 600)>。",
+    "string": "一个精神错乱法球，在 12 英尺范围内造成 <mag> 点魔法伤害，加上你当前魔力与目标当前魔力差值的 <50%> <(上限 600)>。",
     "status": "TranslationComplete",
     "form_id": "05BA46A4|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -26722,7 +26722,7 @@
   },
   {
     "original": "Leaden Resolve",
-    "string": "沉重决心",
+    "string": "降低 <mag><%>。",
     "status": "TranslationComplete",
     "form_id": "05C65D80|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -26731,7 +26731,7 @@
   },
   {
     "original": "by <mag><%>.",
-    "string": "由 <mag><%>。",
+    "string": "降低 <mag><%>。",
     "status": "TranslationComplete",
     "form_id": "05C65D80|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -27433,7 +27433,7 @@
   },
   {
     "original": "Reduces a random magical skill <(Alchemy, Alteration, Conjuration, Destruction, Enchanting, Illusion, Restoration)> from the target by <50> points for dur seconds. For each magical skill they have below <25>, they lose <mag> health per second for <dur> seconds.",
-    "string": "使目标随机一项魔法技能 <(炼金、变化系、召唤系、毁灭系、附魔、幻术系、恢复系)> 降低 <50> 点，持续 dur 秒。其每有一项魔法技能低于 <25>，就会在 <dur> 秒内每秒失去 <mag> 点生命。",
+    "string": "使目标随机一项魔法技能 <(炼金、变化系、召唤系、毁灭系、附魔、幻术系、恢复系)> 降低 <50> 点，持续 <dur> 秒。其每有一项魔法技能低于 <25>，就会在 <dur> 秒内每秒失去 <mag> 点生命。",
     "status": "TranslationComplete",
     "form_id": "05CDAA1A|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -27514,7 +27514,7 @@
   },
   {
     "original": "Multiple casts on the same target within <dur> seconds deal <10%> of the target's current health as magic damage <(Max 100)>.",
-    "string": "在 <dur> 秒内对同一目标多次施放，会造成目标当前生命 <10%> 的魔法伤害 <(Max 100)>。",
+    "string": "在 <dur> 秒内对同一目标多次施放，会造成目标当前生命 <10%> 的魔法伤害 <(上限 100)>。",
     "status": "TranslationComplete",
     "form_id": "05CFE24D|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -30808,7 +30808,7 @@
   },
   {
     "original": "An Incandescent Archon has been unleashed. It attacks enemies with a barrage of fireballs, with a chance to release a wave of fire as well. Every <5th> fireball sends out a minature sun instead.",
-    "string": "一只炽白阿尔孔已被释放。它会以连串火球攻击敌人，并有几率同时释放火焰波。每第 <5th> 颗火球会改为释放一颗微型太阳。",
+    "string": "一只炽白阿尔孔已被释放。它会以连串火球攻击敌人，并有几率同时释放火焰波。每 <第5> 颗火球会改为释放一颗微型太阳。",
     "status": "TranslationComplete",
     "form_id": "05EA3241|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
