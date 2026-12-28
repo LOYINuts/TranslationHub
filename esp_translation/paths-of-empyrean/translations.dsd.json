@@ -36784,7 +36784,7 @@
   },
   {
     "original": "Emperor Parasol Moss",
-    "string": "御伞苔",
+    "string": "帝王伞苔",
     "status": "TranslationComplete",
     "form_id": "0401FF64|PathsOfEmpyrean.esp",
     "type": "TREE FULL",
@@ -36883,7 +36883,7 @@
   },
   {
     "original": "Emperor Parasol Moss",
-    "string": "御伞苔",
+    "string": "帝王伞苔",
     "status": "TranslationComplete",
     "form_id": "0401FF65|PathsOfEmpyrean.esp",
     "type": "TREE FULL",
@@ -36892,7 +36892,7 @@
   },
   {
     "original": "Emperor Parasol Moss",
-    "string": "御伞苔",
+    "string": "帝王伞苔",
     "status": "TranslationComplete",
     "form_id": "0401FF66|PathsOfEmpyrean.esp",
     "type": "TREE FULL",
@@ -47683,7 +47683,7 @@
   },
   {
     "original": "Collect all pieces of the Dragon's Hoard treasure map (<Global=PoE_GLO_LOCK_DragonsHoardMapPiecesCollected>/9)",
-    "string": "收集龙之宝藏藏宝图的所有碎片（<Global=PoE_GLO_LOCK_DragonsHoardMapPiecesCollected>/9）",
+    "string": "收集龙的宝藏藏宝图的所有碎片（<Global=PoE_GLO_LOCK_DragonsHoardMapPiecesCollected>/9）",
     "status": "TranslationComplete",
     "form_id": "060DFA40|PathsOfEmpyrean.esp",
     "type": "QUST NNAM",
@@ -47773,7 +47773,7 @@
   },
   {
     "original": "Find the Dragon's Hoard treasure",
-    "string": "找到龙之宝藏",
+    "string": "找到龙的宝藏",
     "status": "TranslationComplete",
     "form_id": "060DFA40|PathsOfEmpyrean.esp",
     "type": "QUST NNAM",

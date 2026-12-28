@@ -2539,7 +2539,7 @@
   },
   {
     "original": "Flare - Extra",
-    "string": "闪耀 - 额外效果",
+    "string": "耀斑 - 额外效果",
     "status": "TranslationComplete",
     "form_id": "052214DC|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -10063,7 +10063,7 @@
   },
   {
     "original": "Spell Tome: Flare",
-    "string": "法术书：闪耀",
+    "string": "法术书：耀斑",
     "status": "TranslationComplete",
     "form_id": "052214EE|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -10072,7 +10072,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nFlare",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n闪耀",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n耀斑",
     "status": "TranslationComplete",
     "form_id": "052214EE|LostGrimoire.esp",
     "type": "BOOK DESC",
@@ -12097,7 +12097,7 @@
   },
   {
     "original": "Staff of Flare",
-    "string": "闪耀法杖",
+    "string": "耀斑法杖",
     "status": "TranslationComplete",
     "form_id": "052214F3|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -15328,7 +15328,7 @@
   },
   {
     "original": "Daedric Staff of Flare",
-    "string": "闪耀法杖-迪德拉",
+    "string": "耀斑法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "0700007A|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15337,7 +15337,7 @@
   },
   {
     "original": "Dreugh Staff of Flare",
-    "string": "闪耀法杖-蟹灵",
+    "string": "耀斑法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "0700007B|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15346,7 +15346,7 @@
   },
   {
     "original": "Ebony Staff of Flare",
-    "string": "闪耀法杖-黑檀",
+    "string": "耀斑法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "0700007C|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15355,7 +15355,7 @@
   },
   {
     "original": "Glass Staff of Flare",
-    "string": "闪耀法杖-玻璃",
+    "string": "耀斑法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "0700007D|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15364,7 +15364,7 @@
   },
   {
     "original": "Silver Staff of Flare",
-    "string": "闪耀法杖-银制",
+    "string": "耀斑法杖-银制",
     "status": "TranslationComplete",
     "form_id": "0700007E|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15373,7 +15373,7 @@
   },
   {
     "original": "Steel Staff of Flare",
-    "string": "闪耀法杖-钢制",
+    "string": "耀斑法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "0700007F|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15382,7 +15382,7 @@
   },
   {
     "original": "Wooden Staff of Flare",
-    "string": "闪耀法杖-木制",
+    "string": "耀斑法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000080|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15391,7 +15391,7 @@
   },
   {
     "original": "Wooden Staff of Flare",
-    "string": "闪耀法杖-木制",
+    "string": "耀斑法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000081|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
