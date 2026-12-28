@@ -89,6 +89,13 @@ ESP 读写校验在 `tools/esp_io.py`，FOMOD 组装（解包→写回→暂存�
 `publish_dir`；FOMOD 落 `F:/archive/FOMOD/<name>`，7z 落 `<archive_root>/<name>.7z`。完成后
 `uv run ruff format .` → `uv run tools/check_all.py` → 实跑构建脚本 → 提交并 `git push`。
 
+## 参考汉化快照（reference/）
+
+别人做的参考汉化只导出一次：`uv run tools/export_reference.py [项目…]` 读 `mods.toml` 的
+`[reference.<dir>]`（`sources` 为 `[upstream] local_roots` 下的目录），把参考 ESP 的当前文本导到
+`reference/<dir>.json`。键 `form_id` / `type` / `index` / `editor_id` 与 `translations.dsd.json` 对齐，
+`reference` 字段即参考译文。对比/复查直接读快照，不必再解包参考 ESP；参考更新后重跑即可。
+
 ## 对话模组 ESP（dialogue_mod_translation 下的可构建模块）
 
 `dialogue_mod_translation/<dir>/` 放 `manifest.json` + `translations.dsd.json`，用

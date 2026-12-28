@@ -22,6 +22,12 @@ description: Export, translate, and write back embedded strings in Skyrim ESP/ES
 
 脚本只 import `esp_io`/`fomod_io`，不要复制解析/写回/打包代码；产物先写暂存目录，成功后才 `pack_7z`/`publish_dir`。
 
+## 参考汉化快照
+
+`tools/export_reference.py` 把参考汉化 ESP 导出成 `reference/<dir>.json`（`reference` 字段即参考译文，
+键 `form_id`/`type`/`index`/`editor_id` 与 `translations.dsd.json` 对齐），来源配在 `mods.toml`
+`[reference.<dir>]`。review 时直接读快照，别每次重新解包参考 ESP；参考更新后重跑即可。
+
 ## FOMOD 组装：`tools/fomod_io.py`
 
 `tools/build_<mod>_fomod.py` 只留差异（`PROJECT` 与 `write_module_config`/`write_info` 的布局、文案），
