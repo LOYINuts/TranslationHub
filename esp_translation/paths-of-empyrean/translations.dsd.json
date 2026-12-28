@@ -3529,7 +3529,7 @@
   },
   {
     "original": "A wave of force that deals <mag> points of kinetic damage and can stagger the target.",
-    "string": "一道冲击波，造成 <mag> 点动能伤害，并能使目标踉跄。",
+    "string": "一道冲击波，造成 <mag> 点动能伤害，并能使目标失衡。",
     "status": "TranslationComplete",
     "form_id": "050F97C3|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -3547,7 +3547,7 @@
   },
   {
     "original": "Cast on a nearby surface, it explodes for <mag> points of kinetic damage when enemies come near, staggering them.",
-    "string": "对着附近表面施放，敌人靠近时会爆炸，造成 <mag> 点动能伤害并使其踉跄。",
+    "string": "对着附近表面施放，敌人靠近时会爆炸，造成 <mag> 点动能伤害并使其失衡。",
     "status": "TranslationComplete",
     "form_id": "051364BD|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -3565,7 +3565,7 @@
   },
   {
     "original": "Shoot a ball of force that explodes on impact, dealing <mag> points of kinetic damage and staggering anything within 15 feet. ",
-    "string": "发射一个力球，命中时爆炸，造成 <mag> 点动能伤害并使 15 英尺内的所有目标踉跄。 ",
+    "string": "发射一个力球，命中时爆炸，造成 <mag> 点动能伤害并使 15 英尺内的所有目标失衡。 ",
     "status": "TranslationComplete",
     "form_id": "051364C9|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -13339,7 +13339,7 @@
   },
   {
     "original": "Cast on a nearby surface, it explodes for <mag> points of pure damage when enemies come near, staggering them.",
-    "string": "对着附近表面施放，敌人靠近时会爆炸，造成 <mag> 点纯粹伤害并使其踉跄。",
+    "string": "对着附近表面施放，敌人靠近时会爆炸，造成 <mag> 点纯粹伤害并使其失衡。",
     "status": "TranslationComplete",
     "form_id": "063253E1|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -17434,7 +17434,7 @@
   },
   {
     "original": "Spawns a Dwarven Ballista Factory when used. Increased firing rate, but bolts don't stagger the target. If given normal arrows or bolts, it will slowly manufacture more.",
-    "string": "使用时生成一台矮人弩炮工厂。射速提高，但弩箭不会使目标踉跄。若给予普通箭矢或弩箭，它会慢慢制造更多。",
+    "string": "使用时生成一台矮人弩炮工厂。射速提高，但弩箭不会使目标失衡。若给予普通箭矢或弩箭，它会慢慢制造更多。",
     "status": "TranslationComplete",
     "form_id": "06515F44|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -47881,7 +47881,7 @@
   },
   {
     "original": "Dual-cast Destruction spells have a 33% chance to stagger the target.",
-    "string": "双手施放毁灭法术有 33% 几率使目标踉跄。",
+    "string": "双手施放毁灭法术有 33% 几率使目标失衡。",
     "status": "TranslationComplete",
     "form_id": "000153D2|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -49051,7 +49051,7 @@
   },
   {
     "original": "One-handed piercing weapons ignore 35% of armor, increasing to 75% against vulnerable targets that are disoriented, staggered, or paralyzed. Against unarmored targets, piercing weapons instead deal 15% more damage, or 30% more if the target is vulnerable.",
-    "string": "单手穿刺武器忽略 35% 护甲，对迷失方向、踉跄或麻痹的脆弱目标提高至 75%。对无护甲目标，穿刺武器改为造成 15% 额外伤害；若目标脆弱则造成 30% 额外伤害。",
+    "string": "单手穿刺武器忽略 35% 护甲，对迷乱、失衡或麻痹的脆弱目标提高至 75%。对无护甲目标，穿刺武器改为造成 15% 额外伤害；若目标脆弱则造成 30% 额外伤害。",
     "status": "TranslationComplete",
     "form_id": "000C1E91|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -49141,7 +49141,7 @@
   },
   {
     "original": "Normal attacks with two-handed crushing weapons have a chance to stagger the target; power attacks do additional damage based on their weight.",
-    "string": "双手钝器的普通攻击有几率使目标踉跄；强力攻击会根据武器重量造成额外伤害。",
+    "string": "双手钝器的普通攻击有几率使目标失衡；强力攻击会根据武器重量造成额外伤害。",
     "status": "TranslationComplete",
     "form_id": "000C1E96|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -50941,7 +50941,7 @@
   },
   {
     "original": "Power attacking with a bound weapon or bashing with a bound shield sends out a wave of arcane energy that damages nearby foes and causes them to stagger.",
-    "string": "用凝聚武器发动强力攻击或用凝聚盾牌盾击会释放一道奥术能量波，伤害附近敌人并使其踉跄。",
+    "string": "用凝聚武器发动强力攻击或用凝聚盾牌盾击会释放一道奥术能量波，伤害附近敌人并使其失衡。",
     "status": "TranslationComplete",
     "form_id": "06000BCE|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -52264,7 +52264,7 @@
   },
   {
     "original": "Take 25% less damage from physical or magical attacks while casting or charging a spell. Protection increases to 50% while dual casting, or 80% when charging a ritual spell. While charging a ritual spell, you cannot be staggered.",
-    "string": "施放或蓄力法术时，受到的物理或魔法攻击伤害降低 25%。双手施放时防护提高至 50%，蓄力仪式法术时提高至 80%。蓄力仪式法术期间，你不会被踉跄。",
+    "string": "施放或蓄力法术时，受到的物理或魔法攻击伤害降低 25%。双手施放时防护提高至 50%，蓄力仪式法术时提高至 80%。蓄力仪式法术期间，你不会陷入失衡。",
     "status": "TranslationComplete",
     "form_id": "06000C2D|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -54127,7 +54127,7 @@
   },
   {
     "original": "Bashing with a bow or crossbow staggers all but the largest targets. After stunning an enemy with a bash, your bow draw speed and crossbow reload speed are increased by 30% for 4 seconds.",
-    "string": "用弓或弩敲击会使除体型最大者外的所有目标踉跄。敲击使敌人眩晕后，你的弓拉弓速度和弩装填速度提高 30%，持续 4 秒。",
+    "string": "用弓或弩敲击会使除体型最大者外的所有目标失衡。敲击使敌人眩晕后，你的弓拉弓速度和弩装填速度提高 30%，持续 4 秒。",
     "status": "TranslationComplete",
     "form_id": "0615C09B|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -54289,7 +54289,7 @@
   },
   {
     "original": "Arrows shot from a longbow stagger all but the largest targets 50% of the time.",
-    "string": "长弓射出的箭有 50% 几率使除体型最大者外的所有目标踉跄。",
+    "string": "长弓射出的箭有 50% 几率使除体型最大者外的所有目标失衡。",
     "status": "TranslationComplete",
     "form_id": "061662B9|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -54379,7 +54379,7 @@
   },
   {
     "original": "Bows and crossbows do 25% more damage to staggered or knocked down targets.",
-    "string": "弓和弩对踉跄或倒地的目标造成 25% 额外伤害。",
+    "string": "弓和弩对失衡或倒地的目标造成 25% 额外伤害。",
     "status": "TranslationComplete",
     "form_id": "061662C0|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -54865,7 +54865,7 @@
   },
   {
     "original": "You stagger 50% less while wearing a full set of Heavy Armor.",
-    "string": "穿着全套重甲时，你受到的踉跄减少 50%。",
+    "string": "穿着全套重甲时，你受到的失衡减少 50%。",
     "status": "TranslationComplete",
     "form_id": "061E4EC9|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -54919,7 +54919,7 @@
   },
   {
     "original": "While wearing a full set of Heavy Armor, incoming unblocked hits have a 30% chance to stagger the attacker.",
-    "string": "身穿全套重甲时，受到未被格挡的攻击有 30% 几率使攻击者踉跄。",
+    "string": "身穿全套重甲时，受到未被格挡的攻击有 30% 几率使攻击者失衡。",
     "status": "TranslationComplete",
     "form_id": "061E4EDE|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -55027,7 +55027,7 @@
   },
   {
     "original": "You cannot be staggered or knocked down while wearing a full set of Heavy Armor.",
-    "string": "身穿全套重甲时，你不会被踉跄或击倒。",
+    "string": "身穿全套重甲时，你不会陷入失衡或被击倒。",
     "status": "TranslationComplete",
     "form_id": "061EF0F3|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -56260,7 +56260,7 @@
   },
   {
     "original": "Backwards power attacks with one-handed weapons disorient the target, inflicting a 50% chance for them to miss with their attacks and spells for the next 12 seconds.",
-    "string": "单手武器向后强力攻击会使目标迷失方向，使其在接下来 12 秒内攻击和法术有 50% 几率未命中。",
+    "string": "单手武器向后强力攻击会使目标迷乱，使其在接下来 12 秒内攻击和法术有 50% 几率未命中。",
     "status": "TranslationComplete",
     "form_id": "064BABEB|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -56278,7 +56278,7 @@
   },
   {
     "original": "Staggering an enemy with a one-handed power attack leaves them vulnerable to your spells, reducing their magic resistance by 20% for 4 seconds.",
-    "string": "用单手强力攻击使敌人踉跄后，其会受到你的法术影响，魔法抗性降低 20%，持续 4 秒。",
+    "string": "用单手强力攻击使敌人失衡后，其会受到你的法术影响，魔法抗性降低 20%，持续 4 秒。",
     "status": "TranslationComplete",
     "form_id": "064BABEC|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -56368,7 +56368,7 @@
   },
   {
     "original": "After staggering, disorienting, or paralyzing an enemy, your next one-handed attack against them while they are vulnerable inflicts doubled secondary effects, such as bleeding, defense debuff, or critical hit chance.",
-    "string": "使敌人踉跄、迷失方向或麻痹后，你在其脆弱期间对其发动的下一次单手攻击会使次要效果翻倍，例如流血、防御减益或暴击几率。",
+    "string": "使敌人失衡、迷乱或麻痹后，你在其脆弱期间对其发动的下一次单手攻击会使次要效果翻倍，例如流血、防御减益或暴击几率。",
     "status": "TranslationComplete",
     "form_id": "064BABF1|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -56773,7 +56773,7 @@
   },
   {
     "original": "You cannot be staggered or knocked down while blocking.",
-    "string": "格挡时你不会被踉跄或击倒。",
+    "string": "格挡时你不会陷入失衡或被击倒。",
     "status": "TranslationComplete",
     "form_id": "0658F91B|PathsOfEmpyrean.esp",
     "type": "PERK DESC",

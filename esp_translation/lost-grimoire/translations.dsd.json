@@ -1378,7 +1378,7 @@
   },
   {
     "original": "Cast on a nearby surface, it explodes for <mag> points of pure damage when enemies come near, staggering them.",
-    "string": "对着附近表面施放，敌人靠近时会爆炸，造成 <mag> 点纯粹伤害并使其踉跄。",
+    "string": "对着附近表面施放，敌人靠近时会爆炸，造成 <mag> 点纯粹伤害并使其失衡。",
     "status": "TranslationComplete",
     "form_id": "051364BD|LostGrimoire.esp",
     "type": "MGEF DNAM",
