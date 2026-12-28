@@ -20323,7 +20323,7 @@
   },
   {
     "original": "Forgemaster Resistances",
-    "string": "锻炉之主抗性",
+    "string": "锻造大师抗性",
     "status": "TranslationComplete",
     "form_id": "02015C35|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -41077,7 +41077,7 @@
   },
   {
     "original": "Masterwork Skyforge Steel Battleaxe",
-    "string": "大师级天空锻炉钢制巨斧",
+    "string": "大师级天空熔炉钢制巨斧",
     "status": "TranslationComplete",
     "form_id": "0647DEF6|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -41086,7 +41086,7 @@
   },
   {
     "original": "Masterwork Skyforge Steel Dagger",
-    "string": "大师级天空锻炉钢制匕首",
+    "string": "大师级天空熔炉钢制匕首",
     "status": "TranslationComplete",
     "form_id": "0647DEFB|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -41095,7 +41095,7 @@
   },
   {
     "original": "Masterwork Skyforge Steel Greatsword",
-    "string": "大师级天空锻炉钢制巨剑",
+    "string": "大师级天空熔炉钢制巨剑",
     "status": "TranslationComplete",
     "form_id": "0647DEFF|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -41104,7 +41104,7 @@
   },
   {
     "original": "Masterwork Skyforge Steel Sword",
-    "string": "大师级天空锻炉钢制剑",
+    "string": "大师级天空熔炉钢制剑",
     "status": "TranslationComplete",
     "form_id": "0647DF04|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -41113,7 +41113,7 @@
   },
   {
     "original": "Masterwork Skyforge Steel War Axe",
-    "string": "大师级天空锻炉钢制战斧",
+    "string": "大师级天空熔炉钢制战斧",
     "status": "TranslationComplete",
     "form_id": "0647DF09|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -41392,7 +41392,7 @@
   },
   {
     "original": "Hunting Longbow of Sapping",
-    "string": "狩猎长弓-汲取",
+    "string": "狩猎长弓-蚀能",
     "status": "TranslationComplete",
     "form_id": "0656C15D|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -41437,7 +41437,7 @@
   },
   {
     "original": "Hunting Longbow of Shocks",
-    "string": "狩猎长弓-闪电",
+    "string": "狩猎长弓-电震",
     "status": "TranslationComplete",
     "form_id": "0656C162|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -41608,7 +41608,7 @@
   },
   {
     "original": "Imperial Longbow of Sapping",
-    "string": "帝国长弓-汲取",
+    "string": "帝国长弓-蚀能",
     "status": "TranslationComplete",
     "form_id": "0656C17C|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -41653,7 +41653,7 @@
   },
   {
     "original": "Imperial Longbow of Shocks",
-    "string": "帝国长弓-闪电",
+    "string": "帝国长弓-电震",
     "status": "TranslationComplete",
     "form_id": "0656C181|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -41869,7 +41869,7 @@
   },
   {
     "original": "Dwarven Longbow of Shocks",
-    "string": "矮人长弓-闪电",
+    "string": "矮人长弓-电震",
     "status": "TranslationComplete",
     "form_id": "0656C1C3|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -41977,7 +41977,7 @@
   },
   {
     "original": "Orcish Longbow of Fear",
-    "string": "兽人长弓-恐惧",
+    "string": "兽人长弓-恐惧术",
     "status": "TranslationComplete",
     "form_id": "0656C1DA|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -42094,7 +42094,7 @@
   },
   {
     "original": "Orcish Longbow of Shocks",
-    "string": "兽人长弓-闪电",
+    "string": "兽人长弓-电震",
     "status": "TranslationComplete",
     "form_id": "0656C1E7|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -42220,7 +42220,7 @@
   },
   {
     "original": "Nordic Longbow of High Chaos",
-    "string": "诺德长弓-高级混沌",
+    "string": "诺德长弓-高混乱",
     "status": "TranslationComplete",
     "form_id": "0656C1FE|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -42229,7 +42229,7 @@
   },
   {
     "original": "Nordic Longbow of Extreme Chaos",
-    "string": "诺德长弓-极致混沌",
+    "string": "诺德长弓-极致混乱",
     "status": "TranslationComplete",
     "form_id": "0656C1FF|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -42238,7 +42238,7 @@
   },
   {
     "original": "Nordic Longbow of Fear",
-    "string": "诺德长弓-恐惧",
+    "string": "诺德长弓-恐惧术",
     "status": "TranslationComplete",
     "form_id": "0656C200|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -42364,7 +42364,7 @@
   },
   {
     "original": "Nordic Longbow of Shocks",
-    "string": "诺德长弓-闪电",
+    "string": "诺德长弓-电震",
     "status": "TranslationComplete",
     "form_id": "0656C20E|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -42436,7 +42436,7 @@
   },
   {
     "original": "Nordic Longbow of Lethargy",
-    "string": "诺德长弓-倦怠",
+    "string": "诺德长弓-无力",
     "status": "TranslationComplete",
     "form_id": "0656C216|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -42508,7 +42508,7 @@
   },
   {
     "original": "Elven Longbow of Dread",
-    "string": "精灵长弓-恐惧",
+    "string": "精灵长弓-恐怖",
     "status": "TranslationComplete",
     "form_id": "0656C22A|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -42616,7 +42616,7 @@
   },
   {
     "original": "Elven Longbow of Shocks",
-    "string": "精灵长弓-闪电",
+    "string": "精灵长弓-电震",
     "status": "TranslationComplete",
     "form_id": "0656C236|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -42688,7 +42688,7 @@
   },
   {
     "original": "Elven Longbow of Lethargy",
-    "string": "精灵长弓-倦怠",
+    "string": "精灵长弓-无力",
     "status": "TranslationComplete",
     "form_id": "0656C23E|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -42760,7 +42760,7 @@
   },
   {
     "original": "Glass Longbow of Dread",
-    "string": "玻璃长弓-恐惧",
+    "string": "玻璃长弓-恐怖",
     "status": "TranslationComplete",
     "form_id": "0656C252|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -42868,7 +42868,7 @@
   },
   {
     "original": "Glass Longbow of Shocks",
-    "string": "玻璃长弓-闪电",
+    "string": "玻璃长弓-电震",
     "status": "TranslationComplete",
     "form_id": "0656C25E|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -42940,7 +42940,7 @@
   },
   {
     "original": "Glass Longbow of Lethargy",
-    "string": "玻璃长弓-倦怠",
+    "string": "玻璃长弓-无力",
     "status": "TranslationComplete",
     "form_id": "0656C266|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -43012,7 +43012,7 @@
   },
   {
     "original": "Daedric Longbow of Dread",
-    "string": "迪德拉长弓-恐惧",
+    "string": "迪德拉长弓-恐怖",
     "status": "TranslationComplete",
     "form_id": "0656C27A|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -43183,7 +43183,7 @@
   },
   {
     "original": "Daedric Longbow of Damnation",
-    "string": "迪德拉长弓-诅咒",
+    "string": "迪德拉长弓-天谴",
     "status": "TranslationComplete",
     "form_id": "0656C28D|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -43201,7 +43201,7 @@
   },
   {
     "original": "Daedric Longbow of Lethargy",
-    "string": "迪德拉长弓-倦怠",
+    "string": "迪德拉长弓-无力",
     "status": "TranslationComplete",
     "form_id": "0656C28F|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -43210,7 +43210,7 @@
   },
   {
     "original": "Daedric Longbow of Exhaustion",
-    "string": "迪德拉长弓-疲劳",
+    "string": "迪德拉长弓-疲竭",
     "status": "TranslationComplete",
     "form_id": "0656C290|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -43309,7 +43309,7 @@
   },
   {
     "original": "Stalhrim Longbow of Dread",
-    "string": "魔冰长弓-恐惧",
+    "string": "魔冰长弓-恐怖",
     "status": "TranslationComplete",
     "form_id": "0656C2A4|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -43480,7 +43480,7 @@
   },
   {
     "original": "Stalhrim Longbow of Damnation",
-    "string": "魔冰长弓-诅咒",
+    "string": "魔冰长弓-天谴",
     "status": "TranslationComplete",
     "form_id": "0656C2B7|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -43498,7 +43498,7 @@
   },
   {
     "original": "Stalhrim Longbow of Lethargy",
-    "string": "魔冰长弓-倦怠",
+    "string": "魔冰长弓-无力",
     "status": "TranslationComplete",
     "form_id": "0656C2B9|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -43507,7 +43507,7 @@
   },
   {
     "original": "Stalhrim Longbow of Exhaustion",
-    "string": "魔冰长弓-疲劳",
+    "string": "魔冰长弓-疲竭",
     "status": "TranslationComplete",
     "form_id": "0656C2BA|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -43579,7 +43579,7 @@
   },
   {
     "original": "Ebony Longbow of Dread",
-    "string": "黑檀长弓-恐惧",
+    "string": "黑檀长弓-恐怖",
     "status": "TranslationComplete",
     "form_id": "0656C2CE|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -43750,7 +43750,7 @@
   },
   {
     "original": "Ebony Longbow of Damnation",
-    "string": "黑檀长弓-诅咒",
+    "string": "黑檀长弓-天谴",
     "status": "TranslationComplete",
     "form_id": "0656C2E1|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -43768,7 +43768,7 @@
   },
   {
     "original": "Ebony Longbow of Lethargy",
-    "string": "黑檀长弓-倦怠",
+    "string": "黑檀长弓-无力",
     "status": "TranslationComplete",
     "form_id": "0656C2E3|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -43777,7 +43777,7 @@
   },
   {
     "original": "Ebony Longbow of Exhaustion",
-    "string": "黑檀长弓-疲劳",
+    "string": "黑檀长弓-疲竭",
     "status": "TranslationComplete",
     "form_id": "0656C2E4|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -48097,7 +48097,7 @@
   },
   {
     "original": "You can improve magical weapons and armor. Also allows magical weapons and armor to be broken down at the smelter or tanning rack.",
-    "string": "你可以强化魔法武器和护甲。还允许在锻炉或制革架分解魔法武器和护甲。",
+    "string": "你可以强化魔法武器和护甲。还允许在熔炉或制革架分解魔法武器和护甲。",
     "status": "TranslationComplete",
     "form_id": "0005218E|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -48421,7 +48421,7 @@
   },
   {
     "original": "Pickpocketing gold is 50% easier.",
-    "string": "扒窃金币容易50%。",
+    "string": "扒窃金币的成功率提高 50%。",
     "status": "TranslationComplete",
     "form_id": "00058204|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -49321,7 +49321,7 @@
   },
   {
     "original": "Can create Steel and Bonemold armor and weapons at forges, and improve them twice as much. Fur, Hide, Leather, and Iron armor and weapons can be improved twice as much.",
-    "string": "可以在锻炉制作钢质和骨模护甲与武器，并将其强化效果翻倍。毛皮、兽皮、皮革和铁质护甲与武器也可强化效果翻倍。",
+    "string": "可以在锻造炉制作钢质和骨模护甲与武器，并将其强化效果翻倍。毛皮、兽皮、皮革和铁质护甲与武器也可强化效果翻倍。",
     "status": "TranslationComplete",
     "form_id": "000CB40D|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -49339,7 +49339,7 @@
   },
   {
     "original": "Can create Elven armor and weapons at forges, and improve them twice as much.",
-    "string": "可以在锻炉制造精灵护甲和武器，强化效果加倍。",
+    "string": "可以在锻造炉制造精灵护甲和武器，强化效果加倍。",
     "status": "TranslationComplete",
     "form_id": "000CB40F|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -49357,7 +49357,7 @@
   },
   {
     "original": "Can create Scaled and Plate armor at forges, and improve them twice as much.",
-    "string": "可以在锻炉制造钢鳞、钢板类的护甲，强化效果加倍。",
+    "string": "可以在锻造炉制造钢鳞、钢板类的护甲，强化效果加倍。",
     "status": "TranslationComplete",
     "form_id": "000CB414|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -49609,7 +49609,7 @@
   },
   {
     "original": "Silently harm enemies by placing poisons in their pockets. Special sabotage devices can be crafted at the forge and placed into enemies' pockets to have different effects.\n",
-    "string": "将毒药放入敌人随身口袋中可无声地伤害他们。可以在锻炉制作特殊破坏装置并放入敌人口袋，以产生不同效果。\n",
+    "string": "将毒药放入敌人随身口袋中可无声地伤害他们。可以在锻造炉制作特殊破坏装置并放入敌人口袋，以产生不同效果。\n",
     "status": "TranslationComplete",
     "form_id": "00105F28|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -50059,7 +50059,7 @@
   },
   {
     "original": "Can create Dwarven, Elven, Chitin, and Silver armor and weapons at forges, and improve them twice as much.",
-    "string": "可以在锻炉制作矮人、精灵、甲壳和银质护甲与武器，并将其强化效果翻倍。",
+    "string": "可以在锻造炉制作矮人、精灵、甲壳和银质护甲与武器，并将其强化效果翻倍。",
     "status": "TranslationComplete",
     "form_id": "060008A2|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -50077,7 +50077,7 @@
   },
   {
     "original": "Can create Orcish, Nordic, Steel Plate, and Scaled armor and weapons at forges, and improve them twice as much.",
-    "string": "可以在锻炉制作兽人、诺德、钢板和鳞甲护甲与武器，并将其强化效果翻倍。",
+    "string": "可以在锻造炉制作兽人、诺德、钢板和鳞甲护甲与武器，并将其强化效果翻倍。",
     "status": "TranslationComplete",
     "form_id": "060008A6|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -50095,7 +50095,7 @@
   },
   {
     "original": "Can create Glass, Ebony, and Stalhrim armor and weapons at forges, and improve them twice as much.",
-    "string": "可以在锻炉制作玻璃、黑檀和魔冰护甲与武器，并将其强化效果翻倍。",
+    "string": "可以在锻造炉制作玻璃、黑檀和魔冰护甲与武器，并将其强化效果翻倍。",
     "status": "TranslationComplete",
     "form_id": "060008A7|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -50113,7 +50113,7 @@
   },
   {
     "original": "Can create Daedric and Dragon armor and weapons at forges, and improve them twice as much.",
-    "string": "可以在锻炉制作迪德拉和龙骨护甲与武器，并将其强化效果翻倍。",
+    "string": "可以在锻造炉制作迪德拉和龙骨护甲与武器，并将其强化效果翻倍。",
     "status": "TranslationComplete",
     "form_id": "060008A8|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -50131,7 +50131,7 @@
   },
   {
     "original": "Bear traps and caltrops can be crafted at the forge. Traps can be placed in the world by dropping them from your inventory.",
-    "string": "可以在锻炉制作捕熊陷阱和铁蒺藜。从物品栏丢弃即可将其放置在世界中。",
+    "string": "可以在锻造炉制作捕熊陷阱和铁蒺藜。从物品栏丢弃即可将其放置在世界中。",
     "status": "TranslationComplete",
     "form_id": "060008DA|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -50149,7 +50149,7 @@
   },
   {
     "original": "Dwarven Spiders and Spheres can be created at the forge using raw materials. Created automatons are stored in stasis cubes until activated from your inventory.",
-    "string": "可以使用原材料在锻炉制作矮人蜘蛛和矮人机械球。制造的机械体会储存在静滞立方中，直到你从物品栏中激活。",
+    "string": "可以使用原材料在锻造炉制作矮人蜘蛛和矮人机械球。制造的机械体会储存在静滞立方中，直到你从物品栏中激活。",
     "status": "TranslationComplete",
     "form_id": "060008DC|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -50212,7 +50212,7 @@
   },
   {
     "original": "Dwarven Ballistas and Centurions can be created at the forge using raw materials. Created automatons are stored in stasis cubes until activated from your inventory.",
-    "string": "可以使用原材料在锻炉制作矮人弩炮和矮人百夫长。制造的机械体会储存在静滞立方中，直到你从物品栏中激活。",
+    "string": "可以使用原材料在锻造炉制作矮人弩炮和矮人百夫长。制造的机械体会储存在静滞立方中，直到你从物品栏中激活。",
     "status": "TranslationComplete",
     "form_id": "060008DE|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -50230,7 +50230,7 @@
   },
   {
     "original": "Your Dwarven automatons can be field-repaired after being destroyed in combat. Upgrade modules can be crafted at the forge and given to basic automatons to increase their stats; specialized Fabricants cannot be upgraded. Each automaton can be given up to 3 upgrades.",
-    "string": "你的矮人机械体在战斗中被摧毁后可以进行战地修复。可以在锻炉制作升级模块并交给基础机械体以提升其属性；特化构造体无法升级。每个机械体最多可获得 3 项升级。",
+    "string": "你的矮人机械体在战斗中被摧毁后可以进行战地修复。可以在锻造炉制作升级模块并交给基础机械体以提升其属性；特化构造体无法升级。每个机械体最多可获得 3 项升级。",
     "status": "TranslationComplete",
     "form_id": "060008DF|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -50266,7 +50266,7 @@
   },
   {
     "original": "A Dwarven Control Rod can be crafted at the forge that will temporarily shut down hostile automatons when used. While wielding the Control Rod, your automatons can be ordered to carry items, attack a target, guard a location, or to initiate their self-destruct sequence to unleash a powerful explosion.",
-    "string": "可以在锻炉制作矮人控制权杖，使用后可暂时关闭敌对机械体。持握控制权杖时，可以命令你的机械体携带物品、攻击目标、守卫某处，或启动自毁程序释放强力爆炸。",
+    "string": "可以在锻造炉制作矮人控制权杖，使用后可暂时关闭敌对机械体。持握控制权杖时，可以命令你的机械体携带物品、攻击目标、守卫某处，或启动自毁程序释放强力爆炸。",
     "status": "TranslationComplete",
     "form_id": "060008E2|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -50302,7 +50302,7 @@
   },
   {
     "original": "Can create jewelry with gems at the forge. Smelting silver or gold ingots only requires half as much ore, and gems can be refined or split at the smelter.",
-    "string": "可以在锻炉用宝石制作首饰。熔炼银锭或金锭只需一半矿石，宝石也可以在熔炉精炼或拆分。",
+    "string": "可以在锻造炉用宝石制作首饰。熔炼银锭或金锭只需一半矿石，宝石也可以在熔炉精炼或拆分。",
     "status": "TranslationComplete",
     "form_id": "060008E9|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -51337,7 +51337,7 @@
   },
   {
     "original": "Holy totems can be crafted at the forge. Using a totem from your inventory consumes the totem and confers a blessing from the associated Divine or Daedra.",
-    "string": "可以在锻炉制作神圣图腾。从物品栏使用图腾会消耗它，并赋予相应神明或迪德拉的祝福。",
+    "string": "可以在锻造炉制作神圣图腾。从物品栏使用图腾会消耗它，并赋予相应神明或迪德拉的祝福。",
     "status": "TranslationComplete",
     "form_id": "06000BE7|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -51715,7 +51715,7 @@
   },
   {
     "original": "Targets that flee in fear due to Intense Flames spread fire wherever they go for 20 seconds.\r\n",
-    "string": "因烈焰灼身而恐惧逃跑的目标会在 20 秒内沿途散播火焰。\r\n",
+    "string": "因烈焰压迫而恐惧逃跑的目标会在 20 秒内沿途散播火焰。\r\n",
     "status": "TranslationComplete",
     "form_id": "06000C01|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -52399,7 +52399,7 @@
   },
   {
     "original": "Common types of weapons, armor, and clothing can be broken down at the smelter or tanning rack, if you have the associated crafting perk.",
-    "string": "如果你拥有对应的制作专长，可以在锻炉或制革架分解常见类型的武器、护甲和衣物。",
+    "string": "如果你拥有对应的制作专长，可以在熔炉或制革架分解常见类型的武器、护甲和衣物。",
     "status": "TranslationComplete",
     "form_id": "06000C63|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -52597,7 +52597,7 @@
   },
   {
     "original": "Dragon souls can be sacrificed at the forge. For each dragon soul sacrificed, you can temper 1 weapon or armor to Masterwork level. Masterwork tempered items are 50% stronger and enchantments placed upon them are 25% more powerful.\n",
-    "string": "可以在锻炉献祭龙魂。每献祭一个龙魂，你可以将 1 件武器或护甲强化至大师级。大师级强化物品强度提高 50%，施加其上的附魔效果提高 25%。\n",
+    "string": "可以在锻造炉献祭龙魂。每献祭一个龙魂，你可以将 1 件武器或护甲强化至大师级。大师级强化物品强度提高 50%，施加其上的附魔效果提高 25%。\n",
     "status": "TranslationComplete",
     "form_id": "06014C65|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -52696,7 +52696,7 @@
   },
   {
     "original": "Barbed and Broadhead versions of all crossbow bolts can be crafted at the forge. Barbed bolts cause bleeding damage over time; Broadhead bolts punch through defenses and ignore 50% of armor.",
-    "string": "可以在锻炉制作所有弩箭的倒刺和宽头版本。倒刺弩箭造成持续流血伤害；宽头弩箭可穿透防御并忽略 50% 护甲。",
+    "string": "可以在锻造炉制作所有弩箭的倒刺和宽头版本。倒刺弩箭造成持续流血伤害；宽头弩箭可穿透防御并忽略 50% 护甲。",
     "status": "TranslationComplete",
     "form_id": "060290CF|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -52813,7 +52813,7 @@
   },
   {
     "original": "Portable alchemy labs and cooking pots can be created at the forge and set up at any suitable location in the wild.",
-    "string": "可以在锻炉制作便携炼金实验室和烹饪锅，并在野外任意合适位置架设。",
+    "string": "可以在锻造炉制作便携炼金实验室和烹饪锅，并在野外任意合适位置架设。",
     "status": "TranslationComplete",
     "form_id": "06029150|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -53380,7 +53380,7 @@
   },
   {
     "original": "Powerful versions of Dwarven automatons can be created at the Aetherium Forge using rare Aetherium fragments. Aetherium automatons are stronger than normal automatons, will level with you, and cannot be destroyed in combat, only temporarily defeated. ",
-    "string": "可以在神光水晶锻炉使用稀有的神光水晶碎片制作强大的矮人机械体版本。神光水晶机械体比普通机械体更强，会随你升级，且战斗中无法被摧毁，只会被暂时击败。 ",
+    "string": "可以在神光水晶锻造炉使用稀有的神光水晶碎片制作强大的矮人机械体版本。神光水晶机械体比普通机械体更强，会随你升级，且战斗中无法被摧毁，只会被暂时击败。 ",
     "status": "TranslationComplete",
     "form_id": "060AF775|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -53659,7 +53659,7 @@
   },
   {
     "original": "Specialized versions of Dwarven automatons can be crafted at the forge, such as a Sphere Assassin or a Centurion Incinerator.",
-    "string": "可以在锻炉制作矮人机械体的特化版本，例如机械球刺客或百夫长焚化者。",
+    "string": "可以在锻造炉制作矮人机械体的特化版本，例如机械球刺客或百夫长焚化者。",
     "status": "TranslationComplete",
     "form_id": "060BEAE6|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -53713,7 +53713,7 @@
   },
   {
     "original": "Increases the size of the sweet spot of all locks by 2x.",
-    "string": "所有锁的开锁甜蜜点范围扩大至 2 倍。",
+    "string": "所有锁的开锁有效范围扩大至 2 倍。",
     "status": "TranslationComplete",
     "form_id": "060DFA11|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -53731,7 +53731,7 @@
   },
   {
     "original": "Increases the size of the sweet spot of all locks by 3x.",
-    "string": "所有锁的开锁甜蜜点范围扩大至 3 倍。",
+    "string": "所有锁的开锁有效范围扩大至 3 倍。",
     "status": "TranslationComplete",
     "form_id": "060DFA12|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -54325,7 +54325,7 @@
   },
   {
     "original": "Can craft upgraded versions of all crossbows at the forge. Upgrades: Recurve, Spring-Loaded, Light-Weight, and Silenced.",
-    "string": "可以在锻炉制作所有弩的升级版本。升级：反曲、弹簧、轻量和消音。",
+    "string": "可以在锻造炉制作所有弩的升级版本。升级：反曲、弹簧、轻量和消音。",
     "status": "TranslationComplete",
     "form_id": "061662BD|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -56170,7 +56170,7 @@
   },
   {
     "original": "Jewelry can be crafted at the forge.",
-    "string": "可以在锻炉制作首饰。",
+    "string": "可以在锻造炉制作首饰。",
     "status": "TranslationComplete",
     "form_id": "064A67AB|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -57943,7 +57943,7 @@
   },
   {
     "original": "The forge hums with energy...",
-    "string": "锻炉充满能量，低鸣不止……",
+    "string": "锻造炉充满能量，低鸣不止……",
     "status": "TranslationComplete",
     "form_id": "060B99AD|PathsOfEmpyrean.esp",
     "type": "MESG DESC",
@@ -58357,7 +58357,7 @@
   },
   {
     "original": "Sacrifice a Dragon Soul to empower this forge?\r\n\r\nOnce empowered, you will be able to temper 1 weapon or armor to Masterwork level.",
-    "string": "献祭一颗龙魂来强化这座锻炉吗？\r\n\r\n强化后，你可以将 1 件武器或护甲回火至大师级。",
+    "string": "献祭一颗龙魂来强化这座锻造炉吗？\r\n\r\n强化后，你可以将 1 件武器或护甲回火至大师级。",
     "status": "TranslationComplete",
     "form_id": "0625F6E6|PathsOfEmpyrean.esp",
     "type": "MESG DESC",
@@ -59698,7 +59698,7 @@
   },
   {
     "original": "Leather Shield of Blocking",
-    "string": "革制护盾-强化格挡",
+    "string": "革制护盾-格挡",
     "status": "TranslationComplete",
     "form_id": "06000023|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -59707,7 +59707,7 @@
   },
   {
     "original": "Leather Shield of Major Blocking",
-    "string": "革制护盾-强化格挡",
+    "string": "革制护盾-高级格挡",
     "status": "TranslationComplete",
     "form_id": "06000024|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -59716,7 +59716,7 @@
   },
   {
     "original": "Leather Shield of Resist Fire",
-    "string": "革制护盾-火焰抗性",
+    "string": "革制护盾-耐火",
     "status": "TranslationComplete",
     "form_id": "06000025|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -59743,7 +59743,7 @@
   },
   {
     "original": "Leather Shield of Resist Frost",
-    "string": "革制护盾-寒霜抗性",
+    "string": "革制护盾-耐寒",
     "status": "TranslationComplete",
     "form_id": "06000028|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -59770,7 +59770,7 @@
   },
   {
     "original": "Leather Shield of Resist Magic",
-    "string": "革制护盾-魔法抗性",
+    "string": "革制护盾-耐魔",
     "status": "TranslationComplete",
     "form_id": "0600002B|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -59797,7 +59797,7 @@
   },
   {
     "original": "Leather Shield of Resist Shock",
-    "string": "革制护盾-闪电抗性",
+    "string": "革制护盾-耐电",
     "status": "TranslationComplete",
     "form_id": "0600002E|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -59833,7 +59833,7 @@
   },
   {
     "original": "Bonemold Light Shield of Blocking",
-    "string": "骨模轻型盾牌-强化格挡",
+    "string": "骨模轻型盾牌-格挡",
     "status": "TranslationComplete",
     "form_id": "06000032|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -59842,7 +59842,7 @@
   },
   {
     "original": "Bonemold Light Shield of Major Blocking",
-    "string": "骨模轻型盾牌-强化格挡",
+    "string": "骨模轻型盾牌-高级格挡",
     "status": "TranslationComplete",
     "form_id": "06000033|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -59851,7 +59851,7 @@
   },
   {
     "original": "Bonemold Light Shield of Resist Fire",
-    "string": "骨模轻型盾牌-火焰抗性",
+    "string": "骨模轻型盾牌-耐火",
     "status": "TranslationComplete",
     "form_id": "06000034|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -59878,7 +59878,7 @@
   },
   {
     "original": "Bonemold Light Shield of Resist Frost",
-    "string": "骨模轻型盾牌-寒霜抗性",
+    "string": "骨模轻型盾牌-耐寒",
     "status": "TranslationComplete",
     "form_id": "06000037|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -59905,7 +59905,7 @@
   },
   {
     "original": "Bonemold Light Shield of Resist Magic",
-    "string": "骨模轻型盾牌-魔法抗性",
+    "string": "骨模轻型盾牌-耐魔",
     "status": "TranslationComplete",
     "form_id": "0600003A|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -59932,7 +59932,7 @@
   },
   {
     "original": "Bonemold Light Shield of Resist Shock",
-    "string": "骨模轻型盾牌-闪电抗性",
+    "string": "骨模轻型盾牌-耐电",
     "status": "TranslationComplete",
     "form_id": "0600003D|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -59959,7 +59959,7 @@
   },
   {
     "original": "Dwarven Light Shield of Blocking",
-    "string": "矮人轻型盾牌-强化格挡",
+    "string": "矮人轻型盾牌-格挡",
     "status": "TranslationComplete",
     "form_id": "06000040|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -59968,7 +59968,7 @@
   },
   {
     "original": "Dwarven Light Shield of Major Blocking",
-    "string": "矮人轻型盾牌-强化格挡",
+    "string": "矮人轻型盾牌-高级格挡",
     "status": "TranslationComplete",
     "form_id": "06000041|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -60094,7 +60094,7 @@
   },
   {
     "original": "Elven Heavy Shield of Blocking",
-    "string": "精灵重型盾牌-强化格挡",
+    "string": "精灵重型盾牌-格挡",
     "status": "TranslationComplete",
     "form_id": "0600004F|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -60103,7 +60103,7 @@
   },
   {
     "original": "Elven Heavy Shield of Major Blocking",
-    "string": "精灵重型盾牌-强化格挡",
+    "string": "精灵重型盾牌-高级格挡",
     "status": "TranslationComplete",
     "form_id": "06000050|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -60121,7 +60121,7 @@
   },
   {
     "original": "Nordic Light Shield of Shock Abatement",
-    "string": "诺德轻型盾牌-闪电抗性",
+    "string": "诺德轻型盾牌-驱电",
     "status": "TranslationComplete",
     "form_id": "06000052|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -60229,7 +60229,7 @@
   },
   {
     "original": "Chitin Heavy Shield of Blocking",
-    "string": "甲壳重型盾牌-强化格挡",
+    "string": "甲壳重型盾牌-格挡",
     "status": "TranslationComplete",
     "form_id": "0600005E|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -60238,7 +60238,7 @@
   },
   {
     "original": "Chitin Heavy Shield of Major Blocking",
-    "string": "甲壳重型盾牌-强化格挡",
+    "string": "甲壳重型盾牌-高级格挡",
     "status": "TranslationComplete",
     "form_id": "0600005F|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -60400,7 +60400,7 @@
   },
   {
     "original": "Daedric Light Shield of Fire Abatement",
-    "string": "迪德拉轻型盾牌-火焰抗性",
+    "string": "迪德拉轻型盾牌-驱火",
     "status": "TranslationComplete",
     "form_id": "06000071|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -60427,7 +60427,7 @@
   },
   {
     "original": "Daedric Light Shield of Frost Abatement",
-    "string": "迪德拉轻型盾牌-寒霜抗性",
+    "string": "迪德拉轻型盾牌-驱寒",
     "status": "TranslationComplete",
     "form_id": "06000074|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -60454,7 +60454,7 @@
   },
   {
     "original": "Daedric Light Shield of Magic Abatement",
-    "string": "迪德拉轻型盾牌-魔力抗性",
+    "string": "迪德拉轻型盾牌-驱魔",
     "status": "TranslationComplete",
     "form_id": "06000077|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -60481,7 +60481,7 @@
   },
   {
     "original": "Daedric Light Shield of Shock Abatement",
-    "string": "迪德拉轻型盾牌-闪电抗性",
+    "string": "迪德拉轻型盾牌-驱电",
     "status": "TranslationComplete",
     "form_id": "0600007A|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -60490,7 +60490,7 @@
   },
   {
     "original": "Daedric Light Shield of Grounding",
-    "string": "迪德拉轻型盾牌-闪电抗性",
+    "string": "迪德拉轻型盾牌-绝缘",
     "status": "TranslationComplete",
     "form_id": "0600007B|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -60535,7 +60535,7 @@
   },
   {
     "original": "Stalhrim Heavy Shield of Fire Abatement",
-    "string": "魔冰重型盾牌-火焰抗性",
+    "string": "魔冰重型盾牌-驱火",
     "status": "TranslationComplete",
     "form_id": "06000080|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -60562,7 +60562,7 @@
   },
   {
     "original": "Stalhrim Heavy Shield of Frost Abatement",
-    "string": "魔冰重型盾牌-寒霜抗性",
+    "string": "魔冰重型盾牌-驱寒",
     "status": "TranslationComplete",
     "form_id": "06000083|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -60589,7 +60589,7 @@
   },
   {
     "original": "Stalhrim Heavy Shield of Magic Abatement",
-    "string": "魔冰重型盾牌-魔力抗性",
+    "string": "魔冰重型盾牌-驱魔",
     "status": "TranslationComplete",
     "form_id": "06000086|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -60616,7 +60616,7 @@
   },
   {
     "original": "Stalhrim Heavy Shield of Shock Abatement",
-    "string": "魔冰重型盾牌-闪电抗性",
+    "string": "魔冰重型盾牌-驱电",
     "status": "TranslationComplete",
     "form_id": "06000089|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -60625,7 +60625,7 @@
   },
   {
     "original": "Stalhrim Heavy Shield of Grounding",
-    "string": "魔冰重型盾牌-闪电抗性",
+    "string": "魔冰重型盾牌-绝缘",
     "status": "TranslationComplete",
     "form_id": "0600008A|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -60634,7 +60634,7 @@
   },
   {
     "original": "Ebony Light Shield of Major Blocking",
-    "string": "黑檀轻型盾牌-强化格挡",
+    "string": "黑檀轻型盾牌-高级格挡",
     "status": "TranslationComplete",
     "form_id": "0600008B|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -60679,7 +60679,7 @@
   },
   {
     "original": "Ebony Light Shield of Fire Abatement",
-    "string": "黑檀轻型盾牌-火焰抗性",
+    "string": "黑檀轻型盾牌-驱火",
     "status": "TranslationComplete",
     "form_id": "06000090|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -60706,7 +60706,7 @@
   },
   {
     "original": "Ebony Light Shield of Frost Abatement",
-    "string": "黑檀轻型盾牌-寒霜抗性",
+    "string": "黑檀轻型盾牌-驱寒",
     "status": "TranslationComplete",
     "form_id": "06000093|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -60733,7 +60733,7 @@
   },
   {
     "original": "Ebony Light Shield of Magic Abatement",
-    "string": "黑檀轻型盾牌-魔力抗性",
+    "string": "黑檀轻型盾牌-驱魔",
     "status": "TranslationComplete",
     "form_id": "06000096|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -60760,7 +60760,7 @@
   },
   {
     "original": "Ebony Light Shield of Shock Abatement",
-    "string": "黑檀轻型盾牌-闪电抗性",
+    "string": "黑檀轻型盾牌-驱电",
     "status": "TranslationComplete",
     "form_id": "06000099|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -60769,7 +60769,7 @@
   },
   {
     "original": "Glass Heavy Shield of Major Blocking",
-    "string": "玻璃重型盾牌-强化格挡",
+    "string": "玻璃重型盾牌-高级格挡",
     "status": "TranslationComplete",
     "form_id": "0600009A|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -60814,7 +60814,7 @@
   },
   {
     "original": "Glass Heavy Shield of Fire Abatement",
-    "string": "玻璃重型盾牌-火焰抗性",
+    "string": "玻璃重型盾牌-驱火",
     "status": "TranslationComplete",
     "form_id": "0600009F|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -60841,7 +60841,7 @@
   },
   {
     "original": "Glass Heavy Shield of Frost Abatement",
-    "string": "玻璃重型盾牌-寒霜抗性",
+    "string": "玻璃重型盾牌-驱寒",
     "status": "TranslationComplete",
     "form_id": "060000A2|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -60868,7 +60868,7 @@
   },
   {
     "original": "Glass Heavy Shield of Magic Abatement",
-    "string": "玻璃重型盾牌-魔力抗性",
+    "string": "玻璃重型盾牌-驱魔",
     "status": "TranslationComplete",
     "form_id": "060000A5|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -60895,7 +60895,7 @@
   },
   {
     "original": "Glass Heavy Shield of Shock Abatement",
-    "string": "玻璃重型盾牌-闪电抗性",
+    "string": "玻璃重型盾牌-驱电",
     "status": "TranslationComplete",
     "form_id": "060000A8|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -60904,7 +60904,7 @@
   },
   {
     "original": "Orcish Light Shield of Major Blocking",
-    "string": "兽人轻型盾牌-强化格挡",
+    "string": "兽人轻型盾牌-高级格挡",
     "status": "TranslationComplete",
     "form_id": "060000A9|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -60949,7 +60949,7 @@
   },
   {
     "original": "Orcish Light Shield of Fire Abatement",
-    "string": "兽人轻型盾牌-火焰抗性",
+    "string": "兽人轻型盾牌-驱火",
     "status": "TranslationComplete",
     "form_id": "060000AE|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -60976,7 +60976,7 @@
   },
   {
     "original": "Orcish Light Shield of Frost Abatement",
-    "string": "兽人轻型盾牌-寒霜抗性",
+    "string": "兽人轻型盾牌-驱寒",
     "status": "TranslationComplete",
     "form_id": "060000B1|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -61003,7 +61003,7 @@
   },
   {
     "original": "Orcish Light Shield of Magic Abatement",
-    "string": "兽人轻型盾牌-魔力抗性",
+    "string": "兽人轻型盾牌-驱魔",
     "status": "TranslationComplete",
     "form_id": "060000B4|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -61030,7 +61030,7 @@
   },
   {
     "original": "Orcish Light Shield of Shock Abatement",
-    "string": "兽人轻型盾牌-闪电抗性",
+    "string": "兽人轻型盾牌-驱电",
     "status": "TranslationComplete",
     "form_id": "060000B7|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -61039,7 +61039,7 @@
   },
   {
     "original": "Nordic Light Shield of Major Blocking",
-    "string": "诺德轻型盾牌-强化格挡",
+    "string": "诺德轻型盾牌-高级格挡",
     "status": "TranslationComplete",
     "form_id": "060000B8|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -61084,7 +61084,7 @@
   },
   {
     "original": "Nordic Light Shield of Fire Abatement",
-    "string": "诺德轻型盾牌-火焰抗性",
+    "string": "诺德轻型盾牌-驱火",
     "status": "TranslationComplete",
     "form_id": "060000BD|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -61111,7 +61111,7 @@
   },
   {
     "original": "Nordic Light Shield of Frost Abatement",
-    "string": "诺德轻型盾牌-寒霜抗性",
+    "string": "诺德轻型盾牌-驱寒",
     "status": "TranslationComplete",
     "form_id": "060000C0|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -61138,7 +61138,7 @@
   },
   {
     "original": "Nordic Light Shield of Magic Abatement",
-    "string": "诺德轻型盾牌-魔力抗性",
+    "string": "诺德轻型盾牌-驱魔",
     "status": "TranslationComplete",
     "form_id": "060000C3|PoE-Addon-MissingShields.esp",
     "type": "ARMO FULL",
@@ -61210,7 +61210,7 @@
   },
   {
     "original": "Iron Spear of Consuming",
-    "string": "铁制长矛-吞噬",
+    "string": "铁制长矛-摄取",
     "status": "TranslationComplete",
     "form_id": "06000016|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -61363,7 +61363,7 @@
   },
   {
     "original": "Iron Spear of Shocks",
-    "string": "铁制长矛-闪电",
+    "string": "铁制长矛-电震",
     "status": "TranslationComplete",
     "form_id": "06000027|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -61462,7 +61462,7 @@
   },
   {
     "original": "Imperial Spear of Consuming",
-    "string": "帝国长矛-吞噬",
+    "string": "帝国长矛-摄取",
     "status": "TranslationComplete",
     "form_id": "06000032|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -61615,7 +61615,7 @@
   },
   {
     "original": "Imperial Spear of Shocks",
-    "string": "帝国长矛-闪电",
+    "string": "帝国长矛-电震",
     "status": "TranslationComplete",
     "form_id": "06000043|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -61714,7 +61714,7 @@
   },
   {
     "original": "Steel Spear of Consuming",
-    "string": "钢制长矛-吞噬",
+    "string": "钢制长矛-摄取",
     "status": "TranslationComplete",
     "form_id": "0600004E|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -61867,7 +61867,7 @@
   },
   {
     "original": "Steel Spear of Shocks",
-    "string": "钢制长矛-闪电",
+    "string": "钢制长矛-电震",
     "status": "TranslationComplete",
     "form_id": "0600005F|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -62002,7 +62002,7 @@
   },
   {
     "original": "Dwarven Spear of Harvesting",
-    "string": "矮人长矛-收割",
+    "string": "矮人长矛-收获",
     "status": "TranslationComplete",
     "form_id": "0600006E|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -62155,7 +62155,7 @@
   },
   {
     "original": "Dwarven Spear of Shocks",
-    "string": "矮人长矛-闪电",
+    "string": "矮人长矛-电震",
     "status": "TranslationComplete",
     "form_id": "0600007F|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -62299,7 +62299,7 @@
   },
   {
     "original": "Orcish Spear of Harvesting",
-    "string": "兽人长矛-收割",
+    "string": "兽人长矛-收获",
     "status": "TranslationComplete",
     "form_id": "0600008F|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -62452,7 +62452,7 @@
   },
   {
     "original": "Orcish Spear of Shocks",
-    "string": "兽人长矛-闪电",
+    "string": "兽人长矛-电震",
     "status": "TranslationComplete",
     "form_id": "060000A0|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -62551,7 +62551,7 @@
   },
   {
     "original": "Elven Spear of Consuming",
-    "string": "精灵长矛-吞噬",
+    "string": "精灵长矛-摄取",
     "status": "TranslationComplete",
     "form_id": "060000AB|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -62614,7 +62614,7 @@
   },
   {
     "original": "Elven Spear of Harvesting",
-    "string": "精灵长矛-收割",
+    "string": "精灵长矛-收获",
     "status": "TranslationComplete",
     "form_id": "060000B2|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -62695,7 +62695,7 @@
   },
   {
     "original": "Elven Spear of Dread",
-    "string": "精灵长矛-恐惧",
+    "string": "精灵长矛-恐怖",
     "status": "TranslationComplete",
     "form_id": "060000BB|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -62803,7 +62803,7 @@
   },
   {
     "original": "Elven Spear of Shocks",
-    "string": "精灵长矛-闪电",
+    "string": "精灵长矛-电震",
     "status": "TranslationComplete",
     "form_id": "060000C7|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -62875,7 +62875,7 @@
   },
   {
     "original": "Elven Spear of Lethargy",
-    "string": "精灵长矛-倦怠",
+    "string": "精灵长矛-无力",
     "status": "TranslationComplete",
     "form_id": "060000CF|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -62911,7 +62911,7 @@
   },
   {
     "original": "Glass Spear of Consuming",
-    "string": "玻璃长矛-吞噬",
+    "string": "玻璃长矛-摄取",
     "status": "TranslationComplete",
     "form_id": "060000D3|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -62974,7 +62974,7 @@
   },
   {
     "original": "Glass Spear of Harvesting",
-    "string": "玻璃长矛-收割",
+    "string": "玻璃长矛-收获",
     "status": "TranslationComplete",
     "form_id": "060000DA|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -63055,7 +63055,7 @@
   },
   {
     "original": "Glass Spear of Dread",
-    "string": "玻璃长矛-恐惧",
+    "string": "玻璃长矛-恐怖",
     "status": "TranslationComplete",
     "form_id": "060000E3|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -63163,7 +63163,7 @@
   },
   {
     "original": "Glass Spear of Shocks",
-    "string": "玻璃长矛-闪电",
+    "string": "玻璃长矛-电震",
     "status": "TranslationComplete",
     "form_id": "060000EF|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -63235,7 +63235,7 @@
   },
   {
     "original": "Glass Spear of Lethargy",
-    "string": "玻璃长矛-倦怠",
+    "string": "玻璃长矛-无力",
     "status": "TranslationComplete",
     "form_id": "060000F7|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -63271,7 +63271,7 @@
   },
   {
     "original": "Nordic Spear of Consuming",
-    "string": "诺德长矛-吞噬",
+    "string": "诺德长矛-摄取",
     "status": "TranslationComplete",
     "form_id": "060000FB|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -63334,7 +63334,7 @@
   },
   {
     "original": "Nordic Spear of Harvesting",
-    "string": "诺德长矛-收割",
+    "string": "诺德长矛-收获",
     "status": "TranslationComplete",
     "form_id": "06000102|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -63415,7 +63415,7 @@
   },
   {
     "original": "Nordic Spear of Dread",
-    "string": "诺德长矛-恐惧",
+    "string": "诺德长矛-恐怖",
     "status": "TranslationComplete",
     "form_id": "0600010B|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -63523,7 +63523,7 @@
   },
   {
     "original": "Nordic Spear of Shocks",
-    "string": "诺德长矛-闪电",
+    "string": "诺德长矛-电震",
     "status": "TranslationComplete",
     "form_id": "06000117|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -63595,7 +63595,7 @@
   },
   {
     "original": "Nordic Spear of Lethargy",
-    "string": "诺德长矛-倦怠",
+    "string": "诺德长矛-无力",
     "status": "TranslationComplete",
     "form_id": "0600011F|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -63685,7 +63685,7 @@
   },
   {
     "original": "Daedric Spear of Harvesting",
-    "string": "迪德拉长矛-收割",
+    "string": "迪德拉长矛-收获",
     "status": "TranslationComplete",
     "form_id": "06000129|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -63703,7 +63703,7 @@
   },
   {
     "original": "Daedric Spear of Subsuming",
-    "string": "迪德拉长矛-吞噬",
+    "string": "迪德拉长矛-集纳",
     "status": "TranslationComplete",
     "form_id": "0600012B|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -63775,7 +63775,7 @@
   },
   {
     "original": "Daedric Spear of Dread",
-    "string": "迪德拉长矛-恐惧",
+    "string": "迪德拉长矛-恐怖",
     "status": "TranslationComplete",
     "form_id": "06000133|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -63946,7 +63946,7 @@
   },
   {
     "original": "Daedric Spear of Damnation",
-    "string": "迪德拉长矛-诅咒",
+    "string": "迪德拉长矛-天谴",
     "status": "TranslationComplete",
     "form_id": "06000146|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -63964,7 +63964,7 @@
   },
   {
     "original": "Daedric Spear of Lethargy",
-    "string": "迪德拉长矛-倦怠",
+    "string": "迪德拉长矛-无力",
     "status": "TranslationComplete",
     "form_id": "06000148|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -63973,7 +63973,7 @@
   },
   {
     "original": "Daedric Spear of Exhaustion",
-    "string": "迪德拉长矛-疲劳",
+    "string": "迪德拉长矛-疲竭",
     "status": "TranslationComplete",
     "form_id": "06000149|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -64063,7 +64063,7 @@
   },
   {
     "original": "Ebony Spear of Harvesting",
-    "string": "黑檀长矛-收割",
+    "string": "黑檀长矛-收获",
     "status": "TranslationComplete",
     "form_id": "06000153|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -64081,7 +64081,7 @@
   },
   {
     "original": "Ebony Spear of Subsuming",
-    "string": "黑檀长矛-吞噬",
+    "string": "黑檀长矛-集纳",
     "status": "TranslationComplete",
     "form_id": "06000155|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -64153,7 +64153,7 @@
   },
   {
     "original": "Ebony Spear of Dread",
-    "string": "黑檀长矛-恐惧",
+    "string": "黑檀长矛-恐怖",
     "status": "TranslationComplete",
     "form_id": "0600015D|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -64324,7 +64324,7 @@
   },
   {
     "original": "Ebony Spear of Damnation",
-    "string": "黑檀长矛-诅咒",
+    "string": "黑檀长矛-天谴",
     "status": "TranslationComplete",
     "form_id": "06000170|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -64342,7 +64342,7 @@
   },
   {
     "original": "Ebony Spear of Lethargy",
-    "string": "黑檀长矛-倦怠",
+    "string": "黑檀长矛-无力",
     "status": "TranslationComplete",
     "form_id": "06000172|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -64351,7 +64351,7 @@
   },
   {
     "original": "Ebony Spear of Exhaustion",
-    "string": "黑檀长矛-疲劳",
+    "string": "黑檀长矛-疲竭",
     "status": "TranslationComplete",
     "form_id": "06000173|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -64441,7 +64441,7 @@
   },
   {
     "original": "Stalhrim Spear of Harvesting",
-    "string": "魔冰长矛-收割",
+    "string": "魔冰长矛-收获",
     "status": "TranslationComplete",
     "form_id": "0600017D|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -64459,7 +64459,7 @@
   },
   {
     "original": "Stalhrim Spear of Subsuming",
-    "string": "魔冰长矛-吞噬",
+    "string": "魔冰长矛-集纳",
     "status": "TranslationComplete",
     "form_id": "0600017F|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -64531,7 +64531,7 @@
   },
   {
     "original": "Stalhrim Spear of Dread",
-    "string": "魔冰长矛-恐惧",
+    "string": "魔冰长矛-恐怖",
     "status": "TranslationComplete",
     "form_id": "06000187|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -64702,7 +64702,7 @@
   },
   {
     "original": "Stalhrim Spear of Damnation",
-    "string": "魔冰长矛-诅咒",
+    "string": "魔冰长矛-天谴",
     "status": "TranslationComplete",
     "form_id": "0600019A|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -64720,7 +64720,7 @@
   },
   {
     "original": "Stalhrim Spear of Lethargy",
-    "string": "魔冰长矛-倦怠",
+    "string": "魔冰长矛-无力",
     "status": "TranslationComplete",
     "form_id": "0600019C|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -64729,7 +64729,7 @@
   },
   {
     "original": "Stalhrim Spear of Exhaustion",
-    "string": "魔冰长矛-疲劳",
+    "string": "魔冰长矛-疲竭",
     "status": "TranslationComplete",
     "form_id": "0600019D|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -64783,7 +64783,7 @@
   },
   {
     "original": "Dwarven Spear of Consuming",
-    "string": "矮人长矛-吞噬",
+    "string": "矮人长矛-摄取",
     "status": "TranslationComplete",
     "form_id": "060001B4|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -64810,7 +64810,7 @@
   },
   {
     "original": "Orcish Spear of Consuming",
-    "string": "兽人长矛-吞噬",
+    "string": "兽人长矛-摄取",
     "status": "TranslationComplete",
     "form_id": "060001B7|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -64828,7 +64828,7 @@
   },
   {
     "original": "Imperial Spear of Sapping",
-    "string": "帝国长矛-汲取",
+    "string": "帝国长矛-蚀能",
     "status": "TranslationComplete",
     "form_id": "060001B9|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -64855,7 +64855,7 @@
   },
   {
     "original": "Iron Spear of Sapping",
-    "string": "铁制长矛-汲取",
+    "string": "铁制长矛-蚀能",
     "status": "TranslationComplete",
     "form_id": "060001BC|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -64882,7 +64882,7 @@
   },
   {
     "original": "Steel Spear of Sapping",
-    "string": "钢制长矛-汲取",
+    "string": "钢制长矛-蚀能",
     "status": "TranslationComplete",
     "form_id": "060001BF|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -65053,7 +65053,7 @@
   },
   {
     "original": "Skyforge Steel Spear",
-    "string": "天空锻炉钢制长矛",
+    "string": "天空熔炉钢制长矛",
     "status": "TranslationComplete",
     "form_id": "06000822|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -65206,7 +65206,7 @@
   },
   {
     "original": "Masterwork Skyforge Steel Spear",
-    "string": "大师级天空锻炉钢制长矛",
+    "string": "大师级天空熔炉钢制长矛",
     "status": "TranslationComplete",
     "form_id": "0600098D|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -77698,7 +77698,7 @@
   },
   {
     "original": "Iron Spear of Consuming",
-    "string": "铁制长矛-吞噬",
+    "string": "铁制长矛-摄取",
     "status": "TranslationComplete",
     "form_id": "07000016|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -77851,7 +77851,7 @@
   },
   {
     "original": "Iron Spear of Shocks",
-    "string": "铁制长矛-闪电",
+    "string": "铁制长矛-电震",
     "status": "TranslationComplete",
     "form_id": "07000027|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -77950,7 +77950,7 @@
   },
   {
     "original": "Imperial Spear of Consuming",
-    "string": "帝国长矛-吞噬",
+    "string": "帝国长矛-摄取",
     "status": "TranslationComplete",
     "form_id": "07000032|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -78103,7 +78103,7 @@
   },
   {
     "original": "Imperial Spear of Shocks",
-    "string": "帝国长矛-闪电",
+    "string": "帝国长矛-电震",
     "status": "TranslationComplete",
     "form_id": "07000043|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -78202,7 +78202,7 @@
   },
   {
     "original": "Steel Spear of Consuming",
-    "string": "钢制长矛-吞噬",
+    "string": "钢制长矛-摄取",
     "status": "TranslationComplete",
     "form_id": "0700004E|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -78355,7 +78355,7 @@
   },
   {
     "original": "Steel Spear of Shocks",
-    "string": "钢制长矛-闪电",
+    "string": "钢制长矛-电震",
     "status": "TranslationComplete",
     "form_id": "0700005F|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -78490,7 +78490,7 @@
   },
   {
     "original": "Dwarven Spear of Harvesting",
-    "string": "矮人长矛-收割",
+    "string": "矮人长矛-收获",
     "status": "TranslationComplete",
     "form_id": "0700006E|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -78643,7 +78643,7 @@
   },
   {
     "original": "Dwarven Spear of Shocks",
-    "string": "矮人长矛-闪电",
+    "string": "矮人长矛-电震",
     "status": "TranslationComplete",
     "form_id": "0700007F|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -78787,7 +78787,7 @@
   },
   {
     "original": "Orcish Spear of Harvesting",
-    "string": "兽人长矛-收割",
+    "string": "兽人长矛-收获",
     "status": "TranslationComplete",
     "form_id": "0700008F|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -78940,7 +78940,7 @@
   },
   {
     "original": "Orcish Spear of Shocks",
-    "string": "兽人长矛-闪电",
+    "string": "兽人长矛-电震",
     "status": "TranslationComplete",
     "form_id": "070000A0|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -79039,7 +79039,7 @@
   },
   {
     "original": "Elven Spear of Consuming",
-    "string": "精灵长矛-吞噬",
+    "string": "精灵长矛-摄取",
     "status": "TranslationComplete",
     "form_id": "070000AB|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -79102,7 +79102,7 @@
   },
   {
     "original": "Elven Spear of Harvesting",
-    "string": "精灵长矛-收割",
+    "string": "精灵长矛-收获",
     "status": "TranslationComplete",
     "form_id": "070000B2|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -79183,7 +79183,7 @@
   },
   {
     "original": "Elven Spear of Dread",
-    "string": "精灵长矛-恐惧",
+    "string": "精灵长矛-恐怖",
     "status": "TranslationComplete",
     "form_id": "070000BB|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -79291,7 +79291,7 @@
   },
   {
     "original": "Elven Spear of Shocks",
-    "string": "精灵长矛-闪电",
+    "string": "精灵长矛-电震",
     "status": "TranslationComplete",
     "form_id": "070000C7|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -79363,7 +79363,7 @@
   },
   {
     "original": "Elven Spear of Lethargy",
-    "string": "精灵长矛-倦怠",
+    "string": "精灵长矛-无力",
     "status": "TranslationComplete",
     "form_id": "070000CF|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -79399,7 +79399,7 @@
   },
   {
     "original": "Glass Spear of Consuming",
-    "string": "玻璃长矛-吞噬",
+    "string": "玻璃长矛-摄取",
     "status": "TranslationComplete",
     "form_id": "070000D3|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -79462,7 +79462,7 @@
   },
   {
     "original": "Glass Spear of Harvesting",
-    "string": "玻璃长矛-收割",
+    "string": "玻璃长矛-收获",
     "status": "TranslationComplete",
     "form_id": "070000DA|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -79543,7 +79543,7 @@
   },
   {
     "original": "Glass Spear of Dread",
-    "string": "玻璃长矛-恐惧",
+    "string": "玻璃长矛-恐怖",
     "status": "TranslationComplete",
     "form_id": "070000E3|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -79651,7 +79651,7 @@
   },
   {
     "original": "Glass Spear of Shocks",
-    "string": "玻璃长矛-闪电",
+    "string": "玻璃长矛-电震",
     "status": "TranslationComplete",
     "form_id": "070000EF|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -79723,7 +79723,7 @@
   },
   {
     "original": "Glass Spear of Lethargy",
-    "string": "玻璃长矛-倦怠",
+    "string": "玻璃长矛-无力",
     "status": "TranslationComplete",
     "form_id": "070000F7|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -79759,7 +79759,7 @@
   },
   {
     "original": "Nordic Spear of Consuming",
-    "string": "诺德长矛-吞噬",
+    "string": "诺德长矛-摄取",
     "status": "TranslationComplete",
     "form_id": "070000FB|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -79822,7 +79822,7 @@
   },
   {
     "original": "Nordic Spear of Harvesting",
-    "string": "诺德长矛-收割",
+    "string": "诺德长矛-收获",
     "status": "TranslationComplete",
     "form_id": "07000102|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -79903,7 +79903,7 @@
   },
   {
     "original": "Nordic Spear of Dread",
-    "string": "诺德长矛-恐惧",
+    "string": "诺德长矛-恐怖",
     "status": "TranslationComplete",
     "form_id": "0700010B|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -80011,7 +80011,7 @@
   },
   {
     "original": "Nordic Spear of Shocks",
-    "string": "诺德长矛-闪电",
+    "string": "诺德长矛-电震",
     "status": "TranslationComplete",
     "form_id": "07000117|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -80083,7 +80083,7 @@
   },
   {
     "original": "Nordic Spear of Lethargy",
-    "string": "诺德长矛-倦怠",
+    "string": "诺德长矛-无力",
     "status": "TranslationComplete",
     "form_id": "0700011F|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -80173,7 +80173,7 @@
   },
   {
     "original": "Daedric Spear of Harvesting",
-    "string": "迪德拉长矛-收割",
+    "string": "迪德拉长矛-收获",
     "status": "TranslationComplete",
     "form_id": "07000129|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -80191,7 +80191,7 @@
   },
   {
     "original": "Daedric Spear of Subsuming",
-    "string": "迪德拉长矛-吞噬",
+    "string": "迪德拉长矛-集纳",
     "status": "TranslationComplete",
     "form_id": "0700012B|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -80263,7 +80263,7 @@
   },
   {
     "original": "Daedric Spear of Dread",
-    "string": "迪德拉长矛-恐惧",
+    "string": "迪德拉长矛-恐怖",
     "status": "TranslationComplete",
     "form_id": "07000133|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -80434,7 +80434,7 @@
   },
   {
     "original": "Daedric Spear of Damnation",
-    "string": "迪德拉长矛-诅咒",
+    "string": "迪德拉长矛-天谴",
     "status": "TranslationComplete",
     "form_id": "07000146|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -80452,7 +80452,7 @@
   },
   {
     "original": "Daedric Spear of Lethargy",
-    "string": "迪德拉长矛-倦怠",
+    "string": "迪德拉长矛-无力",
     "status": "TranslationComplete",
     "form_id": "07000148|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -80461,7 +80461,7 @@
   },
   {
     "original": "Daedric Spear of Exhaustion",
-    "string": "迪德拉长矛-疲劳",
+    "string": "迪德拉长矛-疲竭",
     "status": "TranslationComplete",
     "form_id": "07000149|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -80551,7 +80551,7 @@
   },
   {
     "original": "Ebony Spear of Harvesting",
-    "string": "黑檀长矛-收割",
+    "string": "黑檀长矛-收获",
     "status": "TranslationComplete",
     "form_id": "07000153|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -80569,7 +80569,7 @@
   },
   {
     "original": "Ebony Spear of Subsuming",
-    "string": "黑檀长矛-吞噬",
+    "string": "黑檀长矛-集纳",
     "status": "TranslationComplete",
     "form_id": "07000155|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -80641,7 +80641,7 @@
   },
   {
     "original": "Ebony Spear of Dread",
-    "string": "黑檀长矛-恐惧",
+    "string": "黑檀长矛-恐怖",
     "status": "TranslationComplete",
     "form_id": "0700015D|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -80812,7 +80812,7 @@
   },
   {
     "original": "Ebony Spear of Damnation",
-    "string": "黑檀长矛-诅咒",
+    "string": "黑檀长矛-天谴",
     "status": "TranslationComplete",
     "form_id": "07000170|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -80830,7 +80830,7 @@
   },
   {
     "original": "Ebony Spear of Lethargy",
-    "string": "黑檀长矛-倦怠",
+    "string": "黑檀长矛-无力",
     "status": "TranslationComplete",
     "form_id": "07000172|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -80839,7 +80839,7 @@
   },
   {
     "original": "Ebony Spear of Exhaustion",
-    "string": "黑檀长矛-疲劳",
+    "string": "黑檀长矛-疲竭",
     "status": "TranslationComplete",
     "form_id": "07000173|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -80929,7 +80929,7 @@
   },
   {
     "original": "Stalhrim Spear of Harvesting",
-    "string": "魔冰长矛-收割",
+    "string": "魔冰长矛-收获",
     "status": "TranslationComplete",
     "form_id": "0700017D|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -80947,7 +80947,7 @@
   },
   {
     "original": "Stalhrim Spear of Subsuming",
-    "string": "魔冰长矛-吞噬",
+    "string": "魔冰长矛-集纳",
     "status": "TranslationComplete",
     "form_id": "0700017F|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -81019,7 +81019,7 @@
   },
   {
     "original": "Stalhrim Spear of Dread",
-    "string": "魔冰长矛-恐惧",
+    "string": "魔冰长矛-恐怖",
     "status": "TranslationComplete",
     "form_id": "07000187|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -81190,7 +81190,7 @@
   },
   {
     "original": "Stalhrim Spear of Damnation",
-    "string": "魔冰长矛-诅咒",
+    "string": "魔冰长矛-天谴",
     "status": "TranslationComplete",
     "form_id": "0700019A|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -81208,7 +81208,7 @@
   },
   {
     "original": "Stalhrim Spear of Lethargy",
-    "string": "魔冰长矛-倦怠",
+    "string": "魔冰长矛-无力",
     "status": "TranslationComplete",
     "form_id": "0700019C|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -81217,7 +81217,7 @@
   },
   {
     "original": "Stalhrim Spear of Exhaustion",
-    "string": "魔冰长矛-疲劳",
+    "string": "魔冰长矛-疲竭",
     "status": "TranslationComplete",
     "form_id": "0700019D|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -81271,7 +81271,7 @@
   },
   {
     "original": "Dwarven Spear of Consuming",
-    "string": "矮人长矛-吞噬",
+    "string": "矮人长矛-摄取",
     "status": "TranslationComplete",
     "form_id": "070001B4|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -81298,7 +81298,7 @@
   },
   {
     "original": "Orcish Spear of Consuming",
-    "string": "兽人长矛-吞噬",
+    "string": "兽人长矛-摄取",
     "status": "TranslationComplete",
     "form_id": "070001B7|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -81316,7 +81316,7 @@
   },
   {
     "original": "Imperial Spear of Sapping",
-    "string": "帝国长矛-汲取",
+    "string": "帝国长矛-蚀能",
     "status": "TranslationComplete",
     "form_id": "070001B9|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -81343,7 +81343,7 @@
   },
   {
     "original": "Iron Spear of Sapping",
-    "string": "铁制长矛-汲取",
+    "string": "铁制长矛-蚀能",
     "status": "TranslationComplete",
     "form_id": "070001BC|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -81370,7 +81370,7 @@
   },
   {
     "original": "Steel Spear of Sapping",
-    "string": "钢制长矛-汲取",
+    "string": "钢制长矛-蚀能",
     "status": "TranslationComplete",
     "form_id": "070001BF|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -81541,7 +81541,7 @@
   },
   {
     "original": "Skyforge Steel Spear",
-    "string": "天空锻炉钢制长矛",
+    "string": "天空熔炉钢制长矛",
     "status": "TranslationComplete",
     "form_id": "07000822|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -81694,7 +81694,7 @@
   },
   {
     "original": "Masterwork Skyforge Steel Spear",
-    "string": "大师级天空锻炉钢制长矛",
+    "string": "大师级天空熔炉钢制长矛",
     "status": "TranslationComplete",
     "form_id": "0700098D|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
