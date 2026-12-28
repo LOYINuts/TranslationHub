@@ -1261,7 +1261,7 @@
   },
   {
     "original": "Teleport to a personal pocket dimension containing a bed, chests, bookshelves, and all crafting stations.",
-    "string": "传送到一个私人口袋空间，其中有床、宝箱、书架和所有制作台。",
+    "string": "传送到一个私人口袋空间，其中有床、宝箱、书架和所有工作台。",
     "status": "TranslationComplete",
     "form_id": "050FE927|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -4978,7 +4978,7 @@
   },
   {
     "original": "Create Workbench Ab FX",
-    "string": "创造制作台能力特效",
+    "string": "创造工作台能力特效",
     "status": "TranslationComplete",
     "form_id": "053D4FEC|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -4987,7 +4987,7 @@
   },
   {
     "original": "Create Workbench Anvil Ab",
-    "string": "创造制作台铁砧能力",
+    "string": "创造工作台铁砧能力",
     "status": "TranslationComplete",
     "form_id": "053D4FED|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -4996,7 +4996,7 @@
   },
   {
     "original": "Create Workbench Timer",
-    "string": "创造制作台计时器",
+    "string": "创造工作台计时器",
     "status": "TranslationComplete",
     "form_id": "053D4FF0|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -5005,7 +5005,7 @@
   },
   {
     "original": "Create Workbench",
-    "string": "创造制作台",
+    "string": "创造工作台",
     "status": "TranslationComplete",
     "form_id": "053D4FF7|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -5014,7 +5014,7 @@
   },
   {
     "original": "Materialize a facsimile of a crafting workbench of your choice at the target location for <dur> seconds.\n",
-    "string": "在目标位置具现一张你选择的制作台复制品，持续<dur>秒。\n",
+    "string": "在目标位置具现一张你选择的工作台复制品，持续<dur>秒。\n",
     "status": "TranslationComplete",
     "form_id": "053D4FF7|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -5023,7 +5023,7 @@
   },
   {
     "original": "Create Workbench Cookingpot Ab",
-    "string": "创造制作台烹饪器具能力",
+    "string": "创造工作台烹饪锅能力",
     "status": "TranslationComplete",
     "form_id": "053D5005|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -5086,7 +5086,7 @@
   },
   {
     "original": "Create Workbench Ab",
-    "string": "创造制作台能力",
+    "string": "创造工作台能力",
     "status": "TranslationComplete",
     "form_id": "053F8737|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -5095,7 +5095,7 @@
   },
   {
     "original": "Create Workbench Tanning Rack Ab",
-    "string": "创造制作台制皮架能力",
+    "string": "创造工作台制革架能力",
     "status": "TranslationComplete",
     "form_id": "05402945|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -6166,7 +6166,7 @@
   },
   {
     "original": "Create Workbench Tanningl Ab",
-    "string": "创造制作台制皮架能力",
+    "string": "创造工作台制革架能力",
     "status": "TranslationComplete",
     "form_id": "05402946|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -8245,7 +8245,7 @@
   },
   {
     "original": "Create Workbench Anvil Ab",
-    "string": "创造制作台铁砧能力",
+    "string": "创造工作台铁砧能力",
     "status": "TranslationComplete",
     "form_id": "053D4FEF|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -8254,7 +8254,7 @@
   },
   {
     "original": "Create Workbench Timer",
-    "string": "创造制作台计时器",
+    "string": "创造工作台计时器",
     "status": "TranslationComplete",
     "form_id": "053D4FF2|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -8263,7 +8263,7 @@
   },
   {
     "original": "Create Workbench",
-    "string": "创造制作台",
+    "string": "创造工作台",
     "status": "TranslationComplete",
     "form_id": "053D4FFC|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -8272,7 +8272,7 @@
   },
   {
     "original": "Create Workbench Cookingpot Ab",
-    "string": "创造制作台烹饪器具能力",
+    "string": "创造工作台烹饪锅能力",
     "status": "TranslationComplete",
     "form_id": "053D5007|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -8308,7 +8308,7 @@
   },
   {
     "original": "Create Workbench Ab",
-    "string": "创造制作台能力",
+    "string": "创造工作台能力",
     "status": "TranslationComplete",
     "form_id": "053F8738|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -9550,7 +9550,7 @@
   },
   {
     "original": "Cooking Pot",
-    "string": "烹饪器具",
+    "string": "烹饪锅",
     "status": "TranslationComplete",
     "form_id": "053D5003|LostGrimoire.esp",
     "type": "ARMO FULL",
@@ -9568,7 +9568,7 @@
   },
   {
     "original": "Tanning Rack",
-    "string": "制皮架",
+    "string": "制革架",
     "status": "TranslationComplete",
     "form_id": "05402944|LostGrimoire.esp",
     "type": "ARMO FULL",
@@ -11809,7 +11809,7 @@
   },
   {
     "original": "Cooking Pot",
-    "string": "烹饪器具",
+    "string": "烹饪锅",
     "status": "TranslationComplete",
     "form_id": "053D5006|LostGrimoire.esp",
     "type": "FURN FULL",
@@ -11818,7 +11818,7 @@
   },
   {
     "original": "Workbench",
-    "string": "制作台",
+    "string": "工作台",
     "status": "TranslationComplete",
     "form_id": "053F8733|LostGrimoire.esp",
     "type": "FURN FULL",
@@ -11827,7 +11827,7 @@
   },
   {
     "original": "Tanning Rack",
-    "string": "制皮架",
+    "string": "制革架",
     "status": "TranslationComplete",
     "form_id": "05402942|LostGrimoire.esp",
     "type": "FURN FULL",
@@ -13276,7 +13276,7 @@
   },
   {
     "original": "Choose a crafting workbench to replicate:",
-    "string": "选择要复制的制作台：",
+    "string": "选择要复制的工作台：",
     "status": "TranslationComplete",
     "form_id": "053D4FFA|LostGrimoire.esp",
     "type": "MESG DESC",
@@ -13330,7 +13330,7 @@
   },
   {
     "original": "Choose a crafting workbench to replicate:",
-    "string": "选择要复制的制作台：",
+    "string": "选择要复制的工作台：",
     "status": "TranslationComplete",
     "form_id": "053D4FFB|LostGrimoire.esp",
     "type": "MESG DESC",
@@ -13348,7 +13348,7 @@
   },
   {
     "original": "Cooking Pot",
-    "string": "烹饪器具",
+    "string": "烹饪锅",
     "status": "TranslationComplete",
     "form_id": "053D4FFB|LostGrimoire.esp",
     "type": "MESG ITXT",
@@ -13438,7 +13438,7 @@
   },
   {
     "original": "Choose a crafting workbench to replicate:",
-    "string": "选择要复制的制作台：",
+    "string": "选择要复制的工作台：",
     "status": "TranslationComplete",
     "form_id": "053D4FF9|LostGrimoire.esp",
     "type": "MESG DESC",
@@ -13465,7 +13465,7 @@
   },
   {
     "original": "Armor Workbench",
-    "string": "护甲制作台",
+    "string": "护甲工作台",
     "status": "TranslationComplete",
     "form_id": "053D4FF9|LostGrimoire.esp",
     "type": "MESG ITXT",
@@ -13483,7 +13483,7 @@
   },
   {
     "original": "Tanning Rack",
-    "string": "制皮架",
+    "string": "制革架",
     "status": "TranslationComplete",
     "form_id": "053D4FF9|LostGrimoire.esp",
     "type": "MESG ITXT",
