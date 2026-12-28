@@ -27145,7 +27145,7 @@
   },
   {
     "original": "Scroll of Glamour",
-    "string": "魅惑卷轴",
+    "string": "伪装术卷轴",
     "status": "TranslationComplete",
     "form_id": "053514BA|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -35533,7 +35533,7 @@
   },
   {
     "original": "Memorize: Scroll of Glamour",
-    "string": "记忆：魅惑卷轴",
+    "string": "记忆：伪装术卷轴",
     "status": "TranslationComplete",
     "form_id": "0625021E|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -55423,7 +55423,7 @@
   },
   {
     "original": "Allies affected by Courage spells rapidly regenerate Health during combat. Calm and Enthrall spells last twice as long.",
-    "string": "受勇气法术影响的盟友在战斗中快速恢复生命。安抚和魅惑法术持续时间翻倍。",
+    "string": "受勇气法术影响的盟友在战斗中快速恢复生命。安抚和奴役法术持续时间翻倍。",
     "status": "TranslationComplete",
     "form_id": "062FCB6E|PathsOfEmpyrean.esp",
     "type": "PERK DESC",

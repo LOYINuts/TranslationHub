@@ -1225,7 +1225,7 @@
   },
   {
     "original": "A wave of kinetic force that deals <mag> points of pure damage and can stagger the target.",
-    "string": "一道动能冲击波造成<mag>点纯粹伤害，并可使目标失衡。",
+    "string": "一道力波造成<mag>点纯粹伤害，并可使目标失衡。",
     "status": "TranslationComplete",
     "form_id": "050F97C3|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -3736,7 +3736,7 @@
   },
   {
     "original": "Leave your body for <dur> seconds, becoming an invisible and undetectable spirit. When the effect ends, you will return to your body. (Cannot interact with the world in spirit form)\n",
-    "string": "离开你的身体<dur>秒，化为隐形且无法被察觉的灵魂。效果结束时你将返回身体。（灵魂形态下无法与世界互动）\n",
+    "string": "离开你的身体<dur>秒，化为隐形且无法被察觉的灵体。效果结束时你将返回身体。（灵体形态下无法与世界互动）\n",
     "status": "TranslationComplete",
     "form_id": "0530034A|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -4438,7 +4438,7 @@
   },
   {
     "original": "Glamour",
-    "string": "魅惑",
+    "string": "伪装术",
     "status": "TranslationComplete",
     "form_id": "0534C3A9|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -4456,7 +4456,7 @@
   },
   {
     "original": "Glamour - Disguise",
-    "string": "魅惑 - 伪装",
+    "string": "伪装术 - 伪装",
     "status": "TranslationComplete",
     "form_id": "0534C3B4|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -4771,7 +4771,7 @@
   },
   {
     "original": "A wave of kinetic force that deals <mag> points of pure damage and can stagger the target.",
-    "string": "一道动能冲击波造成<mag>点纯粹伤害，并可使目标失衡。",
+    "string": "一道力波造成<mag>点纯粹伤害，并可使目标失衡。",
     "status": "TranslationComplete",
     "form_id": "0538E144|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -4933,7 +4933,7 @@
   },
   {
     "original": "Glamour - Catch Hit",
-    "string": "魅惑 - 命中捕捉",
+    "string": "伪装术 - 命中捕捉",
     "status": "TranslationComplete",
     "form_id": "053CADD3|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -4942,7 +4942,7 @@
   },
   {
     "original": "Glamour Ally Check Cooldown",
-    "string": "魅惑 - 盟友检查冷却",
+    "string": "伪装术 - 盟友检查冷却",
     "status": "TranslationComplete",
     "form_id": "053CADD8|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -4951,7 +4951,7 @@
   },
   {
     "original": "Glamour - Ally Killed",
-    "string": "魅惑 - 盟友被杀",
+    "string": "伪装术 - 盟友被杀",
     "status": "TranslationComplete",
     "form_id": "053CADDD|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -7804,7 +7804,7 @@
   },
   {
     "original": "Glamour",
-    "string": "魅惑",
+    "string": "伪装术",
     "status": "TranslationComplete",
     "form_id": "0534C3AE|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -7813,7 +7813,7 @@
   },
   {
     "original": "Glamour",
-    "string": "魅惑",
+    "string": "伪装术",
     "status": "TranslationComplete",
     "form_id": "0534C3B6|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -8209,7 +8209,7 @@
   },
   {
     "original": "Glamour Ally Check Cooldown",
-    "string": "魅惑 - 盟友检查冷却",
+    "string": "伪装术 - 盟友检查冷却",
     "status": "TranslationComplete",
     "form_id": "053CADD9|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -8218,7 +8218,7 @@
   },
   {
     "original": "Glamour AOE",
-    "string": "魅惑范围",
+    "string": "伪装术范围",
     "status": "TranslationComplete",
     "form_id": "053CADDA|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -8227,7 +8227,7 @@
   },
   {
     "original": "Glamour Ally Killed AOE",
-    "string": "魅惑 - 盟友被杀范围",
+    "string": "伪装术 - 盟友被杀范围",
     "status": "TranslationComplete",
     "form_id": "053CADDE|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -9154,7 +9154,7 @@
   },
   {
     "original": "Scroll of Glamour",
-    "string": "魅惑卷轴",
+    "string": "伪装术卷轴",
     "status": "TranslationComplete",
     "form_id": "053514BA|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -9739,7 +9739,7 @@
   },
   {
     "original": "Spell Tome: Glamour",
-    "string": "法术书：魅惑",
+    "string": "法术书：伪装术",
     "status": "TranslationComplete",
     "form_id": "0534C3B7|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -9748,7 +9748,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nGlamour",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n魅惑",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n伪装术",
     "status": "TranslationComplete",
     "form_id": "0534C3B7|LostGrimoire.esp",
     "type": "BOOK DESC",
@@ -12304,7 +12304,7 @@
   },
   {
     "original": "Staff of Silencing",
-    "string": "沉默术法杖",
+    "string": "沉默法杖",
     "status": "TranslationComplete",
     "form_id": "0530547A|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -13006,7 +13006,7 @@
   },
   {
     "original": "Glamour Manager",
-    "string": "魅惑管理器",
+    "string": "伪装术管理器",
     "status": "TranslationComplete",
     "form_id": "0534C3B3|LostGrimoire.esp",
     "type": "QUST FULL",
@@ -13267,7 +13267,7 @@
   },
   {
     "original": "Glamour failed, this target has no allies...",
-    "string": "魅惑失败，该目标没有盟友……",
+    "string": "伪装术失败，该目标没有盟友……",
     "status": "TranslationComplete",
     "form_id": "0534C3AD|LostGrimoire.esp",
     "type": "MESG DESC",
@@ -14032,7 +14032,7 @@
   },
   {
     "original": "Your Glamour has broken!",
-    "string": "你的魅惑已破除！",
+    "string": "你的伪装术已破除！",
     "status": "TranslationComplete",
     "form_id": "053CADE0|LostGrimoire.esp",
     "type": "MESG DESC",
@@ -16552,7 +16552,7 @@
   },
   {
     "original": "Daedric Staff of Silencing",
-    "string": "沉默术法杖-迪德拉",
+    "string": "沉默法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "07000102|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16561,7 +16561,7 @@
   },
   {
     "original": "Dreugh Staff of Silencing",
-    "string": "沉默术法杖-蟹灵",
+    "string": "沉默法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "07000103|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16570,7 +16570,7 @@
   },
   {
     "original": "Ebony Staff of Silencing",
-    "string": "沉默术法杖-黑檀",
+    "string": "沉默法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "07000104|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16579,7 +16579,7 @@
   },
   {
     "original": "Glass Staff of Silencing",
-    "string": "沉默术法杖-玻璃",
+    "string": "沉默法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "07000105|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16588,7 +16588,7 @@
   },
   {
     "original": "Silver Staff of Silencing",
-    "string": "沉默术法杖-银制",
+    "string": "沉默法杖-银制",
     "status": "TranslationComplete",
     "form_id": "07000106|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16597,7 +16597,7 @@
   },
   {
     "original": "Steel Staff of Silencing",
-    "string": "沉默术法杖-钢制",
+    "string": "沉默法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "07000107|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16606,7 +16606,7 @@
   },
   {
     "original": "Wooden Staff of Silencing",
-    "string": "沉默术法杖-木制",
+    "string": "沉默法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000108|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16615,7 +16615,7 @@
   },
   {
     "original": "Wooden Staff of Silencing",
-    "string": "沉默术法杖-木制",
+    "string": "沉默法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000109|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
