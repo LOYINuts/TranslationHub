@@ -136,7 +136,7 @@
   },
   {
     "original": "Winged Twilight",
-    "string": "曙暮翼魔",
+    "string": "暮光翼魔",
     "status": "TranslationComplete",
     "form_id": "050617C7|LostGrimoire.esp",
     "type": "RACE FULL",
@@ -604,7 +604,7 @@
   },
   {
     "original": "Conjure Winged Twilight",
-    "string": "召唤曙暮翼魔",
+    "string": "召唤暮光翼魔",
     "status": "TranslationComplete",
     "form_id": "050617EC|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -613,7 +613,7 @@
   },
   {
     "original": "Summons a Winged Twilight for <dur> seconds that wields storm magic and attacks with a powerful shriek. Summons help from her sisters when injured.",
-    "string": "召唤一只曙暮翼魔，持续 <dur> 秒，它使用风暴魔法并用强力尖啸攻击。受伤时会召唤姐妹协助。",
+    "string": "召唤一只暮光翼魔，持续 <dur> 秒，它使用风暴魔法并用强力尖啸攻击。受伤时会召唤姐妹协助。",
     "status": "TranslationComplete",
     "form_id": "050617EC|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -658,7 +658,7 @@
   },
   {
     "original": "Bestow Gift",
-    "string": "赐予礼物",
+    "string": "赐予恩惠",
     "status": "TranslationComplete",
     "form_id": "0507AD10|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -703,7 +703,7 @@
   },
   {
     "original": "Transform into a horse for <dur> seconds. While transformed, you can sprint like the wind and jump over obstacles. (Use voice power to revert)",
-    "string": "变身为马，持续 <dur> 秒。变身期间，你可以如风般冲刺并跃过障碍。（使用能力以恢复原形）",
+    "string": "变形为马，持续 <dur> 秒。变形期间，你可以如风般冲刺并跃过障碍。（使用能力以恢复原形）",
     "status": "TranslationComplete",
     "form_id": "0507FE43|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -739,7 +739,7 @@
   },
   {
     "original": "Transform into a fox for <dur> seconds. While transformed, you are hard to detect and most creatures and people will ignore you. (Use voice power to revert)",
-    "string": "变身为狐狸，持续 <dur> 秒。变身期间，你难以被发现，大多数生物和人物会忽略你。（使用能力以恢复原形）",
+    "string": "变形为狐狸，持续 <dur> 秒。变形期间，你难以被发现，大多数生物和人物会忽略你。（使用能力以恢复原形）",
     "status": "TranslationComplete",
     "form_id": "05084F5A|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -766,7 +766,7 @@
   },
   {
     "original": "Transform into a bristleback for <dur> seconds. While transformed, your have extra armor and can lunge to knock down enemies. (Use voice power to revert)",
-    "string": "变身为鬃背兽，持续 <dur> 秒。变身期间，你获得额外护甲，并能猛冲撞倒敌人。（使用能力以恢复原形）",
+    "string": "变形为鬃背兽，持续 <dur> 秒。变形期间，你获得额外护甲，并能猛冲撞倒敌人。（使用能力以恢复原形）",
     "status": "TranslationComplete",
     "form_id": "05084F75|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -1135,7 +1135,7 @@
   },
   {
     "original": "Unbound Atronach",
-    "string": "无束侍灵",
+    "string": "失控侍灵",
     "status": "TranslationComplete",
     "form_id": "050E5375|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -1198,7 +1198,7 @@
   },
   {
     "original": "Supercharge Minion",
-    "string": "强化充能仆从",
+    "string": "仆从超载",
     "status": "TranslationComplete",
     "form_id": "050EF5AE|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -1270,7 +1270,7 @@
   },
   {
     "original": "Energize",
-    "string": "充能",
+    "string": "充盈精力",
     "status": "TranslationComplete",
     "form_id": "05108B31|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -1333,7 +1333,7 @@
   },
   {
     "original": "Extract Ore",
-    "string": "开采矿石",
+    "string": "提取矿石",
     "status": "TranslationComplete",
     "form_id": "05117E86|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -1423,7 +1423,7 @@
   },
   {
     "original": "Earthquake",
-    "string": "地震术",
+    "string": "地震",
     "status": "TranslationComplete",
     "form_id": "051364E0|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -1486,7 +1486,7 @@
   },
   {
     "original": "Dread Cocoon",
-    "string": "骇人虫茧",
+    "string": "恐惧虫茧",
     "status": "TranslationComplete",
     "form_id": "0514A91A|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -1540,7 +1540,7 @@
   },
   {
     "original": "Dread Cocoon",
-    "string": "骇人虫茧",
+    "string": "恐惧虫茧",
     "status": "TranslationComplete",
     "form_id": "0514A92A|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -1639,7 +1639,7 @@
   },
   {
     "original": "Split Lifeforce",
-    "string": "分裂生命力",
+    "string": "生命分流",
     "status": "TranslationComplete",
     "form_id": "05154B6B|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -1657,7 +1657,7 @@
   },
   {
     "original": "Exchange Lifeforce",
-    "string": "交换生命力",
+    "string": "生命交换",
     "status": "TranslationComplete",
     "form_id": "05154B76|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -1882,7 +1882,7 @@
   },
   {
     "original": "Wild Growth",
-    "string": "疯狂生长",
+    "string": "野蛮生长",
     "status": "TranslationComplete",
     "form_id": "0517F267|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -1918,7 +1918,7 @@
   },
   {
     "original": "Horrid Affliction",
-    "string": "恐怖折磨",
+    "string": "恶疾缠身",
     "status": "TranslationComplete",
     "form_id": "0519D8F1|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -1963,7 +1963,7 @@
   },
   {
     "original": "Horrid Affliction",
-    "string": "恐怖折磨",
+    "string": "恶疾缠身",
     "status": "TranslationComplete",
     "form_id": "051A2A18|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2044,7 +2044,7 @@
   },
   {
     "original": "Toxic Cloud",
-    "string": "毒性云雾",
+    "string": "毒云",
     "status": "TranslationComplete",
     "form_id": "051B6E77|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2386,7 +2386,7 @@
   },
   {
     "original": "Flameheart",
-    "string": "炎心",
+    "string": "焰心",
     "status": "TranslationComplete",
     "form_id": "05202EA1|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2422,7 +2422,7 @@
   },
   {
     "original": "Flameheart Ab",
-    "string": "炎心能力",
+    "string": "焰心能力",
     "status": "TranslationComplete",
     "form_id": "05202EA7|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -3133,7 +3133,7 @@
   },
   {
     "original": "Transform into a snow bear for <dur> seconds. While transformed, you have extra armor and frost resistance, and can roar to frighten enemies. (Use voice power to revert)",
-    "string": "变身为雪熊，持续 <dur> 秒。变身期间，你获得额外护甲和寒霜抗性，并能咆哮吓退敌人。（使用能力以恢复原形）",
+    "string": "变形为雪熊，持续 <dur> 秒。变形期间，你获得额外护甲和寒霜抗性，并能咆哮吓退敌人。（使用能力以恢复原形）",
     "status": "TranslationComplete",
     "form_id": "0527C7DE|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -3169,7 +3169,7 @@
   },
   {
     "original": "Transform into a sabrecat for <dur> seconds. While transformed, your claws shred armor and cause bleeding. (Use voice power to revert)",
-    "string": "变身为剑齿虎，持续 <dur> 秒。变身期间，你的利爪会撕裂护甲并造成流血。（使用能力以恢复原形）",
+    "string": "变形为剑齿虎，持续 <dur> 秒。变形期间，你的利爪会撕裂护甲并造成流血。（使用能力以恢复原形）",
     "status": "TranslationComplete",
     "form_id": "052A5008|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -3187,7 +3187,7 @@
   },
   {
     "original": "Transform into a wolf for <dur> seconds. While transformed, you can howl to summon nearby wolves to your aid. (Use voice power to revert)",
-    "string": "变身为狼，持续 <dur> 秒。变身期间，你可以嗥叫召唤附近的狼来协助你。（使用能力以恢复原形）",
+    "string": "变形为狼，持续 <dur> 秒。变形期间，你可以嗥叫召唤附近的狼来协助你。（使用能力以恢复原形）",
     "status": "TranslationComplete",
     "form_id": "052AA113|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -3277,7 +3277,7 @@
   },
   {
     "original": "Switcheroo",
-    "string": "调换",
+    "string": "移形换位",
     "status": "TranslationComplete",
     "form_id": "052B944F|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -3349,7 +3349,7 @@
   },
   {
     "original": "Icy Veil",
-    "string": "寒冰面纱",
+    "string": "寒冰之幕",
     "status": "TranslationComplete",
     "form_id": "052C876D|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -3637,7 +3637,7 @@
   },
   {
     "original": "Phantom Rabbit",
-    "string": "幻影兔子",
+    "string": "幻影兔",
     "status": "TranslationComplete",
     "form_id": "052F6105|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -3646,7 +3646,7 @@
   },
   {
     "original": "Create a phantom rabbit at the target location for <dur> seconds that will distract enemies and lead them in a random direction. Phantoms do no damage and cannot be harmed.\n",
-    "string": "在目标位置创造一个幻影兔子，持续 <dur> 秒，会分散敌人注意力并引向随机方向。幻影不造成伤害且无法被伤害。\n",
+    "string": "在目标位置创造一个幻影兔，持续 <dur> 秒，会分散敌人注意力并引向随机方向。幻影不造成伤害且无法被伤害。\n",
     "status": "TranslationComplete",
     "form_id": "052F6105|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -3727,7 +3727,7 @@
   },
   {
     "original": "Astral Projection",
-    "string": "星界投影",
+    "string": "星体投射",
     "status": "TranslationComplete",
     "form_id": "0530034A|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -3808,7 +3808,7 @@
   },
   {
     "original": "Silence",
-    "string": "沉默",
+    "string": "沉默术",
     "status": "TranslationComplete",
     "form_id": "05305467|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -3826,7 +3826,7 @@
   },
   {
     "original": "Silence",
-    "string": "沉默",
+    "string": "沉默术",
     "status": "TranslationComplete",
     "form_id": "0530546A|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -4438,7 +4438,7 @@
   },
   {
     "original": "Glamour",
-    "string": "魅影",
+    "string": "魅惑",
     "status": "TranslationComplete",
     "form_id": "0534C3A9|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -4456,7 +4456,7 @@
   },
   {
     "original": "Glamour - Disguise",
-    "string": "魅影 - 伪装",
+    "string": "魅惑 - 伪装",
     "status": "TranslationComplete",
     "form_id": "0534C3B4|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -4654,7 +4654,7 @@
   },
   {
     "original": "Horrid Affliction",
-    "string": "恐怖折磨",
+    "string": "恶疾缠身",
     "status": "TranslationComplete",
     "form_id": "0538E12A|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -4690,7 +4690,7 @@
   },
   {
     "original": "Icy Veil",
-    "string": "寒冰面纱",
+    "string": "寒冰之幕",
     "status": "TranslationComplete",
     "form_id": "0538E132|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -4915,7 +4915,7 @@
   },
   {
     "original": "Supercharge Minion",
-    "string": "强化充能仆从",
+    "string": "仆从超载",
     "status": "TranslationComplete",
     "form_id": "0548638D|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -4933,7 +4933,7 @@
   },
   {
     "original": "Glamour - Catch Hit",
-    "string": "魅影 - 命中捕捉",
+    "string": "魅惑 - 命中捕捉",
     "status": "TranslationComplete",
     "form_id": "053CADD3|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -4942,7 +4942,7 @@
   },
   {
     "original": "Glamour Ally Check Cooldown",
-    "string": "魅影 - 盟友检查冷却",
+    "string": "魅惑 - 盟友检查冷却",
     "status": "TranslationComplete",
     "form_id": "053CADD8|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -4951,7 +4951,7 @@
   },
   {
     "original": "Glamour - Ally Killed",
-    "string": "魅影 - 盟友被杀",
+    "string": "魅惑 - 盟友被杀",
     "status": "TranslationComplete",
     "form_id": "053CADDD|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -4960,7 +4960,7 @@
   },
   {
     "original": "Earthquake - Place Recaster",
-    "string": "地震术 - 放置重施者",
+    "string": "地震 - 放置重施者",
     "status": "TranslationComplete",
     "form_id": "053CADE3|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -4969,7 +4969,7 @@
   },
   {
     "original": "Earthquake",
-    "string": "地震术",
+    "string": "地震",
     "status": "TranslationComplete",
     "form_id": "053CADE4|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -5383,7 +5383,7 @@
   },
   {
     "original": "Unbound Atronach",
-    "string": "无束侍灵",
+    "string": "失控侍灵",
     "status": "TranslationComplete",
     "form_id": "050E5384|LostGrimoire.esp",
     "type": "ENCH FULL",
@@ -5392,7 +5392,7 @@
   },
   {
     "original": "Supercharge Minion",
-    "string": "强化充能仆从",
+    "string": "仆从超载",
     "status": "TranslationComplete",
     "form_id": "050EA499|LostGrimoire.esp",
     "type": "ENCH FULL",
@@ -5428,7 +5428,7 @@
   },
   {
     "original": "Extract Ore",
-    "string": "开采矿石",
+    "string": "提取矿石",
     "status": "TranslationComplete",
     "form_id": "0511CF91|LostGrimoire.esp",
     "type": "ENCH FULL",
@@ -5491,7 +5491,7 @@
   },
   {
     "original": "Split Lifeforce",
-    "string": "分裂生命力",
+    "string": "生命分流",
     "status": "TranslationComplete",
     "form_id": "05154B71|LostGrimoire.esp",
     "type": "ENCH FULL",
@@ -5500,7 +5500,7 @@
   },
   {
     "original": "Exchange Lifeforce",
-    "string": "交换生命力",
+    "string": "生命交换",
     "status": "TranslationComplete",
     "form_id": "05154B7C|LostGrimoire.esp",
     "type": "ENCH FULL",
@@ -5518,7 +5518,7 @@
   },
   {
     "original": "Wild Growth",
-    "string": "疯狂生长",
+    "string": "野蛮生长",
     "status": "TranslationComplete",
     "form_id": "0518E5AB|LostGrimoire.esp",
     "type": "ENCH FULL",
@@ -5527,7 +5527,7 @@
   },
   {
     "original": "Horrid Affliction",
-    "string": "恐怖折磨",
+    "string": "恶疾缠身",
     "status": "TranslationComplete",
     "form_id": "051ACC3B|LostGrimoire.esp",
     "type": "ENCH FULL",
@@ -5653,7 +5653,7 @@
   },
   {
     "original": "Switcheroo",
-    "string": "调换",
+    "string": "移形换位",
     "status": "TranslationComplete",
     "form_id": "052B9455|LostGrimoire.esp",
     "type": "ENCH FULL",
@@ -5698,7 +5698,7 @@
   },
   {
     "original": "Phantom Rabbit",
-    "string": "幻影兔子",
+    "string": "幻影兔",
     "status": "TranslationComplete",
     "form_id": "052F611A|LostGrimoire.esp",
     "type": "ENCH FULL",
@@ -5725,7 +5725,7 @@
   },
   {
     "original": "Silence",
-    "string": "沉默",
+    "string": "沉默术",
     "status": "TranslationComplete",
     "form_id": "05305477|LostGrimoire.esp",
     "type": "ENCH FULL",
@@ -6004,7 +6004,7 @@
   },
   {
     "original": "Winged Twilight Ability",
-    "string": "曙暮翼魔能力",
+    "string": "暮光翼魔能力",
     "status": "TranslationComplete",
     "form_id": "050617E0|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6013,7 +6013,7 @@
   },
   {
     "original": "Winged Twilight Shriek",
-    "string": "曙暮翼魔尖啸",
+    "string": "暮光翼魔尖啸",
     "status": "TranslationComplete",
     "form_id": "050617EA|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6022,7 +6022,7 @@
   },
   {
     "original": "Conjure Winged Twilight",
-    "string": "召唤曙暮翼魔",
+    "string": "召唤暮光翼魔",
     "status": "TranslationComplete",
     "form_id": "050617ED|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6049,7 +6049,7 @@
   },
   {
     "original": "Bestow Gift",
-    "string": "赐予礼物",
+    "string": "赐予恩惠",
     "status": "TranslationComplete",
     "form_id": "0507AD13|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6283,7 +6283,7 @@
   },
   {
     "original": "Unsummon Unbound Atronach",
-    "string": "反召唤无束侍灵",
+    "string": "反召唤失控侍灵",
     "status": "TranslationComplete",
     "form_id": "050E537B|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6292,7 +6292,7 @@
   },
   {
     "original": "Unbound Atronach",
-    "string": "无束侍灵",
+    "string": "失控侍灵",
     "status": "TranslationComplete",
     "form_id": "050E537F|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6319,7 +6319,7 @@
   },
   {
     "original": "Supercharge Minion",
-    "string": "强化充能仆从",
+    "string": "仆从超载",
     "status": "TranslationComplete",
     "form_id": "050EF5B2|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6355,7 +6355,7 @@
   },
   {
     "original": "Energize",
-    "string": "充能",
+    "string": "充盈精力",
     "status": "TranslationComplete",
     "form_id": "05108B33|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6382,7 +6382,7 @@
   },
   {
     "original": "Extract Ore",
-    "string": "开采矿石",
+    "string": "提取矿石",
     "status": "TranslationComplete",
     "form_id": "0511CF8C|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6418,7 +6418,7 @@
   },
   {
     "original": "Earthquake",
-    "string": "地震术",
+    "string": "地震",
     "status": "TranslationComplete",
     "form_id": "051364E1|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6445,7 +6445,7 @@
   },
   {
     "original": "Dread Cocoon",
-    "string": "骇人虫茧",
+    "string": "恐惧虫茧",
     "status": "TranslationComplete",
     "form_id": "0514A91B|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6508,7 +6508,7 @@
   },
   {
     "original": "Split Lifeforce",
-    "string": "分裂生命力",
+    "string": "生命分流",
     "status": "TranslationComplete",
     "form_id": "05154B6D|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6517,7 +6517,7 @@
   },
   {
     "original": "Exchange Lifeforce",
-    "string": "交换生命力",
+    "string": "生命交换",
     "status": "TranslationComplete",
     "form_id": "05154B77|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6589,7 +6589,7 @@
   },
   {
     "original": "Wild Growth",
-    "string": "疯狂生长",
+    "string": "野蛮生长",
     "status": "TranslationComplete",
     "form_id": "0517F26D|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6598,7 +6598,7 @@
   },
   {
     "original": "Horrid Affliction",
-    "string": "恐怖折磨",
+    "string": "恶疾缠身",
     "status": "TranslationComplete",
     "form_id": "0519D8F2|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6634,7 +6634,7 @@
   },
   {
     "original": "Toxic Cloud Damage",
-    "string": "毒性云雾伤害",
+    "string": "毒云伤害",
     "status": "TranslationComplete",
     "form_id": "051B6E75|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6643,7 +6643,7 @@
   },
   {
     "original": "Toxic Cloud",
-    "string": "毒性云雾",
+    "string": "毒云",
     "status": "TranslationComplete",
     "form_id": "051B6E78|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6769,7 +6769,7 @@
   },
   {
     "original": "Flameheart abilities",
-    "string": "炎心能力",
+    "string": "焰心能力",
     "status": "TranslationComplete",
     "form_id": "05202E9F|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6778,7 +6778,7 @@
   },
   {
     "original": "Flameheart",
-    "string": "炎心",
+    "string": "焰心",
     "status": "TranslationComplete",
     "form_id": "05202EA8|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6877,7 +6877,7 @@
   },
   {
     "original": "Flame Heart Attack",
-    "string": "炎心攻击",
+    "string": "焰心攻击",
     "status": "TranslationComplete",
     "form_id": "05226618|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -7273,7 +7273,7 @@
   },
   {
     "original": "Switcheroo",
-    "string": "调换",
+    "string": "移形换位",
     "status": "TranslationComplete",
     "form_id": "052B9450|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -7291,7 +7291,7 @@
   },
   {
     "original": "Icy Veil",
-    "string": "寒冰面纱",
+    "string": "寒冰之幕",
     "status": "TranslationComplete",
     "form_id": "052C876A|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -7300,7 +7300,7 @@
   },
   {
     "original": "Icy Veil",
-    "string": "寒冰面纱",
+    "string": "寒冰之幕",
     "status": "TranslationComplete",
     "form_id": "052C876F|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -7471,7 +7471,7 @@
   },
   {
     "original": "Phantom Rabbit",
-    "string": "幻影兔子",
+    "string": "幻影兔",
     "status": "TranslationComplete",
     "form_id": "052F6107|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -7516,7 +7516,7 @@
   },
   {
     "original": "Astral Projection Ab",
-    "string": "星界投影能力",
+    "string": "星体投射能力",
     "status": "TranslationComplete",
     "form_id": "0530034B|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -7525,7 +7525,7 @@
   },
   {
     "original": "Astral Projection",
-    "string": "星界投影",
+    "string": "星体投射",
     "status": "TranslationComplete",
     "form_id": "0530034E|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -7543,7 +7543,7 @@
   },
   {
     "original": "Silence",
-    "string": "沉默",
+    "string": "沉默术",
     "status": "TranslationComplete",
     "form_id": "0530546D|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -7804,7 +7804,7 @@
   },
   {
     "original": "Glamour",
-    "string": "魅影",
+    "string": "魅惑",
     "status": "TranslationComplete",
     "form_id": "0534C3AE|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -7813,7 +7813,7 @@
   },
   {
     "original": "Glamour",
-    "string": "魅影",
+    "string": "魅惑",
     "status": "TranslationComplete",
     "form_id": "0534C3B6|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -8011,7 +8011,7 @@
   },
   {
     "original": "Horrid Affliction",
-    "string": "恐怖折磨",
+    "string": "恶疾缠身",
     "status": "TranslationComplete",
     "form_id": "0538E12B|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -8020,7 +8020,7 @@
   },
   {
     "original": "Horrid Affliction",
-    "string": "恐怖折磨",
+    "string": "恶疾缠身",
     "status": "TranslationComplete",
     "form_id": "0538E12D|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -8038,7 +8038,7 @@
   },
   {
     "original": "Icy Veil",
-    "string": "寒冰面纱",
+    "string": "寒冰之幕",
     "status": "TranslationComplete",
     "form_id": "0538E133|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -8209,7 +8209,7 @@
   },
   {
     "original": "Glamour Ally Check Cooldown",
-    "string": "魅影 - 盟友检查冷却",
+    "string": "魅惑 - 盟友检查冷却",
     "status": "TranslationComplete",
     "form_id": "053CADD9|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -8218,7 +8218,7 @@
   },
   {
     "original": "Glamour AOE",
-    "string": "魅影范围",
+    "string": "魅惑范围",
     "status": "TranslationComplete",
     "form_id": "053CADDA|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -8227,7 +8227,7 @@
   },
   {
     "original": "Glamour Ally Killed AOE",
-    "string": "魅影 - 盟友被杀范围",
+    "string": "魅惑 - 盟友被杀范围",
     "status": "TranslationComplete",
     "form_id": "053CADDE|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -8236,7 +8236,7 @@
   },
   {
     "original": "Earthquake",
-    "string": "地震术",
+    "string": "地震",
     "status": "TranslationComplete",
     "form_id": "053CADE5|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -8317,7 +8317,7 @@
   },
   {
     "original": "Supercharge Minion",
-    "string": "强化充能仆从",
+    "string": "仆从超载",
     "status": "TranslationComplete",
     "form_id": "0548638B|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -8380,7 +8380,7 @@
   },
   {
     "original": "Scroll of Conjure Winged Twilight",
-    "string": "召唤曙暮翼魔卷轴",
+    "string": "召唤暮光翼魔卷轴",
     "status": "TranslationComplete",
     "form_id": "05070B00|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -8398,7 +8398,7 @@
   },
   {
     "original": "Scroll of Fox Transformation",
-    "string": "狐狸变身卷轴",
+    "string": "狐狸变形卷轴",
     "status": "TranslationComplete",
     "form_id": "05084F5F|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -8407,7 +8407,7 @@
   },
   {
     "original": "Scroll of Horse Transformation",
-    "string": "马匹变身卷轴",
+    "string": "马匹变形卷轴",
     "status": "TranslationComplete",
     "form_id": "05084F61|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -8416,7 +8416,7 @@
   },
   {
     "original": "Scroll of Bristleback Transformation",
-    "string": "鬃背兽变身卷轴",
+    "string": "鬃背兽变形卷轴",
     "status": "TranslationComplete",
     "form_id": "05084F79|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -8425,7 +8425,7 @@
   },
   {
     "original": "Scroll of Frostbite Spider Transformation",
-    "string": "霜噬蜘蛛变身卷轴",
+    "string": "霜噬蜘蛛变形卷轴",
     "status": "TranslationComplete",
     "form_id": "050993AC|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -8434,7 +8434,7 @@
   },
   {
     "original": "Scroll of Chaurus Hunter Transformation",
-    "string": "查鲁斯猎手变身卷轴",
+    "string": "查鲁斯猎手变形卷轴",
     "status": "TranslationComplete",
     "form_id": "050993AE|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -8515,7 +8515,7 @@
   },
   {
     "original": "Scroll of Supercharge Minion",
-    "string": "强化充能仆从卷轴",
+    "string": "仆从超载卷轴",
     "status": "TranslationComplete",
     "form_id": "050EF5B5|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -8533,7 +8533,7 @@
   },
   {
     "original": "Scroll of Energize",
-    "string": "充能卷轴",
+    "string": "充盈精力卷轴",
     "status": "TranslationComplete",
     "form_id": "05108B36|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -8560,7 +8560,7 @@
   },
   {
     "original": "Scroll of Extract Ore",
-    "string": "开采矿石卷轴",
+    "string": "提取矿石卷轴",
     "status": "TranslationComplete",
     "form_id": "0511CF8F|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -8596,7 +8596,7 @@
   },
   {
     "original": "Scroll of Earthquake",
-    "string": "地震术卷轴",
+    "string": "地震卷轴",
     "status": "TranslationComplete",
     "form_id": "051364E5|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -8632,7 +8632,7 @@
   },
   {
     "original": "Scroll of Dread Cocoon",
-    "string": "骇人虫茧卷轴",
+    "string": "恐惧虫茧卷轴",
     "status": "TranslationComplete",
     "form_id": "0514A924|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -8668,7 +8668,7 @@
   },
   {
     "original": "Scroll of Split Lifeforce",
-    "string": "分裂生命力卷轴",
+    "string": "生命分流卷轴",
     "status": "TranslationComplete",
     "form_id": "05154B6F|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -8677,7 +8677,7 @@
   },
   {
     "original": "Scroll of Exchange Lifeforce",
-    "string": "交换生命力卷轴",
+    "string": "生命交换卷轴",
     "status": "TranslationComplete",
     "form_id": "05154B7A|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -8722,7 +8722,7 @@
   },
   {
     "original": "Scroll of Wild Growth",
-    "string": "疯狂生长卷轴",
+    "string": "野蛮生长卷轴",
     "status": "TranslationComplete",
     "form_id": "0518E5A9|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -8731,7 +8731,7 @@
   },
   {
     "original": "Scroll of Horrid Affliction",
-    "string": "恐怖折磨卷轴",
+    "string": "恶疾缠身卷轴",
     "status": "TranslationComplete",
     "form_id": "051ACC39|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -8749,7 +8749,7 @@
   },
   {
     "original": "Scroll of Toxic Cloud",
-    "string": "毒性云雾卷轴",
+    "string": "毒云卷轴",
     "status": "TranslationComplete",
     "form_id": "051B6E7C|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -8794,7 +8794,7 @@
   },
   {
     "original": "Scroll of Bestow Gift",
-    "string": "赐予礼物卷轴",
+    "string": "赐予恩惠卷轴",
     "status": "TranslationComplete",
     "form_id": "051DA667|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -8866,7 +8866,7 @@
   },
   {
     "original": "Scroll of Flameheart",
-    "string": "炎心卷轴",
+    "string": "焰心卷轴",
     "status": "TranslationComplete",
     "form_id": "0525E1AF|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -8893,7 +8893,7 @@
   },
   {
     "original": "Scroll of Snow Bear Transformation",
-    "string": "雪熊变身卷轴",
+    "string": "雪熊变形卷轴",
     "status": "TranslationComplete",
     "form_id": "052818F1|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -8902,7 +8902,7 @@
   },
   {
     "original": "Scroll of Wolf Transformation",
-    "string": "狼变身卷轴",
+    "string": "狼变形卷轴",
     "status": "TranslationComplete",
     "form_id": "052AA126|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -8911,7 +8911,7 @@
   },
   {
     "original": "Scroll of Sabrecat Transformation",
-    "string": "剑齿虎变身卷轴",
+    "string": "剑齿虎变形卷轴",
     "status": "TranslationComplete",
     "form_id": "052AA128|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -8920,7 +8920,7 @@
   },
   {
     "original": "Scroll of Switcheroo",
-    "string": "调换卷轴",
+    "string": "移形换位卷轴",
     "status": "TranslationComplete",
     "form_id": "052B9453|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -8938,7 +8938,7 @@
   },
   {
     "original": "Scroll of Icy Veil",
-    "string": "寒冰面纱卷轴",
+    "string": "寒冰之幕卷轴",
     "status": "TranslationComplete",
     "form_id": "052C8773|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -8992,7 +8992,7 @@
   },
   {
     "original": "Scroll of Phantom Rabbit",
-    "string": "幻影兔子卷轴",
+    "string": "幻影兔卷轴",
     "status": "TranslationComplete",
     "form_id": "052F6118|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -9019,7 +9019,7 @@
   },
   {
     "original": "Scroll of Astral Projection",
-    "string": "星界投影卷轴",
+    "string": "星体投射卷轴",
     "status": "TranslationComplete",
     "form_id": "05300356|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -9037,7 +9037,7 @@
   },
   {
     "original": "Scroll of Silence",
-    "string": "沉默卷轴",
+    "string": "沉默术卷轴",
     "status": "TranslationComplete",
     "form_id": "05305473|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -9154,7 +9154,7 @@
   },
   {
     "original": "Scroll of Glamour",
-    "string": "魅影卷轴",
+    "string": "魅惑卷轴",
     "status": "TranslationComplete",
     "form_id": "053514BA|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -9226,7 +9226,7 @@
   },
   {
     "original": "Scroll of Unbound Atronach",
-    "string": "无束侍灵卷轴",
+    "string": "失控侍灵卷轴",
     "status": "TranslationComplete",
     "form_id": "050E5382|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -9451,7 +9451,7 @@
   },
   {
     "original": "Winged Twilight Armor",
-    "string": "曙暮翼魔护甲",
+    "string": "暮光翼魔护甲",
     "status": "TranslationComplete",
     "form_id": "050617DB|LostGrimoire.esp",
     "type": "ARMO FULL",
@@ -9460,7 +9460,7 @@
   },
   {
     "original": "Winged Twilight Armor",
-    "string": "曙暮翼魔护甲",
+    "string": "暮光翼魔护甲",
     "status": "TranslationComplete",
     "form_id": "050617DA|LostGrimoire.esp",
     "type": "ARMO FULL",
@@ -9577,7 +9577,7 @@
   },
   {
     "original": "Spell Tome: Unbound Atronach",
-    "string": "法术书：无束侍灵",
+    "string": "法术书：失控侍灵",
     "status": "TranslationComplete",
     "form_id": "050E5381|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -9586,7 +9586,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nUnbound Atronach",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n无束侍灵",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n失控侍灵",
     "status": "TranslationComplete",
     "form_id": "050E5381|LostGrimoire.esp",
     "type": "BOOK DESC",
@@ -9685,7 +9685,7 @@
   },
   {
     "original": "Spell Tome: Split Lifeforce",
-    "string": "法术书：分裂生命力",
+    "string": "法术书：生命分流",
     "status": "TranslationComplete",
     "form_id": "05154B75|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -9694,7 +9694,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nSplit Lifeforce",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n分裂生命力",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n生命分流",
     "status": "TranslationComplete",
     "form_id": "05154B75|LostGrimoire.esp",
     "type": "BOOK DESC",
@@ -9703,7 +9703,7 @@
   },
   {
     "original": "Spell Tome: Exchange Lifeforce",
-    "string": "法术书：交换生命力",
+    "string": "法术书：生命交换",
     "status": "TranslationComplete",
     "form_id": "05154B79|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -9712,7 +9712,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nExchange Lifeforce",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n交换生命力",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n生命交换",
     "status": "TranslationComplete",
     "form_id": "05154B79|LostGrimoire.esp",
     "type": "BOOK DESC",
@@ -9739,7 +9739,7 @@
   },
   {
     "original": "Spell Tome: Glamour",
-    "string": "法术书：魅影",
+    "string": "法术书：魅惑",
     "status": "TranslationComplete",
     "form_id": "0534C3B7|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -9748,7 +9748,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nGlamour",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n魅影",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n魅惑",
     "status": "TranslationComplete",
     "form_id": "0534C3B7|LostGrimoire.esp",
     "type": "BOOK DESC",
@@ -9811,7 +9811,7 @@
   },
   {
     "original": "Spell Tome: Horrid Affliction",
-    "string": "法术书：恐怖折磨",
+    "string": "法术书：恶疾缠身",
     "status": "TranslationComplete",
     "form_id": "0519D8F4|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -9820,7 +9820,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nHorrid Affliction",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n恐怖折磨",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n恶疾缠身",
     "status": "TranslationComplete",
     "form_id": "0519D8F4|LostGrimoire.esp",
     "type": "BOOK DESC",
@@ -9865,7 +9865,7 @@
   },
   {
     "original": "Spell Tome: Toxic Cloud",
-    "string": "法术书：毒性云雾",
+    "string": "法术书：毒云",
     "status": "TranslationComplete",
     "form_id": "051B6E7B|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -9874,7 +9874,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nToxic Cloud",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n毒性云雾",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n毒云",
     "status": "TranslationComplete",
     "form_id": "051B6E7B|LostGrimoire.esp",
     "type": "BOOK DESC",
@@ -10009,7 +10009,7 @@
   },
   {
     "original": "Spell Tome: Flameheart",
-    "string": "法术书：炎心",
+    "string": "法术书：焰心",
     "status": "TranslationComplete",
     "form_id": "05202EA9|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -10018,7 +10018,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nFlameheart",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n炎心",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n焰心",
     "status": "TranslationComplete",
     "form_id": "05202EA9|LostGrimoire.esp",
     "type": "BOOK DESC",
@@ -10333,7 +10333,7 @@
   },
   {
     "original": "Spell Tome: Switcheroo",
-    "string": "法术书：调换",
+    "string": "法术书：移形换位",
     "status": "TranslationComplete",
     "form_id": "052B9452|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -10342,7 +10342,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nSwitcheroo",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n调换",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n移形换位",
     "status": "TranslationComplete",
     "form_id": "052B9452|LostGrimoire.esp",
     "type": "BOOK DESC",
@@ -10369,7 +10369,7 @@
   },
   {
     "original": "Spell Tome: Icy Veil",
-    "string": "法术书：寒冰面纱",
+    "string": "法术书：寒冰之幕",
     "status": "TranslationComplete",
     "form_id": "052C8772|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -10378,7 +10378,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nIcy Veil",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n寒冰面纱",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n寒冰之幕",
     "status": "TranslationComplete",
     "form_id": "052C8772|LostGrimoire.esp",
     "type": "BOOK DESC",
@@ -10477,7 +10477,7 @@
   },
   {
     "original": "Spell Tome: Phantom Rabbit",
-    "string": "法术书：幻影兔子",
+    "string": "法术书：幻影兔",
     "status": "TranslationComplete",
     "form_id": "052F6108|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -10486,7 +10486,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nPhantom Rabbit",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n幻影兔子",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n幻影兔",
     "status": "TranslationComplete",
     "form_id": "052F6108|LostGrimoire.esp",
     "type": "BOOK DESC",
@@ -10531,7 +10531,7 @@
   },
   {
     "original": "Spell Tome: Astral Projection",
-    "string": "法术书：星界投影",
+    "string": "法术书：星体投射",
     "status": "TranslationComplete",
     "form_id": "05300355|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -10540,7 +10540,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nAstral Projection",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n星界投影",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n星体投射",
     "status": "TranslationComplete",
     "form_id": "05300355|LostGrimoire.esp",
     "type": "BOOK DESC",
@@ -10567,7 +10567,7 @@
   },
   {
     "original": "Spell Tome: Silence",
-    "string": "法术书：沉默",
+    "string": "法术书：沉默术",
     "status": "TranslationComplete",
     "form_id": "05305470|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -10576,7 +10576,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nSilence",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n沉默",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n沉默术",
     "status": "TranslationComplete",
     "form_id": "05305470|LostGrimoire.esp",
     "type": "BOOK DESC",
@@ -10855,7 +10855,7 @@
   },
   {
     "original": "Spell Tome: Wild Growth",
-    "string": "法术书：疯狂生长",
+    "string": "法术书：野蛮生长",
     "status": "TranslationComplete",
     "form_id": "0517F276|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -10864,7 +10864,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nWild Growth",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n疯狂生长",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n野蛮生长",
     "status": "TranslationComplete",
     "form_id": "0517F276|LostGrimoire.esp",
     "type": "BOOK DESC",
@@ -11035,7 +11035,7 @@
   },
   {
     "original": "Spell Tome: Conjure Winged Twilight",
-    "string": "法术书：召唤曙暮翼魔",
+    "string": "法术书：召唤暮光翼魔",
     "status": "TranslationComplete",
     "form_id": "05070AFF|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -11044,7 +11044,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nConjure Winged Twilight",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n召唤曙暮翼魔",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n召唤暮光翼魔",
     "status": "TranslationComplete",
     "form_id": "05070AFF|LostGrimoire.esp",
     "type": "BOOK DESC",
@@ -11071,7 +11071,7 @@
   },
   {
     "original": "Spell Tome: Bestow Gift",
-    "string": "法术书：赐予礼物",
+    "string": "法术书：赐予恩惠",
     "status": "TranslationComplete",
     "form_id": "0507AD18|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -11080,7 +11080,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nBestow Gift",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n赐予礼物",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n赐予恩惠",
     "status": "TranslationComplete",
     "form_id": "0507AD18|LostGrimoire.esp",
     "type": "BOOK DESC",
@@ -11359,7 +11359,7 @@
   },
   {
     "original": "Spell Tome: Extract Ore",
-    "string": "法术书：开采矿石",
+    "string": "法术书：提取矿石",
     "status": "TranslationComplete",
     "form_id": "0511CF8E|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -11368,7 +11368,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nExtract Ore",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n开采矿石",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n提取矿石",
     "status": "TranslationComplete",
     "form_id": "0511CF8E|LostGrimoire.esp",
     "type": "BOOK DESC",
@@ -11395,7 +11395,7 @@
   },
   {
     "original": "Spell Tome: Energize",
-    "string": "法术书：充能",
+    "string": "法术书：充盈精力",
     "status": "TranslationComplete",
     "form_id": "05108B35|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -11404,7 +11404,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nEnergize",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n充能",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n充盈精力",
     "status": "TranslationComplete",
     "form_id": "05108B35|LostGrimoire.esp",
     "type": "BOOK DESC",
@@ -11503,7 +11503,7 @@
   },
   {
     "original": "Spell Tome: Earthquake",
-    "string": "法术书：地震术",
+    "string": "法术书：地震",
     "status": "TranslationComplete",
     "form_id": "051364E4|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -11512,7 +11512,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nEarthquake",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n地震术",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n地震",
     "status": "TranslationComplete",
     "form_id": "051364E4|LostGrimoire.esp",
     "type": "BOOK DESC",
@@ -11539,7 +11539,7 @@
   },
   {
     "original": "Spell Tome: Dread Cocoon",
-    "string": "法术书：骇人虫茧",
+    "string": "法术书：恐惧虫茧",
     "status": "TranslationComplete",
     "form_id": "0514A920|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -11548,7 +11548,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nDread Cocoon",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n骇人虫茧",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n恐惧虫茧",
     "status": "TranslationComplete",
     "form_id": "0514A920|LostGrimoire.esp",
     "type": "BOOK DESC",
@@ -11611,7 +11611,7 @@
   },
   {
     "original": "Spell Tome: Supercharge Minion",
-    "string": "法术书：强化充能仆从",
+    "string": "法术书：仆从超载",
     "status": "TranslationComplete",
     "form_id": "050EF5B4|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -11620,7 +11620,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nSupercharge Minion",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n强化充能仆从",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n仆从超载",
     "status": "TranslationComplete",
     "form_id": "050EF5B4|LostGrimoire.esp",
     "type": "BOOK DESC",
@@ -11917,7 +11917,7 @@
   },
   {
     "original": "Staff of the Unbound Atronach",
-    "string": "无束侍灵法杖",
+    "string": "失控侍灵法杖",
     "status": "TranslationComplete",
     "form_id": "050E5386|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -11926,7 +11926,7 @@
   },
   {
     "original": "Staff of Supercharge Minion",
-    "string": "强化充能仆从法杖",
+    "string": "仆从超载法杖",
     "status": "TranslationComplete",
     "form_id": "050EF5B7|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12007,7 +12007,7 @@
   },
   {
     "original": "Staff of Split Lifeforce",
-    "string": "分裂生命力法杖",
+    "string": "生命分流法杖",
     "status": "TranslationComplete",
     "form_id": "05154B73|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12016,7 +12016,7 @@
   },
   {
     "original": "Staff of Exchange Lifeforce",
-    "string": "交换生命力法杖",
+    "string": "生命交换法杖",
     "status": "TranslationComplete",
     "form_id": "05154B7E|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12034,7 +12034,7 @@
   },
   {
     "original": "Staff of Wild Growth",
-    "string": "疯狂生长法杖",
+    "string": "野蛮生长法杖",
     "status": "TranslationComplete",
     "form_id": "0518E5AD|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12052,7 +12052,7 @@
   },
   {
     "original": "Staff of Horrid Affliction",
-    "string": "恐怖折磨法杖",
+    "string": "恶疾缠身法杖",
     "status": "TranslationComplete",
     "form_id": "051ACC40|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12214,7 +12214,7 @@
   },
   {
     "original": "Staff of Switcheroo",
-    "string": "调换法杖",
+    "string": "移形换位法杖",
     "status": "TranslationComplete",
     "form_id": "052B9457|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12268,7 +12268,7 @@
   },
   {
     "original": "Staff of the Phantom Rabbit",
-    "string": "幻影兔子法杖",
+    "string": "幻影兔法杖",
     "status": "TranslationComplete",
     "form_id": "052F611B|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12304,7 +12304,7 @@
   },
   {
     "original": "Staff of Silencing",
-    "string": "沉默法杖",
+    "string": "沉默术法杖",
     "status": "TranslationComplete",
     "form_id": "0530547A|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12466,7 +12466,7 @@
   },
   {
     "original": "Phantom Rabbit",
-    "string": "幻影兔子",
+    "string": "幻影兔",
     "status": "TranslationComplete",
     "form_id": "052F6102|LostGrimoire.esp",
     "type": "NPC_ FULL",
@@ -12610,7 +12610,7 @@
   },
   {
     "original": "Flameheart",
-    "string": "炎心",
+    "string": "焰心",
     "status": "TranslationComplete",
     "form_id": "05202E9E|LostGrimoire.esp",
     "type": "NPC_ FULL",
@@ -12619,7 +12619,7 @@
   },
   {
     "original": "Winged Twilight",
-    "string": "曙暮翼魔",
+    "string": "暮光翼魔",
     "status": "TranslationComplete",
     "form_id": "05070AF7|LostGrimoire.esp",
     "type": "NPC_ FULL",
@@ -12664,7 +12664,7 @@
   },
   {
     "original": "Winged Twilight Matriarch",
-    "string": "曙暮翼魔女族长",
+    "string": "暮光翼魔女族长",
     "status": "TranslationComplete",
     "form_id": "050617C8|LostGrimoire.esp",
     "type": "NPC_ FULL",
@@ -12718,7 +12718,7 @@
   },
   {
     "original": "Winged Twilight",
-    "string": "曙暮翼魔",
+    "string": "暮光翼魔",
     "status": "TranslationComplete",
     "form_id": "05070AF8|LostGrimoire.esp",
     "type": "NPC_ FULL",
@@ -12943,7 +12943,7 @@
   },
   {
     "original": "Switcheroo Quest",
-    "string": "调换任务",
+    "string": "移形换位任务",
     "status": "TranslationComplete",
     "form_id": "0526D4CF|LostGrimoire.esp",
     "type": "QUST FULL",
@@ -12970,7 +12970,7 @@
   },
   {
     "original": "Phantom Rabbit Manager",
-    "string": "幻影兔子管理器",
+    "string": "幻影兔管理器",
     "status": "TranslationComplete",
     "form_id": "052F6112|LostGrimoire.esp",
     "type": "QUST FULL",
@@ -13006,7 +13006,7 @@
   },
   {
     "original": "Glamour Manager",
-    "string": "魅影管理器",
+    "string": "魅惑管理器",
     "status": "TranslationComplete",
     "form_id": "0534C3B3|LostGrimoire.esp",
     "type": "QUST FULL",
@@ -13033,7 +13033,7 @@
   },
   {
     "original": "Extract Ore Quest",
-    "string": "开采矿石任务",
+    "string": "提取矿石任务",
     "status": "TranslationComplete",
     "form_id": "05117E8A|LostGrimoire.esp",
     "type": "QUST FULL",
@@ -13105,7 +13105,7 @@
   },
   {
     "original": "Astral Projection Perk",
-    "string": "星界投影专长",
+    "string": "星体投射专长",
     "status": "TranslationComplete",
     "form_id": "0530034C|LostGrimoire.esp",
     "type": "PERK FULL",
@@ -13267,7 +13267,7 @@
   },
   {
     "original": "Glamour failed, this target has no allies...",
-    "string": "魅影失败，该目标没有盟友……",
+    "string": "魅惑失败，该目标没有盟友……",
     "status": "TranslationComplete",
     "form_id": "0534C3AD|LostGrimoire.esp",
     "type": "MESG DESC",
@@ -14032,7 +14032,7 @@
   },
   {
     "original": "Your Glamour has broken!",
-    "string": "你的魅影已破除！",
+    "string": "你的魅惑已破除！",
     "status": "TranslationComplete",
     "form_id": "053CADE0|LostGrimoire.esp",
     "type": "MESG DESC",
@@ -14086,7 +14086,7 @@
   },
   {
     "original": "Winged Twilight Shriek",
-    "string": "曙暮翼魔尖啸",
+    "string": "暮光翼魔尖啸",
     "status": "TranslationComplete",
     "form_id": "050617E9|LostGrimoire.esp",
     "type": "SHOU FULL",
@@ -14464,7 +14464,7 @@
   },
   {
     "original": "Daedric Staff of Switcheroo",
-    "string": "调换法杖-迪德拉",
+    "string": "移形换位法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "0700001A|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14473,7 +14473,7 @@
   },
   {
     "original": "Dreugh Staff of Switcheroo",
-    "string": "调换法杖-蟹灵",
+    "string": "移形换位法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "0700001B|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14482,7 +14482,7 @@
   },
   {
     "original": "Ebony Staff of Switcheroo",
-    "string": "调换法杖-黑檀",
+    "string": "移形换位法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "0700001C|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14491,7 +14491,7 @@
   },
   {
     "original": "Glass Staff of Switcheroo",
-    "string": "调换法杖-玻璃",
+    "string": "移形换位法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "0700001D|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14500,7 +14500,7 @@
   },
   {
     "original": "Silver Staff of Switcheroo",
-    "string": "调换法杖-银制",
+    "string": "移形换位法杖-银制",
     "status": "TranslationComplete",
     "form_id": "0700001E|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14509,7 +14509,7 @@
   },
   {
     "original": "Steel Staff of Switcheroo",
-    "string": "调换法杖-钢制",
+    "string": "移形换位法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "0700001F|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14518,7 +14518,7 @@
   },
   {
     "original": "Wooden Staff of Switcheroo",
-    "string": "调换法杖-木制",
+    "string": "移形换位法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000020|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14527,7 +14527,7 @@
   },
   {
     "original": "Wooden Staff of Switcheroo",
-    "string": "调换法杖-木制",
+    "string": "移形换位法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000021|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14752,7 +14752,7 @@
   },
   {
     "original": "Daedric Staff of the Unbound Atronach",
-    "string": "无束侍灵法杖-迪德拉",
+    "string": "失控侍灵法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "0700003A|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14761,7 +14761,7 @@
   },
   {
     "original": "Dreugh Staff of the Unbound Atronach",
-    "string": "无束侍灵法杖-蟹灵",
+    "string": "失控侍灵法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "0700003B|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14770,7 +14770,7 @@
   },
   {
     "original": "Ebony Staff of the Unbound Atronach",
-    "string": "无束侍灵法杖-黑檀",
+    "string": "失控侍灵法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "0700003C|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14779,7 +14779,7 @@
   },
   {
     "original": "Glass Staff of the Unbound Atronach",
-    "string": "无束侍灵法杖-玻璃",
+    "string": "失控侍灵法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "0700003D|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14788,7 +14788,7 @@
   },
   {
     "original": "Silver Staff of the Unbound Atronach",
-    "string": "无束侍灵法杖-银制",
+    "string": "失控侍灵法杖-银制",
     "status": "TranslationComplete",
     "form_id": "0700003E|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14797,7 +14797,7 @@
   },
   {
     "original": "Steel Staff of the Unbound Atronach",
-    "string": "无束侍灵法杖-钢制",
+    "string": "失控侍灵法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "0700003F|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14806,7 +14806,7 @@
   },
   {
     "original": "Wooden Staff of the Unbound Atronach",
-    "string": "无束侍灵法杖-木制",
+    "string": "失控侍灵法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000040|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -14815,7 +14815,7 @@
   },
   {
     "original": "Wooden Staff of the Unbound Atronach",
-    "string": "无束侍灵法杖-木制",
+    "string": "失控侍灵法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000041|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15148,7 +15148,7 @@
   },
   {
     "original": "Glass Staff of the Phantom Rabbit",
-    "string": "幻影兔子法杖-玻璃",
+    "string": "幻影兔法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "07000066|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15256,7 +15256,7 @@
   },
   {
     "original": "Daedric Staff of Supercharge Minion",
-    "string": "强化充能仆从法杖-迪德拉",
+    "string": "仆从超载法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "07000072|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15265,7 +15265,7 @@
   },
   {
     "original": "Dreugh Staff of Supercharge Minion",
-    "string": "强化充能仆从法杖-蟹灵",
+    "string": "仆从超载法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "07000073|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15274,7 +15274,7 @@
   },
   {
     "original": "Ebony Staff of Supercharge Minion",
-    "string": "强化充能仆从法杖-黑檀",
+    "string": "仆从超载法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "07000074|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15283,7 +15283,7 @@
   },
   {
     "original": "Glass Staff of Supercharge Minion",
-    "string": "强化充能仆从法杖-玻璃",
+    "string": "仆从超载法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "07000075|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15292,7 +15292,7 @@
   },
   {
     "original": "Silver Staff of Supercharge Minion",
-    "string": "强化充能仆从法杖-银制",
+    "string": "仆从超载法杖-银制",
     "status": "TranslationComplete",
     "form_id": "07000076|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15301,7 +15301,7 @@
   },
   {
     "original": "Steel Staff of Supercharge Minion",
-    "string": "强化充能仆从法杖-钢制",
+    "string": "仆从超载法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "07000077|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15310,7 +15310,7 @@
   },
   {
     "original": "Wooden Staff of Supercharge Minion",
-    "string": "强化充能仆从法杖-木制",
+    "string": "仆从超载法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000078|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -15319,7 +15319,7 @@
   },
   {
     "original": "Wooden Staff of Supercharge Minion",
-    "string": "强化充能仆从法杖-木制",
+    "string": "仆从超载法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000079|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16048,7 +16048,7 @@
   },
   {
     "original": "Daedric Staff of the Phantom Rabbit",
-    "string": "幻影兔子法杖-迪德拉",
+    "string": "幻影兔法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "070000CA|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16057,7 +16057,7 @@
   },
   {
     "original": "Dreugh Staff of the Phantom Rabbit",
-    "string": "幻影兔子法杖-蟹灵",
+    "string": "幻影兔法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "070000CB|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16075,7 +16075,7 @@
   },
   {
     "original": "Ebony Staff of the Phantom Rabbit",
-    "string": "幻影兔子法杖-黑檀",
+    "string": "幻影兔法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "070000CD|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16084,7 +16084,7 @@
   },
   {
     "original": "Silver Staff of the Phantom Rabbit",
-    "string": "幻影兔子法杖-银制",
+    "string": "幻影兔法杖-银制",
     "status": "TranslationComplete",
     "form_id": "070000CE|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16093,7 +16093,7 @@
   },
   {
     "original": "Steel Staff of the Phantom Rabbit",
-    "string": "幻影兔子法杖-钢制",
+    "string": "幻影兔法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "070000CF|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16102,7 +16102,7 @@
   },
   {
     "original": "Wooden Staff of the Phantom Rabbit",
-    "string": "幻影兔子法杖-木制",
+    "string": "幻影兔法杖-木制",
     "status": "TranslationComplete",
     "form_id": "070000D0|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16111,7 +16111,7 @@
   },
   {
     "original": "Wooden Staff of the Phantom Rabbit",
-    "string": "幻影兔子法杖-木制",
+    "string": "幻影兔法杖-木制",
     "status": "TranslationComplete",
     "form_id": "070000D1|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16552,7 +16552,7 @@
   },
   {
     "original": "Daedric Staff of Silencing",
-    "string": "沉默法杖-迪德拉",
+    "string": "沉默术法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "07000102|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16561,7 +16561,7 @@
   },
   {
     "original": "Dreugh Staff of Silencing",
-    "string": "沉默法杖-蟹灵",
+    "string": "沉默术法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "07000103|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16570,7 +16570,7 @@
   },
   {
     "original": "Ebony Staff of Silencing",
-    "string": "沉默法杖-黑檀",
+    "string": "沉默术法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "07000104|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16579,7 +16579,7 @@
   },
   {
     "original": "Glass Staff of Silencing",
-    "string": "沉默法杖-玻璃",
+    "string": "沉默术法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "07000105|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16588,7 +16588,7 @@
   },
   {
     "original": "Silver Staff of Silencing",
-    "string": "沉默法杖-银制",
+    "string": "沉默术法杖-银制",
     "status": "TranslationComplete",
     "form_id": "07000106|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16597,7 +16597,7 @@
   },
   {
     "original": "Steel Staff of Silencing",
-    "string": "沉默法杖-钢制",
+    "string": "沉默术法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "07000107|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16606,7 +16606,7 @@
   },
   {
     "original": "Wooden Staff of Silencing",
-    "string": "沉默法杖-木制",
+    "string": "沉默术法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000108|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16615,7 +16615,7 @@
   },
   {
     "original": "Wooden Staff of Silencing",
-    "string": "沉默法杖-木制",
+    "string": "沉默术法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000109|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17128,7 +17128,7 @@
   },
   {
     "original": "Daedric Staff of Wild Growth",
-    "string": "疯狂生长法杖-迪德拉",
+    "string": "野蛮生长法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "07000142|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17137,7 +17137,7 @@
   },
   {
     "original": "Dreugh Staff of Wild Growth",
-    "string": "疯狂生长法杖-蟹灵",
+    "string": "野蛮生长法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "07000143|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17146,7 +17146,7 @@
   },
   {
     "original": "Ebony Staff of Wild Growth",
-    "string": "疯狂生长法杖-黑檀",
+    "string": "野蛮生长法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "07000144|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17155,7 +17155,7 @@
   },
   {
     "original": "Glass Staff of Wild Growth",
-    "string": "疯狂生长法杖-玻璃",
+    "string": "野蛮生长法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "07000145|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17164,7 +17164,7 @@
   },
   {
     "original": "Silver Staff of Wild Growth",
-    "string": "疯狂生长法杖-银制",
+    "string": "野蛮生长法杖-银制",
     "status": "TranslationComplete",
     "form_id": "07000146|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17173,7 +17173,7 @@
   },
   {
     "original": "Steel Staff of Wild Growth",
-    "string": "疯狂生长法杖-钢制",
+    "string": "野蛮生长法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "07000147|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17182,7 +17182,7 @@
   },
   {
     "original": "Wooden Staff of Wild Growth",
-    "string": "疯狂生长法杖-木制",
+    "string": "野蛮生长法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000148|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17191,7 +17191,7 @@
   },
   {
     "original": "Wooden Staff of Wild Growth",
-    "string": "疯狂生长法杖-木制",
+    "string": "野蛮生长法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000149|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17344,7 +17344,7 @@
   },
   {
     "original": "Daedric Staff of Split Lifeforce",
-    "string": "分裂生命力法杖-迪德拉",
+    "string": "生命分流法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "0700015A|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17353,7 +17353,7 @@
   },
   {
     "original": "Dreugh Staff of Split Lifeforce",
-    "string": "分裂生命力法杖-蟹灵",
+    "string": "生命分流法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "0700015B|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17362,7 +17362,7 @@
   },
   {
     "original": "Ebony Staff of Split Lifeforce",
-    "string": "分裂生命力法杖-黑檀",
+    "string": "生命分流法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "0700015C|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17371,7 +17371,7 @@
   },
   {
     "original": "Glass Staff of Split Lifeforce",
-    "string": "分裂生命力法杖-玻璃",
+    "string": "生命分流法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "0700015D|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17380,7 +17380,7 @@
   },
   {
     "original": "Silver Staff of Split Lifeforce",
-    "string": "分裂生命力法杖-银制",
+    "string": "生命分流法杖-银制",
     "status": "TranslationComplete",
     "form_id": "0700015E|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17389,7 +17389,7 @@
   },
   {
     "original": "Steel Staff of Split Lifeforce",
-    "string": "分裂生命力法杖-钢制",
+    "string": "生命分流法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "0700015F|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17398,7 +17398,7 @@
   },
   {
     "original": "Wooden Staff of Split Lifeforce",
-    "string": "分裂生命力法杖-木制",
+    "string": "生命分流法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000160|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17407,7 +17407,7 @@
   },
   {
     "original": "Wooden Staff of Split Lifeforce",
-    "string": "分裂生命力法杖-木制",
+    "string": "生命分流法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000161|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17560,7 +17560,7 @@
   },
   {
     "original": "Daedric Staff of Exchange Lifeforce",
-    "string": "交换生命力法杖-迪德拉",
+    "string": "生命交换法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "07000172|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17569,7 +17569,7 @@
   },
   {
     "original": "Dreugh Staff of Exchange Lifeforce",
-    "string": "交换生命力法杖-蟹灵",
+    "string": "生命交换法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "07000173|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17578,7 +17578,7 @@
   },
   {
     "original": "Ebony Staff of Exchange Lifeforce",
-    "string": "交换生命力法杖-黑檀",
+    "string": "生命交换法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "07000174|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17587,7 +17587,7 @@
   },
   {
     "original": "Glass Staff of Exchange Lifeforce",
-    "string": "交换生命力法杖-玻璃",
+    "string": "生命交换法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "07000175|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17596,7 +17596,7 @@
   },
   {
     "original": "Silver Staff of Exchange Lifeforce",
-    "string": "交换生命力法杖-银制",
+    "string": "生命交换法杖-银制",
     "status": "TranslationComplete",
     "form_id": "07000176|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17605,7 +17605,7 @@
   },
   {
     "original": "Steel Staff of Exchange Lifeforce",
-    "string": "交换生命力法杖-钢制",
+    "string": "生命交换法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "07000177|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17614,7 +17614,7 @@
   },
   {
     "original": "Wooden Staff of Exchange Lifeforce",
-    "string": "交换生命力法杖-木制",
+    "string": "生命交换法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000178|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17623,7 +17623,7 @@
   },
   {
     "original": "Wooden Staff of Exchange Lifeforce",
-    "string": "交换生命力法杖-木制",
+    "string": "生命交换法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000179|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17632,7 +17632,7 @@
   },
   {
     "original": "Daedric Staff of Horrid Affliction",
-    "string": "恐怖折磨法杖-迪德拉",
+    "string": "恶疾缠身法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "0700017A|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17641,7 +17641,7 @@
   },
   {
     "original": "Dreugh Staff of Horrid Affliction",
-    "string": "恐怖折磨法杖-蟹灵",
+    "string": "恶疾缠身法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "0700017B|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17650,7 +17650,7 @@
   },
   {
     "original": "Ebony Staff of Horrid Affliction",
-    "string": "恐怖折磨法杖-黑檀",
+    "string": "恶疾缠身法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "0700017C|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17659,7 +17659,7 @@
   },
   {
     "original": "Glass Staff of Horrid Affliction",
-    "string": "恐怖折磨法杖-玻璃",
+    "string": "恶疾缠身法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "0700017D|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17668,7 +17668,7 @@
   },
   {
     "original": "Silver Staff of Horrid Affliction",
-    "string": "恐怖折磨法杖-银制",
+    "string": "恶疾缠身法杖-银制",
     "status": "TranslationComplete",
     "form_id": "0700017E|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17677,7 +17677,7 @@
   },
   {
     "original": "Steel Staff of Horrid Affliction",
-    "string": "恐怖折磨法杖-钢制",
+    "string": "恶疾缠身法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "0700017F|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17686,7 +17686,7 @@
   },
   {
     "original": "Wooden Staff of Horrid Affliction",
-    "string": "恐怖折磨法杖-木制",
+    "string": "恶疾缠身法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000180|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17695,7 +17695,7 @@
   },
   {
     "original": "Wooden Staff of Horrid Affliction",
-    "string": "恐怖折磨法杖-木制",
+    "string": "恶疾缠身法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000181|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
