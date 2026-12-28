@@ -3520,7 +3520,7 @@
   },
   {
     "original": "Force Wave",
-    "string": "力场波",
+    "string": "冲击波",
     "status": "TranslationComplete",
     "form_id": "050F97C3|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -3529,7 +3529,7 @@
   },
   {
     "original": "A wave of force that deals <mag> points of kinetic damage and can stagger the target.",
-    "string": "一道力波，造成 <mag> 点动能伤害，并能使目标踉跄。",
+    "string": "一道冲击波，造成 <mag> 点动能伤害，并能使目标踉跄。",
     "status": "TranslationComplete",
     "form_id": "050F97C3|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -26533,7 +26533,7 @@
   },
   {
     "original": "Scroll of Force Wave",
-    "string": "力场波卷轴",
+    "string": "冲击波卷轴",
     "status": "TranslationComplete",
     "form_id": "050F97C8|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -27145,7 +27145,7 @@
   },
   {
     "original": "Scroll of Glamour",
-    "string": "伪装术卷轴",
+    "string": "魅惑卷轴",
     "status": "TranslationComplete",
     "form_id": "053514BA|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -35065,7 +35065,7 @@
   },
   {
     "original": "Memorize: Scroll of Force Wave",
-    "string": "记忆：力场波卷轴",
+    "string": "记忆：冲击波卷轴",
     "status": "TranslationComplete",
     "form_id": "0625014E|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35533,7 +35533,7 @@
   },
   {
     "original": "Memorize: Scroll of Glamour",
-    "string": "记忆：伪装术卷轴",
+    "string": "记忆：魅惑卷轴",
     "status": "TranslationComplete",
     "form_id": "0625021E|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -54019,7 +54019,7 @@
   },
   {
     "original": "Kinetic damage spells such as Force Wave and Earthquake are 1% stronger per Alteration skill level.",
-    "string": "每级变化技能使力场波、地震等动能伤害法术的强度提高 1%。",
+    "string": "每级变化技能使冲击波、地震等动能伤害法术的强度提高 1%。",
     "status": "TranslationComplete",
     "form_id": "06156F13|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
