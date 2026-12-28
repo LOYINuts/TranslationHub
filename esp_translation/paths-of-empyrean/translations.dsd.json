@@ -25993,7 +25993,7 @@
   },
   {
     "original": "Scroll of Ebonyflesh",
-    "string": "黑檀躯卷轴",
+    "string": "黑檀躯术卷轴",
     "status": "TranslationComplete",
     "form_id": "000A449E|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26335,7 +26335,7 @@
   },
   {
     "original": "Scroll of Dragonhide",
-    "string": "龙肤卷轴",
+    "string": "龙肤术卷轴",
     "status": "TranslationComplete",
     "form_id": "000E0CD6|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -34966,7 +34966,7 @@
   },
   {
     "original": "Memorize: Scroll of Transmute",
-    "string": "记忆：矿石变换卷轴",
+    "string": "记忆：矿石转换卷轴",
     "status": "TranslationComplete",
     "form_id": "06250122|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35398,7 +35398,7 @@
   },
   {
     "original": "Memorize: Scroll of Crackling Static",
-    "string": "记忆：爆裂静电卷轴",
+    "string": "记忆：噼啪静电卷轴",
     "status": "TranslationComplete",
     "form_id": "062501E2|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35407,7 +35407,7 @@
   },
   {
     "original": "Memorize: Scroll of Electric Field",
-    "string": "记忆：电击领域卷轴",
+    "string": "记忆：电场卷轴",
     "status": "TranslationComplete",
     "form_id": "062501E6|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35596,7 +35596,7 @@
   },
   {
     "original": "Memorize: Scroll of Exhaust",
-    "string": "记忆：耗尽卷轴",
+    "string": "记忆：力竭卷轴",
     "status": "TranslationComplete",
     "form_id": "0625023A|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35659,7 +35659,7 @@
   },
   {
     "original": "Memorize: Scroll of Poison Seed",
-    "string": "记忆：毒药种子卷轴",
+    "string": "记忆：毒素种子卷轴",
     "status": "TranslationComplete",
     "form_id": "06250256|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -35983,7 +35983,7 @@
   },
   {
     "original": "Memorize: Scroll of Dragonhide",
-    "string": "记忆：龙肤卷轴",
+    "string": "记忆：龙肤术卷轴",
     "status": "TranslationComplete",
     "form_id": "062502E6|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -36001,7 +36001,7 @@
   },
   {
     "original": "Memorize: Scroll of Ebonyflesh",
-    "string": "记忆：黑檀躯卷轴",
+    "string": "记忆：黑檀躯术卷轴",
     "status": "TranslationComplete",
     "form_id": "062502EE|PathsOfEmpyrean.esp",
     "type": "MISC FULL",

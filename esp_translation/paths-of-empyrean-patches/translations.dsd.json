@@ -9919,7 +9919,7 @@
   },
   {
     "original": "Memorize: Scroll of Malviser's Gauntlet",
-    "string": "记忆：马尔维瑟的鞭笞之日卷轴",
+    "string": "记忆：马尔维瑟的护手卷轴",
     "status": "TranslationComplete",
     "form_id": "08000023|PoE-Apocalypse-Patch.esp",
     "type": "MISC FULL",
@@ -9937,7 +9937,7 @@
   },
   {
     "original": "Memorize: Scroll of Talons of Nirn",
-    "string": "记忆：奈恩之利爪卷轴",
+    "string": "记忆：奈恩之爪卷轴",
     "status": "TranslationComplete",
     "form_id": "08000025|PoE-Apocalypse-Patch.esp",
     "type": "MISC FULL",
@@ -9946,7 +9946,7 @@
   },
   {
     "original": "Memorize: Scroll of Thrumming Stone",
-    "string": "记忆：嗡鸣石制卷轴",
+    "string": "记忆：嗡鸣之石卷轴",
     "status": "TranslationComplete",
     "form_id": "08000026|PoE-Apocalypse-Patch.esp",
     "type": "MISC FULL",
@@ -10216,7 +10216,7 @@
   },
   {
     "original": "Memorize: Scroll of Conjure Weeping Daedra",
-    "string": "记忆：召唤哭泣迪德拉卷轴",
+    "string": "记忆：召唤哀泣迪德拉卷轴",
     "status": "TranslationComplete",
     "form_id": "08000044|PoE-Apocalypse-Patch.esp",
     "type": "MISC FULL",
@@ -10252,7 +10252,7 @@
   },
   {
     "original": "Memorize: Scroll of Dragon's Teeth",
-    "string": "记忆：龙的牙齿卷轴",
+    "string": "记忆：龙牙卷轴",
     "status": "TranslationComplete",
     "form_id": "08000048|PoE-Apocalypse-Patch.esp",
     "type": "MISC FULL",
@@ -10324,7 +10324,7 @@
   },
   {
     "original": "Memorize: Scroll of Incendiary Flow",
-    "string": "记忆：燃烧流动卷轴",
+    "string": "记忆：燃烧涌流卷轴",
     "status": "TranslationComplete",
     "form_id": "08000050|PoE-Apocalypse-Patch.esp",
     "type": "MISC FULL",
@@ -10378,7 +10378,7 @@
   },
   {
     "original": "Memorize: Scroll of Fingers of the Mountain",
-    "string": "记忆：山之手指卷轴",
+    "string": "记忆：山之指卷轴",
     "status": "TranslationComplete",
     "form_id": "08000056|PoE-Apocalypse-Patch.esp",
     "type": "MISC FULL",
@@ -10396,7 +10396,7 @@
   },
   {
     "original": "Memorize: Scroll of Forbidden Sun",
-    "string": "记忆：禁忌太阳卷轴",
+    "string": "记忆：禁忌之阳卷轴",
     "status": "TranslationComplete",
     "form_id": "08000058|PoE-Apocalypse-Patch.esp",
     "type": "MISC FULL",
@@ -10477,7 +10477,7 @@
   },
   {
     "original": "Memorize: Scroll of Curse of the Silent",
-    "string": "记忆：寂静之诅咒卷轴",
+    "string": "记忆：寂静诅咒卷轴",
     "status": "TranslationComplete",
     "form_id": "08000061|PoE-Apocalypse-Patch.esp",
     "type": "MISC FULL",
@@ -10486,7 +10486,7 @@
   },
   {
     "original": "Memorize: Scroll of Mind Vision",
-    "string": "记忆：意志幻象卷轴",
+    "string": "记忆：心灵视觉卷轴",
     "status": "TranslationComplete",
     "form_id": "08000062|PoE-Apocalypse-Patch.esp",
     "type": "MISC FULL",
@@ -10522,7 +10522,7 @@
   },
   {
     "original": "Memorize: Scroll of Figment of Pain",
-    "string": "记忆：痛苦之幻影卷轴",
+    "string": "记忆：痛苦幻象卷轴",
     "status": "TranslationComplete",
     "form_id": "08000066|PoE-Apocalypse-Patch.esp",
     "type": "MISC FULL",
@@ -10558,7 +10558,7 @@
   },
   {
     "original": "Memorize: Scroll of Empathic Agony",
-    "string": "记忆：共情剧痛卷轴",
+    "string": "记忆：共感剧痛卷轴",
     "status": "TranslationComplete",
     "form_id": "0800006A|PoE-Apocalypse-Patch.esp",
     "type": "MISC FULL",
@@ -10585,7 +10585,7 @@
   },
   {
     "original": "Memorize: Scroll of Mimic's Cloak",
-    "string": "记忆：拟态的斗篷卷轴",
+    "string": "记忆：拟态斗篷卷轴",
     "status": "TranslationComplete",
     "form_id": "0800006D|PoE-Apocalypse-Patch.esp",
     "type": "MISC FULL",
@@ -10594,7 +10594,7 @@
   },
   {
     "original": "Memorize: Scroll of Mind Control",
-    "string": "记忆：意志控制卷轴",
+    "string": "记忆：心灵控制卷轴",
     "status": "TranslationComplete",
     "form_id": "0800006E|PoE-Apocalypse-Patch.esp",
     "type": "MISC FULL",
@@ -10630,7 +10630,7 @@
   },
   {
     "original": "Memorize: Scroll of Hidden Cobra",
-    "string": "记忆：隐藏眼镜蛇卷轴",
+    "string": "记忆：隐蔽眼镜蛇卷轴",
     "status": "TranslationComplete",
     "form_id": "08000072|PoE-Apocalypse-Patch.esp",
     "type": "MISC FULL",
@@ -10639,7 +10639,7 @@
   },
   {
     "original": "Memorize: Scroll of Last Word",
-    "string": "记忆：最后词卷轴",
+    "string": "记忆：最后之语卷轴",
     "status": "TranslationComplete",
     "form_id": "08000073|PoE-Apocalypse-Patch.esp",
     "type": "MISC FULL",
@@ -10657,7 +10657,7 @@
   },
   {
     "original": "Memorize: Scroll of Mirror Entity",
-    "string": "记忆：镜子实体卷轴",
+    "string": "记忆：镜像实体卷轴",
     "status": "TranslationComplete",
     "form_id": "08000075|PoE-Apocalypse-Patch.esp",
     "type": "MISC FULL",
@@ -10666,7 +10666,7 @@
   },
   {
     "original": "Memorize: Scroll of Pull From Eternity",
-    "string": "记忆：拉来自永恒卷轴",
+    "string": "记忆：自永恒中拉回卷轴",
     "status": "TranslationComplete",
     "form_id": "08000076|PoE-Apocalypse-Patch.esp",
     "type": "MISC FULL",
@@ -10675,7 +10675,7 @@
   },
   {
     "original": "Memorize: Scroll of Scream of Pain",
-    "string": "记忆：痛苦之尖啸卷轴",
+    "string": "记忆：痛苦尖啸卷轴",
     "status": "TranslationComplete",
     "form_id": "08000077|PoE-Apocalypse-Patch.esp",
     "type": "MISC FULL",
@@ -10747,7 +10747,7 @@
   },
   {
     "original": "Memorize: Scroll of Leech Seed",
-    "string": "记忆：吸取种子卷轴",
+    "string": "记忆：吸血种子卷轴",
     "status": "TranslationComplete",
     "form_id": "0800007F|PoE-Apocalypse-Patch.esp",
     "type": "MISC FULL",
@@ -10756,7 +10756,7 @@
   },
   {
     "original": "Memorize: Scroll of Mystic Wind",
-    "string": "记忆：秘术师风卷轴",
+    "string": "记忆：秘术之风卷轴",
     "status": "TranslationComplete",
     "form_id": "08000080|PoE-Apocalypse-Patch.esp",
     "type": "MISC FULL",
@@ -10783,7 +10783,7 @@
   },
   {
     "original": "Memorize: Scroll of Welling Blood",
-    "string": "记忆：涌出鲜血卷轴",
+    "string": "记忆：涌血卷轴",
     "status": "TranslationComplete",
     "form_id": "08000083|PoE-Apocalypse-Patch.esp",
     "type": "MISC FULL",
@@ -10801,7 +10801,7 @@
   },
   {
     "original": "Memorize: Scroll of Dust in the Clockwork",
-    "string": "记忆：齿轮间的尘埃卷轴",
+    "string": "记忆：齿轮中的尘埃卷轴",
     "status": "TranslationComplete",
     "form_id": "08000085|PoE-Apocalypse-Patch.esp",
     "type": "MISC FULL",
@@ -10810,7 +10810,7 @@
   },
   {
     "original": "Memorize: Scroll of Finger of Death",
-    "string": "记忆：死亡之手指卷轴",
+    "string": "记忆：死亡之指卷轴",
     "status": "TranslationComplete",
     "form_id": "08000086|PoE-Apocalypse-Patch.esp",
     "type": "MISC FULL",
@@ -10918,7 +10918,7 @@
   },
   {
     "original": "Memorize: Scroll of Circle of Death",
-    "string": "记忆：死亡之圆环卷轴",
+    "string": "记忆：死亡之环卷轴",
     "status": "TranslationComplete",
     "form_id": "08000092|PoE-Apocalypse-Patch.esp",
     "type": "MISC FULL",
@@ -10936,7 +10936,7 @@
   },
   {
     "original": "Memorize: Scroll of King's Heart",
-    "string": "记忆：国王的心脏卷轴",
+    "string": "记忆：国王之心卷轴",
     "status": "TranslationComplete",
     "form_id": "08000094|PoE-Apocalypse-Patch.esp",
     "type": "MISC FULL",
@@ -11008,7 +11008,7 @@
   },
   {
     "original": "Memorize: Scroll of Reynos' Fins",
-    "string": "记忆：雷诺斯'鳍卷轴",
+    "string": "记忆：雷诺斯的鳍卷轴",
     "status": "TranslationComplete",
     "form_id": "08000017|PoE-Apocalypse-Patch.esp",
     "type": "MISC FULL",
@@ -44326,7 +44326,7 @@
   },
   {
     "original": "Memorize: Scroll of Arclight Palm",
-    "string": "记忆：弧光手掌卷轴",
+    "string": "记忆：弧光掌击卷轴",
     "status": "TranslationComplete",
     "form_id": "08000816|PoE-Arclight-patch.esp",
     "type": "MISC FULL",
@@ -50617,7 +50617,7 @@
   },
   {
     "original": "Memorize: Scroll of Cold Burn Touch",
-    "string": "记忆：寒冷点燃触摸卷轴",
+    "string": "记忆：寒冷灼烧之触卷轴",
     "status": "TranslationComplete",
     "form_id": "08000822|PoE-FlamesofColdharbour-patch.esp",
     "type": "MISC FULL",
@@ -53578,7 +53578,7 @@
   },
   {
     "original": "Memorize: Scroll of Water Walking Boon",
-    "string": "记忆：水行走恩惠卷轴",
+    "string": "记忆：水上行走恩惠卷轴",
     "status": "TranslationComplete",
     "form_id": "0900080C|PoE-InconsequentialIncantations-Patch.esp",
     "type": "MISC FULL",
@@ -53641,7 +53641,7 @@
   },
   {
     "original": "Memorize: Scroll of Forcebolt (outdated)",
-    "string": "记忆：原力箭(过期)卷轴",
+    "string": "记忆：原力箭（过期）卷轴",
     "status": "TranslationComplete",
     "form_id": "09000828|PoE-InconsequentialIncantations-Patch.esp",
     "type": "MISC FULL",
@@ -53650,7 +53650,7 @@
   },
   {
     "original": "Memorize: Scroll of Kinetic Blast (outdated)",
-    "string": "记忆：动能爆裂(过期)卷轴",
+    "string": "记忆：动能爆裂（过期）卷轴",
     "status": "TranslationComplete",
     "form_id": "0900082C|PoE-InconsequentialIncantations-Patch.esp",
     "type": "MISC FULL",
@@ -54658,7 +54658,7 @@
   },
   {
     "original": "Memorize: Scroll of Moon Fire",
-    "string": "记忆：月亮火焰卷轴",
+    "string": "记忆：月火卷轴",
     "status": "TranslationComplete",
     "form_id": "0800081E|PoE-Lunaris-patch.esp",
     "type": "MISC FULL",
@@ -54676,7 +54676,7 @@
   },
   {
     "original": "Memorize: Scroll of the Luminous Moonlight Rune",
-    "string": "记忆：明光月光符文卷轴",
+    "string": "记忆：明亮月光符文卷轴",
     "status": "TranslationComplete",
     "form_id": "08000826|PoE-Lunaris-patch.esp",
     "type": "MISC FULL",
@@ -54694,7 +54694,7 @@
   },
   {
     "original": "Memorize: Scroll of Moonlight Touch",
-    "string": "记忆：月光触摸卷轴",
+    "string": "记忆：月光之触卷轴",
     "status": "TranslationComplete",
     "form_id": "0800082E|PoE-Lunaris-patch.esp",
     "type": "MISC FULL",
@@ -54712,7 +54712,7 @@
   },
   {
     "original": "Memorize: Scroll of Lunar Grasp",
-    "string": "记忆：月握卷轴",
+    "string": "记忆：月之擒握卷轴",
     "status": "TranslationComplete",
     "form_id": "08000836|PoE-Lunaris-patch.esp",
     "type": "MISC FULL",
@@ -54739,7 +54739,7 @@
   },
   {
     "original": "Memorize: Scroll of Lunar Aura",
-    "string": "记忆：月光环卷轴",
+    "string": "记忆：月华光环卷轴",
     "status": "TranslationComplete",
     "form_id": "08000842|PoE-Lunaris-patch.esp",
     "type": "MISC FULL",
@@ -54757,7 +54757,7 @@
   },
   {
     "original": "Memorize: Scroll of Lunar Detonation",
-    "string": "记忆：月爆炸卷轴",
+    "string": "记忆：月爆卷轴",
     "status": "TranslationComplete",
     "form_id": "0800084A|PoE-Lunaris-patch.esp",
     "type": "MISC FULL",
@@ -63298,7 +63298,7 @@
   },
   {
     "original": "Scroll of Ebonyflesh",
-    "string": "黑檀躯卷轴",
+    "string": "黑檀躯术卷轴",
     "status": "TranslationComplete",
     "form_id": "000A449E|PoE-Mysticism-Patch.esp",
     "type": "SCRL FULL",
@@ -63892,7 +63892,7 @@
   },
   {
     "original": "Scroll of Dragonhide",
-    "string": "龙肤卷轴",
+    "string": "龙肤术卷轴",
     "status": "TranslationComplete",
     "form_id": "000E0CD6|PoE-Mysticism-Patch.esp",
     "type": "SCRL FULL",
@@ -64207,7 +64207,7 @@
   },
   {
     "original": "Scroll of Hush",
-    "string": "寂静卷轴",
+    "string": "噤声术卷轴",
     "status": "TranslationComplete",
     "form_id": "07C6207D|PoE-Mysticism-Patch.esp",
     "type": "SCRL FULL",
@@ -64252,7 +64252,7 @@
   },
   {
     "original": "Scroll of Mute",
-    "string": "沉默卷轴",
+    "string": "禁言术卷轴",
     "status": "TranslationComplete",
     "form_id": "07C62090|PoE-Mysticism-Patch.esp",
     "type": "SCRL FULL",
@@ -65368,7 +65368,7 @@
   },
   {
     "original": "Memorize: Scroll of Wrath",
-    "string": "记忆：恼怒卷轴",
+    "string": "记忆：狂怒卷轴",
     "status": "TranslationComplete",
     "form_id": "080000A5|PoE-Mysticism-Patch.esp",
     "type": "MISC FULL",
@@ -65377,7 +65377,7 @@
   },
   {
     "original": "Memorize: Scroll of Arkay's Light",
-    "string": "记忆：阿尔凯的光卷轴",
+    "string": "记忆：阿尔凯之光卷轴",
     "status": "TranslationComplete",
     "form_id": "0800001F|PoE-Mysticism-Patch.esp",
     "type": "MISC FULL",
@@ -65422,7 +65422,7 @@
   },
   {
     "original": "Memorize: Scroll of Augur of Aetherius",
-    "string": "记忆：光界之占卜师卷轴",
+    "string": "记忆：光界占卜师卷轴",
     "status": "TranslationComplete",
     "form_id": "08000024|PoE-Mysticism-Patch.esp",
     "type": "MISC FULL",
@@ -65440,7 +65440,7 @@
   },
   {
     "original": "Memorize: Scroll of Blood Lance",
-    "string": "记忆：鲜血长枪卷轴",
+    "string": "记忆：鲜血长矛卷轴",
     "status": "TranslationComplete",
     "form_id": "08000026|PoE-Mysticism-Patch.esp",
     "type": "MISC FULL",
@@ -65449,7 +65449,7 @@
   },
   {
     "original": "Memorize: Scroll of the Bound Greatsword",
-    "string": "记忆：束缚巨剑卷轴",
+    "string": "记忆：凝聚巨剑卷轴",
     "status": "TranslationComplete",
     "form_id": "08000027|PoE-Mysticism-Patch.esp",
     "type": "MISC FULL",
@@ -65458,7 +65458,7 @@
   },
   {
     "original": "Memorize: Scroll of the Bound Mace",
-    "string": "记忆：束缚钉锤卷轴",
+    "string": "记忆：凝聚钉锤卷轴",
     "status": "TranslationComplete",
     "form_id": "08000028|PoE-Mysticism-Patch.esp",
     "type": "MISC FULL",
@@ -65467,7 +65467,7 @@
   },
   {
     "original": "Memorize: Scroll of the Bound War Axe",
-    "string": "记忆：束缚战争斧卷轴",
+    "string": "记忆：凝聚战斧卷轴",
     "status": "TranslationComplete",
     "form_id": "08000029|PoE-Mysticism-Patch.esp",
     "type": "MISC FULL",
@@ -65476,7 +65476,7 @@
   },
   {
     "original": "Memorize: Scroll of the Bound Warhammer",
-    "string": "记忆：束缚战锤卷轴",
+    "string": "记忆：凝聚战锤卷轴",
     "status": "TranslationComplete",
     "form_id": "0800002A|PoE-Mysticism-Patch.esp",
     "type": "MISC FULL",
@@ -65557,7 +65557,7 @@
   },
   {
     "original": "Memorize: Scroll of Circle of Life",
-    "string": "记忆：生命之圆环卷轴",
+    "string": "记忆：生命之环卷轴",
     "status": "TranslationComplete",
     "form_id": "08000033|PoE-Mysticism-Patch.esp",
     "type": "MISC FULL",
@@ -65773,7 +65773,7 @@
   },
   {
     "original": "Memorize: Scroll of Death Cloud",
-    "string": "记忆：死亡云卷轴",
+    "string": "记忆：死亡之云卷轴",
     "status": "TranslationComplete",
     "form_id": "0800004B|PoE-Mysticism-Patch.esp",
     "type": "MISC FULL",
@@ -65791,7 +65791,7 @@
   },
   {
     "original": "Memorize: Scroll of Disintegrate Weapon",
-    "string": "记忆：瓦解武器卷轴",
+    "string": "记忆：粉碎武器卷轴",
     "status": "TranslationComplete",
     "form_id": "0800004D|PoE-Mysticism-Patch.esp",
     "type": "MISC FULL",
@@ -65836,7 +65836,7 @@
   },
   {
     "original": "Memorize: Scroll of Electrocution",
-    "string": "记忆：电刑卷轴",
+    "string": "记忆：电击卷轴",
     "status": "TranslationComplete",
     "form_id": "08000052|PoE-Mysticism-Patch.esp",
     "type": "MISC FULL",
@@ -65845,7 +65845,7 @@
   },
   {
     "original": "Memorize: Scroll of Fade",
-    "string": "记忆：消逝卷轴",
+    "string": "记忆：凋零卷轴",
     "status": "TranslationComplete",
     "form_id": "08000053|PoE-Mysticism-Patch.esp",
     "type": "MISC FULL",
@@ -65881,7 +65881,7 @@
   },
   {
     "original": "Memorize: Scroll of the Finger of the Mountain",
-    "string": "记忆：山之手指卷轴",
+    "string": "记忆：山之指卷轴",
     "status": "TranslationComplete",
     "form_id": "08000057|PoE-Mysticism-Patch.esp",
     "type": "MISC FULL",
@@ -65926,7 +65926,7 @@
   },
   {
     "original": "Memorize: Scroll of Font of Strength",
-    "string": "记忆：强力之泉源卷轴",
+    "string": "记忆：力量之泉卷轴",
     "status": "TranslationComplete",
     "form_id": "0800005C|PoE-Mysticism-Patch.esp",
     "type": "MISC FULL",
@@ -65935,7 +65935,7 @@
   },
   {
     "original": "Memorize: Scroll of Font of Wisdom",
-    "string": "记忆：智慧之泉源卷轴",
+    "string": "记忆：智慧之泉卷轴",
     "status": "TranslationComplete",
     "form_id": "0800005D|PoE-Mysticism-Patch.esp",
     "type": "MISC FULL",
@@ -65971,7 +65971,7 @@
   },
   {
     "original": "Memorize: Scroll of Grand Weakness to Fire",
-    "string": "记忆：特大火焰虚弱卷轴",
+    "string": "记忆：强效火焰虚弱卷轴",
     "status": "TranslationComplete",
     "form_id": "08000061|PoE-Mysticism-Patch.esp",
     "type": "MISC FULL",
@@ -65980,7 +65980,7 @@
   },
   {
     "original": "Memorize: Scroll of Grand Weakness to Frost",
-    "string": "记忆：特大寒霜虚弱卷轴",
+    "string": "记忆：强效寒霜虚弱卷轴",
     "status": "TranslationComplete",
     "form_id": "08000062|PoE-Mysticism-Patch.esp",
     "type": "MISC FULL",
@@ -65989,7 +65989,7 @@
   },
   {
     "original": "Memorize: Scroll of Grand Weakness to Poison",
-    "string": "记忆：特大毒素虚弱卷轴",
+    "string": "记忆：强效毒素虚弱卷轴",
     "status": "TranslationComplete",
     "form_id": "08000063|PoE-Mysticism-Patch.esp",
     "type": "MISC FULL",
@@ -65998,7 +65998,7 @@
   },
   {
     "original": "Memorize: Scroll of Grand Weakness to Shock",
-    "string": "记忆：特大闪电虚弱卷轴",
+    "string": "记忆：强效闪电虚弱卷轴",
     "status": "TranslationComplete",
     "form_id": "08000064|PoE-Mysticism-Patch.esp",
     "type": "MISC FULL",
@@ -66007,7 +66007,7 @@
   },
   {
     "original": "Memorize: Scroll of Hush",
-    "string": "记忆：寂静卷轴",
+    "string": "记忆：噤声术卷轴",
     "status": "TranslationComplete",
     "form_id": "08000065|PoE-Mysticism-Patch.esp",
     "type": "MISC FULL",
@@ -66070,7 +66070,7 @@
   },
   {
     "original": "Memorize: Scroll of Mute",
-    "string": "记忆：沉默卷轴",
+    "string": "记忆：禁言术卷轴",
     "status": "TranslationComplete",
     "form_id": "0800006C|PoE-Mysticism-Patch.esp",
     "type": "MISC FULL",
@@ -66079,7 +66079,7 @@
   },
   {
     "original": "Memorize: Scroll of Open Adept Lock",
-    "string": "记忆：打开老手锁卷轴",
+    "string": "记忆：开启老手锁卷轴",
     "status": "TranslationComplete",
     "form_id": "0800006D|PoE-Mysticism-Patch.esp",
     "type": "MISC FULL",
@@ -66088,7 +66088,7 @@
   },
   {
     "original": "Memorize: Scroll of Open Apprentice Lock",
-    "string": "记忆：打开学徒锁卷轴",
+    "string": "记忆：开启学徒锁卷轴",
     "status": "TranslationComplete",
     "form_id": "0800006E|PoE-Mysticism-Patch.esp",
     "type": "MISC FULL",
@@ -66097,7 +66097,7 @@
   },
   {
     "original": "Memorize: Scroll of Open Expert Lock",
-    "string": "记忆：打开专家锁卷轴",
+    "string": "记忆：开启专家锁卷轴",
     "status": "TranslationComplete",
     "form_id": "0800006F|PoE-Mysticism-Patch.esp",
     "type": "MISC FULL",
@@ -66106,7 +66106,7 @@
   },
   {
     "original": "Memorize: Scroll of Open Novice Lock",
-    "string": "记忆：打开新手锁卷轴",
+    "string": "记忆：开启新手锁卷轴",
     "status": "TranslationComplete",
     "form_id": "08000070|PoE-Mysticism-Patch.esp",
     "type": "MISC FULL",
@@ -66124,7 +66124,7 @@
   },
   {
     "original": "Memorize: Scroll of Pack Mule",
-    "string": "记忆：结群骡卷轴",
+    "string": "记忆：驮骡卷轴",
     "status": "TranslationComplete",
     "form_id": "08000072|PoE-Mysticism-Patch.esp",
     "type": "MISC FULL",
@@ -66223,7 +66223,7 @@
   },
   {
     "original": "Memorize: Scroll of Searing Grasp",
-    "string": "记忆：灼烧握卷轴",
+    "string": "记忆：灼烧擒握卷轴",
     "status": "TranslationComplete",
     "form_id": "0800007D|PoE-Mysticism-Patch.esp",
     "type": "MISC FULL",
@@ -66232,7 +66232,7 @@
   },
   {
     "original": "Memorize: Scroll of Sea Stride",
-    "string": "记忆：海迈步卷轴",
+    "string": "记忆：踏海卷轴",
     "status": "TranslationComplete",
     "form_id": "0800007E|PoE-Mysticism-Patch.esp",
     "type": "MISC FULL",
@@ -66241,7 +66241,7 @@
   },
   {
     "original": "Memorize: Scroll of Shocking Touch",
-    "string": "记忆：电击触摸卷轴",
+    "string": "记忆：电击之触卷轴",
     "status": "TranslationComplete",
     "form_id": "0800007F|PoE-Mysticism-Patch.esp",
     "type": "MISC FULL",
@@ -66286,7 +66286,7 @@
   },
   {
     "original": "Memorize: Scroll of Siphon Spirit",
-    "string": "记忆：虹吸精魂卷轴",
+    "string": "记忆：精魂虹吸卷轴",
     "status": "TranslationComplete",
     "form_id": "08000084|PoE-Mysticism-Patch.esp",
     "type": "MISC FULL",
@@ -66331,7 +66331,7 @@
   },
   {
     "original": "Memorize: Scroll of Static Touch",
-    "string": "记忆：静电触摸卷轴",
+    "string": "记忆：静电之触卷轴",
     "status": "TranslationComplete",
     "form_id": "08000089|PoE-Mysticism-Patch.esp",
     "type": "MISC FULL",
@@ -66358,7 +66358,7 @@
   },
   {
     "original": "Memorize: Scroll of Sunlight Touch",
-    "string": "记忆：阳光触摸卷轴",
+    "string": "记忆：阳光之触卷轴",
     "status": "TranslationComplete",
     "form_id": "0800008C|PoE-Mysticism-Patch.esp",
     "type": "MISC FULL",
@@ -66403,7 +66403,7 @@
   },
   {
     "original": "Memorize: Scroll of Thundering Grasp",
-    "string": "记忆：雷鸣握卷轴",
+    "string": "记忆：雷鸣擒握卷轴",
     "status": "TranslationComplete",
     "form_id": "08000091|PoE-Mysticism-Patch.esp",
     "type": "MISC FULL",
@@ -66448,7 +66448,7 @@
   },
   {
     "original": "Memorize: Scroll of Vampiric Grasp",
-    "string": "记忆：吸血握卷轴",
+    "string": "记忆：吸血擒握卷轴",
     "status": "TranslationComplete",
     "form_id": "08000096|PoE-Mysticism-Patch.esp",
     "type": "MISC FULL",
@@ -66466,7 +66466,7 @@
   },
   {
     "original": "Memorize: Scroll of Vampiric Touch",
-    "string": "记忆：吸血触摸卷轴",
+    "string": "记忆：吸血之触卷轴",
     "status": "TranslationComplete",
     "form_id": "08000098|PoE-Mysticism-Patch.esp",
     "type": "MISC FULL",
@@ -66520,7 +66520,7 @@
   },
   {
     "original": "Memorize: Scroll of Viper's Grasp",
-    "string": "记忆：毒蛇的握卷轴",
+    "string": "记忆：毒蛇之握卷轴",
     "status": "TranslationComplete",
     "form_id": "0800009E|PoE-Mysticism-Patch.esp",
     "type": "MISC FULL",
@@ -69184,7 +69184,7 @@
   },
   {
     "original": "Memorize: Scroll of the Rejuvenating Touch",
-    "string": "记忆：回春触摸卷轴",
+    "string": "记忆：回春之触卷轴",
     "status": "TranslationComplete",
     "form_id": "08000852|PoE-Natura-Patch.esp",
     "type": "MISC FULL",
@@ -69220,7 +69220,7 @@
   },
   {
     "original": "Memorize: Scroll of Oak Heart",
-    "string": "记忆：橡木心脏卷轴",
+    "string": "记忆：橡树之心卷轴",
     "status": "TranslationComplete",
     "form_id": "08000862|PoE-Natura-Patch.esp",
     "type": "MISC FULL",
@@ -69274,7 +69274,7 @@
   },
   {
     "original": "Memorize: Scroll of Life Renewal",
-    "string": "记忆：生命更新卷轴",
+    "string": "记忆：生命焕新卷轴",
     "status": "TranslationComplete",
     "form_id": "0800087A|PoE-Natura-Patch.esp",
     "type": "MISC FULL",
@@ -69301,7 +69301,7 @@
   },
   {
     "original": "Memorize: Scroll of Life Invigoration",
-    "string": "记忆：生命鼓舞卷轴",
+    "string": "记忆：生命振奋卷轴",
     "status": "TranslationComplete",
     "form_id": "08000886|PoE-Natura-Patch.esp",
     "type": "MISC FULL",
@@ -69436,7 +69436,7 @@
   },
   {
     "original": "Memorize: Scroll of the Dire Wolf",
-    "string": "记忆：可怕狼卷轴",
+    "string": "记忆：恐狼卷轴",
     "status": "TranslationComplete",
     "form_id": "080008C2|PoE-Natura-Patch.esp",
     "type": "MISC FULL",
@@ -69490,7 +69490,7 @@
   },
   {
     "original": "Memorize: Scroll of the Stone Atronach",
-    "string": "记忆：石制侍灵卷轴",
+    "string": "记忆：岩石侍灵卷轴",
     "status": "TranslationComplete",
     "form_id": "080008DA|PoE-Natura-Patch.esp",
     "type": "MISC FULL",
@@ -69580,7 +69580,7 @@
   },
   {
     "original": "Memorize: Scroll of the Stone Monarch",
-    "string": "记忆：石制君王卷轴",
+    "string": "记忆：岩石君王卷轴",
     "status": "TranslationComplete",
     "form_id": "08000902|PoE-Natura-Patch.esp",
     "type": "MISC FULL",
@@ -69598,7 +69598,7 @@
   },
   {
     "original": "Memorize: Scroll of Stone Cloak",
-    "string": "记忆：石制斗篷卷轴",
+    "string": "记忆：岩石斗篷卷轴",
     "status": "TranslationComplete",
     "form_id": "0800090A|PoE-Natura-Patch.esp",
     "type": "MISC FULL",
@@ -69607,7 +69607,7 @@
   },
   {
     "original": "Memorize: Scroll of the Stone Throw",
-    "string": "记忆：石制投掷卷轴",
+    "string": "记忆：掷石卷轴",
     "status": "TranslationComplete",
     "form_id": "0800090E|PoE-Natura-Patch.esp",
     "type": "MISC FULL",
@@ -69616,7 +69616,7 @@
   },
   {
     "original": "Memorize: Scroll of Stone Crack",
-    "string": "记忆：石制裂痕卷轴",
+    "string": "记忆：岩石裂隙卷轴",
     "status": "TranslationComplete",
     "form_id": "08000912|PoE-Natura-Patch.esp",
     "type": "MISC FULL",
@@ -69625,7 +69625,7 @@
   },
   {
     "original": "Memorize: Scroll of Stone Shattering",
-    "string": "记忆：石制粉碎卷轴",
+    "string": "记忆：岩石粉碎卷轴",
     "status": "TranslationComplete",
     "form_id": "08000916|PoE-Natura-Patch.esp",
     "type": "MISC FULL",
@@ -69670,7 +69670,7 @@
   },
   {
     "original": "Memorize: Scroll of Wind Blade",
-    "string": "记忆：风刀锋卷轴",
+    "string": "记忆：风之刃卷轴",
     "status": "TranslationComplete",
     "form_id": "0800092A|PoE-Natura-Patch.esp",
     "type": "MISC FULL",
@@ -69760,7 +69760,7 @@
   },
   {
     "original": "Memorize: Scroll of Elusive",
-    "string": "记忆：难以捉摸卷轴",
+    "string": "记忆：飘忽卷轴",
     "status": "TranslationComplete",
     "form_id": "08000952|PoE-Natura-Patch.esp",
     "type": "MISC FULL",
@@ -69796,7 +69796,7 @@
   },
   {
     "original": "Memorize: Scroll of Locust Touch",
-    "string": "记忆：蝗虫触摸卷轴",
+    "string": "记忆：蝗虫之触卷轴",
     "status": "TranslationComplete",
     "form_id": "08000962|PoE-Natura-Patch.esp",
     "type": "MISC FULL",
@@ -69814,7 +69814,7 @@
   },
   {
     "original": "Memorize: Scroll of Locust Grasp",
-    "string": "记忆：蝗虫握卷轴",
+    "string": "记忆：蝗虫擒握卷轴",
     "status": "TranslationComplete",
     "form_id": "0800096A|PoE-Natura-Patch.esp",
     "type": "MISC FULL",
@@ -69859,7 +69859,7 @@
   },
   {
     "original": "Memorize: Scroll of Stone Fist",
-    "string": "记忆：石制拳卷轴",
+    "string": "记忆：岩石之拳卷轴",
     "status": "TranslationComplete",
     "form_id": "0800097E|PoE-Natura-Patch.esp",
     "type": "MISC FULL",
@@ -69895,7 +69895,7 @@
   },
   {
     "original": "Memorize: Scroll of Water Palm",
-    "string": "记忆：水手掌卷轴",
+    "string": "记忆：水之掌卷轴",
     "status": "TranslationComplete",
     "form_id": "0800098E|PoE-Natura-Patch.esp",
     "type": "MISC FULL",
@@ -69913,7 +69913,7 @@
   },
   {
     "original": "Memorize: Scroll of Wind Push",
-    "string": "记忆：风推动卷轴",
+    "string": "记忆：风之推卷轴",
     "status": "TranslationComplete",
     "form_id": "08000996|PoE-Natura-Patch.esp",
     "type": "MISC FULL",
@@ -69931,7 +69931,7 @@
   },
   {
     "original": "Memorize: Scroll of Wind Blow",
-    "string": "记忆：风打击卷轴",
+    "string": "记忆：风之吹袭卷轴",
     "status": "TranslationComplete",
     "form_id": "0800099E|PoE-Natura-Patch.esp",
     "type": "MISC FULL",
@@ -69940,7 +69940,7 @@
   },
   {
     "original": "Memorize: Scroll of the Stone Rune",
-    "string": "记忆：石制符文卷轴",
+    "string": "记忆：岩石符文卷轴",
     "status": "TranslationComplete",
     "form_id": "080009A2|PoE-Natura-Patch.esp",
     "type": "MISC FULL",
@@ -69949,7 +69949,7 @@
   },
   {
     "original": "Memorize: Scroll of the Greater Stone Rune",
-    "string": "记忆：大型石制符文卷轴",
+    "string": "记忆：大型岩石符文卷轴",
     "status": "TranslationComplete",
     "form_id": "080009A6|PoE-Natura-Patch.esp",
     "type": "MISC FULL",
@@ -70066,7 +70066,7 @@
   },
   {
     "original": "Memorize: Scroll of Stone Burst",
-    "string": "记忆：石制爆发卷轴",
+    "string": "记忆：岩石爆发卷轴",
     "status": "TranslationComplete",
     "form_id": "080009DA|PoE-Natura-Patch.esp",
     "type": "MISC FULL",
@@ -70075,7 +70075,7 @@
   },
   {
     "original": "Memorize: Scroll of Water Surge",
-    "string": "记忆：水涌动卷轴",
+    "string": "记忆：水之涌动卷轴",
     "status": "TranslationComplete",
     "form_id": "080009DE|PoE-Natura-Patch.esp",
     "type": "MISC FULL",
@@ -70120,7 +70120,7 @@
   },
   {
     "original": "Memorize: Scroll of Water Lance",
-    "string": "记忆：水长枪卷轴",
+    "string": "记忆：水之长矛卷轴",
     "status": "TranslationComplete",
     "form_id": "080009F2|PoE-Natura-Patch.esp",
     "type": "MISC FULL",
@@ -71191,7 +71191,7 @@
   },
   {
     "original": "Memorize: Scroll of Eldritch Grasp",
-    "string": "记忆：诡异握卷轴",
+    "string": "记忆：诡异擒握卷轴",
     "status": "TranslationComplete",
     "form_id": "0800082F|PoE-Necrom-patch.esp",
     "type": "MISC FULL",
@@ -71209,7 +71209,7 @@
   },
   {
     "original": "Memorize: Scroll of Eldritch Injection",
-    "string": "记忆：诡异注射卷轴",
+    "string": "记忆：诡异注入卷轴",
     "status": "TranslationComplete",
     "form_id": "08000837|PoE-Necrom-patch.esp",
     "type": "MISC FULL",
@@ -72820,7 +72820,7 @@
   },
   {
     "original": "Memorize: Scroll of Shadow Rend",
-    "string": "记忆：影子撕裂卷轴",
+    "string": "记忆：暗影撕裂卷轴",
     "status": "TranslationComplete",
     "form_id": "08000815|PoE-ShadowSpellPackage-Patch.esp",
     "type": "MISC FULL",
@@ -72874,7 +72874,7 @@
   },
   {
     "original": "Memorize: Scroll of Mind Control",
-    "string": "记忆：意志控制卷轴",
+    "string": "记忆：心灵控制卷轴",
     "status": "TranslationComplete",
     "form_id": "0800082D|PoE-ShadowSpellPackage-Patch.esp",
     "type": "MISC FULL",
@@ -72883,7 +72883,7 @@
   },
   {
     "original": "Memorize: Scroll of Mind Blast",
-    "string": "记忆：意志爆裂卷轴",
+    "string": "记忆：心灵爆裂卷轴",
     "status": "TranslationComplete",
     "form_id": "08000831|PoE-ShadowSpellPackage-Patch.esp",
     "type": "MISC FULL",
@@ -72901,7 +72901,7 @@
   },
   {
     "original": "Memorize: Scroll of Umbra' Keth",
-    "string": "记忆：蚀影'凯斯卷轴",
+    "string": "记忆：乌姆布拉·凯斯卷轴",
     "status": "TranslationComplete",
     "form_id": "08000839|PoE-ShadowSpellPackage-Patch.esp",
     "type": "MISC FULL",
@@ -72910,7 +72910,7 @@
   },
   {
     "original": "Memorize: Scroll of Shadow Atronach",
-    "string": "记忆：影子侍灵卷轴",
+    "string": "记忆：暗影侍灵卷轴",
     "status": "TranslationComplete",
     "form_id": "0800083D|PoE-ShadowSpellPackage-Patch.esp",
     "type": "MISC FULL",
@@ -74449,7 +74449,7 @@
   },
   {
     "original": "Memorize: Scroll of Astral Contact",
-    "string": "记忆：星界联系卷轴",
+    "string": "记忆：星界接触卷轴",
     "status": "TranslationComplete",
     "form_id": "08000838|PoE-Stellaris-patch.esp",
     "type": "MISC FULL",
@@ -74494,7 +74494,7 @@
   },
   {
     "original": "Memorize: Scroll of Astral Star Detonation",
-    "string": "记忆：星界星辰爆裂卷轴",
+    "string": "记忆：星界星辰爆炸卷轴",
     "status": "TranslationComplete",
     "form_id": "0800084C|PoE-Stellaris-patch.esp",
     "type": "MISC FULL",
@@ -74827,7 +74827,7 @@
   },
   {
     "original": "Memorize: Scroll of Lightning Flood",
-    "string": "记忆：闪电洪水卷轴",
+    "string": "记忆：闪电洪流卷轴",
     "status": "TranslationComplete",
     "form_id": "08000802|PoE-StormCallingMagic2-Patch.esp",
     "type": "MISC FULL",
@@ -75673,7 +75673,7 @@
   },
   {
     "original": "Memorize: Scroll of Molten Touch",
-    "string": "记忆：熔岩触摸卷轴",
+    "string": "记忆：熔岩之触卷轴",
     "status": "TranslationComplete",
     "form_id": "08000838|PoE-Vulcano-patch.esp",
     "type": "MISC FULL",
@@ -75682,7 +75682,7 @@
   },
   {
     "original": "Memorize: Scroll of Molten Blade",
-    "string": "记忆：熔岩刀锋卷轴",
+    "string": "记忆：熔岩之刃卷轴",
     "status": "TranslationComplete",
     "form_id": "0800083C|PoE-Vulcano-patch.esp",
     "type": "MISC FULL",
