@@ -415,7 +415,7 @@
   },
   {
     "original": "Undead take <mag> points of damage and stagger.",
-    "string": "亡灵受到 <mag> 点伤害并踉跄。",
+    "string": "亡灵受到 <mag> 点伤害并失衡。",
     "status": "TranslationComplete",
     "form_id": "05000817|PoE Holy Templar Magic Patch.esp",
     "type": "MGEF DNAM",
@@ -4699,7 +4699,7 @@
   },
   {
     "original": "Stagger Area Attack",
-    "string": "交错范围攻击",
+    "string": "失衡范围攻击",
     "status": "TranslationComplete",
     "form_id": "000B8F52|PoE-AetherialTomesPatch.esp",
     "type": "MGEF FULL",
@@ -4735,7 +4735,7 @@
   },
   {
     "original": "Stagger Area Attack",
-    "string": "交错范围攻击",
+    "string": "失衡范围攻击",
     "status": "TranslationComplete",
     "form_id": "000C5C0B|PoE-AetherialTomesPatch.esp",
     "type": "MGEF FULL",
@@ -13060,7 +13060,7 @@
   },
   {
     "original": "Reduces target's frost resistance by <mag><%> for <dur> seconds. The target takes <mag> frost damage and are briefly staggered whenever they're hit. ",
-    "string": "在 <dur> 秒内使目标的寒霜抗性降低 <mag><%>。目标受到 <mag> 点寒霜伤害，且每次被命中时短暂踉跄。 ",
+    "string": "在 <dur> 秒内使目标的寒霜抗性降低 <mag><%>。目标受到 <mag> 点寒霜伤害，且每次被命中时短暂失衡。 ",
     "status": "TranslationComplete",
     "form_id": "05126371|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -13690,7 +13690,7 @@
   },
   {
     "original": "Reduces target's frost resistance by <mag><%> for <dur> seconds. While this effect is active, weapon attacks deal bonus frost damage toward and have a <50%> chance to stagger the target. ",
-    "string": "在 <dur> 秒内使目标的寒霜抗性降低 <mag><%>。此效果激活期间，武器攻击会造成额外寒霜伤害，并有 <50%> 几率使目标踉跄。 ",
+    "string": "在 <dur> 秒内使目标的寒霜抗性降低 <mag><%>。此效果激活期间，武器攻击会造成额外寒霜伤害，并有 <50%> 几率使目标失衡。 ",
     "status": "TranslationComplete",
     "form_id": "051FAE7A|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -14347,7 +14347,7 @@
   },
   {
     "original": "Create a powerful flame in hand that deals <mag> damage to all enemies standing in front of you and staggers blocking enemies.",
-    "string": "在手中创造一团强力火焰，对你面前的所有敌人造成 <mag> 点伤害，并使格挡中的敌人踉跄。",
+    "string": "在手中创造一团强力火焰，对你面前的所有敌人造成 <mag> 点伤害，并使格挡中的敌人失衡。",
     "status": "TranslationComplete",
     "form_id": "052E8EBD|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -14824,7 +14824,7 @@
   },
   {
     "original": "A massive column of ice that does <mag> points of frost damage to Health and Stamina in a 10 foot radius. Deals <50%> bonus damage to slowed, paralyzed, or frozen targets and staggers them.",
-    "string": "一根巨大的冰柱，对 10 英尺半径内的生命和耐力造成 <mag> 点寒霜伤害。对减速、麻痹或冻结的目标造成 <50%> 额外伤害并使其踉跄。",
+    "string": "一根巨大的冰柱，对 10 英尺半径内的生命和耐力造成 <mag> 点寒霜伤害。对减速、麻痹或冻结的目标造成 <50%> 额外伤害并使其失衡。",
     "status": "TranslationComplete",
     "form_id": "0537BC78|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -14905,7 +14905,7 @@
   },
   {
     "original": "Reduces target's frost resistance by <mag><%> for <dur> seconds. While this effect is active, weapon attacks deal bonus frost damage toward and have a <70%> chance to stagger the target. ",
-    "string": "在 <dur> 秒内使目标的寒霜抗性降低 <mag><%>。此效果激活期间，武器攻击会造成额外寒霜伤害，并有 <70%> 几率使目标踉跄。 ",
+    "string": "在 <dur> 秒内使目标的寒霜抗性降低 <mag><%>。此效果激活期间，武器攻击会造成额外寒霜伤害，并有 <70%> 几率使目标失衡。 ",
     "status": "TranslationComplete",
     "form_id": "05390095|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -16138,7 +16138,7 @@
   },
   {
     "original": "Sends out a slow blast of ice that deals <mag> frost damage in a 10 foot radius. Units hit take <50%> bonus damage and are staggered if they have <50%> or less stamina remaining. ",
-    "string": "发出一道缓慢的寒冰冲击，在 10 英尺半径内造成 <mag> 点寒霜伤害。命中的单位受到 <50%> 额外伤害，若剩余耐力不高于 <50%> 则踉跄。 ",
+    "string": "发出一道缓慢的寒冰冲击，在 10 英尺半径内造成 <mag> 点寒霜伤害。命中的单位受到 <50%> 额外伤害，若剩余耐力不高于 <50%> 则失衡。 ",
     "status": "TranslationComplete",
     "form_id": "055C3574|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -19720,7 +19720,7 @@
   },
   {
     "original": "Resist Damage",
-    "string": "伤害抵抗",
+    "string": "伤害抗性",
     "status": "TranslationComplete",
     "form_id": "058AC90A|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -19963,7 +19963,7 @@
   },
   {
     "original": "A blast of raging, all-consuming heat that does <mag> points of fire damage. If the target is casting a frost spell, they are staggered and burned for <500%> damage over <5> seconds. ",
-    "string": "一股狂暴、吞噬一切的热浪，造成 <mag> 点火焰伤害。若目标正在施放寒霜法术，则会踉跄并在 <5> 秒内受到 <500%> 伤害的灼烧。 ",
+    "string": "一股狂暴、吞噬一切的热浪，造成 <mag> 点火焰伤害。若目标正在施放寒霜法术，则会失衡并在 <5> 秒内受到 <500%> 伤害的灼烧。 ",
     "status": "TranslationComplete",
     "form_id": "058CAF6C|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -20080,7 +20080,7 @@
   },
   {
     "original": "A blast of raging, all-consuming heat that does <mag> points of fire damage. If the target is casting a frost spell, they are staggered and burned for <500%> damage over <5> seconds. ",
-    "string": "一股狂暴、吞噬一切的热浪，造成 <mag> 点火焰伤害。若目标正在施放寒霜法术，则会踉跄并在 <5> 秒内受到 <500%> 伤害的灼烧。 ",
+    "string": "一股狂暴、吞噬一切的热浪，造成 <mag> 点火焰伤害。若目标正在施放寒霜法术，则会失衡并在 <5> 秒内受到 <500%> 伤害的灼烧。 ",
     "status": "TranslationComplete",
     "form_id": "058D5184|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -20107,7 +20107,7 @@
   },
   {
     "original": "Sends out a slow blast of ice that deals <mag> frost damage in a 15 foot radius. Units hit are staggered if they have <50%> or less stamina remaining. ",
-    "string": "发出一道缓慢的寒冰冲击，在 15 英尺半径内造成 <mag> 点寒霜伤害。若命中单位的剩余耐力不高于 <50%>，则使其踉跄。 ",
+    "string": "发出一道缓慢的寒冰冲击，在 15 英尺半径内造成 <mag> 点寒霜伤害。若命中单位的剩余耐力不高于 <50%>，则使其失衡。 ",
     "status": "TranslationComplete",
     "form_id": "058D518C|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -21790,7 +21790,7 @@
   },
   {
     "original": "A pillar of light that deals <mag> plus <15%> of the target's max health <(Max 500)> as magical damage per second, staggering units hit. Costs <15%> of your max magicka per second, but you are invulnerable while casting.",
-    "string": "一道光柱，每秒造成 <mag> 点加上目标最大生命 <15%> 的魔法伤害 <(Max 500)>，并使命中的单位踉跄。每秒消耗你最大魔力的 <15%>，但施放期间你无敌。",
+    "string": "一道光柱，每秒造成 <mag> 点加上目标最大生命 <15%> 的魔法伤害 <(Max 500)>，并使命中的单位失衡。每秒消耗你最大魔力的 <15%>，但施放期间你无敌。",
     "status": "TranslationComplete",
     "form_id": "05A0A22E|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -22015,7 +22015,7 @@
   },
   {
     "original": "Channel to restore <25> health and stamina per second and increase your armor and magic resist while draining your magicka. Release to send out a shockwave that deals <mag> magic damage and staggers enemies within 20 feet. ",
-    "string": "引导时每秒恢复 <25> 点生命和耐力，提高护甲和魔法抗性，同时消耗你的魔力。释放会发出一道冲击波，造成 <mag> 点魔法伤害并使 20 英尺内的敌人踉跄。 ",
+    "string": "引导时每秒恢复 <25> 点生命和耐力，提高护甲和魔法抗性，同时消耗你的魔力。释放会发出一道冲击波，造成 <mag> 点魔法伤害并使 20 英尺内的敌人失衡。 ",
     "status": "TranslationComplete",
     "form_id": "05A1E662|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -24526,7 +24526,7 @@
   },
   {
     "original": "Sends out a slow blast of ice that deals <mag> frost damage in a 10 foot radius. Units hit take <50%> bonus damage and are staggered if they have <50%> or less stamina remaining. ",
-    "string": "发出一道缓慢的寒冰冲击，在 10 英尺半径内造成 <mag> 点寒霜伤害。命中的单位受到 <50%> 额外伤害，若剩余耐力不高于 <50%> 则踉跄。 ",
+    "string": "发出一道缓慢的寒冰冲击，在 10 英尺半径内造成 <mag> 点寒霜伤害。命中的单位受到 <50%> 额外伤害，若剩余耐力不高于 <50%> 则失衡。 ",
     "status": "TranslationComplete",
     "form_id": "05B442BE|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -27532,7 +27532,7 @@
   },
   {
     "original": "Interrupts the target if they're casting a spell, shattering wards, causing positive effects to be applied to you and negative ones to be cast on the target. If they're power attacking, staggers them instead and deals <mag> magical damage.",
-    "string": "若目标正在施放法术则打断其施法，击碎防护；增益效果会施加于你，减益效果会施加于目标。若目标正在强力攻击，则改为使其踉跄并造成 <mag> 点魔法伤害。",
+    "string": "若目标正在施放法术则打断其施法，击碎防护；增益效果会施加于你，减益效果会施加于目标。若目标正在强力攻击，则改为使其失衡并造成 <mag> 点魔法伤害。",
     "status": "TranslationComplete",
     "form_id": "05CFE24E|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -32932,7 +32932,7 @@
   },
   {
     "original": "Stagger Area Attack",
-    "string": "交错范围攻击",
+    "string": "失衡范围攻击",
     "status": "TranslationComplete",
     "form_id": "05F82587|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -46207,7 +46207,7 @@
   },
   {
     "original": "Thistle",
-    "string": "蓟花",
+    "string": "蓟",
     "status": "TranslationComplete",
     "form_id": "000B91F0|PoE-CACO-Patch.esp",
     "type": "TREE FULL",
@@ -46747,7 +46747,7 @@
   },
   {
     "original": "Thistle",
-    "string": "蓟花",
+    "string": "蓟",
     "status": "TranslationComplete",
     "form_id": "030110CC|PoE-CACO-Patch.esp",
     "type": "TREE FULL",
@@ -46801,7 +46801,7 @@
   },
   {
     "original": "Emperor Parasol Moss",
-    "string": "御伞苔",
+    "string": "帝王伞苔",
     "status": "TranslationComplete",
     "form_id": "0401FF64|PoE-CACO-Patch.esp",
     "type": "TREE FULL",
@@ -46810,7 +46810,7 @@
   },
   {
     "original": "Emperor Parasol Moss",
-    "string": "御伞苔",
+    "string": "帝王伞苔",
     "status": "TranslationComplete",
     "form_id": "0401FF65|PoE-CACO-Patch.esp",
     "type": "TREE FULL",
@@ -46819,7 +46819,7 @@
   },
   {
     "original": "Emperor Parasol Moss",
-    "string": "御伞苔",
+    "string": "帝王伞苔",
     "status": "TranslationComplete",
     "form_id": "0401FF66|PoE-CACO-Patch.esp",
     "type": "TREE FULL",
@@ -49357,7 +49357,7 @@
   },
   {
     "original": "Ice pillars erupt from the ground, dealing <mag> damage to Health and Stamina. Deals up to quadruple damage based on how many pillars hit. Targets stagger.",
-    "string": "冰柱从地面喷发，对生命和耐力造成 <mag> 点伤害。根据命中的冰柱数量，伤害最高提升至四倍。目标会踉跄。",
+    "string": "冰柱从地面喷发，对生命和耐力造成 <mag> 点伤害。根据命中的冰柱数量，伤害最高提升至四倍。目标会失衡。",
     "status": "TranslationComplete",
     "form_id": "05000817|PoE-ElementalMasteryMagic.esp",
     "type": "MGEF DNAM",
@@ -49465,7 +49465,7 @@
   },
   {
     "original": "Ice pillars erupt from the ground, dealing <mag> damage to Health and Stamina. Deals up to quadruple damage based on how many pillars hit. Targets stagger.",
-    "string": "冰柱从地面喷发，对生命和耐力造成 <mag> 点伤害。根据命中的冰柱数量，伤害最高提升至四倍。目标会踉跄。",
+    "string": "冰柱从地面喷发，对生命和耐力造成 <mag> 点伤害。根据命中的冰柱数量，伤害最高提升至四倍。目标会失衡。",
     "status": "TranslationComplete",
     "form_id": "05000861|PoE-ElementalMasteryMagic.esp",
     "type": "MGEF DNAM",
@@ -59932,7 +59932,7 @@
   },
   {
     "original": "Conjure Winged Twilight",
-    "string": "召唤曙暮翼魔",
+    "string": "召唤暮光翼魔",
     "status": "TranslationComplete",
     "form_id": "050617EC|PoE-Mysticism-Patch.esp",
     "type": "MGEF FULL",
@@ -59941,7 +59941,7 @@
   },
   {
     "original": "Summons a Winged Twilight for <dur> seconds that wields storm magic and attacks with a powerful shriek. Summons help from her sisters when injured.",
-    "string": "召唤一只曙暮翼魔，持续 <dur> 秒，它使用风暴魔法并用强力尖啸攻击。受伤时会召唤姐妹协助。",
+    "string": "召唤一只暮光翼魔，持续 <dur> 秒，它使用风暴魔法并用强力尖啸攻击。受伤时会召唤姐妹协助。",
     "status": "TranslationComplete",
     "form_id": "050617EC|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -59959,7 +59959,7 @@
   },
   {
     "original": "Transform into a horse for <dur> seconds. While transformed, you can sprint like the wind and jump over obstacles. (Use voice power to revert)",
-    "string": "变身为马，持续 <dur> 秒。变身期间，你可以如风般冲刺并跃过障碍。（使用能力以恢复原形）",
+    "string": "变形为马，持续 <dur> 秒。变形期间，你可以如风般冲刺并跃过障碍。（使用能力以恢复原形）",
     "status": "TranslationComplete",
     "form_id": "0507FE43|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -59977,7 +59977,7 @@
   },
   {
     "original": "Transform into a fox for <dur> seconds. While transformed, you are hard to detect and most creatures and people will ignore you. (Use voice power to revert)",
-    "string": "变身为狐狸，持续 <dur> 秒。变身期间，你难以被发现，大多数生物和人物会忽略你。（使用能力以恢复原形）",
+    "string": "变形为狐狸，持续 <dur> 秒。变形期间，你难以被发现，大多数生物和人物会忽略你。（使用能力以恢复原形）",
     "status": "TranslationComplete",
     "form_id": "05084F5A|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -60058,7 +60058,7 @@
   },
   {
     "original": "Dread Cocoon",
-    "string": "骇人虫茧",
+    "string": "恐惧虫茧",
     "status": "TranslationComplete",
     "form_id": "0514A91A|PoE-Mysticism-Patch.esp",
     "type": "MGEF FULL",
@@ -60076,7 +60076,7 @@
   },
   {
     "original": "Dread Cocoon",
-    "string": "骇人虫茧",
+    "string": "恐惧虫茧",
     "status": "TranslationComplete",
     "form_id": "0514A92A|PoE-Mysticism-Patch.esp",
     "type": "MGEF FULL",
@@ -60184,7 +60184,7 @@
   },
   {
     "original": "Toxic Cloud",
-    "string": "毒性云雾",
+    "string": "毒云",
     "status": "TranslationComplete",
     "form_id": "051B6E77|PoE-Mysticism-Patch.esp",
     "type": "MGEF FULL",
@@ -60265,7 +60265,7 @@
   },
   {
     "original": "Transform into a snow bear for <dur> seconds. While transformed, you have extra armor and frost resistance, and can roar to frighten enemies. (Use voice power to revert)",
-    "string": "变身为雪熊，持续 <dur> 秒。变身期间，你获得额外护甲和寒霜抗性，并能咆哮吓退敌人。（使用能力以恢复原形）",
+    "string": "变形为雪熊，持续 <dur> 秒。变形期间，你获得额外护甲和寒霜抗性，并能咆哮吓退敌人。（使用能力以恢复原形）",
     "status": "TranslationComplete",
     "form_id": "0527C7DE|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -60283,7 +60283,7 @@
   },
   {
     "original": "Transform into a sabrecat for <dur> seconds. While transformed, your claws shred armor and cause bleeding. (Use voice power to revert)",
-    "string": "变身为剑齿虎，持续 <dur> 秒。变身期间，你的利爪会撕裂护甲并造成流血。（使用能力以恢复原形）",
+    "string": "变形为剑齿虎，持续 <dur> 秒。变形期间，你的利爪会撕裂护甲并造成流血。（使用能力以恢复原形）",
     "status": "TranslationComplete",
     "form_id": "052A5008|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -60301,7 +60301,7 @@
   },
   {
     "original": "Transform into a wolf for <dur> seconds. While transformed, you can howl to summon nearby wolves to your aid. (Use voice power to revert)",
-    "string": "变身为狼，持续 <dur> 秒。变身期间，你可以嗥叫召唤附近的狼来协助你。（使用能力以恢复原形）",
+    "string": "变形为狼，持续 <dur> 秒。变形期间，你可以嗥叫召唤附近的狼来协助你。（使用能力以恢复原形）",
     "status": "TranslationComplete",
     "form_id": "052AA113|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -63010,7 +63010,7 @@
   },
   {
     "original": "Conjure Winged Twilight",
-    "string": "召唤曙暮翼魔",
+    "string": "召唤暮光翼魔",
     "status": "TranslationComplete",
     "form_id": "050617ED|PoE-Mysticism-Patch.esp",
     "type": "SPEL FULL",
@@ -63028,7 +63028,7 @@
   },
   {
     "original": "Dread Cocoon",
-    "string": "骇人虫茧",
+    "string": "恐惧虫茧",
     "status": "TranslationComplete",
     "form_id": "0514A91B|PoE-Mysticism-Patch.esp",
     "type": "SPEL FULL",
@@ -63919,7 +63919,7 @@
   },
   {
     "original": "Scroll of Conjure Winged Twilight",
-    "string": "召唤曙暮翼魔卷轴",
+    "string": "召唤暮光翼魔卷轴",
     "status": "TranslationComplete",
     "form_id": "05070B00|PoE-Mysticism-Patch.esp",
     "type": "SCRL FULL",
@@ -63928,7 +63928,7 @@
   },
   {
     "original": "Scroll of Fox Transformation",
-    "string": "狐狸变身卷轴",
+    "string": "狐狸变形卷轴",
     "status": "TranslationComplete",
     "form_id": "05084F5F|PoE-Mysticism-Patch.esp",
     "type": "SCRL FULL",
@@ -63937,7 +63937,7 @@
   },
   {
     "original": "Scroll of Horse Transformation",
-    "string": "马匹变身卷轴",
+    "string": "马匹变形卷轴",
     "status": "TranslationComplete",
     "form_id": "05084F61|PoE-Mysticism-Patch.esp",
     "type": "SCRL FULL",
@@ -63946,7 +63946,7 @@
   },
   {
     "original": "Scroll of Bristleback Transformation",
-    "string": "鬃背兽变身卷轴",
+    "string": "鬃背兽变形卷轴",
     "status": "TranslationComplete",
     "form_id": "05084F79|PoE-Mysticism-Patch.esp",
     "type": "SCRL FULL",
@@ -63955,7 +63955,7 @@
   },
   {
     "original": "Scroll of Frostbite Spider Transformation",
-    "string": "霜噬蜘蛛变身卷轴",
+    "string": "霜噬蜘蛛变形卷轴",
     "status": "TranslationComplete",
     "form_id": "050993AC|PoE-Mysticism-Patch.esp",
     "type": "SCRL FULL",
@@ -63964,7 +63964,7 @@
   },
   {
     "original": "Scroll of Chaurus Hunter Transformation",
-    "string": "查鲁斯猎手变身卷轴",
+    "string": "查鲁斯猎手变形卷轴",
     "status": "TranslationComplete",
     "form_id": "050993AE|PoE-Mysticism-Patch.esp",
     "type": "SCRL FULL",
@@ -63982,7 +63982,7 @@
   },
   {
     "original": "Scroll of Earthquake",
-    "string": "地震术卷轴",
+    "string": "地震卷轴",
     "status": "TranslationComplete",
     "form_id": "051364E5|PoE-Mysticism-Patch.esp",
     "type": "SCRL FULL",
@@ -63991,7 +63991,7 @@
   },
   {
     "original": "Scroll of Dread Cocoon",
-    "string": "骇人虫茧卷轴",
+    "string": "恐惧虫茧卷轴",
     "status": "TranslationComplete",
     "form_id": "0514A924|PoE-Mysticism-Patch.esp",
     "type": "SCRL FULL",
@@ -64027,7 +64027,7 @@
   },
   {
     "original": "Scroll of Toxic Cloud",
-    "string": "毒性云雾卷轴",
+    "string": "毒云卷轴",
     "status": "TranslationComplete",
     "form_id": "051B6E7C|PoE-Mysticism-Patch.esp",
     "type": "SCRL FULL",
@@ -64045,7 +64045,7 @@
   },
   {
     "original": "Scroll of Flameheart",
-    "string": "炎心卷轴",
+    "string": "焰心卷轴",
     "status": "TranslationComplete",
     "form_id": "0525E1AF|PoE-Mysticism-Patch.esp",
     "type": "SCRL FULL",
@@ -64072,7 +64072,7 @@
   },
   {
     "original": "Scroll of Snow Bear Transformation",
-    "string": "雪熊变身卷轴",
+    "string": "雪熊变形卷轴",
     "status": "TranslationComplete",
     "form_id": "052818F1|PoE-Mysticism-Patch.esp",
     "type": "SCRL FULL",
@@ -64081,7 +64081,7 @@
   },
   {
     "original": "Scroll of Wolf Transformation",
-    "string": "狼变身卷轴",
+    "string": "狼变形卷轴",
     "status": "TranslationComplete",
     "form_id": "052AA126|PoE-Mysticism-Patch.esp",
     "type": "SCRL FULL",
@@ -64090,7 +64090,7 @@
   },
   {
     "original": "Scroll of Sabrecat Transformation",
-    "string": "剑齿虎变身卷轴",
+    "string": "剑齿虎变形卷轴",
     "status": "TranslationComplete",
     "form_id": "052AA128|PoE-Mysticism-Patch.esp",
     "type": "SCRL FULL",
@@ -64117,7 +64117,7 @@
   },
   {
     "original": "Scroll of Glamour",
-    "string": "魅影卷轴",
+    "string": "魅惑卷轴",
     "status": "TranslationComplete",
     "form_id": "053514BA|PoE-Mysticism-Patch.esp",
     "type": "SCRL FULL",
@@ -64198,7 +64198,7 @@
   },
   {
     "original": "Scroll of Silence",
-    "string": "沉默卷轴",
+    "string": "沉默术卷轴",
     "status": "TranslationComplete",
     "form_id": "07C62078|PoE-Mysticism-Patch.esp",
     "type": "SCRL FULL",
@@ -66277,7 +66277,7 @@
   },
   {
     "original": "Memorize: Scroll of Silence",
-    "string": "记忆：沉默卷轴",
+    "string": "记忆：沉默术卷轴",
     "status": "TranslationComplete",
     "form_id": "08000083|PoE-Mysticism-Patch.esp",
     "type": "MISC FULL",
@@ -67591,7 +67591,7 @@
   },
   {
     "original": "Creates a rune that explodes when enemies approach, dealing <mag> Wind damage and has a chance to stagger.",
-    "string": "创造一个符文，敌人靠近时爆炸，造成 <mag> 点风系伤害并可能使目标踉跄。",
+    "string": "创造一个符文，敌人靠近时爆炸，造成 <mag> 点风系伤害并可能使目标失衡。",
     "status": "TranslationComplete",
     "form_id": "07000C7D|PoE-Natura-Patch.esp",
     "type": "MGEF DNAM",
@@ -67609,7 +67609,7 @@
   },
   {
     "original": "Creates a rune that explodes when enemies approach, dealing <mag> Wind damage and has a chance to stagger.",
-    "string": "创造一个符文，敌人靠近时爆炸，造成 <mag> 点风系伤害并可能使目标踉跄。",
+    "string": "创造一个符文，敌人靠近时爆炸，造成 <mag> 点风系伤害并可能使目标失衡。",
     "status": "TranslationComplete",
     "form_id": "07000C7E|PoE-Natura-Patch.esp",
     "type": "MGEF DNAM",
