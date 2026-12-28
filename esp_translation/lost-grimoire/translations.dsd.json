@@ -2143,7 +2143,7 @@
   },
   {
     "original": "Divine Benediction - Fortify Health",
-    "string": "圣灵祝福 - 强化生命",
+    "string": "神圣祝福 - 强化生命",
     "status": "TranslationComplete",
     "form_id": "051D54FD|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2161,7 +2161,7 @@
   },
   {
     "original": "Divine Benediction - Fortify Magicka",
-    "string": "圣灵祝福 - 强化魔力",
+    "string": "神圣祝福 - 强化魔力",
     "status": "TranslationComplete",
     "form_id": "051D54FE|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2170,7 +2170,7 @@
   },
   {
     "original": "Divine Benediction - Fortify Stamina",
-    "string": "圣灵祝福 - 强化耐力",
+    "string": "神圣祝福 - 强化耐力",
     "status": "TranslationComplete",
     "form_id": "051D54FF|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2179,7 +2179,7 @@
   },
   {
     "original": "Divine Benediction Fail",
-    "string": "圣灵祝福失败",
+    "string": "神圣祝福失败",
     "status": "TranslationComplete",
     "form_id": "051D5501|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2188,7 +2188,7 @@
   },
   {
     "original": "Divine Guardian FX",
-    "string": "圣灵守护者特效",
+    "string": "神圣守护者特效",
     "status": "TranslationComplete",
     "form_id": "051D5509|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2197,7 +2197,7 @@
   },
   {
     "original": "Divine Guardian",
-    "string": "圣灵守护者",
+    "string": "神圣守护者",
     "status": "TranslationComplete",
     "form_id": "051D550E|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2215,7 +2215,7 @@
   },
   {
     "original": "Divine Benediction - Restore Health",
-    "string": "圣灵祝福 - 生命恢复",
+    "string": "神圣祝福 - 生命恢复",
     "status": "TranslationComplete",
     "form_id": "051D5510|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2224,7 +2224,7 @@
   },
   {
     "original": "Divine Guardian Fail",
-    "string": "圣灵守护者失败",
+    "string": "神圣守护者失败",
     "status": "TranslationComplete",
     "form_id": "051D5514|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2233,7 +2233,7 @@
   },
   {
     "original": "Divine Guardian Timer",
-    "string": "圣灵守护者计时器",
+    "string": "神圣守护者计时器",
     "status": "TranslationComplete",
     "form_id": "051D5520|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2242,7 +2242,7 @@
   },
   {
     "original": "Divine Aegis - Fortify Armor",
-    "string": "圣灵庇护 - 强化护甲",
+    "string": "神圣庇护 - 强化护甲",
     "status": "TranslationComplete",
     "form_id": "051DA65A|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2260,7 +2260,7 @@
   },
   {
     "original": "Divine Aegis - Magic Resist",
-    "string": "圣灵庇护 - 魔法抗性",
+    "string": "神圣庇护 - 魔法抗性",
     "status": "TranslationComplete",
     "form_id": "051DA65B|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2278,7 +2278,7 @@
   },
   {
     "original": "Divine Aegis Fail",
-    "string": "圣灵庇护失败",
+    "string": "神圣庇护失败",
     "status": "TranslationComplete",
     "form_id": "051DA65C|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -5149,7 +5149,7 @@
   },
   {
     "original": "Divine Spells Monitor",
-    "string": "圣灵法术监控",
+    "string": "神圣法术监控",
     "status": "TranslationComplete",
     "form_id": "0544E864|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -5554,7 +5554,7 @@
   },
   {
     "original": "Divine Benediction",
-    "string": "圣灵祝福",
+    "string": "神圣祝福",
     "status": "TranslationComplete",
     "form_id": "051D551A|LostGrimoire.esp",
     "type": "ENCH FULL",
@@ -5563,7 +5563,7 @@
   },
   {
     "original": "Divine Guardian",
-    "string": "圣灵守护者",
+    "string": "神圣守护者",
     "status": "TranslationComplete",
     "form_id": "051DA657|LostGrimoire.esp",
     "type": "ENCH FULL",
@@ -5572,7 +5572,7 @@
   },
   {
     "original": "Divine Aegis",
-    "string": "圣灵庇护",
+    "string": "神圣庇护",
     "status": "TranslationComplete",
     "form_id": "051DA664|LostGrimoire.esp",
     "type": "ENCH FULL",
@@ -6184,7 +6184,7 @@
   },
   {
     "original": "Divine Spells Monitor",
-    "string": "圣灵法术监控",
+    "string": "神圣法术监控",
     "status": "TranslationComplete",
     "form_id": "0544E867|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6670,7 +6670,7 @@
   },
   {
     "original": "Divine Benediction",
-    "string": "圣灵祝福",
+    "string": "神圣祝福",
     "status": "TranslationComplete",
     "form_id": "051D5500|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6679,7 +6679,7 @@
   },
   {
     "original": "Divine Guardian FX",
-    "string": "圣灵守护者特效",
+    "string": "神圣守护者特效",
     "status": "TranslationComplete",
     "form_id": "051D5507|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6688,7 +6688,7 @@
   },
   {
     "original": "Divine Guardian",
-    "string": "圣灵守护者",
+    "string": "神圣守护者",
     "status": "TranslationComplete",
     "form_id": "051D5515|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6697,7 +6697,7 @@
   },
   {
     "original": "Divine Guardian Timer",
-    "string": "圣灵守护者计时器",
+    "string": "神圣守护者计时器",
     "status": "TranslationComplete",
     "form_id": "051D5521|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6706,7 +6706,7 @@
   },
   {
     "original": "Divine Aegis",
-    "string": "圣灵庇护",
+    "string": "神圣庇护",
     "status": "TranslationComplete",
     "form_id": "051DA65D|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -8767,7 +8767,7 @@
   },
   {
     "original": "Scroll of Divine Benediction",
-    "string": "圣灵祝福卷轴",
+    "string": "神圣祝福卷轴",
     "status": "TranslationComplete",
     "form_id": "051D5517|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -8776,7 +8776,7 @@
   },
   {
     "original": "Scroll of Divine Guardian",
-    "string": "圣灵守护者卷轴",
+    "string": "神圣守护者卷轴",
     "status": "TranslationComplete",
     "form_id": "051DA654|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -8785,7 +8785,7 @@
   },
   {
     "original": "Scroll of Divine Aegis",
-    "string": "圣灵庇护卷轴",
+    "string": "神圣庇护卷轴",
     "status": "TranslationComplete",
     "form_id": "051DA661|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -9901,7 +9901,7 @@
   },
   {
     "original": "Spell Tome: Divine Benediction",
-    "string": "法术书：圣灵祝福",
+    "string": "法术书：神圣祝福",
     "status": "TranslationComplete",
     "form_id": "051D5504|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -9910,7 +9910,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nDivine Benediction",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n圣灵祝福",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n神圣祝福",
     "status": "TranslationComplete",
     "form_id": "051D5504|LostGrimoire.esp",
     "type": "BOOK DESC",
@@ -9919,7 +9919,7 @@
   },
   {
     "original": "Spell Tome: Divine Guardian",
-    "string": "法术书：圣灵守护者",
+    "string": "法术书：神圣守护者",
     "status": "TranslationComplete",
     "form_id": "051D551D|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -9928,7 +9928,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nDivine Guardian",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n圣灵守护者",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n神圣守护者",
     "status": "TranslationComplete",
     "form_id": "051D551D|LostGrimoire.esp",
     "type": "BOOK DESC",
@@ -9937,7 +9937,7 @@
   },
   {
     "original": "Spell Tome: Divine Aegis",
-    "string": "法术书：圣灵庇护",
+    "string": "法术书：神圣庇护",
     "status": "TranslationComplete",
     "form_id": "051DA65F|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -9946,7 +9946,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nDivine Aegis",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n圣灵庇护",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n神圣庇护",
     "status": "TranslationComplete",
     "form_id": "051DA65F|LostGrimoire.esp",
     "type": "BOOK DESC",
@@ -12070,7 +12070,7 @@
   },
   {
     "original": "Staff of Divine Benediction",
-    "string": "圣灵祝福法杖",
+    "string": "神圣祝福法杖",
     "status": "TranslationComplete",
     "form_id": "051D5518|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12079,7 +12079,7 @@
   },
   {
     "original": "Staff of Divine Guardian",
-    "string": "圣灵守护者法杖",
+    "string": "神圣守护者法杖",
     "status": "TranslationComplete",
     "form_id": "051DA655|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12088,7 +12088,7 @@
   },
   {
     "original": "Staff of Divine Aegis",
-    "string": "圣灵庇护法杖",
+    "string": "神圣庇护法杖",
     "status": "TranslationComplete",
     "form_id": "051DA662|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -12448,7 +12448,7 @@
   },
   {
     "original": "Divine Arrow",
-    "string": "圣灵箭矢",
+    "string": "神圣箭矢",
     "status": "TranslationComplete",
     "form_id": "051D5526|LostGrimoire.esp",
     "type": "AMMO FULL",
@@ -12592,7 +12592,7 @@
   },
   {
     "original": "Divine Guardian",
-    "string": "圣灵守护者",
+    "string": "神圣守护者",
     "status": "TranslationComplete",
     "form_id": "051D5506|LostGrimoire.esp",
     "type": "NPC_ FULL",
@@ -12601,7 +12601,7 @@
   },
   {
     "original": "Divine Guardian",
-    "string": "圣灵守护者",
+    "string": "神圣守护者",
     "status": "TranslationComplete",
     "form_id": "051D550D|LostGrimoire.esp",
     "type": "NPC_ FULL",
@@ -13132,7 +13132,7 @@
   },
   {
     "original": "Divine Spells Monitor Perk",
-    "string": "圣灵法术监控专长",
+    "string": "神圣法术监控专长",
     "status": "TranslationComplete",
     "form_id": "0544E863|LostGrimoire.esp",
     "type": "PERK FULL",
@@ -13177,7 +13177,7 @@
   },
   {
     "original": "<Alias=Target2>'s Divine Guardian",
-    "string": "<Alias=Target2>的圣灵守护者",
+    "string": "<Alias=Target2>的神圣守护者",
     "status": "TranslationComplete",
     "form_id": "051DA63E|LostGrimoire.esp",
     "type": "MESG FULL",
@@ -13510,7 +13510,7 @@
   },
   {
     "original": "<Alias=Target3>'s Divine Guardian",
-    "string": "<Alias=Target3>的圣灵守护者",
+    "string": "<Alias=Target3>的神圣守护者",
     "status": "TranslationComplete",
     "form_id": "051DA647|LostGrimoire.esp",
     "type": "MESG FULL",
@@ -13672,7 +13672,7 @@
   },
   {
     "original": "Your conscience is clear.\r\n\r\nYou will once again be able to cast Divine spells.",
-    "string": "你已问心无愧。\r\n\r\n你将能再次施放圣灵法术。",
+    "string": "你已问心无愧。\r\n\r\n你将能再次施放神圣法术。",
     "status": "TranslationComplete",
     "form_id": "0544E86A|LostGrimoire.esp",
     "type": "MESG DESC",
@@ -13816,7 +13816,7 @@
   },
   {
     "original": "<Alias=Target1>'s Divine Guardian",
-    "string": "<Alias=Target1>的圣灵守护者",
+    "string": "<Alias=Target1>的神圣守护者",
     "status": "TranslationComplete",
     "form_id": "051D551F|LostGrimoire.esp",
     "type": "MESG FULL",
@@ -13870,7 +13870,7 @@
   },
   {
     "original": "<Alias=Target4>'s Divine Guardian",
-    "string": "<Alias=Target4>的圣灵守护者",
+    "string": "<Alias=Target4>的神圣守护者",
     "status": "TranslationComplete",
     "form_id": "051DA648|LostGrimoire.esp",
     "type": "MESG FULL",
@@ -13879,7 +13879,7 @@
   },
   {
     "original": "<Alias=Target5>'s Divine Guardian",
-    "string": "<Alias=Target5>的圣灵守护者",
+    "string": "<Alias=Target5>的神圣守护者",
     "status": "TranslationComplete",
     "form_id": "051DA649|LostGrimoire.esp",
     "type": "MESG FULL",
@@ -13897,7 +13897,7 @@
   },
   {
     "original": "<Alias=Target6>'s Divine Guardian",
-    "string": "<Alias=Target6>的圣灵守护者",
+    "string": "<Alias=Target6>的神圣守护者",
     "status": "TranslationComplete",
     "form_id": "051DA64A|LostGrimoire.esp",
     "type": "MESG FULL",
@@ -13906,7 +13906,7 @@
   },
   {
     "original": "<Alias=Target7>'s Divine Guardian",
-    "string": "<Alias=Target7>的圣灵守护者",
+    "string": "<Alias=Target7>的神圣守护者",
     "status": "TranslationComplete",
     "form_id": "051DA64B|LostGrimoire.esp",
     "type": "MESG FULL",
@@ -13915,7 +13915,7 @@
   },
   {
     "original": "<Alias=Target8>'s Divine Guardian",
-    "string": "<Alias=Target8>的圣灵守护者",
+    "string": "<Alias=Target8>的神圣守护者",
     "status": "TranslationComplete",
     "form_id": "051DA64C|LostGrimoire.esp",
     "type": "MESG FULL",
@@ -16984,7 +16984,7 @@
   },
   {
     "original": "Daedric Staff of Divine Benediction",
-    "string": "圣灵祝福法杖-迪德拉",
+    "string": "神圣祝福法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "07000132|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -16993,7 +16993,7 @@
   },
   {
     "original": "Dreugh Staff of Divine Benediction",
-    "string": "圣灵祝福法杖-蟹灵",
+    "string": "神圣祝福法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "07000133|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17002,7 +17002,7 @@
   },
   {
     "original": "Ebony Staff of Divine Benediction",
-    "string": "圣灵祝福法杖-黑檀",
+    "string": "神圣祝福法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "07000134|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17011,7 +17011,7 @@
   },
   {
     "original": "Glass Staff of Divine Benediction",
-    "string": "圣灵祝福法杖-玻璃",
+    "string": "神圣祝福法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "07000135|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17020,7 +17020,7 @@
   },
   {
     "original": "Silver Staff of Divine Benediction",
-    "string": "圣灵祝福法杖-银制",
+    "string": "神圣祝福法杖-银制",
     "status": "TranslationComplete",
     "form_id": "07000136|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17029,7 +17029,7 @@
   },
   {
     "original": "Steel Staff of Divine Benediction",
-    "string": "圣灵祝福法杖-钢制",
+    "string": "神圣祝福法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "07000137|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17038,7 +17038,7 @@
   },
   {
     "original": "Wooden Staff of Divine Benediction",
-    "string": "圣灵祝福法杖-木制",
+    "string": "神圣祝福法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000138|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17047,7 +17047,7 @@
   },
   {
     "original": "Wooden Staff of Divine Benediction",
-    "string": "圣灵祝福法杖-木制",
+    "string": "神圣祝福法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000139|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17200,7 +17200,7 @@
   },
   {
     "original": "Daedric Staff of Divine Aegis",
-    "string": "圣灵庇护法杖-迪德拉",
+    "string": "神圣庇护法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "0700014A|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17209,7 +17209,7 @@
   },
   {
     "original": "Dreugh Staff of Divine Aegis",
-    "string": "圣灵庇护法杖-蟹灵",
+    "string": "神圣庇护法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "0700014B|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17218,7 +17218,7 @@
   },
   {
     "original": "Ebony Staff of Divine Aegis",
-    "string": "圣灵庇护法杖-黑檀",
+    "string": "神圣庇护法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "0700014C|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17227,7 +17227,7 @@
   },
   {
     "original": "Glass Staff of Divine Aegis",
-    "string": "圣灵庇护法杖-玻璃",
+    "string": "神圣庇护法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "0700014D|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17236,7 +17236,7 @@
   },
   {
     "original": "Silver Staff of Divine Aegis",
-    "string": "圣灵庇护法杖-银制",
+    "string": "神圣庇护法杖-银制",
     "status": "TranslationComplete",
     "form_id": "0700014E|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17245,7 +17245,7 @@
   },
   {
     "original": "Steel Staff of Divine Aegis",
-    "string": "圣灵庇护法杖-钢制",
+    "string": "神圣庇护法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "0700014F|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17254,7 +17254,7 @@
   },
   {
     "original": "Wooden Staff of Divine Aegis",
-    "string": "圣灵庇护法杖-木制",
+    "string": "神圣庇护法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000150|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17263,7 +17263,7 @@
   },
   {
     "original": "Wooden Staff of Divine Aegis",
-    "string": "圣灵庇护法杖-木制",
+    "string": "神圣庇护法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000151|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17488,7 +17488,7 @@
   },
   {
     "original": "Daedric Staff of Divine Guardian",
-    "string": "圣灵守护者法杖-迪德拉",
+    "string": "神圣守护者法杖-迪德拉",
     "status": "TranslationComplete",
     "form_id": "0700016A|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17497,7 +17497,7 @@
   },
   {
     "original": "Dreugh Staff of Divine Guardian",
-    "string": "圣灵守护者法杖-蟹灵",
+    "string": "神圣守护者法杖-蟹灵",
     "status": "TranslationComplete",
     "form_id": "0700016B|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17506,7 +17506,7 @@
   },
   {
     "original": "Ebony Staff of Divine Guardian",
-    "string": "圣灵守护者法杖-黑檀",
+    "string": "神圣守护者法杖-黑檀",
     "status": "TranslationComplete",
     "form_id": "0700016C|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17515,7 +17515,7 @@
   },
   {
     "original": "Glass Staff of Divine Guardian",
-    "string": "圣灵守护者法杖-玻璃",
+    "string": "神圣守护者法杖-玻璃",
     "status": "TranslationComplete",
     "form_id": "0700016D|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17524,7 +17524,7 @@
   },
   {
     "original": "Silver Staff of Divine Guardian",
-    "string": "圣灵守护者法杖-银制",
+    "string": "神圣守护者法杖-银制",
     "status": "TranslationComplete",
     "form_id": "0700016E|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17533,7 +17533,7 @@
   },
   {
     "original": "Steel Staff of Divine Guardian",
-    "string": "圣灵守护者法杖-钢制",
+    "string": "神圣守护者法杖-钢制",
     "status": "TranslationComplete",
     "form_id": "0700016F|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17542,7 +17542,7 @@
   },
   {
     "original": "Wooden Staff of Divine Guardian",
-    "string": "圣灵守护者法杖-木制",
+    "string": "神圣守护者法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000170|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
@@ -17551,7 +17551,7 @@
   },
   {
     "original": "Wooden Staff of Divine Guardian",
-    "string": "圣灵守护者法杖-木制",
+    "string": "神圣守护者法杖-木制",
     "status": "TranslationComplete",
     "form_id": "07000171|LostGrimoire-CCStaves-Patch.esp",
     "type": "WEAP FULL",
