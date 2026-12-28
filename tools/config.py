@@ -19,6 +19,25 @@ def normalize_package(value) -> list[str]:
     return [str(item) for item in value]
 
 
+def normalize_assets(mod_dir: str, value) -> list[str]:
+    """把 assets 配置统一成相对模组目录的路径列表。
+
+    assets 是不经译文替换、原样打包进 dist 的附件（字体、图片等），
+    所以只接受模组目录内的相对路径，且不允许 `..` 逃出目录。
+    """
+    paths = normalize_package(value)
+    for path in paths:
+        norm = path.replace("\\", "/")
+        if (
+            os.path.isabs(path)
+            or norm.startswith("/")
+            or norm in ("", ".")
+            or ".." in norm.split("/")
+        ):
+            raise ValueError(f"{mod_dir}: assets 必须是模组目录内的相对路径: {path!r}")
+    return [path.replace("\\", "/") for path in paths]
+
+
 def setup_cli_logging(verbose: bool = False) -> None:
     """Logging spec: one UTF-8 stdout handler, INFO default, DEBUG on --verbose.
 
@@ -61,6 +80,8 @@ class ModConfig:
     trim_trailing_fields: bool = False
     # 打包落点：产物要复制到哪些游戏路径（相对打包根目录）
     package: list[str] = field(default_factory=list)
+    # 原样进包的静态资源（相对模组目录，落点同路径）
+    assets: list[str] = field(default_factory=list)
 
     def __post_init__(self):
         if self.output_sep is None:
@@ -77,6 +98,7 @@ class ModJson:
     output: str = ""
     translation_section: str | None = None
     package: list[str] = field(default_factory=list)
+    assets: list[str] = field(default_factory=list)
 
     def __post_init__(self):
         if not self.output:
@@ -94,6 +116,7 @@ class ModQt:
     output: str
     qm: str = ""
     package: list[str] = field(default_factory=list)
+    assets: list[str] = field(default_factory=list)
 
     def __post_init__(self):
         _reject_source_overwrite(self.dir, self.source, self.output)
@@ -180,6 +203,7 @@ def load_configs_from_toml(
             value_field=item.get("value_field", 1),
             trim_trailing_fields=item.get("trim_trailing_fields", False),
             package=normalize_package(item.get("package")),
+            assets=normalize_assets(item["dir"], item.get("assets")),
         )
         line_configs.append(cfg)
     json_configs = []
@@ -196,6 +220,7 @@ def load_configs_from_toml(
             output=item.get("output", ""),
             translation_section=item.get("translation_section"),
             package=normalize_package(item.get("package")),
+            assets=normalize_assets(item["dir"], item.get("assets")),
         )
         json_configs.append(cfg)
     qt_configs = []
@@ -210,6 +235,7 @@ def load_configs_from_toml(
                 output=item["output"],
                 qm=item.get("qm", ""),
                 package=normalize_package(item.get("package")),
+                assets=normalize_assets(item["dir"], item.get("assets")),
             )
         )
     return line_configs, json_configs, qt_configs

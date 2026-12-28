@@ -225,6 +225,11 @@ def _resolve(cfg, built: str, targets: list[str]) -> list[PackItem]:
     return items
 
 
+def _asset_items(assets: list[str]) -> list[PackItem]:
+    """把 assets 里的静态资源原路径原样拷进包（字体、图片等）。"""
+    return [PackItem(built=path, package_path=path) for path in assets]
+
+
 # 插件按固定文件名读取，不认语言后缀，只放源文件名那一份
 PLUGIN_PREFIXES = ("skse/", "viny mods/", "nemesis_engine/")
 
@@ -264,34 +269,41 @@ def plan_line(cfg: ModConfig) -> list[PackItem]:
     if glob.has_magic(cfg.source) or not os.path.splitext(cfg.output)[1]:
         # glob 型：产物是平铺的 <源名>_zh<扩展名>，落在 output 目录
         if cfg.package:
-            return _resolve(cfg, cfg.output, cfg.package)
-        items = []
-        mod_path = os.path.join(REPO, cfg.dir)
-        for source in glob_line_sources(mod_path, cfg.source):
-            stem, ext = os.path.splitext(os.path.basename(source))
-            built = os.path.normpath(os.path.join(cfg.output, f"{stem}_zh{ext}"))
-            # 游戏读的是源文件名，打包时去掉 _zh 后缀，与源同名
-            items.append(PackItem(built=built, package_path=f"{stem}{ext}"))
-        return items
+            items = _resolve(cfg, cfg.output, cfg.package)
+        else:
+            items = []
+            mod_path = os.path.join(REPO, cfg.dir)
+            for source in glob_line_sources(mod_path, cfg.source):
+                stem, ext = os.path.splitext(os.path.basename(source))
+                built = os.path.normpath(os.path.join(cfg.output, f"{stem}_zh{ext}"))
+                # 游戏读的是源文件名，打包时去掉 _zh 后缀，与源同名
+                items.append(PackItem(built=built, package_path=f"{stem}{ext}"))
+        return items + _asset_items(cfg.assets)
 
     if cfg.package:
-        return _resolve(cfg, cfg.output, cfg.package)
-    return _default_items(cfg.output, cfg.source, cfg.output, cfg.dir)
+        items = _resolve(cfg, cfg.output, cfg.package)
+    else:
+        items = _default_items(cfg.output, cfg.source, cfg.output, cfg.dir)
+    return items + _asset_items(cfg.assets)
 
 
 def plan_json(cfg: ModJson) -> list[PackItem]:
     if not cfg.output:
-        return []
+        return _asset_items(cfg.assets)
     if cfg.package:
-        return _resolve(cfg, cfg.output, cfg.package)
-    return _default_items(cfg.output, cfg.source, cfg.output, cfg.dir)
+        items = _resolve(cfg, cfg.output, cfg.package)
+    else:
+        items = _default_items(cfg.output, cfg.source, cfg.output, cfg.dir)
+    return items + _asset_items(cfg.assets)
 
 
 def plan_qt(cfg: ModQt) -> list[PackItem]:
     if cfg.package:
         # qm 是独立产物，打包的对象是它而不是 ts
-        return _resolve(cfg, cfg.qm or cfg.output, cfg.package)
-    return []
+        items = _resolve(cfg, cfg.qm or cfg.output, cfg.package)
+    else:
+        items = []
+    return items + _asset_items(cfg.assets)
 
 
 def plan_for(cfg) -> list[PackItem]:
@@ -537,6 +549,10 @@ def _self_check() -> None:
     """产物缺失必须失败，且不能清空已有 dist 目录。"""
     global DIST
     import tempfile
+
+    assert _asset_items(["SKSE/Plugins/fonts/a.ttf"]) == [
+        PackItem("SKSE/Plugins/fonts/a.ttf", "SKSE/Plugins/fonts/a.ttf")
+    ]
 
     with tempfile.TemporaryDirectory() as tmp:
         saved = DIST

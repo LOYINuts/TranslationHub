@@ -198,6 +198,10 @@ output = "SKSE/Plugins/Translations/CustomMarkers_zh.txt"
 sep = "="
 encoding = "utf-8"
 package = "SKSE/Plugins/Translations/CustomMarkers_zh.txt"
+assets = [
+    "SKSE/Plugins/fonts/CustomMarkers_zh.ttf",
+    "SKSE/Plugins/fonts/CustomMarkers_zh_display.ttf",
+]
 
 [[line]]
 dir = "menu_translation/romantasy"

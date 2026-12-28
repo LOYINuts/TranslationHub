@@ -62,6 +62,8 @@ Python 代码统一用 `uv run ruff format .` 格式化，门禁会检查格式�
 否则拼 `interface/translations/`。`interface/translations/` 英中同名都打，`SKSE/Plugins/`
 只打英文名（内容都是中文）；插件自解析文本（如 dMenu 的 `translations.txt`）产物加 `_zh`，
 `package` 写回源文件名。更新译文后必须重跑 `tools/package.py`；`dist/` 不入库；`[[qt]]` 配了 `qm` 时打包 qm。
+要附带字体/图片等原样拷贝的资源，写在条目的 `assets = [...]`（相对模组目录，落点同路径）；
+`package` 的每一项都是同一个译文产物的落点，不能用来列附加文件。
 
 部署默认把 `dist/<name>/` 覆盖到由 `upstream` 推导的 `<目录> 汉化`（或 `和光汉化`），
 例外写 `deploy = "<目录名>"` / `deploy = false`，推不出且没写报错退出（`--list` 只警告）。
