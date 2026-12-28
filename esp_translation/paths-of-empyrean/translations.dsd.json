@@ -10999,7 +10999,7 @@
   },
   {
     "original": "Trophy Hunter Blocker",
-    "string": "战利品猎人限制器",
+    "string": "战利品猎手限制器",
     "status": "TranslationComplete",
     "form_id": "06189AF0|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12196,7 +12196,7 @@
   },
   {
     "original": "While the veil is thin during the witching hour, black soul essence can be used to bring an enchanted weapon to life.",
-    "string": "在巫术时刻帷幕稀薄之时，黑色灵魂精华可用于让附魔武器获得生命。",
+    "string": "在巫时帷幕稀薄之时，黑色灵魂精华可用于让附魔武器获得生命。",
     "status": "TranslationComplete",
     "form_id": "062698E9|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -13735,7 +13735,7 @@
   },
   {
     "original": "Possession",
-    "string": "占据",
+    "string": "附身术",
     "status": "TranslationComplete",
     "form_id": "063806D3|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -13753,7 +13753,7 @@
   },
   {
     "original": "Possession",
-    "string": "占据",
+    "string": "附身术",
     "status": "TranslationComplete",
     "form_id": "063806D4|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -21241,7 +21241,7 @@
   },
   {
     "original": "Lithomancy",
-    "string": "石语术",
+    "string": "宝石附魔",
     "status": "TranslationComplete",
     "form_id": "06000A2F|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23140,7 +23140,7 @@
   },
   {
     "original": "Trophy Hunter Blocker",
-    "string": "战利品猎人限制器",
+    "string": "战利品猎手限制器",
     "status": "TranslationComplete",
     "form_id": "06189AF2|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -24022,7 +24022,7 @@
   },
   {
     "original": "Possession",
-    "string": "占据",
+    "string": "附身术",
     "status": "TranslationComplete",
     "form_id": "063806D5|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -33427,7 +33427,7 @@
   },
   {
     "original": "Dragon's Hoard Treasure Map VI",
-    "string": "龙的宝藏藏宝图6号",
+    "string": "巨龙藏宝图 VI",
     "status": "TranslationComplete",
     "form_id": "060DFA46|PathsOfEmpyrean.esp",
     "type": "BOOK FULL",
@@ -33436,7 +33436,7 @@
   },
   {
     "original": "Dragon's Hoard Treasure Map II",
-    "string": "龙的宝藏藏宝图2号",
+    "string": "巨龙藏宝图 II",
     "status": "TranslationComplete",
     "form_id": "060DFA42|PathsOfEmpyrean.esp",
     "type": "BOOK FULL",
@@ -33445,7 +33445,7 @@
   },
   {
     "original": "Dragon's Hoard Treasure Map VII",
-    "string": "龙的宝藏藏宝图7号",
+    "string": "巨龙藏宝图 VII",
     "status": "TranslationComplete",
     "form_id": "060DFA47|PathsOfEmpyrean.esp",
     "type": "BOOK FULL",
@@ -33454,7 +33454,7 @@
   },
   {
     "original": "Dragon's Hoard Treasure Map IV",
-    "string": "龙的宝藏藏宝图4号",
+    "string": "巨龙藏宝图 IV",
     "status": "TranslationComplete",
     "form_id": "060DFA44|PathsOfEmpyrean.esp",
     "type": "BOOK FULL",
@@ -33463,7 +33463,7 @@
   },
   {
     "original": "Dragon's Hoard Treasure Map",
-    "string": "龙的宝藏藏宝图",
+    "string": "巨龙藏宝图",
     "status": "TranslationComplete",
     "form_id": "0610849B|PathsOfEmpyrean.esp",
     "type": "BOOK FULL",
@@ -33472,7 +33472,7 @@
   },
   {
     "original": "Dragon's Hoard Treasure Map I",
-    "string": "龙的宝藏藏宝图1号",
+    "string": "巨龙藏宝图 I",
     "status": "TranslationComplete",
     "form_id": "060DFA41|PathsOfEmpyrean.esp",
     "type": "BOOK FULL",
@@ -33481,7 +33481,7 @@
   },
   {
     "original": "Spell Tome: Possession",
-    "string": "法术书：占据",
+    "string": "法术书：附身术",
     "status": "TranslationComplete",
     "form_id": "063806D7|PathsOfEmpyrean.esp",
     "type": "BOOK FULL",
@@ -33490,7 +33490,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nPossession",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n占据",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n附身术",
     "status": "TranslationComplete",
     "form_id": "063806D7|PathsOfEmpyrean.esp",
     "type": "BOOK DESC",
@@ -33499,7 +33499,7 @@
   },
   {
     "original": "Dragon's Hoard Treasure Map VIII",
-    "string": "龙的宝藏藏宝图8号",
+    "string": "巨龙藏宝图 VIII",
     "status": "TranslationComplete",
     "form_id": "060DFA48|PathsOfEmpyrean.esp",
     "type": "BOOK FULL",
@@ -33508,7 +33508,7 @@
   },
   {
     "original": "Dragon's Hoard Treasure Map III",
-    "string": "龙的宝藏藏宝图3号",
+    "string": "巨龙藏宝图 III",
     "status": "TranslationComplete",
     "form_id": "060DFA43|PathsOfEmpyrean.esp",
     "type": "BOOK FULL",
@@ -33517,7 +33517,7 @@
   },
   {
     "original": "Dragon's Hoard Treasure Map IX",
-    "string": "龙的宝藏藏宝图9号",
+    "string": "巨龙藏宝图 IX",
     "status": "TranslationComplete",
     "form_id": "060DFA49|PathsOfEmpyrean.esp",
     "type": "BOOK FULL",
@@ -33562,7 +33562,7 @@
   },
   {
     "original": "Dragon's Hoard Treasure Map V",
-    "string": "龙的宝藏藏宝图5号",
+    "string": "巨龙藏宝图 V",
     "status": "TranslationComplete",
     "form_id": "060DFA45|PathsOfEmpyrean.esp",
     "type": "BOOK FULL",
@@ -33571,7 +33571,7 @@
   },
   {
     "original": "Notes on Lithomancy",
-    "string": "石语术笔记",
+    "string": "宝石附魔笔记",
     "status": "TranslationComplete",
     "form_id": "06000A63|PathsOfEmpyrean.esp",
     "type": "BOOK FULL",
@@ -33580,7 +33580,7 @@
   },
   {
     "original": "<font face=\"$HandwrittenFont\" size=\"16\">\r\nNotes on Lithomancy\r\n\r\nThrough experimentation, I have discovered that various enchantments are more potent when placed on items with certain types of gemstones. The synergies are as follows:\r\n\r\nDiamond - All enchantments\r\n\r\nRuby - Health, Resist Fie, all Warrior skills, Destruction, Light Armor\r\n\r\nSapphire - Magic, Resist Frost, all Mage skills, Block, Sneak\r\n\r\nEmerald - Stamina, Resist Poison, all Stealth skills, Archery, Alteration\r\n\r\nAmethyst - Resist Shock, Conjuration, Illusion, Alchemy, Sneak, Lockpicking, One-Handed\r\n\r\nGarnet - Resist Disease, Restoration, Two-Handed, Heavy Armor, Smithing, Pickpocket\r\n\r\n(Addendum: Moonstone and Onyx appear to have the same synergies as Amethyst and Garnet, respectively)\r\n",
-    "string": "<font face=\"$HandwrittenFont\" size=\"16\">\r\n石语术笔记\r\n\r\n通过实验，我发现某些附魔放置在镶有特定宝石的物品上时效果更强。协同关系如下：\r\n\r\n钻石 - 所有附魔\r\n\r\n红宝石 - 生命、抗火、所有战士技能、毁灭系、轻甲\r\n\r\n蓝宝石 - 魔力、抗霜、所有法师技能、格挡、潜行\r\n\r\n绿宝石 - 耐力、抗毒、所有潜行技能、箭术、变化系\r\n\r\n紫水晶 - 抗电、召唤系、幻术系、炼金术、潜行、开锁、单手武器\r\n\r\n石榴石 - 抗病、恢复系、双手武器、重甲、锻造、扒窃\r\n\r\n（补遗：月石与缟玛瑙似乎分别与紫水晶和石榴石具有相同的协同效果）\r\n",
+    "string": "<font face=\"$HandwrittenFont\" size=\"16\">\r\n宝石附魔笔记\r\n\r\n通过实验，我发现某些附魔放置在镶有特定宝石的物品上时效果更强。协同关系如下：\r\n\r\n钻石 - 所有附魔\r\n\r\n红宝石 - 生命、抗火、所有战士技能、毁灭系、轻甲\r\n\r\n蓝宝石 - 魔力、抗霜、所有法师技能、格挡、潜行\r\n\r\n绿宝石 - 耐力、抗毒、所有潜行技能、箭术、变化系\r\n\r\n紫水晶 - 抗电、召唤系、幻术系、炼金术、潜行、开锁、单手武器\r\n\r\n石榴石 - 抗病、恢复系、双手武器、重甲、锻造、扒窃\r\n\r\n（补遗：月石与缟玛瑙似乎分别与紫水晶和石榴石具有相同的协同效果）\r\n",
     "status": "TranslationComplete",
     "form_id": "06000A63|PathsOfEmpyrean.esp",
     "type": "BOOK DESC",
@@ -46792,7 +46792,7 @@
   },
   {
     "original": "Dragon's Hoard Cave",
-    "string": "龙的宝藏洞穴",
+    "string": "龙之宝藏洞穴",
     "status": "TranslationComplete",
     "form_id": "060DFA8E|PathsOfEmpyrean.esp",
     "type": "CELL FULL",
@@ -47674,7 +47674,7 @@
   },
   {
     "original": "Dragon's Hoard",
-    "string": "龙的宝藏",
+    "string": "龙之宝藏",
     "status": "TranslationComplete",
     "form_id": "060DFA40|PathsOfEmpyrean.esp",
     "type": "QUST FULL",
@@ -47683,7 +47683,7 @@
   },
   {
     "original": "Collect all pieces of the Dragon's Hoard treasure map (<Global=PoE_GLO_LOCK_DragonsHoardMapPiecesCollected>/9)",
-    "string": "收集龙的宝藏藏宝图的所有碎片（<Global=PoE_GLO_LOCK_DragonsHoardMapPiecesCollected>/9）",
+    "string": "集齐巨龙藏宝图的全部碎片（<Global=PoE_GLO_LOCK_DragonsHoardMapPiecesCollected>/9）",
     "status": "TranslationComplete",
     "form_id": "060DFA40|PathsOfEmpyrean.esp",
     "type": "QUST NNAM",
@@ -47773,7 +47773,7 @@
   },
   {
     "original": "Find the Dragon's Hoard treasure",
-    "string": "找到龙的宝藏",
+    "string": "找到龙之宝藏",
     "status": "TranslationComplete",
     "form_id": "060DFA40|PathsOfEmpyrean.esp",
     "type": "QUST NNAM",
@@ -48097,7 +48097,7 @@
   },
   {
     "original": "You can improve magical weapons and armor. Also allows magical weapons and armor to be broken down at the smelter or tanning rack.",
-    "string": "你可以强化魔法武器和护甲。还允许在熔炉或制革架分解魔法武器和护甲。",
+    "string": "你可以强化魔法武器和护甲。还允许在锻炉或制革架分解魔法武器和护甲。",
     "status": "TranslationComplete",
     "form_id": "0005218E|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -50761,7 +50761,7 @@
   },
   {
     "original": "Any item enchanted during the witching hour (12 - 3am) is 15% more powerful. If the full moon is also shining, created enchantments are 30% more powerful. ",
-    "string": "在巫术时刻（凌晨 12 点至 3 点）附魔的任何物品威力提高 15%。如果同时有满月照耀，制作的附魔威力提高 30%。 ",
+    "string": "在巫时（凌晨 12 点至 3 点）附魔的任何物品威力提高 15%。如果同时有满月照耀，制作的附魔威力提高 30%。 ",
     "status": "TranslationComplete",
     "form_id": "06000BBE|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -52165,7 +52165,7 @@
   },
   {
     "original": "Lithomancy",
-    "string": "石语术",
+    "string": "宝石附魔",
     "status": "TranslationComplete",
     "form_id": "06000C23|PathsOfEmpyrean.esp",
     "type": "PERK FULL",
@@ -52174,7 +52174,7 @@
   },
   {
     "original": "Enchantments on rings, necklaces, and circlets are 15% more powerful if the type of enchantment aligns with the type of gem in the item. (Gives you the guide \"Notes on Lithomancy\")\r\n",
-    "string": "若戒指、项链和头环中的宝石与附魔类型契合，附魔效果提高 15%。（获得指南《石语术笔记》）\r\n",
+    "string": "若戒指、项链和头环中的宝石与附魔类型契合，附魔效果提高 15%。（获得指南《宝石附魔笔记》）\r\n",
     "status": "TranslationComplete",
     "form_id": "06000C23|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -52399,7 +52399,7 @@
   },
   {
     "original": "Common types of weapons, armor, and clothing can be broken down at the smelter or tanning rack, if you have the associated crafting perk.",
-    "string": "如果你拥有对应的制作专长，可以在熔炉或制革架分解常见类型的武器、护甲和衣物。",
+    "string": "如果你拥有对应的制作专长，可以在锻炉或制革架分解常见类型的武器、护甲和衣物。",
     "status": "TranslationComplete",
     "form_id": "06000C63|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -53785,7 +53785,7 @@
   },
   {
     "original": "Dragon's Hoard",
-    "string": "龙的宝藏",
+    "string": "龙之宝藏",
     "status": "TranslationComplete",
     "form_id": "060DFA1A|PathsOfEmpyrean.esp",
     "type": "PERK FULL",
@@ -54298,7 +54298,7 @@
   },
   {
     "original": "Trophy Hunter",
-    "string": "战利品猎人",
+    "string": "战利品猎手",
     "status": "TranslationComplete",
     "form_id": "061662BC|PathsOfEmpyrean.esp",
     "type": "PERK FULL",
@@ -55090,7 +55090,7 @@
   },
   {
     "original": "During the witching hour (12 - 3am) you can use a Black soul gem to enchant a weapon with Animus. Weapons enchanted with Animus gain a semblance of life and fight independently without needing a wielder. ",
-    "string": "在巫术时刻（凌晨 12 点至 3 点），你可以使用黑色灵魂石为武器附上灵魄。附有灵魄的武器会获得一丝生命，无需持握者即可独立战斗。 ",
+    "string": "在巫时（凌晨 12 点至 3 点），你可以使用黑色灵魂石为武器附上灵魄。附有灵魄的武器会获得一丝生命，无需持握者即可独立战斗。 ",
     "status": "TranslationComplete",
     "form_id": "0625A5BE|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -57160,7 +57160,7 @@
   },
   {
     "original": "Dragon's Hoard Cave",
-    "string": "龙的宝藏洞穴",
+    "string": "龙之宝藏洞穴",
     "status": "TranslationComplete",
     "form_id": "060DFC01|PathsOfEmpyrean.esp",
     "type": "LCTN FULL",
@@ -57196,7 +57196,7 @@
   },
   {
     "original": "It is the Witching Hour.",
-    "string": "现在是巫术时刻。",
+    "string": "巫时已至。",
     "status": "TranslationComplete",
     "form_id": "06000C6D|PathsOfEmpyrean.esp",
     "type": "MESG DESC",
@@ -57205,7 +57205,7 @@
   },
   {
     "original": "The Witching Hour has ended, your power wanes...",
-    "string": "巫术时刻已结束，你的力量正在消退……",
+    "string": "巫时已过，你的力量渐渐消退……",
     "status": "TranslationComplete",
     "form_id": "06000C6E|PathsOfEmpyrean.esp",
     "type": "MESG DESC",
@@ -57646,7 +57646,7 @@
   },
   {
     "original": "Your disguise failed...",
-    "string": "你的伪装失败了……",
+    "string": "伪装暴露了……",
     "status": "TranslationComplete",
     "form_id": "06060E79|PathsOfEmpyrean.esp",
     "type": "MESG DESC",
@@ -57943,7 +57943,7 @@
   },
   {
     "original": "The forge hums with energy...",
-    "string": "熔炉嗡鸣着能量……",
+    "string": "锻炉充满能量，低鸣不止……",
     "status": "TranslationComplete",
     "form_id": "060B99AD|PathsOfEmpyrean.esp",
     "type": "MESG DESC",
@@ -58339,7 +58339,7 @@
   },
   {
     "original": "Trophy Hunter kill count: %.0f",
-    "string": "奖杯猎人击杀数：%.0f",
+    "string": "战利品猎手击杀数：%.0f",
     "status": "TranslationComplete",
     "form_id": "06189AEE|PathsOfEmpyrean.esp",
     "type": "MESG DESC",
@@ -58357,7 +58357,7 @@
   },
   {
     "original": "Sacrifice a Dragon Soul to empower this forge?\r\n\r\nOnce empowered, you will be able to temper 1 weapon or armor to Masterwork level.",
-    "string": "献祭一颗龙魂来强化这座熔炉吗？\r\n\r\n强化后，你可以将 1 件武器或护甲回火至大师级。",
+    "string": "献祭一颗龙魂来强化这座锻炉吗？\r\n\r\n强化后，你可以将 1 件武器或护甲回火至大师级。",
     "status": "TranslationComplete",
     "form_id": "0625F6E6|PathsOfEmpyrean.esp",
     "type": "MESG DESC",
@@ -58420,7 +58420,7 @@
   },
   {
     "original": "Sacrifice a Black Soul Gem?\r\n\r\nOnce sacrificed, you will be able to enchant 1 weapon with Animus, bringing it to life.\r\n\r\nBut beware! If you delay, the opportunity to use the soul's power will be lost when the witching hour ends.",
-    "string": "献祭一颗黑色灵魂石吗？\r\n\r\n献祭后，你可以为 1 件武器附上灵魄，使其获得生命。\r\n\r\n但要小心！如果你拖延，巫术时刻结束时，使用该灵魂力量的机会将会消失。",
+    "string": "献祭一颗黑色灵魂石吗？\r\n\r\n献祭后，你可以为 1 件武器附上灵魄，使其获得生命。\r\n\r\n但要小心！如果你拖延，巫时结束时，使用该灵魂力量的机会将会消失。",
     "status": "TranslationComplete",
     "form_id": "062698EB|PathsOfEmpyrean.esp",
     "type": "MESG DESC",
