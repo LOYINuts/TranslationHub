@@ -6112,7 +6112,7 @@
   },
   {
     "original": "Damage Resist",
-    "string": "伤害抵抗",
+    "string": "伤害抗性",
     "status": "TranslationComplete",
     "form_id": "06000929|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -13510,7 +13510,7 @@
   },
   {
     "original": "Resist Damage",
-    "string": "伤害抵抗",
+    "string": "伤害抗性",
     "status": "TranslationComplete",
     "form_id": "06343A3E|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",

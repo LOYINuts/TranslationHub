@@ -2395,7 +2395,7 @@
   },
   {
     "original": "Manifests the living spirit of fire to fight at your side for <dur> seconds. When the effect ends, it explodes for <mag> fire damage.\n",
-    "string": "显现火焰的生灵，在你身边战斗<dur>秒。效果结束时，它会爆炸并造成<mag>点火焰伤害。\n",
+    "string": "显现火焰之灵，在你身边战斗<dur>秒。效果结束时，它会爆炸并造成<mag>点火焰伤害。\n",
     "status": "TranslationComplete",
     "form_id": "05202EA1|LostGrimoire.esp",
     "type": "MGEF DNAM",
