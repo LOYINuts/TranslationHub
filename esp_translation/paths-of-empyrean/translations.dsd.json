@@ -1612,7 +1612,7 @@
   },
   {
     "original": "Summons a Wolf Familiar for <dur> seconds wherever the caster is pointing.",
-    "string": "在施法者指定的位置召唤狼使魔，持续 <dur> 秒。",
+    "string": "在施法者指向的位置召唤一只狼使魔，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "000640B4|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -3223,7 +3223,7 @@
   },
   {
     "original": "Summons a Sabrecat Familiar for <dur> seconds. While active, your Sabrecat Familiar boosts your attack damage by +<mag>%.",
-    "string": "召唤一只剑齿虎使魔，持续 <dur> 秒。激活期间，你的剑齿虎使魔使你攻击伤害提高 +<mag>%。",
+    "string": "召唤一只剑齿虎使魔，持续 <dur> 秒。使魔存在期间，你的攻击伤害提高 +<mag>%。",
     "status": "TranslationComplete",
     "form_id": "05038F13|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -3241,7 +3241,7 @@
   },
   {
     "original": "Summons a Bear Familiar for <dur> seconds. While active, your Bear Familiar grants you +<mag> armor.",
-    "string": "召唤一只熊使魔，持续 <dur> 秒。激活期间，你的熊使魔为你提供 +<mag> 点护甲。",
+    "string": "召唤一只熊使魔，持续 <dur> 秒。使魔存在期间，你的护甲提高 +<mag> 点。",
     "status": "TranslationComplete",
     "form_id": "0503E027|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -3259,7 +3259,7 @@
   },
   {
     "original": "Summons a Troll Familiar for <dur> seconds. While active, your Troll Familiar boosts your health regeneration by +<mag>%.",
-    "string": "召唤一只巨魔使魔，持续 <dur> 秒。激活期间，你的巨魔使魔使生命恢复提高 +<mag>%。",
+    "string": "召唤一只巨魔使魔，持续 <dur> 秒。使魔存在期间，你的生命恢复速度提高 +<mag>%。",
     "status": "TranslationComplete",
     "form_id": "0503E028|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -3277,7 +3277,7 @@
   },
   {
     "original": "Summons a Wolf Familiar for <dur> seconds. While active, your Wolf Familiar boosts your speed by +<mag>%. ",
-    "string": "召唤一只狼使魔，持续 <dur> 秒。激活期间，你的狼使魔使你速度提高 +<mag>%。 ",
+    "string": "召唤一只狼使魔，持续 <dur> 秒。使魔存在期间，你的移动速度提高 +<mag>%。 ",
     "status": "TranslationComplete",
     "form_id": "0503E029|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -3295,7 +3295,7 @@
   },
   {
     "original": "Summons a Mammoth Familiar <dur> seconds. While active, your Mammoth Familiar boosts your health and stamina by <mag> points. (Can only be cast outside)",
-    "string": "召唤一只猛犸使魔，持续 <dur> 秒。激活期间，你的猛犸使魔使你的生命和耐力提高 <mag> 点。（只能在户外施放）",
+    "string": "召唤一只猛犸使魔，持续 <dur> 秒。使魔存在期间，你的生命和耐力提高 <mag> 点。（只能在户外施放）",
     "status": "TranslationComplete",
     "form_id": "0505C6A0|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -3718,7 +3718,7 @@
   },
   {
     "original": "Sun Hazard",
-    "string": "太阳危害",
+    "string": "太阳损伤",
     "status": "TranslationComplete",
     "form_id": "0514FA42|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -3799,7 +3799,7 @@
   },
   {
     "original": "Sun Shard Hazard",
-    "string": "太阳碎片危害",
+    "string": "太阳碎片伤害区",
     "status": "TranslationComplete",
     "form_id": "0515EDA9|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -4114,7 +4114,7 @@
   },
   {
     "original": "Creates a greatsword of pure flame for <dur> seconds. Power attacks send out a wave of fire.",
-    "string": "创造一把纯焰巨剑，持续 <dur> 秒。蓄力攻击会发出火焰波。",
+    "string": "创造一把纯焰巨剑，持续 <dur> 秒。重击会发出火焰波。",
     "status": "TranslationComplete",
     "form_id": "0523FB3D|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -4159,7 +4159,7 @@
   },
   {
     "original": "Summons a Wolf Familiar permanently. While active, your Wolf Familiar boosts your speed by +<mag>%. ",
-    "string": "永久召唤一只狼使魔。激活期间，你的狼使魔使你速度提高 +<mag>%。 ",
+    "string": "永久召唤一只狼使魔。使魔存在期间，你的移动速度提高 +<mag>%。 ",
     "status": "TranslationComplete",
     "form_id": "0525909B|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -4177,7 +4177,7 @@
   },
   {
     "original": "Summons a Sabre Cat Familiar permanently. While active, your Sabrecat Familiar boosts your attack damage by +<mag>%.",
-    "string": "永久召唤一只剑齿虎使魔。激活期间，你的剑齿虎使魔使你攻击伤害提高 +<mag>%。",
+    "string": "永久召唤一只剑齿虎使魔。使魔存在期间，你的攻击伤害提高 +<mag>%。",
     "status": "TranslationComplete",
     "form_id": "0525909D|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -4195,7 +4195,7 @@
   },
   {
     "original": "Summons a Bear Familiar permanently. While active, your Bear Familiar grants you +<mag> armor.",
-    "string": "永久召唤一只熊使魔。激活期间，你的熊使魔为你提供 +<mag> 点护甲。",
+    "string": "永久召唤一只熊使魔。使魔存在期间，你的护甲提高 +<mag> 点。",
     "status": "TranslationComplete",
     "form_id": "0525909E|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -4213,7 +4213,7 @@
   },
   {
     "original": "Summons a Troll Familiar permanently. While active, your Troll Familiar boosts your health regen by +<mag>%.",
-    "string": "永久召唤一只巨魔使魔。激活期间，你的巨魔使魔使生命恢复提高 +<mag>%。",
+    "string": "永久召唤一只巨魔使魔。使魔存在期间，你的生命恢复速度提高 +<mag>%。",
     "status": "TranslationComplete",
     "form_id": "0525909F|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -4681,7 +4681,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "几丁质茧",
+    "string": "几丁质虫茧",
     "status": "TranslationComplete",
     "form_id": "0542B151|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -4699,7 +4699,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "几丁质茧",
+    "string": "几丁质虫茧",
     "status": "TranslationComplete",
     "form_id": "0542B152|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -4717,7 +4717,7 @@
   },
   {
     "original": "Summons a Horse Familiar for <dur> seconds that can be ridden. While active, your Horse Familiar grants you +<mag> Stamina.",
-    "string": "召唤一只可骑乘的马使魔，持续 <dur> 秒。激活期间，你的马使魔为你提供 +<mag> 点耐力。",
+    "string": "召唤一只可骑乘的马使魔，持续 <dur> 秒。使魔存在期间，你的耐力提高 +<mag> 点。",
     "status": "TranslationComplete",
     "form_id": "0545DB71|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -4735,7 +4735,7 @@
   },
   {
     "original": "Summons a Horse Familiar permanently that can be ridden. While active, your Horse Familiar grants you +<mag> Stamina.",
-    "string": "永久召唤一只可骑乘的马使魔。激活期间，你的马使魔为你提供 +<mag> 点耐力。",
+    "string": "永久召唤一只可骑乘的马使魔。使魔存在期间，你的耐力提高 +<mag> 点。",
     "status": "TranslationComplete",
     "form_id": "0545DB76|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -4771,7 +4771,7 @@
   },
   {
     "original": "Unlocks the enchantments \"Dragon's Wrath\" and \"Dragon's Immortality.\"",
-    "string": "解锁附魔“龙之怒火”和“龙之不朽”。",
+    "string": "解锁附魔“龙之怒”和“龙之不朽”。",
     "status": "TranslationComplete",
     "form_id": "0600087C|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -5590,7 +5590,7 @@
   },
   {
     "original": "No Health Regeneration",
-    "string": "无生命再生",
+    "string": "无法恢复生命",
     "status": "TranslationComplete",
     "form_id": "060008EA|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -5608,7 +5608,7 @@
   },
   {
     "original": "No Magicka Regeneration",
-    "string": "无魔力再生",
+    "string": "无法恢复魔力",
     "status": "TranslationComplete",
     "form_id": "060008EB|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -5626,7 +5626,7 @@
   },
   {
     "original": "No Stamina Regeneration",
-    "string": "无耐力再生",
+    "string": "无法恢复耐力",
     "status": "TranslationComplete",
     "form_id": "060008EC|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -6031,7 +6031,7 @@
   },
   {
     "original": "Seizure Cooldown",
-    "string": "攫取冷却",
+    "string": "痉挛冷却",
     "status": "TranslationComplete",
     "form_id": "0600091D|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -6148,7 +6148,7 @@
   },
   {
     "original": "Witch's Familiar",
-    "string": "女巫的使魔",
+    "string": "女巫使魔",
     "status": "TranslationComplete",
     "form_id": "06000938|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -6157,7 +6157,7 @@
   },
   {
     "original": "The presence of your familiar makes your spells <15>% stronger and boosts your magicka regeneration by <mag>%.",
-    "string": "你的使魔的存在使你的法术威力提高 <15>%，并使你的魔力恢复速度提高 <mag>%。",
+    "string": "使魔存在期间，你的法术威力提高 <15>%，魔力恢复速度提高 <mag>%。",
     "status": "TranslationComplete",
     "form_id": "06000938|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -6193,7 +6193,7 @@
   },
   {
     "original": "Mercy Restore Health - Level 1",
-    "string": "仁慈生命恢复-等级1",
+    "string": "仁慈治疗-等级1",
     "status": "TranslationComplete",
     "form_id": "0600093D|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -6859,7 +6859,7 @@
   },
   {
     "original": "Conjures an illusory phantom at the target location. ",
-    "string": "在目标位置召唤一个虚幻幻影。 ",
+    "string": "在目标位置召唤一个虚影。 ",
     "status": "TranslationComplete",
     "form_id": "06000973|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -6949,7 +6949,7 @@
   },
   {
     "original": "Magnetic Presence",
-    "string": "磁力存在",
+    "string": "磁力气场",
     "status": "TranslationComplete",
     "form_id": "0600097B|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -6967,7 +6967,7 @@
   },
   {
     "original": "Aura of Doom",
-    "string": "末日光环",
+    "string": "厄运光环",
     "status": "TranslationComplete",
     "form_id": "0600097C|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -9901,7 +9901,7 @@
   },
   {
     "original": "Mercy Restore Health - Level 2",
-    "string": "仁慈生命恢复-等级2",
+    "string": "仁慈治疗-等级2",
     "status": "TranslationComplete",
     "form_id": "060A8589|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -10027,7 +10027,7 @@
   },
   {
     "original": "Fortify Critical Hits",
-    "string": "强化暴击击打",
+    "string": "强化暴击",
     "status": "TranslationComplete",
     "form_id": "060B71C6|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -10864,7 +10864,7 @@
   },
   {
     "original": "Dipper's Eye - Toggle Glow",
-    "string": "北斗的眼睛-切换微光",
+    "string": "扒手之眼-切换发光",
     "status": "TranslationComplete",
     "form_id": "0616D9C9|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -10999,7 +10999,7 @@
   },
   {
     "original": "Trophy Hunter Blocker",
-    "string": "战利品猎人阻挡器",
+    "string": "战利品猎人限制器",
     "status": "TranslationComplete",
     "form_id": "06189AF0|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -11107,7 +11107,7 @@
   },
   {
     "original": "Barbed Wire - Wpn Swing",
-    "string": "倒刺导线-武器挥击",
+    "string": "带刺铁丝-武器挥击",
     "status": "TranslationComplete",
     "form_id": "061A5549|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -11620,7 +11620,7 @@
   },
   {
     "original": "Is Wearing Full Set",
-    "string": "是否穿着完整套装",
+    "string": "检测全套装备",
     "status": "TranslationComplete",
     "form_id": "061E4EBE|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -11881,7 +11881,7 @@
   },
   {
     "original": "Is Wearing Full Set (Sov)",
-    "string": "是否穿着完整套装（索夫）",
+    "string": "检测全套装备（君主）",
     "status": "TranslationComplete",
     "form_id": "061FE443|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12430,7 +12430,7 @@
   },
   {
     "original": "Sun Hazard",
-    "string": "太阳危害",
+    "string": "太阳损伤",
     "status": "TranslationComplete",
     "form_id": "0629C3BF|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12448,7 +12448,7 @@
   },
   {
     "original": "Sun Shard Hazard",
-    "string": "太阳碎片危害",
+    "string": "太阳碎片伤害区",
     "status": "TranslationComplete",
     "form_id": "0629C3C1|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12475,7 +12475,7 @@
   },
   {
     "original": "Dust to Dust - Monster Exp",
-    "string": "尘归尘-怪物经验",
+    "string": "尘归尘-怪物爆炸",
     "status": "TranslationComplete",
     "form_id": "0629C3C5|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12484,7 +12484,7 @@
   },
   {
     "original": "Reduce Poison Resistance",
-    "string": "降低毒药抗性",
+    "string": "降低毒素抗性",
     "status": "TranslationComplete",
     "form_id": "062A14C9|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12970,7 +12970,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "几丁质茧",
+    "string": "几丁质虫茧",
     "status": "TranslationComplete",
     "form_id": "062AB71A|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12979,7 +12979,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "几丁质茧",
+    "string": "几丁质虫茧",
     "status": "TranslationComplete",
     "form_id": "062AB71B|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12988,7 +12988,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "几丁质茧",
+    "string": "几丁质虫茧",
     "status": "TranslationComplete",
     "form_id": "062AB71C|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12997,7 +12997,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "几丁质茧",
+    "string": "几丁质虫茧",
     "status": "TranslationComplete",
     "form_id": "062AB71D|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -13006,7 +13006,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "几丁质茧",
+    "string": "几丁质虫茧",
     "status": "TranslationComplete",
     "form_id": "062AB71E|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -13015,7 +13015,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "几丁质茧",
+    "string": "几丁质虫茧",
     "status": "TranslationComplete",
     "form_id": "062AB71F|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -13024,7 +13024,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "几丁质茧",
+    "string": "几丁质虫茧",
     "status": "TranslationComplete",
     "form_id": "062AB720|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -13033,7 +13033,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "几丁质茧",
+    "string": "几丁质虫茧",
     "status": "TranslationComplete",
     "form_id": "062AB721|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -13051,7 +13051,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "几丁质茧",
+    "string": "几丁质虫茧",
     "status": "TranslationComplete",
     "form_id": "062AB722|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -13060,7 +13060,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "几丁质茧",
+    "string": "几丁质虫茧",
     "status": "TranslationComplete",
     "form_id": "062AB723|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -13069,7 +13069,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "几丁质茧",
+    "string": "几丁质虫茧",
     "status": "TranslationComplete",
     "form_id": "062AB724|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -13078,7 +13078,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "几丁质茧",
+    "string": "几丁质虫茧",
     "status": "TranslationComplete",
     "form_id": "062AB725|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -13087,7 +13087,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "几丁质茧",
+    "string": "几丁质虫茧",
     "status": "TranslationComplete",
     "form_id": "062AB726|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -13096,7 +13096,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "几丁质茧",
+    "string": "几丁质虫茧",
     "status": "TranslationComplete",
     "form_id": "062AB727|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -13105,7 +13105,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "几丁质茧",
+    "string": "几丁质虫茧",
     "status": "TranslationComplete",
     "form_id": "062AB728|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -13114,7 +13114,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "几丁质茧",
+    "string": "几丁质虫茧",
     "status": "TranslationComplete",
     "form_id": "062AB729|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -13123,7 +13123,7 @@
   },
   {
     "original": "Remote Cast Poison Spell",
-    "string": "远程施放毒药法术",
+    "string": "远程施放毒素法术",
     "status": "TranslationComplete",
     "form_id": "062BAA40|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -13627,7 +13627,7 @@
   },
   {
     "original": "Witch's Familiar",
-    "string": "女巫的使魔",
+    "string": "女巫使魔",
     "status": "TranslationComplete",
     "form_id": "06352D59|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -13636,7 +13636,7 @@
   },
   {
     "original": "The presence of your Witch's Familiar makes your spells <15>% stronger and boosts your magicka regeneration by <mag>%.",
-    "string": "你的女巫使魔的存在使你的法术威力提高 <15>%，并使你的魔力恢复速度提高 <mag>%。",
+    "string": "使魔存在期间，你的法术威力提高 <15>%，魔力恢复速度提高 <mag>%。",
     "status": "TranslationComplete",
     "form_id": "06352D59|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -13915,7 +13915,7 @@
   },
   {
     "original": "Is Wearing Full Set",
-    "string": "是否穿着完整套装",
+    "string": "检测全套装备",
     "status": "TranslationComplete",
     "form_id": "0638FA16|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -13924,7 +13924,7 @@
   },
   {
     "original": "Is Wearing Full Set (Mon)",
-    "string": "是否穿着完整套装（监测）",
+    "string": "检测全套装备（君王）",
     "status": "TranslationComplete",
     "form_id": "0638FA17|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -14077,7 +14077,7 @@
   },
   {
     "original": "Fortify Poison & Disease Damage",
-    "string": "强化毒药&染病伤害",
+    "string": "强化毒素与疾病伤害",
     "status": "TranslationComplete",
     "form_id": "06394B60|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -14149,7 +14149,7 @@
   },
   {
     "original": "Fortify Magicka & Stamina at Night",
-    "string": "强化魔力&耐力在夜晚",
+    "string": "夜间强化魔力与耐力",
     "status": "TranslationComplete",
     "form_id": "06394B77|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -14905,7 +14905,7 @@
   },
   {
     "original": "Attacks with two-handed weapons are <20>% faster and power attacks cost <25>% less Stamina. Once per battle, time slows down when your Health is low.",
-    "string": "双手武器攻击速度提高 <20>%，蓄力攻击消耗的耐力降低 <25>%。每场战斗一次，生命较低时时间会减慢。",
+    "string": "双手武器攻击速度提高 <20>%，重击消耗的耐力降低 <25>%。每场战斗一次，生命较低时时间会减慢。",
     "status": "TranslationComplete",
     "form_id": "06450582|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -14941,7 +14941,7 @@
   },
   {
     "original": "Hit Counter",
-    "string": "击打反击",
+    "string": "命中计数",
     "status": "TranslationComplete",
     "form_id": "06450590|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -15085,7 +15085,7 @@
   },
   {
     "original": "Once per battle, power attacks with two-handed weapons cost <75>% less Stamina and do <30>% more damage. After <dur> seconds, you become exhausted.",
-    "string": "每场战斗一次，双手武器的蓄力攻击消耗的耐力降低 <75>%，伤害提高 <30>%。<dur> 秒后你会力竭。",
+    "string": "每场战斗一次，双手武器的重击消耗的耐力降低 <75>%，伤害提高 <30>%。<dur> 秒后你会力竭。",
     "status": "TranslationComplete",
     "form_id": "0645A7C0|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -15130,7 +15130,7 @@
   },
   {
     "original": "Apex Hunter - On Hit",
-    "string": "顶尖猎人-开启击打",
+    "string": "顶尖猎人-命中时",
     "status": "TranslationComplete",
     "form_id": "0648811C|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -15409,7 +15409,7 @@
   },
   {
     "original": "Drop Shield",
-    "string": "坠落护盾",
+    "string": "击落盾牌",
     "status": "TranslationComplete",
     "form_id": "064C9F01|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -15481,7 +15481,7 @@
   },
   {
     "original": "Blocker",
-    "string": "阻挡器",
+    "string": "限制器",
     "status": "TranslationComplete",
     "form_id": "064CF00F|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -15553,7 +15553,7 @@
   },
   {
     "original": "On Hit",
-    "string": "开启击打",
+    "string": "命中时",
     "status": "TranslationComplete",
     "form_id": "064D4124|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -16174,7 +16174,7 @@
   },
   {
     "original": "Seizure",
-    "string": "攫取",
+    "string": "痉挛",
     "status": "TranslationComplete",
     "form_id": "064F788F|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -16219,7 +16219,7 @@
   },
   {
     "original": "Dust to Dust - Monster Exp",
-    "string": "尘归尘-怪物经验",
+    "string": "尘归尘-怪物爆炸",
     "status": "TranslationComplete",
     "form_id": "064F7896|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -16912,7 +16912,7 @@
   },
   {
     "original": "Dust to Dust - Monster Exp",
-    "string": "尘归尘-怪物经验",
+    "string": "尘归尘-怪物爆炸",
     "status": "TranslationComplete",
     "form_id": "064F7904|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -16921,7 +16921,7 @@
   },
   {
     "original": "Dust to Dust - Monster Exp",
-    "string": "尘归尘-怪物经验",
+    "string": "尘归尘-怪物爆炸",
     "status": "TranslationComplete",
     "form_id": "064F7905|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -16930,7 +16930,7 @@
   },
   {
     "original": "Dust to Dust - Monster Exp",
-    "string": "尘归尘-怪物经验",
+    "string": "尘归尘-怪物爆炸",
     "status": "TranslationComplete",
     "form_id": "064F7906|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -16939,7 +16939,7 @@
   },
   {
     "original": "Dust to Dust - Monster Exp",
-    "string": "尘归尘-怪物经验",
+    "string": "尘归尘-怪物爆炸",
     "status": "TranslationComplete",
     "form_id": "064F7907|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -16948,7 +16948,7 @@
   },
   {
     "original": "Dust to Dust - Monster Exp",
-    "string": "尘归尘-怪物经验",
+    "string": "尘归尘-怪物爆炸",
     "status": "TranslationComplete",
     "form_id": "064F7908|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -16957,7 +16957,7 @@
   },
   {
     "original": "Dust to Dust - Monster Exp",
-    "string": "尘归尘-怪物经验",
+    "string": "尘归尘-怪物爆炸",
     "status": "TranslationComplete",
     "form_id": "064F7909|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -17407,7 +17407,7 @@
   },
   {
     "original": "Ballista Bombard",
-    "string": "弩炮炮击",
+    "string": "弩炮炮击者",
     "status": "TranslationComplete",
     "form_id": "06515F43|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -17416,7 +17416,7 @@
   },
   {
     "original": "Spawns a Dwarven Ballista Bombard when used. Fires powerful bolts that unleash a lightning explosion. Reduced firing rate.",
-    "string": "使用时生成一个矮人弩炮轰炸者。发射可引发闪电爆炸的强力弩箭。射速降低。",
+    "string": "使用时生成一个矮人弩炮炮击者。发射可引发闪电爆炸的强力弩箭。射速降低。",
     "status": "TranslationComplete",
     "form_id": "06515F43|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -17569,7 +17569,7 @@
   },
   {
     "original": "On Hit",
-    "string": "开启击打",
+    "string": "命中时",
     "status": "TranslationComplete",
     "form_id": "0653E787|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -17632,7 +17632,7 @@
   },
   {
     "original": "Blocker",
-    "string": "阻挡器",
+    "string": "限制器",
     "status": "TranslationComplete",
     "form_id": "0653E79A|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -18199,7 +18199,7 @@
   },
   {
     "original": "Sprint Drain Stamina",
-    "string": "冲刺吸取耐力",
+    "string": "冲刺消耗耐力",
     "status": "TranslationComplete",
     "form_id": "06640EE4|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -18784,7 +18784,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "几丁质茧",
+    "string": "几丁质虫茧",
     "status": "TranslationComplete",
     "form_id": "0542B156|PathsOfEmpyrean.esp",
     "type": "ENCH FULL",
@@ -20755,7 +20755,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "几丁质茧",
+    "string": "几丁质虫茧",
     "status": "TranslationComplete",
     "form_id": "0542B153|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -21133,7 +21133,7 @@
   },
   {
     "original": "Flash Point",
-    "string": "闪光点",
+    "string": "燃点",
     "status": "TranslationComplete",
     "form_id": "06000A12|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -21196,7 +21196,7 @@
   },
   {
     "original": "Seizure",
-    "string": "攫取",
+    "string": "痉挛",
     "status": "TranslationComplete",
     "form_id": "06000A21|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -21223,7 +21223,7 @@
   },
   {
     "original": "Witch's Familiar",
-    "string": "女巫的使魔",
+    "string": "女巫使魔",
     "status": "TranslationComplete",
     "form_id": "06000A2C|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -22357,7 +22357,7 @@
   },
   {
     "original": "Potent Dremora Lord Flame Cloak",
-    "string": "强效魔人领主火焰斗篷",
+    "string": "强力魔人领主火焰斗篷",
     "status": "TranslationComplete",
     "form_id": "0607FCD6|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -22942,7 +22942,7 @@
   },
   {
     "original": "Centurion Seige Abs",
-    "string": "百夫长攻城吸收",
+    "string": "百夫长攻城能力",
     "status": "TranslationComplete",
     "form_id": "06142AF7|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23050,7 +23050,7 @@
   },
   {
     "original": "Dipper's Eye",
-    "string": "北斗之眼",
+    "string": "扒手之眼",
     "status": "TranslationComplete",
     "form_id": "0616D9CA|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23140,7 +23140,7 @@
   },
   {
     "original": "Trophy Hunter Blocker",
-    "string": "战利品猎人阻挡器",
+    "string": "战利品猎人限制器",
     "status": "TranslationComplete",
     "form_id": "06189AF2|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23257,7 +23257,7 @@
   },
   {
     "original": "Barbed Wire Bleed",
-    "string": "倒刺导线流血",
+    "string": "带刺铁丝流血",
     "status": "TranslationComplete",
     "form_id": "061A554B|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23266,7 +23266,7 @@
   },
   {
     "original": "Barbed Wire",
-    "string": "倒刺导线",
+    "string": "带刺铁丝",
     "status": "TranslationComplete",
     "form_id": "061A554E|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23293,7 +23293,7 @@
   },
   {
     "original": "Heavy Material Mastery - Dragon",
-    "string": "重材质精通-龙",
+    "string": "重型材料精通-龙",
     "status": "TranslationComplete",
     "form_id": "061A81DD|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23311,7 +23311,7 @@
   },
   {
     "original": "Dwarven Locksmith Shutdown",
-    "string": "矮人锁匠关机",
+    "string": "矮人锁匠-关闭",
     "status": "TranslationComplete",
     "form_id": "061B48B7|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23320,7 +23320,7 @@
   },
   {
     "original": "Heavy Material Mastery - Stalhrim",
-    "string": "重材质精通-魔冰",
+    "string": "重型材料精通-魔冰",
     "status": "TranslationComplete",
     "form_id": "061B751E|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23329,7 +23329,7 @@
   },
   {
     "original": "Heavy Material Mastery - Ebony",
-    "string": "重材质精通-黑檀",
+    "string": "重型材料精通-黑檀",
     "status": "TranslationComplete",
     "form_id": "061B7520|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23338,7 +23338,7 @@
   },
   {
     "original": "Heavy Material Mastery - Chitin",
-    "string": "重材质精通-甲壳",
+    "string": "重型材料精通-甲壳",
     "status": "TranslationComplete",
     "form_id": "061BC62B|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23347,7 +23347,7 @@
   },
   {
     "original": "Heavy Material Mastery - Falmer",
-    "string": "重材质精通-伐莫",
+    "string": "重型材料精通-伐莫",
     "status": "TranslationComplete",
     "form_id": "061BC62E|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23356,7 +23356,7 @@
   },
   {
     "original": "Heavy Material Mastery - Steel",
-    "string": "重材质精通-钢制",
+    "string": "重型材料精通-钢制",
     "status": "TranslationComplete",
     "form_id": "061BC630|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23374,7 +23374,7 @@
   },
   {
     "original": "Heavy Material Mastery - Orcish",
-    "string": "重材质精通-兽人",
+    "string": "重型材料精通-兽人",
     "status": "TranslationComplete",
     "form_id": "061BC637|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23383,7 +23383,7 @@
   },
   {
     "original": "Heavy Material Mastery - Bonemold",
-    "string": "重材质精通-骨模",
+    "string": "重型材料精通-骨模",
     "status": "TranslationComplete",
     "form_id": "061BC639|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23392,7 +23392,7 @@
   },
   {
     "original": "Heavy Material Mastery - Blades",
-    "string": "重材质精通-刀锋会",
+    "string": "重型材料精通-刀锋会",
     "status": "TranslationComplete",
     "form_id": "061BC63F|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23401,7 +23401,7 @@
   },
   {
     "original": "Heavy Material Mastery - Dawnguard",
-    "string": "重材质精通-黎明守卫",
+    "string": "重型材料精通-黎明守卫",
     "status": "TranslationComplete",
     "form_id": "061BC645|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23410,7 +23410,7 @@
   },
   {
     "original": "Heavy Material Mastery - Dwarven",
-    "string": "重材质精通-矮人",
+    "string": "重型材料精通-矮人",
     "status": "TranslationComplete",
     "form_id": "061D0A96|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23419,7 +23419,7 @@
   },
   {
     "original": "Heavy Material Mastery - Daedric",
-    "string": "重材质精通-迪德拉",
+    "string": "重型材料精通-迪德拉",
     "status": "TranslationComplete",
     "form_id": "061D0AA0|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23554,7 +23554,7 @@
   },
   {
     "original": "Heavy Material Mastery - Nordic",
-    "string": "重材质精通-诺德",
+    "string": "重型材料精通-诺德",
     "status": "TranslationComplete",
     "form_id": "061EF0FB|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23770,7 +23770,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "几丁质茧",
+    "string": "几丁质虫茧",
     "status": "TranslationComplete",
     "form_id": "062AB72A|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23779,7 +23779,7 @@
   },
   {
     "original": "Wild Growth poison applicator",
-    "string": "野性生长毒药施加器",
+    "string": "野蛮生长施毒效果",
     "status": "TranslationComplete",
     "form_id": "062BAA41|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23959,7 +23959,7 @@
   },
   {
     "original": "Witch's Familiar",
-    "string": "女巫的使魔",
+    "string": "女巫使魔",
     "status": "TranslationComplete",
     "form_id": "06352D5A|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -24103,7 +24103,7 @@
   },
   {
     "original": "Sparring Practice",
-    "string": "对练练习",
+    "string": "对练",
     "status": "TranslationComplete",
     "form_id": "0638FA27|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -24247,7 +24247,7 @@
   },
   {
     "original": "Heavy Material Mastery - Fur",
-    "string": "重材质精通-毛皮",
+    "string": "重型材料精通-毛皮",
     "status": "TranslationComplete",
     "form_id": "06394B56|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -24283,7 +24283,7 @@
   },
   {
     "original": "Heavy Material Mastery - Forsworn",
-    "string": "重材质精通-弃誓者",
+    "string": "重型材料精通-弃誓者",
     "status": "TranslationComplete",
     "form_id": "06394B63|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -24319,7 +24319,7 @@
   },
   {
     "original": "Heavy Material Mastery - Elven",
-    "string": "重材质精通-精灵",
+    "string": "重型材料精通-精灵",
     "status": "TranslationComplete",
     "form_id": "06394B6B|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -24337,7 +24337,7 @@
   },
   {
     "original": "Heavy Material Mastery - Glass",
-    "string": "重材质精通-玻璃",
+    "string": "重型材料精通-玻璃",
     "status": "TranslationComplete",
     "form_id": "06394B70|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -24364,7 +24364,7 @@
   },
   {
     "original": "Heavy Material Mastery - Vampire",
-    "string": "重材质精通-吸血鬼",
+    "string": "重型材料精通-吸血鬼",
     "status": "TranslationComplete",
     "form_id": "06394B78|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -24382,7 +24382,7 @@
   },
   {
     "original": "Heavy Material Mastery - Scaled",
-    "string": "重材质精通-鳞甲",
+    "string": "重型材料精通-鳞甲",
     "status": "TranslationComplete",
     "form_id": "06394B83|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -24400,7 +24400,7 @@
   },
   {
     "original": "Heavy Material Mastery - Stormcloak",
-    "string": "重材质精通-风暴斗篷",
+    "string": "重型材料精通-风暴斗篷",
     "status": "TranslationComplete",
     "form_id": "06399C8F|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -25723,7 +25723,7 @@
   },
   {
     "original": "Blackjack - Power Attack",
-    "string": "闷棍-强力攻击",
+    "string": "闷棍-重击",
     "status": "TranslationComplete",
     "form_id": "065AE1C0|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -27217,7 +27217,7 @@
   },
   {
     "original": "Scroll of Chitinous Cocoon",
-    "string": "几丁质茧卷轴",
+    "string": "几丁质虫茧卷轴",
     "status": "TranslationComplete",
     "form_id": "0542B15A|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -33274,7 +33274,7 @@
   },
   {
     "original": "Armor of Dragon's Immortality",
-    "string": "巨龙不朽护甲",
+    "string": "龙之不朽护甲",
     "status": "TranslationComplete",
     "form_id": "0629213C|PathsOfEmpyrean.esp",
     "type": "ARMO FULL",
@@ -36487,7 +36487,7 @@
   },
   {
     "original": "Memorize: Scroll of Chitinous Cocoon",
-    "string": "记忆：几丁质茧卷轴",
+    "string": "记忆：几丁质虫茧卷轴",
     "status": "TranslationComplete",
     "form_id": "062AB72C|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -38719,7 +38719,7 @@
   },
   {
     "original": "Scribe's Book & Quill",
-    "string": "抄写员的书&羽毛笔",
+    "string": "抄写员的书与羽毛笔",
     "status": "TranslationComplete",
     "form_id": "062364EE|PathsOfEmpyrean.esp",
     "type": "FURN FULL",
@@ -40195,7 +40195,7 @@
   },
   {
     "original": "Greatsword of Dragon's Wrath",
-    "string": "龙怒巨剑",
+    "string": "龙之怒巨剑",
     "status": "TranslationComplete",
     "form_id": "06292145|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -45829,7 +45829,7 @@
   },
   {
     "original": "Automaton Stasis Cube: Ballista Bombard",
-    "string": "自动机械静滞立方：弩炮炮击",
+    "string": "自动机械静滞立方：弩炮炮击者",
     "status": "TranslationComplete",
     "form_id": "06515F6A|PathsOfEmpyrean.esp",
     "type": "ALCH FULL",
@@ -47611,7 +47611,7 @@
   },
   {
     "original": "Witch's Familiar Manager",
-    "string": "女巫的使魔管理器",
+    "string": "女巫使魔管理器",
     "status": "TranslationComplete",
     "form_id": "0607FD1B|PathsOfEmpyrean.esp",
     "type": "QUST FULL",
@@ -47917,7 +47917,7 @@
   },
   {
     "original": "Standing power attacks with one-handed weapons do 1% more damage per every 5 points of current Stamina. Unlocks decapitations.",
-    "string": "单手武器的站立强力攻击每 5 点当前耐力额外造成 1% 伤害。解锁斩首。",
+    "string": "单手武器的站立重击每 5 点当前耐力额外造成 1% 伤害。解锁斩首。",
     "status": "TranslationComplete",
     "form_id": "0003AF81|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -47989,7 +47989,7 @@
   },
   {
     "original": "Backwards power attacks with one-handed weapons have a 25% chance to paralyze the target.",
-    "string": "单手武器向后强力攻击有 25% 几率麻痹目标。",
+    "string": "单手武器向后重击有 25% 几率麻痹目标。",
     "status": "TranslationComplete",
     "form_id": "0003AFA6|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -48007,7 +48007,7 @@
   },
   {
     "original": "Backwards power attacks with two-handed weapons will paralyze the target if their Health is below 50%. (Once every 30 seconds)",
-    "string": "双手武器的向后强力攻击会在目标生命低于 50% 时使其麻痹。（每 30 秒一次）",
+    "string": "双手武器的向后重击会在目标生命低于 50% 时使其麻痹。（每 30 秒一次）",
     "status": "TranslationComplete",
     "form_id": "0003AFA7|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -48115,7 +48115,7 @@
   },
   {
     "original": "Power attacks with one-handed weapons cost 25% less Stamina.",
-    "string": "单手武器重击消耗减少25%。",
+    "string": "单手武器重击的耐力消耗降低 25%。",
     "status": "TranslationComplete",
     "form_id": "00052D50|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -48133,7 +48133,7 @@
   },
   {
     "original": "Power attacks with two-handed weapons cost 25% less Stamina.",
-    "string": "双手武器重击耐力消耗减少25%。",
+    "string": "双手武器重击的耐力消耗降低 25%。",
     "status": "TranslationComplete",
     "form_id": "00052D51|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -48151,7 +48151,7 @@
   },
   {
     "original": "Standing power attacks with two-handed weapons do 1% more damage per every 5 points of current Stamina. Unlocks decapitations.",
-    "string": "双手武器的站立强力攻击每 5 点当前耐力额外造成 1% 伤害。解锁斩首。",
+    "string": "双手武器的站立重击每 5 点当前耐力额外造成 1% 伤害。解锁斩首。",
     "status": "TranslationComplete",
     "form_id": "00052D52|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -49069,7 +49069,7 @@
   },
   {
     "original": "Power attacks from one-handed crushing weapon will badly bruise or crumple the target, reducing their movement speed by 20% and their attack speed by 10% for 15 seconds. Additional attacks will further reduce movement speed by 2% and attack speed by 1% on each hit.",
-    "string": "单手钝器强力攻击会严重挫伤或压垮目标，使其移动速度降低 20%、攻击速度降低 10%，持续 15 秒。后续攻击每次命中会进一步使移动速度降低 2%、攻击速度降低 1%。",
+    "string": "单手钝器重击会严重挫伤或压垮目标，使其移动速度降低 20%、攻击速度降低 10%，持续 15 秒。后续攻击每次命中会进一步使移动速度降低 2%、攻击速度降低 1%。",
     "status": "TranslationComplete",
     "form_id": "000C1E92|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -49087,7 +49087,7 @@
   },
   {
     "original": "Power attacks from one-handed crushing weapons will briefly stun the target, interrupting spell casting. For the next 6 seconds, the target deals 50% less damage and is unable to cast spells. (Once every 15 seconds)",
-    "string": "单手钝器的强力攻击会短暂眩晕目标并打断施法。在接下来 6 秒内，目标造成的伤害降低 50%，且无法施放法术。（每 15 秒一次）",
+    "string": "单手钝器的重击会短暂眩晕目标并打断施法。在接下来 6 秒内，目标造成的伤害降低 50%，且无法施放法术。（每 15 秒一次）",
     "status": "TranslationComplete",
     "form_id": "000C1E93|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -49141,7 +49141,7 @@
   },
   {
     "original": "Normal attacks with two-handed crushing weapons have a chance to stagger the target; power attacks do additional damage based on their weight.",
-    "string": "双手钝器的普通攻击有几率使目标失衡；强力攻击会根据武器重量造成额外伤害。",
+    "string": "双手钝器的普通攻击有几率使目标失衡；重击会根据武器重量造成额外伤害。",
     "status": "TranslationComplete",
     "form_id": "000C1E96|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -49159,7 +49159,7 @@
   },
   {
     "original": "Two-handed crushing weapons inflict double the amount of defense debuff on each hit. Once the target's defense is sufficiently reduced, power attacking them while they are blocking with a shield will shatter it.",
-    "string": "双手钝器每次命中造成双倍防御减益。目标防御降低到足够程度后，在其持盾格挡时发动强力攻击会击碎其盾牌。",
+    "string": "双手钝器每次命中造成双倍防御减益。目标防御降低到足够程度后，在其持盾格挡时发动重击会击碎其盾牌。",
     "status": "TranslationComplete",
     "form_id": "000C1E97|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -49195,7 +49195,7 @@
   },
   {
     "original": "The bleeding inflicted by one-handed bladed weapons will last for 1 additional second. If an enemy is already bleeding from at least 5 wounds, power attacking them will deal all the bleeding damage at once.",
-    "string": "单手刃器造成的流血会额外持续 1 秒。若敌人已经至少有 5 处流血伤口，对其发动强力攻击会一次性造成全部流血伤害。",
+    "string": "单手刃器造成的流血会额外持续 1 秒。若敌人已经至少有 5 处流血伤口，对其发动重击会一次性造成全部流血伤害。",
     "status": "TranslationComplete",
     "form_id": "000C3679|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -49285,7 +49285,7 @@
   },
   {
     "original": "Can do a one-handed power attack while sprinting that always lands a critical hit for double critical damage.",
-    "string": "冲刺时可使出单手强力攻击，且必定造成暴击，暴击伤害翻倍。",
+    "string": "冲刺时可使出单手重击，且必定造成暴击，暴击伤害翻倍。",
     "status": "TranslationComplete",
     "form_id": "000CB406|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -49303,7 +49303,7 @@
   },
   {
     "original": "Can do a two-handed power attack while sprinting that always lands a critical hit for double critical damage.",
-    "string": "冲刺时可使出双手强力攻击，且必定造成暴击，暴击伤害翻倍。",
+    "string": "冲刺时可使出双手重击，且必定造成暴击，暴击伤害翻倍。",
     "status": "TranslationComplete",
     "form_id": "000CB407|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -49942,7 +49942,7 @@
   },
   {
     "original": "Activation Blocker",
-    "string": "激活屏蔽器",
+    "string": "激活阻断",
     "status": "TranslationComplete",
     "form_id": "05084F53|PathsOfEmpyrean.esp",
     "type": "PERK FULL",
@@ -50320,7 +50320,7 @@
   },
   {
     "original": "Dragon souls can be sacrificed at an Arcane Enchanter to enchant weapons with Dragon's Wrath, or armor and clothing with Dragon's Immortality. Each item you wish to enchant requires spending a dragon soul. ",
-    "string": "可以在奥术附魔台献祭龙魂，为武器附上“龙之怒火”，或为护甲和衣物附上“龙之不朽”。每件要附魔的物品都需要消耗一个龙魂。 ",
+    "string": "可以在奥术附魔台献祭龙魂，为武器附上“龙之怒”，或为护甲和衣物附上“龙之不朽”。每件要附魔的物品都需要消耗一个龙魂。 ",
     "status": "TranslationComplete",
     "form_id": "06000B9E|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -50374,7 +50374,7 @@
   },
   {
     "original": "Dragon's Immortality Perk",
-    "string": "巨龙不朽专长",
+    "string": "龙之不朽专长",
     "status": "TranslationComplete",
     "form_id": "06000BA1|PathsOfEmpyrean.esp",
     "type": "PERK FULL",
@@ -50941,7 +50941,7 @@
   },
   {
     "original": "Power attacking with a bound weapon or bashing with a bound shield sends out a wave of arcane energy that damages nearby foes and causes them to stagger.",
-    "string": "用凝聚武器发动强力攻击或用凝聚盾牌盾击会释放一道奥术能量波，伤害附近敌人并使其失衡。",
+    "string": "用凝聚武器发动重击或用凝聚盾牌盾击会释放一道奥术能量波，伤害附近敌人并使其失衡。",
     "status": "TranslationComplete",
     "form_id": "06000BCE|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -50959,7 +50959,7 @@
   },
   {
     "original": "If you have a bound item equipped, you have a 50% chance to turn ethereal for 2 seconds while an opponent is power attacking.",
-    "string": "装备凝聚物品时，若敌人正在强力攻击，你有 50% 几率进入虚灵状态 2 秒。",
+    "string": "装备凝聚物品时，若敌人正在重击，你有 50% 几率进入虚灵状态 2 秒。",
     "status": "TranslationComplete",
     "form_id": "06000BCF|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -51382,7 +51382,7 @@
   },
   {
     "original": "Witch's Familiar",
-    "string": "女巫的使魔",
+    "string": "女巫使魔",
     "status": "TranslationComplete",
     "form_id": "06000BEB|PathsOfEmpyrean.esp",
     "type": "PERK FULL",
@@ -52084,7 +52084,7 @@
   },
   {
     "original": "Seizure",
-    "string": "攫取",
+    "string": "痉挛",
     "status": "TranslationComplete",
     "form_id": "06000C1A|PathsOfEmpyrean.esp",
     "type": "PERK FULL",
@@ -54190,7 +54190,7 @@
   },
   {
     "original": "Dipper's Eye",
-    "string": "北斗之眼",
+    "string": "扒手之眼",
     "status": "TranslationComplete",
     "form_id": "061637BF|PathsOfEmpyrean.esp",
     "type": "PERK FULL",
@@ -54748,7 +54748,7 @@
   },
   {
     "original": "Unarmed power attacks with Heavy Armor gauntlets drain 35 points of stamina from the target. If the target is out of stamina, they are knocked to the ground. (Once every 60 seconds)",
-    "string": "重甲护手徒手强力攻击会从目标身上吸取 35 点耐力。若目标耐力耗尽，则会被击倒在地。（每 60 秒一次）",
+    "string": "重甲护手徒手重击会从目标身上吸取 35 点耐力。若目标耐力耗尽，则会被击倒在地。（每 60 秒一次）",
     "status": "TranslationComplete",
     "form_id": "061A81DB|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -54829,7 +54829,7 @@
   },
   {
     "original": "You take 50% less damage from power attacks while wearing a Heavy Armor chestplate.",
-    "string": "穿着重甲胸甲时，你受到强力攻击的伤害降低 50%。",
+    "string": "穿着重甲胸甲时，你受到重击的伤害降低 50%。",
     "status": "TranslationComplete",
     "form_id": "061E4EC6|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -54937,7 +54937,7 @@
   },
   {
     "original": "While wearing Heavy Armor gauntlets, your power attacks have more weight behind them and do 15% more damage.",
-    "string": "戴着重甲护手时，你的强力攻击更有分量，伤害提高 15%。",
+    "string": "戴着重甲护手时，你的重击更有分量，伤害提高 15%。",
     "status": "TranslationComplete",
     "form_id": "061E4EE0|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -55207,7 +55207,7 @@
   },
   {
     "original": "Dragon's Immortality Perk",
-    "string": "巨龙不朽专长",
+    "string": "龙之不朽专长",
     "status": "TranslationComplete",
     "form_id": "06292133|PathsOfEmpyrean.esp",
     "type": "PERK FULL",
@@ -55459,7 +55459,7 @@
   },
   {
     "original": "Choose an illusion magic mastery: Magnetic Presence, Aura of Doom, or Veil of Whispers.",
-    "string": "选择一种幻术精通：磁力威压、厄运光环或低语帷幕。",
+    "string": "选择一种幻术精通：磁力气场、厄运光环或低语帷幕。",
     "status": "TranslationComplete",
     "form_id": "062FCB70|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -55522,7 +55522,7 @@
   },
   {
     "original": "Witch's Familiar",
-    "string": "女巫的使魔",
+    "string": "女巫使魔",
     "status": "TranslationComplete",
     "form_id": "06352D56|PathsOfEmpyrean.esp",
     "type": "PERK FULL",
@@ -55657,7 +55657,7 @@
   },
   {
     "original": "While wearing Light Armor gauntlets, your unarmed attacks have a 15% chance to score a critical hit that does 2% more damage per point of Stamina; critical hit chance increases to 35% for power attacks.",
-    "string": "戴着轻甲护手时，你的徒手攻击有 15% 几率造成暴击，每点耐力使暴击伤害提高 2%；强力攻击的暴击几率提高至 35%。",
+    "string": "戴着轻甲护手时，你的徒手攻击有 15% 几率造成暴击，每点耐力使暴击伤害提高 2%；重击的暴击几率提高至 35%。",
     "status": "TranslationComplete",
     "form_id": "0638F9FB|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -55765,7 +55765,7 @@
   },
   {
     "original": "Time slows down during an enemy's power attack if you are wearing a full set of Light Armor.",
-    "string": "身穿全套轻甲时，在敌人发动强力攻击期间时间会减缓。",
+    "string": "身穿全套轻甲时，在敌人发动重击期间时间会减缓。",
     "status": "TranslationComplete",
     "form_id": "0638FA0A|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -55864,7 +55864,7 @@
   },
   {
     "original": "Sparring Practice",
-    "string": "对练练习",
+    "string": "对练",
     "status": "TranslationComplete",
     "form_id": "0638FA25|PathsOfEmpyrean.esp",
     "type": "PERK FULL",
@@ -55873,7 +55873,7 @@
   },
   {
     "original": "While wearing Light Armor gauntlets, your unarmed attacks are 15% faster and unarmed power attacks consume 30% less stamina.",
-    "string": "戴着轻甲护手时，你的徒手攻击速度提高 15%，徒手强力攻击消耗的耐力降低 30%。",
+    "string": "戴着轻甲护手时，你的徒手攻击速度提高 15%，徒手重击消耗的耐力降低 30%。",
     "status": "TranslationComplete",
     "form_id": "0638FA25|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -55891,7 +55891,7 @@
   },
   {
     "original": "After dodging an incoming power attack, your attack speed is increased by 30% and your Stamina regenerates 200% faster for 8 seconds. ",
-    "string": "闪避来袭的强力攻击后，你的攻击速度提高 30%，耐力恢复速度提高 200%，持续 8 秒。 ",
+    "string": "闪避来袭的重击后，你的攻击速度提高 30%，耐力恢复速度提高 200%，持续 8 秒。 ",
     "status": "TranslationComplete",
     "form_id": "0638FA2D|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -55927,7 +55927,7 @@
   },
   {
     "original": "At will, choose an elemental type: Fire, Ice, or Lightning. Unarmed normal attacks with Light Armor gauntlets deal additional elemental damage of the chosen type; unarmed power attacks send out a wave of elemental magic. ",
-    "string": "可随意选择一种元素类型：火焰、冰霜或闪电。轻甲护手徒手普通攻击会造成所选类型的额外元素伤害；徒手强力攻击会释放一道元素魔法波。 ",
+    "string": "可随意选择一种元素类型：火焰、冰霜或闪电。轻甲护手徒手普通攻击会造成所选类型的额外元素伤害；徒手重击会释放一道元素魔法波。 ",
     "status": "TranslationComplete",
     "form_id": "0638FA30|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -56062,7 +56062,7 @@
   },
   {
     "original": "You have the soul of a legendary hero. While in combat against the strongest foes, your two-handed weapon swings 20% faster, power attacks cost 25% less Stamina, and once per battle - if your Health falls below 50% - time slows down and your next 3 two-handed attacks do 50% more damage.",
-    "string": "你拥有传奇英雄的灵魂。与最强敌人战斗时，你的双手武器挥动速度提高 20%，强力攻击消耗耐力降低 25%，且每场战斗一次——若你的生命低于 50%——时间会减缓，你接下来的 3 次双手攻击伤害提高 50%。",
+    "string": "你拥有传奇英雄的灵魂。与最强敌人战斗时，你的双手武器挥动速度提高 20%，重击消耗耐力降低 25%，且每场战斗一次——若你的生命低于 50%——时间会减缓，你接下来的 3 次双手攻击伤害提高 50%。",
     "status": "TranslationComplete",
     "form_id": "0643C15F|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -56080,7 +56080,7 @@
   },
   {
     "original": "Sprinting power attacks with two-handed weapons send the target flying. ",
-    "string": "双手武器冲刺强力攻击会将目标击飞。 ",
+    "string": "双手武器冲刺重击会将目标击飞。 ",
     "status": "TranslationComplete",
     "form_id": "06455693|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -56134,7 +56134,7 @@
   },
   {
     "original": "Grants \"Titan's Rampage\". Once per battle, power attacks with two-handed weapons cost 75% less Stamina and do 30% more damage for 60 seconds. When your rampage ends, you are exhausted for 15 seconds and drained of all remaining Stamina.",
-    "string": "赋予“泰坦狂暴”。每场战斗一次，双手武器强力攻击消耗的耐力降低 75%，且伤害提高 30%，持续 60 秒。狂暴结束时，你会力竭 15 秒并耗尽所有剩余耐力。",
+    "string": "赋予“泰坦暴怒”。每场战斗一次，双手武器重击消耗的耐力降低 75%，且伤害提高 30%，持续 60 秒。暴怒结束时，你会力竭 15 秒并耗尽所有剩余耐力。",
     "status": "TranslationComplete",
     "form_id": "064556AA|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -56242,7 +56242,7 @@
   },
   {
     "original": "Sideways power attacks with one-handed weapons have a 30% chance to disarm the target or cause them to drop their shield if they are blocking.",
-    "string": "单手武器侧向强力攻击有 30% 几率缴械目标，或在其格挡时使其掉落盾牌。",
+    "string": "单手武器侧向重击有 30% 几率缴械目标，或在其格挡时使其掉落盾牌。",
     "status": "TranslationComplete",
     "form_id": "064BABEA|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -56260,7 +56260,7 @@
   },
   {
     "original": "Backwards power attacks with one-handed weapons disorient the target, inflicting a 50% chance for them to miss with their attacks and spells for the next 12 seconds.",
-    "string": "单手武器向后强力攻击会使目标迷乱，使其在接下来 12 秒内攻击和法术有 50% 几率未命中。",
+    "string": "单手武器向后重击会使目标迷乱，使其在接下来 12 秒内攻击和法术有 50% 几率未命中。",
     "status": "TranslationComplete",
     "form_id": "064BABEB|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -56278,7 +56278,7 @@
   },
   {
     "original": "Staggering an enemy with a one-handed power attack leaves them vulnerable to your spells, reducing their magic resistance by 20% for 4 seconds.",
-    "string": "用单手强力攻击使敌人失衡后，其会受到你的法术影响，魔法抗性降低 20%，持续 4 秒。",
+    "string": "用单手重击使敌人失衡后，其会受到你的法术影响，魔法抗性降低 20%，持续 4 秒。",
     "status": "TranslationComplete",
     "form_id": "064BABEC|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -56296,7 +56296,7 @@
   },
   {
     "original": "The dance of battle fills you with mystic power. With a one-handed weapon, perform a forward, sideways, and backward power attack in sequence to restore 5%, 15%, and 30% of your Magicka respectively. Combo resets if more than 8 seconds pass between attacks.",
-    "string": "战斗之舞令你充满神秘力量。使用单手武器依次进行向前、侧向和向后强力攻击，可分别恢复 5%、15% 和 30% 魔力。若两次攻击间隔超过 8 秒，连招重置。",
+    "string": "战斗之舞令你充满神秘力量。使用单手武器依次进行向前、侧向和向后重击，可分别恢复 5%、15% 和 30% 魔力。若两次攻击间隔超过 8 秒，连招重置。",
     "status": "TranslationComplete",
     "form_id": "064BABED|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -56314,7 +56314,7 @@
   },
   {
     "original": "Dual wielding power attacks unleash a flurry of blows that strike all targets in front of you.",
-    "string": "双持强力攻击会释放一连串攻击，命中你前方的所有目标。",
+    "string": "双持重击会释放一连串攻击，命中你前方的所有目标。",
     "status": "TranslationComplete",
     "form_id": "064BABEE|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -56350,7 +56350,7 @@
   },
   {
     "original": "Dual wielding power attacks do 1% more damage for every 1% increase to your attack speed.",
-    "string": "每提高 1% 攻击速度，双持强力攻击伤害提高 1%。",
+    "string": "每提高 1% 攻击速度，双持重击伤害提高 1%。",
     "status": "TranslationComplete",
     "form_id": "064BABF0|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -56386,7 +56386,7 @@
   },
   {
     "original": "Sprinting power attacks with one-handed weapons do additional damage based on your total speed.",
-    "string": "单手武器冲刺强力攻击会根据你的总速度造成额外伤害。",
+    "string": "单手武器冲刺重击会根据你的总速度造成额外伤害。",
     "status": "TranslationComplete",
     "form_id": "064C4DFD|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -58384,7 +58384,7 @@
   },
   {
     "original": "Sacrifice a Dragon Soul to transform its power into a legendary enchantment?\r\n\r\nOnce sacrificed, you will be able to enchant 1 weapon with Dragon's Wrath OR 1 armor with Dragon's Immortality. ",
-    "string": "献祭一颗龙魂，将其力量转化为传奇附魔吗？\r\n\r\n献祭后，你可以为 1 件武器附上龙之怒火，或为 1 件护甲附上龙之不朽。 ",
+    "string": "献祭一颗龙魂，将其力量转化为传奇附魔吗？\r\n\r\n献祭后，你可以为 1 件武器附上龙之怒，或为 1 件护甲附上龙之不朽。 ",
     "status": "TranslationComplete",
     "form_id": "0625F6E7|PathsOfEmpyrean.esp",
     "type": "MESG DESC",
@@ -58528,7 +58528,7 @@
   },
   {
     "original": "Wild Shape - Chaurus Hunter\r\n\r\nWhile in Chaurus Hunter form, enemies killed by your stinger attack have Chitinous Cocoon cast on them.",
-    "string": "野性形态 - 查鲁斯猎手\r\n\r\n处于查鲁斯猎手形态时，被你尾刺攻击杀死的敌人会被施加几丁质茧。",
+    "string": "野性形态 - 查鲁斯猎手\r\n\r\n处于查鲁斯猎手形态时，被你尾刺攻击杀死的敌人会被施加几丁质虫茧。",
     "status": "TranslationComplete",
     "form_id": "0633981B|PathsOfEmpyrean.esp",
     "type": "MESG DESC",
@@ -59041,7 +59041,7 @@
   },
   {
     "original": "Choose a mastery:\r\n\r\nMagnetic Presence - Geas now lasts forever; your allies affected by courage spells regenerate health during combat. \r\nAura of Doom - Absorb magicka and stamina from feared opponents; frenzied opponents have improved combat skills when not in combat with you.\r\nVeil of Whispers - Shadow phantoms gain 3 health per your level; while a telepathic connection is intact, you are invisible and invulnerable.",
-    "string": "选择一项精通：\r\n\r\n磁力存在 - 灵契现在永久持续；受勇气法术影响的盟友在战斗中恢复生命。\r\n末日光环 - 从恐惧的对手身上吸取魔力和耐力；狂乱的对手在不与你战斗时战斗技能提高。\r\n低语帷幕 - 暗影幻影每级获得 3 点生命；心灵连接完好时，你隐形且无敌。",
+    "string": "选择一项精通：\r\n\r\n磁力气场 - 灵契现在永久持续；受勇气法术影响的盟友在战斗中恢复生命。\r\n厄运光环 - 从恐惧的对手身上吸取魔力和耐力；狂乱的对手在不与你战斗时战斗技能提高。\r\n低语帷幕 - 暗影幻影每级获得 3 点生命；心灵连接完好时，你隐形且无敌。",
     "status": "TranslationComplete",
     "form_id": "06000C4D|PathsOfEmpyrean.esp",
     "type": "MESG DESC",
@@ -59050,7 +59050,7 @@
   },
   {
     "original": "Magnetic Presence",
-    "string": "磁力存在",
+    "string": "磁力气场",
     "status": "TranslationComplete",
     "form_id": "06000C4D|PathsOfEmpyrean.esp",
     "type": "MESG ITXT",
@@ -59059,7 +59059,7 @@
   },
   {
     "original": "Aura of Doom",
-    "string": "末日光环",
+    "string": "厄运光环",
     "status": "TranslationComplete",
     "form_id": "06000C4D|PathsOfEmpyrean.esp",
     "type": "MESG ITXT",

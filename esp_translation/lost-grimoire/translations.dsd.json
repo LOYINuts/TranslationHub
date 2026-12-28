@@ -334,7 +334,7 @@
   },
   {
     "original": "Summons a Sabrecat Familiar for <dur> seconds. While active, your Sabrecat Familiar boosts your attack damage by +<mag>%.",
-    "string": "召唤一只剑齿虎使魔，持续 <dur> 秒。激活期间，你的剑齿虎使魔使你攻击伤害提高 +<mag>%。",
+    "string": "召唤一只剑齿虎使魔，持续 <dur> 秒。使魔存在期间，你的攻击伤害提高 +<mag>%。",
     "status": "TranslationComplete",
     "form_id": "05038F13|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -352,7 +352,7 @@
   },
   {
     "original": "Your Sabrecat Familiar grants you +<10>% attack damage.",
-    "string": "你的剑齿虎使魔使你的攻击伤害提高+<10>%。",
+    "string": "你的剑齿虎使魔为你提供 +<10>% 攻击伤害。",
     "status": "TranslationComplete",
     "form_id": "05038F15|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -370,7 +370,7 @@
   },
   {
     "original": "Your Direwolf Familiar grants you +<mag>% movement speed.",
-    "string": "你的恐狼使魔使你的移动速度提高+<mag>%。",
+    "string": "你的恐狼使魔为你提供 +<mag>% 移动速度。",
     "status": "TranslationComplete",
     "form_id": "05038F1E|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -388,7 +388,7 @@
   },
   {
     "original": "Your Bear Familiar grants you +<mag> armor.",
-    "string": "你的熊使魔为你提供+<mag>点护甲。",
+    "string": "你的熊使魔为你提供 +<mag> 点护甲。",
     "status": "TranslationComplete",
     "form_id": "05038F1F|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -406,7 +406,7 @@
   },
   {
     "original": "Your Troll Familiar grants you +<mag>% health regeneration.",
-    "string": "你的巨魔使魔使你的生命再生提高+<mag>%。",
+    "string": "你的巨魔使魔为你提供 +<mag>% 生命恢复速度。",
     "status": "TranslationComplete",
     "form_id": "05038F20|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -424,7 +424,7 @@
   },
   {
     "original": "Summons a Bear Familiar for <dur> seconds. While active, your Bear Familiar grants you +<mag> armor.",
-    "string": "召唤一只熊使魔，持续 <dur> 秒。激活期间，你的熊使魔为你提供 +<mag> 点护甲。",
+    "string": "召唤一只熊使魔，持续 <dur> 秒。使魔存在期间，你的护甲提高 +<mag> 点。",
     "status": "TranslationComplete",
     "form_id": "0503E027|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -442,7 +442,7 @@
   },
   {
     "original": "Summons a Troll Familiar for <dur> seconds. While active, your Troll Familiar boosts your health regeneration by +<mag>%.",
-    "string": "召唤一只巨魔使魔，持续 <dur> 秒。激活期间，你的巨魔使魔使生命恢复提高 +<mag>%。",
+    "string": "召唤一只巨魔使魔，持续 <dur> 秒。使魔存在期间，你的生命恢复速度提高 +<mag>%。",
     "status": "TranslationComplete",
     "form_id": "0503E028|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -460,7 +460,7 @@
   },
   {
     "original": "Summons a Direwolf Familiar for <dur> seconds. While active, your Direwolf Familiar boosts your speed by +<mag>%. ",
-    "string": "召唤恐狼使魔，持续<dur>秒。存在期间，你的恐狼使魔使你的移动速度提高+<mag>%。 ",
+    "string": "召唤一只恐狼使魔，持续 <dur> 秒。使魔存在期间，你的移动速度提高 +<mag>%。 ",
     "status": "TranslationComplete",
     "form_id": "0503E029|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -496,7 +496,7 @@
   },
   {
     "original": "Summons a Mammoth Familiar <dur> seconds. While active, your Mammoth Familiar boosts your health and stamina by <mag> points. (Can only be cast outside)",
-    "string": "召唤一只猛犸使魔，持续 <dur> 秒。激活期间，你的猛犸使魔使你的生命和耐力提高 <mag> 点。（只能在户外施放）",
+    "string": "召唤一只猛犸使魔，持续 <dur> 秒。使魔存在期间，你的生命和耐力提高 <mag> 点。（只能在户外施放）",
     "status": "TranslationComplete",
     "form_id": "0505C6A0|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -514,7 +514,7 @@
   },
   {
     "original": "Your Mammoth Familiar grants you +<mag> health",
-    "string": "你的猛犸使魔为你提供+<mag>点生命",
+    "string": "你的猛犸使魔为你提供 +<mag> 点生命",
     "status": "TranslationComplete",
     "form_id": "0505C6A3|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -1567,7 +1567,7 @@
   },
   {
     "original": "Sun Hazard",
-    "string": "太阳危害",
+    "string": "太阳损伤",
     "status": "TranslationComplete",
     "form_id": "0514FA42|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -1792,7 +1792,7 @@
   },
   {
     "original": "Sun Shard Hazard",
-    "string": "太阳碎片危害",
+    "string": "太阳碎片伤害区",
     "status": "TranslationComplete",
     "form_id": "0515EDA9|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -2800,7 +2800,7 @@
   },
   {
     "original": "Creates a greatsword of pure flame for <dur> seconds. Power attacks send out a wave of fire.",
-    "string": "创造一把纯焰巨剑，持续 <dur> 秒。蓄力攻击会发出火焰波。",
+    "string": "创造一把纯焰巨剑，持续 <dur> 秒。重击会发出火焰波。",
     "status": "TranslationComplete",
     "form_id": "0523FB3D|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -3025,7 +3025,7 @@
   },
   {
     "original": "Summons a Direwolf Familiar permanently. While active, your Direwolf Familiar boosts your speed by +<mag>%. ",
-    "string": "永久召唤恐狼使魔。存在期间，你的恐狼使魔使你的移动速度提高+<mag>%。 ",
+    "string": "永久召唤一只恐狼使魔。使魔存在期间，你的移动速度提高 +<mag>%。 ",
     "status": "TranslationComplete",
     "form_id": "0525909B|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -3043,7 +3043,7 @@
   },
   {
     "original": "Summons a Sabre Cat Familiar permanently. While active, your Sabrecat Familiar boosts your attack damage by +<mag>%.",
-    "string": "永久召唤一只剑齿虎使魔。激活期间，你的剑齿虎使魔使你攻击伤害提高 +<mag>%。",
+    "string": "永久召唤一只剑齿虎使魔。使魔存在期间，你的攻击伤害提高 +<mag>%。",
     "status": "TranslationComplete",
     "form_id": "0525909D|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -3061,7 +3061,7 @@
   },
   {
     "original": "Summons a Bear Familiar permanently. While active, your Bear Familiar grants you +<mag> armor.",
-    "string": "永久召唤一只熊使魔。激活期间，你的熊使魔为你提供 +<mag> 点护甲。",
+    "string": "永久召唤一只熊使魔。使魔存在期间，你的护甲提高 +<mag> 点。",
     "status": "TranslationComplete",
     "form_id": "0525909E|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -3079,7 +3079,7 @@
   },
   {
     "original": "Summons a Troll Familiar permanently. While active, your Troll Familiar boosts your health regen by +<mag>%.",
-    "string": "永久召唤一只巨魔使魔。激活期间，你的巨魔使魔使生命恢复提高 +<mag>%。",
+    "string": "永久召唤一只巨魔使魔。使魔存在期间，你的生命恢复速度提高 +<mag>%。",
     "status": "TranslationComplete",
     "form_id": "0525909F|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -5122,7 +5122,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "几丁质茧",
+    "string": "几丁质虫茧",
     "status": "TranslationComplete",
     "form_id": "0542B151|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -5140,7 +5140,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "几丁质茧",
+    "string": "几丁质虫茧",
     "status": "TranslationComplete",
     "form_id": "0542B152|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -5167,7 +5167,7 @@
   },
   {
     "original": "Summons a Horse Familiar for <dur> seconds that can be ridden. While active, your Horse Familiar grants you +<mag> Stamina.",
-    "string": "召唤一只可骑乘的马使魔，持续 <dur> 秒。激活期间，你的马使魔为你提供 +<mag> 点耐力。",
+    "string": "召唤一只可骑乘的马使魔，持续 <dur> 秒。使魔存在期间，你的耐力提高 +<mag> 点。",
     "status": "TranslationComplete",
     "form_id": "0545DB71|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -5185,7 +5185,7 @@
   },
   {
     "original": "Your Horse Familiar grants you +<mag> Stamina.",
-    "string": "你的马使魔为你提供+<mag>点耐力。",
+    "string": "你的马使魔为你提供 +<mag> 点耐力。",
     "status": "TranslationComplete",
     "form_id": "0545DB72|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -5203,7 +5203,7 @@
   },
   {
     "original": "Summons a Horse Familiar permanently that can be ridden. While active, your Horse Familiar grants you +<mag> Stamina.",
-    "string": "永久召唤一只可骑乘的马使魔。激活期间，你的马使魔为你提供 +<mag> 点耐力。",
+    "string": "永久召唤一只可骑乘的马使魔。使魔存在期间，你的耐力提高 +<mag> 点。",
     "status": "TranslationComplete",
     "form_id": "0545DB76|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -5266,7 +5266,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "几丁质茧",
+    "string": "几丁质虫茧",
     "status": "TranslationComplete",
     "form_id": "0542B156|LostGrimoire.esp",
     "type": "ENCH FULL",
@@ -6175,7 +6175,7 @@
   },
   {
     "original": "Chitinous Cocoon",
-    "string": "几丁质茧",
+    "string": "几丁质虫茧",
     "status": "TranslationComplete",
     "form_id": "0542B153|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -8740,7 +8740,7 @@
   },
   {
     "original": "Scroll of Chitinous Cocoon",
-    "string": "几丁质茧卷轴",
+    "string": "几丁质虫茧卷轴",
     "status": "TranslationComplete",
     "form_id": "0542B15A|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -9631,7 +9631,7 @@
   },
   {
     "original": "Spell Tome: Chitinous Cocoon",
-    "string": "法术书：几丁质茧",
+    "string": "法术书：几丁质虫茧",
     "status": "TranslationComplete",
     "form_id": "0542B155|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -9640,7 +9640,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nChitinous Cocoon",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n几丁质茧",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n几丁质虫茧",
     "status": "TranslationComplete",
     "form_id": "0542B155|LostGrimoire.esp",
     "type": "BOOK DESC",
@@ -12394,7 +12394,7 @@
   },
   {
     "original": "Staff of Chitinous Cocoon",
-    "string": "几丁质茧法杖",
+    "string": "几丁质虫茧法杖",
     "status": "TranslationComplete",
     "form_id": "0542B158|LostGrimoire.esp",
     "type": "WEAP FULL",
@@ -13051,7 +13051,7 @@
   },
   {
     "original": "Activation Blocker",
-    "string": "激活屏蔽器",
+    "string": "激活阻断",
     "status": "TranslationComplete",
     "form_id": "05084F53|LostGrimoire.esp",
     "type": "PERK FULL",

@@ -10,7 +10,7 @@
   },
   {
     "original": "While dual wielding, each hit landed within 3 seconds of the last increases attack speed by 5%, starting from the second. Power attacks always add a stack and hold the rhythm for 5 seconds. Keep your combo flowing to build stacks; starting a new combo or blocking breaks your rhythm. Stacks up to 7 times for a maximum of +35% attack speed. Buff drops if you hesitate.",
-    "string": "双持时，每次在距上次命中 3 秒内命中会使攻击速度提高 5%，从第二次命中开始。强力攻击必定叠加一层并将节奏保持 5 秒。保持连击流畅以叠加层数；开始新连招或格挡会打乱节奏。最多叠加 7 次，最高 +35% 攻击速度。若你犹豫，增益消失。",
+    "string": "双持时，每次在距上次命中 3 秒内命中会使攻击速度提高 5%，从第二次命中开始。重击必定叠加一层并将节奏保持 5 秒。保持连击流畅以叠加层数；开始新连招或格挡会打乱节奏。最多叠加 7 次，最高 +35% 攻击速度。若你犹豫，增益消失。",
     "status": "TranslationComplete",
     "form_id": "014BABEF|PoE - BFCO Compatibility.esp",
     "type": "PERK DESC",
@@ -28,7 +28,7 @@
   },
   {
     "original": "Meridian Rune",
-    "string": "子午线符文",
+    "string": "美瑞蒂亚符文",
     "status": "TranslationComplete",
     "form_id": "0700081C|PoE Dawnguard Arsenal.esp",
     "type": "MGEF FULL",
@@ -64,7 +64,7 @@
   },
   {
     "original": "Smite of Arkay",
-    "string": "阿尔凯之惩击",
+    "string": "阿尔凯惩击",
     "status": "TranslationComplete",
     "form_id": "0701E36C|PoE Dawnguard Arsenal.esp",
     "type": "MGEF FULL",
@@ -136,7 +136,7 @@
   },
   {
     "original": "Smite of Arkay",
-    "string": "阿尔凯之惩击",
+    "string": "阿尔凯惩击",
     "status": "TranslationComplete",
     "form_id": "08000801|PoE Dawnguard Arsenal.esp",
     "type": "MGEF FULL",
@@ -172,7 +172,7 @@
   },
   {
     "original": "Meridian Rune",
-    "string": "子午线符文",
+    "string": "美瑞蒂亚符文",
     "status": "TranslationComplete",
     "form_id": "08000805|PoE Dawnguard Arsenal.esp",
     "type": "MGEF FULL",
@@ -190,7 +190,7 @@
   },
   {
     "original": "Meridian Rune",
-    "string": "子午线符文",
+    "string": "美瑞蒂亚符文",
     "status": "TranslationComplete",
     "form_id": "0700081D|PoE Dawnguard Arsenal.esp",
     "type": "SPEL FULL",
@@ -208,7 +208,7 @@
   },
   {
     "original": "Smite Of Arkay TEST",
-    "string": "阿尔凯测试的锤击",
+    "string": "阿尔凯惩击测试",
     "status": "TranslationComplete",
     "form_id": "0701E36E|PoE Dawnguard Arsenal.esp",
     "type": "SPEL FULL",
@@ -253,7 +253,7 @@
   },
   {
     "original": "Undead Bane",
-    "string": "亡灵灾祸",
+    "string": "亡灵克星",
     "status": "TranslationComplete",
     "form_id": "08000800|PoE Holy Templar Magic Patch.esp",
     "type": "MGEF FULL",
@@ -262,7 +262,7 @@
   },
   {
     "original": "Undead Bane",
-    "string": "亡灵灾祸",
+    "string": "亡灵克星",
     "status": "TranslationComplete",
     "form_id": "08000801|PoE Holy Templar Magic Patch.esp",
     "type": "MGEF FULL",
@@ -271,7 +271,7 @@
   },
   {
     "original": "Undead Bane",
-    "string": "亡灵灾祸",
+    "string": "亡灵克星",
     "status": "TranslationComplete",
     "form_id": "08000802|PoE Holy Templar Magic Patch.esp",
     "type": "MGEF FULL",
@@ -280,7 +280,7 @@
   },
   {
     "original": "Undead Bane",
-    "string": "亡灵灾祸",
+    "string": "亡灵克星",
     "status": "TranslationComplete",
     "form_id": "08000803|PoE Holy Templar Magic Patch.esp",
     "type": "MGEF FULL",
@@ -289,7 +289,7 @@
   },
   {
     "original": "Undead Bane",
-    "string": "亡灵灾祸",
+    "string": "亡灵克星",
     "status": "TranslationComplete",
     "form_id": "08000804|PoE Holy Templar Magic Patch.esp",
     "type": "MGEF FULL",
@@ -334,7 +334,7 @@
   },
   {
     "original": "Undead Bane",
-    "string": "亡灵灾祸",
+    "string": "亡灵克星",
     "status": "TranslationComplete",
     "form_id": "05000803|PoE Holy Templar Magic Patch.esp",
     "type": "MGEF FULL",
@@ -397,7 +397,7 @@
   },
   {
     "original": "Undead Bane",
-    "string": "亡灵灾祸",
+    "string": "亡灵克星",
     "status": "TranslationComplete",
     "form_id": "05000813|PoE Holy Templar Magic Patch.esp",
     "type": "MGEF FULL",
@@ -406,7 +406,7 @@
   },
   {
     "original": "Undead Bane",
-    "string": "亡灵灾祸",
+    "string": "亡灵克星",
     "status": "TranslationComplete",
     "form_id": "05000817|PoE Holy Templar Magic Patch.esp",
     "type": "MGEF FULL",
@@ -424,7 +424,7 @@
   },
   {
     "original": "Undead Bane",
-    "string": "亡灵灾祸",
+    "string": "亡灵克星",
     "status": "TranslationComplete",
     "form_id": "05000857|PoE Holy Templar Magic Patch.esp",
     "type": "MGEF FULL",
@@ -433,7 +433,7 @@
   },
   {
     "original": "Undead Bane",
-    "string": "亡灵灾祸",
+    "string": "亡灵克星",
     "status": "TranslationComplete",
     "form_id": "05000859|PoE Holy Templar Magic Patch.esp",
     "type": "MGEF FULL",
@@ -478,7 +478,7 @@
   },
   {
     "original": "Consecrate Dead",
-    "string": "祝圣死亡",
+    "string": "圣化死者",
     "status": "TranslationComplete",
     "form_id": "05000826|PoE Holy Templar Magic Patch.esp",
     "type": "SPEL FULL",
@@ -514,7 +514,7 @@
   },
   {
     "original": "Standing power attacks with one-handed weapons do 1% more damage per every 5 points of current Stamina. Unlocks decapitations.",
-    "string": "单手武器的站立强力攻击每 5 点当前耐力额外造成 1% 伤害。解锁斩首。",
+    "string": "单手武器的站立重击每 5 点当前耐力额外造成 1% 伤害。解锁斩首。",
     "status": "TranslationComplete",
     "form_id": "0003AF81|PoE MCO Patch.esp",
     "type": "PERK DESC",
@@ -550,7 +550,7 @@
   },
   {
     "original": "Backwards power attacks with one-handed weapons have a 25% chance to paralyze the target.",
-    "string": "单手武器向后强力攻击有 25% 几率麻痹目标。",
+    "string": "单手武器向后重击有 25% 几率麻痹目标。",
     "status": "TranslationComplete",
     "form_id": "0003AFA6|PoE MCO Patch.esp",
     "type": "PERK DESC",
@@ -568,7 +568,7 @@
   },
   {
     "original": "Backwards power attacks with two-handed weapons will paralyze the target if their Health is below 50%. (Once every 30 seconds)",
-    "string": "双手武器的向后强力攻击会在目标生命低于 50% 时使其麻痹。（每 30 秒一次）",
+    "string": "双手武器的向后重击会在目标生命低于 50% 时使其麻痹。（每 30 秒一次）",
     "status": "TranslationComplete",
     "form_id": "0003AFA7|PoE MCO Patch.esp",
     "type": "PERK DESC",
@@ -586,7 +586,7 @@
   },
   {
     "original": "Standing power attacks with two-handed weapons do 1% more damage per every 5 points of current Stamina. Unlocks decapitations.",
-    "string": "双手武器的站立强力攻击每 5 点当前耐力额外造成 1% 伤害。解锁斩首。",
+    "string": "双手武器的站立重击每 5 点当前耐力额外造成 1% 伤害。解锁斩首。",
     "status": "TranslationComplete",
     "form_id": "00052D52|PoE MCO Patch.esp",
     "type": "PERK DESC",
@@ -604,7 +604,7 @@
   },
   {
     "original": "Sideways power attacks with one-handed weapons have a 30% to disarm the target or cause them to drop their shield if they are blocking.",
-    "string": "单手武器侧向强力攻击有 30% 几率缴械目标，或在其格挡时使其掉落盾牌。",
+    "string": "单手武器侧向重击有 30% 几率缴械目标，或在其格挡时使其掉落盾牌。",
     "status": "TranslationComplete",
     "form_id": "054BABEA|PoE MCO Patch.esp",
     "type": "PERK DESC",
@@ -622,7 +622,7 @@
   },
   {
     "original": "Dual wielding power attacks unleash a flurry of blows that strike all targets in front of you.",
-    "string": "双持强力攻击会释放一连串攻击，命中你前方的所有目标。",
+    "string": "双持重击会释放一连串攻击，命中你前方的所有目标。",
     "status": "TranslationComplete",
     "form_id": "054BABEE|PoE MCO Patch.esp",
     "type": "PERK DESC",
@@ -5554,7 +5554,7 @@
   },
   {
     "original": "Summons a Bear Familiar for <dur> seconds wherever the caster is pointing.",
-    "string": "在施法者指向的位置召唤一只熊之使魔，持续 <dur> 秒。",
+    "string": "在施法者指向的位置召唤一只熊使魔，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "070009A8|PoE-AetherialTomesPatch.esp",
     "type": "MGEF DNAM",
@@ -6175,7 +6175,7 @@
   },
   {
     "original": "Armageddon Fireball Spell",
-    "string": "末日火球术法术",
+    "string": "末日火球术",
     "status": "TranslationComplete",
     "form_id": "07000BF5|PoE-AetherialTomesPatch.esp",
     "type": "MGEF FULL",
@@ -6193,7 +6193,7 @@
   },
   {
     "original": "Armageddon Firebolt Spell",
-    "string": "末日火矢术法术",
+    "string": "末日火矢术",
     "status": "TranslationComplete",
     "form_id": "07000C02|PoE-AetherialTomesPatch.esp",
     "type": "MGEF FULL",
@@ -7822,7 +7822,7 @@
   },
   {
     "original": "Twister - Hazard",
-    "string": "龙卷风-危害",
+    "string": "龙卷风-危险区域",
     "status": "TranslationComplete",
     "form_id": "071124AD|PoE-Apocalypse-Patch.esp",
     "type": "MGEF FULL",
@@ -8353,7 +8353,7 @@
   },
   {
     "original": "Summons a Dremora Champion for <dur> seconds. Its power attacks deal bonus damage and knock targets airborne.",
-    "string": "召唤一名魔人勇士，持续 <dur> 秒。它的蓄力攻击造成额外伤害并将目标击飞。",
+    "string": "召唤一名魔人勇士，持续 <dur> 秒。它的重击造成额外伤害并将目标击飞。",
     "status": "TranslationComplete",
     "form_id": "070128DE|PoE-Apocalypse-Patch.esp",
     "type": "MGEF DNAM",
@@ -12340,7 +12340,7 @@
   },
   {
     "original": "Target won't flee for <dur> seconds and gets some extra health and stamina. All its enemies within 20 feet lose armor and magic resistance.",
-    "string": "目标在 <dur> 秒内不会逃跑，并获得额外生命和耐力。20 英尺内其所有敌人失去护甲和魔法抗性。",
+    "string": "目标在 <dur> 秒内不会逃跑，并获得少量额外生命和耐力。20 英尺内其所有敌人失去护甲和魔法抗性。",
     "status": "TranslationComplete",
     "form_id": "05075CF4|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -12520,7 +12520,7 @@
   },
   {
     "original": "FirestormBodyArtHolder",
-    "string": "烈焰风暴模型挂载",
+    "string": "火焰风暴模型挂载",
     "status": "TranslationComplete",
     "form_id": "05098694|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -12556,7 +12556,7 @@
   },
   {
     "original": "Akh Morn is avalible to cast. ",
-    "string": "阿克·莫恩现在可以施放了。 ",
+    "string": "阿克晨现在可以施放了。 ",
     "status": "TranslationComplete",
     "form_id": "050A28A0|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -12682,7 +12682,7 @@
   },
   {
     "original": "DreadWyrm Trance",
-    "string": "恐惧巨龙恍惚",
+    "string": "恐惧巨龙的恍惚",
     "status": "TranslationComplete",
     "form_id": "050C5FC6|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -12799,7 +12799,7 @@
   },
   {
     "original": "Exort",
-    "string": "咒召",
+    "string": "埃克索特",
     "status": "TranslationComplete",
     "form_id": "050F3906|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -12817,7 +12817,7 @@
   },
   {
     "original": "Exort",
-    "string": "咒召",
+    "string": "埃克索特",
     "status": "TranslationComplete",
     "form_id": "050F390D|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -12835,7 +12835,7 @@
   },
   {
     "original": "Exort",
-    "string": "咒召",
+    "string": "埃克索特",
     "status": "TranslationComplete",
     "form_id": "050F3913|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -13024,7 +13024,7 @@
   },
   {
     "original": "CG Dragon Storm Call Self",
-    "string": "CG巨龙风暴召唤自己",
+    "string": "巨龙风暴召唤（自身）",
     "status": "TranslationComplete",
     "form_id": "05111F5D|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -13555,7 +13555,7 @@
   },
   {
     "original": "Target won't flee for <dur> seconds and gets some extra health and stamina.",
-    "string": "目标不会逃跑，并获得额外的生命和耐力，持续<dur>秒。",
+    "string": "目标在 <dur> 秒内不会逃跑，并获得少量额外生命和耐力。",
     "status": "TranslationComplete",
     "form_id": "051C843E|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -14959,7 +14959,7 @@
   },
   {
     "original": "Combustion Stagger Blocker",
-    "string": "燃烧失衡阻挡器",
+    "string": "燃烧失衡限制器",
     "status": "TranslationComplete",
     "form_id": "0539A2A3|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -15112,7 +15112,7 @@
   },
   {
     "original": "A Thunderbolt that does <mag> points of shock damage to Health and half that to Magicka.",
-    "string": "霹雳造成<mag>点闪电伤害和一半魔力损耗。",
+    "string": "一道霹雳对生命造成 <mag> 点闪电伤害，并对魔力造成一半伤害。",
     "status": "TranslationComplete",
     "form_id": "053D1DD5|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -15445,7 +15445,7 @@
   },
   {
     "original": "Exort",
-    "string": "咒召",
+    "string": "埃克索特",
     "status": "TranslationComplete",
     "form_id": "054CF0A1|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -15463,7 +15463,7 @@
   },
   {
     "original": "Exort",
-    "string": "咒召",
+    "string": "埃克索特",
     "status": "TranslationComplete",
     "form_id": "054CF0A6|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -15481,7 +15481,7 @@
   },
   {
     "original": "Exort",
-    "string": "咒召",
+    "string": "埃克索特",
     "status": "TranslationComplete",
     "form_id": "054CF0AC|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -15499,7 +15499,7 @@
   },
   {
     "original": "Exort",
-    "string": "咒召",
+    "string": "埃克索特",
     "status": "TranslationComplete",
     "form_id": "054CF0B0|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -15598,7 +15598,7 @@
   },
   {
     "original": "Exort",
-    "string": "咒召",
+    "string": "埃克索特",
     "status": "TranslationComplete",
     "form_id": "054D92CA|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -15733,7 +15733,7 @@
   },
   {
     "original": "Exort",
-    "string": "咒召",
+    "string": "埃克索特",
     "status": "TranslationComplete",
     "form_id": "054E34E5|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -15751,7 +15751,7 @@
   },
   {
     "original": "Exort",
-    "string": "咒召",
+    "string": "埃克索特",
     "status": "TranslationComplete",
     "form_id": "054E34E6|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -15769,7 +15769,7 @@
   },
   {
     "original": "Exort",
-    "string": "咒召",
+    "string": "埃克索特",
     "status": "TranslationComplete",
     "form_id": "054E34E7|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -16039,7 +16039,7 @@
   },
   {
     "original": "Power attacks send out a wave of flame that scald all enemies in front of you for <mag> damage. ",
-    "string": "蓄力攻击发出一道火焰波，灼烧你面前的所有敌人，造成 <mag> 点伤害。 ",
+    "string": "重击发出一道火焰波，灼烧你面前的所有敌人，造成 <mag> 点伤害。 ",
     "status": "TranslationComplete",
     "form_id": "0558BA07|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -17875,7 +17875,7 @@
   },
   {
     "original": "For <dur> seconds, you gain <7%> bonus attack damage for every unit within 20 feet. If you have <50%> health or less, you also regain <mag> health for each unit within 20 feet.",
-    "string": "在 <dur> 秒内，你周围 20 英尺内每个单位都使你获得 <7%> 额外攻击伤害。若你的生命不高于 <50%>，你还会为附近每个单位恢复 <mag> 点生命。",
+    "string": "在 <dur> 秒内，你周围 20 英尺内每个单位都使你获得 <7%> 额外攻击伤害。若你的生命不高于 <50%>，你还会为 20 英尺内每个单位恢复 <mag> 点生命。",
     "status": "TranslationComplete",
     "form_id": "0571BC15|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -18856,7 +18856,7 @@
   },
   {
     "original": "Imbue yourself with the power of Akatosh, slowing time by <25%> and increasing your movement speed by <50%> for <dur> seconds. While active, your power attacks send out waves of dragon fire. ",
-    "string": "以阿卡托什之力灌注自身，在 <dur> 秒内使时间减缓 <25%>，并将移动速度提高 <50%>。激活期间，你的强力攻击会释放龙焰波。 ",
+    "string": "以阿卡托什之力灌注自身，在 <dur> 秒内使时间减缓 <25%>，并将移动速度提高 <50%>。激活期间，你的重击会释放龙焰波。 ",
     "status": "TranslationComplete",
     "form_id": "0578B32C|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -19243,7 +19243,7 @@
   },
   {
     "original": "FirestormBodyArtHolder",
-    "string": "烈焰风暴模型挂载",
+    "string": "火焰风暴模型挂载",
     "status": "TranslationComplete",
     "form_id": "0584232E|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -21106,7 +21106,7 @@
   },
   {
     "original": "A Thunderbolt that does <mag> points of shock damage to Health and half that to Magicka.",
-    "string": "霹雳造成<mag>点闪电伤害和一半魔力损耗。",
+    "string": "一道霹雳对生命造成 <mag> 点闪电伤害，并对魔力造成一半伤害。",
     "status": "TranslationComplete",
     "form_id": "059A4D81|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -21115,7 +21115,7 @@
   },
   {
     "original": "Blustering Storm",
-    "string": "狂风风暴",
+    "string": "狂暴风暴",
     "status": "TranslationComplete",
     "form_id": "059A9E86|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -21745,7 +21745,7 @@
   },
   {
     "original": "Phalanx Formation",
-    "string": "方阵阵型",
+    "string": "方阵",
     "status": "TranslationComplete",
     "form_id": "05A05120|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -23959,7 +23959,7 @@
   },
   {
     "original": "CG Dragon Storm Call Self",
-    "string": "CG巨龙风暴召唤自己",
+    "string": "巨龙风暴召唤（自身）",
     "status": "TranslationComplete",
     "form_id": "05B1183E|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -24184,7 +24184,7 @@
   },
   {
     "original": "Pursuant Affinity",
-    "string": "依循亲和",
+    "string": "追踪亲和",
     "status": "TranslationComplete",
     "form_id": "05B2FE6F|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -24202,7 +24202,7 @@
   },
   {
     "original": "Pursuant Affinity",
-    "string": "依循亲和",
+    "string": "追踪亲和",
     "status": "TranslationComplete",
     "form_id": "05B2FE72|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -24274,7 +24274,7 @@
   },
   {
     "original": "Pursuant Affinity",
-    "string": "依循亲和",
+    "string": "追踪亲和",
     "status": "TranslationComplete",
     "form_id": "05B2FE87|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -24292,7 +24292,7 @@
   },
   {
     "original": "Pursuant Affinity",
-    "string": "依循亲和",
+    "string": "追踪亲和",
     "status": "TranslationComplete",
     "form_id": "05B2FE8A|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -24382,7 +24382,7 @@
   },
   {
     "original": "Pursuant Affinity",
-    "string": "依循亲和",
+    "string": "追踪亲和",
     "status": "TranslationComplete",
     "form_id": "05B34F98|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -24436,7 +24436,7 @@
   },
   {
     "original": "Pursuant Affinity",
-    "string": "依循亲和",
+    "string": "追踪亲和",
     "status": "TranslationComplete",
     "form_id": "05B3A0A6|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -24454,7 +24454,7 @@
   },
   {
     "original": "Pursuant Affinity",
-    "string": "依循亲和",
+    "string": "追踪亲和",
     "status": "TranslationComplete",
     "form_id": "05B3A0A7|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -24544,7 +24544,7 @@
   },
   {
     "original": "Pursuant Envy",
-    "string": "依循嫉妒",
+    "string": "追踪嫉妒",
     "status": "TranslationComplete",
     "form_id": "05B493C6|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -25165,7 +25165,7 @@
   },
   {
     "original": "Deals <mag> magical damage to the target. If the target is attacking, has up to a <50%> chance to swap your right hand weapon with the target's, based on your Illusion level. This chance is doubled against power attacks.",
-    "string": "对目标造成 <mag> 点魔法伤害。若目标正在攻击，会根据你的幻术等级，有最多 <50%> 的几率将你的右手武器与目标的交换。对强力攻击的几率翻倍。",
+    "string": "对目标造成 <mag> 点魔法伤害。若目标正在攻击，会根据你的幻术等级，有最多 <50%> 的几率将你的右手武器与目标的交换。对重击的几率翻倍。",
     "status": "TranslationComplete",
     "form_id": "05B9027D|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -26434,7 +26434,7 @@
   },
   {
     "original": "Power attacks deal <mag> poison damage to targets under the effect of <Eldritch Corruption>.",
-    "string": "蓄力攻击对受 <诡异腐化> 影响的目标造成 <mag> 点毒素伤害。",
+    "string": "重击对受 <诡异腐化> 影响的目标造成 <mag> 点毒素伤害。",
     "status": "TranslationComplete",
     "form_id": "05C51454|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -27082,7 +27082,7 @@
   },
   {
     "original": "Power attack to reflect spells back at their casters. ",
-    "string": "蓄力攻击可将法术反射回施法者。 ",
+    "string": "重击可将法术反射回施法者。 ",
     "status": "TranslationComplete",
     "form_id": "05C7F3E0|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -27100,7 +27100,7 @@
   },
   {
     "original": "Does <mag> points of damage to Health and Magicka. Power attacks deflect incoming spells back at their caster. ",
-    "string": "对生命和魔力造成 <mag> 点伤害。蓄力攻击可将来袭法术反射回施法者。 ",
+    "string": "对生命和魔力造成 <mag> 点伤害。重击可将来袭法术反射回施法者。 ",
     "status": "TranslationComplete",
     "form_id": "05C7F3E3|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -27118,7 +27118,7 @@
   },
   {
     "original": "Power attacking deflects incoming spells for <2> seconds. ",
-    "string": "蓄力攻击可偏转来袭法术，持续 <2> 秒。 ",
+    "string": "重击可偏转来袭法术，持续 <2> 秒。 ",
     "status": "TranslationComplete",
     "form_id": "05C7F3E6|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -27532,7 +27532,7 @@
   },
   {
     "original": "Interrupts the target if they're casting a spell, shattering wards, causing positive effects to be applied to you and negative ones to be cast on the target. If they're power attacking, staggers them instead and deals <mag> magical damage.",
-    "string": "若目标正在施放法术则打断其施法，击碎防护；增益效果会施加于你，减益效果会施加于目标。若目标正在强力攻击，则改为使其失衡并造成 <mag> 点魔法伤害。",
+    "string": "若目标正在施放法术则打断其施法，击碎防护；增益效果会施加于你，减益效果会施加于目标。若目标正在重击，则改为使其失衡并造成 <mag> 点魔法伤害。",
     "status": "TranslationComplete",
     "form_id": "05CFE24E|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -28837,7 +28837,7 @@
   },
   {
     "original": "FirestormBodyArtHolder",
-    "string": "烈焰风暴模型挂载",
+    "string": "火焰风暴模型挂载",
     "status": "TranslationComplete",
     "form_id": "05DB4B8C|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -29350,7 +29350,7 @@
   },
   {
     "original": "Ritual Hazard",
-    "string": "仪式危害",
+    "string": "仪式危险区域",
     "status": "TranslationComplete",
     "form_id": "05E1005E|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -29431,7 +29431,7 @@
   },
   {
     "original": "Ritual Hazard",
-    "string": "仪式危害",
+    "string": "仪式危险区域",
     "status": "TranslationComplete",
     "form_id": "05E15193|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -29440,7 +29440,7 @@
   },
   {
     "original": "Ritual Hazard",
-    "string": "仪式危害",
+    "string": "仪式危险区域",
     "status": "TranslationComplete",
     "form_id": "05E15194|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -29449,7 +29449,7 @@
   },
   {
     "original": "Ritual Hazard",
-    "string": "仪式危害",
+    "string": "仪式危险区域",
     "status": "TranslationComplete",
     "form_id": "05E15195|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -29638,7 +29638,7 @@
   },
   {
     "original": "Ritual Hazard",
-    "string": "仪式危害",
+    "string": "仪式危险区域",
     "status": "TranslationComplete",
     "form_id": "05E42BD4|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -29647,7 +29647,7 @@
   },
   {
     "original": "Ritual Hazard",
-    "string": "仪式危害",
+    "string": "仪式危险区域",
     "status": "TranslationComplete",
     "form_id": "05E42BD5|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -29710,7 +29710,7 @@
   },
   {
     "original": "Its attacks burn units hit for <mag> magical damage for <dur> seconds. Forward power attacks throw the axe, striking enemies in front of you and applying bound weapon perks. Sheathe it to dispel.",
-    "string": "它的攻击会使命中的单位在 <dur> 秒内受到 <mag> 点魔法灼烧伤害。向前强力攻击会掷出斧头，击中你前方的敌人并施加束缚武器专长。收起武器可驱散。",
+    "string": "它的攻击会使命中的单位在 <dur> 秒内受到 <mag> 点魔法灼烧伤害。向前重击会掷出斧头，击中你前方的敌人并施加束缚武器专长。收起武器可驱散。",
     "status": "TranslationComplete",
     "form_id": "05E47D06|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -30439,7 +30439,7 @@
   },
   {
     "original": "Frozen Maul",
-    "string": "冰封摩尔",
+    "string": "冰封巨锤",
     "status": "TranslationComplete",
     "form_id": "05E84B19|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -30457,7 +30457,7 @@
   },
   {
     "original": "Glacial Maul",
-    "string": "冰川摩尔",
+    "string": "冰川巨锤",
     "status": "TranslationComplete",
     "form_id": "05E84B1A|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -30475,7 +30475,7 @@
   },
   {
     "original": "Iceberg Maul",
-    "string": "冰山摩尔",
+    "string": "冰山巨锤",
     "status": "TranslationComplete",
     "form_id": "05E84B1B|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -30493,7 +30493,7 @@
   },
   {
     "original": "Winter's Maul",
-    "string": "凛冬摩尔",
+    "string": "凛冬巨锤",
     "status": "TranslationComplete",
     "form_id": "05E84B1C|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -30601,7 +30601,7 @@
   },
   {
     "original": "Binds the spirit of an elemental atronach into a bound weapon. It becomes either a <Burning Edge>, a <Frozen Maul>, or a <Storm Bow> spell that you may cast for free. <Atronach Binding> has a <75%> chance to fail on enemy atronachs. ",
-    "string": "将元素侍灵的灵魂束缚为一件束缚武器。它会变成 <燃烧锋刃>、<冰封摩尔> 或 <风暴弓> 法术之一，你可以免费施放。<侍灵束缚> 对敌方侍灵有 <75%> 的失败几率。 ",
+    "string": "将元素侍灵的灵魂束缚为一件束缚武器。它会变成 <燃烧锋刃>、<冰封巨锤> 或 <风暴弓> 法术之一，你可以免费施放。<侍灵束缚> 对敌方侍灵有 <75%> 的失败几率。 ",
     "status": "TranslationComplete",
     "form_id": "05E8ED93|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -30745,7 +30745,7 @@
   },
   {
     "original": "FirestormBodyArtHolder",
-    "string": "烈焰风暴模型挂载",
+    "string": "火焰风暴模型挂载",
     "status": "TranslationComplete",
     "form_id": "05E9E118|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -30943,7 +30943,7 @@
   },
   {
     "original": "FirestormBodyArtHolder",
-    "string": "烈焰风暴模型挂载",
+    "string": "火焰风暴模型挂载",
     "status": "TranslationComplete",
     "form_id": "05EAD4A1|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -30970,7 +30970,7 @@
   },
   {
     "original": "A Brumal Archon has been unleashed. In addition to being resiliant to damage, icicles spawn underneath nearby enemies and its power attacks leave behind blizzards that deal damage over time.",
-    "string": "一只寒冬阿尔孔已被释放。除了对伤害具有抗性外，冰柱会在附近敌人脚下生成，其强力攻击还会留下造成持续伤害的暴风雪。",
+    "string": "一只寒冬阿尔孔已被释放。除了对伤害具有抗性外，冰柱会在附近敌人脚下生成，其重击还会留下造成持续伤害的暴风雪。",
     "status": "TranslationComplete",
     "form_id": "05EB25C6|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -31150,7 +31150,7 @@
   },
   {
     "original": "Creates a frozen sword for <dur> seconds. It deals heavy frost damage and power attacks have a chance to leave a frozen storm behind.",
-    "string": "创造一把冰冻之剑，持续 <dur> 秒。它造成大量寒霜伤害，蓄力攻击有机会留下冰冻风暴。",
+    "string": "创造一把冰冻之剑，持续 <dur> 秒。它造成大量寒霜伤害，重击有机会留下冰冻风暴。",
     "status": "TranslationComplete",
     "form_id": "05EBC827|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -31186,7 +31186,7 @@
   },
   {
     "original": "FirestormBodyArtHolder",
-    "string": "烈焰风暴模型挂载",
+    "string": "火焰风暴模型挂载",
     "status": "TranslationComplete",
     "form_id": "05EC1952|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -31231,7 +31231,7 @@
   },
   {
     "original": "FirestormBodyArtHolder",
-    "string": "烈焰风暴模型挂载",
+    "string": "火焰风暴模型挂载",
     "status": "TranslationComplete",
     "form_id": "05EC1959|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -31267,7 +31267,7 @@
   },
   {
     "original": "A Brumal Archon has been unleashed. In addition to being resiliant to damage, icicles spawn underneath nearby enemies and its power attacks leave behind blizzards that deal damage over time.",
-    "string": "一只寒冬阿尔孔已被释放。除了对伤害具有抗性外，冰柱会在附近敌人脚下生成，其强力攻击还会留下造成持续伤害的暴风雪。",
+    "string": "一只寒冬阿尔孔已被释放。除了对伤害具有抗性外，冰柱会在附近敌人脚下生成，其重击还会留下造成持续伤害的暴风雪。",
     "status": "TranslationComplete",
     "form_id": "05EC196D|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -31366,7 +31366,7 @@
   },
   {
     "original": "Power attack to release the storm! ",
-    "string": "蓄力攻击以释放风暴！ ",
+    "string": "重击以释放风暴！ ",
     "status": "TranslationComplete",
     "form_id": "05EC6AA1|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -33535,7 +33535,7 @@
   },
   {
     "original": "Creates a cursed Akaviri katana for <dur> seconds. Your forward power attacks cause you to dash forward, slashing enemies in your path. While equipped, you take <15> magic damage per second, and attempting to sheathe the blade will deal heavy damage to you. Slaying any enemy with the blade rapidly restores your health for a short duration, and allows you to safely sheathe the blade.",
-    "string": "创造一把被诅咒的阿卡维尔武士刀，持续 <dur> 秒。你的向前强力攻击会使你向前冲刺，斩击路径上的敌人。装备期间，你每秒受到 <15> 点魔法伤害，尝试收起刀刃会对你造成大量伤害。用此刀刃杀死任意敌人会在短时间内快速恢复你的生命，并允许你安全收刀。",
+    "string": "创造一把被诅咒的阿卡维尔武士刀，持续 <dur> 秒。你的向前重击会使你向前冲刺，斩击路径上的敌人。装备期间，你每秒受到 <15> 点魔法伤害，尝试收起刀刃会对你造成大量伤害。用此刀刃杀死任意敌人会在短时间内快速恢复你的生命，并允许你安全收刀。",
     "status": "TranslationComplete",
     "form_id": "05FCE6FC|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF DNAM",
@@ -34318,7 +34318,7 @@
   },
   {
     "original": "Pursuant Affinity Cloak",
-    "string": "依循亲和斗篷",
+    "string": "追踪亲和斗篷",
     "status": "TranslationComplete",
     "form_id": "05075CF6|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -34426,7 +34426,7 @@
   },
   {
     "original": "Dreadwyrm Trance",
-    "string": "恐惧巨龙恍惚",
+    "string": "恐惧巨龙的恍惚",
     "status": "TranslationComplete",
     "form_id": "050C5FC7|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -34480,7 +34480,7 @@
   },
   {
     "original": "Exort",
-    "string": "咒召",
+    "string": "埃克索特",
     "status": "TranslationComplete",
     "form_id": "050F3908|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -34489,7 +34489,7 @@
   },
   {
     "original": "Exort",
-    "string": "咒召",
+    "string": "埃克索特",
     "status": "TranslationComplete",
     "form_id": "050F390E|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -34498,7 +34498,7 @@
   },
   {
     "original": "Exort",
-    "string": "咒召",
+    "string": "埃克索特",
     "status": "TranslationComplete",
     "form_id": "050F3910|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -35074,7 +35074,7 @@
   },
   {
     "original": "Molten Rockball",
-    "string": "熔岩岩球",
+    "string": "熔岩球",
     "status": "TranslationComplete",
     "form_id": "0525B1D8|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -35092,7 +35092,7 @@
   },
   {
     "original": "Quickcast Molten Rockball",
-    "string": "快速施法熔岩岩球",
+    "string": "快速施法熔岩球",
     "status": "TranslationComplete",
     "form_id": "0526A4F4|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -35605,7 +35605,7 @@
   },
   {
     "original": "Exort",
-    "string": "咒召",
+    "string": "埃克索特",
     "status": "TranslationComplete",
     "form_id": "054CF0A4|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -35614,7 +35614,7 @@
   },
   {
     "original": "Exort",
-    "string": "咒召",
+    "string": "埃克索特",
     "status": "TranslationComplete",
     "form_id": "054CF0A7|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -35623,7 +35623,7 @@
   },
   {
     "original": "Exort",
-    "string": "咒召",
+    "string": "埃克索特",
     "status": "TranslationComplete",
     "form_id": "054CF0A9|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -35632,7 +35632,7 @@
   },
   {
     "original": "Exort",
-    "string": "咒召",
+    "string": "埃克索特",
     "status": "TranslationComplete",
     "form_id": "054CF0AD|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -35641,7 +35641,7 @@
   },
   {
     "original": "Exort",
-    "string": "咒召",
+    "string": "埃克索特",
     "status": "TranslationComplete",
     "form_id": "054CF0B2|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -35695,7 +35695,7 @@
   },
   {
     "original": "Exort",
-    "string": "咒召",
+    "string": "埃克索特",
     "status": "TranslationComplete",
     "form_id": "054E34DF|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -35704,7 +35704,7 @@
   },
   {
     "original": "Exort",
-    "string": "咒召",
+    "string": "埃克索特",
     "status": "TranslationComplete",
     "form_id": "054E34E1|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -35713,7 +35713,7 @@
   },
   {
     "original": "Exort",
-    "string": "咒召",
+    "string": "埃克索特",
     "status": "TranslationComplete",
     "form_id": "054E34E3|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -35965,7 +35965,7 @@
   },
   {
     "original": "Raging Hazard",
-    "string": "狂暴危害",
+    "string": "狂暴危险区域",
     "status": "TranslationComplete",
     "form_id": "056052D3|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -36100,7 +36100,7 @@
   },
   {
     "original": "Raging Hazard",
-    "string": "狂暴危害",
+    "string": "狂暴危险区域",
     "status": "TranslationComplete",
     "form_id": "05679AF1|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -38377,7 +38377,7 @@
   },
   {
     "original": "Pursuant Affinity Cloak",
-    "string": "依循亲和斗篷",
+    "string": "追踪亲和斗篷",
     "status": "TranslationComplete",
     "form_id": "05B2FE70|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -38386,7 +38386,7 @@
   },
   {
     "original": "Pursuant Affinity Cloak",
-    "string": "依循亲和斗篷",
+    "string": "追踪亲和斗篷",
     "status": "TranslationComplete",
     "form_id": "05B2FE76|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -38395,7 +38395,7 @@
   },
   {
     "original": "Pursuant Affinity Cloak",
-    "string": "依循亲和斗篷",
+    "string": "追踪亲和斗篷",
     "status": "TranslationComplete",
     "form_id": "05B2FE78|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -38413,7 +38413,7 @@
   },
   {
     "original": "Pursuant Affinity Cloak",
-    "string": "依循亲和斗篷",
+    "string": "追踪亲和斗篷",
     "status": "TranslationComplete",
     "form_id": "05B2FE83|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -38422,7 +38422,7 @@
   },
   {
     "original": "Pursuant Affinity Cloak",
-    "string": "依循亲和斗篷",
+    "string": "追踪亲和斗篷",
     "status": "TranslationComplete",
     "form_id": "05B2FE85|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -38431,7 +38431,7 @@
   },
   {
     "original": "Pursuant Affinity Cloak",
-    "string": "依循亲和斗篷",
+    "string": "追踪亲和斗篷",
     "status": "TranslationComplete",
     "form_id": "05B2FE8F|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -38440,7 +38440,7 @@
   },
   {
     "original": "Pursuant Affinity Cloak",
-    "string": "依循亲和斗篷",
+    "string": "追踪亲和斗篷",
     "status": "TranslationComplete",
     "form_id": "05B2FE91|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -38467,7 +38467,7 @@
   },
   {
     "original": "Pursuant Affinity Cloak",
-    "string": "依循亲和斗篷",
+    "string": "追踪亲和斗篷",
     "status": "TranslationComplete",
     "form_id": "05B3A09E|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -38476,7 +38476,7 @@
   },
   {
     "original": "Pursuant Affinity Cloak",
-    "string": "依循亲和斗篷",
+    "string": "追踪亲和斗篷",
     "status": "TranslationComplete",
     "form_id": "05B3A0A0|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -38485,7 +38485,7 @@
   },
   {
     "original": "Pursuant Affinity Cloak",
-    "string": "依循亲和斗篷",
+    "string": "追踪亲和斗篷",
     "status": "TranslationComplete",
     "form_id": "05B3A0A2|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -38494,7 +38494,7 @@
   },
   {
     "original": "Pursuant Affinity Cloak",
-    "string": "依循亲和斗篷",
+    "string": "追踪亲和斗篷",
     "status": "TranslationComplete",
     "form_id": "05B3A0A4|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -40960,7 +40960,7 @@
   },
   {
     "original": "Frozen Maul",
-    "string": "冰封摩尔",
+    "string": "冰封巨锤",
     "status": "TranslationComplete",
     "form_id": "05E84B1D|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -40969,7 +40969,7 @@
   },
   {
     "original": "Glacial Maul",
-    "string": "冰川摩尔",
+    "string": "冰川巨锤",
     "status": "TranslationComplete",
     "form_id": "05E84B1F|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -40978,7 +40978,7 @@
   },
   {
     "original": "Iceberg Maul",
-    "string": "冰山摩尔",
+    "string": "冰山巨锤",
     "status": "TranslationComplete",
     "form_id": "05E84B21|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -40987,7 +40987,7 @@
   },
   {
     "original": "Winter's Maul",
-    "string": "凛冬摩尔",
+    "string": "凛冬巨锤",
     "status": "TranslationComplete",
     "form_id": "05E84B23|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -43003,7 +43003,7 @@
   },
   {
     "original": "Frozen Maul",
-    "string": "冰封摩尔",
+    "string": "冰封巨锤",
     "status": "TranslationComplete",
     "form_id": "05E84B15|PoE-ArcanumFixedPatch.esp",
     "type": "WEAP FULL",
@@ -43012,7 +43012,7 @@
   },
   {
     "original": "Glacial Maul",
-    "string": "冰川摩尔",
+    "string": "冰川巨锤",
     "status": "TranslationComplete",
     "form_id": "05E84B16|PoE-ArcanumFixedPatch.esp",
     "type": "WEAP FULL",
@@ -43021,7 +43021,7 @@
   },
   {
     "original": "Iceberg Maul",
-    "string": "冰山摩尔",
+    "string": "冰山巨锤",
     "status": "TranslationComplete",
     "form_id": "05E84B17|PoE-ArcanumFixedPatch.esp",
     "type": "WEAP FULL",
@@ -43030,7 +43030,7 @@
   },
   {
     "original": "Winter's Maul",
-    "string": "凛冬摩尔",
+    "string": "凛冬巨锤",
     "status": "TranslationComplete",
     "form_id": "05E84B18|PoE-ArcanumFixedPatch.esp",
     "type": "WEAP FULL",
@@ -44488,7 +44488,7 @@
   },
   {
     "original": "Standing power attacks with one-handed weapons do 1% more damage per every 5 points of current Stamina. Unlocks decapitations.",
-    "string": "单手武器的站立强力攻击每 5 点当前耐力额外造成 1% 伤害。解锁斩首。",
+    "string": "单手武器的站立重击每 5 点当前耐力额外造成 1% 伤害。解锁斩首。",
     "status": "TranslationComplete",
     "form_id": "0003AF81|PoE-BFCO-Patch.esp",
     "type": "PERK DESC",
@@ -44506,7 +44506,7 @@
   },
   {
     "original": "Standing power attacks with two-handed weapons do 1% more damage per every 5 points of current Stamina. Unlocks decapitations.",
-    "string": "双手武器的站立强力攻击每 5 点当前耐力额外造成 1% 伤害。解锁斩首。",
+    "string": "双手武器的站立重击每 5 点当前耐力额外造成 1% 伤害。解锁斩首。",
     "status": "TranslationComplete",
     "form_id": "00052D52|PoE-BFCO-Patch.esp",
     "type": "PERK DESC",
@@ -50032,7 +50032,7 @@
   },
   {
     "original": "Cold Flame Atronach",
-    "string": "寒冷火焰侍灵",
+    "string": "冷焰侍灵",
     "status": "TranslationComplete",
     "form_id": "07000953|PoE-FlamesofColdharbour-patch.esp",
     "type": "RACE FULL",
@@ -50059,7 +50059,7 @@
   },
   {
     "original": "Cold Fire Damage",
-    "string": "寒冷火焰伤害",
+    "string": "冷焰伤害",
     "status": "TranslationComplete",
     "form_id": "07000803|PoE-FlamesofColdharbour-patch.esp",
     "type": "MGEF FULL",
@@ -50077,7 +50077,7 @@
   },
   {
     "original": "Cold Fire Damage",
-    "string": "寒冷火焰伤害",
+    "string": "冷焰伤害",
     "status": "TranslationComplete",
     "form_id": "07000804|PoE-FlamesofColdharbour-patch.esp",
     "type": "MGEF FULL",
@@ -50095,7 +50095,7 @@
   },
   {
     "original": "Cold Fire Damage",
-    "string": "寒冷火焰伤害",
+    "string": "冷焰伤害",
     "status": "TranslationComplete",
     "form_id": "07000805|PoE-FlamesofColdharbour-patch.esp",
     "type": "MGEF FULL",
@@ -50113,7 +50113,7 @@
   },
   {
     "original": "Cold Fire Damage",
-    "string": "寒冷火焰伤害",
+    "string": "冷焰伤害",
     "status": "TranslationComplete",
     "form_id": "07000806|PoE-FlamesofColdharbour-patch.esp",
     "type": "MGEF FULL",
@@ -50122,7 +50122,7 @@
   },
   {
     "original": "Cold Fire Damage",
-    "string": "寒冷火焰伤害",
+    "string": "冷焰伤害",
     "status": "TranslationComplete",
     "form_id": "07000807|PoE-FlamesofColdharbour-patch.esp",
     "type": "MGEF FULL",
@@ -50140,7 +50140,7 @@
   },
   {
     "original": "Cold Fire Damage",
-    "string": "寒冷火焰伤害",
+    "string": "冷焰伤害",
     "status": "TranslationComplete",
     "form_id": "07000808|PoE-FlamesofColdharbour-patch.esp",
     "type": "MGEF FULL",
@@ -50158,7 +50158,7 @@
   },
   {
     "original": "Cold Fire Damage",
-    "string": "寒冷火焰伤害",
+    "string": "冷焰伤害",
     "status": "TranslationComplete",
     "form_id": "07000809|PoE-FlamesofColdharbour-patch.esp",
     "type": "MGEF FULL",
@@ -50176,7 +50176,7 @@
   },
   {
     "original": "Cold Fire Damage",
-    "string": "寒冷火焰伤害",
+    "string": "冷焰伤害",
     "status": "TranslationComplete",
     "form_id": "0700080A|PoE-FlamesofColdharbour-patch.esp",
     "type": "MGEF FULL",
@@ -50194,7 +50194,7 @@
   },
   {
     "original": "Cold Fire Damage",
-    "string": "寒冷火焰伤害",
+    "string": "冷焰伤害",
     "status": "TranslationComplete",
     "form_id": "0700080B|PoE-FlamesofColdharbour-patch.esp",
     "type": "MGEF FULL",
@@ -50203,7 +50203,7 @@
   },
   {
     "original": "Cold Fire Damage",
-    "string": "寒冷火焰伤害",
+    "string": "冷焰伤害",
     "status": "TranslationComplete",
     "form_id": "0700080C|PoE-FlamesofColdharbour-patch.esp",
     "type": "MGEF FULL",
@@ -50212,7 +50212,7 @@
   },
   {
     "original": "Cold Fire Damage",
-    "string": "寒冷火焰伤害",
+    "string": "冷焰伤害",
     "status": "TranslationComplete",
     "form_id": "0700080D|PoE-FlamesofColdharbour-patch.esp",
     "type": "MGEF FULL",
@@ -50221,7 +50221,7 @@
   },
   {
     "original": "Cold Fire Damage",
-    "string": "寒冷火焰伤害",
+    "string": "冷焰伤害",
     "status": "TranslationComplete",
     "form_id": "0700080F|PoE-FlamesofColdharbour-patch.esp",
     "type": "MGEF FULL",
@@ -50239,7 +50239,7 @@
   },
   {
     "original": "Cold Fire Damage",
-    "string": "寒冷火焰伤害",
+    "string": "冷焰伤害",
     "status": "TranslationComplete",
     "form_id": "07000810|PoE-FlamesofColdharbour-patch.esp",
     "type": "MGEF FULL",
@@ -50257,7 +50257,7 @@
   },
   {
     "original": "Cold Fire Damage",
-    "string": "寒冷火焰伤害",
+    "string": "冷焰伤害",
     "status": "TranslationComplete",
     "form_id": "07000811|PoE-FlamesofColdharbour-patch.esp",
     "type": "MGEF FULL",
@@ -50275,7 +50275,7 @@
   },
   {
     "original": "Cold Fire Damage",
-    "string": "寒冷火焰伤害",
+    "string": "冷焰伤害",
     "status": "TranslationComplete",
     "form_id": "07000812|PoE-FlamesofColdharbour-patch.esp",
     "type": "MGEF FULL",
@@ -50293,7 +50293,7 @@
   },
   {
     "original": "Cold Fire hazard",
-    "string": "寒冷火焰损伤",
+    "string": "冷焰损伤",
     "status": "TranslationComplete",
     "form_id": "07000813|PoE-FlamesofColdharbour-patch.esp",
     "type": "MGEF FULL",
@@ -50302,7 +50302,7 @@
   },
   {
     "original": "Cold Fire hazard",
-    "string": "寒冷火焰损伤",
+    "string": "冷焰损伤",
     "status": "TranslationComplete",
     "form_id": "07000875|PoE-FlamesofColdharbour-patch.esp",
     "type": "MGEF FULL",
@@ -50311,7 +50311,7 @@
   },
   {
     "original": "Cold Fire Rune",
-    "string": "寒冷火焰符文",
+    "string": "冷焰符文",
     "status": "TranslationComplete",
     "form_id": "07000893|PoE-FlamesofColdharbour-patch.esp",
     "type": "MGEF FULL",
@@ -50329,7 +50329,7 @@
   },
   {
     "original": "Greater Cold Fire Rune",
-    "string": "大型寒冷火焰符文",
+    "string": "大型冷焰符文",
     "status": "TranslationComplete",
     "form_id": "07000894|PoE-FlamesofColdharbour-patch.esp",
     "type": "MGEF FULL",
@@ -50347,7 +50347,7 @@
   },
   {
     "original": "Conjure Cold Flame Atronach",
-    "string": "召唤寒冷火焰侍灵",
+    "string": "召唤冷焰侍灵",
     "status": "TranslationComplete",
     "form_id": "0700094A|PoE-FlamesofColdharbour-patch.esp",
     "type": "MGEF FULL",
@@ -50365,7 +50365,7 @@
   },
   {
     "original": "Conjure Potent Cold Flame Atronach",
-    "string": "召唤强力寒冷火焰侍灵",
+    "string": "召唤强力冷焰侍灵",
     "status": "TranslationComplete",
     "form_id": "0700094B|PoE-FlamesofColdharbour-patch.esp",
     "type": "MGEF FULL",
@@ -50374,7 +50374,7 @@
   },
   {
     "original": "Conjure Cold Flame Monarch",
-    "string": "召唤寒冷火焰君王",
+    "string": "召唤冷焰君王",
     "status": "TranslationComplete",
     "form_id": "0700094C|PoE-FlamesofColdharbour-patch.esp",
     "type": "MGEF FULL",
@@ -50392,7 +50392,7 @@
   },
   {
     "original": "Conjure Potent Cold Flame Monarch",
-    "string": "召唤强力寒冷火焰君王",
+    "string": "召唤强力冷焰君王",
     "status": "TranslationComplete",
     "form_id": "0700094D|PoE-FlamesofColdharbour-patch.esp",
     "type": "MGEF FULL",
@@ -50401,7 +50401,7 @@
   },
   {
     "original": "Cold Fire Damage",
-    "string": "寒冷火焰伤害",
+    "string": "冷焰伤害",
     "status": "TranslationComplete",
     "form_id": "0700096B|PoE-FlamesofColdharbour-patch.esp",
     "type": "MGEF FULL",
@@ -50419,7 +50419,7 @@
   },
   {
     "original": "Cold Fire Damage",
-    "string": "寒冷火焰伤害",
+    "string": "冷焰伤害",
     "status": "TranslationComplete",
     "form_id": "0700098C|PoE-FlamesofColdharbour-patch.esp",
     "type": "MGEF FULL",
@@ -50446,7 +50446,7 @@
   },
   {
     "original": "Scroll of Cold Fire Bolt",
-    "string": "寒冷火焰箭卷轴",
+    "string": "冷焰箭卷轴",
     "status": "TranslationComplete",
     "form_id": "07000816|PoE-FlamesofColdharbour-patch.esp",
     "type": "SCRL FULL",
@@ -50455,7 +50455,7 @@
   },
   {
     "original": "Scroll of Cold Fire Ball",
-    "string": "寒冷火球卷轴",
+    "string": "冷焰火球卷轴",
     "status": "TranslationComplete",
     "form_id": "0700081B|PoE-FlamesofColdharbour-patch.esp",
     "type": "SCRL FULL",
@@ -50464,7 +50464,7 @@
   },
   {
     "original": "Scroll of Cold Flame Cloak",
-    "string": "寒冷火焰斗篷卷轴",
+    "string": "冷焰斗篷卷轴",
     "status": "TranslationComplete",
     "form_id": "0700081D|PoE-FlamesofColdharbour-patch.esp",
     "type": "SCRL FULL",
@@ -50473,7 +50473,7 @@
   },
   {
     "original": "Scroll of Cold Fire Storm",
-    "string": "寒冷火焰风暴卷轴",
+    "string": "冷焰风暴卷轴",
     "status": "TranslationComplete",
     "form_id": "0700081F|PoE-FlamesofColdharbour-patch.esp",
     "type": "SCRL FULL",
@@ -50509,7 +50509,7 @@
   },
   {
     "original": "Scroll of Cold Flame Touch",
-    "string": "寒冷火焰之触卷轴",
+    "string": "冷焰之触卷轴",
     "status": "TranslationComplete",
     "form_id": "07000830|PoE-FlamesofColdharbour-patch.esp",
     "type": "SCRL FULL",
@@ -50527,7 +50527,7 @@
   },
   {
     "original": "Scroll of Cold Fire Grasp",
-    "string": "寒冷火焰擒握卷轴",
+    "string": "冷焰擒握卷轴",
     "status": "TranslationComplete",
     "form_id": "07000836|PoE-FlamesofColdharbour-patch.esp",
     "type": "SCRL FULL",
@@ -50536,7 +50536,7 @@
   },
   {
     "original": "Scroll of the Cold Fire Rune",
-    "string": "寒冷火焰符文卷轴",
+    "string": "冷焰符文卷轴",
     "status": "TranslationComplete",
     "form_id": "07000889|PoE-FlamesofColdharbour-patch.esp",
     "type": "SCRL FULL",
@@ -50545,7 +50545,7 @@
   },
   {
     "original": "Scroll of the Greater Cold Fire Rune",
-    "string": "大型寒冷火焰符文卷轴",
+    "string": "大型冷焰符文卷轴",
     "status": "TranslationComplete",
     "form_id": "0700088C|PoE-FlamesofColdharbour-patch.esp",
     "type": "SCRL FULL",
@@ -50554,7 +50554,7 @@
   },
   {
     "original": "Scroll of the Cold Flame Atronach",
-    "string": "寒冷火焰侍灵卷轴",
+    "string": "冷焰侍灵卷轴",
     "status": "TranslationComplete",
     "form_id": "07000954|PoE-FlamesofColdharbour-patch.esp",
     "type": "SCRL FULL",
@@ -50563,7 +50563,7 @@
   },
   {
     "original": "Scroll of the Cold Flame Monarch",
-    "string": "寒冷火焰君王卷轴",
+    "string": "冷焰君王卷轴",
     "status": "TranslationComplete",
     "form_id": "07000955|PoE-FlamesofColdharbour-patch.esp",
     "type": "SCRL FULL",
@@ -50572,7 +50572,7 @@
   },
   {
     "original": "Memorize: Scroll of Cold Fire Bolt",
-    "string": "记忆：寒冷火焰箭卷轴",
+    "string": "记忆：冷焰箭卷轴",
     "status": "TranslationComplete",
     "form_id": "0800080E|PoE-FlamesofColdharbour-patch.esp",
     "type": "MISC FULL",
@@ -50581,7 +50581,7 @@
   },
   {
     "original": "Memorize: Scroll of Cold Fire Ball",
-    "string": "记忆：寒冷火球卷轴",
+    "string": "记忆：冷焰火球卷轴",
     "status": "TranslationComplete",
     "form_id": "08000812|PoE-FlamesofColdharbour-patch.esp",
     "type": "MISC FULL",
@@ -50590,7 +50590,7 @@
   },
   {
     "original": "Memorize: Scroll of Cold Flame Cloak",
-    "string": "记忆：寒冷火焰斗篷卷轴",
+    "string": "记忆：冷焰斗篷卷轴",
     "status": "TranslationComplete",
     "form_id": "08000816|PoE-FlamesofColdharbour-patch.esp",
     "type": "MISC FULL",
@@ -50599,7 +50599,7 @@
   },
   {
     "original": "Memorize: Scroll of Cold Fire Storm",
-    "string": "记忆：寒冷火焰风暴卷轴",
+    "string": "记忆：冷焰风暴卷轴",
     "status": "TranslationComplete",
     "form_id": "0800081A|PoE-FlamesofColdharbour-patch.esp",
     "type": "MISC FULL",
@@ -50635,7 +50635,7 @@
   },
   {
     "original": "Memorize: Scroll of Cold Flame Touch",
-    "string": "记忆：寒冷火焰之触卷轴",
+    "string": "记忆：冷焰之触卷轴",
     "status": "TranslationComplete",
     "form_id": "0800082A|PoE-FlamesofColdharbour-patch.esp",
     "type": "MISC FULL",
@@ -50653,7 +50653,7 @@
   },
   {
     "original": "Memorize: Scroll of Cold Fire Grasp",
-    "string": "记忆：寒冷火焰擒握卷轴",
+    "string": "记忆：冷焰擒握卷轴",
     "status": "TranslationComplete",
     "form_id": "08000832|PoE-FlamesofColdharbour-patch.esp",
     "type": "MISC FULL",
@@ -50662,7 +50662,7 @@
   },
   {
     "original": "Memorize: Scroll of the Cold Fire Rune",
-    "string": "记忆：寒冷火焰符文卷轴",
+    "string": "记忆：冷焰符文卷轴",
     "status": "TranslationComplete",
     "form_id": "08000836|PoE-FlamesofColdharbour-patch.esp",
     "type": "MISC FULL",
@@ -50671,7 +50671,7 @@
   },
   {
     "original": "Memorize: Scroll of the Greater Cold Fire Rune",
-    "string": "记忆：大型寒冷火焰符文卷轴",
+    "string": "记忆：大型冷焰符文卷轴",
     "status": "TranslationComplete",
     "form_id": "0800083A|PoE-FlamesofColdharbour-patch.esp",
     "type": "MISC FULL",
@@ -50680,7 +50680,7 @@
   },
   {
     "original": "Memorize: Scroll of the Cold Flame Atronach",
-    "string": "记忆：寒冷火焰侍灵卷轴",
+    "string": "记忆：冷焰侍灵卷轴",
     "status": "TranslationComplete",
     "form_id": "0800083E|PoE-FlamesofColdharbour-patch.esp",
     "type": "MISC FULL",
@@ -50689,7 +50689,7 @@
   },
   {
     "original": "Memorize: Scroll of the Cold Flame Monarch",
-    "string": "记忆：寒冷火焰君王卷轴",
+    "string": "记忆：冷焰君王卷轴",
     "status": "TranslationComplete",
     "form_id": "08000842|PoE-FlamesofColdharbour-patch.esp",
     "type": "MISC FULL",
@@ -50698,7 +50698,7 @@
   },
   {
     "original": "Cold Flame Atronach",
-    "string": "寒冷火焰侍灵",
+    "string": "冷焰侍灵",
     "status": "TranslationComplete",
     "form_id": "0700094F|PoE-FlamesofColdharbour-patch.esp",
     "type": "NPC_ FULL",
@@ -50707,7 +50707,7 @@
   },
   {
     "original": "Cold Flame Monarch",
-    "string": "寒冷火焰君王",
+    "string": "冷焰君王",
     "status": "TranslationComplete",
     "form_id": "07000950|PoE-FlamesofColdharbour-patch.esp",
     "type": "NPC_ FULL",
@@ -50716,7 +50716,7 @@
   },
   {
     "original": "Potent Cold Flame Monarch",
-    "string": "强力寒冷火焰君王",
+    "string": "强力冷焰君王",
     "status": "TranslationComplete",
     "form_id": "07000951|PoE-FlamesofColdharbour-patch.esp",
     "type": "NPC_ FULL",
@@ -50725,7 +50725,7 @@
   },
   {
     "original": "Potent Cold Flame Atronach",
-    "string": "强力寒冷火焰侍灵",
+    "string": "强力冷焰侍灵",
     "status": "TranslationComplete",
     "form_id": "07000952|PoE-FlamesofColdharbour-patch.esp",
     "type": "NPC_ FULL",
@@ -53083,7 +53083,7 @@
   },
   {
     "original": "Summons a Wolf Familiar for <dur> seconds wherever the caster is pointing.",
-    "string": "在施法者指定的位置召唤狼使魔，持续 <dur> 秒。",
+    "string": "在施法者指向的位置召唤一只狼使魔，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "000640B4|PoE-Immersive Sounds Compendium.esp",
     "type": "MGEF DNAM",
@@ -54982,7 +54982,7 @@
   },
   {
     "original": "Conjures a Lesser Daedroth Deathdealer for <dur> seconds.",
-    "string": "召唤一只次级魔鳄兽死亡使者，持续 <dur> 秒。",
+    "string": "召唤一只小型魔鳄兽死亡使者，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "05019D3E|PoE-MMDaedroth.esp",
     "type": "MGEF DNAM",
@@ -55000,7 +55000,7 @@
   },
   {
     "original": "Conjures a Lesser Daedroth Painbringer for <dur> seconds.",
-    "string": "召唤一只次级魔鳄兽痛苦使者，持续 <dur> 秒。",
+    "string": "召唤一只小型魔鳄兽痛苦使者，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "05019D3F|PoE-MMDaedroth.esp",
     "type": "MGEF DNAM",
@@ -55018,7 +55018,7 @@
   },
   {
     "original": "Conjures a Lesser Daedroth Dreadclaw for <dur> seconds.",
-    "string": "召唤一只次级魔鳄兽恐惧之爪，持续 <dur> 秒。",
+    "string": "召唤一只小型魔鳄兽恐惧之爪，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "05019D40|PoE-MMDaedroth.esp",
     "type": "MGEF DNAM",
@@ -55099,7 +55099,7 @@
   },
   {
     "original": "Cold- Fire hazard",
-    "string": "寒冷-火焰损伤",
+    "string": "冷焰损伤",
     "status": "TranslationComplete",
     "form_id": "0507A1E2|PoE-MMDaedroth.esp",
     "type": "MGEF FULL",
@@ -56359,7 +56359,7 @@
   },
   {
     "original": "Conjures a Ruinach Demolisher for <dur> seconds.",
-    "string": "召唤一只鲁因拉克摧毁者，持续 <dur> 秒。",
+    "string": "召唤一只墟主/鲁因拉克·毁灭者，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "07000876|PoE-MMHavocrelsandRuinachs.esp",
     "type": "MGEF DNAM",
@@ -56377,7 +56377,7 @@
   },
   {
     "original": "Conjures a Ruinach Blazemaul for <dur> seconds.",
-    "string": "召唤一把鲁伊纳克炽焰锤，持续 <dur> 秒。",
+    "string": "召唤一只墟主/鲁因拉克·炽焰锤，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "07000879|PoE-MMHavocrelsandRuinachs.esp",
     "type": "MGEF DNAM",
@@ -56449,7 +56449,7 @@
   },
   {
     "original": "Potent Ruinach Demolisher",
-    "string": "强力墟主/鲁因拉克摧毁者",
+    "string": "强力墟主/鲁因拉克·毁灭者",
     "status": "TranslationComplete",
     "form_id": "08000802|PoE-MMHavocrelsandRuinachs.esp",
     "type": "NPC_ FULL",
@@ -56458,7 +56458,7 @@
   },
   {
     "original": "Potent Ruinach Blazemaul",
-    "string": "强力墟主/鲁因拉克炽焰锤",
+    "string": "强力墟主/鲁因拉克·炽焰锤",
     "status": "TranslationComplete",
     "form_id": "08000804|PoE-MMHavocrelsandRuinachs.esp",
     "type": "NPC_ FULL",
@@ -58870,7 +58870,7 @@
   },
   {
     "original": "Summons a Wolf Familiar for <dur> seconds wherever the caster is pointing.",
-    "string": "在施法者指定的位置召唤狼使魔，持续 <dur> 秒。",
+    "string": "在施法者指向的位置召唤一只狼使魔，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "000640B4|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -59923,7 +59923,7 @@
   },
   {
     "original": "Summons a Mammoth Familiar <dur> seconds. While active, your Mammoth Familiar boosts your health and stamina by <mag> points. (Can only be cast outside)",
-    "string": "召唤一只猛犸使魔，持续 <dur> 秒。激活期间，你的猛犸使魔使你的生命和耐力提高 <mag> 点。（只能在户外施放）",
+    "string": "召唤一只猛犸使魔，持续 <dur> 秒。使魔存在期间，你的生命和耐力提高 <mag> 点。（只能在户外施放）",
     "status": "TranslationComplete",
     "form_id": "0505C6A0|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -60103,7 +60103,7 @@
   },
   {
     "original": "Sun Hazard",
-    "string": "太阳危害",
+    "string": "太阳损伤",
     "status": "TranslationComplete",
     "form_id": "0514FA42|PoE-Mysticism-Patch.esp",
     "type": "MGEF FULL",
@@ -60130,7 +60130,7 @@
   },
   {
     "original": "Sun Shard Hazard",
-    "string": "太阳碎片危害",
+    "string": "太阳碎片伤害区",
     "status": "TranslationComplete",
     "form_id": "0515EDA9|PoE-Mysticism-Patch.esp",
     "type": "MGEF FULL",
@@ -62263,7 +62263,7 @@
   },
   {
     "original": "Poison Cloud",
-    "string": "毒药云",
+    "string": "毒云术",
     "status": "TranslationComplete",
     "form_id": "07D2C9F6|PoE-Mysticism-Patch.esp",
     "type": "ENCH FULL",
@@ -63055,7 +63055,7 @@
   },
   {
     "original": "Poison Cloud",
-    "string": "毒药云",
+    "string": "毒云术",
     "status": "TranslationComplete",
     "form_id": "071E6352|PoE-Mysticism-Patch.esp",
     "type": "SPEL FULL",
@@ -63253,7 +63253,7 @@
   },
   {
     "original": "Wall of Poison",
-    "string": "毒药的墙",
+    "string": "毒药之墙",
     "status": "TranslationComplete",
     "form_id": "0796F9BA|PoE-Mysticism-Patch.esp",
     "type": "SPEL FULL",
@@ -64828,7 +64828,7 @@
   },
   {
     "original": "Scroll of Poison Cloud",
-    "string": "毒药云卷轴",
+    "string": "毒云术卷轴",
     "status": "TranslationComplete",
     "form_id": "07D36C11|PoE-Mysticism-Patch.esp",
     "type": "SCRL FULL",
@@ -67960,7 +67960,7 @@
   },
   {
     "original": "Locust Swarm",
-    "string": "蝗虫虫群",
+    "string": "蝗虫群",
     "status": "TranslationComplete",
     "form_id": "07000F09|PoE-Natura-Patch.esp",
     "type": "ENCH FULL",
@@ -68077,7 +68077,7 @@
   },
   {
     "original": "Locust Swarm",
-    "string": "蝗虫虫群",
+    "string": "蝗虫群",
     "status": "TranslationComplete",
     "form_id": "070008F4|PoE-Natura-Patch.esp",
     "type": "SPEL FULL",
@@ -68302,7 +68302,7 @@
   },
   {
     "original": "Scroll of Locust Swarm",
-    "string": "蝗虫虫群卷轴",
+    "string": "蝗虫群卷轴",
     "status": "TranslationComplete",
     "form_id": "07000A6F|PoE-Natura-Patch.esp",
     "type": "SCRL FULL",
@@ -69256,7 +69256,7 @@
   },
   {
     "original": "Memorize: Scroll of Locust Swarm",
-    "string": "记忆：蝗虫虫群卷轴",
+    "string": "记忆：蝗虫群卷轴",
     "status": "TranslationComplete",
     "form_id": "08000872|PoE-Natura-Patch.esp",
     "type": "MISC FULL",
@@ -71047,7 +71047,7 @@
   },
   {
     "original": "Wall of Tentacles",
-    "string": "触手的墙",
+    "string": "触手之墙",
     "status": "TranslationComplete",
     "form_id": "07000847|PoE-Necrom-patch.esp",
     "type": "SPEL FULL",
@@ -71317,7 +71317,7 @@
   },
   {
     "original": "Necrotic Skeleton Wraith",
-    "string": "死灵骷髅幽魂",
+    "string": "死灵骷髅怒灵",
     "status": "TranslationComplete",
     "form_id": "0700094A|PoE-Necrotic-patch.esp",
     "type": "RACE FULL",
@@ -71344,7 +71344,7 @@
   },
   {
     "original": "Summons a Necrotic Spirit Deathlord for <dur> seconds.",
-    "string": "召唤一只死灵灵死亡领主，持续 <dur> 秒。",
+    "string": "召唤一只死灵精魂死亡领主，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "070008B8|PoE-Necrotic-patch.esp",
     "type": "MGEF DNAM",
@@ -71362,7 +71362,7 @@
   },
   {
     "original": "Summons a Necrotic Spirit Hound for <dur> seconds.",
-    "string": "召唤一只死灵灵犬，持续 <dur> 秒。",
+    "string": "召唤一只死灵精魂猎犬，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "070008B9|PoE-Necrotic-patch.esp",
     "type": "MGEF DNAM",
@@ -71380,7 +71380,7 @@
   },
   {
     "original": "Summons a Necrotic Spirit Spellsword for <dur> seconds.",
-    "string": "召唤一只死灵灵魔剑士，持续 <dur> 秒。",
+    "string": "召唤一只死灵精魂魔剑士，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "070008BA|PoE-Necrotic-patch.esp",
     "type": "MGEF DNAM",
@@ -71434,7 +71434,7 @@
   },
   {
     "original": "Summons a Necrotic Skeleton Wraith for <dur> seconds.",
-    "string": "召唤一只死灵骷髅幽灵，持续 <dur> 秒。",
+    "string": "召唤一只死灵骷髅怒灵，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "070008BD|PoE-Necrotic-patch.esp",
     "type": "MGEF DNAM",
@@ -71452,7 +71452,7 @@
   },
   {
     "original": "Summons a Necrotic Spirit Soldier for <dur> seconds.",
-    "string": "召唤一只死灵灵战士，持续 <dur> 秒。",
+    "string": "召唤一只死灵精魂士兵，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "0700092E|PoE-Necrotic-patch.esp",
     "type": "MGEF DNAM",
@@ -71488,7 +71488,7 @@
   },
   {
     "original": "Summons a Necrotic Spirit Archer for <dur> seconds.",
-    "string": "召唤一只死灵灵弓手，持续 <dur> 秒。",
+    "string": "召唤一只死灵精魂弓手，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "07000930|PoE-Necrotic-patch.esp",
     "type": "MGEF DNAM",
@@ -72550,7 +72550,7 @@
   },
   {
     "original": "Conjure Shadow Atronach",
-    "string": "召唤影子侍灵",
+    "string": "召唤暗影侍灵",
     "status": "TranslationComplete",
     "form_id": "0704E0DC|PoE-ShadowSpellPackage-Patch.esp",
     "type": "MGEF FULL",
@@ -72568,7 +72568,7 @@
   },
   {
     "original": "Conjure Potent Shadow Atronach",
-    "string": "召唤强力影子侍灵",
+    "string": "召唤强力暗影侍灵",
     "status": "TranslationComplete",
     "form_id": "0704E0E9|PoE-ShadowSpellPackage-Patch.esp",
     "type": "MGEF FULL",
@@ -72577,7 +72577,7 @@
   },
   {
     "original": "Conjure Shadow Atronach",
-    "string": "召唤影子侍灵",
+    "string": "召唤暗影侍灵",
     "status": "TranslationComplete",
     "form_id": "0704F11C|PoE-ShadowSpellPackage-Patch.esp",
     "type": "MGEF FULL",
@@ -72595,7 +72595,7 @@
   },
   {
     "original": "Conjure Potent Shadow Atronach",
-    "string": "召唤强力影子侍灵",
+    "string": "召唤强力暗影侍灵",
     "status": "TranslationComplete",
     "form_id": "0704F11D|PoE-ShadowSpellPackage-Patch.esp",
     "type": "MGEF FULL",
@@ -72604,7 +72604,7 @@
   },
   {
     "original": "Conjure Shadow Atronach",
-    "string": "召唤影子侍灵",
+    "string": "召唤暗影侍灵",
     "status": "TranslationComplete",
     "form_id": "0704F11E|PoE-ShadowSpellPackage-Patch.esp",
     "type": "MGEF FULL",
@@ -72622,7 +72622,7 @@
   },
   {
     "original": "Conjure Potent Shadow Atronach",
-    "string": "召唤强力影子侍灵",
+    "string": "召唤强力暗影侍灵",
     "status": "TranslationComplete",
     "form_id": "0704F11F|PoE-ShadowSpellPackage-Patch.esp",
     "type": "MGEF FULL",
@@ -72937,7 +72937,7 @@
   },
   {
     "original": "Potent Shadow Atronach",
-    "string": "强力影子侍灵",
+    "string": "强力暗影侍灵",
     "status": "TranslationComplete",
     "form_id": "0704E0E7|PoE-ShadowSpellPackage-Patch.esp",
     "type": "NPC_ FULL",
@@ -72955,7 +72955,7 @@
   },
   {
     "original": "Potent Shadow Atronach",
-    "string": "强力影子侍灵",
+    "string": "强力暗影侍灵",
     "status": "TranslationComplete",
     "form_id": "0704F119|PoE-ShadowSpellPackage-Patch.esp",
     "type": "NPC_ FULL",
@@ -72973,7 +72973,7 @@
   },
   {
     "original": "Potent Shadow Atronach",
-    "string": "强力影子侍灵",
+    "string": "强力暗影侍灵",
     "status": "TranslationComplete",
     "form_id": "0704F11B|PoE-ShadowSpellPackage-Patch.esp",
     "type": "NPC_ FULL",
@@ -73810,7 +73810,7 @@
   },
   {
     "original": "Summons an Astral Wyrm for <dur> seconds.",
-    "string": "召唤一条星界巨龙，持续 <dur> 秒。",
+    "string": "召唤一条星界蚺龙，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "07000948|PoE-Stellaris-patch.esp",
     "type": "MGEF DNAM",
