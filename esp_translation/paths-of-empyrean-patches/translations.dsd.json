@@ -7336,7 +7336,7 @@
   },
   {
     "original": "Meteoric rock that deals <mag> fire damage. It heats up as it travels, dealing up to x<5> damage based on distance.",
-    "string": "流星岩石，造成 <mag> 点火焰伤害。飞行越久温度越高，根据距离造成最高 x<5> 伤害。",
+    "string": "流星岩石，造成 <mag> 点火焰伤害。飞行越久温度越高，根据距离最多造成 <5> 倍伤害。",
     "status": "TranslationComplete",
     "form_id": "07028F67|PoE-Apocalypse-Patch.esp",
     "type": "MGEF DNAM",
@@ -7363,7 +7363,7 @@
   },
   {
     "original": "Radial frost explosion that deals <mag> damage to Health and Stamina. Closer targets take up to x<2> damage.",
-    "string": "径向寒霜爆炸，对生命和耐力造成 <mag> 点伤害。越近的目标受到最高 x<2> 的伤害。",
+    "string": "径向寒霜爆炸，对生命和耐力造成 <mag> 点伤害。距离越近的目标最多受到 <2> 倍伤害。",
     "status": "TranslationComplete",
     "form_id": "070D1E5B|PoE-Apocalypse-Patch.esp",
     "type": "MGEF DNAM",
@@ -7399,7 +7399,7 @@
   },
   {
     "original": "Jagged shard that deals <mag> frost damage to Health and Stamina. Targets hit from behind take x<3> damage.",
-    "string": "一枚锯齿碎片，对生命和耐力造成 <mag> 点寒霜伤害。从背后命中的目标受到 x<3> 伤害。",
+    "string": "一枚锯齿碎片，对生命和耐力造成 <mag> 点寒霜伤害。从背后命中的目标受到 <3> 倍伤害。",
     "status": "TranslationComplete",
     "form_id": "07020A5B|PoE-Apocalypse-Patch.esp",
     "type": "MGEF DNAM",
@@ -7687,7 +7687,7 @@
   },
   {
     "original": "Radial shockwave that deals <mag> damage to Health and Magicka. Those along the edge take up to x<2> damage.",
-    "string": "径向冲击波，对生命和魔力造成 <mag> 点伤害。边缘的目标受到最高 x<2> 的伤害。",
+    "string": "径向冲击波，对生命和魔力造成 <mag> 点伤害。处于边缘的目标最多受到 <2> 倍伤害。",
     "status": "TranslationComplete",
     "form_id": "070D1E61|PoE-Apocalypse-Patch.esp",
     "type": "MGEF DNAM",
@@ -9559,7 +9559,7 @@
   },
   {
     "original": "Scroll of Pale Shadow",
-    "string": "苍白影子卷轴",
+    "string": "苍白之影卷轴",
     "status": "TranslationComplete",
     "form_id": "07085B0F|PoE-Apocalypse-Patch.esp",
     "type": "SCRL FULL",
@@ -10450,7 +10450,7 @@
   },
   {
     "original": "Memorize: Scroll of Pale Shadow",
-    "string": "记忆：苍白影子卷轴",
+    "string": "记忆：苍白之影卷轴",
     "status": "TranslationComplete",
     "form_id": "0800005E|PoE-Apocalypse-Patch.esp",
     "type": "MISC FULL",
@@ -11575,7 +11575,7 @@
   },
   {
     "original": "Reanimate Secondary Effects",
-    "string": "复活：次级效果",
+    "string": "复活：次要效果",
     "status": "TranslationComplete",
     "form_id": "05015711|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -29980,7 +29980,7 @@
   },
   {
     "original": "Conjure Death's Shadow",
-    "string": "召唤死亡的影子",
+    "string": "召唤死亡之影",
     "status": "TranslationComplete",
     "form_id": "05E70637|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -29998,7 +29998,7 @@
   },
   {
     "original": "Conjure Death's Shadow",
-    "string": "召唤死亡的影子",
+    "string": "召唤死亡之影",
     "status": "TranslationComplete",
     "form_id": "05E70638|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -30007,7 +30007,7 @@
   },
   {
     "original": "Conjure Death's Shadow",
-    "string": "召唤死亡的影子",
+    "string": "召唤死亡之影",
     "status": "TranslationComplete",
     "form_id": "05E7063C|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -30016,7 +30016,7 @@
   },
   {
     "original": "Conjure Death's Shadow",
-    "string": "召唤死亡的影子",
+    "string": "召唤死亡之影",
     "status": "TranslationComplete",
     "form_id": "05E7063D|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -30025,7 +30025,7 @@
   },
   {
     "original": "Conjure Death's Shadow",
-    "string": "召唤死亡的影子",
+    "string": "召唤死亡之影",
     "status": "TranslationComplete",
     "form_id": "05E7063E|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -30034,7 +30034,7 @@
   },
   {
     "original": "Conjure Death's Shadow",
-    "string": "召唤死亡的影子",
+    "string": "召唤死亡之影",
     "status": "TranslationComplete",
     "form_id": "05E7063F|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -30043,7 +30043,7 @@
   },
   {
     "original": "Conjure Death's Shadow",
-    "string": "召唤死亡的影子",
+    "string": "召唤死亡之影",
     "status": "TranslationComplete",
     "form_id": "05E70640|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -30052,7 +30052,7 @@
   },
   {
     "original": "Conjure Death's Shadow",
-    "string": "召唤死亡的影子",
+    "string": "召唤死亡之影",
     "status": "TranslationComplete",
     "form_id": "05E70641|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -30061,7 +30061,7 @@
   },
   {
     "original": "Conjure Death's Shadow",
-    "string": "召唤死亡的影子",
+    "string": "召唤死亡之影",
     "status": "TranslationComplete",
     "form_id": "05E70642|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -30070,7 +30070,7 @@
   },
   {
     "original": "Conjure Death's Shadow",
-    "string": "召唤死亡的影子",
+    "string": "召唤死亡之影",
     "status": "TranslationComplete",
     "form_id": "05E70643|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -30079,7 +30079,7 @@
   },
   {
     "original": "Conjure Death's Shadow",
-    "string": "召唤死亡的影子",
+    "string": "召唤死亡之影",
     "status": "TranslationComplete",
     "form_id": "05E70644|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -40825,7 +40825,7 @@
   },
   {
     "original": "Conjure Death's Shadow",
-    "string": "召唤死亡的影子",
+    "string": "召唤死亡之影",
     "status": "TranslationComplete",
     "form_id": "05E7063A|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -44110,7 +44110,7 @@
   },
   {
     "original": "Summons an Arclight Monarch for <dur> seconds.",
-    "string": "召唤一只弧光君主，持续 <dur> 秒。",
+    "string": "召唤一只弧光君王，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "07000978|PoE-Arclight-patch.esp",
     "type": "MGEF DNAM",
@@ -50383,7 +50383,7 @@
   },
   {
     "original": "Summons a Cold Flame Monarch for <dur> seconds.",
-    "string": "召唤一只冷焰君主，持续 <dur> 秒。",
+    "string": "召唤一只冷焰君王，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "0700094C|PoE-FlamesofColdharbour-patch.esp",
     "type": "MGEF DNAM",
@@ -52948,7 +52948,7 @@
   },
   {
     "original": "Rally Secondary",
-    "string": "次级复原",
+    "string": "次级重振术",
     "status": "TranslationComplete",
     "form_id": "00026D7C|PoE-Immersive Sounds Compendium.esp",
     "type": "MGEF FULL",
@@ -52957,7 +52957,7 @@
   },
   {
     "original": "Courage Secondary",
-    "string": "勇气术次级",
+    "string": "次级勇气术",
     "status": "TranslationComplete",
     "form_id": "00026D7E|PoE-Immersive Sounds Compendium.esp",
     "type": "MGEF FULL",
@@ -53389,7 +53389,7 @@
   },
   {
     "original": "Rally Secondary",
-    "string": "次级复原",
+    "string": "次级重振术",
     "status": "TranslationComplete",
     "form_id": "0010F9B8|PoE-Immersive Sounds Compendium.esp",
     "type": "MGEF FULL",
@@ -58429,7 +58429,7 @@
   },
   {
     "original": "Rally Secondary",
-    "string": "次级复原",
+    "string": "次级重振术",
     "status": "TranslationComplete",
     "form_id": "00026D7C|PoE-Mysticism-Patch.esp",
     "type": "MGEF FULL",
@@ -58438,7 +58438,7 @@
   },
   {
     "original": "Courage Secondary",
-    "string": "勇气术次级",
+    "string": "次级勇气术",
     "status": "TranslationComplete",
     "form_id": "00026D7E|PoE-Mysticism-Patch.esp",
     "type": "MGEF FULL",
@@ -59671,7 +59671,7 @@
   },
   {
     "original": "Rally Secondary",
-    "string": "次级复原",
+    "string": "次级重振术",
     "status": "TranslationComplete",
     "form_id": "0010F9B8|PoE-Mysticism-Patch.esp",
     "type": "MGEF FULL",
@@ -67357,7 +67357,7 @@
   },
   {
     "original": "Call Stone Monarch",
-    "string": "呼唤石制君王",
+    "string": "呼唤岩石君王",
     "status": "TranslationComplete",
     "form_id": "070009EA|PoE-Natura-Patch.esp",
     "type": "MGEF FULL",
@@ -67366,7 +67366,7 @@
   },
   {
     "original": "Summons a Stone Monarch for <dur> seconds.",
-    "string": "召唤一只岩石君主，持续 <dur> 秒。",
+    "string": "召唤一只岩石君王，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "070009EA|PoE-Natura-Patch.esp",
     "type": "MGEF DNAM",
@@ -67375,7 +67375,7 @@
   },
   {
     "original": "Call Potent Stone Monarch",
-    "string": "呼唤强力石制君王",
+    "string": "呼唤强力岩石君王",
     "status": "TranslationComplete",
     "form_id": "070009EB|PoE-Natura-Patch.esp",
     "type": "MGEF FULL",
@@ -67654,7 +67654,7 @@
   },
   {
     "original": "Summons a Water Monarch for <dur> seconds.",
-    "string": "召唤一只水之君主，持续 <dur> 秒。",
+    "string": "召唤一只水君王，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "07000CC2|PoE-Natura-Patch.esp",
     "type": "MGEF DNAM",
@@ -67708,7 +67708,7 @@
   },
   {
     "original": "Summons a Wind Monarch for <dur> seconds.",
-    "string": "召唤一只风之君主，持续 <dur> 秒。",
+    "string": "召唤一只风君王，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "07000CC6|PoE-Natura-Patch.esp",
     "type": "MGEF DNAM",
@@ -70174,7 +70174,7 @@
   },
   {
     "original": "Potent Stone Monarch",
-    "string": "强力石制君王",
+    "string": "强力岩石君王",
     "status": "TranslationComplete",
     "form_id": "070009E7|PoE-Natura-Patch.esp",
     "type": "NPC_ FULL",
@@ -72532,7 +72532,7 @@
   },
   {
     "original": "Conjure Umbra' Keth",
-    "string": "召唤蚀影'凯斯",
+    "string": "召唤蚀影·凯斯",
     "status": "TranslationComplete",
     "form_id": "07032618|PoE-ShadowSpellPackage-Patch.esp",
     "type": "MGEF FULL",
@@ -72541,7 +72541,7 @@
   },
   {
     "original": "Summons invulnerable Umbra' Keth to maul your enemies for <dur> seconds.",
-    "string": "召唤无敌的乌姆布拉·凯斯，持续 <dur> 秒，撕咬你的敌人。",
+    "string": "召唤无敌的蚀影·凯斯，持续 <dur> 秒，撕咬你的敌人。",
     "status": "TranslationComplete",
     "form_id": "07032618|PoE-ShadowSpellPackage-Patch.esp",
     "type": "MGEF DNAM",
@@ -72631,7 +72631,7 @@
   },
   {
     "original": "Conjure Umbra' Keth",
-    "string": "召唤蚀影'凯斯",
+    "string": "召唤蚀影·凯斯",
     "status": "TranslationComplete",
     "form_id": "08000801|PoE-ShadowSpellPackage-Patch.esp",
     "type": "MGEF FULL",
@@ -72649,7 +72649,7 @@
   },
   {
     "original": "Conjure Umbra' Keth",
-    "string": "召唤蚀影'凯斯",
+    "string": "召唤蚀影·凯斯",
     "status": "TranslationComplete",
     "form_id": "07032619|PoE-ShadowSpellPackage-Patch.esp",
     "type": "SPEL FULL",
@@ -72775,7 +72775,7 @@
   },
   {
     "original": "Scroll of Umbra' Keth",
-    "string": "乌姆布拉·凯斯卷轴",
+    "string": "蚀影·凯斯卷轴",
     "status": "TranslationComplete",
     "form_id": "07047A72|PoE-ShadowSpellPackage-Patch.esp",
     "type": "SCRL FULL",
@@ -72901,7 +72901,7 @@
   },
   {
     "original": "Memorize: Scroll of Umbra' Keth",
-    "string": "记忆：乌姆布拉·凯斯卷轴",
+    "string": "记忆：蚀影·凯斯卷轴",
     "status": "TranslationComplete",
     "form_id": "08000839|PoE-ShadowSpellPackage-Patch.esp",
     "type": "MISC FULL",
@@ -72919,7 +72919,7 @@
   },
   {
     "original": "Shadow of Umbra' Keth",
-    "string": "乌姆布拉·凯斯之影",
+    "string": "蚀影·凯斯之影",
     "status": "TranslationComplete",
     "form_id": "07032615|PoE-ShadowSpellPackage-Patch.esp",
     "type": "NPC_ FULL",
@@ -72982,7 +72982,7 @@
   },
   {
     "original": "Potent Shadow of Umbra' Keth",
-    "string": "强力'凯斯之强力影子",
+    "string": "蚀影·凯斯的强力之影",
     "status": "TranslationComplete",
     "form_id": "08000800|PoE-ShadowSpellPackage-Patch.esp",
     "type": "NPC_ FULL",
@@ -75340,7 +75340,7 @@
   },
   {
     "original": "Summons a Molten Monarch for <dur> seconds.",
-    "string": "召唤一只熔岩君主，持续 <dur> 秒。",
+    "string": "召唤一只熔岩君王，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "07000978|PoE-Vulcano-patch.esp",
     "type": "MGEF DNAM",
@@ -76114,7 +76114,7 @@
   },
   {
     "original": "Potent Malentis' Simulacrum",
-    "string": "强力马伦蒂斯'拟像",
+    "string": "强力马伦蒂斯的拟像",
     "status": "TranslationComplete",
     "form_id": "0800080E|PoE-Wyrmstooth-Patch.esp",
     "type": "NPC_ FULL",

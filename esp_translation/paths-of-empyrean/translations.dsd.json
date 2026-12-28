@@ -1180,7 +1180,7 @@
   },
   {
     "original": "Rally Secondary",
-    "string": "次级复原",
+    "string": "次级重振术",
     "status": "TranslationComplete",
     "form_id": "00026D7C|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -1189,7 +1189,7 @@
   },
   {
     "original": "Courage Secondary",
-    "string": "勇气术次级",
+    "string": "次级勇气术",
     "status": "TranslationComplete",
     "form_id": "00026D7E|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -2521,7 +2521,7 @@
   },
   {
     "original": "Reanimate Secondary Effects",
-    "string": "复活：次级效果",
+    "string": "复活：次要效果",
     "status": "TranslationComplete",
     "form_id": "000F52AB|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -2683,7 +2683,7 @@
   },
   {
     "original": "Reanimate Secondary Effects",
-    "string": "复活：次级效果",
+    "string": "复活：次要效果",
     "status": "TranslationComplete",
     "form_id": "0010EAD9|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -2755,7 +2755,7 @@
   },
   {
     "original": "Rally Secondary",
-    "string": "次级复原",
+    "string": "次级重振术",
     "status": "TranslationComplete",
     "form_id": "0010F9B8|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -4915,7 +4915,7 @@
   },
   {
     "original": "Create skeleton minions from harvested bones and filled soul gems.",
-    "string": "用采集的骨头和装满的灵魂石创造骷髅仆从。",
+    "string": "用采集的骨头和已填充的灵魂石创造骷髅仆从。",
     "status": "TranslationComplete",
     "form_id": "06000886|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -5770,7 +5770,7 @@
   },
   {
     "original": "Shadow Phantom Ab",
-    "string": "影子幻影能力",
+    "string": "暗影幻影能力",
     "status": "TranslationComplete",
     "form_id": "06000903|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -10198,7 +10198,7 @@
   },
   {
     "original": "Reanimate Secondary Effects",
-    "string": "复活：次级效果",
+    "string": "复活：次要效果",
     "status": "TranslationComplete",
     "form_id": "060D0DA4|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -10207,7 +10207,7 @@
   },
   {
     "original": "Reanimate Secondary Effects",
-    "string": "复活：次级效果",
+    "string": "复活：次要效果",
     "status": "TranslationComplete",
     "form_id": "060D0DA5|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12223,7 +12223,7 @@
   },
   {
     "original": "Filled soul gems of the same tier can be fused together to create a filled soul gem of the next higher tier. Cannot create Black souls.",
-    "string": "同阶的装满灵魂石可以融合成更高一阶的装满灵魂石。无法创造黑色灵魂。",
+    "string": "同阶的已填充灵魂石可以融合成更高一阶的已填充灵魂石。无法创造黑色灵魂。",
     "status": "TranslationComplete",
     "form_id": "06278BF8|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -14608,7 +14608,7 @@
   },
   {
     "original": "Spawn Shadow Clone",
-    "string": "生成影子克隆",
+    "string": "生成暗影分身",
     "status": "TranslationComplete",
     "form_id": "063EFE1E|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -25336,7 +25336,7 @@
   },
   {
     "original": "Apex Hunter On Hit",
-    "string": "顶尖猎人命中触发",
+    "string": "顶尖猎人-命中时",
     "status": "TranslationComplete",
     "form_id": "0648811D|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -25453,7 +25453,7 @@
   },
   {
     "original": "Frost Secondary Effects",
-    "string": "寒霜次级效果",
+    "string": "寒霜次要效果",
     "status": "TranslationComplete",
     "form_id": "064F276C|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -25462,7 +25462,7 @@
   },
   {
     "original": "Frost Secondary Effects",
-    "string": "寒霜次级效果",
+    "string": "寒霜次要效果",
     "status": "TranslationComplete",
     "form_id": "064F2773|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -25471,7 +25471,7 @@
   },
   {
     "original": "Frost Secondary Effects",
-    "string": "寒霜次级效果",
+    "string": "寒霜次要效果",
     "status": "TranslationComplete",
     "form_id": "064F2775|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -25480,7 +25480,7 @@
   },
   {
     "original": "Frost Secondary Effects",
-    "string": "寒霜次级效果",
+    "string": "寒霜次要效果",
     "status": "TranslationComplete",
     "form_id": "064F2777|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -25489,7 +25489,7 @@
   },
   {
     "original": "Frost Secondary Effects",
-    "string": "寒霜次级效果",
+    "string": "寒霜次要效果",
     "status": "TranslationComplete",
     "form_id": "064F2779|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -25498,7 +25498,7 @@
   },
   {
     "original": "Frost Secondary Effects",
-    "string": "寒霜次级效果",
+    "string": "寒霜次要效果",
     "status": "TranslationComplete",
     "form_id": "064F277B|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -25516,7 +25516,7 @@
   },
   {
     "original": "Fire Secondary Effects",
-    "string": "火焰次级效果",
+    "string": "火焰次要效果",
     "status": "TranslationComplete",
     "form_id": "064F2787|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -25525,7 +25525,7 @@
   },
   {
     "original": "Fire Secondary Effects",
-    "string": "火焰次级效果",
+    "string": "火焰次要效果",
     "status": "TranslationComplete",
     "form_id": "064F2788|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -51445,7 +51445,7 @@
   },
   {
     "original": "Grants \"Careful Preparation\", which allows you to store a spell that will be re-cast at no cost whenever you enter combat. Cannot be used to store Master-level spells.",
-    "string": "赋予“精心准备”，允许你储存一个法术，在每次进入战斗时免费再次施放。无法用于储存大师级法术。",
+    "string": "赋予“谨慎准备”，允许你储存一个法术，在每次进入战斗时免费再次施放。无法用于储存大师级法术。",
     "status": "TranslationComplete",
     "form_id": "06000BED|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -52147,7 +52147,7 @@
   },
   {
     "original": "Gives you an \"Enchanter's Quill\", which allows crafting scrolls using rolls of paper and filled soul gems. Scrolls are 1% more powerful per level of Enchanting.",
-    "string": "给予你一支“附魔师羽毛笔”，可使用纸卷和已填充灵魂石制作卷轴。每级附魔技能使卷轴威力提高 1%。",
+    "string": "给予你一支“附魔师的羽毛笔”，可使用纸卷和已填充灵魂石制作卷轴。每级附魔技能使卷轴威力提高 1%。",
     "status": "TranslationComplete",
     "form_id": "06000C22|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -57268,7 +57268,7 @@
   },
   {
     "original": "Bone Walkers require the following items to create:\r\n\r\n1 Filled Lesser Soul Gem or higher\r\nTroll Skull (1x)\r\nBone - Ribcage (1x)\r\nBone - Arm (2x)\r\nBone - Leg (2x)\r\nBone - Hand (2x)\r\nBone - Feet (2x)",
-    "string": "白骨行者需要以下物品才能创造：\r\n\r\n1 个充能的次级灵魂石或更高\r\n巨魔头骨 (1x)\r\n胸骨 (1x)\r\n臂骨 (2x)\r\n腿骨 (2x)\r\n手骨 (2x)\r\n足骨 (2x)",
+    "string": "白骨行者需要以下物品才能创造：\r\n\r\n1 个已填充的小型灵魂石或更高\r\n巨魔头骨 (1x)\r\n胸骨 (1x)\r\n臂骨 (2x)\r\n腿骨 (2x)\r\n手骨 (2x)\r\n足骨 (2x)",
     "status": "TranslationComplete",
     "form_id": "060249D5|PathsOfEmpyrean.esp",
     "type": "MESG DESC",
@@ -57583,7 +57583,7 @@
   },
   {
     "original": "Bone Goliaths require the following items to create:\r\n\r\n1 Filled Greater Soul Gem or higher\r\nTroll Skull (1x)\r\nDragon Bones (2x)\r\nBone - Ribcage (1x)\r\nBone - Arm (2x)\r\nBone - Leg (2x)\r\nBone - Hand (2x)\r\nBone - Feet (2x)",
-    "string": "白骨巨像需要以下物品才能创造：\r\n\r\n1 个充能的大灵魂石或更高\r\n巨魔头骨 (1x)\r\n龙骨 (2x)\r\n胸骨 (1x)\r\n臂骨 (2x)\r\n腿骨 (2x)\r\n手骨 (2x)\r\n足骨 (2x)",
+    "string": "白骨巨像需要以下物品才能创造：\r\n\r\n1 个已填充的大型灵魂石或更高\r\n巨魔头骨 (1x)\r\n龙骨 (2x)\r\n胸骨 (1x)\r\n臂骨 (2x)\r\n腿骨 (2x)\r\n手骨 (2x)\r\n足骨 (2x)",
     "status": "TranslationComplete",
     "form_id": "0605C506|PathsOfEmpyrean.esp",
     "type": "MESG DESC",
@@ -58348,7 +58348,7 @@
   },
   {
     "original": "Enchanter's Quill Added",
-    "string": "附魔师羽毛笔已添加",
+    "string": "附魔师的羽毛笔已添加",
     "status": "TranslationComplete",
     "form_id": "0625F6C1|PathsOfEmpyrean.esp",
     "type": "MESG DESC",
@@ -58690,7 +58690,7 @@
   },
   {
     "original": "Bone Servants require the following items to create:\r\n\r\n1 Filled Petty Soul Gem or higher\r\nBone - Skull (1x)\r\nBone - Ribcage (1x)\r\nBone - Arm (2x)\r\nBone - Leg (2x)\r\nBone - Hand (2x)\r\nBone - Feet (2x)",
-    "string": "白骨仆从需要以下物品才能创造：\r\n\r\n1 个充能的微小灵魂石或更高\r\n头骨 (1x)\r\n胸骨 (1x)\r\n臂骨 (2x)\r\n腿骨 (2x)\r\n手骨 (2x)\r\n足骨 (2x)",
+    "string": "白骨仆从需要以下物品才能创造：\r\n\r\n1 个已填充的微型灵魂石或更高\r\n头骨 (1x)\r\n胸骨 (1x)\r\n臂骨 (2x)\r\n腿骨 (2x)\r\n手骨 (2x)\r\n足骨 (2x)",
     "status": "TranslationComplete",
     "form_id": "06000C5E|PathsOfEmpyrean.esp",
     "type": "MESG DESC",
@@ -59257,7 +59257,7 @@
   },
   {
     "original": "Bone Horses require the following items to create:\r\n\r\n1 Filled Common Soul Gem or higher\r\nHorse Bones (3x)\r\nHorse Skull (1x)\r\n",
-    "string": "骨马需要以下物品才能创造：\r\n\r\n1 个充能的普通灵魂石或更高\r\n马骨 (3x)\r\n马头骨 (1x)\r\n",
+    "string": "骨马需要以下物品才能创造：\r\n\r\n1 个已填充的普通灵魂石或更高\r\n马骨 (3x)\r\n马头骨 (1x)\r\n",
     "status": "TranslationComplete",
     "form_id": "06000C60|PathsOfEmpyrean.esp",
     "type": "MESG DESC",
@@ -59329,7 +59329,7 @@
   },
   {
     "original": "Bone Dragons require the following items to create:\r\n\r\n1 Filled Grand Soul Gem\r\nDragon Bones (5x)\r\n",
-    "string": "骨龙需要以下物品才能创造：\r\n\r\n1 个充能的特大灵魂石\r\n龙骨 (5x)\r\n",
+    "string": "骨龙需要以下物品才能创造：\r\n\r\n1 个已填充的特大灵魂石\r\n龙骨 (5x)\r\n",
     "status": "TranslationComplete",
     "form_id": "06000C61|PathsOfEmpyrean.esp",
     "type": "MESG DESC",
