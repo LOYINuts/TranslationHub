@@ -2341,7 +2341,7 @@
   },
   {
     "original": "Slow Time Effect",
-    "string": "减缓时间效果",
+    "string": "延缓时间效果",
     "status": "TranslationComplete",
     "form_id": "000D8C32|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -8398,7 +8398,7 @@
   },
   {
     "original": "Meditate to focus on a chosen shout, increasing its power by <30>% and decreasing its cooldown by <50>%.",
-    "string": "冥想以专注于选定的吼声，使其威力提高 <30>%，冷却缩短 <50>%。",
+    "string": "冥想以专注于选定的龙吼，使其威力提高 <30>%，冷却缩短 <50>%。",
     "status": "TranslationComplete",
     "form_id": "0602E7F6|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -8488,7 +8488,7 @@
   },
   {
     "original": "Time between shouts is reduced by <10>%.",
-    "string": "吼声间隔缩短 <10>%。",
+    "string": "龙吼间隔缩短 <10>%。",
     "status": "TranslationComplete",
     "form_id": "06033356|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -8506,7 +8506,7 @@
   },
   {
     "original": "Time between shouts is reduced by <20>%.",
-    "string": "吼声间隔缩短 <20>%。",
+    "string": "龙吼间隔缩短 <20>%。",
     "status": "TranslationComplete",
     "form_id": "06033357|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -8524,7 +8524,7 @@
   },
   {
     "original": "Time between shouts is reduced by <30>%.",
-    "string": "吼声间隔缩短 <30>%。",
+    "string": "龙吼间隔缩短 <30>%。",
     "status": "TranslationComplete",
     "form_id": "06033358|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -9802,7 +9802,7 @@
   },
   {
     "original": "Place Portable Cooking Pot",
-    "string": "放置便携烹饪锅",
+    "string": "放置便携烹饪器具",
     "status": "TranslationComplete",
     "form_id": "06098B50|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -9811,7 +9811,7 @@
   },
   {
     "original": "Use to set up a portable cooking pot.",
-    "string": "使用以放置便携烹饪锅。",
+    "string": "使用以放置便携烹饪器具。",
     "status": "TranslationComplete",
     "form_id": "06098B50|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -11368,7 +11368,7 @@
   },
   {
     "original": "Decrease incoming stagger by <mag>%.",
-    "string": "受到的硬直降低 <mag>%。",
+    "string": "受到的失衡降低 <mag>%。",
     "status": "TranslationComplete",
     "form_id": "061BC635|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -11800,7 +11800,7 @@
   },
   {
     "original": "Time between shouts is reduced by <4>%.",
-    "string": "吼声间隔缩短 <4>%。",
+    "string": "龙吼间隔缩短 <4>%。",
     "status": "TranslationComplete",
     "form_id": "061EF0F4|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -11818,7 +11818,7 @@
   },
   {
     "original": "Time between shouts is reduced by <8>%.",
-    "string": "吼声间隔缩短 <8>%。",
+    "string": "龙吼间隔缩短 <8>%。",
     "status": "TranslationComplete",
     "form_id": "061EF0F5|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -11836,7 +11836,7 @@
   },
   {
     "original": "Time between shouts is reduced by <12>%.",
-    "string": "吼声间隔缩短 <12>%。",
+    "string": "龙吼间隔缩短 <12>%。",
     "status": "TranslationComplete",
     "form_id": "061EF0F6|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -11854,7 +11854,7 @@
   },
   {
     "original": "Time between shouts is reduced by <16>%.",
-    "string": "吼声间隔缩短 <16>%。",
+    "string": "龙吼间隔缩短 <16>%。",
     "status": "TranslationComplete",
     "form_id": "061EF0F7|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -11872,7 +11872,7 @@
   },
   {
     "original": "Time between shouts is reduced by <15>%.",
-    "string": "吼声间隔缩短 <15>%。",
+    "string": "龙吼间隔缩短 <15>%。",
     "status": "TranslationComplete",
     "form_id": "061EF0F8|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -12259,7 +12259,7 @@
   },
   {
     "original": "+<50>% magic resistance. +<100> armor. Take <30>% less damage from dragons. Shouts are <50>% more powerful.",
-    "string": "+<50>% 魔法抗性。+<100> 护甲。受到龙的伤害降低 <30>%。吼声威力提高 <50>%。",
+    "string": "+<50>% 魔法抗性。+<100> 护甲。受到龙的伤害降低 <30>%。龙吼威力提高 <50>%。",
     "status": "TranslationComplete",
     "form_id": "06292135|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -12286,7 +12286,7 @@
   },
   {
     "original": "Shouts are <mag>% more powerful.",
-    "string": "吼声威力提高 <mag>%。",
+    "string": "龙吼威力提高 <mag>%。",
     "status": "TranslationComplete",
     "form_id": "06292137|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -14914,7 +14914,7 @@
   },
   {
     "original": "Slow Time Effect",
-    "string": "减缓时间效果",
+    "string": "延缓时间效果",
     "status": "TranslationComplete",
     "form_id": "06450587|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -38710,7 +38710,7 @@
   },
   {
     "original": "Portable Cooking Pot",
-    "string": "便携烹饪锅",
+    "string": "便携烹饪器具",
     "status": "TranslationComplete",
     "form_id": "06098B56|PathsOfEmpyrean.esp",
     "type": "FURN FULL",
@@ -41077,7 +41077,7 @@
   },
   {
     "original": "Masterwork Skyforge Steel Battleaxe",
-    "string": "大师级天空熔炉钢制巨斧",
+    "string": "大师级天空锻炉钢制巨斧",
     "status": "TranslationComplete",
     "form_id": "0647DEF6|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -41086,7 +41086,7 @@
   },
   {
     "original": "Masterwork Skyforge Steel Dagger",
-    "string": "大师级天空熔炉钢制匕首",
+    "string": "大师级天空锻炉钢制匕首",
     "status": "TranslationComplete",
     "form_id": "0647DEFB|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -41095,7 +41095,7 @@
   },
   {
     "original": "Masterwork Skyforge Steel Greatsword",
-    "string": "大师级天空熔炉钢制巨剑",
+    "string": "大师级天空锻炉钢制巨剑",
     "status": "TranslationComplete",
     "form_id": "0647DEFF|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -41104,7 +41104,7 @@
   },
   {
     "original": "Masterwork Skyforge Steel Sword",
-    "string": "大师级天空熔炉钢制剑",
+    "string": "大师级天空锻炉钢制剑",
     "status": "TranslationComplete",
     "form_id": "0647DF04|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -41113,7 +41113,7 @@
   },
   {
     "original": "Masterwork Skyforge Steel War Axe",
-    "string": "大师级天空熔炉钢制战斧",
+    "string": "大师级天空锻炉钢制战斧",
     "status": "TranslationComplete",
     "form_id": "0647DF09|PathsOfEmpyrean.esp",
     "type": "WEAP FULL",
@@ -46144,7 +46144,7 @@
   },
   {
     "original": "Portable Cooking Pot",
-    "string": "便携烹饪锅",
+    "string": "便携烹饪器具",
     "status": "TranslationComplete",
     "form_id": "06098B53|PathsOfEmpyrean.esp",
     "type": "ALCH FULL",
@@ -48097,7 +48097,7 @@
   },
   {
     "original": "You can improve magical weapons and armor. Also allows magical weapons and armor to be broken down at the smelter or tanning rack.",
-    "string": "你可以强化魔法武器和护甲。还允许在熔炉或制革架分解魔法武器和护甲。",
+    "string": "你可以强化魔法武器和护甲。还允许在熔炉或制皮架分解魔法武器和护甲。",
     "status": "TranslationComplete",
     "form_id": "0005218E|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -52399,7 +52399,7 @@
   },
   {
     "original": "Common types of weapons, armor, and clothing can be broken down at the smelter or tanning rack, if you have the associated crafting perk.",
-    "string": "如果你拥有对应的制作专长，可以在熔炉或制革架分解常见类型的武器、护甲和衣物。",
+    "string": "如果你拥有对应的制作专长，可以在熔炉或制皮架分解常见类型的武器、护甲和衣物。",
     "status": "TranslationComplete",
     "form_id": "06000C63|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -52435,7 +52435,7 @@
   },
   {
     "original": "Harmful poisons you create are 25% more powerful. Creature venom can be distilled at the cooking pot to create potent poisons. ",
-    "string": "你制作的毒药效果提高 25%。可以在烹饪锅蒸馏生物毒液以制作强效毒药。 ",
+    "string": "你制作的毒药效果提高 25%。可以在烹饪器具蒸馏生物毒液以制作强效毒药。 ",
     "status": "TranslationComplete",
     "form_id": "0600AA06|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -52471,7 +52471,7 @@
   },
   {
     "original": "You can create rare or expensive types of clothing at the tanning rack. All clothing can be improved to Quality level at the armor workbench; Quality items can be sold for a higher price and enchantments placed upon them are 20% more powerful.\n",
-    "string": "可以在制革架制作稀有或昂贵类型的衣物。所有衣物都可以在护甲工作台强化至优质等级；优质物品售价更高，且施加其上的附魔效果提高 20%。\n",
+    "string": "可以在制皮架制作稀有或昂贵类型的衣物。所有衣物都可以在护甲工作台强化至优质等级；优质物品售价更高，且施加其上的附魔效果提高 20%。\n",
     "status": "TranslationComplete",
     "form_id": "0600FB50|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -52489,7 +52489,7 @@
   },
   {
     "original": "Rare types of clothing can be crafted at the tanning rack. Joining guilds and completing quests unlocks new clothing patterns",
-    "string": "可以在制革架制作稀有类型的衣物。加入公会并完成任务会解锁新的衣物图样",
+    "string": "可以在制皮架制作稀有类型的衣物。加入公会并完成任务会解锁新的衣物图样",
     "status": "TranslationComplete",
     "form_id": "0600FB51|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -52507,7 +52507,7 @@
   },
   {
     "original": "Craft quality versions of clothing at the tanning rack that can be sold for a much higher price. Enchantments placed upon quality clothing items are 20% more powerful.",
-    "string": "可以在制革架制作优质版本的衣物，售价更高。施加在优质衣物上的附魔效果提高 20%。",
+    "string": "可以在制皮架制作优质版本的衣物，售价更高。施加在优质衣物上的附魔效果提高 20%。",
     "status": "TranslationComplete",
     "form_id": "0600FB52|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -52759,7 +52759,7 @@
   },
   {
     "original": "Volatile mixtures can be created at the cooking pot. These mixtures can be thrown like bombs, releasing their effect on impact.",
-    "string": "可以在烹饪锅制作不稳定混合剂。这些混合剂可以像炸弹一样投掷，命中时释放效果。",
+    "string": "可以在烹饪器具制作不稳定混合剂。这些混合剂可以像炸弹一样投掷，命中时释放效果。",
     "status": "TranslationComplete",
     "form_id": "0602914D|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -52813,7 +52813,7 @@
   },
   {
     "original": "Portable alchemy labs and cooking pots can be created at the forge and set up at any suitable location in the wild.",
-    "string": "可以在锻造炉制作便携炼金实验室和烹饪锅，并在野外任意合适位置架设。",
+    "string": "可以在锻造炉制作便携炼金实验室和烹饪器具，并在野外任意合适位置架设。",
     "status": "TranslationComplete",
     "form_id": "06029150|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -56188,7 +56188,7 @@
   },
   {
     "original": "Common types of clothing can be crafted at the tanning rack. Joining guilds and completing quests unlocks new clothing patterns",
-    "string": "可以在制革架制作常见类型的衣物。加入公会并完成任务会解锁新的衣物图样",
+    "string": "可以在制皮架制作常见类型的衣物。加入公会并完成任务会解锁新的衣物图样",
     "status": "TranslationComplete",
     "form_id": "064AB8B6|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -57322,7 +57322,7 @@
   },
   {
     "original": "Use a shout to set your focus",
-    "string": "使用吼声来设定你的专注",
+    "string": "使用龙吼来设定你的专注",
     "status": "TranslationComplete",
     "form_id": "060296D1|PathsOfEmpyrean.esp",
     "type": "MESG DESC",
@@ -57331,7 +57331,7 @@
   },
   {
     "original": "Meditation complete, you have successfully focused on a shout!",
-    "string": "冥想完成，你成功专注于一个吼声！",
+    "string": "冥想完成，你成功专注于一个龙吼！",
     "status": "TranslationComplete",
     "form_id": "0602E7F7|PathsOfEmpyrean.esp",
     "type": "MESG DESC",
@@ -57844,7 +57844,7 @@
   },
   {
     "original": "Place a portable cooking pot here?",
-    "string": "在此放置便携烹饪锅吗？",
+    "string": "在此放置便携烹饪器具吗？",
     "status": "TranslationComplete",
     "form_id": "06098B51|PathsOfEmpyrean.esp",
     "type": "MESG DESC",
@@ -65053,7 +65053,7 @@
   },
   {
     "original": "Skyforge Steel Spear",
-    "string": "天空熔炉钢制长矛",
+    "string": "天空锻炉钢制长矛",
     "status": "TranslationComplete",
     "form_id": "06000822|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -65206,7 +65206,7 @@
   },
   {
     "original": "Masterwork Skyforge Steel Spear",
-    "string": "大师级天空熔炉钢制长矛",
+    "string": "大师级天空锻炉钢制长矛",
     "status": "TranslationComplete",
     "form_id": "0600098D|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -81541,7 +81541,7 @@
   },
   {
     "original": "Skyforge Steel Spear",
-    "string": "天空熔炉钢制长矛",
+    "string": "天空锻炉钢制长矛",
     "status": "TranslationComplete",
     "form_id": "07000822|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
@@ -81694,7 +81694,7 @@
   },
   {
     "original": "Masterwork Skyforge Steel Spear",
-    "string": "大师级天空熔炉钢制长矛",
+    "string": "大师级天空锻炉钢制长矛",
     "status": "TranslationComplete",
     "form_id": "0700098D|PoE-Addon-Spears.esp",
     "type": "WEAP FULL",
