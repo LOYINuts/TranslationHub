@@ -118,7 +118,7 @@
   },
   {
     "original": "Wolf",
-    "string": "恐狼",
+    "string": "狼",
     "status": "TranslationComplete",
     "form_id": "0505C686|LostGrimoire.esp",
     "type": "RACE FULL",
@@ -136,7 +136,7 @@
   },
   {
     "original": "Winged Twilight",
-    "string": "暮光之翼",
+    "string": "曙暮翼魔",
     "status": "TranslationComplete",
     "form_id": "050617C7|LostGrimoire.esp",
     "type": "RACE FULL",
@@ -604,7 +604,7 @@
   },
   {
     "original": "Conjure Winged Twilight",
-    "string": "召唤暮光之翼",
+    "string": "召唤曙暮翼魔",
     "status": "TranslationComplete",
     "form_id": "050617EC|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -613,7 +613,7 @@
   },
   {
     "original": "Summons a Winged Twilight for <dur> seconds that wields storm magic and attacks with a powerful shriek. Summons help from her sisters when injured.",
-    "string": "召唤暮光之翼，持续<dur>秒。她能施展风暴魔法，以强力尖啸攻击，受伤时会召来姐妹相助。",
+    "string": "召唤曙暮翼魔，持续<dur>秒。她能施展风暴魔法，以强力尖啸攻击，受伤时会召来姐妹相助。",
     "status": "TranslationComplete",
     "form_id": "050617EC|LostGrimoire.esp",
     "type": "MGEF DNAM",
@@ -6004,7 +6004,7 @@
   },
   {
     "original": "Winged Twilight Ability",
-    "string": "暮光之翼能力",
+    "string": "曙暮翼魔能力",
     "status": "TranslationComplete",
     "form_id": "050617E0|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6013,7 +6013,7 @@
   },
   {
     "original": "Winged Twilight Shriek",
-    "string": "暮光之翼尖啸",
+    "string": "曙暮翼魔尖啸",
     "status": "TranslationComplete",
     "form_id": "050617EA|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -6022,7 +6022,7 @@
   },
   {
     "original": "Conjure Winged Twilight",
-    "string": "召唤暮光之翼",
+    "string": "召唤曙暮翼魔",
     "status": "TranslationComplete",
     "form_id": "050617ED|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -8380,7 +8380,7 @@
   },
   {
     "original": "Scroll of Conjure Winged Twilight",
-    "string": "召唤暮光之翼卷轴",
+    "string": "召唤曙暮翼魔卷轴",
     "status": "TranslationComplete",
     "form_id": "05070B00|LostGrimoire.esp",
     "type": "SCRL FULL",
@@ -9451,7 +9451,7 @@
   },
   {
     "original": "Winged Twilight Armor",
-    "string": "暮光之翼护甲",
+    "string": "曙暮翼魔护甲",
     "status": "TranslationComplete",
     "form_id": "050617DB|LostGrimoire.esp",
     "type": "ARMO FULL",
@@ -9460,7 +9460,7 @@
   },
   {
     "original": "Winged Twilight Armor",
-    "string": "暮光之翼护甲",
+    "string": "曙暮翼魔护甲",
     "status": "TranslationComplete",
     "form_id": "050617DA|LostGrimoire.esp",
     "type": "ARMO FULL",
@@ -11035,7 +11035,7 @@
   },
   {
     "original": "Spell Tome: Conjure Winged Twilight",
-    "string": "法术书：召唤暮光之翼",
+    "string": "法术书：召唤曙暮翼魔",
     "status": "TranslationComplete",
     "form_id": "05070AFF|LostGrimoire.esp",
     "type": "BOOK FULL",
@@ -11044,7 +11044,7 @@
   },
   {
     "original": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nConjure Winged Twilight",
-    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n召唤暮光之翼",
+    "string": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\n召唤曙暮翼魔",
     "status": "TranslationComplete",
     "form_id": "05070AFF|LostGrimoire.esp",
     "type": "BOOK DESC",
@@ -12619,7 +12619,7 @@
   },
   {
     "original": "Winged Twilight",
-    "string": "暮光之翼",
+    "string": "曙暮翼魔",
     "status": "TranslationComplete",
     "form_id": "05070AF7|LostGrimoire.esp",
     "type": "NPC_ FULL",
@@ -12664,7 +12664,7 @@
   },
   {
     "original": "Winged Twilight Matriarch",
-    "string": "暮光之翼主母",
+    "string": "曙暮翼魔主母",
     "status": "TranslationComplete",
     "form_id": "050617C8|LostGrimoire.esp",
     "type": "NPC_ FULL",
@@ -12718,7 +12718,7 @@
   },
   {
     "original": "Winged Twilight",
-    "string": "暮光之翼",
+    "string": "曙暮翼魔",
     "status": "TranslationComplete",
     "form_id": "05070AF8|LostGrimoire.esp",
     "type": "NPC_ FULL",
@@ -13933,7 +13933,7 @@
   },
   {
     "original": "Wolf",
-    "string": "恐狼",
+    "string": "狼",
     "status": "TranslationComplete",
     "form_id": "05259099|LostGrimoire.esp",
     "type": "MESG ITXT",
@@ -14086,7 +14086,7 @@
   },
   {
     "original": "Winged Twilight Shriek",
-    "string": "暮光之翼尖啸",
+    "string": "曙暮翼魔尖啸",
     "status": "TranslationComplete",
     "form_id": "050617E9|LostGrimoire.esp",
     "type": "SHOU FULL",
