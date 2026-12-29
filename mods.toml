@@ -758,6 +758,9 @@ archive_root = "F:/汉化发布"
 [reference.paths-of-empyrean]
 sources = ["Paths of Empyrean 汉化"]
 
+[reference.paths-of-empyrean-patches]
+archive = "F:/games/MO2data/MYSSE/downloads/Paths Of Empyrean - Patches CHS - fomod 197648 1.81 2026-12-15T06-41Z JrECNYmjM.7z"
+
 [reference.lost-grimoire]
 sources = ["Lost Grimoire SSE 汉化", "Lost Grimoire - Patches 汉化"]
 
