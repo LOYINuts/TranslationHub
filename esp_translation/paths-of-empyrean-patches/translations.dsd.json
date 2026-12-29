@@ -59932,7 +59932,7 @@
   },
   {
     "original": "Conjure Winged Twilight",
-    "string": "召唤曙暮翼魔",
+    "string": "召唤暮光之翼",
     "status": "TranslationComplete",
     "form_id": "050617EC|PoE-Mysticism-Patch.esp",
     "type": "MGEF FULL",
@@ -59941,7 +59941,7 @@
   },
   {
     "original": "Summons a Winged Twilight for <dur> seconds that wields storm magic and attacks with a powerful shriek. Summons help from her sisters when injured.",
-    "string": "召唤曙暮翼魔，持续<dur>秒。她能施展风暴魔法，以强力尖啸攻击，受伤时会召来姐妹相助。",
+    "string": "召唤暮光之翼，持续<dur>秒。她能施展风暴魔法，以强力尖啸攻击，受伤时会召来姐妹相助。",
     "status": "TranslationComplete",
     "form_id": "050617EC|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -63010,7 +63010,7 @@
   },
   {
     "original": "Conjure Winged Twilight",
-    "string": "召唤曙暮翼魔",
+    "string": "召唤暮光之翼",
     "status": "TranslationComplete",
     "form_id": "050617ED|PoE-Mysticism-Patch.esp",
     "type": "SPEL FULL",
@@ -63919,7 +63919,7 @@
   },
   {
     "original": "Scroll of Conjure Winged Twilight",
-    "string": "召唤曙暮翼魔卷轴",
+    "string": "召唤暮光之翼卷轴",
     "status": "TranslationComplete",
     "form_id": "05070B00|PoE-Mysticism-Patch.esp",
     "type": "SCRL FULL",

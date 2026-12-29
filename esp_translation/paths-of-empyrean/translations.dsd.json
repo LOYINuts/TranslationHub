@@ -3304,7 +3304,7 @@
   },
   {
     "original": "Conjure Winged Twilight",
-    "string": "召唤曙暮翼魔",
+    "string": "召唤暮光之翼",
     "status": "TranslationComplete",
     "form_id": "050617EC|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -3313,7 +3313,7 @@
   },
   {
     "original": "Summons a Winged Twilight for <dur> seconds that wields storm magic and attacks with a powerful shriek. Summons help from her sisters when injured.",
-    "string": "召唤曙暮翼魔，持续<dur>秒。她能施展风暴魔法，以强力尖啸攻击，受伤时会召来姐妹相助。",
+    "string": "召唤暮光之翼，持续<dur>秒。她能施展风暴魔法，以强力尖啸攻击，受伤时会召来姐妹相助。",
     "status": "TranslationComplete",
     "form_id": "050617EC|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -12016,7 +12016,7 @@
   },
   {
     "original": "Conjure Potent Winged Twilight",
-    "string": "召唤强力曙暮翼魔",
+    "string": "召唤强力暮光之翼",
     "status": "TranslationComplete",
     "form_id": "06217BD1|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -20467,7 +20467,7 @@
   },
   {
     "original": "Conjure Winged Twilight",
-    "string": "召唤曙暮翼魔",
+    "string": "召唤暮光之翼",
     "status": "TranslationComplete",
     "form_id": "050617ED|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -26389,7 +26389,7 @@
   },
   {
     "original": "Scroll of Conjure Winged Twilight",
-    "string": "召唤曙暮翼魔卷轴",
+    "string": "召唤暮光之翼卷轴",
     "status": "TranslationComplete",
     "form_id": "05070B00|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -35254,7 +35254,7 @@
   },
   {
     "original": "Memorize: Scroll of Conjure Winged Twilight",
-    "string": "记忆：召唤曙暮翼魔卷轴",
+    "string": "记忆：召唤暮光之翼卷轴",
     "status": "TranslationComplete",
     "form_id": "062501A2|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -44407,7 +44407,7 @@
   },
   {
     "original": "Winged Twilight Matriarch",
-    "string": "曙暮翼魔主母",
+    "string": "暮光之翼主母",
     "status": "TranslationComplete",
     "form_id": "050617C8|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -44416,7 +44416,7 @@
   },
   {
     "original": "Winged Twilight",
-    "string": "曙暮翼魔",
+    "string": "暮光之翼",
     "status": "TranslationComplete",
     "form_id": "05070AF7|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -44668,7 +44668,7 @@
   },
   {
     "original": "Potent Winged Twilight",
-    "string": "强力曙暮翼魔",
+    "string": "强力暮光之翼",
     "status": "TranslationComplete",
     "form_id": "06217BC8|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -44704,7 +44704,7 @@
   },
   {
     "original": "Potent Winged Twilight",
-    "string": "强力曙暮翼魔",
+    "string": "强力暮光之翼",
     "status": "TranslationComplete",
     "form_id": "06217BC9|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -45460,7 +45460,7 @@
   },
   {
     "original": "Winged Twilight",
-    "string": "曙暮翼魔",
+    "string": "暮光之翼",
     "status": "TranslationComplete",
     "form_id": "05070AF8|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -45478,7 +45478,7 @@
   },
   {
     "original": "Potent Winged Twilight Matriarch",
-    "string": "强力曙暮翼魔主母",
+    "string": "强力暮光之翼主母",
     "status": "TranslationComplete",
     "form_id": "06217BCA|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
