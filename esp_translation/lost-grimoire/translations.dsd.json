@@ -1207,7 +1207,7 @@
   },
   {
     "original": "For <dur> seconds, the target conjured or reanimated creature deals <mag>x damage.",
-    "string": "在<dur>秒内，目标召唤或复活的生物造成<mag>倍伤害。",
+    "string": "使目标召唤物或复生生物造成的伤害变为原来的 <mag> 倍，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "050EF5AE|LostGrimoire.esp",
     "type": "MGEF DNAM",
