@@ -2845,7 +2845,7 @@
   },
   {
     "original": "Summons a Boneman Archer from the Soul Cairn for <dur> seconds wherever the caster is pointing.",
-    "string": "在施法者指定的位置从灵魂石冢召唤一个骸骨仆从，持续<dur>秒。",
+    "string": "在施法者指定的位置从灵魂石冢召唤一个骸骨仆从弓箭手，持续<dur>秒。",
     "status": "TranslationComplete",
     "form_id": "020045BC|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -3268,7 +3268,7 @@
   },
   {
     "original": "Conjure Wolf Familiar",
-    "string": "召唤恐狼使魔",
+    "string": "召唤狼使魔",
     "status": "TranslationComplete",
     "form_id": "0503E029|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -3277,7 +3277,7 @@
   },
   {
     "original": "Summons a Wolf Familiar for <dur> seconds. While active, your Wolf Familiar boosts your speed by +<mag>%. ",
-    "string": "召唤恐狼使魔，持续<dur>秒。使魔存在期间，你的移动速度+<mag>%。",
+    "string": "召唤狼使魔，持续<dur>秒。使魔存在期间，你的移动速度+<mag>%。",
     "status": "TranslationComplete",
     "form_id": "0503E029|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -4150,7 +4150,7 @@
   },
   {
     "original": "Faithful Wolf Familiar",
-    "string": "忠诚恐狼使魔",
+    "string": "忠诚狼使魔",
     "status": "TranslationComplete",
     "form_id": "0525909B|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -4159,7 +4159,7 @@
   },
   {
     "original": "Summons a Wolf Familiar permanently. While active, your Wolf Familiar boosts your speed by +<mag>%. ",
-    "string": "永久召唤恐狼使魔。使魔存在期间，你的移动速度+<mag>%。",
+    "string": "永久召唤狼使魔。使魔存在期间，你的移动速度+<mag>%。",
     "status": "TranslationComplete",
     "form_id": "0525909B|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -11989,7 +11989,7 @@
   },
   {
     "original": "Conjure Potent Wolf Familiar",
-    "string": "召唤强力恐狼使魔",
+    "string": "召唤强力狼使魔",
     "status": "TranslationComplete",
     "form_id": "06217BCE|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12097,7 +12097,7 @@
   },
   {
     "original": "Faithful Potent Wolf Familiar",
-    "string": "忠诚强力恐狼使魔",
+    "string": "忠诚强力狼使魔",
     "status": "TranslationComplete",
     "form_id": "06217BDA|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -20431,7 +20431,7 @@
   },
   {
     "original": "Wolf Familiar",
-    "string": "恐狼使魔",
+    "string": "狼使魔",
     "status": "TranslationComplete",
     "form_id": "0503E021|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -20611,7 +20611,7 @@
   },
   {
     "original": "Faithful Wolf Familiar",
-    "string": "忠诚恐狼使魔",
+    "string": "忠诚狼使魔",
     "status": "TranslationComplete",
     "form_id": "052590A0|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23626,7 +23626,7 @@
   },
   {
     "original": "Potent Wolf Familiar",
-    "string": "强力恐狼使魔",
+    "string": "强力狼使魔",
     "status": "TranslationComplete",
     "form_id": "06217BE7|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -44641,7 +44641,7 @@
   },
   {
     "original": "Wolf Familiar",
-    "string": "恐狼使魔",
+    "string": "狼使魔",
     "status": "TranslationComplete",
     "form_id": "05038F1C|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -44650,7 +44650,7 @@
   },
   {
     "original": "Wolf Familiar",
-    "string": "恐狼使魔",
+    "string": "狼使魔",
     "status": "TranslationComplete",
     "form_id": "0658A7FB|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -44767,7 +44767,7 @@
   },
   {
     "original": "Faithful Wolf Familiar",
-    "string": "忠诚恐狼使魔",
+    "string": "忠诚狼使魔",
     "status": "TranslationComplete",
     "form_id": "05259092|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -45433,7 +45433,7 @@
   },
   {
     "original": "Faithful Potent Wolf Familiar",
-    "string": "忠诚强力恐狼使魔",
+    "string": "忠诚强力狼使魔",
     "status": "TranslationComplete",
     "form_id": "06217BC5|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
@@ -45442,7 +45442,7 @@
   },
   {
     "original": "Potent Wolf Familiar",
-    "string": "强力恐狼使魔",
+    "string": "强力狼使魔",
     "status": "TranslationComplete",
     "form_id": "06217BC6|PathsOfEmpyrean.esp",
     "type": "NPC_ FULL",
