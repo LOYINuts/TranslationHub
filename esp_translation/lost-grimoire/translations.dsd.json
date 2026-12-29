@@ -3808,7 +3808,7 @@
   },
   {
     "original": "Silence",
-    "string": "沉默术",
+    "string": "沉默",
     "status": "TranslationComplete",
     "form_id": "05305467|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -3826,7 +3826,7 @@
   },
   {
     "original": "Silence",
-    "string": "沉默术",
+    "string": "沉默",
     "status": "TranslationComplete",
     "form_id": "0530546A|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -5725,7 +5725,7 @@
   },
   {
     "original": "Silence",
-    "string": "沉默术",
+    "string": "沉默",
     "status": "TranslationComplete",
     "form_id": "05305477|LostGrimoire.esp",
     "type": "ENCH FULL",
@@ -7543,7 +7543,7 @@
   },
   {
     "original": "Silence",
-    "string": "沉默术",
+    "string": "沉默",
     "status": "TranslationComplete",
     "form_id": "0530546D|LostGrimoire.esp",
     "type": "SPEL FULL",
