@@ -49753,7 +49753,7 @@
   },
   {
     "original": "Lucky Grummite Arrow Token",
-    "string": "幸运格鲁米特箭凭证",
+    "string": "幸运蛙人箭凭证",
     "status": "TranslationComplete",
     "form_id": "0C000836|PoE-ExtendedCutSaintsAndSeducers-Patch.esp",
     "type": "MISC FULL",
@@ -49978,7 +49978,7 @@
   },
   {
     "original": "Lucky Grummite Arrow",
-    "string": "幸运格鲁米特箭",
+    "string": "幸运蛙人箭",
     "status": "TranslationComplete",
     "form_id": "0C000834|PoE-ExtendedCutSaintsAndSeducers-Patch.esp",
     "type": "AMMO FULL",
@@ -50014,7 +50014,7 @@
   },
   {
     "original": "Lucky Grummite Arrow",
-    "string": "幸运格鲁米特箭",
+    "string": "幸运蛙人箭",
     "status": "TranslationComplete",
     "form_id": "0C000835|PoE-ExtendedCutSaintsAndSeducers-Patch.esp",
     "type": "PROJ FULL",
@@ -56278,7 +56278,7 @@
   },
   {
     "original": "Conjure Havocrel",
-    "string": "召唤浩劫魔",
+    "string": "召唤浩劫盲侍",
     "status": "TranslationComplete",
     "form_id": "08000801|PoE-MMHavocrelsandRuinachs.esp",
     "type": "MGEF FULL",
@@ -56287,7 +56287,7 @@
   },
   {
     "original": "Conjure Ruinach Demolisher",
-    "string": "召唤毁灭魔破坏者",
+    "string": "召唤鲁因拉克破坏者",
     "status": "TranslationComplete",
     "form_id": "08000803|PoE-MMHavocrelsandRuinachs.esp",
     "type": "MGEF FULL",
@@ -56296,7 +56296,7 @@
   },
   {
     "original": "Conjure Ruinach Blazemaul",
-    "string": "召唤毁灭魔炽锤者",
+    "string": "召唤鲁因拉克炽锤者",
     "status": "TranslationComplete",
     "form_id": "08000805|PoE-MMHavocrelsandRuinachs.esp",
     "type": "MGEF FULL",
@@ -56305,7 +56305,7 @@
   },
   {
     "original": "Havocrel Hell Orb",
-    "string": "浩劫魔地狱法球",
+    "string": "浩劫盲侍地狱法球",
     "status": "TranslationComplete",
     "form_id": "07000812|PoE-MMHavocrelsandRuinachs.esp",
     "type": "MGEF FULL",
@@ -56314,7 +56314,7 @@
   },
   {
     "original": "Havocrel Hell Orb",
-    "string": "浩劫魔地狱法球",
+    "string": "浩劫盲侍地狱法球",
     "status": "TranslationComplete",
     "form_id": "07000845|PoE-MMHavocrelsandRuinachs.esp",
     "type": "MGEF FULL",
@@ -56323,7 +56323,7 @@
   },
   {
     "original": "Conjure Havocrel",
-    "string": "召唤浩劫魔",
+    "string": "召唤浩劫盲侍",
     "status": "TranslationComplete",
     "form_id": "0700085F|PoE-MMHavocrelsandRuinachs.esp",
     "type": "MGEF FULL",
@@ -56332,7 +56332,7 @@
   },
   {
     "original": "Conjures an Havocrel for <dur> seconds. It can only be used outdoors.",
-    "string": "召唤一只浩劫魔，持续<dur>秒。只能在户外使用。",
+    "string": "召唤一只浩劫盲侍，持续<dur>秒。只能在户外使用。",
     "status": "TranslationComplete",
     "form_id": "0700085F|PoE-MMHavocrelsandRuinachs.esp",
     "type": "MGEF DNAM",
@@ -56350,7 +56350,7 @@
   },
   {
     "original": "Conjure Ruinach Demolisher",
-    "string": "召唤毁灭魔破坏者",
+    "string": "召唤鲁因拉克破坏者",
     "status": "TranslationComplete",
     "form_id": "07000876|PoE-MMHavocrelsandRuinachs.esp",
     "type": "MGEF FULL",
@@ -56359,7 +56359,7 @@
   },
   {
     "original": "Conjures a Ruinach Demolisher for <dur> seconds.",
-    "string": "召唤一只毁灭魔破坏者，持续<dur>秒。",
+    "string": "召唤一只鲁因拉克破坏者，持续<dur>秒。",
     "status": "TranslationComplete",
     "form_id": "07000876|PoE-MMHavocrelsandRuinachs.esp",
     "type": "MGEF DNAM",
@@ -56368,7 +56368,7 @@
   },
   {
     "original": "Conjure Ruinach Blazemaul",
-    "string": "召唤毁灭魔炽锤者",
+    "string": "召唤鲁因拉克炽锤者",
     "status": "TranslationComplete",
     "form_id": "07000879|PoE-MMHavocrelsandRuinachs.esp",
     "type": "MGEF FULL",
@@ -56377,7 +56377,7 @@
   },
   {
     "original": "Conjures a Ruinach Blazemaul for <dur> seconds.",
-    "string": "召唤一只毁灭魔炽锤者，持续<dur>秒。",
+    "string": "召唤一只鲁因拉克炽锤者，持续<dur>秒。",
     "status": "TranslationComplete",
     "form_id": "07000879|PoE-MMHavocrelsandRuinachs.esp",
     "type": "MGEF DNAM",
@@ -56386,7 +56386,7 @@
   },
   {
     "original": "Conjure Havocrel",
-    "string": "召唤浩劫魔",
+    "string": "召唤浩劫盲侍",
     "status": "TranslationComplete",
     "form_id": "0700085E|PoE-MMHavocrelsandRuinachs.esp",
     "type": "SPEL FULL",
@@ -56395,7 +56395,7 @@
   },
   {
     "original": "Conjure Ruinach Demolisher",
-    "string": "召唤毁灭魔破坏者",
+    "string": "召唤鲁因拉克破坏者",
     "status": "TranslationComplete",
     "form_id": "07000877|PoE-MMHavocrelsandRuinachs.esp",
     "type": "SPEL FULL",
@@ -56404,7 +56404,7 @@
   },
   {
     "original": "Conjure Ruinach Blazemaul",
-    "string": "召唤毁灭魔炽锤者",
+    "string": "召唤鲁因拉克炽锤者",
     "status": "TranslationComplete",
     "form_id": "0700087A|PoE-MMHavocrelsandRuinachs.esp",
     "type": "SPEL FULL",
@@ -56413,7 +56413,7 @@
   },
   {
     "original": "Havocrel",
-    "string": "浩劫魔",
+    "string": "浩劫盲侍",
     "status": "TranslationComplete",
     "form_id": "07000804|PoE-MMHavocrelsandRuinachs.esp",
     "type": "NPC_ FULL",
@@ -56422,7 +56422,7 @@
   },
   {
     "original": "Ruinach Demolisher",
-    "string": "毁灭魔破坏者",
+    "string": "鲁因拉克破坏者",
     "status": "TranslationComplete",
     "form_id": "07000874|PoE-MMHavocrelsandRuinachs.esp",
     "type": "NPC_ FULL",
@@ -56431,7 +56431,7 @@
   },
   {
     "original": "Ruinach Blazemaul",
-    "string": "毁灭魔炽锤者",
+    "string": "鲁因拉克炽锤者",
     "status": "TranslationComplete",
     "form_id": "07000875|PoE-MMHavocrelsandRuinachs.esp",
     "type": "NPC_ FULL",
@@ -56440,7 +56440,7 @@
   },
   {
     "original": "Potent Havocrel",
-    "string": "强力浩劫魔",
+    "string": "强力浩劫盲侍",
     "status": "TranslationComplete",
     "form_id": "08000800|PoE-MMHavocrelsandRuinachs.esp",
     "type": "NPC_ FULL",
@@ -56449,7 +56449,7 @@
   },
   {
     "original": "Potent Ruinach Demolisher",
-    "string": "强力毁灭魔破坏者",
+    "string": "强力鲁因拉克破坏者",
     "status": "TranslationComplete",
     "form_id": "08000802|PoE-MMHavocrelsandRuinachs.esp",
     "type": "NPC_ FULL",
@@ -56458,7 +56458,7 @@
   },
   {
     "original": "Potent Ruinach Blazemaul",
-    "string": "强力毁灭魔炽锤者",
+    "string": "强力鲁因拉克炽锤者",
     "status": "TranslationComplete",
     "form_id": "08000804|PoE-MMHavocrelsandRuinachs.esp",
     "type": "NPC_ FULL",
@@ -56719,7 +56719,7 @@
   },
   {
     "original": "Summon Dawnwood Indrik",
-    "string": "召唤晨木因德里克",
+    "string": "召唤晨木麟鹿",
     "status": "TranslationComplete",
     "form_id": "05029085|PoE-MMIndrik.esp",
     "type": "MGEF FULL",
@@ -56728,7 +56728,7 @@
   },
   {
     "original": "Summons a Dawnwood Indrik for <dur> seconds wherever the caster is pointing.",
-    "string": "在施法者指定的位置召唤一只晨木因德里克，持续<dur>秒。",
+    "string": "在施法者指定的位置召唤一只晨木麟鹿，持续<dur>秒。",
     "status": "TranslationComplete",
     "form_id": "05029085|PoE-MMIndrik.esp",
     "type": "MGEF DNAM",
@@ -56737,7 +56737,7 @@
   },
   {
     "original": "Summon Dawnwood Indrik",
-    "string": "召唤晨木因德里克",
+    "string": "召唤晨木麟鹿",
     "status": "TranslationComplete",
     "form_id": "08000802|PoE-MMIndrik.esp",
     "type": "MGEF FULL",
@@ -56746,7 +56746,7 @@
   },
   {
     "original": "Summon Dawnwood Indrik",
-    "string": "召唤晨木因德里克",
+    "string": "召唤晨木麟鹿",
     "status": "TranslationComplete",
     "form_id": "05029086|PoE-MMIndrik.esp",
     "type": "SPEL FULL",
@@ -56755,7 +56755,7 @@
   },
   {
     "original": "Indrik",
-    "string": "因德里克",
+    "string": "麟鹿",
     "status": "TranslationComplete",
     "form_id": "050332DF|PoE-MMIndrik.esp",
     "type": "NPC_ FULL",
@@ -56764,7 +56764,7 @@
   },
   {
     "original": "Potent Indrik",
-    "string": "强力因德里克",
+    "string": "强力麟鹿",
     "status": "TranslationComplete",
     "form_id": "08000801|PoE-MMIndrik.esp",
     "type": "NPC_ FULL",
@@ -57889,7 +57889,7 @@
   },
   {
     "original": "Lucky An-Xileel Arrow Token",
-    "string": "幸运安西利尔箭凭证",
+    "string": "幸运安-兹利尔箭凭证",
     "status": "TranslationComplete",
     "form_id": "08000810|PoE-Miasma-Patch.esp",
     "type": "MISC FULL",
@@ -57898,7 +57898,7 @@
   },
   {
     "original": "An-Xileel Shortbow",
-    "string": "安西利尔短弓",
+    "string": "安-兹利尔短弓",
     "status": "TranslationComplete",
     "form_id": "05201809|PoE-Miasma-Patch.esp",
     "type": "WEAP FULL",
@@ -57907,7 +57907,7 @@
   },
   {
     "original": "An-Xileel Longbow",
-    "string": "安西利尔长弓",
+    "string": "安-兹利尔长弓",
     "status": "TranslationComplete",
     "form_id": "08000800|PoE-Miasma-Patch.esp",
     "type": "WEAP FULL",
@@ -57916,7 +57916,7 @@
   },
   {
     "original": "Masterwork An-Xileel Longbow",
-    "string": "大师级安西利尔长弓",
+    "string": "大师级安-兹利尔长弓",
     "status": "TranslationComplete",
     "form_id": "08000805|PoE-Miasma-Patch.esp",
     "type": "WEAP FULL",
@@ -57925,7 +57925,7 @@
   },
   {
     "original": "Masterwork An-Xileel Shortbow",
-    "string": "大师级安西利尔短弓",
+    "string": "大师级安-兹利尔短弓",
     "status": "TranslationComplete",
     "form_id": "0800080A|PoE-Miasma-Patch.esp",
     "type": "WEAP FULL",
@@ -57934,7 +57934,7 @@
   },
   {
     "original": "Lucky An-Xileel Arrow",
-    "string": "幸运安西利尔箭",
+    "string": "幸运安-兹利尔箭",
     "status": "TranslationComplete",
     "form_id": "0800080E|PoE-Miasma-Patch.esp",
     "type": "AMMO FULL",
@@ -57943,7 +57943,7 @@
   },
   {
     "original": "Lucky An-Xileel Arrow",
-    "string": "幸运安西利尔箭",
+    "string": "幸运安-兹利尔箭",
     "status": "TranslationComplete",
     "form_id": "0800080F|PoE-Miasma-Patch.esp",
     "type": "PROJ FULL",
