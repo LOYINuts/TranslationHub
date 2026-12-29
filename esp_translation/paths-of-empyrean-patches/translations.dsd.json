@@ -14149,7 +14149,7 @@
   },
   {
     "original": "Slow Time Effect",
-    "string": "减缓时间效果",
+    "string": "延缓时间效果",
     "status": "TranslationComplete",
     "form_id": "0529CF54|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -16804,7 +16804,7 @@
   },
   {
     "original": "Slow Time Effect",
-    "string": "减缓时间效果",
+    "string": "延缓时间效果",
     "status": "TranslationComplete",
     "form_id": "0566F8E4|PoE-ArcanumFixedPatch.esp",
     "type": "MGEF FULL",
@@ -48376,7 +48376,7 @@
   },
   {
     "original": "Portable alchemy labs and cooking pots can be created at the forge and set up at any suitable location in the wild. Create 50% more effective potions in the field using just a mortar and pestle.",
-    "string": "可以在锻造炉制作便携炼金实验室和烹饪锅，并在野外任意合适位置架设。仅使用研钵和研杵即可在野外制作效果提高 50% 的药水。",
+    "string": "可以在锻造炉制作便携炼金实验室和烹饪器具，并在野外任意合适位置架设。仅使用研钵和研杵即可在野外制作效果提高 50% 的药水。",
     "status": "TranslationComplete",
     "form_id": "06029150|PoE-CACO-Patch.esp",
     "type": "PERK DESC",
