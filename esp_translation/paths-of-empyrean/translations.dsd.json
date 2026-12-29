@@ -2881,7 +2881,7 @@
   },
   {
     "original": "For <dur> seconds, undead in melee range take <15> points sun damage per second.",
-    "string": "在 <dur> 秒内，近战范围内的亡灵每秒受到 <15> 点太阳伤害。",
+    "string": "近战范围内的亡灵每秒受到<15>点太阳伤害，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "02008A5C|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -3403,7 +3403,7 @@
   },
   {
     "original": "Transform into a frostbite spider for <dur> seconds. While transformed, you are resistant to poison, your attacks deal poison damage, and you can spit acid. (Use voice power to revert)",
-    "string": "在 <dur> 秒内变形为霜噬蜘蛛。变形期间，你获得毒素抗性，攻击造成毒素伤害，并能喷吐酸液。（使用能力以恢复原形）",
+    "string": "变成霜噬蜘蛛，持续 <dur> 秒。变形期间获得毒素抗性，攻击附带毒素伤害，并可喷吐酸液。（使用吼声能力恢复原形）",
     "status": "TranslationComplete",
     "form_id": "050993A2|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -3421,7 +3421,7 @@
   },
   {
     "original": "Transform into a chaurus hunter for <dur> seconds.  While transformed, you can spit acid and deliver lethal stings, you are resistant to magic, and your wings allow you to float.  (Use voice power to revert)",
-    "string": "在 <dur> 秒内变形为查鲁斯猎手。变形期间，你可以喷吐酸液并发动致命蜇刺，拥有魔法抗性，翅膀还能让你漂浮。（使用能力以恢复原形）",
+    "string": "变成查鲁斯猎手，持续 <dur> 秒。变形期间可喷吐酸液、施展致命螫击，并获得魔法抗性，双翼还能让你漂浮。（使用吼声能力恢复原形）",
     "status": "TranslationComplete",
     "form_id": "050993A7|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -3880,7 +3880,7 @@
   },
   {
     "original": "For <dur> seconds, opponents in melee range take <8> points of poison damage per second.",
-    "string": "在 <dur> 秒内，近战范围内的对手每秒受到 <8> 点毒素伤害。",
+    "string": "近战范围内的敌人每秒受到 <8> 点毒素伤害，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "051B1D55|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -4321,7 +4321,7 @@
   },
   {
     "original": "For <dur> seconds, you gain <mag>% frost resistance and nearby enemies have their frost resistance reduced by <33>%. ",
-    "string": "在 <dur> 秒内，你获得 <mag>% 寒霜抗性，且附近敌人的寒霜抗性降低 <33>%。 ",
+    "string": "获得<mag>%寒霜抗性，并使附近敌人的寒霜抗性降低<33>%，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "052C876D|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -4339,7 +4339,7 @@
   },
   {
     "original": "For <dur> seconds, you gain <mag>% fire resistance and absorb <30>% of the magicka from hostile fire spells.",
-    "string": "在 <dur> 秒内，你获得 <mag>% 火焰抗性，并吸收敌对火焰法术中 <30>% 的魔力。",
+    "string": "获得<mag>%火焰抗性，并吸收敌对火焰法术<30>%的魔力，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "052CD87E|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -4357,7 +4357,7 @@
   },
   {
     "original": "For <dur> seconds, you gain <mag>% shock resistance and your weapon attacks deal <15> shock damage.\n",
-    "string": "在 <dur> 秒内，你获得 <mag>% 闪电抗性，且武器攻击造成 <15> 点闪电伤害。\n",
+    "string": "获得<mag>%闪电抗性，武器攻击附加<15>点闪电伤害，持续 <dur> 秒。\n",
     "status": "TranslationComplete",
     "form_id": "052D7A88|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -4636,7 +4636,7 @@
   },
   {
     "original": "For <dur> seconds, you gain <mag>% fire resistance and absorb <30>% of the magicka from hostile fire spells.",
-    "string": "在 <dur> 秒内，你获得 <mag>% 火焰抗性，并吸收敌对火焰法术中 <30>% 的魔力。",
+    "string": "获得<mag>%火焰抗性，并吸收敌对火焰法术<30>%的魔力，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "0538E131|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -4654,7 +4654,7 @@
   },
   {
     "original": "For <dur> seconds, you gain <mag>% frost resistance and nearby enemies have their frost resistance reduced by <33>%. ",
-    "string": "在 <dur> 秒内，你获得 <mag>% 寒霜抗性，且附近敌人的寒霜抗性降低 <33>%。 ",
+    "string": "获得<mag>%寒霜抗性，并使附近敌人的寒霜抗性降低<33>%，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "0538E132|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -4672,7 +4672,7 @@
   },
   {
     "original": "For <dur> seconds, you gain <mag>% shock resistance and your weapon attacks deal <15> shock damage.\n",
-    "string": "在 <dur> 秒内，你获得 <mag>% 闪电抗性，且武器攻击造成 <15> 点闪电伤害。\n",
+    "string": "获得<mag>%闪电抗性，武器攻击附加<15>点闪电伤害，持续 <dur> 秒。\n",
     "status": "TranslationComplete",
     "form_id": "0538E135|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -5509,7 +5509,7 @@
   },
   {
     "original": "Protected from all harm for <dur> seconds.",
-    "string": "在 <dur> 秒内免受所有伤害。",
+    "string": "免受一切伤害，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "060008D8|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -5536,7 +5536,7 @@
   },
   {
     "original": "Armor rating is reduced by <mag>points for <dur> seconds.",
-    "string": "在 <dur> 秒内护甲值降低 <mag>点。",
+    "string": "护甲降低<mag>点，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "060008E3|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -5554,7 +5554,7 @@
   },
   {
     "original": "Magic resistance is reduced by <mag>% for <dur> seconds.",
-    "string": "在 <dur> 秒内魔法抗性降低 <mag>%。",
+    "string": "魔法抗性降低<mag>%，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "060008E4|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -5653,7 +5653,7 @@
   },
   {
     "original": "All skills are reduced by <mag> points for <dur> seconds. ",
-    "string": "在 <dur> 秒内所有技能降低 <mag> 点。 ",
+    "string": "全部技能降低<mag>点，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "060008ED|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -8101,7 +8101,7 @@
   },
   {
     "original": "and lowers armor by <mag> points for <dur> seconds.",
-    "string": "并在 <dur> 秒内使护甲降低 <mag> 点。",
+    "string": "并使护甲降低 <mag> 点，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "0600FB7C|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -9658,7 +9658,7 @@
   },
   {
     "original": "For <dur> seconds, opponents in melee range take <8> points fire damage per second. Targets on fire take extra damage.",
-    "string": "在 <dur> 秒内，近战范围内的敌人每秒受到 <8> 点火焰伤害。着火的目标会受到额外伤害。",
+    "string": "近战范围内敌人每秒受到<8>点火焰伤害，持续 <dur> 秒。着火的目标受到额外伤害。",
     "status": "TranslationComplete",
     "form_id": "0607FCD4|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -10450,7 +10450,7 @@
   },
   {
     "original": "A layer of ice adds +<mag> armor rating for <dur> seconds.",
-    "string": "一层寒冰在 <dur> 秒内提供 +<mag> 点护甲值。",
+    "string": "冰层提供 +<mag> 护甲，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "060E51EF|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -10495,7 +10495,7 @@
   },
   {
     "original": "Deal <20>% more damage with weapons and fists for <dur> seconds.",
-    "string": "在 <dur> 秒内，武器和拳头伤害提高 <20>%。",
+    "string": "武器和徒手伤害提高 <20>%，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "060E51F4|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -15337,7 +15337,7 @@
   },
   {
     "original": "Movement speed is reduced by <mag>% and weapon speed by <1>% for <dur> seconds.",
-    "string": "在 <dur> 秒内移动速度降低 <mag>%，武器速度降低 <1>%。",
+    "string": "移动速度降低<mag>%，武器攻击速度降低<1>%，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "064C4DF3|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -15391,7 +15391,7 @@
   },
   {
     "original": "<mag>% weaker to magic for <dur> seconds.",
-    "string": "在 <dur> 秒内对魔法的抗性降低 <mag>%。",
+    "string": "受到的魔法伤害提高 <mag>%，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "064C4DFB|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -15643,7 +15643,7 @@
   },
   {
     "original": "Attack <3>% faster and regenerate Health <mag>% faster for <dur> seconds.",
-    "string": "在 <dur> 秒内，攻击速度提高 <3>%，生命恢复速度提高 <mag>%。",
+    "string": "攻击速度提高<3>%，生命恢复速度提高<mag>%，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "064E343F|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -17695,7 +17695,7 @@
   },
   {
     "original": "For <dur> seconds, random friendly Atronachs, Daedra, and Familiars will periodically come through the portal to aid you. ",
-    "string": "在 <dur> 秒内，随机的友方侍灵、迪德拉和使魔会周期性地穿过传送门来协助你。 ",
+    "string": "随机的友方侍灵、迪德拉和使魔会定期穿过传送门前来相助，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "06552BDB|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -18064,7 +18064,7 @@
   },
   {
     "original": "Movement speed is reduced by <mag>% and weapon speed by <1>% for <dur> seconds.",
-    "string": "在 <dur> 秒内移动速度降低 <mag>%，武器速度降低 <1>%。",
+    "string": "移动速度降低<mag>%，武器攻击速度降低<1>%，持续 <dur> 秒。",
     "status": "TranslationComplete",
     "form_id": "065AE1BC|PathsOfEmpyrean.esp",
     "type": "MGEF DNAM",
@@ -52543,7 +52543,7 @@
   },
   {
     "original": "You have a 20% chance of creating a duplicate potion or poison when crafting.",
-    "string": "制作时有 20% 几率额外生成一瓶相同的药水或毒药。",
+    "string": "制作药水或毒药时，有 20% 几率额外产出一瓶。",
     "status": "TranslationComplete",
     "form_id": "0600FBA6|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -53605,7 +53605,7 @@
   },
   {
     "original": "Striking with a melee weapon or fists no longer makes any sound.\n",
-    "string": "使用近战武器或拳头攻击时不再发出任何声音。\n",
+    "string": "近战武器和徒手攻击不再发出声音。\n",
     "status": "TranslationComplete",
     "form_id": "060B71CD|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -59104,7 +59104,7 @@
   },
   {
     "original": "Path of Sorcery: All perk points refunded, ready for respecing!",
-    "string": "秘术之路：所有专长点数已退还，准备重置……",
+    "string": "秘术之路：所有专长点数已退还，可以重新分配！",
     "status": "TranslationComplete",
     "form_id": "06000C55|PathsOfEmpyrean.esp",
     "type": "MESG DESC",
@@ -74314,7 +74314,7 @@
   },
   {
     "original": "Summons a Skeleton Champion that gains +<10>% attack damage for each nearby enemy (up to <5>) for <dur> seconds.",
-    "string": "召唤一个骷髅勇士，周围每有一个敌人，增加<10>%攻击伤害(最多<5>次)，持续<dur>秒。",
+    "string": "召唤一名骷髅勇士，持续 <dur> 秒。附近每有一个敌人，它的攻击伤害就提高 <10>%，最多叠加 <5> 次。",
     "status": "TranslationComplete",
     "form_id": "0500082E|PoE-CCNecroGrimoire-Patch.esp",
     "type": "MGEF DNAM",
@@ -74539,7 +74539,7 @@
   },
   {
     "original": "Summons a Skeleton Champion that gains +<10>% attack damage for each nearby enemy (up to <5>) for <dur> seconds.",
-    "string": "召唤一个骷髅勇士，周围每有一个敌人，增加<10>%攻击伤害(最多<5>次)，持续<dur>秒。",
+    "string": "召唤一名骷髅勇士，持续 <dur> 秒。附近每有一个敌人，它的攻击伤害就提高 <10>%，最多叠加 <5> 次。",
     "status": "TranslationComplete",
     "form_id": "08000004|PoE-CCNecroGrimoire-Patch.esp",
     "type": "MGEF DNAM",
