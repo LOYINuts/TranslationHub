@@ -2008,7 +2008,7 @@
   },
   {
     "original": "Calm - Master of the Mind",
-    "string": "安抚术：思维大师",
+    "string": "安抚术-思维大师",
     "status": "TranslationComplete",
     "form_id": "0009E0BB|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -2017,7 +2017,7 @@
   },
   {
     "original": "Pacify - Master of the Mind",
-    "string": "平息术：思维大师",
+    "string": "平息术-思维大师",
     "status": "TranslationComplete",
     "form_id": "0009E0BC|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -2026,7 +2026,7 @@
   },
   {
     "original": "Harmony - Master of the Mind",
-    "string": "和睦术：思维大师",
+    "string": "和睦术-思维大师",
     "status": "TranslationComplete",
     "form_id": "0009E0BD|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -2341,7 +2341,7 @@
   },
   {
     "original": "Slow Time Effect",
-    "string": "减缓时间效果",
+    "string": "延缓时间效果",
     "status": "TranslationComplete",
     "form_id": "000D8C32|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -5356,7 +5356,7 @@
   },
   {
     "original": "Terror - Paralysis",
-    "string": "惊恐：麻痹",
+    "string": "惊恐-麻痹",
     "status": "TranslationComplete",
     "form_id": "060008C4|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -5500,7 +5500,7 @@
   },
   {
     "original": "Bastion - Shield",
-    "string": "壁垒：护盾",
+    "string": "壁垒-护盾",
     "status": "TranslationComplete",
     "form_id": "060008D8|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -6193,7 +6193,7 @@
   },
   {
     "original": "Mercy Restore Health - Level 1",
-    "string": "仁慈治疗：等级1",
+    "string": "仁慈治疗-等级1",
     "status": "TranslationComplete",
     "form_id": "0600093D|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -6922,7 +6922,7 @@
   },
   {
     "original": "Rally Secondary - Master of the Mind",
-    "string": "次级重振术：思维大师",
+    "string": "次级重振术-思维大师",
     "status": "TranslationComplete",
     "form_id": "06000978|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -6940,7 +6940,7 @@
   },
   {
     "original": "Rally Secondary - Master of the Mind",
-    "string": "次级重振术：思维大师",
+    "string": "次级重振术-思维大师",
     "status": "TranslationComplete",
     "form_id": "0600097A|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -7138,7 +7138,7 @@
   },
   {
     "original": "Atromancy - Fire",
-    "string": "侍灵先知：火焰",
+    "string": "侍灵先知-火焰",
     "status": "TranslationComplete",
     "form_id": "0600098D|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -7156,7 +7156,7 @@
   },
   {
     "original": "Atromancy - Frost",
-    "string": "侍灵先知：寒霜",
+    "string": "侍灵先知-寒霜",
     "status": "TranslationComplete",
     "form_id": "0600098E|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -7174,7 +7174,7 @@
   },
   {
     "original": "Atromancy - Shock",
-    "string": "侍灵先知：闪电",
+    "string": "侍灵先知-闪电",
     "status": "TranslationComplete",
     "form_id": "0600098F|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -8074,7 +8074,7 @@
   },
   {
     "original": "Ash Hopper Venom - Slow",
-    "string": "灰烬跳虫毒液：减速",
+    "string": "灰烬跳虫毒液-减速",
     "status": "TranslationComplete",
     "form_id": "0600FB7A|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -8200,7 +8200,7 @@
   },
   {
     "original": "Disguise - Dawnguard",
-    "string": "伪装：黎明守卫",
+    "string": "伪装-黎明守卫",
     "status": "TranslationComplete",
     "form_id": "06024561|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -8218,7 +8218,7 @@
   },
   {
     "original": "Disguise - Draugr",
-    "string": "伪装：尸鬼",
+    "string": "伪装-尸鬼",
     "status": "TranslationComplete",
     "form_id": "0602456F|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -8254,7 +8254,7 @@
   },
   {
     "original": "Disguise - Falmer",
-    "string": "伪装：伐莫",
+    "string": "伪装-伐莫",
     "status": "TranslationComplete",
     "form_id": "06024575|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -8272,7 +8272,7 @@
   },
   {
     "original": "Disguise - Vampire",
-    "string": "伪装：吸血鬼",
+    "string": "伪装-吸血鬼",
     "status": "TranslationComplete",
     "form_id": "06024576|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -9055,7 +9055,7 @@
   },
   {
     "original": "Disguise - Bandit",
-    "string": "伪装：强盗",
+    "string": "伪装-强盗",
     "status": "TranslationComplete",
     "form_id": "06060E75|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -9091,7 +9091,7 @@
   },
   {
     "original": "Disguise - Forsworn",
-    "string": "伪装：弃誓者",
+    "string": "伪装-弃誓者",
     "status": "TranslationComplete",
     "form_id": "06060E87|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -9109,7 +9109,7 @@
   },
   {
     "original": "Disguise - Necromancer",
-    "string": "伪装：死灵法师",
+    "string": "伪装-死灵法师",
     "status": "TranslationComplete",
     "form_id": "06060E8E|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -9127,7 +9127,7 @@
   },
   {
     "original": "Disguise - Stormcloak",
-    "string": "伪装：风暴斗篷",
+    "string": "伪装-风暴斗篷",
     "status": "TranslationComplete",
     "form_id": "06060E95|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -9163,7 +9163,7 @@
   },
   {
     "original": "Disguise - Thalmor",
-    "string": "伪装：梭默",
+    "string": "伪装-梭默",
     "status": "TranslationComplete",
     "form_id": "06060EA1|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -9181,7 +9181,7 @@
   },
   {
     "original": "Disguise - Cultist",
-    "string": "伪装：教徒",
+    "string": "伪装-教徒",
     "status": "TranslationComplete",
     "form_id": "06060EA7|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -9478,7 +9478,7 @@
   },
   {
     "original": "War Song Cloak - Flute",
-    "string": "战歌斗篷：长笛",
+    "string": "战歌斗篷-长笛",
     "status": "TranslationComplete",
     "form_id": "06075320|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -9487,7 +9487,7 @@
   },
   {
     "original": "War Song Cloak - Drum",
-    "string": "战歌斗篷：鼓",
+    "string": "战歌斗篷-鼓",
     "status": "TranslationComplete",
     "form_id": "06075329|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -9496,7 +9496,7 @@
   },
   {
     "original": "War Song Cloak - Lute",
-    "string": "战歌斗篷：鲁特琴",
+    "string": "战歌斗篷-鲁特琴",
     "status": "TranslationComplete",
     "form_id": "0607532A|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -9901,7 +9901,7 @@
   },
   {
     "original": "Mercy Restore Health - Level 2",
-    "string": "仁慈治疗：等级2",
+    "string": "仁慈治疗-等级2",
     "status": "TranslationComplete",
     "form_id": "060A8589|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -9937,7 +9937,7 @@
   },
   {
     "original": "SNEAK - Reaper Monitor",
-    "string": "潜行：收割者监测",
+    "string": "潜行-收割者监测",
     "status": "TranslationComplete",
     "form_id": "060ACF90|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -10864,7 +10864,7 @@
   },
   {
     "original": "Dipper's Eye - Toggle Glow",
-    "string": "扒手之眼：切换发光",
+    "string": "扒手之眼-切换发光",
     "status": "TranslationComplete",
     "form_id": "0616D9C9|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -11107,7 +11107,7 @@
   },
   {
     "original": "Barbed Wire - Wpn Swing",
-    "string": "带刺铁丝：武器挥击",
+    "string": "带刺铁丝-武器挥击",
     "status": "TranslationComplete",
     "form_id": "061A5549|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -11143,7 +11143,7 @@
   },
   {
     "original": "Fists of Steel - Monitor Armor",
-    "string": "钢铁之拳：护甲监测",
+    "string": "钢铁之拳-护甲监测",
     "status": "TranslationComplete",
     "form_id": "061A81D6|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -12475,7 +12475,7 @@
   },
   {
     "original": "Dust to Dust - Monster Exp",
-    "string": "尘归尘：怪物爆炸",
+    "string": "尘归尘-怪物爆炸",
     "status": "TranslationComplete",
     "form_id": "0629C3C5|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -13510,7 +13510,7 @@
   },
   {
     "original": "Resist Damage",
-    "string": "伤害抵抗",
+    "string": "伤害抗性",
     "status": "TranslationComplete",
     "form_id": "06343A3E|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -14914,7 +14914,7 @@
   },
   {
     "original": "Slow Time Effect",
-    "string": "减缓时间效果",
+    "string": "延缓时间效果",
     "status": "TranslationComplete",
     "form_id": "06450587|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -14968,7 +14968,7 @@
   },
   {
     "original": "Berserker - Check for Kill",
-    "string": "狂战士：击杀检测",
+    "string": "狂战士-击杀检测",
     "status": "TranslationComplete",
     "form_id": "0645569C|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -15571,7 +15571,7 @@
   },
   {
     "original": "Silence",
-    "string": "沉默",
+    "string": "沉默术",
     "status": "TranslationComplete",
     "form_id": "064DE332|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -16219,7 +16219,7 @@
   },
   {
     "original": "Dust to Dust - Monster Exp",
-    "string": "尘归尘：怪物爆炸",
+    "string": "尘归尘-怪物爆炸",
     "status": "TranslationComplete",
     "form_id": "064F7896|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -16237,7 +16237,7 @@
   },
   {
     "original": "Dust to Dust - Monster Ash",
-    "string": "尘归尘：怪物灰烬",
+    "string": "尘归尘-怪物灰烬",
     "status": "TranslationComplete",
     "form_id": "064F789B|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -16858,7 +16858,7 @@
   },
   {
     "original": "Dust to Dust - Monster Ash",
-    "string": "尘归尘：怪物灰烬",
+    "string": "尘归尘-怪物灰烬",
     "status": "TranslationComplete",
     "form_id": "064F78FE|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -16867,7 +16867,7 @@
   },
   {
     "original": "Dust to Dust - Monster Ash",
-    "string": "尘归尘：怪物灰烬",
+    "string": "尘归尘-怪物灰烬",
     "status": "TranslationComplete",
     "form_id": "064F78FF|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -16876,7 +16876,7 @@
   },
   {
     "original": "Dust to Dust - Monster Ash",
-    "string": "尘归尘：怪物灰烬",
+    "string": "尘归尘-怪物灰烬",
     "status": "TranslationComplete",
     "form_id": "064F7900|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -16885,7 +16885,7 @@
   },
   {
     "original": "Dust to Dust - Monster Ash",
-    "string": "尘归尘：怪物灰烬",
+    "string": "尘归尘-怪物灰烬",
     "status": "TranslationComplete",
     "form_id": "064F7901|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -16894,7 +16894,7 @@
   },
   {
     "original": "Dust to Dust - Monster Ash",
-    "string": "尘归尘：怪物灰烬",
+    "string": "尘归尘-怪物灰烬",
     "status": "TranslationComplete",
     "form_id": "064F7902|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -16903,7 +16903,7 @@
   },
   {
     "original": "Dust to Dust - Monster Ash",
-    "string": "尘归尘：怪物灰烬",
+    "string": "尘归尘-怪物灰烬",
     "status": "TranslationComplete",
     "form_id": "064F7903|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -16912,7 +16912,7 @@
   },
   {
     "original": "Dust to Dust - Monster Exp",
-    "string": "尘归尘：怪物爆炸",
+    "string": "尘归尘-怪物爆炸",
     "status": "TranslationComplete",
     "form_id": "064F7904|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -16921,7 +16921,7 @@
   },
   {
     "original": "Dust to Dust - Monster Exp",
-    "string": "尘归尘：怪物爆炸",
+    "string": "尘归尘-怪物爆炸",
     "status": "TranslationComplete",
     "form_id": "064F7905|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -16930,7 +16930,7 @@
   },
   {
     "original": "Dust to Dust - Monster Exp",
-    "string": "尘归尘：怪物爆炸",
+    "string": "尘归尘-怪物爆炸",
     "status": "TranslationComplete",
     "form_id": "064F7906|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -16939,7 +16939,7 @@
   },
   {
     "original": "Dust to Dust - Monster Exp",
-    "string": "尘归尘：怪物爆炸",
+    "string": "尘归尘-怪物爆炸",
     "status": "TranslationComplete",
     "form_id": "064F7907|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -16948,7 +16948,7 @@
   },
   {
     "original": "Dust to Dust - Monster Exp",
-    "string": "尘归尘：怪物爆炸",
+    "string": "尘归尘-怪物爆炸",
     "status": "TranslationComplete",
     "form_id": "064F7908|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -16957,7 +16957,7 @@
   },
   {
     "original": "Dust to Dust - Monster Exp",
-    "string": "尘归尘：怪物爆炸",
+    "string": "尘归尘-怪物爆炸",
     "status": "TranslationComplete",
     "form_id": "064F7909|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -17020,7 +17020,7 @@
   },
   {
     "original": "Dust to Dust - Monster Ash",
-    "string": "尘归尘：怪物灰烬",
+    "string": "尘归尘-怪物灰烬",
     "status": "TranslationComplete",
     "form_id": "06506C19|PathsOfEmpyrean.esp",
     "type": "MGEF FULL",
@@ -20089,7 +20089,7 @@
   },
   {
     "original": "Silence",
-    "string": "沉默",
+    "string": "沉默术",
     "status": "TranslationComplete",
     "form_id": "00105F25|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -22240,7 +22240,7 @@
   },
   {
     "original": "War Song - Flute",
-    "string": "战歌：长笛",
+    "string": "战歌-长笛",
     "status": "TranslationComplete",
     "form_id": "0607531F|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -22258,7 +22258,7 @@
   },
   {
     "original": "War Song - Drum",
-    "string": "战歌：鼓",
+    "string": "战歌-鼓",
     "status": "TranslationComplete",
     "form_id": "06075325|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -22267,7 +22267,7 @@
   },
   {
     "original": "War Song - Lute",
-    "string": "战歌：鲁特琴",
+    "string": "战歌-鲁特琴",
     "status": "TranslationComplete",
     "form_id": "06075327|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -22735,7 +22735,7 @@
   },
   {
     "original": "Ambush FX - Fire Rune",
-    "string": "伏击特效：火焰符文",
+    "string": "伏击特效-火焰符文",
     "status": "TranslationComplete",
     "form_id": "060E00B8|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -22744,7 +22744,7 @@
   },
   {
     "original": "Ambush FX - Frost Rune",
-    "string": "伏击特效：寒霜符文",
+    "string": "伏击特效-寒霜符文",
     "status": "TranslationComplete",
     "form_id": "060E00D8|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -22753,7 +22753,7 @@
   },
   {
     "original": "Ambush FX - Shock Rune",
-    "string": "伏击特效：闪电符文",
+    "string": "伏击特效-闪电符文",
     "status": "TranslationComplete",
     "form_id": "060E00DA|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -22762,7 +22762,7 @@
   },
   {
     "original": "Ambush FX - Ash Rune",
-    "string": "伏击特效：灰烬符文",
+    "string": "伏击特效-灰烬符文",
     "status": "TranslationComplete",
     "form_id": "060E00DC|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -22771,7 +22771,7 @@
   },
   {
     "original": "Ambush FX - Frenzy Rune",
-    "string": "伏击特效：狂乱符文",
+    "string": "伏击特效-狂乱符文",
     "status": "TranslationComplete",
     "form_id": "060E00DE|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -22780,7 +22780,7 @@
   },
   {
     "original": "Ambush FX - Poison Rune",
-    "string": "伏击特效：剧毒符文",
+    "string": "伏击特效-剧毒符文",
     "status": "TranslationComplete",
     "form_id": "060E00E0|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23284,7 +23284,7 @@
   },
   {
     "original": "Fists of Steel - Monitor Armor",
-    "string": "钢铁之拳：护甲监测",
+    "string": "钢铁之拳-护甲监测",
     "status": "TranslationComplete",
     "form_id": "061A81D7|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23572,7 +23572,7 @@
   },
   {
     "original": "Ambush FX - Holy Rune",
-    "string": "伏击特效：神圣符文",
+    "string": "伏击特效-神圣符文",
     "status": "TranslationComplete",
     "form_id": "06217BBA|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23581,7 +23581,7 @@
   },
   {
     "original": "Ambush FX - Kinetic Rune",
-    "string": "伏击特效：动能符文",
+    "string": "伏击特效-动能符文",
     "status": "TranslationComplete",
     "form_id": "06217BBB|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23869,7 +23869,7 @@
   },
   {
     "original": "Wild Shape - Sabrecat",
-    "string": "野性形态：剑齿虎",
+    "string": "野性形态-剑齿虎",
     "status": "TranslationComplete",
     "form_id": "06339807|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23887,7 +23887,7 @@
   },
   {
     "original": "Wild Shape - Horse",
-    "string": "野性形态：马",
+    "string": "野性形态-马",
     "status": "TranslationComplete",
     "form_id": "0633981E|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23896,7 +23896,7 @@
   },
   {
     "original": "Wild Shape - Bristleback",
-    "string": "野性形态：鬃背兽",
+    "string": "野性形态-鬃背兽",
     "status": "TranslationComplete",
     "form_id": "0633982A|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23905,7 +23905,7 @@
   },
   {
     "original": "Wild Shape - Snow Bear",
-    "string": "野性形态：雪熊",
+    "string": "野性形态-雪熊",
     "status": "TranslationComplete",
     "form_id": "0633982B|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -23941,7 +23941,7 @@
   },
   {
     "original": "Wild Shape - Fox",
-    "string": "野性形态：狐狸",
+    "string": "野性形态-狐狸",
     "status": "TranslationComplete",
     "form_id": "06343A4E|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -25237,7 +25237,7 @@
   },
   {
     "original": "Hero of Ages - Cooldown",
-    "string": "万世英雄：冷却",
+    "string": "万世英雄-冷却",
     "status": "TranslationComplete",
     "form_id": "0645058C|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -25246,7 +25246,7 @@
   },
   {
     "original": "Hero of Ages - Hit Counter",
-    "string": "万世英雄：命中计数",
+    "string": "万世英雄-命中计数",
     "status": "TranslationComplete",
     "form_id": "06450591|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -25273,7 +25273,7 @@
   },
   {
     "original": "Berserker - Check for Kill",
-    "string": "狂战士：击杀检测",
+    "string": "狂战士-击杀检测",
     "status": "TranslationComplete",
     "form_id": "0645569E|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -25633,7 +25633,7 @@
   },
   {
     "original": "Oblivion Walker - Portal",
-    "string": "湮灭行者：传送门",
+    "string": "湮灭行者-传送门",
     "status": "TranslationComplete",
     "form_id": "06552BDC|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -25723,7 +25723,7 @@
   },
   {
     "original": "Blackjack - Power Attack",
-    "string": "闷棍：重击",
+    "string": "闷棍-重击",
     "status": "TranslationComplete",
     "form_id": "065AE1C0|PathsOfEmpyrean.esp",
     "type": "SPEL FULL",
@@ -25993,7 +25993,7 @@
   },
   {
     "original": "Scroll of Ebonyflesh",
-    "string": "黑檀躯卷轴",
+    "string": "黑檀躯术卷轴",
     "status": "TranslationComplete",
     "form_id": "000A449E|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -26335,7 +26335,7 @@
   },
   {
     "original": "Scroll of Dragonhide",
-    "string": "龙肤卷轴",
+    "string": "龙肤术卷轴",
     "status": "TranslationComplete",
     "form_id": "000E0CD6|PathsOfEmpyrean.esp",
     "type": "SCRL FULL",
@@ -34588,7 +34588,7 @@
   },
   {
     "original": "Sabotage Device - Magnetic Coil",
-    "string": "破坏装置：磁力线圈",
+    "string": "破坏装置-磁力线圈",
     "status": "TranslationComplete",
     "form_id": "06172AD2|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -34777,7 +34777,7 @@
   },
   {
     "original": "Sabotage Device - Grounding Wire",
-    "string": "破坏装置：接地导线",
+    "string": "破坏装置-接地导线",
     "status": "TranslationComplete",
     "form_id": "061A0440|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -34795,7 +34795,7 @@
   },
   {
     "original": "Sabotage Device - Flammable Oil",
-    "string": "破坏装置：易燃油",
+    "string": "破坏装置-易燃油",
     "status": "TranslationComplete",
     "form_id": "061A5545|PathsOfEmpyrean.esp",
     "type": "MISC FULL",
@@ -45919,7 +45919,7 @@
   },
   {
     "original": "Chaurus Venom - Concentrated",
-    "string": "查鲁斯毒液：浓缩",
+    "string": "查鲁斯毒液-浓缩",
     "status": "TranslationComplete",
     "form_id": "0600FB83|PathsOfEmpyrean.esp",
     "type": "ALCH FULL",
@@ -45928,7 +45928,7 @@
   },
   {
     "original": "Netch Venom - Concentrated",
-    "string": "气母毒液：浓缩",
+    "string": "气母毒液-浓缩",
     "status": "TranslationComplete",
     "form_id": "0600FB85|PathsOfEmpyrean.esp",
     "type": "ALCH FULL",
@@ -46054,7 +46054,7 @@
   },
   {
     "original": "Frostbite Venom - Concentrated",
-    "string": "霜噬毒液：浓缩",
+    "string": "霜噬毒液-浓缩",
     "status": "TranslationComplete",
     "form_id": "0600FB81|PathsOfEmpyrean.esp",
     "type": "ALCH FULL",
@@ -46063,7 +46063,7 @@
   },
   {
     "original": "Ash Hopper Venom - Concentrated",
-    "string": "灰烬跳虫毒液：浓缩",
+    "string": "灰烬跳虫毒液-浓缩",
     "status": "TranslationComplete",
     "form_id": "0600FB87|PathsOfEmpyrean.esp",
     "type": "ALCH FULL",
@@ -46072,7 +46072,7 @@
   },
   {
     "original": "Frostbite Venom - Potent",
-    "string": "霜噬毒液：强效",
+    "string": "霜噬毒液-强效",
     "status": "TranslationComplete",
     "form_id": "0600FB89|PathsOfEmpyrean.esp",
     "type": "ALCH FULL",
@@ -46081,7 +46081,7 @@
   },
   {
     "original": "Chaurus Venom - Potent",
-    "string": "查鲁斯毒液：强效",
+    "string": "查鲁斯毒液-强效",
     "status": "TranslationComplete",
     "form_id": "0600FB8B|PathsOfEmpyrean.esp",
     "type": "ALCH FULL",
@@ -46090,7 +46090,7 @@
   },
   {
     "original": "Netch Venom - Potent",
-    "string": "气母毒液：强效",
+    "string": "气母毒液-强效",
     "status": "TranslationComplete",
     "form_id": "0600FB8D|PathsOfEmpyrean.esp",
     "type": "ALCH FULL",
@@ -46099,7 +46099,7 @@
   },
   {
     "original": "Ash Hopper Venom - Potent",
-    "string": "灰烬跳虫毒液：强效",
+    "string": "灰烬跳虫毒液-强效",
     "status": "TranslationComplete",
     "form_id": "0600FB8F|PathsOfEmpyrean.esp",
     "type": "ALCH FULL",
@@ -49321,7 +49321,7 @@
   },
   {
     "original": "Can create Steel and Bonemold armor and weapons at forges, and improve them twice as much. Fur, Hide, Leather, and Iron armor and weapons can be improved twice as much.",
-    "string": "可以在锻炉制作钢质和骨模护甲与武器，并将其强化效果翻倍。毛皮、兽皮、皮革和铁质护甲与武器也可强化效果翻倍。",
+    "string": "可以在锻造炉制作钢质和骨模护甲与武器，并将其强化效果翻倍。毛皮、兽皮、皮革和铁质护甲与武器也可强化效果翻倍。",
     "status": "TranslationComplete",
     "form_id": "000CB40D|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -49339,7 +49339,7 @@
   },
   {
     "original": "Can create Elven armor and weapons at forges, and improve them twice as much.",
-    "string": "可以在锻炉制造精灵护甲和武器，强化效果加倍。",
+    "string": "可以在锻造炉制造精灵护甲和武器，强化效果加倍。",
     "status": "TranslationComplete",
     "form_id": "000CB40F|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -49357,7 +49357,7 @@
   },
   {
     "original": "Can create Scaled and Plate armor at forges, and improve them twice as much.",
-    "string": "可以在锻炉制造钢鳞、钢板类的护甲，强化效果加倍。",
+    "string": "可以在锻造炉制造钢鳞、钢板类的护甲，强化效果加倍。",
     "status": "TranslationComplete",
     "form_id": "000CB414|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -49609,7 +49609,7 @@
   },
   {
     "original": "Silently harm enemies by placing poisons in their pockets. Special sabotage devices can be crafted at the forge and placed into enemies' pockets to have different effects.\n",
-    "string": "将毒药放入敌人随身口袋中可无声地伤害他们。可以在锻炉制作特殊破坏装置并放入敌人口袋，以产生不同效果。\n",
+    "string": "将毒药放入敌人随身口袋中可无声地伤害他们。可以在锻造炉制作特殊破坏装置并放入敌人口袋，以产生不同效果。\n",
     "status": "TranslationComplete",
     "form_id": "00105F28|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -50059,7 +50059,7 @@
   },
   {
     "original": "Can create Dwarven, Elven, Chitin, and Silver armor and weapons at forges, and improve them twice as much.",
-    "string": "可以在锻炉制作矮人、精灵、甲壳和银质护甲与武器，并将其强化效果翻倍。",
+    "string": "可以在锻造炉制作矮人、精灵、甲壳和银质护甲与武器，并将其强化效果翻倍。",
     "status": "TranslationComplete",
     "form_id": "060008A2|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -50077,7 +50077,7 @@
   },
   {
     "original": "Can create Orcish, Nordic, Steel Plate, and Scaled armor and weapons at forges, and improve them twice as much.",
-    "string": "可以在锻炉制作兽人、诺德、钢板和鳞甲护甲与武器，并将其强化效果翻倍。",
+    "string": "可以在锻造炉制作兽人、诺德、钢板和鳞甲护甲与武器，并将其强化效果翻倍。",
     "status": "TranslationComplete",
     "form_id": "060008A6|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -50095,7 +50095,7 @@
   },
   {
     "original": "Can create Glass, Ebony, and Stalhrim armor and weapons at forges, and improve them twice as much.",
-    "string": "可以在锻炉制作玻璃、黑檀和魔冰护甲与武器，并将其强化效果翻倍。",
+    "string": "可以在锻造炉制作玻璃、黑檀和魔冰护甲与武器，并将其强化效果翻倍。",
     "status": "TranslationComplete",
     "form_id": "060008A7|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -50113,7 +50113,7 @@
   },
   {
     "original": "Can create Daedric and Dragon armor and weapons at forges, and improve them twice as much.",
-    "string": "可以在锻炉制作迪德拉和龙骨护甲与武器，并将其强化效果翻倍。",
+    "string": "可以在锻造炉制作迪德拉和龙骨护甲与武器，并将其强化效果翻倍。",
     "status": "TranslationComplete",
     "form_id": "060008A8|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -50131,7 +50131,7 @@
   },
   {
     "original": "Bear traps and caltrops can be crafted at the forge. Traps can be placed in the world by dropping them from your inventory.",
-    "string": "可以在锻炉制作捕熊陷阱和铁蒺藜。从物品栏丢弃即可将其放置在世界中。",
+    "string": "可以在锻造炉制作捕熊陷阱和铁蒺藜。从物品栏丢弃即可将其放置在世界中。",
     "status": "TranslationComplete",
     "form_id": "060008DA|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -50149,7 +50149,7 @@
   },
   {
     "original": "Dwarven Spiders and Spheres can be created at the forge using raw materials. Created automatons are stored in stasis cubes until activated from your inventory.",
-    "string": "可以使用原材料在锻炉制作矮人蜘蛛和矮人机械球。制造的机械体会储存在静滞立方中，直到你从物品栏中激活。",
+    "string": "可以使用原材料在锻造炉制作矮人蜘蛛和矮人机械球。制造的机械体会储存在静滞立方中，直到你从物品栏中激活。",
     "status": "TranslationComplete",
     "form_id": "060008DC|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -50212,7 +50212,7 @@
   },
   {
     "original": "Dwarven Ballistas and Centurions can be created at the forge using raw materials. Created automatons are stored in stasis cubes until activated from your inventory.",
-    "string": "可以使用原材料在锻炉制作矮人弩炮和矮人百夫长。制造的机械体会储存在静滞立方中，直到你从物品栏中激活。",
+    "string": "可以使用原材料在锻造炉制作矮人弩炮和矮人百夫长。制造的机械体会储存在静滞立方中，直到你从物品栏中激活。",
     "status": "TranslationComplete",
     "form_id": "060008DE|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -50230,7 +50230,7 @@
   },
   {
     "original": "Your Dwarven automatons can be field-repaired after being destroyed in combat. Upgrade modules can be crafted at the forge and given to basic automatons to increase their stats; specialized Fabricants cannot be upgraded. Each automaton can be given up to 3 upgrades.",
-    "string": "你的矮人机械体在战斗中被摧毁后可以进行战地修复。可以在锻炉制作升级模块并交给基础机械体以提升其属性；特化构造体无法升级。每个机械体最多可获得 3 项升级。",
+    "string": "你的矮人机械体在战斗中被摧毁后可以进行战地修复。可以在锻造炉制作升级模块并交给基础机械体以提升其属性；特化构造体无法升级。每个机械体最多可获得 3 项升级。",
     "status": "TranslationComplete",
     "form_id": "060008DF|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -50266,7 +50266,7 @@
   },
   {
     "original": "A Dwarven Control Rod can be crafted at the forge that will temporarily shut down hostile automatons when used. While wielding the Control Rod, your automatons can be ordered to carry items, attack a target, guard a location, or to initiate their self-destruct sequence to unleash a powerful explosion.",
-    "string": "可以在锻炉制作矮人控制权杖，使用后可暂时关闭敌对机械体。持握控制权杖时，可以命令你的机械体携带物品、攻击目标、守卫某处，或启动自毁程序释放强力爆炸。",
+    "string": "可以在锻造炉制作矮人控制权杖，使用后可暂时关闭敌对机械体。持握控制权杖时，可以命令你的机械体携带物品、攻击目标、守卫某处，或启动自毁程序释放强力爆炸。",
     "status": "TranslationComplete",
     "form_id": "060008E2|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -50302,7 +50302,7 @@
   },
   {
     "original": "Can create jewelry with gems at the forge. Smelting silver or gold ingots only requires half as much ore, and gems can be refined or split at the smelter.",
-    "string": "可以在锻炉用宝石制作首饰。熔炼银锭或金锭只需一半矿石，宝石也可以在熔炉精炼或拆分。",
+    "string": "可以在锻造炉用宝石制作首饰。熔炼银锭或金锭只需一半矿石，宝石也可以在熔炉精炼或拆分。",
     "status": "TranslationComplete",
     "form_id": "060008E9|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -51337,7 +51337,7 @@
   },
   {
     "original": "Holy totems can be crafted at the forge. Using a totem from your inventory consumes the totem and confers a blessing from the associated Divine or Daedra.",
-    "string": "可以在锻炉制作神圣图腾。从物品栏使用图腾会消耗它，并赋予相应神明或迪德拉的祝福。",
+    "string": "可以在锻造炉制作神圣图腾。从物品栏使用图腾会消耗它，并赋予相应神明或迪德拉的祝福。",
     "status": "TranslationComplete",
     "form_id": "06000BE7|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -52597,7 +52597,7 @@
   },
   {
     "original": "Dragon souls can be sacrificed at the forge. For each dragon soul sacrificed, you can temper 1 weapon or armor to Masterwork level. Masterwork tempered items are 50% stronger and enchantments placed upon them are 25% more powerful.\n",
-    "string": "可以在锻炉献祭龙魂。每献祭一个龙魂，你可以将 1 件武器或护甲强化至大师级。大师级强化物品强度提高 50%，施加其上的附魔效果提高 25%。\n",
+    "string": "可以在锻造炉献祭龙魂。每献祭一个龙魂，你可以将 1 件武器或护甲强化至大师级。大师级强化物品强度提高 50%，施加其上的附魔效果提高 25%。\n",
     "status": "TranslationComplete",
     "form_id": "06014C65|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -52696,7 +52696,7 @@
   },
   {
     "original": "Barbed and Broadhead versions of all crossbow bolts can be crafted at the forge. Barbed bolts cause bleeding damage over time; Broadhead bolts punch through defenses and ignore 50% of armor.",
-    "string": "可以在锻炉制作所有弩箭的倒刺和宽头版本。倒刺弩箭造成持续流血伤害；宽头弩箭可穿透防御并忽略 50% 护甲。",
+    "string": "可以在锻造炉制作所有弩箭的倒刺和宽头版本。倒刺弩箭造成持续流血伤害；宽头弩箭可穿透防御并忽略 50% 护甲。",
     "status": "TranslationComplete",
     "form_id": "060290CF|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -52813,7 +52813,7 @@
   },
   {
     "original": "Portable alchemy labs and cooking pots can be created at the forge and set up at any suitable location in the wild.",
-    "string": "可以在锻炉制作便携炼金实验室和烹饪器具，并在野外任意合适位置架设。",
+    "string": "可以在锻造炉制作便携炼金实验室和烹饪器具，并在野外任意合适位置架设。",
     "status": "TranslationComplete",
     "form_id": "06029150|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -53380,7 +53380,7 @@
   },
   {
     "original": "Powerful versions of Dwarven automatons can be created at the Aetherium Forge using rare Aetherium fragments. Aetherium automatons are stronger than normal automatons, will level with you, and cannot be destroyed in combat, only temporarily defeated. ",
-    "string": "可以在神光水晶锻炉使用稀有的神光水晶碎片制作强大的矮人机械体版本。神光水晶机械体比普通机械体更强，会随你升级，且战斗中无法被摧毁，只会被暂时击败。 ",
+    "string": "可以在神光水晶锻造炉使用稀有的神光水晶碎片制作强大的矮人机械体版本。神光水晶机械体比普通机械体更强，会随你升级，且战斗中无法被摧毁，只会被暂时击败。 ",
     "status": "TranslationComplete",
     "form_id": "060AF775|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -53659,7 +53659,7 @@
   },
   {
     "original": "Specialized versions of Dwarven automatons can be crafted at the forge, such as a Sphere Assassin or a Centurion Incinerator.",
-    "string": "可以在锻炉制作矮人机械体的特化版本，例如机械球刺客或百夫长焚化者。",
+    "string": "可以在锻造炉制作矮人机械体的特化版本，例如机械球刺客或百夫长焚化者。",
     "status": "TranslationComplete",
     "form_id": "060BEAE6|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -54325,7 +54325,7 @@
   },
   {
     "original": "Can craft upgraded versions of all crossbows at the forge. Upgrades: Recurve, Spring-Loaded, Light-Weight, and Silenced.",
-    "string": "可以在锻炉制作所有弩的升级版本。升级：反曲、弹簧、轻量和消音。",
+    "string": "可以在锻造炉制作所有弩的升级版本。升级：反曲、弹簧、轻量和消音。",
     "status": "TranslationComplete",
     "form_id": "061662BD|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -55513,7 +55513,7 @@
   },
   {
     "original": "Wild Shape - Sabrecat",
-    "string": "野性形态：剑齿虎",
+    "string": "野性形态-剑齿虎",
     "status": "TranslationComplete",
     "form_id": "06339808|PathsOfEmpyrean.esp",
     "type": "PERK FULL",
@@ -56170,7 +56170,7 @@
   },
   {
     "original": "Jewelry can be crafted at the forge.",
-    "string": "可以在锻炉制作首饰。",
+    "string": "可以在锻造炉制作首饰。",
     "status": "TranslationComplete",
     "form_id": "064A67AB|PathsOfEmpyrean.esp",
     "type": "PERK DESC",
@@ -57943,7 +57943,7 @@
   },
   {
     "original": "The forge hums with energy...",
-    "string": "锻炉充满能量，低鸣不止……",
+    "string": "锻造炉充满能量，低鸣不止……",
     "status": "TranslationComplete",
     "form_id": "060B99AD|PathsOfEmpyrean.esp",
     "type": "MESG DESC",
@@ -58357,7 +58357,7 @@
   },
   {
     "original": "Sacrifice a Dragon Soul to empower this forge?\r\n\r\nOnce empowered, you will be able to temper 1 weapon or armor to Masterwork level.",
-    "string": "献祭一颗龙魂来强化这座锻炉吗？\r\n\r\n强化后，你可以将 1 件武器或护甲回火至大师级。",
+    "string": "献祭一颗龙魂来强化这座锻造炉吗？\r\n\r\n强化后，你可以将 1 件武器或护甲回火至大师级。",
     "status": "TranslationComplete",
     "form_id": "0625F6E6|PathsOfEmpyrean.esp",
     "type": "MESG DESC",
@@ -67555,7 +67555,7 @@
   },
   {
     "original": "Ambush FX - Paralysis Rune",
-    "string": "伏击特效：麻痹符文",
+    "string": "伏击特效-麻痹符文",
     "status": "TranslationComplete",
     "form_id": "08000004|PoE-CCArcaneAccessories-Patch.esp",
     "type": "SPEL FULL",
