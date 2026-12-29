@@ -36964,7 +36964,7 @@
   },
   {
     "original": "Auroran Sacred Fire",
-    "string": "极光圣火",
+    "string": "奥罗兰圣火",
     "status": "TranslationComplete",
     "form_id": "058984B8|PoE-ArcanumFixedPatch.esp",
     "type": "SPEL FULL",
@@ -42814,7 +42814,7 @@
   },
   {
     "original": "Auroran Sword",
-    "string": "极光之剑",
+    "string": "奥罗兰之剑",
     "status": "TranslationComplete",
     "form_id": "0580F8B8|PoE-ArcanumFixedPatch.esp",
     "type": "WEAP FULL",
@@ -42823,7 +42823,7 @@
   },
   {
     "original": "Auroran Axe",
-    "string": "极光之斧",
+    "string": "奥罗兰之斧",
     "status": "TranslationComplete",
     "form_id": "0580F8C4|PoE-ArcanumFixedPatch.esp",
     "type": "WEAP FULL",
@@ -42850,7 +42850,7 @@
   },
   {
     "original": "Auroran Sword",
-    "string": "极光之剑",
+    "string": "奥罗兰之剑",
     "status": "TranslationComplete",
     "form_id": "058AC91C|PoE-ArcanumFixedPatch.esp",
     "type": "WEAP FULL",
@@ -43336,7 +43336,7 @@
   },
   {
     "original": "Auroran Effigy",
-    "string": "极光塑像",
+    "string": "奥罗兰塑像",
     "status": "TranslationComplete",
     "form_id": "0580F8B7|PoE-ArcanumFixedPatch.esp",
     "type": "NPC_ FULL",
@@ -43345,7 +43345,7 @@
   },
   {
     "original": "Auroran Effigy",
-    "string": "极光塑像",
+    "string": "奥罗兰塑像",
     "status": "TranslationComplete",
     "form_id": "0580F8C3|PoE-ArcanumFixedPatch.esp",
     "type": "NPC_ FULL",
@@ -43363,7 +43363,7 @@
   },
   {
     "original": "Auroran Bishop",
-    "string": "极光主教",
+    "string": "奥罗兰主教",
     "status": "TranslationComplete",
     "form_id": "058984C3|PoE-ArcanumFixedPatch.esp",
     "type": "NPC_ FULL",
@@ -57448,7 +57448,7 @@
   },
   {
     "original": "Summon Wamasu",
-    "string": "召唤雷光蜥蜴",
+    "string": "召唤瓦马苏",
     "status": "TranslationComplete",
     "form_id": "0700081E|PoE-MMWamasu.esp",
     "type": "MGEF FULL",
@@ -57457,7 +57457,7 @@
   },
   {
     "original": "Summons a Wamasu for <dur> seconds.",
-    "string": "召唤一只雷光蜥蜴，持续<dur>秒。",
+    "string": "召唤一只瓦马苏，持续<dur>秒。",
     "status": "TranslationComplete",
     "form_id": "0700081E|PoE-MMWamasu.esp",
     "type": "MGEF DNAM",
@@ -57466,7 +57466,7 @@
   },
   {
     "original": "Summon Wamasu",
-    "string": "召唤雷光蜥蜴",
+    "string": "召唤瓦马苏",
     "status": "TranslationComplete",
     "form_id": "08000801|PoE-MMWamasu.esp",
     "type": "MGEF FULL",
@@ -57475,7 +57475,7 @@
   },
   {
     "original": "Summon Wamasu",
-    "string": "召唤雷光蜥蜴",
+    "string": "召唤瓦马苏",
     "status": "TranslationComplete",
     "form_id": "0700081F|PoE-MMWamasu.esp",
     "type": "SPEL FULL",
@@ -57484,7 +57484,7 @@
   },
   {
     "original": "Wamasu",
-    "string": "雷光蜥蜴",
+    "string": "瓦马苏",
     "status": "TranslationComplete",
     "form_id": "07000823|PoE-MMWamasu.esp",
     "type": "NPC_ FULL",
@@ -57493,7 +57493,7 @@
   },
   {
     "original": "Potent Wamasu",
-    "string": "强力雷光蜥蜴",
+    "string": "强力瓦马苏",
     "status": "TranslationComplete",
     "form_id": "08000800|PoE-MMWamasu.esp",
     "type": "NPC_ FULL",
