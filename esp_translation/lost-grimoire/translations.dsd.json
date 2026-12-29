@@ -5023,7 +5023,7 @@
   },
   {
     "original": "Create Workbench Cookingpot Ab",
-    "string": "创造工作台烹饪锅能力",
+    "string": "创造工作台烹饪器具能力",
     "status": "TranslationComplete",
     "form_id": "053D5005|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -5095,7 +5095,7 @@
   },
   {
     "original": "Create Workbench Tanning Rack Ab",
-    "string": "创造工作台制革架能力",
+    "string": "创造工作台制皮架能力",
     "status": "TranslationComplete",
     "form_id": "05402945|LostGrimoire.esp",
     "type": "MGEF FULL",
@@ -6166,7 +6166,7 @@
   },
   {
     "original": "Create Workbench Tanningl Ab",
-    "string": "创造工作台制革架能力",
+    "string": "创造工作台制皮架能力",
     "status": "TranslationComplete",
     "form_id": "05402946|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -8272,7 +8272,7 @@
   },
   {
     "original": "Create Workbench Cookingpot Ab",
-    "string": "创造工作台烹饪锅能力",
+    "string": "创造工作台烹饪器具能力",
     "status": "TranslationComplete",
     "form_id": "053D5007|LostGrimoire.esp",
     "type": "SPEL FULL",
@@ -9550,7 +9550,7 @@
   },
   {
     "original": "Cooking Pot",
-    "string": "烹饪锅",
+    "string": "烹饪器具",
     "status": "TranslationComplete",
     "form_id": "053D5003|LostGrimoire.esp",
     "type": "ARMO FULL",
@@ -9568,7 +9568,7 @@
   },
   {
     "original": "Tanning Rack",
-    "string": "制革架",
+    "string": "制皮架",
     "status": "TranslationComplete",
     "form_id": "05402944|LostGrimoire.esp",
     "type": "ARMO FULL",
@@ -11809,7 +11809,7 @@
   },
   {
     "original": "Cooking Pot",
-    "string": "烹饪锅",
+    "string": "烹饪器具",
     "status": "TranslationComplete",
     "form_id": "053D5006|LostGrimoire.esp",
     "type": "FURN FULL",
@@ -11827,7 +11827,7 @@
   },
   {
     "original": "Tanning Rack",
-    "string": "制革架",
+    "string": "制皮架",
     "status": "TranslationComplete",
     "form_id": "05402942|LostGrimoire.esp",
     "type": "FURN FULL",
@@ -13348,7 +13348,7 @@
   },
   {
     "original": "Cooking Pot",
-    "string": "烹饪锅",
+    "string": "烹饪器具",
     "status": "TranslationComplete",
     "form_id": "053D4FFB|LostGrimoire.esp",
     "type": "MESG ITXT",
@@ -13483,7 +13483,7 @@
   },
   {
     "original": "Tanning Rack",
-    "string": "制革架",
+    "string": "制皮架",
     "status": "TranslationComplete",
     "form_id": "053D4FF9|LostGrimoire.esp",
     "type": "MESG ITXT",
