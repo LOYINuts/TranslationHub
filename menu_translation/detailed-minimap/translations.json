@@ -281,5 +281,6 @@
   "Traps": "陷阱",
   "Trees": "树冠",
   "Valuables": "贵重物品",
-  "Workbenches": "制作台"
+  "Workbenches": "制作台",
+  "MinimapApart": "将小地图与游戏 HUD 分开单独绘制（小地图不显示时使用）"
 }

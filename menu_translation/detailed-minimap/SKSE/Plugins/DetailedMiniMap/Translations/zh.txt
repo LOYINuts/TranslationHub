@@ -285,3 +285,4 @@ TeleportKey = 传送到光标下的标记（在区域地图上）
 TeleportDo = 传送到此处
 TeleportSure = 再按一次以传送
 TeleportNot = 战斗中或骑乘时无法传送
+MinimapApart = 将小地图与游戏 HUD 分开单独绘制（小地图不显示时使用）

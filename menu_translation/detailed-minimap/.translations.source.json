@@ -165,6 +165,7 @@
       "MarkKey": "Set or remove the marker (on the local map)",
       "Materials": "Tell materials apart by tone (wood, stone, roofs)",
       "Materials2": "Materials",
+      "MinimapApart": "Draw the minimap apart from the game's HUD (if it does not show)",
       "MinimapOpacity": "Minimap opacity",
       "NeedItem": "Map only with an item in the inventory",
       "NeedItemId": "Item: EditorID (or Plugin.esp|0x800)",
