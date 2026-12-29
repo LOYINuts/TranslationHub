@@ -496,7 +496,7 @@
   },
   {
     "original": "Weaving Dance",
-    "string": "编织之舞",
+    "string": "战舞",
     "status": "TranslationComplete",
     "form_id": "054C9F03|PoE MCO Patch.esp",
     "type": "MGEF FULL",
@@ -514,7 +514,7 @@
   },
   {
     "original": "Standing power attacks with one-handed weapons do 1% more damage per every 5 points of current Stamina. Unlocks decapitations.",
-    "string": "单手武器的站立重击每 5 点当前耐力额外造成 1% 伤害。解锁斩首。",
+    "string": "单手武器原地重击的伤害随当前耐力提高，每5点耐力提高1%伤害。解锁斩首。",
     "status": "TranslationComplete",
     "form_id": "0003AF81|PoE MCO Patch.esp",
     "type": "PERK DESC",
@@ -523,7 +523,7 @@
   },
   {
     "original": "Wide Cleave",
-    "string": "横扫劈砍",
+    "string": "横扫斩击",
     "status": "TranslationComplete",
     "form_id": "0003AF9E|PoE MCO Patch.esp",
     "type": "PERK FULL",
@@ -550,7 +550,7 @@
   },
   {
     "original": "Backwards power attacks with one-handed weapons have a 25% chance to paralyze the target.",
-    "string": "单手武器向后重击有 25% 几率麻痹目标。",
+    "string": "单手武器后退重击有25%几率麻痹目标。",
     "status": "TranslationComplete",
     "form_id": "0003AFA6|PoE MCO Patch.esp",
     "type": "PERK DESC",
@@ -568,7 +568,7 @@
   },
   {
     "original": "Backwards power attacks with two-handed weapons will paralyze the target if their Health is below 50%. (Once every 30 seconds)",
-    "string": "双手武器的向后重击会在目标生命低于 50% 时使其麻痹。（每 30 秒一次）",
+    "string": "双手武器后退重击可麻痹生命低于50%的目标。（每30秒一次）",
     "status": "TranslationComplete",
     "form_id": "0003AFA7|PoE MCO Patch.esp",
     "type": "PERK DESC",
@@ -577,7 +577,7 @@
   },
   {
     "original": "Executioner",
-    "string": "刽子手",
+    "string": "处刑者",
     "status": "TranslationComplete",
     "form_id": "00052D52|PoE MCO Patch.esp",
     "type": "PERK FULL",
@@ -586,7 +586,7 @@
   },
   {
     "original": "Standing power attacks with two-handed weapons do 1% more damage per every 5 points of current Stamina. Unlocks decapitations.",
-    "string": "双手武器的站立重击每 5 点当前耐力额外造成 1% 伤害。解锁斩首。",
+    "string": "双手武器原地重击的伤害随当前耐力提高，每5点耐力提高1%伤害。解锁斩首。",
     "status": "TranslationComplete",
     "form_id": "00052D52|PoE MCO Patch.esp",
     "type": "PERK DESC",
@@ -595,7 +595,7 @@
   },
   {
     "original": "Cross-Cut",
-    "string": "交叉斩",
+    "string": "横斩",
     "status": "TranslationComplete",
     "form_id": "054BABEA|PoE MCO Patch.esp",
     "type": "PERK FULL",
@@ -613,7 +613,7 @@
   },
   {
     "original": "Whirling Dervish",
-    "string": "旋转苦行僧",
+    "string": "旋舞狂刃",
     "status": "TranslationComplete",
     "form_id": "054BABEE|PoE MCO Patch.esp",
     "type": "PERK FULL",
@@ -622,7 +622,7 @@
   },
   {
     "original": "Dual wielding power attacks unleash a flurry of blows that strike all targets in front of you.",
-    "string": "双持重击会释放一连串攻击，命中你前方的所有目标。",
+    "string": "双持重击化作疾风骤雨般的连斩，击中前方所有目标。",
     "status": "TranslationComplete",
     "form_id": "054BABEE|PoE MCO Patch.esp",
     "type": "PERK DESC",
@@ -631,7 +631,7 @@
   },
   {
     "original": "Rising Wind",
-    "string": "升腾之风",
+    "string": "风势渐起",
     "status": "TranslationComplete",
     "form_id": "054BABEF|PoE MCO Patch.esp",
     "type": "PERK FULL",
@@ -4528,7 +4528,7 @@
   },
   {
     "original": "Cast on a nearby surface, it explodes for <mag> points of fire damage when enemies come near.",
-    "string": "在附近表面施放符文，当敌人靠近时，爆炸造成<mag>点火焰伤害。",
+    "string": "在附近表面布下符文，敌人接近时爆炸，造成<mag>点火焰伤害。",
     "status": "TranslationComplete",
     "form_id": "0005DB8F|PoE-AetherialTomesPatch.esp",
     "type": "MGEF DNAM",
@@ -4546,7 +4546,7 @@
   },
   {
     "original": "Cast on a nearby surface, it explodes for <mag> points of frost damage when enemies come near.",
-    "string": "在附近表面施放符文，当敌人靠近时，爆炸造成<mag>点寒霜伤害。",
+    "string": "在附近表面布下符文，敌人接近时爆炸，造成<mag>点寒霜伤害。",
     "status": "TranslationComplete",
     "form_id": "0006796D|PoE-AetherialTomesPatch.esp",
     "type": "MGEF DNAM",
@@ -4564,7 +4564,7 @@
   },
   {
     "original": "Cast on a nearby surface, it explodes for <mag> points of shock damage when enemies come near.",
-    "string": "在附近表面施放符文，当敌人靠近时，爆炸造成<mag>点闪电伤害。",
+    "string": "在附近表面布下符文，敌人接近时爆炸，造成<mag>点闪电伤害。",
     "status": "TranslationComplete",
     "form_id": "0006796E|PoE-AetherialTomesPatch.esp",
     "type": "MGEF DNAM",
@@ -4582,7 +4582,7 @@
   },
   {
     "original": "A <mag> point fiery explosion centered on the caster. Does more damage to closer targets.",
-    "string": "以施法者为中心引发<mag>点伤害的火焰爆炸。目标距离越近，伤害越高。",
+    "string": "以施法者为中心引发火焰爆炸，造成<mag>点伤害。目标越近，伤害越高。",
     "status": "TranslationComplete",
     "form_id": "0007A82A|PoE-AetherialTomesPatch.esp",
     "type": "MGEF DNAM",
@@ -4861,7 +4861,7 @@
   },
   {
     "original": "Sunlight explosion that does <mag> points of damage in a 15 foot radius to undead.",
-    "string": "在15英尺范围内对亡灵造成<mag>点阳光爆炸伤害。",
+    "string": "引发阳光爆炸，对15英尺内的亡灵造成<mag>点伤害。",
     "status": "TranslationComplete",
     "form_id": "0200844B|PoE-AetherialTomesPatch.esp",
     "type": "MGEF DNAM",
@@ -44488,7 +44488,7 @@
   },
   {
     "original": "Standing power attacks with one-handed weapons do 1% more damage per every 5 points of current Stamina. Unlocks decapitations.",
-    "string": "单手武器的站立重击每 5 点当前耐力额外造成 1% 伤害。解锁斩首。",
+    "string": "单手武器原地重击的伤害随当前耐力提高，每5点耐力提高1%伤害。解锁斩首。",
     "status": "TranslationComplete",
     "form_id": "0003AF81|PoE-BFCO-Patch.esp",
     "type": "PERK DESC",
@@ -44497,7 +44497,7 @@
   },
   {
     "original": "Executioner",
-    "string": "刽子手",
+    "string": "处刑者",
     "status": "TranslationComplete",
     "form_id": "00052D52|PoE-BFCO-Patch.esp",
     "type": "PERK FULL",
@@ -44506,7 +44506,7 @@
   },
   {
     "original": "Standing power attacks with two-handed weapons do 1% more damage per every 5 points of current Stamina. Unlocks decapitations.",
-    "string": "双手武器的站立重击每 5 点当前耐力额外造成 1% 伤害。解锁斩首。",
+    "string": "双手武器原地重击的伤害随当前耐力提高，每5点耐力提高1%伤害。解锁斩首。",
     "status": "TranslationComplete",
     "form_id": "00052D52|PoE-BFCO-Patch.esp",
     "type": "PERK DESC",
@@ -44515,7 +44515,7 @@
   },
   {
     "original": "Rising Wind",
-    "string": "升腾之风",
+    "string": "风势渐起",
     "status": "TranslationComplete",
     "form_id": "014BABEF|PoE-BFCO-Patch.esp",
     "type": "PERK FULL",
@@ -51886,7 +51886,7 @@
   },
   {
     "original": "Sunlight explosion that does <mag> points of damage in a 15 foot radius to undead.",
-    "string": "在15英尺范围内对亡灵造成<mag>点阳光爆炸伤害。",
+    "string": "引发阳光爆炸，对15英尺内的亡灵造成<mag>点伤害。",
     "status": "TranslationComplete",
     "form_id": "0200844B|PoE-GodsAndWorship-Patch.esp",
     "type": "MGEF DNAM",
@@ -52777,7 +52777,7 @@
   },
   {
     "original": "A freezing whirlwind that does <mag> points of frost damage per second to Health and Stamina.",
-    "string": "冰冻旋风对生命和耐力造成每秒<mag>点寒霜伤害。",
+    "string": "冰冻旋风每秒对生命和耐力造成<mag>点寒霜伤害。",
     "status": "TranslationComplete",
     "form_id": "0001CEA3|PoE-Immersive Sounds Compendium.esp",
     "type": "MGEF DNAM",
@@ -52831,7 +52831,7 @@
   },
   {
     "original": "Summons a Frost Atronach for <dur> seconds wherever the caster is pointing.",
-    "string": "在施法者指定的位置召唤冰霜侍灵，持续<dur>秒。",
+    "string": "在施法者指定的位置召唤一个冰霜侍灵，持续<dur>秒。",
     "status": "TranslationComplete",
     "form_id": "0001CEAB|PoE-Immersive Sounds Compendium.esp",
     "type": "MGEF DNAM",
@@ -53119,7 +53119,7 @@
   },
   {
     "original": "Summons a Flame Atronach permanently.",
-    "string": "召唤一个永久的火焰侍灵。",
+    "string": "永久召唤一个火焰侍灵。",
     "status": "TranslationComplete",
     "form_id": "0007E5D2|PoE-Immersive Sounds Compendium.esp",
     "type": "MGEF DNAM",
@@ -53137,7 +53137,7 @@
   },
   {
     "original": "Summons a Frost Atronach permanently.",
-    "string": "召唤一个永久的冰霜侍灵。",
+    "string": "永久召唤一个冰霜侍灵。",
     "status": "TranslationComplete",
     "form_id": "0007E5D3|PoE-Immersive Sounds Compendium.esp",
     "type": "MGEF DNAM",
@@ -53155,7 +53155,7 @@
   },
   {
     "original": "Summons a Storm Atronach permanently.",
-    "string": "召唤一个永久的风暴侍灵。",
+    "string": "永久召唤一个风暴侍灵。",
     "status": "TranslationComplete",
     "form_id": "0007E5D4|PoE-Immersive Sounds Compendium.esp",
     "type": "MGEF DNAM",
@@ -58015,7 +58015,7 @@
   },
   {
     "original": "A gout of fire that does <mag> points per second. Targets on fire take extra damage.",
-    "string": "火焰造成每秒<mag>点伤害。着火目标受到额外伤害。",
+    "string": "喷出一股火焰，每秒造成<mag>点伤害。着火目标会受到额外伤害。",
     "status": "TranslationComplete",
     "form_id": "00013CA9|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -58033,7 +58033,7 @@
   },
   {
     "original": "A blast of cold that does <mag> points of damage per second to Health and Stamina.",
-    "string": "寒流对生命和耐力造成每秒<mag>点伤害。",
+    "string": "喷出一股寒流，每秒对生命和耐力造成<mag>点伤害。",
     "status": "TranslationComplete",
     "form_id": "00013CAA|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -58168,7 +58168,7 @@
   },
   {
     "original": "A freezing whirlwind that does <mag> points of frost damage per second to Health and Stamina.",
-    "string": "冰冻旋风对生命和耐力造成每秒<mag>点寒霜伤害。",
+    "string": "冰冻旋风每秒对生命和耐力造成<mag>点寒霜伤害。",
     "status": "TranslationComplete",
     "form_id": "0001CEA3|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -58186,7 +58186,7 @@
   },
   {
     "original": "Heals the caster <mag> points per second.",
-    "string": "每秒治疗施法者<mag>点。",
+    "string": "每秒为施法者恢复<mag>点生命。",
     "status": "TranslationComplete",
     "form_id": "0001CEA4|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -58276,7 +58276,7 @@
   },
   {
     "original": "Summons a Frost Atronach for <dur> seconds wherever the caster is pointing.",
-    "string": "在施法者指定的位置召唤冰霜侍灵，持续<dur>秒。",
+    "string": "在施法者指定的位置召唤一个冰霜侍灵，持续<dur>秒。",
     "status": "TranslationComplete",
     "form_id": "0001CEAB|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -58501,7 +58501,7 @@
   },
   {
     "original": "Undead up to level <mag> flee for <dur> seconds.",
-    "string": "<mag>级以内的亡灵逃跑<dur>秒。",
+    "string": "使等级不高于<mag>的亡灵逃跑，持续<dur>秒。",
     "status": "TranslationComplete",
     "form_id": "0004B145|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -58519,7 +58519,7 @@
   },
   {
     "original": "All affected undead up to level <mag> flee for <dur> seconds.",
-    "string": "所有受到影响的<mag>级以内的亡灵逃跑<dur>秒。",
+    "string": "使所有受影响且等级不高于<mag>的亡灵逃跑，持续<dur>秒。",
     "status": "TranslationComplete",
     "form_id": "0004D3F7|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -58780,7 +58780,7 @@
   },
   {
     "original": "Cast on a nearby surface, it explodes for <mag> points of fire damage when enemies come near.",
-    "string": "在附近表面施放符文，当敌人靠近时，爆炸造成<mag>点火焰伤害。",
+    "string": "在附近表面布下符文，敌人接近时爆炸，造成<mag>点火焰伤害。",
     "status": "TranslationComplete",
     "form_id": "0005DB8F|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -58816,7 +58816,7 @@
   },
   {
     "original": "Undead up to level <mag> flee for <dur> seconds.",
-    "string": "<mag>级以内的亡灵逃跑<dur>秒。",
+    "string": "使等级不高于<mag>的亡灵逃跑，持续<dur>秒。",
     "status": "TranslationComplete",
     "form_id": "0005DD5B|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -58834,7 +58834,7 @@
   },
   {
     "original": "Undead up to level <mag> flee for <dur> seconds.",
-    "string": "<mag>级以内的亡灵逃跑<dur>秒。",
+    "string": "使等级不高于<mag>的亡灵逃跑，持续<dur>秒。",
     "status": "TranslationComplete",
     "form_id": "0005DD5C|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -58852,7 +58852,7 @@
   },
   {
     "original": "All affected undead up to level <mag> flee for <dur> seconds.",
-    "string": "所有受到影响的<mag>级以内的亡灵逃跑<dur>秒。",
+    "string": "使所有受影响且等级不高于<mag>的亡灵逃跑，持续<dur>秒。",
     "status": "TranslationComplete",
     "form_id": "0005DD5F|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -58906,7 +58906,7 @@
   },
   {
     "original": "Cast on a nearby surface, it explodes for <mag> points of frost damage when enemies come near.",
-    "string": "在附近表面施放符文，当敌人靠近时，爆炸造成<mag>点寒霜伤害。",
+    "string": "在附近表面布下符文，敌人接近时爆炸，造成<mag>点寒霜伤害。",
     "status": "TranslationComplete",
     "form_id": "0006796D|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -58924,7 +58924,7 @@
   },
   {
     "original": "Cast on a nearby surface, it explodes for <mag> points of shock damage when enemies come near.",
-    "string": "在附近表面施放符文，当敌人靠近时，爆炸造成<mag>点闪电伤害。",
+    "string": "在附近表面布下符文，敌人接近时爆炸，造成<mag>点闪电伤害。",
     "status": "TranslationComplete",
     "form_id": "0006796E|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -58942,7 +58942,7 @@
   },
   {
     "original": "A <mag> point fiery explosion centered on the caster. Does more damage to closer targets.",
-    "string": "以施法者为中心引发<mag>点伤害的火焰爆炸。目标距离越近，伤害越高。",
+    "string": "以施法者为中心引发火焰爆炸，造成<mag>点伤害。目标越近，伤害越高。",
     "status": "TranslationComplete",
     "form_id": "0007A82A|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -58960,7 +58960,7 @@
   },
   {
     "original": "Summons a Flame Atronach permanently.",
-    "string": "召唤一个永久的火焰侍灵。",
+    "string": "永久召唤一个火焰侍灵。",
     "status": "TranslationComplete",
     "form_id": "0007E5D2|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -58978,7 +58978,7 @@
   },
   {
     "original": "Summons a Frost Atronach permanently.",
-    "string": "召唤一个永久的冰霜侍灵。",
+    "string": "永久召唤一个冰霜侍灵。",
     "status": "TranslationComplete",
     "form_id": "0007E5D3|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -58996,7 +58996,7 @@
   },
   {
     "original": "Summons a Storm Atronach permanently.",
-    "string": "召唤一个永久的风暴侍灵。",
+    "string": "永久召唤一个风暴侍灵。",
     "status": "TranslationComplete",
     "form_id": "0007E5D4|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -59086,7 +59086,7 @@
   },
   {
     "original": "Sets undead up to level <mag> on fire and makes them flee for <dur> seconds.",
-    "string": "可点燃<mag>级以内的亡灵，使其逃跑<dur>秒。",
+    "string": "点燃等级不高于<mag>的亡灵，使其逃跑<dur>秒。",
     "status": "TranslationComplete",
     "form_id": "0008C1AA|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -59554,7 +59554,7 @@
   },
   {
     "original": "A gout of fire that does <mag> points per second. Targets on fire take extra damage.",
-    "string": "火焰造成每秒<mag>点伤害。着火目标受到额外伤害。",
+    "string": "喷出一股火焰，每秒造成<mag>点伤害。着火目标会受到额外伤害。",
     "status": "TranslationComplete",
     "form_id": "0010CBDD|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -59572,7 +59572,7 @@
   },
   {
     "original": "A blast of cold that does <mag> points of damage per second to Health and Stamina.",
-    "string": "寒流对生命和耐力造成每秒<mag>点伤害。",
+    "string": "喷出一股寒流，每秒对生命和耐力造成<mag>点伤害。",
     "status": "TranslationComplete",
     "form_id": "0010CBDE|PoE-Mysticism-Patch.esp",
     "type": "MGEF DNAM",
@@ -72352,7 +72352,7 @@
   },
   {
     "original": "The School of Conjuration governs raising the dead and summoning creations from Oblivion. This skill makes it easier to cast these spells as well as Soul Trap and bindings. ",
-    "string": "召唤系掌管复活死者和从湮灭召唤造物的法术。提高此技能能让你更容易施放这些法术，以及摄魂陷阱和凝聚武器等法术。",
+    "string": "召唤学派能复活死者，也能从湮灭召唤造物。掌握这项技能后，施放这类法术以及摄魂陷阱和凝聚法术都会更加容易。",
     "status": "TranslationComplete",
     "form_id": "00000459|PoE-Pilgrim-Patch.esp",
     "type": "AVIF DESC",
@@ -72370,7 +72370,7 @@
   },
   {
     "original": "The School of Restoration involves control over life forces. This skill makes it easier to cast spells like Healing, Turn Undead, and magical Wards.",
-    "string": "恢复学派涉及对生命力量的控制。该技能能够更容易地施放诸如治疗、驱赶亡灵和魔法结界之类的法术。",
+    "string": "恢复学派掌控生命之力。掌握这项技能后，施放治愈术、驱赶亡灵和魔法结界等法术会更加容易。",
     "status": "TranslationComplete",
     "form_id": "0000045C|PoE-Pilgrim-Patch.esp",
     "type": "AVIF DESC",
