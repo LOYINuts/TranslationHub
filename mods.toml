@@ -751,19 +751,6 @@ local_roots = ["F:/games/MO2data/MYSSE/mods"]
 # 部署后的汉化发布包（7z，排除 meta.ini）放这里；不写则用 mods 旁的「汉化发布包」
 archive_root = "F:/汉化发布"
 
-# ── 参考汉化快照（tools/export_reference.py）────────────────────────────────
-# 键为 esp_translation 下的项目目录名；sources 是 local_roots 下的参考汉化目录。
-# 导出到 reference/<dir>.json，键与 translations.dsd.json 对齐，便于逐条对比。
-
-[reference.paths-of-empyrean]
-sources = ["Paths of Empyrean 汉化"]
-
-[reference.paths-of-empyrean-patches]
-archive = "F:/games/MO2data/MYSSE/downloads/Paths Of Empyrean - Patches CHS - fomod 197648 1.81 2026-12-15T06-41Z JrECNYmjM.7z"
-
-[reference.lost-grimoire]
-sources = ["Lost Grimoire SSE 汉化", "Lost Grimoire - Patches 汉化"]
-
 [[line]]
 dir = "menu_translation/quick-audio-sliders"
 source = "interface/translations/QuickAudioSliders_ENGLISH.txt"
