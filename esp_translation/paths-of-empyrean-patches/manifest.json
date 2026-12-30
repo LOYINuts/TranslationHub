@@ -661,33 +661,6 @@
           ]
         }
       ]
-    },
-    {
-      "name": "额外兼容补丁 / Extra Patches",
-      "groups": [
-        {
-          "name": "额外兼容补丁 / Extra",
-          "type": "SelectAtMostOne",
-          "plugins": [
-            {
-              "plugin": "PoE MCO Patch.esp",
-              "name": "PoE MCO Patch",
-              "requires": [
-                "PathsOfEmpyrean.esp"
-              ],
-              "description_note": "官方包内附带的额外兼容补丁。"
-            },
-            {
-              "plugin": "PoE-BFCO-Patch.esp",
-              "name": "PoE-BFCO-Patch",
-              "requires": [
-                "PathsOfEmpyrean.esp"
-              ],
-              "description_note": "官方包内附带的额外兼容补丁。"
-            }
-          ]
-        }
-      ]
     }
   ]
 }
