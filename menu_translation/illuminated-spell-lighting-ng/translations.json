@@ -524,5 +524,7 @@
   "$Illuminated_FDEA46BB": "渐隐文件无法读取。对“渐隐”和“HUD”页面的更改本次会话有效但不会保存，该文件保持原样。",
   "$Illuminated_FE0B44ED": "需先安装：Kittytail 的 Frostbitten Dreams Magic（IceBloomNightmare.esl）。",
   "$Illuminated_FE3C8812": "仅玩家",
-  "$Illuminated_FEE1C439": "更浅、偏青的蓝色。需要 Voltage。"
+  "$Illuminated_FEE1C439": "更浅、偏青的蓝色。需要 Voltage。",
+  "$Illuminated_6441BF5C": "发光法杖和武器放在地上或展示时也会保留光照。拿在手中时同样会发光。",
+  "$Illuminated_A6314F5B": "地面上的武器"
 }
