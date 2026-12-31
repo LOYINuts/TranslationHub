@@ -82,5 +82,7 @@
   "$DMR_XOffset": "水平偏移",
   "$DMR_XOffsetHelp": "负值使对话向左移动，正值向右。",
   "$DMR_YOffset": "垂直偏移",
-  "$DMR_YOffsetHelp": "负值使对话向上移动，正值向下。"
+  "$DMR_YOffsetHelp": "负值使对话向上移动，正值向下。",
+  "$DMR_MaxLineWidth": "最大行宽",
+  "$DMR_MaxLineWidthHelp": "以菜单单位降低此上限，可让回复和字幕更早换行。"
 }

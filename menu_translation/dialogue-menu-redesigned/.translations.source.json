@@ -39,6 +39,8 @@
       "$DMR_MatchPPBribe": "(Bribe with {0})",
       "$DMR_MatchPPPersuade": "(Persuade Level {0})",
       "$DMR_MatchPersuade": "(Persuade)",
+      "$DMR_MaxLineWidth": "Maximum line width",
+      "$DMR_MaxLineWidthHelp": "Lower this limit in menu units to wrap replies and subtitles sooner.",
       "$DMR_MaxTopics": "Maximum replies",
       "$DMR_MaxTopicsHelp": "Set how many replies appear at once.",
       "$DMR_Name": "Dialogue Menu Redesigned",
