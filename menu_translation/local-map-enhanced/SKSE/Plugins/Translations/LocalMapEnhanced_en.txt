@@ -1,0 +1,37 @@
+; Local Map Enhanced - English strings.
+; Translate the right side of "=" only. Do not rename keys or [Sections].
+; Keep the {} placeholders; you may move them within the line.
+; Untranslated lines fall back to English.
+
+[Settings]
+MenuItem=Settings
+LayoutSection=Layout & Resolution
+FullScreen=Full Screen Local Map
+HDLocalMapDetected=HD Local Map detected: HD Render Targets is off.
+HDRenderTargets=HD Render Targets (restart required)
+EdgeSmoothing=Edge Smoothing
+FloorSlice=Floor Slice (interiors)
+FloorSliceDesc=Hides the floors above you on the local map.
+FloorSliceHeight=Floor Slice Height
+PanningSection=Panning
+EdgePanSpeed=Mouse Edge Pan Speed
+KeyPanSpeed=WASD / Arrow Key Pan Speed
+ColorSection=Color Shader
+ColorModDetected={} detected: Color Shader is off.
+ColorShader=Color Shader
+FilterPreset=Filter Preset
+ColorAmount=Color Amount
+Warmth=Warmth
+PaperTone=Paper Tone
+Outline=Outline
+Brightness=Brightness
+Relief=3D Shading
+ReliefStrength=3D Shading Strength
+GeneralSection=General
+DebugLogging=Debug Logging
+Save=Save Settings
+
+[Filters]
+Color=Color
+Natural=Natural
+Parchment=Parchment

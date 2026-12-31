@@ -163,7 +163,7 @@ ClearedYes=是
 Boss=首领
 BossDead=已死亡
 BossAlive=存活
-Enemies=敌人
+Danger=危险
 Level=等级
 Quests=任务
 PlayerHome=玩家住宅
@@ -257,6 +257,7 @@ LegendPaused=路径追踪：已暂停  [{} 继续]
 [Settings]
 FooterHint=更改需要保存
 ActorDotSize=角色圆点大小
+PlayerArrowSize=玩家箭头大小
 ActorsHeader=角色
 EntityIconStyle=实体图标样式
 Ammo=弹药

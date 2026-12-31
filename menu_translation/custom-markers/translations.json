@@ -598,6 +598,7 @@
   "Snapshots.NothingInView": "视野内没有已发现的地点",
   "Snapshots.Taken": "已截图：{}",
   "Snapshots.TooFar": "{} 太远了",
-  "StatCard.Enemies": "敌人",
-  "StatCard.Level": "等级"
+  "StatCard.Level": "等级",
+  "Settings.PlayerArrowSize": "玩家箭头大小",
+  "StatCard.Danger": "危险"
 }

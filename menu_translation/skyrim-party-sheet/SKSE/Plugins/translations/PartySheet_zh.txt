@@ -51,6 +51,10 @@ Combat=战斗
 ; Weapon card hover breakdown
 DmgBase=武器基础
 DmgAmmo=箭矢
+DmgBolt=弩矢
+DmgExplosion=爆炸
+BurnTime=燃烧时间
+WeaponStaff=法杖
 DmgSkill=技能
 DmgFortify=强化
 DmgPerks=特长
@@ -441,6 +445,9 @@ AI.Morality.NoCrime=无罪行
 [PartySheetV2]
 EffectsAndSpells=法术 [P]
 Inventory=背包 [I]
+StatusThane=武卫
+StatusFactions=派系
+StatusChampion=勇士
 ControlsHint=[ TAB ] 返回
 PauseGame=暂停游戏
 RetakePortrait=重新拍摄肖像
@@ -448,13 +455,16 @@ RetakingPortrait=正在拍摄肖像……
 SpellTypeAbility=天赋
 SpellTypePower=种族能力
 SpellTypeLesserPower=小型能力
+SpellTypeShout=龙吼
 SpellTypeSpell=法术
 SectionRace=种族
 SectionPassive=被动效果
+ClassLabel=职业
 NoStone=无立石
 StoneLabel=立石
 StandingStone=立石
 Experience=经验
+LevelFull=等级
 LevelsWithYou=与你同级
 MaxLevel=最高等级
 FixedLevel=固定等级
@@ -467,6 +477,7 @@ Vampire=吸血鬼
 Werewolf=狼人
 MsgEquipped=%1 装备了 %2
 MsgUnequipped=%1 卸下了 %2
+HandKeptEmpty=保持空手。装备物品即可解除。
 MsgDrank=%1 喝了 %2
 MsgAte=%1 吃了 %2
 MsgSent=%1 已交给 %2
@@ -493,6 +504,7 @@ SpellTagNoMatch=没有符合所选标签的法术
 SpellRightHandOnly=仅右手
 SpellLeftHandOnly=仅左手
 PoisonDoses=%1 剂
+PoisonOneDose=1 剂
 Stage=阶段
 SectionEquipment=装备
 SectionBlessings=祝福
@@ -513,7 +525,6 @@ SectionEffects=效果
 SectionPerks=特长
 SectionEnchantment=附魔
 SectionKnowYourEnemy=Know Your Enemy
-ArmorRating=%1 点护甲
 
 [Inventory]
 TypeWeapon=武器
@@ -583,6 +594,9 @@ UnknownHorse=未知坐骑
 NearbyTooltip=已在附近
 NotOwnedTooltip=你不再拥有这匹坐骑
 IHManaged=坐骑由 Immersive Horses 管理
+
+[VersionNotice]
+Installed=已安装 Party Sheet v%1
 
 [InspectCard]
 ConcentrationFades=你的专注力逐渐消散……

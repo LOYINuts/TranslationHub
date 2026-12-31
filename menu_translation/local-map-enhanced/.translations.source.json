@@ -1,0 +1,37 @@
+{
+  "_comment": "由 sync_translation.py 维护，请勿手改。记录上次确认时每个已翻译键的英文原文。",
+  "sources": {
+    "line:menu_translation/local-map-enhanced:SKSE/Plugins/Translations/LocalMapEnhanced_en.txt": {
+      "Filters.Color": "Color",
+      "Filters.Natural": "Natural",
+      "Filters.Parchment": "Parchment",
+      "Settings.Brightness": "Brightness",
+      "Settings.ColorAmount": "Color Amount",
+      "Settings.ColorModDetected": "{} detected: Color Shader is off.",
+      "Settings.ColorSection": "Color Shader",
+      "Settings.ColorShader": "Color Shader",
+      "Settings.DebugLogging": "Debug Logging",
+      "Settings.EdgePanSpeed": "Mouse Edge Pan Speed",
+      "Settings.EdgeSmoothing": "Edge Smoothing",
+      "Settings.FilterPreset": "Filter Preset",
+      "Settings.FloorSlice": "Floor Slice (interiors)",
+      "Settings.FloorSliceDesc": "Hides the floors above you on the local map.",
+      "Settings.FloorSliceHeight": "Floor Slice Height",
+      "Settings.FullScreen": "Full Screen Local Map",
+      "Settings.GeneralSection": "General",
+      "Settings.HDLocalMapDetected": "HD Local Map detected: HD Render Targets is off.",
+      "Settings.HDRenderTargets": "HD Render Targets (restart required)",
+      "Settings.KeyPanSpeed": "WASD / Arrow Key Pan Speed",
+      "Settings.LayoutSection": "Layout & Resolution",
+      "Settings.MenuItem": "Settings",
+      "Settings.Outline": "Outline",
+      "Settings.PanningSection": "Panning",
+      "Settings.PaperTone": "Paper Tone",
+      "Settings.Relief": "3D Shading",
+      "Settings.ReliefStrength": "3D Shading Strength",
+      "Settings.Save": "Save Settings",
+      "Settings.Warmth": "Warmth"
+    }
+  },
+  "version": 1
+}

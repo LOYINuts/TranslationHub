@@ -163,7 +163,7 @@ ClearedYes=Yes
 Boss=Boss
 BossDead=Dead
 BossAlive=Alive
-Enemies=Enemies
+Danger=Danger
 Level=Level
 Quests=Quests
 PlayerHome=Player Home
@@ -257,6 +257,7 @@ LegendPaused=Path Tracking: PAUSED  [{} to Resume]
 [Settings]
 FooterHint=Changes require Save
 ActorDotSize=Actor Dot Size
+PlayerArrowSize=Player Arrow Size
 ActorsHeader=Actors
 EntityIconStyle=Entity Icon Style
 Ammo=Ammo

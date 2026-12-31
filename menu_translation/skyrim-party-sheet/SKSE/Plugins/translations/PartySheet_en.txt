@@ -51,6 +51,10 @@ Combat=Combat
 ; Weapon card hover breakdown
 DmgBase=Weapon base
 DmgAmmo=Arrow
+DmgBolt=Bolt
+DmgExplosion=Explosion
+BurnTime=Burn time
+WeaponStaff=Staff
 DmgSkill=Skill
 DmgFortify=Fortify
 DmgPerks=Perks
@@ -441,6 +445,9 @@ AI.Morality.NoCrime=No crime
 [PartySheetV2]
 EffectsAndSpells=Spells [P]
 Inventory=Inventory [I]
+StatusThane=Thane
+StatusFactions=Factions
+StatusChampion=Champion
 ControlsHint=[ TAB ]  RETURN
 PauseGame=PAUSE GAME
 RetakePortrait=RETAKE PORTRAIT
@@ -448,13 +455,16 @@ RetakingPortrait=TAKING PORTRAIT...
 SpellTypeAbility=Ability
 SpellTypePower=Power
 SpellTypeLesserPower=Lesser Power
+SpellTypeShout=Shout
 SpellTypeSpell=Spell
 SectionRace=Race
 SectionPassive=Passive
+ClassLabel=Class
 NoStone=No Stone
 StoneLabel=Stone
 StandingStone=Standing Stone
 Experience=Experience
+LevelFull=Level
 LevelsWithYou=Levels with you
 MaxLevel=Max level
 FixedLevel=Fixed level
@@ -467,6 +477,7 @@ Vampire=Vampire
 Werewolf=Werewolf
 MsgEquipped=%1 equipped %2
 MsgUnequipped=%1 unequipped %2
+HandKeptEmpty=Kept empty. Equip something to release.
 MsgDrank=%1 drank %2
 MsgAte=%1 ate %2
 MsgSent=%1 sent to %2
@@ -493,6 +504,7 @@ SpellTagNoMatch=No spells match the picked tags
 SpellRightHandOnly=Right hand only
 SpellLeftHandOnly=Left hand only
 PoisonDoses=%1 doses
+PoisonOneDose=1 dose
 Stage=Stage
 SectionEquipment=Equipment
 SectionBlessings=Blessings
@@ -513,7 +525,6 @@ SectionEffects=Effects
 SectionPerks=Perks
 SectionEnchantment=Enchantment
 SectionKnowYourEnemy=Know Your Enemy
-ArmorRating=%1 armor
 
 [Inventory]
 TypeWeapon=Weapon
@@ -583,6 +594,9 @@ UnknownHorse=Unknown Horse
 NearbyTooltip=Already nearby.
 NotOwnedTooltip=You no longer own this horse.
 IHManaged=Horses are managed by Immersive Horses.
+
+[VersionNotice]
+Installed=Party Sheet installed v%1
 
 [InspectCard]
 ConcentrationFades=Your concentration fades...

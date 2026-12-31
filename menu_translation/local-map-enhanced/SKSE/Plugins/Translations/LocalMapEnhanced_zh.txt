@@ -1,0 +1,37 @@
+; Local Map Enhanced - English strings.
+; Translate the right side of "=" only. Do not rename keys or [Sections].
+; Keep the {} placeholders; you may move them within the line.
+; Untranslated lines fall back to English.
+
+[Settings]
+MenuItem=设置
+LayoutSection=布局与分辨率
+FullScreen=全屏本地地图
+HDLocalMapDetected=检测到 HD Local Map：HD 渲染目标未开启。
+HDRenderTargets=HD 渲染目标（需要重启）
+EdgeSmoothing=边缘平滑
+FloorSlice=楼层切片（室内）
+FloorSliceDesc=在本地地图中隐藏你上方的楼层。
+FloorSliceHeight=楼层切片高度
+PanningSection=平移
+EdgePanSpeed=鼠标边缘平移速度
+KeyPanSpeed=WASD / 方向键平移速度
+ColorSection=色彩着色器
+ColorModDetected=检测到 {}：色彩着色器未开启。
+ColorShader=色彩着色器
+FilterPreset=滤镜预设
+ColorAmount=色彩强度
+Warmth=暖色调
+PaperTone=纸张色调
+Outline=轮廓
+Brightness=亮度
+Relief=3D 光影
+ReliefStrength=3D 光影强度
+GeneralSection=通用
+DebugLogging=调试日志
+Save=保存设置
+
+[Filters]
+Color=彩色
+Natural=自然
+Parchment=羊皮纸

@@ -204,6 +204,16 @@ assets = [
 ]
 
 [[line]]
+dir = "menu_translation/local-map-enhanced"
+source = "SKSE/Plugins/Translations/LocalMapEnhanced_en.txt"
+upstream = "Local Map Enhanced/SKSE/Plugins/Translations/LocalMapEnhanced_en.txt"
+deploy = false
+output = "SKSE/Plugins/Translations/LocalMapEnhanced_zh.txt"
+sep = "="
+encoding = "utf-8"
+package = "SKSE/Plugins/Translations/LocalMapEnhanced_zh.txt"
+
+[[line]]
 dir = "menu_translation/romantasy"
 source = "Magelight/Romantasy/js/strings.js"
 upstream = "Romantasy - An Elegant Romance System/Magelight/Romantasy/js/strings.js"

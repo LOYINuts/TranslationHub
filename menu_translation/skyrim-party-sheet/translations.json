@@ -498,7 +498,6 @@
   "Inventory.TagTwoHanded": "双手",
   "Inventory.UnknownEffects": "%1 未知",
   "PartySheetV2.ActiveEffects": "主动效果",
-  "PartySheetV2.ArmorRating": "%1 点护甲",
   "PartySheetV2.AtLeast": "至少",
   "PartySheetV2.Behavior": "行为",
   "PartySheetV2.GroupPowers": "能力",
@@ -577,5 +576,18 @@
   "KnowYourEnemy.Nothing": "无",
   "KnowYourEnemy.Resists": "抗性",
   "PartySheetV2.RetakePortrait": "重新拍摄肖像",
-  "PartySheetV2.RetakingPortrait": "正在拍摄肖像……"
+  "PartySheetV2.RetakingPortrait": "正在拍摄肖像……",
+  "PartySheetV2.ClassLabel": "职业",
+  "PartySheetV2.HandKeptEmpty": "保持空手。装备物品即可解除。",
+  "PartySheetV2.LevelFull": "等级",
+  "PartySheetV2.PoisonOneDose": "1 剂",
+  "PartySheetV2.SpellTypeShout": "龙吼",
+  "PartySheetV2.StatusChampion": "勇士",
+  "PartySheetV2.StatusFactions": "派系",
+  "PartySheetV2.StatusThane": "武卫",
+  "Stats.BurnTime": "燃烧时间",
+  "Stats.DmgBolt": "弩矢",
+  "Stats.DmgExplosion": "爆炸",
+  "Stats.WeaponStaff": "法杖",
+  "VersionNotice.Installed": "已安装 Party Sheet v%1"
 }
