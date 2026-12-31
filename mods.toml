@@ -207,7 +207,7 @@ assets = [
 dir = "menu_translation/local-map-enhanced"
 source = "SKSE/Plugins/Translations/LocalMapEnhanced_en.txt"
 upstream = "Local Map Enhanced/SKSE/Plugins/Translations/LocalMapEnhanced_en.txt"
-deploy = false
+deploy = "Local Map Enhanced 汉化"
 output = "SKSE/Plugins/Translations/LocalMapEnhanced_zh.txt"
 sep = "="
 encoding = "utf-8"
