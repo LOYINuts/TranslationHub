@@ -45,6 +45,7 @@ from bethkit import (
     Plugin,
     SchemaCatalog,
     SemanticContext,
+    UnsupportedEditError,
 )
 
 GAME = Game.SKYRIM_SE
@@ -667,6 +668,24 @@ def check_import_result(result: dict, expected: int) -> None:
     )
 
 
+def _replace_inline(editor, reference, translation: str) -> None:
+    """以 UTF-8 写回内联字符串；兼容旧版 Windows-1252 源串。"""
+    try:
+        editor.replace(reference, translation, inline_encoding="utf-8")
+        return
+    except UnsupportedEditError as exc:
+        if "could not be decoded" not in str(exc):
+            raise
+    editor.replace(reference, "x")
+    fresh = next(
+        (item for item in editor.iter_strings() if item.identity == reference.identity),
+        None,
+    )
+    if fresh is None:
+        raise UnsupportedEditError(f"内联字符串丢失：{reference.schema_path}")
+    editor.replace(fresh, translation, inline_encoding="utf-8")
+
+
 def write_translated_plugin(
     plugin_name: str,
     src: Path,
@@ -742,7 +761,7 @@ def write_translated_plugin(
                 key = (row["form_id_text"], row["type"], row["index"])
                 translation = stored[key]["string"]
                 if translation != row["ref"].text:
-                    editor.replace(row["ref"], translation, inline_encoding="utf-8")
+                    _replace_inline(editor, row["ref"], translation)
                 expected_outputs.append((translation, True, row["rec"], row["field"]))
 
             saved = editor.save_bundle(output_dir, plugin_name, exist_ok=True)
