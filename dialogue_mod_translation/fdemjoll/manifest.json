@@ -1,0 +1,37 @@
+{
+  "module": "FDE Mjoll the Lioness",
+  "version": "2.0.3",
+  "plugins": {
+    "FDE Mjoll.esp": "F:/games/MO2data/MYSSE/mods/Follower Dialogue Expansion - Mjoll the Lioness/FDE Mjoll.esp",
+    "FDE Mjoll - Auri.esp": "F:/games/MO2data/MYSSE/mods/Follower Dialogue Expansion - Mjoll the Lioness Auri Patch/FDE Mjoll - Auri.esp",
+    "FDE Mjoll Remiel.esp": "F:/games/MO2data/MYSSE/mods/Follower Dialogue Expansion - Mjoll the Lioness Remiel Patch/FDE Mjoll Remiel.esp"
+  },
+  "output_archive": "F:/汉化发布/fde-mjoll.7z",
+  "fomod": {
+    "output_dir": "F:/archive/FOMOD/fde-mjoll",
+    "module_name": "FDE Mjoll the Lioness - CHS",
+    "description": "FDE Mjoll the Lioness 本体及 Auri、Remiel 补丁简体中文汉化。",
+    "base_folder": "Base",
+    "base_group": "FDE Mjoll the Lioness 基础汉化（必装）",
+    "base_plugin": "基础汉化（必装）",
+    "base_description": "包含 FDE Mjoll.esp 的简体中文汉化。此为必需项，无法取消。",
+    "optional": [
+      {
+        "folder": "Auri",
+        "plugin": "FDE Mjoll - Auri.esp",
+        "group": "FDE Mjoll the Lioness Auri 汉化（可选）",
+        "name": "安装 Auri 补丁汉化",
+        "description": "为 FDE Mjoll Auri 补丁提供汉化。已安装并启用 FDE Mjoll - Auri.esp 时默认勾选；未安装则跳过。",
+        "dependency": "FDE Mjoll - Auri.esp"
+      },
+      {
+        "folder": "Remiel",
+        "plugin": "FDE Mjoll Remiel.esp",
+        "group": "FDE Mjoll the Lioness Remiel 汉化（可选）",
+        "name": "安装 Remiel 补丁汉化",
+        "description": "为 FDE Mjoll Remiel 补丁提供汉化。已安装并启用 FDE Mjoll Remiel.esp 时默认勾选；未安装则跳过。",
+        "dependency": "FDE Mjoll Remiel.esp"
+      }
+    ]
+  }
+}
