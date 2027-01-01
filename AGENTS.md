@@ -107,6 +107,9 @@ uv run tools/build_dialogue_esp.py <dir> --build          # 写回校验 → out
 
 ## 约定
 
+翻译、复审或校对任务可调用 `model:pi/magpie/group/daily-work` 辅助工作（如并行复审、交叉检查）；
+其结论仍须按本文件的术语优先级、上下文与提交门禁核对后采用。
+
 目录名小写连字符；`menu_translation/` 下 MCM 与 SKSE Menu Framework 的区别只看 `mods.toml` 条目，
 换框架只改路径与字段，目录不动。CLI 走 `config.setup_cli_logging`，`print` 只用于表格，
 不打印译文值（`--changed` 除外）。
