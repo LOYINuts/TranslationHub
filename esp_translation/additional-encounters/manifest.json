@@ -1,0 +1,12 @@
+{
+  "module_name": "Additional Encounters - zh_CN",
+  "display_name": "Additional Encounters - zh_CN",
+  "version": "1.0",
+  "nexus_id": "199078",
+  "description": "Additional Encounters 简体中文 ESP 汉化。请先安装原版模组，再用本汉化覆盖 Additional Encounters.esp。",
+  "archive": "F:/games/MO2data/MYSSE/downloads/Additional Encounters 199078 1.0 2026-12-26T14-54Z qTl1Soabv.rar",
+  "plugins": {
+    "Additional Encounters.esp": ""
+  },
+  "output_fomod": "F:/archive/FOMOD/Additional Encounters - zh_CN"
+}
