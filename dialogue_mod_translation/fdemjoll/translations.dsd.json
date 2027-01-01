@@ -3646,7 +3646,7 @@
   },
   {
     "original": "I say we burn down the whole Goldenglow Estate. There's only scum and mercenaries here anyway - let's rob the Black-Briars of their honey.",
-    "string": "要我说，索性把金色光辉庄园一把火烧了！这儿除了渣滓和雇来的打手，什么都没有——顺手把黑棘家的蜜和钱全搬走。",
+    "string": "要我说，索性把金色光辉庄园一把火烧了！这儿除了渣滓和雇来的打手，什么都没有——干脆把黑棘家的蜂蜜全抢走。",
     "status": "TranslationComplete",
     "form_id": "05000940|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -4663,7 +4663,7 @@
   },
   {
     "original": "I'm leaving you for good. Take that as my last mercy - I should've cut you down as I would any criminal.",
-    "string": "从今往后，我再不会跟你走。就当这是我最后留的情面——换了别的罪犯，我早一剑砍了你。",
+    "string": "从今往后，我们一刀两断。就当这是我最后一次手下留情——换了别的罪犯，我早一剑砍了你。",
     "status": "TranslationComplete",
     "form_id": "05000A19|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -4771,7 +4771,7 @@
   },
   {
     "original": "I'm leaving you for good. Take that as my last mercy - for I should cut you down as I would any criminal.",
-    "string": "从今往后，我再不会跟你走。就当这是我最后留的情面——换了别的罪犯，我早一剑砍了你。",
+    "string": "从今往后，我们一刀两断。就当这是我最后一次手下留情——换了别的罪犯，我早一剑砍了你。",
     "status": "TranslationComplete",
     "form_id": "05000A2D|FDE Mjoll.esp",
     "type": "INFO NAM1",
