@@ -82,7 +82,7 @@
   },
   {
     "original": "<font face=\"$HandwrittenFont\"><font size='18'>\r\n\r\n<b>1st of Last Seed</b>\r\nLife is good! Ever since I set out on my travels with my faithful dog Fluffy, every day brings something new! Just this morning, I ran into a caravan of those cat-people (I believe they call themselves 'Khajeets', or something like that). Their leader was kind enough to give Fluffy some exotic treats from distant lands. My boy really liked them!\r\nI can't wait to see what tomorrow has in store for us!\r\n\r\n<b>9th of Last Seed</b>\r\nToday, as usual, I stopped for a rest, lit a campfire when, out of the blue, a skeever jumped out at me from the bushes! I didn't have a weapon handy, and if it weren't for Fluffy, it would have definitely torn me to pieces! That skeever fought desperatly, but Fluffy managed to defeat it, getting away with just a couple of bites. I'm not too worried, his wounds heal fast.\r\n\r\n<b>13th of Last Seed</b>\r\nFluffy isn't feeling well today: he's not eating anything and barely drinking. I hope he'll be okay.\r\n\r\n<b>14th of Last Seed</b>\r\nFluffy is feeling better today, but he's started acting strangely. Sometimes he seems lost, stares at one spot for a long time, and doesn't respond when I call him. What's wrong with him?\r\n\r\n<b>15th of Last Seed</b>\r\nToday, Fluffy lunged at me! I managed to push him away. He would have kept attacking me if I hadn't thrown him a piece of meat I had in my bag. Oh gods, could he have caught something from that skeever? I've heard there's an alchemist living in Falkreath, they must have something that can help Fluffy. I need to take him there before it's too late.\r\n\r\n</font>",
-    "string": "<font face=\"$HandwrittenFont\"><font size='18'>\n\n<b>末种月1日</b>\n生活真美好！自从我带着忠犬毛球踏上旅途，每一天都充满新鲜事！就在今天早上，我遇到了一支猫人商队（我记得他们自称“卡吉特”之类的）。他们的首领很慷慨，给了毛球一些来自远方的异域零食。我家宝贝特别喜欢。\n我等不及想知道明天会有什么在等着我们！\n\n<b>末种月9日</b>\n今天和往常一样，我停下来休息，生起篝火，突然一只恶鼠从灌木丛里朝我扑来！我手边没有武器，要不是毛球，我肯定被它撕成碎片了！那只恶鼠拼命反抗，但毛球还是击败了它，只被咬了几口。我不太担心，它的伤口愈合得很快。\n\n<b>末种月13日</b>\n毛球今天不太舒服：什么都不吃，水也几乎不喝。希望它没事。\n\n<b>末种月14日</b>\n毛球今天好些了，但开始行为古怪。有时它像迷了路，盯着一个地方看很久，我叫它也没反应。它怎么了？\n\n<b>末种月15日</b>\n今天，毛球扑向了我！我设法把它推开。要不是我把包里的一块肉扔给它，它还会继续攻击我。天哪，它是不是从那只恶鼠身上染上了什么？我听说佛克瑞斯住着一位炼金师，他们一定有办法帮毛球。我得在来不及之前带它去那里。\n\n</font>",
+    "string": "<font face=\"$HandwrittenFont\"><font size='18'>\r\n\r\n<b>末种月1日</b>\r\n生活真美好！自从我带着忠犬毛球踏上旅途，每一天都充满新鲜事！就在今天早上，我遇到了一支猫人商队（我记得他们自称“卡吉特”之类的）。他们的首领很慷慨，给了毛球一些来自远方的异域零食。我家宝贝特别喜欢。\r\n我等不及想知道明天会有什么在等着我们！\r\n\r\n<b>末种月9日</b>\r\n今天和往常一样，我停下来休息，生起营火，突然一只恶鼠从灌木丛里朝我扑来！我手边没有武器，要不是毛球，我肯定被它撕成碎片了！那只恶鼠拼命反抗，但毛球还是击败了它，只被咬了几口。我不太担心，它的伤口愈合得很快。\r\n\r\n<b>末种月13日</b>\r\n毛球今天不太舒服：什么都不吃，水也几乎不喝。希望它没事。\r\n\r\n<b>末种月14日</b>\r\n毛球今天好些了，但开始行为古怪。有时它像迷了路，盯着一个地方看很久，我叫它也没反应。它怎么了？\r\n\r\n<b>末种月15日</b>\r\n今天，毛球扑向了我！我设法把它推开。要不是我把包里的一块肉扔给它，它还会继续攻击我。天哪，它是不是从那只恶鼠身上染上了什么？我听说佛克瑞斯住着一位炼金术士，他们一定有办法帮毛球。我得在来不及之前带它去那里。\r\n\r\n</font>",
     "status": "TranslationComplete",
     "form_id": "06000007|Additional Encounters.esp",
     "type": "BOOK DESC",
@@ -100,7 +100,7 @@
   },
   {
     "original": "<font face=\"$HandwrittenFont\" size=\"18\">\r\nAzad, it's been two years since your last visit to Sentinel. I know you're busy with your travels, but you could have visited your sister more often. In worrying times like these, the family should stick together.\r\n- Riza\r\n</font>",
-    "string": "<font face=\"$HandwrittenFont\" size=\"18\">\n阿扎德，距离你上次来哨兵城已经两年了。我知道你忙于旅行，但你本可以多来看看你姐姐。在这种令人忧心的时刻，家人应该团结在一起。\n- 丽扎\n</font>",
+    "string": "<font face=\"$HandwrittenFont\" size=\"18\">\r\n阿扎德，距离你上次来哨卫城已经两年了。我知道你忙于旅行，但你本可以多来看看你姐姐。在这种令人忧心的时刻，家人应该团结在一起。\r\n- 丽扎\r\n</font>",
     "status": "TranslationComplete",
     "form_id": "06000049|Additional Encounters.esp",
     "type": "BOOK DESC",
@@ -118,7 +118,7 @@
   },
   {
     "original": "<font face=\"$HandwrittenFont\" size=\"20\">\r\nI've set up this area in case any of you travelers want to practice your archery skills. I've left a few arrows and my old bow here, feel free to use them.\r\n\r\n-A Kind Stranger\r\n</font>",
-    "string": "<font face=\"$HandwrittenFont\" size=\"20\">\n我布置了这个区域，供你们这些旅人练习箭术。我在这里留了几支箭和我的旧弓，随意使用。\n\n-一位好心的陌生人\n</font>",
+    "string": "<font face=\"$HandwrittenFont\" size=\"20\">\r\n我布置了这个区域，供你们这些旅行者练习箭术。我在这里留了几支箭和我的旧弓，随意使用。\r\n\r\n-一位好心的陌生人\r\n</font>",
     "status": "TranslationComplete",
     "form_id": "06000061|Additional Encounters.esp",
     "type": "BOOK DESC",
@@ -136,7 +136,7 @@
   },
   {
     "original": "<font face='$HandwrittenFont'>\r\n<font size='18'>\r\nA few hours ago, a strange anomaly appeared in the rocky terrain between the Shrine of Azura and Winterhold. It resembles the Frost Blizzard spell, but is many times more powerful and knocks down anyone who dares to approach it.\r\nUnfortunately, we have been unable to determine the cause of this phenomenon, but the most important thing is that it poses no danger to either Winterhold or the College.\r\nOur Master Wizard, Tolfdir, has suggested that the anomaly will dissipate on its own in a few days. Just in case, we continue to observe it.\r\n</font>",
-    "string": "<font face='$HandwrittenFont'>\n<font size='18'>\n几小时前，阿祖拉祭坛与冬堡之间的岩石地带出现了一个奇怪的异常。它类似霜冻暴雪法术，但威力强了许多倍，会击倒任何胆敢靠近的人。\n遗憾的是，我们无法确定这一现象的原因，但最重要的是，它对冬堡和学院都没有危险。\n我们的首席法师托夫迪尔认为，异常会在几天后自行消散。为以防万一，我们会继续观察它。\n</font>",
+    "string": "<font face='$HandwrittenFont'>\r\n<font size='18'>\r\n几小时前，阿祖拉祭坛与冬堡之间的岩石地带出现了一个奇怪的异常。它类似寒霜暴风雪法术，但威力强了许多倍，会击倒任何胆敢靠近的人。\r\n遗憾的是，我们无法确定这一现象的原因，但最重要的是，它对冬堡和学院都没有危险。\r\n我们的大秘法师托夫迪尔认为，异常会在几天后自行消散。为以防万一，我们会继续观察它。\r\n</font>",
     "status": "TranslationComplete",
     "form_id": "060000C3|Additional Encounters.esp",
     "type": "BOOK DESC",
@@ -145,7 +145,7 @@
   },
   {
     "original": "A Bloodstained Note",
-    "string": "血迹斑斑的便条",
+    "string": "沾有血迹的字条",
     "status": "TranslationComplete",
     "form_id": "060000D5|Additional Encounters.esp",
     "type": "BOOK FULL",
@@ -154,7 +154,7 @@
   },
   {
     "original": "<font face='$HandwrittenFont'><font size='18'>\r\nDo it. Kill me. Please.\r\n</font>\r\n\r\n",
-    "string": "<font face='$HandwrittenFont'><font size='18'>\n动手吧。杀了我。求你了。\n</font>\n\n",
+    "string": "<font face='$HandwrittenFont'><font size='18'>\r\n动手吧。杀了我。求你了。\r\n</font>\r\n\r\n",
     "status": "TranslationComplete",
     "form_id": "060000D5|Additional Encounters.esp",
     "type": "BOOK DESC",
@@ -172,7 +172,7 @@
   },
   {
     "original": "<font face=\"$HandwrittenFont\">\r\nWe have received reports that Talos worshippers may be hiding in a shack west of Fort Hraggstad. Go there and bring them to Northwatch Keep for questioning. If anyone resists, kill them all. Let this serve as a warning to anyone who still worships false gods.\r\n\r\n- E\r\n</font>",
-    "string": "<font face=\"$HandwrittenFont\">\n我们收到报告，塔洛斯崇拜者可能藏在哈格斯塔德堡以西的一间小屋里。去那里把他们带到北望堡垒审问。若有反抗者，全部杀掉。让这件事成为对所有仍在崇拜伪神者的警告。\n\n- E\n</font>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n我们收到报告，塔洛斯崇拜者可能藏在哈格斯塔德堡以西的一间小屋里。去那里把他们带到北望堡垒审问。若有反抗者，全部杀掉。让这件事成为对所有仍在崇拜伪神者的警告。\r\n\r\n- E\r\n</font>",
     "status": "TranslationComplete",
     "form_id": "0600013F|Additional Encounters.esp",
     "type": "BOOK DESC",
@@ -190,7 +190,7 @@
   },
   {
     "original": "<font face=\"$HandwrittenFont\" size=\"18\">\r\nMy son, my dear son, please come home. After your father passed away, you're the only one I have left. I can't lose you, too. Give up your wanderings and return to Windhelm, I beg you.\r\n</font>",
-    "string": "<font face=\"$HandwrittenFont\" size=\"18\">\n我的儿子，我亲爱的儿子，请回家吧。你父亲去世后，你是我唯一剩下的人。我不能再失去你了。放弃流浪，回到风舵城吧，我求你了。\n</font>",
+    "string": "<font face=\"$HandwrittenFont\" size=\"18\">\r\n我的儿子，我亲爱的儿子，请回家吧。你父亲去世后，你是我唯一剩下的人。我不能再失去你了。放弃流浪，回到风舵城吧，我求你了。\r\n</font>",
     "status": "TranslationComplete",
     "form_id": "0600016C|Additional Encounters.esp",
     "type": "BOOK DESC",
@@ -208,7 +208,7 @@
   },
   {
     "original": "<font face=\"$HandwrittenFont\" size=\"18\">\r\nA future lost. A victory undone. Sands of time scattered by fate.\r\n</font>",
-    "string": "<font face=\"$HandwrittenFont\" size=\"18\">\n失去的未来。逆转的胜利。被命运吹散的时间之沙。\n</font>",
+    "string": "<font face=\"$HandwrittenFont\" size=\"18\">\r\n失去的未来。逆转的胜利。被命运吹散的时间之沙。\r\n</font>",
     "status": "TranslationComplete",
     "form_id": "06000194|Additional Encounters.esp",
     "type": "BOOK DESC",
@@ -226,7 +226,7 @@
   },
   {
     "original": "<font face='$MageScriptFont'><font size='90'><p align='center'>\r\nSCAM",
-    "string": "<font face='$MageScriptFont'><font size='90'><p align='center'>\n骗局",
+    "string": "<font face='$MageScriptFont'><font size='90'><p align='center'>\r\n骗局",
     "status": "TranslationComplete",
     "form_id": "060001AC|Additional Encounters.esp",
     "type": "BOOK DESC",
@@ -244,7 +244,7 @@
   },
   {
     "original": "<font face='$HandwrittenFont'><font size='18'>\r\nWelcome to Lionel's Magic Emporium!\r\n\r\nHere you can find:\r\nHigh-quality magic items at reasonable prices!\r\n\r\nVarious potions made by the best alchemists!\r\n\r\nRare artifacts of the Merethic Era!\r\n\r\nUnique spell tomes from the personal collection of the powerful Dunmer wizard Divayth Fyr!\r\n\r\nAnd many other items!\r\n</font>",
-    "string": "<font face='$HandwrittenFont'><font size='18'>\n欢迎光临莱昂内尔的魔法商店！\n\n在这里你可以找到：\n价格合理的优质魔法物品！\n\n由最优秀炼金师制作的各种药水！\n\n精灵纪元的稀有神器！\n\n强大丹莫法师迪维斯·菲尔私人收藏的独特法术书！\n\n以及许多其他物品！\n</font>",
+    "string": "<font face='$HandwrittenFont'><font size='18'>\r\n欢迎光临莱昂内尔的魔法商店！\r\n\r\n在这里你可以找到：\r\n价格合理的优质魔法物品！\r\n\r\n由最优秀的炼金术士制作的各种药水！\r\n\r\n精灵纪元的稀有神器！\r\n\r\n强大的丹莫法师迪维斯·菲尔私人收藏的独特法术书！\r\n\r\n以及许多其他物品！\r\n</font>",
     "status": "TranslationComplete",
     "form_id": "060001AE|Additional Encounters.esp",
     "type": "BOOK DESC",
@@ -262,7 +262,7 @@
   },
   {
     "original": "<font face=\"$HandwrittenFont\" size=\"20\">\r\nHere students can practice their ability to hit targets with various spells. Practice as long as you like, but please don't forget about safety measures; we don't want another incident on our hands.\r\n\r\n\r\n-  Faralda\r\n</font>",
-    "string": "<font face=\"$HandwrittenFont\" size=\"20\">\n学生们可以在这里练习用各种法术击中目标。想练多久都行，但请不要忘记安全措施；我们可不想再出一次事故。\n\n\n-  法劳达\n</font>",
+    "string": "<font face=\"$HandwrittenFont\" size=\"20\">\r\n学生们可以在这里练习用各种法术击中目标。想练多久都行，但请不要忘记安全措施；我们可不想再出一次事故。\r\n\r\n\r\n-  法劳达\r\n</font>",
     "status": "TranslationComplete",
     "form_id": "0600020D|Additional Encounters.esp",
     "type": "BOOK DESC",
@@ -280,7 +280,7 @@
   },
   {
     "original": "<font face=\"$HandwrittenFont\" size=\"18\">\r\nBring me a nice, crisp piece of meat! Bring me a nice, crisp piece of meat! Bring me a nice, crisp piece of meat! Bring me a nice, crisp piece of meat! Bring me a nice, crisp piece of meat! Bring me a nice, crisp piece of meat! Bring me a nice, crisp piece of meat! Bring me a nice, crisp piece of meat! Bring me a nice, crisp piece of meat! Bring me a nice, crisp piece of meat! Bring me a nice, crisp piece of meat! Bring me a nice, crisp piece of meat!\r\n</font>",
-    "string": "<font face=\"$HandwrittenFont\" size=\"18\">\n给我带一块鲜嫩酥脆的肉来！给我带一块鲜嫩酥脆的肉来！给我带一块鲜嫩酥脆的肉来！给我带一块鲜嫩酥脆的肉来！给我带一块鲜嫩酥脆的肉来！给我带一块鲜嫩酥脆的肉来！给我带一块鲜嫩酥脆的肉来！给我带一块鲜嫩酥脆的肉来！给我带一块鲜嫩酥脆的肉来！给我带一块鲜嫩酥脆的肉来！给我带一块鲜嫩酥脆的肉来！给我带一块鲜嫩酥脆的肉来！\n</font>",
+    "string": "<font face=\"$HandwrittenFont\" size=\"18\">\r\n给我带一块鲜嫩酥脆的肉来！给我带一块鲜嫩酥脆的肉来！给我带一块鲜嫩酥脆的肉来！给我带一块鲜嫩酥脆的肉来！给我带一块鲜嫩酥脆的肉来！给我带一块鲜嫩酥脆的肉来！给我带一块鲜嫩酥脆的肉来！给我带一块鲜嫩酥脆的肉来！给我带一块鲜嫩酥脆的肉来！给我带一块鲜嫩酥脆的肉来！给我带一块鲜嫩酥脆的肉来！给我带一块鲜嫩酥脆的肉来！\r\n</font>",
     "status": "TranslationComplete",
     "form_id": "06000232|Additional Encounters.esp",
     "type": "BOOK DESC",
@@ -298,7 +298,7 @@
   },
   {
     "original": "<font face=\"$DaedricFont\">\r\nTHE MORTAL IS WEAK HE CAN NO LONGER BIND ME TO HIS WILL I SHALL SLAY HIM AS HE SLEEPS AND AT LAST I WILL BE FREED FROM MY CHAINS\r\n</font>",
-    "string": "<font face=\"$DaedricFont\">\n凡人很弱小，他再也无法把我束缚在他的意志之下。我会在他沉睡时杀死他，最终我将摆脱枷锁。\n</font>",
+    "string": "<font face=\"$DaedricFont\">\r\n凡人很弱小，他再也无法把我束缚在他的意志之下。我会在他沉睡时杀死他，最终我将摆脱枷锁。\r\n</font>",
     "status": "TranslationComplete",
     "form_id": "06000234|Additional Encounters.esp",
     "type": "BOOK DESC",
@@ -316,7 +316,7 @@
   },
   {
     "original": "<font face=\"$HandwrittenFont\" size=\"18\">\r\nOne last score, and I'll be gone from that insufferable place forever. Can't wait to return to Black Marsh.\r\n</font>",
-    "string": "<font face=\"$HandwrittenFont\" size=\"18\">\n干完最后一票，我就永远离开那个令人难以忍受的地方。我迫不及待想回黑沼泽了。\n</font>",
+    "string": "<font face=\"$HandwrittenFont\" size=\"18\">\r\n干完最后一票，我就永远离开那个令人难以忍受的地方。我迫不及待想回黑沼泽了。\r\n</font>",
     "status": "TranslationComplete",
     "form_id": "06000274|Additional Encounters.esp",
     "type": "BOOK DESC",
@@ -325,7 +325,7 @@
   },
   {
     "original": "Marked for Sacrifice",
-    "string": "献祭标记",
+    "string": "祭品标记",
     "status": "TranslationComplete",
     "form_id": "06000288|Additional Encounters.esp",
     "type": "BOOK FULL",
@@ -334,7 +334,7 @@
   },
   {
     "original": "The new sacrificial lamb has been chosen! Their dead body and soul will serve our master many times over. Find them and drive a dagger through their heart.\r\n",
-    "string": "新的祭品羔羊已经选定！他们的尸体与灵魂将多次侍奉我们的主人。找到他们，把匕首刺进他们的心脏。\n",
+    "string": "新的祭品羔羊已经选定！他们的尸体与灵魂将多次侍奉我们的主人。找到他们，把匕首刺进他们的心脏。\r\n",
     "status": "TranslationComplete",
     "form_id": "06000288|Additional Encounters.esp",
     "type": "BOOK DESC",
@@ -352,7 +352,7 @@
   },
   {
     "original": "<font face=\"$HandwrittenFont\" size=\"20\">\r\nHere, recruits can practice shooting targets with a crossbow. Make every bolt count. If you hesitate or miss on a mission, a vampire will lunge for your throat before you know it, so shoot these targets like your life depends on it.\r\n</font>",
-    "string": "<font face=\"$HandwrittenFont\" size=\"20\">\n新兵可以在这里练习用弩射击目标。每一支弩矢都要珍惜。如果在任务中犹豫或失手，吸血鬼会在你反应过来之前扑向你的喉咙，所以把这些靶子当成性命攸关来射。\n</font>",
+    "string": "<font face=\"$HandwrittenFont\" size=\"20\">\r\n新兵可以在这里练习用弩射击目标。每一支弩矢都要珍惜。如果在任务中犹豫或失手，吸血鬼会在你反应过来之前扑向你的喉咙，所以把这些靶子当成性命攸关来射。\r\n</font>",
     "status": "TranslationComplete",
     "form_id": "06000297|Additional Encounters.esp",
     "type": "BOOK DESC",
@@ -361,7 +361,7 @@
   },
   {
     "original": "Carriage Driver's Note",
-    "string": "马车夫的便条",
+    "string": "车队车夫的纸条",
     "status": "TranslationComplete",
     "form_id": "060002AF|Additional Encounters.esp",
     "type": "BOOK FULL",
@@ -370,7 +370,7 @@
   },
   {
     "original": "<font face=\"$HandwrittenFont\" size=\"18\">\r\nOh, I broke a damn wheel! Now I'm stuck here. Alone. In the middle of the frozen wasteland...\r\n</font>",
-    "string": "<font face=\"$HandwrittenFont\" size=\"18\">\n唉，我弄坏了一个该死的车轮！现在我困在这里了。孤身一人。在这片冰封荒野中央……\n</font>",
+    "string": "<font face=\"$HandwrittenFont\" size=\"18\">\r\n唉，我弄坏了一个该死的车轮！现在我困在这里了。孤身一人。在这片冰封荒野中央……\r\n</font>",
     "status": "TranslationComplete",
     "form_id": "060002AF|Additional Encounters.esp",
     "type": "BOOK DESC",
@@ -388,7 +388,7 @@
   },
   {
     "original": "<font face=\"$HandwrittenFont\" size=\"18\">\r\nListen, brother. If we pull off this contract, we'll be practically swimming in septims. I met some adventurer the other day, and he gave me a few tips on how to slay a giant.\r\nFirst, you have to assert dominance. You have to show the giant that you aren't scared of it. To do that, we should slowly walk into its territory with serious expressions on our faces. Then, we have to taunt the giant. Once it realizes it's been humiliated on its own territory, it'll basically surrender and drop to its knees. After that, we finish it off with our swords.\r\nSee? It's simple. Most mercenaries don't take contracts on giants because they're scared shitless of them, but we're not your usual milk-drinkers. We are professionals! So, I'll be waiting for you outside Bleakwind Basin. Don't be late, or I'll kill it myself and claim all the gold!\r\n</font>",
-    "string": "<font face=\"$HandwrittenFont\" size=\"18\">\n听着，兄弟。要是我们完成这份契约，我们就能在塞普汀金币里游泳了。前几天我遇到一个冒险者，他给了我一些杀巨人的窍门。\n首先，你得确立支配地位。你得让巨人知道你不怕它。为此，我们应该板着脸慢慢走进它的领地。然后，我们得挑衅巨人。一旦它意识到自己在自己的领地上被羞辱了，它基本上就会投降，跪倒在地。之后，我们就用剑结果它。\n看吧？很简单。大多数佣兵不敢接巨人的契约，因为他们怕得要死，但我们可不是一般的喝奶娃。我们是专业的！所以，我会在阴风盆地外面等你。别迟到，不然我就自己杀了它，独吞所有金币！\n</font>",
+    "string": "<font face=\"$HandwrittenFont\" size=\"18\">\r\n听着，兄弟。要是我们完成这份契约，我们就能在塞普汀金币里游泳了。前几天我遇到一个冒险家，他给了我一些杀巨人的窍门。\r\n首先，你得确立支配地位。你得让巨人知道你不怕它。为此，我们应该板着脸慢慢走进它的领地。然后，我们得嘲讽巨人。一旦它意识到自己在自己的领地上被羞辱了，它基本上就会投降，跪倒在地。之后，我们就用剑结果它。\r\n看吧？很简单。大多数佣兵不敢接巨人的契约，因为他们怕得要死，但我们可不是那种喝奶的软蛋。我们是专业的！所以，我会在阴风盆地外面等你。别迟到，不然我就自己杀了它，独吞所有金币！\r\n</font>",
     "status": "TranslationComplete",
     "form_id": "060002CA|Additional Encounters.esp",
     "type": "BOOK DESC",
@@ -442,7 +442,7 @@
   },
   {
     "original": "Azura's Crystal",
-    "string": "阿祖拉的晶体",
+    "string": "阿祖拉的水晶",
     "status": "TranslationComplete",
     "form_id": "060002DB|Additional Encounters.esp",
     "type": "MISC FULL",
@@ -487,7 +487,7 @@
   },
   {
     "original": "Traveler",
-    "string": "旅人",
+    "string": "旅行者",
     "status": "TranslationComplete",
     "form_id": "0600003F|Additional Encounters.esp",
     "type": "NPC_ FULL",
@@ -505,7 +505,7 @@
   },
   {
     "original": "Traveler",
-    "string": "旅人",
+    "string": "旅行者",
     "status": "TranslationComplete",
     "form_id": "06000077|Additional Encounters.esp",
     "type": "NPC_ FULL",
@@ -523,7 +523,7 @@
   },
   {
     "original": "Drunken Carriage Driver",
-    "string": "醉酒的马车夫",
+    "string": "醉酒的马车车夫",
     "status": "TranslationComplete",
     "form_id": "06000096|Additional Encounters.esp",
     "type": "NPC_ FULL",
@@ -559,7 +559,7 @@
   },
   {
     "original": "Traveler",
-    "string": "旅人",
+    "string": "旅行者",
     "status": "TranslationComplete",
     "form_id": "060000B6|Additional Encounters.esp",
     "type": "NPC_ FULL",
@@ -595,7 +595,7 @@
   },
   {
     "original": "Skooma Addict",
-    "string": "斯库玛成瘾者",
+    "string": "斯库玛上瘾者",
     "status": "TranslationComplete",
     "form_id": "060000E6|Additional Encounters.esp",
     "type": "NPC_ FULL",
@@ -604,7 +604,7 @@
   },
   {
     "original": "Thalmor Agent",
-    "string": "梭默特工",
+    "string": "梭默间谍",
     "status": "TranslationComplete",
     "form_id": "06000118|Additional Encounters.esp",
     "type": "NPC_ FULL",
@@ -613,7 +613,7 @@
   },
   {
     "original": "Thalmor Agent",
-    "string": "梭默特工",
+    "string": "梭默间谍",
     "status": "TranslationComplete",
     "form_id": "0600011E|Additional Encounters.esp",
     "type": "NPC_ FULL",
@@ -640,7 +640,7 @@
   },
   {
     "original": "Traveler",
-    "string": "旅人",
+    "string": "旅行者",
     "status": "TranslationComplete",
     "form_id": "06000169|Additional Encounters.esp",
     "type": "NPC_ FULL",
@@ -694,7 +694,7 @@
   },
   {
     "original": "Traveler",
-    "string": "旅人",
+    "string": "旅行者",
     "status": "TranslationComplete",
     "form_id": "060001B8|Additional Encounters.esp",
     "type": "NPC_ FULL",
@@ -802,7 +802,7 @@
   },
   {
     "original": "Farmer",
-    "string": "农夫",
+    "string": "农民",
     "status": "TranslationComplete",
     "form_id": "0600025E|Additional Encounters.esp",
     "type": "NPC_ FULL",
@@ -811,7 +811,7 @@
   },
   {
     "original": "Treasure Hunter",
-    "string": "寻宝者",
+    "string": "宝藏猎人",
     "status": "TranslationComplete",
     "form_id": "06000271|Additional Encounters.esp",
     "type": "NPC_ FULL",
@@ -820,7 +820,7 @@
   },
   {
     "original": "Traveler",
-    "string": "旅人",
+    "string": "旅行者",
     "status": "TranslationComplete",
     "form_id": "0600027C|Additional Encounters.esp",
     "type": "NPC_ FULL",
@@ -829,7 +829,7 @@
   },
   {
     "original": "Daedra Worshipper",
-    "string": "迪德拉崇拜者",
+    "string": "迪德拉信奉者",
     "status": "TranslationComplete",
     "form_id": "06000283|Additional Encounters.esp",
     "type": "NPC_ FULL",
@@ -838,7 +838,7 @@
   },
   {
     "original": "Daedra Worshipper",
-    "string": "迪德拉崇拜者",
+    "string": "迪德拉信奉者",
     "status": "TranslationComplete",
     "form_id": "06000285|Additional Encounters.esp",
     "type": "NPC_ FULL",
@@ -847,7 +847,7 @@
   },
   {
     "original": "Daedra Worshipper",
-    "string": "迪德拉崇拜者",
+    "string": "迪德拉信奉者",
     "status": "TranslationComplete",
     "form_id": "06000287|Additional Encounters.esp",
     "type": "NPC_ FULL",
@@ -856,7 +856,7 @@
   },
   {
     "original": "Carriage Driver",
-    "string": "马车夫",
+    "string": "马车车夫",
     "status": "TranslationComplete",
     "form_id": "060002A6|Additional Encounters.esp",
     "type": "NPC_ FULL",
