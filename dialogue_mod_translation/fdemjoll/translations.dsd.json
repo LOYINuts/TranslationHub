@@ -37,7 +37,7 @@
   },
   {
     "original": "To call it a guild is ridiculous. How can people who would betray one another over a gold coin be considered part of an association?",
-    "string": "把他们叫做公会都很荒谬。为了一枚金币就能背叛彼此的人怎么能被视为一个集体的各部分？",
+    "string": "把他们称作公会都算荒唐。一群为了一枚金币就能彼此背叛的人，怎么能算是一个组织的成员？",
     "status": "TranslationComplete",
     "form_id": "000452EE|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -73,7 +73,7 @@
   },
   {
     "original": "He nursed me back to life after my misadventure in Mzinchaleft.",
-    "string": "我在姆津查莱夫特遭遇不幸后，他帮助了我，不是他我可能就死了。",
+    "string": "我在姆津查莱夫特遇险后，是他悉心照料，把我从死亡边缘拉了回来。",
     "status": "TranslationComplete",
     "form_id": "05000803|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -127,7 +127,7 @@
   },
   {
     "original": "What? Gods, no! I've never seen him that way.",
-    "string": "啥玩意，别，我就没这么看待过他。",
+    "string": "什么？天哪，当然不是！我从来没那样看待过他。",
     "status": "TranslationComplete",
     "form_id": "05000806|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -136,7 +136,7 @@
   },
   {
     "original": "I'd brave the Deadlands and Coldharbor if I had to save him from there, as I would anyone who saved my life.",
-    "string": "如果我必须从死地和冷港救回他，我会无惧无畏，就像我会报答每个帮助过我的人。",
+    "string": "如果要把他从死地或冷港救回来，我眉头都不会皱一下——任何救过我命的人，我都会这么做。",
     "status": "TranslationComplete",
     "form_id": "05000808|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -145,7 +145,7 @@
   },
   {
     "original": "But I just don't have those feelings for him. We see each other as friends, that's all.",
-    "string": "但我对他没有额...恋爱的感觉，我们只是挚友。",
+    "string": "但我对他没有那种感觉……我们只是朋友。",
     "status": "TranslationComplete",
     "form_id": "05000808|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -172,7 +172,7 @@
   },
   {
     "original": "So am I.",
-    "string": "我也很荣幸他是我朋友。",
+    "string": "我也一样。",
     "status": "TranslationComplete",
     "form_id": "0500080D|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -262,7 +262,7 @@
   },
   {
     "original": "Still, a close family's death must have been hard.",
-    "string": "尽管如此，一个亲密的家人的离世一定让你很痛苦。",
+    "string": "尽管如此，至亲的离世一定令你很痛苦。",
     "status": "TranslationComplete",
     "form_id": "05000815|FDE Mjoll.esp",
     "type": "DIAL FULL",
@@ -289,7 +289,7 @@
   },
   {
     "original": "I was lucky that I even survived the ordeal... but even luckier that I could reflect on my father's final lesson, and become better.",
-    "string": "我很幸运，我从苦难中存活了下来...但更幸运的是，我可以反思父亲的最后一课，并变得更强。",
+    "string": "我很幸运，能从这场劫难中活下来……但更幸运的是，我得以体悟父亲的最后一课，并变得更坚强。",
     "status": "TranslationComplete",
     "form_id": "05000816|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -343,7 +343,7 @@
   },
   {
     "original": "The raging fire of the Red Mountain, the towering temples of Blacklight, the ancient relics of Mournhold - none of those I'll ever forget.",
-    "string": "红山的熊熊烈火、黑光高耸的神庙、哀伤要塞的古老遗迹 - 这些我都永远不会忘记。",
+    "string": "红山的熊熊烈火、黑光高耸的神庙、哀伤之城的古老遗迹——这些我都永远不会忘记。",
     "status": "TranslationComplete",
     "form_id": "05000818|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -379,7 +379,7 @@
   },
   {
     "original": "That's why now is the best time to pick up my old profession.",
-    "string": "这就是为什么现在干回我老本行的最佳时机。",
+    "string": "所以现在正是我重操旧业的最佳时机。",
     "status": "TranslationComplete",
     "form_id": "0500081A|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -397,7 +397,7 @@
   },
   {
     "original": "I don't really dislike the city itself. If law and order had prevailed in Riften, it would've been a lovely place to live in.",
-    "string": "我其实并不讨厌这座城市本身。如果裂谷里还有王法的话，那将会是一个宜居的好地方。",
+    "string": "我其实并不讨厌这座城市本身。如果裂谷城还有法治可言，那本该是个宜居的好地方。",
     "status": "TranslationComplete",
     "form_id": "0500081D|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -496,7 +496,7 @@
   },
   {
     "original": "It's just the way of Riften.",
-    "string": "这就是裂谷城的风土人情。",
+    "string": "裂谷城向来如此。",
     "status": "TranslationComplete",
     "form_id": "05000822|FDE Mjoll.esp",
     "type": "DIAL FULL",
@@ -505,7 +505,7 @@
   },
   {
     "original": "I don't believe that. Riften was the birthplace of many famous Nord heroes.",
-    "string": "我不敢相信。裂谷是许多著名的诺德英雄的出生地。",
+    "string": "我可不信。裂谷城可是许多著名诺德英雄的出生地。",
     "status": "TranslationComplete",
     "form_id": "05000823|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -577,7 +577,7 @@
   },
   {
     "original": "A gaze upon Skyrim from the world's summit ought to be the highlight of my life as an adventurer.",
-    "string": "从世界之巅眺望天际应该是我作为冒险家一生的亮点。",
+    "string": "从世界之巅俯瞰天际，应该会是我冒险生涯中最精彩的一刻。",
     "status": "TranslationComplete",
     "form_id": "05000879|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -586,7 +586,7 @@
   },
   {
     "original": "So we're on a quest for an Elder Scroll. I'm just so glad I decided to partner with you in our adventure.",
-    "string": "所以我们正在寻找上古卷轴。还好我决定与你一起冒险。这太有意思了。",
+    "string": "所以我们正在寻找上古卷轴。我真庆幸自己决定与你结伴同行。",
     "status": "TranslationComplete",
     "form_id": "0500087A|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -604,7 +604,7 @@
   },
   {
     "original": "These Dawnguards seem to serve a good purpose.",
-    "string": "这些黎明守卫似乎有一个很好的目标。",
+    "string": "这些黎明守卫似乎在为正义的事业效力。",
     "status": "TranslationComplete",
     "form_id": "0500087E|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -631,7 +631,7 @@
   },
   {
     "original": "An expedition in the old vampire castle? Now we're talking.",
-    "string": "古老吸血鬼城堡的探险？真有意思。",
+    "string": "古老吸血鬼城堡的探险？这才像话。",
     "status": "TranslationComplete",
     "form_id": "05000881|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -676,7 +676,7 @@
   },
   {
     "original": "This Miraak calls for troubles, and troubles call for adventures.",
-    "string": "这个米拉克带来了麻烦，而探险的机会与之同行。",
+    "string": "这个米拉克爱惹麻烦，而麻烦正意味着冒险。",
     "status": "TranslationComplete",
     "form_id": "0500088D|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -694,7 +694,7 @@
   },
   {
     "original": "Apocrypha may hold long lost knowledge, but that's also how Hermaeus Mora lures you to his trap.",
-    "string": "异典可能蕴藏着早已失传的知识，但这也是赫马尤斯·莫拉引诱你落入他的陷阱的方式。",
+    "string": "异典可能蕴藏着早已失传的知识，但这也是赫麦尤斯·莫拉引诱你落入陷阱的方式。",
     "status": "TranslationComplete",
     "form_id": "0500088F|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -703,7 +703,7 @@
   },
   {
     "original": "It's time to finish Miraak and have payback for all he's done.",
-    "string": "是时候终结米拉克并为他所做的一切付出代价了。",
+    "string": "是时候终结米拉克，让他为所做的一切付出代价了。",
     "status": "TranslationComplete",
     "form_id": "05000890|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -748,7 +748,7 @@
   },
   {
     "original": "The Red Mountain makes me recall many fond memories of my youth, when I was adventuring with my father.",
-    "string": "红山让我想起了很多我小时候时和父亲一起冒险的美好回忆。",
+    "string": "红山让我想起了许多童年时与父亲一同冒险的美好回忆。",
     "status": "TranslationComplete",
     "form_id": "05000894|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -1090,7 +1090,7 @@
   },
   {
     "original": "Bandits prey on the vulnerable and take advantage of those who can't defend themselves.",
-    "string": "强盗会掠夺弱势群体，并威胁那些没有自救能力的人。",
+    "string": "强盗会掠夺弱小，欺负那些无力自保的人。",
     "status": "TranslationComplete",
     "form_id": "05000842|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -1261,7 +1261,7 @@
   },
   {
     "original": "Riften, the city of corruption and crimes. Every moment of being here makes me wish I had done more.",
-    "string": "裂谷，腐败和犯罪之城。在这里的每一刻都让我希望自己做得更多。",
+    "string": "裂谷城，腐败与犯罪之城。在这里的每一刻都让我希望自己做得更多。",
     "status": "TranslationComplete",
     "form_id": "0500089F|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -1270,7 +1270,7 @@
   },
   {
     "original": "This place stinks almost as much as its inhabitants.",
-    "string": "这个地方几乎和它的居民一样腐败不堪。",
+    "string": "这地方简直和它的居民一样臭不可闻。",
     "status": "TranslationComplete",
     "form_id": "050008A0|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -1558,7 +1558,7 @@
   },
   {
     "original": "Provided you can somehow free yourselves from Maven's grasp, that is.",
-    "string": "前提是你能以某种方式将自己从玛雯的掌控中逃离出来。",
+    "string": "前提是你能设法摆脱玛雯的掌控。",
     "status": "TranslationComplete",
     "form_id": "0500086D|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -1576,7 +1576,7 @@
   },
   {
     "original": "I'm not sure if that's too much to ask of your guild, but... just do what you can, okay?",
-    "string": "我不确定对你的公会的要求是否太过分，但是...尽你所能，好吗？",
+    "string": "我不确定这样要求你的公会是否太过分，但是……尽力而为，好吗？",
     "status": "TranslationComplete",
     "form_id": "0500086D|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -1612,7 +1612,7 @@
   },
   {
     "original": "Well... I'm not sure how much effect my words have on you, but please -  just try not to add to Riften's sufferings. That's all I ask of you.",
-    "string": "好吧...我不确定我的话对你有多大影响，但是请尽量不要增加裂谷城的负担了。这就是我对你的全部要求。",
+    "string": "好吧……我不确定我的话对你有多大影响，但请尽量不要给裂谷城再添苦难了。这就是我对你的全部要求。",
     "status": "TranslationComplete",
     "form_id": "0500086F|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -1693,7 +1693,7 @@
   },
   {
     "original": "Joining our adventures was a great first step for her. Now she gets to practice in the real world.",
-    "string": "加入我们的冒险对她来说是伟大的第一步。现在她开始在探险中学习。",
+    "string": "加入我们的冒险对她来说是个很好的开始。现在她可以在真实世界里实践了。",
     "status": "TranslationComplete",
     "form_id": "050008A9|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -1783,7 +1783,7 @@
   },
   {
     "original": "Then let's do a better job than her old family.",
-    "string": "那我们就比她的家庭做得更好吧。",
+    "string": "那我们就比她原来的家人待她更好吧。",
     "status": "TranslationComplete",
     "form_id": "050008B0|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -1810,7 +1810,7 @@
   },
   {
     "original": "Hello, my love. I hope you're enjoying our adventures together.",
-    "string": "亲爱的。希望你能享受和我在一起的时光。",
+    "string": "亲爱的，你好。希望你喜欢我们一同冒险的日子。",
     "status": "TranslationComplete",
     "form_id": "05000887|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -1855,7 +1855,7 @@
   },
   {
     "original": "I hope we can travel together like this forever.",
-    "string": "希望我们能像这样永不分离。",
+    "string": "希望我们能一直这样结伴旅行。",
     "status": "TranslationComplete",
     "form_id": "0500088C|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -1936,7 +1936,7 @@
   },
   {
     "original": "Any thoughts about finding Esbern in the Ratway?",
-    "string": "鼠道里的伊斯本...你怎么看？",
+    "string": "鼠道里的伊思本……你怎么看？",
     "status": "TranslationComplete",
     "form_id": "050008C8|FDE Mjoll.esp",
     "type": "DIAL FULL",
@@ -1954,7 +1954,7 @@
   },
   {
     "original": "What do they gain out of shielding a Blade? I don't suppose he has enough coin to buy their protection.",
-    "string": "他们从保护一名刀锋中获得了什么好处？我认为伊斯本没有足够的钱来交保护费。",
+    "string": "他们从保护一名刀锋中获得了什么好处？我认为伊思本没有足够的钱来交保护费。",
     "status": "TranslationComplete",
     "form_id": "050008C9|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -1963,7 +1963,7 @@
   },
   {
     "original": "No. It's far more profitable for them to sell Esbern to the Thalmor, and that's what they're going to do.",
-    "string": "不。对他们来说，把伊斯本卖给梭默会更有利可图，这才是他们会做的事。",
+    "string": "不。对他们来说，把伊思本卖给梭默会更有利可图，这才是他们会做的事。",
     "status": "TranslationComplete",
     "form_id": "050008C9|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -1981,7 +1981,7 @@
   },
   {
     "original": "I wonder what kind of a city Riften could've been if Skooma doesn't exist.",
-    "string": "我想知道如果斯库玛不存在，裂谷会是什么样的城市。",
+    "string": "我在想，要是没有斯库玛，裂谷城会是个什么样的地方。",
     "status": "TranslationComplete",
     "form_id": "050008CC|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -1990,7 +1990,7 @@
   },
   {
     "original": "Beneath Lake Honrich are the bodies of many Skooma addicts. How they end up there, I'll leave to your imagination.",
-    "string": "霍利奇湖下面埋藏着许多斯库玛瘾君子的尸体。他们的结局如何，我就留给你想象吧。",
+    "string": "霍利奇湖下面沉着许多斯库玛瘾君子的尸体。他们是怎么到那儿去的，就留给你想象了。",
     "status": "TranslationComplete",
     "form_id": "050008CD|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -2008,7 +2008,7 @@
   },
   {
     "original": "I have a feeling that stopping Sarthis's gang is but a hollow victory, seeing Skooma dealers still run rampant in this city.",
-    "string": "我有一种感觉，看到斯库玛经销商仍然在这座城市猖獗，阻止萨迪斯的团伙只是一场空洞的胜利。",
+    "string": "看着斯库玛贩子仍在这座城市里横行，我总觉得端掉萨迪斯的团伙不过是一场空胜。",
     "status": "TranslationComplete",
     "form_id": "050008D2|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -2026,7 +2026,7 @@
   },
   {
     "original": "We're going to fight a Skooma gang in Riften.",
-    "string": "我们要在裂谷对抗斯库玛毒枭。",
+    "string": "我们要在裂谷城对抗斯库玛毒枭。",
     "status": "TranslationComplete",
     "form_id": "050008CF|FDE Mjoll.esp",
     "type": "DIAL FULL",
@@ -2035,7 +2035,7 @@
   },
   {
     "original": "Sarthis's Skooma gang has broken tens of families in Riften, yet he has gone unpunished for all these years.",
-    "string": "萨迪斯的斯库玛帮派已经拆散了裂谷数十个家庭，但他多年来却逍遥法外。",
+    "string": "萨迪斯的斯库玛帮派已经拆散了裂谷城数十个家庭，但他多年来却逍遥法外。",
     "status": "TranslationComplete",
     "form_id": "050008D0|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -2053,7 +2053,7 @@
   },
   {
     "original": "It might not bring those families back... but at least we'll save the future generations from his poison.",
-    "string": "这可能不会让那些家庭破镜重圆...但至少我们可以拯救他们的后代免受他的毒害。",
+    "string": "这或许挽回不了那些破碎的家庭……但至少能救我们的后代，不让他们再受他的毒害。",
     "status": "TranslationComplete",
     "form_id": "050008D0|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -2089,7 +2089,7 @@
   },
   {
     "original": "But you know what? I think we should help this tribe. If they become stronger, maybe it'll inspire the people of Riften as well.",
-    "string": "但你知道吗？我认为我们应该帮助这个部落。如果他们变得更强，也许也会激励裂谷人民。",
+    "string": "但你知道吗？我认为我们应该帮助这个部落。如果他们变得更强，也许也能激励裂谷城的人们。",
     "status": "TranslationComplete",
     "form_id": "050008D6|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -2404,7 +2404,7 @@
   },
   {
     "original": "What do you have in mind?",
-    "string": "你在想什么？",
+    "string": "你有什么主意？",
     "status": "TranslationComplete",
     "form_id": "050008FF|FDE Mjoll.esp",
     "type": "DIAL FULL",
@@ -2458,7 +2458,7 @@
   },
   {
     "original": "Yes? Can I come with you?",
-    "string": "是啊？我能和你们一起去吗？",
+    "string": "嗯？我可以跟你们一起去吗？",
     "status": "TranslationComplete",
     "form_id": "05000907|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -2944,7 +2944,7 @@
   },
   {
     "original": "So - who do you hold on to?",
-    "string": "那么——你会紧紧抓住谁不放？",
+    "string": "那么——你依靠的是谁？",
     "status": "TranslationComplete",
     "form_id": "05000968|FDE Mjoll.esp",
     "type": "DIAL FULL",
@@ -3169,7 +3169,7 @@
   },
   {
     "original": "I'm not surprised. I've known how you felt since the time you asked whom I held on to.",
-    "string": "我并不意外。自从你问我当时紧握的是谁的手起，我就明白你的感受了。",
+    "string": "我并不意外。自从你问我依靠的是谁起，我就明白你的感受了。",
     "status": "TranslationComplete",
     "form_id": "05000981|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -3187,7 +3187,7 @@
   },
   {
     "original": "That's beautiful to think.",
-    "string": "这样想真美。",
+    "string": "这想法真美好。",
     "status": "TranslationComplete",
     "form_id": "05000983|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -3304,7 +3304,7 @@
   },
   {
     "original": "But with you... I can be weak or soft, whenever I feel like it.",
-    "string": "可与你在一起时……我想软弱或柔弱，便随时可以如此。",
+    "string": "可和你在一起……只要我想，随时都能卸下坚强，露出软弱的一面。",
     "status": "TranslationComplete",
     "form_id": "0500098B|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -3430,7 +3430,7 @@
   },
   {
     "original": "So we have, it seems.",
-    "string": "的确如此，看来是这样。",
+    "string": "看起来确实如此。",
     "status": "TranslationComplete",
     "form_id": "05000998|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -3682,7 +3682,7 @@
   },
   {
     "original": "Backstabbing comes as naturally to a thief as stealing. But this time, you're the one who's been hurt. That makes it personal.",
-    "string": "背信弃义对盗贼来说，就跟顺手牵羊一样稀松平常。但这一次，受伤的人是你。这就让这事儿变得私人恩怨了。",
+    "string": "背信弃义对盗贼来说，就跟顺手牵羊一样稀松平常。但这一次，受伤的人是你。这就成了私人恩怨。",
     "status": "TranslationComplete",
     "form_id": "05000944|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -3727,7 +3727,7 @@
   },
   {
     "original": "Wuuthrad, huh? I wonder why our ancestors were so obsessed with axes. I myself prefer good ol' sword.",
-    "string": "巫斯拉德？嗯？我不明白我们的祖先为何如此痴迷于巨斧。而我本人则更偏爱那把老派又可靠的剑。",
+    "string": "巫斯拉德？呵，真不知我们的祖先为何如此痴迷巨斧。我自己还是更偏爱老派又可靠的长剑。",
     "status": "TranslationComplete",
     "form_id": "05000949|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -3799,7 +3799,7 @@
   },
   {
     "original": "These rogue mages had it coming. Let's get those books and ensure these renegades don't live to whine about it.",
-    "string": "这些流浪法师自取其祸。我们把书拿走，顺便确保这些叛徒没命再在这儿哼哼唧唧。",
+    "string": "这些叛逆法师是自寻死路。我们把书拿走，顺便确保这些叛徒没命再在这儿哼哼唧唧。",
     "status": "TranslationComplete",
     "form_id": "050009D2|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -3889,7 +3889,7 @@
   },
   {
     "original": "I've fought many wolf packs in my travels... First time I've had one at my back instead of at my throat.",
-    "string": "旅途中我曾与许多狼群交战……但这次却是头一回有狼群紧随我身后，而非扑向我的咽喉。",
+    "string": "旅途中我与许多狼群交过手……但这还是头一回有狼站在我这边，而不是扑向我的咽喉。",
     "status": "TranslationComplete",
     "form_id": "050009CB|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -3925,7 +3925,7 @@
   },
   {
     "original": "These scum would rob a grieving widow for the sake of it. Honor? Code? They wouldn't know either if it bit them. Good luck changing vermin like that.",
-    "string": "这些渣滓竟会为了一己之私，去抢劫一位悲痛欲绝的寡妇。荣誉？信条？哪怕它们咬上一口，这些人也认不出来。想改造这种害虫，祝你好运吧。",
+    "string": "这些渣滓纯粹为了找乐子，竟会去抢劫一位悲痛欲绝的寡妇。荣誉？信条？就算咬他们一口，这帮人也认不出来。想改造这种害虫，祝你好运吧。",
     "status": "TranslationComplete",
     "form_id": "05000951|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -4240,7 +4240,7 @@
   },
   {
     "original": "Honestly? Had you not retrieved Grimsever for me, I would've left you long ago.",
-    "string": "实话实说？若非你为我取回无情切割者，我早就不告而别了。",
+    "string": "实话实说？若非你为我取回无情切割者，我早就离开你了。",
     "status": "TranslationComplete",
     "form_id": "050009E8|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -4249,7 +4249,7 @@
   },
   {
     "original": "One good deed doesn't negate all the wrongs you did... And yet, I must still pay my debt, so here I am.",
-    "string": "一件善行，并不能抹去你过往所犯下的所有过错……然而，我仍须偿还欠你的债，所以——我在此。",
+    "string": "一件善行，并不能抹去你过往所犯下的所有过错……然而，我仍须偿还欠你的债，所以才会在这里。",
     "status": "TranslationComplete",
     "form_id": "050009E8|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -4303,7 +4303,7 @@
   },
   {
     "original": "No notes. You've exceeded all my expectations... If my father had been here, he'd be proud to be your companion, too.",
-    "string": "无需多言。你已远超我的所有期待……倘若我父亲在此，他定会以能成为你的同伴为荣。",
+    "string": "无可挑剔。你已远超我的所有期待……倘若我父亲在此，他定会以能成为你的同伴为荣。",
     "status": "TranslationComplete",
     "form_id": "050009EC|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -4735,7 +4735,7 @@
   },
   {
     "original": "If you snored any louder, we might even save the busywork of finding the enemies.",
-    "string": "你要是再打大声点鼾，我们甚至都不用费心去找敌人了。",
+    "string": "你鼾声要是再响点，我们连找敌人都省了。",
     "status": "TranslationComplete",
     "form_id": "05000A29|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -5068,7 +5068,7 @@
   },
   {
     "original": "You know. I was... afraid for you. Afraid that I'd be left alone forever, that the Great Porch was where I'd last see your face.",
-    "string": "你知道吗……我曾……为你深深恐惧。害怕自己将永远孤身一人，害怕在大门廊上，便是我最后一次见到你的容颜。",
+    "string": "你知道吗……我之前……一直在为你担心。害怕自己将永远孤身一人，害怕大门廊上那一面，就是最后见到你的样子。",
     "status": "TranslationComplete",
     "form_id": "05000A48|FDE Mjoll.esp",
     "type": "INFO NAM1",
