@@ -84,5 +84,7 @@
   "$DMR_YOffset": "垂直偏移",
   "$DMR_YOffsetHelp": "负值使对话向上移动，正值向下。",
   "$DMR_MaxLineWidth": "最大行宽",
-  "$DMR_MaxLineWidthHelp": "以菜单单位降低此上限，可让回复和字幕更早换行。"
+  "$DMR_MaxLineWidthHelp": "以菜单单位降低此上限，可让回复和字幕更早换行。",
+  "$DMR_UsedLast": "已使用回复置底",
+  "$DMR_UsedLastHelp": "将已经使用过的回复移到新回复下方。"
 }

@@ -81,6 +81,8 @@
       "$DMR_UnselectedOpacity": "Unselected replies",
       "$DMR_UnselectedOpacityHelp": "Set the opacity of replies outside the highlight.",
       "$DMR_Upward": "Upward",
+      "$DMR_UsedLast": "Used replies last",
+      "$DMR_UsedLastHelp": "Move replies you have already used below new replies.",
       "$DMR_Visibility": "Visibility",
       "$DMR_VisitedColor": "Visited replies",
       "$DMR_VisitedColorHelp": "Choose the text color for replies you have used.",
