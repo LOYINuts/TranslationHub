@@ -1990,7 +1990,7 @@
   },
   {
     "original": "Beneath Lake Honrich are the bodies of many Skooma addicts. How they end up there, I'll leave to your imagination.",
-    "string": "霍利奇湖下面沉着许多斯库玛瘾君子的尸体。他们是怎么到那儿去的，就留给你想象了。",
+    "string": "霍利奇湖底沉着许多斯库玛瘾君子的尸体。他们是怎么沉到湖底的，就留给你自己想象了。",
     "status": "TranslationComplete",
     "form_id": "050008CD|FDE Mjoll.esp",
     "type": "INFO NAM1",
