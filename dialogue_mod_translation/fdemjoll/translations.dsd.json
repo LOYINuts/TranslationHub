@@ -190,7 +190,7 @@
   },
   {
     "original": "My father was an adventurer too, and I kind of inherited his wanderlust.",
-    "string": "我的父亲也是一位冒险家，我继承了他的对旅行的爱好。",
+    "string": "我的父亲也是位冒险家，我算是继承了他那份对旅行的热爱。",
     "status": "TranslationComplete",
     "form_id": "05000810|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -226,7 +226,7 @@
   },
   {
     "original": "On his deathbed, he told me not to cry, but to laugh instead; for he had lived a fruitful life and seen wonders most in the world hadn't dreamt of.",
-    "string": "临终前，他告诉我，不要哭，要笑；因为他已经游历了世上所有的奇迹，已经没什么遗憾了。",
+    "string": "临终前，他告诉我不要哭，要笑——因为他这一生充实而有意义，还见过世上大多数人想都不敢想的奇观。",
     "status": "TranslationComplete",
     "form_id": "05000812|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -244,7 +244,7 @@
   },
   {
     "original": "I thought I had learned everything there was to learn from him, but in the end, he taught me one final lesson - one I'll never forget.",
-    "string": "我以为我已经从他身上学到了一切，但那天晚上，他给我上了最后一课，仍望多一眼，一生都会记得那晚。",
+    "string": "我以为自己已经从他身上学到了一切，但最后，他又给我上了最后一课——一堂我永远都不会忘记的课。",
     "status": "TranslationComplete",
     "form_id": "05000814|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -280,7 +280,7 @@
   },
   {
     "original": "Grief and doubt drove me to Mzinchaleft. I wanted to prove to myself that I was ready to face the world without him.",
-    "string": "悲伤和好奇心驱使我来到姆津查莱夫特。我想向自己证明，我已经准备好面对没有父亲陪伴的世界。",
+    "string": "悲痛与迷惘驱使我来到姆津查莱夫特。我想向自己证明，我已经准备好独自面对这个世界了。",
     "status": "TranslationComplete",
     "form_id": "05000816|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -325,7 +325,7 @@
   },
   {
     "original": "Not to mention the cliff racers... Ugh, good sports as they were, I kind of grew weary of their sights.",
-    "string": "更不用说峭壁行者了...呃，虽然他们是一项很好的运动，但我有点厌倦了他们的视线。",
+    "string": "更不用说那些峭壁行者了...呃，它们斗起来倒挺过瘾，可我已经有点看腻它们了。",
     "status": "TranslationComplete",
     "form_id": "05000818|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -361,7 +361,7 @@
   },
   {
     "original": "Indeed. Although the world was a safer place back in those years.",
-    "string": "的确。尽管那些年世界上就没一个安全的地方。",
+    "string": "的确。不过那些年头，世界可比现在安全多了。",
     "status": "TranslationComplete",
     "form_id": "0500081A|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -424,7 +424,7 @@
   },
   {
     "original": "I guess you can say that.",
-    "string": "你说得对。",
+    "string": "算是吧。",
     "status": "TranslationComplete",
     "form_id": "0500081F|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -469,7 +469,7 @@
   },
   {
     "original": "Those cowards were too scared to face me, so they went for my friends instead.",
-    "string": "那些怂逼不敢直面我，所以他们杀鸡儆猴。",
+    "string": "那些懦夫不敢正面跟我交手，于是转而对我的朋友下手。",
     "status": "TranslationComplete",
     "form_id": "05000821|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -478,7 +478,7 @@
   },
   {
     "original": "I can never allow my friends to live under such terror. No, I'd sooner charge into Maven's house and strike her down!",
-    "string": "我绝对不能让我的朋友们生活在这样的恐惧之下。不，我宁愿冲进玛雯的房子，把她弄死！",
+    "string": "我绝对不能让我的朋友们生活在这样的恐惧之下。不，我宁愿冲进玛雯的家，把她制伏！",
     "status": "TranslationComplete",
     "form_id": "05000821|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -487,7 +487,7 @@
   },
   {
     "original": "Still, the rot of Riften runs far deeper, and Maven is but a part of that. To truly save this city, we must do far more than that.",
-    "string": "尽管如此，裂谷城的腐败程度仍会加深，玛雯只是其中的一部分。为了真正拯救这座城市，我必须看的更远。",
+    "string": "尽管如此，裂谷城的腐坏远比这更深，玛雯不过是其中一环。要真正拯救这座城市，我们必须做得更多。",
     "status": "TranslationComplete",
     "form_id": "05000821|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -514,7 +514,7 @@
   },
   {
     "original": "If it could raise honorable people like them, then at one point, Riften must have been an honorable place too.",
-    "string": "如果它能培养出像他们这样的可敬之人，那么在某种程度上，裂谷也必定是一个可敬的地方。",
+    "string": "如果它能培养出像他们这样的可敬之人，那么曾经的裂谷城，也一定曾是个可敬的地方。",
     "status": "TranslationComplete",
     "form_id": "05000823|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -541,7 +541,7 @@
   },
   {
     "original": "We've killed our fair share of dragons. Surely the one at Kynesgrove wouldn't be so different.",
-    "string": "我们已经杀死了这条龙。但凯娜之林的情况也不会回转。",
+    "string": "我们已经杀了不少龙。凯娜之林那头想必也不会差太多。",
     "status": "TranslationComplete",
     "form_id": "05000875|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -739,7 +739,7 @@
   },
   {
     "original": "There are so many strange creatures on Solstheim. Though I suspect some of Skyrim's creatures are equally strange to a Dark Elf.",
-    "string": "索瑟海姆上有很多奇怪的生物。但我觉得天际的生物对于这里的人来说也同样陌生。",
+    "string": "索瑟海姆上有许多奇怪的生物。不过我想，对黑暗精灵而言，天际的生物也一样古怪。",
     "status": "TranslationComplete",
     "form_id": "05000893|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -757,7 +757,7 @@
   },
   {
     "original": "If you think the ash here is bad, you should go to Morrowind.",
-    "string": "如果你觉得这里的灰不安全，你可以去晨风看看。",
+    "string": "如果你觉得这里的灰已经够糟了，那你真该去晨风看看。",
     "status": "TranslationComplete",
     "form_id": "05000895|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -811,7 +811,7 @@
   },
   {
     "original": "Alduin is no more, but there will always be dragons to fight. Here's to more adventures!",
-    "string": "奥杜因已不复存在，但总会有恶龙袭来。这是另一场冒险的开始！",
+    "string": "奥杜因已不复存在，但总有恶龙等着我们去讨伐。敬更多的冒险！",
     "status": "TranslationComplete",
     "form_id": "0500087D|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -820,7 +820,7 @@
   },
   {
     "original": "This world's beauty is worth fighting for.",
-    "string": "这个世界的美好，值得我们去争取。",
+    "string": "这个世界的美好，值得我们为之而战。",
     "status": "TranslationComplete",
     "form_id": "05000873|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -838,7 +838,7 @@
   },
   {
     "original": "Adventuring isn't just about treasure and glory, it's also about making a difference.",
-    "string": "冒险不仅仅只有宝藏和荣耀，还能让自身得到反思。",
+    "string": "冒险不只是寻宝与荣耀，更在于有所作为。",
     "status": "TranslationComplete",
     "form_id": "05000828|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -847,7 +847,7 @@
   },
   {
     "original": "With each new place I discover, I'm reminded of the vastness and wonder that this world holds.",
-    "string": "随着我发现的每一个新地方，我都会更进一步了解这个世界的广阔和奇迹。",
+    "string": "每发现一个新地方，我都会感叹这个世界竟如此广阔而奇妙。",
     "status": "TranslationComplete",
     "form_id": "05000829|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -865,7 +865,7 @@
   },
   {
     "original": "Through my travels, I've learned that empathy and friendship can be as powerful as any weapon.",
-    "string": "通过我的旅行，我明白了友谊与团结的力量。集中起来的意志可以击穿顽石。",
+    "string": "一路行来，我懂得了同理心与友谊也能如任何武器一般强大。",
     "status": "TranslationComplete",
     "form_id": "0500082D|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -892,7 +892,7 @@
   },
   {
     "original": "Every encounter is an opportunity to inspire others.",
-    "string": "每一次相遇都是无可比拟的友谊。",
+    "string": "每一次相遇，都是激励他人的机会。",
     "status": "TranslationComplete",
     "form_id": "05000834|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -928,7 +928,7 @@
   },
   {
     "original": "I can almost hear the whispers of the past in this crypt. It's thrilling and wonderful at the same time.",
-    "string": "在这墓穴里，我几乎能听见过往的低语。既让人紧张，又感觉很奇妙。",
+    "string": "在这墓穴里，我几乎能听见过往的低语。既令人激动，又奇妙无比。",
     "status": "TranslationComplete",
     "form_id": "05000838|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -937,7 +937,7 @@
   },
   {
     "original": "I swear, these Draugr crypts are colder than a Frost Troll's heart.",
-    "string": "我觉得这些尸鬼的墓穴比霜巨魔的心脏还要冷。",
+    "string": "我发誓，这些尸鬼墓穴比霜巨魔的心还要冷。",
     "status": "TranslationComplete",
     "form_id": "05000839|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -946,7 +946,7 @@
   },
   {
     "original": "Pondering the dead people's things makes up the bulk of an adventurer's work.",
-    "string": "思考怎么避开危险占用了冒险家的大部分时间。",
+    "string": "翻检死者的遗物，构成了冒险家日常工作的大头。",
     "status": "TranslationComplete",
     "form_id": "0500083A|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -1000,7 +1000,7 @@
   },
   {
     "original": "The Forsworn's foul rituals reek of dark magic and twisted devotion.",
-    "string": "弃誓者的肮脏仪式散发着黑暗魔法和扭曲奉献的味道。",
+    "string": "弃誓者的邪恶仪式散发着黑暗魔法与扭曲狂热的气息。",
     "status": "TranslationComplete",
     "form_id": "0500082C|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -1135,7 +1135,7 @@
   },
   {
     "original": "Beware the vampires' ability to charm and manipulate. Stay vigilant and trust your instincts.",
-    "string": "当心吸血鬼的魅惑能力。保持警惕并相信你的直觉。",
+    "string": "当心吸血鬼的魅惑与操纵。保持警惕，相信你的直觉。",
     "status": "TranslationComplete",
     "form_id": "05000848|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -1189,7 +1189,7 @@
   },
   {
     "original": "Rogue mages and necromancers only care about power.",
-    "string": "盗贼法师和死灵法师只关心力量。",
+    "string": "叛逆的法师和死灵法师只在乎力量。",
     "status": "TranslationComplete",
     "form_id": "05000857|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -1243,7 +1243,7 @@
   },
   {
     "original": "I once tried to climb the mountain near Markarth. Was lucky I still have all my body parts intact...",
-    "string": "我曾经尝试爬过马卡斯附近的山。幸运的是我的身体部位仍然完好无损......",
+    "string": "我曾试着攀爬马卡斯附近的山。幸好我还四肢健全……",
     "status": "TranslationComplete",
     "form_id": "0500089D|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -1315,7 +1315,7 @@
   },
   {
     "original": "The adventure awaits.",
-    "string": "冒险正在等待着我们。",
+    "string": "冒险在等着我们。",
     "status": "TranslationComplete",
     "form_id": "0500084F|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -1324,7 +1324,7 @@
   },
   {
     "original": "Let's continue our adventure.",
-    "string": "让我们继续我们的冒险吧。",
+    "string": "我们继续冒险吧。",
     "status": "TranslationComplete",
     "form_id": "05000850|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -1360,7 +1360,7 @@
   },
   {
     "original": "Let's show them what we're made of, my love.",
-    "string": "让我们向他们展示我们的羁绊了，亲爱的。",
+    "string": "亲爱的，让他们见识见识我们的能耐吧。",
     "status": "TranslationComplete",
     "form_id": "05000854|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -1396,7 +1396,7 @@
   },
   {
     "original": "The Imperials are friends with Maven, whereas the Stormcloaks back Laila - who turns out to be a puppet of Maven's.",
-    "string": "帝国是玛雯的朋友，而风暴斗篷则支持莱拉 - 而莱拉却是枚雯的傀儡。",
+    "string": "帝国与玛雯交好，而风暴斗篷则支持莱拉——结果莱拉却是玛雯的傀儡。",
     "status": "TranslationComplete",
     "form_id": "0500085C|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -1423,7 +1423,7 @@
   },
   {
     "original": "I've fought enough battles to know it's my skills that helped me survive, not some magicians in Aetherius.",
-    "string": "我参加了很多次战斗，很清楚能活下来靠的是自己的本事，而不是来自光界的魔法师",
+    "string": "我参加了很多次战斗，很清楚能活下来靠的是自己的本事，而不是来自光界的魔法师。",
     "status": "TranslationComplete",
     "form_id": "0500085E|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -1468,7 +1468,7 @@
   },
   {
     "original": "Always.",
-    "string": "一如既往。",
+    "string": "永远都会。",
     "status": "TranslationComplete",
     "form_id": "05000862|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -1567,7 +1567,7 @@
   },
   {
     "original": "You know... Stories used to tell of a Thieves Guild that stole from the rich and gave to the poor.",
-    "string": "你知道...过去有一个盗贼行会从劫富济贫的故事。",
+    "string": "你知道……从前有个故事，说的是一个劫富济贫的盗贼公会。",
     "status": "TranslationComplete",
     "form_id": "0500086D|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -1594,7 +1594,7 @@
   },
   {
     "original": "Yes. You're trapped with Riften's most wanted criminal.",
-    "string": "是的。你是裂谷城的头号通缉犯。",
+    "string": "没错。你正和裂谷城的头号通缉犯困在一起。",
     "status": "TranslationComplete",
     "form_id": "0500086E|FDE Mjoll.esp",
     "type": "DIAL FULL",
@@ -1621,7 +1621,7 @@
   },
   {
     "original": "Actually... I'm only in the Guild to get their service. I don't care about them.",
-    "string": "说实话，我加入他们是为了图方便，他们的事，与我无关",
+    "string": "说实话，我加入他们是为了图方便，他们的事，与我无关。",
     "status": "TranslationComplete",
     "form_id": "05000870|FDE Mjoll.esp",
     "type": "DIAL FULL",
@@ -1639,7 +1639,7 @@
   },
   {
     "original": "Well, bravo if that was true. Still, I'd prefer if you didn't associate yourself with them.",
-    "string": "好吧，如果这是真的的话，那就还行。不过，我还是希望你不要与他们有过多交集。",
+    "string": "是吗，要真是那样可真了不起。不过，我还是希望你别跟他们扯上关系。",
     "status": "TranslationComplete",
     "form_id": "05000871|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -1648,7 +1648,7 @@
   },
   {
     "original": "How humble for the Guild Master.",
-    "string": "对于公会会长来说是多么卑微啊。",
+    "string": "身为一会之长，可真是谦虚啊。",
     "status": "TranslationComplete",
     "form_id": "05000872|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -1711,7 +1711,7 @@
   },
   {
     "original": "You want my honest opinion? She'll be a good conjurer, a good mage, or a good scholar...",
-    "string": "你想要我的真实意见吗？她会成为一名优秀的魔术师，一名优秀的魔法师，或者一名优秀的学者......",
+    "string": "你想听我的实话吗？她会成为一名出色的召唤师、出色的法师，或者出色的学者……",
     "status": "TranslationComplete",
     "form_id": "050008AB|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -1729,7 +1729,7 @@
   },
   {
     "original": "She may be eager to help us with her magic, but being out here just isn't her calling; and that's alright - what matters is she enjoys the journey.",
-    "string": "她可能渴望用她的魔法来帮助我们，但来到这里并不是她的使命；她只是想帮助我们。没关系 - 重要的是她享受这段旅程。",
+    "string": "她也许很乐意用魔法帮我们，但这里并非她的归宿；不过这也没什么——重要的是她享受这段旅程。",
     "status": "TranslationComplete",
     "form_id": "050008AB|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -1792,7 +1792,7 @@
   },
   {
     "original": "Such is life. There may be happiness, but there's also pain and struggle.",
-    "string": "失败总是贯穿人生始终，但，这就是人生。",
+    "string": "人生就是这样。有快乐，也有痛苦与挣扎。",
     "status": "TranslationComplete",
     "form_id": "050008B1|FDE Mjoll.esp",
     "type": "DIAL FULL",
@@ -1801,7 +1801,7 @@
   },
   {
     "original": "True. But as long as I exist, I'll strive to reduce the latter, and make everyone's life brighter, including Serana's.",
-    "string": "没错。但只要我尚存一口气，我就会努力不让失败和悔恨滋生，让每个人的生活变得更加美好，包括瑟拉娜的。",
+    "string": "没错。但只要我还活着，我就会努力减少后者，让每个人的生活更加明亮，包括瑟拉娜的。",
     "status": "TranslationComplete",
     "form_id": "050008B2|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -1828,7 +1828,7 @@
   },
   {
     "original": "I enjoy traveling with you, my love.",
-    "string": "天涯海角，原野山川，我都与你同在，亲爱的。",
+    "string": "亲爱的，我喜欢与你一同旅行。",
     "status": "TranslationComplete",
     "form_id": "05000889|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -1837,7 +1837,7 @@
   },
   {
     "original": "You've filled a hole in my heart that I hadn't known was empty in all my adventuring life.",
-    "string": "你填补了我内心灵魂的一个空缺，我们将成为彼此依赖的光。",
+    "string": "你填补了我心中的一个空洞——在此之前，我从未察觉那里是空的。",
     "status": "TranslationComplete",
     "form_id": "0500088B|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -1846,7 +1846,7 @@
   },
   {
     "original": "With you, my love, I feel like I can take on any challenge.",
-    "string": "亲爱的，只要你在我身边，我就无所不能。",
+    "string": "亲爱的，和你在一起，我觉得什么挑战都能应对。",
     "status": "TranslationComplete",
     "form_id": "0500088A|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -1864,7 +1864,7 @@
   },
   {
     "original": "This is it, Mjoll. I'm going to finish off Alduin.",
-    "string": "就是这样，穆月尔。我要干掉奥杜因。",
+    "string": "就是现在，穆月尔。我要了结奥杜因。",
     "status": "TranslationComplete",
     "form_id": "050008C2|FDE Mjoll.esp",
     "type": "DIAL FULL",
@@ -1918,7 +1918,7 @@
   },
   {
     "original": "I can clear a fort of bandits, hunt a dragon in his lair - but war negotiations and arguments over titles? I'm not made for that!",
-    "string": "我可以清除堡垒中的强盗，在龙的巢穴中猎杀一条龙 - 但战争谈判和割地赔偿？我不懂这个。",
+    "string": "我可以肃清一座满是强盗的堡垒，也能深入龙巢猎龙——可战争谈判和头衔之争？我可干不来这个！",
     "status": "TranslationComplete",
     "form_id": "050008C6|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -1945,7 +1945,7 @@
   },
   {
     "original": "The Thieves Guild is many things, but a benevolent guardian isn't one of them.",
-    "string": "盗贼公会有很多宝贝，但一名善良的人不应该在这里面。",
+    "string": "盗贼公会有很多名头，但绝不是乐善好施的守护者。",
     "status": "TranslationComplete",
     "form_id": "050008C9|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -2044,7 +2044,7 @@
   },
   {
     "original": "At last, we're taking matters to our own hands.",
-    "string": "最后，我们要把事情掌握在我们自己手中。",
+    "string": "终于，我们要亲手解决问题了。",
     "status": "TranslationComplete",
     "form_id": "050008D0|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -2125,7 +2125,7 @@
   },
   {
     "original": "I'll draw the giant's attacks!",
-    "string": "我来吸引巨人的仇恨！",
+    "string": "我来吸引巨人的攻击！",
     "status": "TranslationComplete",
     "form_id": "050008DF|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -2143,7 +2143,7 @@
   },
   {
     "original": "You won't have our blood, vampire!",
-    "string": "你无法拥有我们的血液，吸血鬼！",
+    "string": "休想吸我们的血，吸血鬼！",
     "status": "TranslationComplete",
     "form_id": "050008DB|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -2278,7 +2278,7 @@
   },
   {
     "original": "I see her as just another follower. No big deal.",
-    "string": "我只把她当成又一个追随者而已。没什么大不了的。",
+    "string": "我只把她当成又一个随从而已。没什么大不了的。",
     "status": "TranslationComplete",
     "form_id": "050008EE|FDE Mjoll.esp",
     "type": "DIAL FULL",
@@ -2746,7 +2746,7 @@
   },
   {
     "original": "I'm glad I came along to tell you my true feelings, then.",
-    "string": "我真庆幸我能向你吐露我心底的真情",
+    "string": "我真庆幸我能向你吐露我心底的真情。",
     "status": "TranslationComplete",
     "form_id": "05000935|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -2908,7 +2908,7 @@
   },
   {
     "original": "Minus the dragons and triple the bloodshed, aye. Be it in Hammerfell or Skyrim, it seems opportunists and weak men dominate the scene.",
-    "string": "除了没有龙，血腥味儿倒是翻了三倍，没错。无论是在落锤还是天际，看来这世道终究还是被投机分子和软脚虾给霸占了。",
+    "string": "少了巨龙，流血却是三倍，没错。无论是在落锤省还是天际，看来都是投机分子和懦夫当道。",
     "status": "TranslationComplete",
     "form_id": "05000962|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -2962,7 +2962,7 @@
   },
   {
     "original": "I like to think I was a lioness back then; but really, I was just a cub... Leave me alone on the sands, and I'd become just another shriveled corpse.",
-    "string": "我常自以为那时的自己是一头母狮；但事实上，我不过是一只幼崽……若将我独自遗弃在沙海之上，我终将化作一具干瘪的尸骸。",
+    "string": "我常愿意把那时的自己想象成一头雌狮；但事实上，我不过是只幼崽……若把我独自丢在沙海里，我只会变成又一具干瘪的尸体。",
     "status": "TranslationComplete",
     "form_id": "05000969|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -3016,7 +3016,7 @@
   },
   {
     "original": "Aerin - the little brother I never had, and the man who keeps me sane in a city of Black-Briars, thieves and corrupt guards.",
-    "string": "艾灵——那个我从未拥有的小弟弟，也是那位在黑荆棘家族横行、盗贼肆虐、守卫腐败的城市中，令我神志清醒之人。",
+    "string": "艾灵——我从未有过的弟弟，也是在黑棘、盗贼和腐败守卫横行的城市里，让我保持清醒的人。",
     "status": "TranslationComplete",
     "form_id": "0500096D|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -3025,7 +3025,7 @@
   },
   {
     "original": "Aerin - the little brother I never had, and the man who kept me sane in a city of Black-Briars, thieves and corrupt guards... I'll miss him.",
-    "string": "艾灵——那个我从未拥有的小弟弟，也是那位在黑荆棘家族横行、盗贼肆虐、守卫腐败的城市中，曾令我神志清醒之人……我会想念他的。",
+    "string": "艾灵——我从未有过的弟弟，也是在黑棘、盗贼和腐败守卫横行的城市里，让我保持清醒的人……我会想念他的。",
     "status": "TranslationComplete",
     "form_id": "0500096F|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -3034,7 +3034,7 @@
   },
   {
     "original": "Aerin - the man I never knew I needed, who keeps me sane in a city of Black-Briars, thieves and corrupt guards.",
-    "string": "艾灵——那个我从未意识到自己需要的人，他在黑荆棘家族、盗贼和腐败守卫充斥的裂谷城中，让我保持清醒。",
+    "string": "艾灵——我从未意识到自己需要的人，在黑棘、盗贼和腐败守卫横行的城市里，让我保持清醒。",
     "status": "TranslationComplete",
     "form_id": "0500096E|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -3043,7 +3043,7 @@
   },
   {
     "original": "Aerin - the man I never knew I needed, who kept me sane in a city of Black-Briars, thieves and corrupt guards... I'll miss him.",
-    "string": "艾灵——那个我从未意识到自己需要的人，他在黑荆棘家族、盗贼和腐败守卫充斥的裂谷城中，让我保持清醒……我会想念他的。",
+    "string": "艾灵——我从未意识到自己需要的人，在黑棘、盗贼和腐败守卫横行的城市里，让我保持清醒……我会想念他的。",
     "status": "TranslationComplete",
     "form_id": "05000970|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -3286,7 +3286,7 @@
   },
   {
     "original": "I look to him to reaffirm my belief, while he looks to me for inspiration. We're like a big sister and a little brother.",
-    "string": "他仰望我，以重申自己的信念；而我则寄望于他，从中汲取灵感。我们就像一对长姐与幼弟。",
+    "string": "我寄望于他来坚定自己的信念，而他则从我这里汲取鼓舞。我们就像一对长姐与幼弟。",
     "status": "TranslationComplete",
     "form_id": "0500098B|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -3619,7 +3619,7 @@
   },
   {
     "original": "What if we ever stop adventuring? Retire somewhere no one knows us.",
-    "string": "倘若有一天我们不再冒险，便隐退至一处无人知晓我们的地方吧。",
+    "string": "要是有一天我们不再冒险，找个没人认识我们的地方退休，会怎样？",
     "status": "TranslationComplete",
     "form_id": "050009AE|FDE Mjoll.esp",
     "type": "DIAL FULL",
@@ -3916,7 +3916,7 @@
   },
   {
     "original": "I don't know what happened on the Emperor's boat... but whatever comes next, I hope your conscience can live with it.",
-    "string": "我不清楚皇帝的船上究竟发生了什么……但无论接下来会发生什么，我都希望你的良知能安然无恙。",
+    "string": "我不清楚皇帝的船上究竟发生了什么……但无论接下来会发生什么，我都希望你的良心能过得去。",
     "status": "TranslationComplete",
     "form_id": "050009CD|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -3979,7 +3979,7 @@
   },
   {
     "original": "Beautiful day to explore the world, don't you think?",
-    "string": "探索世界的好天气，你不觉得吗？",
+    "string": "真是个探索世界的好天气，你不觉得吗？",
     "status": "TranslationComplete",
     "form_id": "050009B1|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -4069,7 +4069,7 @@
   },
   {
     "original": "Not even the view of High Hrothgar up on the mountain? I find that hard to believe... but I'll believe nonetheless.",
-    "string": "就连高耸山巅上的霍斯加修道院之景也比不上？我实在难以相信……不过，我仍愿选择相信。",
+    "string": "就连高山之巅的霍斯加修道院也比不上？我实在难以相信……不过，我仍愿意相信。",
     "status": "TranslationComplete",
     "form_id": "050009BE|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -4267,7 +4267,7 @@
   },
   {
     "original": "You've proven yourself honorable, and it's a pleasure to fight at your side.",
-    "string": "你已经证明了你的荣耀，能与你并肩作战，是我的荣幸。",
+    "string": "你已经证明自己品行可敬，能与你并肩作战是我的荣幸。",
     "status": "TranslationComplete",
     "form_id": "050009EA|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -4285,7 +4285,7 @@
   },
   {
     "original": "What I mean is - you're a better adventurer than I am, and I would love to learn by fighting at your side.",
-    "string": "我的意思是——你比我更出色的冒险者，若能与你并肩作战、向你学习，我将不胜欣喜。",
+    "string": "我的意思是——你是个比我更出色的冒险者，若能与你并肩作战、向你学习，我会非常高兴。",
     "status": "TranslationComplete",
     "form_id": "050009EB|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -4618,7 +4618,7 @@
   },
   {
     "original": "After all the foes we've beaten, all the miles we've walked together, I know there's honor in your heart.",
-    "string": "历经我们共同击败的无数强敌，踏过的漫漫长路，我深知你心中自有荣誉。",
+    "string": "历经我们共同击败的无数强敌、共同走过的漫漫长路，我深知你心中自有荣誉。",
     "status": "TranslationComplete",
     "form_id": "05000A16|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -4879,7 +4879,7 @@
   },
   {
     "original": "Likewise, Lioness. Let's return to the journey whenever you're ready.",
-    "string": "同样如此，\"雌狮\"。等你准备好了，我们便继续踏上旅程。",
+    "string": "彼此彼此，“雌狮”。等你准备好了，我们便继续上路吧。",
     "status": "TranslationComplete",
     "form_id": "05000A37|FDE Mjoll.esp",
     "type": "DIAL FULL",
@@ -4960,7 +4960,7 @@
   },
   {
     "original": "We exchanged vows before Mara that we would never forsake one another. I'll hold you to that. Always.",
-    "string": "我们在玛拉神前立下誓言，永不抛弃彼此。我会永远坚守这份誓言。",
+    "string": "我们在玛拉神前立下誓言，永不抛弃彼此。你可要说到做到。永远。",
     "status": "TranslationComplete",
     "form_id": "05000A3F|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -4987,7 +4987,7 @@
   },
   {
     "original": "I'll hold you to that promise, my friend.",
-    "string": "我会铭记你这份承诺，我的朋友。",
+    "string": "那你可要说到做到，我的朋友。",
     "status": "TranslationComplete",
     "form_id": "05000A4A|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -5176,7 +5176,7 @@
   },
   {
     "original": "Aerin the Man",
-    "string": "一个真正的男人-艾灵",
+    "string": "真正的男人——艾灵",
     "status": "TranslationComplete",
     "form_id": "050008E0|FDE Mjoll.esp",
     "type": "QUST FULL",
@@ -5203,7 +5203,7 @@
   },
   {
     "original": "Mjoll is dead.",
-    "string": "穆月尔死亡。",
+    "string": "穆月尔已死。",
     "status": "TranslationComplete",
     "form_id": "050008E0|FDE Mjoll.esp",
     "type": "QUST CNAM",
@@ -5212,7 +5212,7 @@
   },
   {
     "original": "Aerin is dead.",
-    "string": "艾灵死亡。",
+    "string": "艾灵已死。",
     "status": "TranslationComplete",
     "form_id": "050008E0|FDE Mjoll.esp",
     "type": "QUST CNAM",
@@ -5257,7 +5257,7 @@
   },
   {
     "original": "Mjoll approves.",
-    "string": "穆月尔赞同",
+    "string": "穆月尔赞同。",
     "status": "TranslationComplete",
     "form_id": "05000959|FDE Mjoll.esp",
     "type": "MESG DESC",
@@ -5266,7 +5266,7 @@
   },
   {
     "original": "Mjoll disapproves.",
-    "string": "穆月尔不赞同",
+    "string": "穆月尔不赞同。",
     "status": "TranslationComplete",
     "form_id": "0500095A|FDE Mjoll.esp",
     "type": "MESG DESC",
@@ -5320,7 +5320,7 @@
   },
   {
     "original": "Why? She has been a joy to travel with.",
-    "string": "为什么? 和她一起旅行一直很愉快。",
+    "string": "为什么？和她一起旅行一直很愉快。",
     "status": "TranslationComplete",
     "form_id": "07000805|FDE Mjoll - Auri.esp",
     "type": "INFO NAM1",
@@ -5401,7 +5401,7 @@
   },
   {
     "original": "She can put her mind at ease. I consider her to be a valued ally, and I'm happy to count her among my companions.",
-    "string": "她可以放心。我把她当作重要的盟友，也很高兴能把她当作同伴。",
+    "string": "她可以放心。我把她视为重要的盟友，也很高兴能有她这样的同伴。",
     "status": "TranslationComplete",
     "form_id": "07000809|FDE Mjoll - Auri.esp",
     "type": "INFO NAM1",
