@@ -3,10 +3,30 @@
   "display_name": "Additional Encounters - zh_CN",
   "version": "1.0",
   "nexus_id": "199078",
-  "description": "Additional Encounters 简体中文 ESP 汉化。请先安装原版模组，再用本汉化覆盖 Additional Encounters.esp。",
-  "archive": "F:/games/MO2data/MYSSE/downloads/Additional Encounters 199078 1.0 2026-12-26T14-54Z qTl1Soabv.rar",
+  "description": "Additional Encounters 简体中文 ESP 汉化。请先安装原版模组，再用本汉化覆盖对应 ESP；可选安装 CC Fishing 补丁汉化与物品描述（Descriptions）。",
+  "archives": {
+    "main": "F:/games/MO2data/MYSSE/downloads/Additional Encounters 199078 1.0 2026-12-26T14-54Z qTl1Soabv.rar",
+    "fishing": "F:/games/MO2data/MYSSE/downloads/Additional Encounters - CC Fishing Add-on 199078 Add-on 2026-12-26T15-38Z pQ0AZWgFc.rar"
+  },
   "plugins": {
-    "Additional Encounters.esp": ""
+    "Additional Encounters.esp": {"archive": "main", "folder": ""},
+    "Additional Encounters - CC Fishing Add-on.esp": {"archive": "fishing", "folder": ""}
+  },
+  "required": ["Additional Encounters.esp"],
+  "optional": [
+    {
+      "plugin": "Additional Encounters - CC Fishing Add-on.esp",
+      "folder": "fishing",
+      "name": "CC Fishing 补丁",
+      "description": "Additional Encounters - CC Fishing Add-on 汉化。已安装该补丁时默认勾选；未安装请跳过。",
+      "dependency": "Additional Encounters - CC Fishing Add-on.esp"
+    }
+  ],
+  "descriptions": {
+    "folder": "descriptions",
+    "file": "Additional Encounters_DESC.ini",
+    "name": "物品描述（Descriptions）",
+    "description": "为假物品添加描述文本（Additional Encounters_DESC.ini）。已安装 Descriptions Add-on 时可勾选；未安装请跳过。"
   },
   "output_fomod": "F:/archive/FOMOD/Additional Encounters - zh_CN"
 }

@@ -997,5 +997,23 @@
     "type": "MESG FULL",
     "index": null,
     "editor_id": "AE_ArcheryPracticeLongMSG"
+  },
+  {
+    "original": "Fisherman's Stash",
+    "string": "渔民的私藏",
+    "status": "TranslationComplete",
+    "form_id": "0800000A|Additional Encounters - CC Fishing Add-on.esp",
+    "type": "CONT FULL",
+    "index": null,
+    "editor_id": "AE_CCFisherManStash"
+  },
+  {
+    "original": "Skyrim",
+    "string": "天际",
+    "status": "TranslationComplete",
+    "form_id": "0000003C|Additional Encounters - CC Fishing Add-on.esp",
+    "type": "WRLD FULL",
+    "index": null,
+    "editor_id": "Tamriel"
   }
 ]
