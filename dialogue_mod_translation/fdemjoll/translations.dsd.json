@@ -3745,7 +3745,7 @@
   },
   {
     "original": "Few creatures are as vile as the Hagravens. That they had a hand in Jorrvaskr's corruption? Their deaths are demanded.",
-    "string": "世间极少有生物比乌鸦鬼婆更加邪恶。若她们竟插手腐化了月瓦斯卡，那她们便是死有余辜。",
+    "string": "世间极少有生物比乌鸦鬼婆更加邪恶。若月瓦斯卡的腐化也有她们一份，那她们便死有余辜。",
     "status": "TranslationComplete",
     "form_id": "0500094B|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -4267,7 +4267,7 @@
   },
   {
     "original": "You've proven yourself honorable, and it's a pleasure to fight at your side.",
-    "string": "你已经证明了自己光明磊落，能与你并肩作战，是我的荣幸。",
+    "string": "你已经证明了自己值得敬重，能与你并肩作战，是我的荣幸。",
     "status": "TranslationComplete",
     "form_id": "050009EA|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -4276,7 +4276,7 @@
   },
   {
     "original": "I thought myself a great adventurer. Mzinchaleft was a humiliation, and now you humble me with your skills and honor.",
-    "string": "我曾自诩为伟大的冒险者。姆津查莱夫特之行却让我颜面尽失，而如今，你的技艺与高洁品格更令我自惭形秽。",
+    "string": "我曾自诩为伟大的冒险者。姆津查莱夫特之行却让我颜面尽失，而如今，你的本领与为人更让我自愧不如。",
     "status": "TranslationComplete",
     "form_id": "050009EB|FDE Mjoll.esp",
     "type": "INFO NAM1",
