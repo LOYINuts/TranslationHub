@@ -31,8 +31,7 @@ uv run tools/package.py <name>                        # dist/ + 部署到 MO2 �
   不得改用 packrat 的变体**（专名常出现在长句条目里，注意别只按整行精确匹配就误判为“没有”）。
 - `bdd-packrat.jsonl`（JSONL `term / translation / note`，含大量异世界地名）：
   `rg -N '"term":\s*"X"' bdd-packrat.jsonl`；**仅在 withlight 无命中时使用**，同形多义按 `note` 区分。
-两者都无给定译法时按上下文判断。同一专名需按上下文区分所指，如 `Whiterun` 可指白漫城（城市）或白漫领
-（领地），不能一律套用同一译法。人名、地名、装备、技能、派系属专名；通用 UI 词（Opacity、Ladder 之类）
+两者都无给定译法时按上下文判断。人名、地名、装备、技能、派系属专名；通用 UI 词（Opacity、Ladder 之类）
 按语义自己定，不硬套词典里的整串条目。键名含 `_Title` / `_ConfigTitle`
 且原文就是模组名的，保留英文不译（如 `$QTY_ConfigTitle`）。
 
