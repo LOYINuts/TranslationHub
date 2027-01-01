@@ -739,7 +739,7 @@
   },
   {
     "original": "There are so many strange creatures on Solstheim. Though I suspect some of Skyrim's creatures are equally strange to a Dark Elf.",
-    "string": "索瑟海姆上有许多奇怪的生物。不过我想，对黑暗精灵而言，天际的生物也一样古怪。",
+    "string": "索瑟海姆上有许多奇怪的生物。不过我想，在暗精灵看来，天际的生物也一样古怪。",
     "status": "TranslationComplete",
     "form_id": "05000893|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -2908,7 +2908,7 @@
   },
   {
     "original": "Minus the dragons and triple the bloodshed, aye. Be it in Hammerfell or Skyrim, it seems opportunists and weak men dominate the scene.",
-    "string": "少了巨龙，流血却是三倍，没错。无论是在落锤省还是天际，看来都是投机分子和懦夫当道。",
+    "string": "是啊，只不过少了龙，流血却是三倍。不管是在落锤省还是天际，得势的似乎都是些投机之徒和软弱之辈。",
     "status": "TranslationComplete",
     "form_id": "05000962|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -4267,7 +4267,7 @@
   },
   {
     "original": "You've proven yourself honorable, and it's a pleasure to fight at your side.",
-    "string": "你已经证明自己品行可敬，能与你并肩作战是我的荣幸。",
+    "string": "你已经证明了你的荣耀，能与你并肩作战，是我的荣幸。",
     "status": "TranslationComplete",
     "form_id": "050009EA|FDE Mjoll.esp",
     "type": "INFO NAM1",
@@ -4285,7 +4285,7 @@
   },
   {
     "original": "What I mean is - you're a better adventurer than I am, and I would love to learn by fighting at your side.",
-    "string": "我的意思是——你是个比我更出色的冒险者，若能与你并肩作战、向你学习，我会非常高兴。",
+    "string": "我的意思是——你是个比我更出色的冒险者，若能与你并肩作战、向你学习，我将不胜欣喜。",
     "status": "TranslationComplete",
     "form_id": "050009EB|FDE Mjoll.esp",
     "type": "INFO NAM1",
