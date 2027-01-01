@@ -52983,78 +52983,6 @@
     "editor_id": "InfluenceAggUpFFAimed"
   },
   {
-    "original": "Armor - Oak",
-    "string": "护甲-橡木级",
-    "status": "TranslationComplete",
-    "form_id": "00051B15|PoE-Immersive Sounds Compendium.esp",
-    "type": "MGEF FULL",
-    "index": null,
-    "editor_id": "ArmorFFSelf0"
-  },
-  {
-    "original": "Improves the caster's armor rating by <mag> points for <dur> seconds.",
-    "string": "施法者护甲值提高<mag>点，持续<dur>秒。",
-    "status": "TranslationComplete",
-    "form_id": "00051B15|PoE-Immersive Sounds Compendium.esp",
-    "type": "MGEF DNAM",
-    "index": null,
-    "editor_id": "ArmorFFSelf0"
-  },
-  {
-    "original": "Armor - Stone",
-    "string": "护甲-石级",
-    "status": "TranslationComplete",
-    "form_id": "00059B7A|PoE-Immersive Sounds Compendium.esp",
-    "type": "MGEF FULL",
-    "index": null,
-    "editor_id": "ArmorFFSelf25"
-  },
-  {
-    "original": "Improves the caster's armor rating by <mag> points for <dur> seconds.",
-    "string": "施法者护甲值提高<mag>点，持续<dur>秒。",
-    "status": "TranslationComplete",
-    "form_id": "00059B7A|PoE-Immersive Sounds Compendium.esp",
-    "type": "MGEF DNAM",
-    "index": null,
-    "editor_id": "ArmorFFSelf25"
-  },
-  {
-    "original": "Armor - Iron",
-    "string": "护甲-铁级",
-    "status": "TranslationComplete",
-    "form_id": "00059B7B|PoE-Immersive Sounds Compendium.esp",
-    "type": "MGEF FULL",
-    "index": null,
-    "editor_id": "ArmorFFSelf50"
-  },
-  {
-    "original": "Improves the caster's armor rating by <mag> points for <dur> seconds.",
-    "string": "施法者护甲值提高<mag>点，持续<dur>秒。",
-    "status": "TranslationComplete",
-    "form_id": "00059B7B|PoE-Immersive Sounds Compendium.esp",
-    "type": "MGEF DNAM",
-    "index": null,
-    "editor_id": "ArmorFFSelf50"
-  },
-  {
-    "original": "Armor - Ebony",
-    "string": "护甲-黑檀级",
-    "status": "TranslationComplete",
-    "form_id": "00059B7C|PoE-Immersive Sounds Compendium.esp",
-    "type": "MGEF FULL",
-    "index": null,
-    "editor_id": "ArmorFFSelf75"
-  },
-  {
-    "original": "Improves the caster's armor rating by <mag> points for <dur> seconds.",
-    "string": "施法者护甲值提高<mag>点，持续<dur>秒。",
-    "status": "TranslationComplete",
-    "form_id": "00059B7C|PoE-Immersive Sounds Compendium.esp",
-    "type": "MGEF DNAM",
-    "index": null,
-    "editor_id": "ArmorFFSelf75"
-  },
-  {
     "original": "Chain Lightning",
     "string": "闪电链",
     "status": "TranslationComplete",
@@ -53251,24 +53179,6 @@
     "type": "MGEF DNAM",
     "index": null,
     "editor_id": "ReanimateFFAimed75"
-  },
-  {
-    "original": "Armor - Dragonhide",
-    "string": "护甲-龙肤",
-    "status": "TranslationComplete",
-    "form_id": "000CDB75|PoE-Immersive Sounds Compendium.esp",
-    "type": "MGEF FULL",
-    "index": null,
-    "editor_id": "ArmorFFSelf100"
-  },
-  {
-    "original": "Caster ignores <80>% of all physical damage for <dur> seconds.",
-    "string": "施法者忽略<80>%物理伤害，持续<dur>秒。",
-    "status": "TranslationComplete",
-    "form_id": "000CDB75|PoE-Immersive Sounds Compendium.esp",
-    "type": "MGEF DNAM",
-    "index": null,
-    "editor_id": "ArmorFFSelf100"
   },
   {
     "original": "Conjure Potent Flame Thrall",
@@ -76129,5 +76039,1130 @@
     "type": "NPC_ FULL",
     "index": null,
     "editor_id": "WTSummonMudcrab_potent"
+  },
+  {
+    "original": "Ignite",
+    "string": "点燃",
+    "status": "TranslationComplete",
+    "form_id": "0302732C|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "DLC2IgniteFireDamageFFAimed"
+  },
+  {
+    "original": "A blast of flame that sets the target on fire, doing <mag> damage per second for <dur> seconds.",
+    "string": "施放一股火焰将目标点燃，每秒造成<mag>点伤害，持续<dur>秒。",
+    "status": "TranslationComplete",
+    "form_id": "0302732C|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "DLC2IgniteFireDamageFFAimed"
+  },
+  {
+    "original": "Freeze",
+    "string": "冻结",
+    "status": "TranslationComplete",
+    "form_id": "0302732E|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "DLC2FreezeEffect"
+  },
+  {
+    "original": "A spike of ice that does <mag> points of frost damage to Health and twice as much to Stamina",
+    "string": "冰锥对生命造成<mag>点寒霜伤害，对耐力造成两倍伤害。",
+    "status": "TranslationComplete",
+    "form_id": "0302732E|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "DLC2FreezeEffect"
+  },
+  {
+    "original": "Slow",
+    "string": "减速",
+    "status": "TranslationComplete",
+    "form_id": "0302732F|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "DLC2FreezeSlowEffect"
+  },
+  {
+    "original": "and slows the target for <dur> seconds.",
+    "string": "并使目标减速<dur>秒。",
+    "status": "TranslationComplete",
+    "form_id": "0302732F|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "DLC2FreezeSlowEffect"
+  },
+  {
+    "original": "Bleeding Damage",
+    "string": "流血伤害",
+    "status": "TranslationComplete",
+    "form_id": "000C367B|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "PerkBleedingTierIronRank1"
+  },
+  {
+    "original": "Bleeding Damage",
+    "string": "流血伤害",
+    "status": "TranslationComplete",
+    "form_id": "000C5BE4|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "PerkBleedingTierSteelRank1"
+  },
+  {
+    "original": "Bleeding Damage",
+    "string": "流血伤害",
+    "status": "TranslationComplete",
+    "form_id": "000C5BE5|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "PerkBleedingTierOrcishRank1"
+  },
+  {
+    "original": "Bleeding Damage",
+    "string": "流血伤害",
+    "status": "TranslationComplete",
+    "form_id": "000C5BE6|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "PerkBleedingTierDwarvenRank1"
+  },
+  {
+    "original": "Bleeding Damage",
+    "string": "流血伤害",
+    "status": "TranslationComplete",
+    "form_id": "000C5BE7|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "PerkBleedingTierElvenRank1"
+  },
+  {
+    "original": "Bleeding Damage",
+    "string": "流血伤害",
+    "status": "TranslationComplete",
+    "form_id": "000C5BE8|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "PerkBleedingTierGlassRank1"
+  },
+  {
+    "original": "Bleeding Damage",
+    "string": "流血伤害",
+    "status": "TranslationComplete",
+    "form_id": "000C5BE9|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "PerkBleedingTierEbonyRank1"
+  },
+  {
+    "original": "Bleeding Damage",
+    "string": "流血伤害",
+    "status": "TranslationComplete",
+    "form_id": "000C5BEA|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "PerkBleedingTierDaedricRank1"
+  },
+  {
+    "original": "Bleeding Damage",
+    "string": "流血伤害",
+    "status": "TranslationComplete",
+    "form_id": "000C5BEB|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "PerkBleedingTierDaedricRank2"
+  },
+  {
+    "original": "Bleeding Damage",
+    "string": "流血伤害",
+    "status": "TranslationComplete",
+    "form_id": "000C5BEC|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "PerkBleedingTierDaedricRank3"
+  },
+  {
+    "original": "Bleeding Damage",
+    "string": "流血伤害",
+    "status": "TranslationComplete",
+    "form_id": "000C5BED|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "PerkBleedingTierDwarvenRank2"
+  },
+  {
+    "original": "Bleeding Damage",
+    "string": "流血伤害",
+    "status": "TranslationComplete",
+    "form_id": "000C5BEE|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "PerkBleedingTierDwarvenRank3"
+  },
+  {
+    "original": "Bleeding Damage",
+    "string": "流血伤害",
+    "status": "TranslationComplete",
+    "form_id": "000C5BEF|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "PerkBleedingTierEbonyRank2"
+  },
+  {
+    "original": "Bleeding Damage",
+    "string": "流血伤害",
+    "status": "TranslationComplete",
+    "form_id": "000C5BF0|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "PerkBleedingTierEbonyRank3"
+  },
+  {
+    "original": "Bleeding Damage",
+    "string": "流血伤害",
+    "status": "TranslationComplete",
+    "form_id": "000C5BF1|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "PerkBleedingTierElvenRank2"
+  },
+  {
+    "original": "Bleeding Damage",
+    "string": "流血伤害",
+    "status": "TranslationComplete",
+    "form_id": "000C5BF2|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "PerkBleedingTierElvenRank3"
+  },
+  {
+    "original": "Bleeding Damage",
+    "string": "流血伤害",
+    "status": "TranslationComplete",
+    "form_id": "000C5BF3|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "PerkBleedingTierGlassRank2"
+  },
+  {
+    "original": "Bleeding Damage",
+    "string": "流血伤害",
+    "status": "TranslationComplete",
+    "form_id": "000C5BF4|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "PerkBleedingTierGlassRank3"
+  },
+  {
+    "original": "Bleeding Damage",
+    "string": "流血伤害",
+    "status": "TranslationComplete",
+    "form_id": "000C5BF5|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "PerkBleedingTierIronRank2"
+  },
+  {
+    "original": "Bleeding Damage",
+    "string": "流血伤害",
+    "status": "TranslationComplete",
+    "form_id": "000C5BF6|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "PerkBleedingTierIronRank3"
+  },
+  {
+    "original": "Bleeding Damage",
+    "string": "流血伤害",
+    "status": "TranslationComplete",
+    "form_id": "000C5BF7|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "PerkBleedingTierOrcishRank2"
+  },
+  {
+    "original": "Bleeding Damage",
+    "string": "流血伤害",
+    "status": "TranslationComplete",
+    "form_id": "000C5BF8|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "PerkBleedingTierOrcishRank3"
+  },
+  {
+    "original": "Bleeding Damage",
+    "string": "流血伤害",
+    "status": "TranslationComplete",
+    "form_id": "000C5BF9|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "PerkBleedingTierSteelRank2"
+  },
+  {
+    "original": "Bleeding Damage",
+    "string": "流血伤害",
+    "status": "TranslationComplete",
+    "form_id": "000C5BFA|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "PerkBleedingTierSteelRank3"
+  },
+  {
+    "original": "Nightingale Boots",
+    "string": "夜莺靴子",
+    "status": "TranslationComplete",
+    "form_id": "0510309E|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "ARMO FULL",
+    "index": null,
+    "editor_id": "ArmorNightingaleBootsNoEnch_KRY_ARG"
+  },
+  {
+    "original": "Nightingale Armor",
+    "string": "夜莺护甲",
+    "status": "TranslationComplete",
+    "form_id": "0510309F|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "ARMO FULL",
+    "index": null,
+    "editor_id": "ArmorNightingaleCuirassNoEnch_KRY_ARG"
+  },
+  {
+    "original": "Nightingale Gloves",
+    "string": "夜莺手套",
+    "status": "TranslationComplete",
+    "form_id": "051030A0|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "ARMO FULL",
+    "index": null,
+    "editor_id": "ArmorNightingaleGauntletsNoEnch_KRY_ARG"
+  },
+  {
+    "original": "Nightingale Hood",
+    "string": "夜莺兜帽",
+    "status": "TranslationComplete",
+    "form_id": "051030A1|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "ARMO FULL",
+    "index": null,
+    "editor_id": "ArmorNightingaleHelmetNoEnch_KRY_ARG"
+  },
+  {
+    "original": "Ysmir (Elven)",
+    "string": "伊斯米尔（精灵）",
+    "status": "TranslationComplete",
+    "form_id": "051030B4|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "ARMO FULL",
+    "index": null,
+    "editor_id": "ArmorDragonPriestMaskYsmirLightHelmet_ARG"
+  },
+  {
+    "original": "\"Zu'u tinvaak nu, ol jun, ahrk heim daar goli.\"",
+    "string": "“我今以王之名立言，此地即为吾土。”",
+    "status": "TranslationComplete",
+    "form_id": "051030B4|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "ARMO DESC",
+    "index": null,
+    "editor_id": "ArmorDragonPriestMaskYsmirLightHelmet_ARG"
+  },
+  {
+    "original": "Ysmir (Daedric)",
+    "string": "伊斯米尔（迪德拉）",
+    "status": "TranslationComplete",
+    "form_id": "051030B5|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "ARMO FULL",
+    "index": null,
+    "editor_id": "ArmorDragonPriestMaskYsmirHeavyHelmet_ARG"
+  },
+  {
+    "original": "\"Zu'u tinvaak nu, ol jun, ahrk heim daar goli.\"",
+    "string": "“我今以王之名立言，此地即为吾土。”",
+    "status": "TranslationComplete",
+    "form_id": "051030B5|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "ARMO DESC",
+    "index": null,
+    "editor_id": "ArmorDragonPriestMaskYsmirHeavyHelmet_ARG"
+  },
+  {
+    "original": "Ysmir (Clothing)",
+    "string": "伊斯米尔（便服）",
+    "status": "TranslationComplete",
+    "form_id": "051030B6|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "ARMO FULL",
+    "index": null,
+    "editor_id": "ArmorDragonPriestMaskYsmirClothHelmet_ARG"
+  },
+  {
+    "original": "\"Zu'u tinvaak nu, ol jun, ahrk heim daar goli.\"",
+    "string": "“我今以王之名立言，此地即为吾土。”",
+    "status": "TranslationComplete",
+    "form_id": "051030B6|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "ARMO DESC",
+    "index": null,
+    "editor_id": "ArmorDragonPriestMaskYsmirClothHelmet_ARG"
+  },
+  {
+    "original": "Ysmir (Dragonscale)",
+    "string": "伊斯米尔（龙鳞）",
+    "status": "TranslationComplete",
+    "form_id": "051AA2E4|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "ARMO FULL",
+    "index": null,
+    "editor_id": "ArmorDragonPriestMaskYsmirLightHelmetDragon_ARG"
+  },
+  {
+    "original": "\"Zu'u tinvaak nu, ol jun, ahrk heim daar goli.\"",
+    "string": "“我今以王之名立言，此地即为吾土。”",
+    "status": "TranslationComplete",
+    "form_id": "051AA2E4|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "ARMO DESC",
+    "index": null,
+    "editor_id": "ArmorDragonPriestMaskYsmirLightHelmetDragon_ARG"
+  },
+  {
+    "original": "Ysmir (Dragonplate)",
+    "string": "伊斯米尔（龙骨）",
+    "status": "TranslationComplete",
+    "form_id": "051AA2E5|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "ARMO FULL",
+    "index": null,
+    "editor_id": "ArmorDragonPriestMaskYsmirHeavyHelmetDragon_ARG"
+  },
+  {
+    "original": "\"Zu'u tinvaak nu, ol jun, ahrk heim daar goli.\"",
+    "string": "“我今以王之名立言，此地即为吾土。”",
+    "status": "TranslationComplete",
+    "form_id": "051AA2E5|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "ARMO DESC",
+    "index": null,
+    "editor_id": "ArmorDragonPriestMaskYsmirHeavyHelmetDragon_ARG"
+  },
+  {
+    "original": "Masterwork Nightingale Boots",
+    "string": "大师级夜莺靴子",
+    "status": "TranslationComplete",
+    "form_id": "06000801|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "ARMO FULL",
+    "index": null,
+    "editor_id": "PoE_ArmorNightingaleBootsNoEnch_KRY_ARG_M"
+  },
+  {
+    "original": "Masterwork Nightingale Armor",
+    "string": "大师级夜莺护甲",
+    "status": "TranslationComplete",
+    "form_id": "06000806|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "ARMO FULL",
+    "index": null,
+    "editor_id": "PoE_ArmorNightingaleCuirassNoEnch_KRY_ARG_M"
+  },
+  {
+    "original": "Masterwork Nightingale Gloves",
+    "string": "大师级夜莺手套",
+    "status": "TranslationComplete",
+    "form_id": "0600080B|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "ARMO FULL",
+    "index": null,
+    "editor_id": "PoE_ArmorNightingaleGauntletsNoEnch_KRY_ARG_M"
+  },
+  {
+    "original": "Masterwork Nightingale Hood",
+    "string": "大师级夜莺兜帽",
+    "status": "TranslationComplete",
+    "form_id": "06000810|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "ARMO FULL",
+    "index": null,
+    "editor_id": "PoE_ArmorNightingaleHelmetNoEnch_KRY_ARG_M"
+  },
+  {
+    "original": "Lucky Nightingale Arrow Token",
+    "string": "幸运夜莺箭凭证",
+    "status": "TranslationComplete",
+    "form_id": "06000877|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "MISC FULL",
+    "index": null,
+    "editor_id": "PoE_LuckyArrowToken_NightingaleArrow"
+  },
+  {
+    "original": "Nightingale Longbow",
+    "string": "夜莺长弓",
+    "status": "TranslationComplete",
+    "form_id": "0456C13F|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "WEAP FULL",
+    "index": null,
+    "editor_id": "NightingaleBow01_L"
+  },
+  {
+    "original": "Nightingale Longbow",
+    "string": "夜莺长弓",
+    "status": "TranslationComplete",
+    "form_id": "0456C141|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "WEAP FULL",
+    "index": null,
+    "editor_id": "NightingaleBow02_L"
+  },
+  {
+    "original": "Nightingale Longbow",
+    "string": "夜莺长弓",
+    "status": "TranslationComplete",
+    "form_id": "0456C143|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "WEAP FULL",
+    "index": null,
+    "editor_id": "NightingaleBow03_L"
+  },
+  {
+    "original": "Nightingale Longbow",
+    "string": "夜莺长弓",
+    "status": "TranslationComplete",
+    "form_id": "0456C145|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "WEAP FULL",
+    "index": null,
+    "editor_id": "NightingaleBow04_L"
+  },
+  {
+    "original": "Nightingale Longbow",
+    "string": "夜莺长弓",
+    "status": "TranslationComplete",
+    "form_id": "0456C147|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "WEAP FULL",
+    "index": null,
+    "editor_id": "NightingaleBow05_L"
+  },
+  {
+    "original": "Auriel's Longbow",
+    "string": "奥瑞艾尔之长弓",
+    "status": "TranslationComplete",
+    "form_id": "0456C149|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "WEAP FULL",
+    "index": null,
+    "editor_id": "DLC1AurielsBow_L"
+  },
+  {
+    "original": "Nightingale Shortbow",
+    "string": "夜莺短弓",
+    "status": "TranslationComplete",
+    "form_id": "051030AE|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "WEAP FULL",
+    "index": null,
+    "editor_id": "NightingaleBowNoEnch_KRY_ARG"
+  },
+  {
+    "original": "Nightingale Longbow",
+    "string": "夜莺长弓",
+    "status": "TranslationComplete",
+    "form_id": "06000844|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "WEAP FULL",
+    "index": null,
+    "editor_id": "PoE_NightingaleBowNoEnch_KRY_ARG_L"
+  },
+  {
+    "original": "Masterwork Nightingale Longbow",
+    "string": "大师级夜莺长弓",
+    "status": "TranslationComplete",
+    "form_id": "06000849|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "WEAP FULL",
+    "index": null,
+    "editor_id": "PoE_NightingaleBowNoEnch_KRY_ARG_L_M"
+  },
+  {
+    "original": "Masterwork Honed Rimeglass Sword",
+    "string": "大师级磨砺霜玻璃剑",
+    "status": "TranslationComplete",
+    "form_id": "0600084E|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "WEAP FULL",
+    "index": null,
+    "editor_id": "PoE_RimeglassSword_M"
+  },
+  {
+    "original": "Masterwork Nightingale Blade",
+    "string": "大师级夜莺剑",
+    "status": "TranslationComplete",
+    "form_id": "06000853|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "WEAP FULL",
+    "index": null,
+    "editor_id": "PoE_NightingaleBladeNoEnch_KRY_ARG_M"
+  },
+  {
+    "original": "Masterwork Nightingale Shortbow",
+    "string": "大师级夜莺短弓",
+    "status": "TranslationComplete",
+    "form_id": "06000858|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "WEAP FULL",
+    "index": null,
+    "editor_id": "PoE_NightingaleBowNoEnch_KRY_ARG_M"
+  },
+  {
+    "original": "Masterwork Rimeglass Sword",
+    "string": "大师级霜玻璃剑",
+    "status": "TranslationComplete",
+    "form_id": "06000871|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "WEAP FULL",
+    "index": null,
+    "editor_id": "PoE_RimeglassSwordBalanced_M"
+  },
+  {
+    "original": "Lucky Nightingale Arrow",
+    "string": "幸运夜莺箭",
+    "status": "TranslationComplete",
+    "form_id": "06000875|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "AMMO FULL",
+    "index": null,
+    "editor_id": "PoE_NightingaleArrow_lucky"
+  },
+  {
+    "original": "Lucky Nightingale Arrow",
+    "string": "幸运夜莺箭",
+    "status": "TranslationComplete",
+    "form_id": "06000876|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "PROJ FULL",
+    "index": null,
+    "editor_id": "PoE_ArrowNightingaleProjectile_lucky"
+  },
+  {
+    "original": "Ahzidal's Arcana",
+    "string": "阿兹达尔的秘法",
+    "status": "TranslationComplete",
+    "form_id": "030270E9|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "PERK FULL",
+    "index": null,
+    "editor_id": "DLC2dunKolbjornHelmPerk"
+  },
+  {
+    "original": "Your Conjuration and Rune spells cost <25>% more, but can be cast at greater range.",
+    "string": "你的召唤系法术和符文法术消耗增加<25>%，但可以施放到更远的地方。",
+    "status": "TranslationComplete",
+    "form_id": "030270E9|PoE-AwesomeArtifacts-Patch.esp",
+    "type": "PERK DESC",
+    "index": null,
+    "editor_id": "DLC2dunKolbjornHelmPerk"
+  },
+  {
+    "original": "Nightingale Longbow",
+    "string": "夜莺长弓",
+    "status": "TranslationComplete",
+    "form_id": "0356C13F|PoE-ReliquaryOfMyth-Patch.esp",
+    "type": "WEAP FULL",
+    "index": null,
+    "editor_id": "NightingaleBow01_L"
+  },
+  {
+    "original": "Freezes the target for <10> points and shocks target for <5> points",
+    "string": "对目标造成<10>点寒霜伤害和<5>点闪电伤害",
+    "status": "TranslationComplete",
+    "form_id": "0356C13F|PoE-ReliquaryOfMyth-Patch.esp",
+    "type": "WEAP DESC",
+    "index": null,
+    "editor_id": "NightingaleBow01_L"
+  },
+  {
+    "original": "Nightingale Longbow",
+    "string": "夜莺长弓",
+    "status": "TranslationComplete",
+    "form_id": "0356C141|PoE-ReliquaryOfMyth-Patch.esp",
+    "type": "WEAP FULL",
+    "index": null,
+    "editor_id": "NightingaleBow02_L"
+  },
+  {
+    "original": "Freezes the target for <15> points and shocks target for <7> points",
+    "string": "对目标造成<15>点寒霜伤害和<7>点闪电伤害",
+    "status": "TranslationComplete",
+    "form_id": "0356C141|PoE-ReliquaryOfMyth-Patch.esp",
+    "type": "WEAP DESC",
+    "index": null,
+    "editor_id": "NightingaleBow02_L"
+  },
+  {
+    "original": "Nightingale Longbow",
+    "string": "夜莺长弓",
+    "status": "TranslationComplete",
+    "form_id": "0356C143|PoE-ReliquaryOfMyth-Patch.esp",
+    "type": "WEAP FULL",
+    "index": null,
+    "editor_id": "NightingaleBow03_L"
+  },
+  {
+    "original": "Freezes the target for <20> points and shocks target for <10> points",
+    "string": "对目标造成<20>点寒霜伤害和<10>点闪电伤害",
+    "status": "TranslationComplete",
+    "form_id": "0356C143|PoE-ReliquaryOfMyth-Patch.esp",
+    "type": "WEAP DESC",
+    "index": null,
+    "editor_id": "NightingaleBow03_L"
+  },
+  {
+    "original": "Nightingale Longbow",
+    "string": "夜莺长弓",
+    "status": "TranslationComplete",
+    "form_id": "0356C145|PoE-ReliquaryOfMyth-Patch.esp",
+    "type": "WEAP FULL",
+    "index": null,
+    "editor_id": "NightingaleBow04_L"
+  },
+  {
+    "original": "Freezes the target for <25> points and shocks target for <12> points",
+    "string": "对目标造成<25>点寒霜伤害和<12>点闪电伤害",
+    "status": "TranslationComplete",
+    "form_id": "0356C145|PoE-ReliquaryOfMyth-Patch.esp",
+    "type": "WEAP DESC",
+    "index": null,
+    "editor_id": "NightingaleBow04_L"
+  },
+  {
+    "original": "Nightingale Longbow",
+    "string": "夜莺长弓",
+    "status": "TranslationComplete",
+    "form_id": "0356C147|PoE-ReliquaryOfMyth-Patch.esp",
+    "type": "WEAP FULL",
+    "index": null,
+    "editor_id": "NightingaleBow05_L"
+  },
+  {
+    "original": "Auriel's Longbow",
+    "string": "奥瑞艾尔之长弓",
+    "status": "TranslationComplete",
+    "form_id": "0356C149|PoE-ReliquaryOfMyth-Patch.esp",
+    "type": "WEAP FULL",
+    "index": null,
+    "editor_id": "DLC1AurielsBow_L"
+  },
+  {
+    "original": "Poison Damage",
+    "string": "毒素伤害",
+    "status": "TranslationComplete",
+    "form_id": "071AF894|PoE-Triumvirate-Patch.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "TVR_Warlock_Hellfire_Effect_Balefire_Poison"
+  },
+  {
+    "original": "<mag> poison damage for <dur> seconds.",
+    "string": "造成<mag>点毒素伤害，持续<dur>秒。",
+    "status": "TranslationComplete",
+    "form_id": "071AF894|PoE-Triumvirate-Patch.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "TVR_Warlock_Hellfire_Effect_Balefire_Poison"
+  },
+  {
+    "original": "Sun Damage",
+    "string": "太阳伤害",
+    "status": "TranslationComplete",
+    "form_id": "071F6763|PoE-Triumvirate-Patch.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "TVR_Cleric_Auras_Effect_Aura_1_CloakProc_VsUndead"
+  },
+  {
+    "original": "Sun Damage",
+    "string": "太阳伤害",
+    "status": "TranslationComplete",
+    "form_id": "071F676B|PoE-Triumvirate-Patch.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "TVR_Cleric_Auras_Effect_Aura_3_Damage_VsUndead"
+  },
+  {
+    "original": "Sun Damage 2H",
+    "string": "太阳伤害（双手）",
+    "status": "TranslationComplete",
+    "form_id": "071FB871|PoE-Triumvirate-Patch.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "TVR_Cleric_Auras_Effect_Aura_3_Damage_VsUndead_2H"
+  },
+  {
+    "original": "Fire Damage",
+    "string": "火焰伤害",
+    "status": "TranslationComplete",
+    "form_id": "07205A80|PoE-Triumvirate-Patch.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "TVR_Cleric_Holy_Effect_ConsecratedGround_Hazard"
+  },
+  {
+    "original": "Consecrated ground deals <mag> fire damage and <mag> sun damage.",
+    "string": "圣化地面造成<mag>点火焰伤害和<mag>点太阳伤害。",
+    "status": "TranslationComplete",
+    "form_id": "07205A80|PoE-Triumvirate-Patch.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "TVR_Cleric_Holy_Effect_ConsecratedGround_Hazard"
+  },
+  {
+    "original": "Fire Damage",
+    "string": "火焰伤害",
+    "status": "TranslationComplete",
+    "form_id": "07205A88|PoE-Triumvirate-Patch.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "TVR_Cleric_Holy_Effect_HolyFire_Damage"
+  },
+  {
+    "original": "Holy wrath deals <mag> fire damage and <mag> sun damage.",
+    "string": "神圣怒火造成<mag>点火焰伤害和<mag>点太阳伤害。",
+    "status": "TranslationComplete",
+    "form_id": "07205A88|PoE-Triumvirate-Patch.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "TVR_Cleric_Holy_Effect_HolyFire_Damage"
+  },
+  {
+    "original": "Fire Damage",
+    "string": "火焰伤害",
+    "status": "TranslationComplete",
+    "form_id": "0720AB9D|PoE-Triumvirate-Patch.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "TVR_Cleric_Holy_Effect_SolarRay"
+  },
+  {
+    "original": "Thin beam of light that deals <mag> points of fire and sun damage per second.",
+    "string": "射出一道细长光束，每秒造成<mag>点火焰和太阳伤害。",
+    "status": "TranslationComplete",
+    "form_id": "0720AB9D|PoE-Triumvirate-Patch.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "TVR_Cleric_Holy_Effect_SolarRay"
+  },
+  {
+    "original": "Shock Damage",
+    "string": "闪电伤害",
+    "status": "TranslationComplete",
+    "form_id": "07214DB7|PoE-Triumvirate-Patch.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "TVR_Cleric_Holy_Effect_HolyShock_Damage"
+  },
+  {
+    "original": "Holy wrath deals <mag> shock damage and <mag> sun damage.",
+    "string": "神圣怒火造成<mag>点闪电伤害和<mag>点太阳伤害。",
+    "status": "TranslationComplete",
+    "form_id": "07214DB7|PoE-Triumvirate-Patch.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "TVR_Cleric_Holy_Effect_HolyShock_Damage"
+  },
+  {
+    "original": "Fire Damage",
+    "string": "火焰伤害",
+    "status": "TranslationComplete",
+    "form_id": "07214DC4|PoE-Triumvirate-Patch.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "TVR_Cleric_Holy_Effect_Supernova"
+  },
+  {
+    "original": "Burst of elemental light that deals <mag> fire, shock and sun damage for <dur> seconds to all enemies in combat.",
+    "string": "元素之光爆发，对战斗中的所有敌人造成<mag>点火焰、闪电和太阳伤害，持续<dur>秒。",
+    "status": "TranslationComplete",
+    "form_id": "07214DC4|PoE-Triumvirate-Patch.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "TVR_Cleric_Holy_Effect_Supernova"
+  },
+  {
+    "original": "Shock Damage",
+    "string": "闪电伤害",
+    "status": "TranslationComplete",
+    "form_id": "07214DC7|PoE-Triumvirate-Patch.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "TVR_Cleric_Holy_Effect_Supernova_Shock"
+  },
+  {
+    "original": "Fire Damage",
+    "string": "火焰伤害",
+    "status": "TranslationComplete",
+    "form_id": "0721EFF7|PoE-Triumvirate-Patch.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "TVR_Cleric_Holy_Effect_StormOfVengeance_Hazard"
+  },
+  {
+    "original": "Deals <mag> fire damage, <mag> shock damage and <mag> sun damage.",
+    "string": "造成<mag>点火焰伤害、<mag>点闪电伤害和<mag>点太阳伤害。",
+    "status": "TranslationComplete",
+    "form_id": "0721EFF7|PoE-Triumvirate-Patch.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "TVR_Cleric_Holy_Effect_StormOfVengeance_Hazard"
+  },
+  {
+    "original": "Shock Damage",
+    "string": "闪电伤害",
+    "status": "TranslationComplete",
+    "form_id": "0721EFF8|PoE-Triumvirate-Patch.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "TVR_Cleric_Holy_Effect_StormOfVengeance_Hazard_Shock"
+  },
+  {
+    "original": "Poison Damage",
+    "string": "毒素伤害",
+    "status": "TranslationComplete",
+    "form_id": "0728E6DB|PoE-Triumvirate-Patch.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "TVR_Druid_Toxic_Effect_ParasiticGrowth_Poison"
+  },
+  {
+    "original": "Frost Damage",
+    "string": "寒霜伤害",
+    "status": "TranslationComplete",
+    "form_id": "073685A1|PoE-Triumvirate-Patch.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "TVR_Shaman_Totem_Effect_FylgjaWind_Subspell_WintersHowl"
+  },
+  {
+    "original": "The spirit of winter deals <mag> frost damage to Health and Stamina to all nearby targets.",
+    "string": "凛冬之灵对附近所有目标的生命和耐力造成<mag>点寒霜伤害。",
+    "status": "TranslationComplete",
+    "form_id": "073685A1|PoE-Triumvirate-Patch.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "TVR_Shaman_Totem_Effect_FylgjaWind_Subspell_WintersHowl"
+  },
+  {
+    "original": "Frostbite",
+    "string": "霜噬术",
+    "status": "TranslationComplete",
+    "form_id": "073B4571|PoE-Triumvirate-Patch.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "TVR_Shaman_Totem_Effect_FylgjaWind_Ab_CloakProc"
+  },
+  {
+    "original": "The Snow Fylgja deals <mag> frost damage to Health and Stamina.",
+    "string": "雪之守护灵对生命和耐力造成<mag>点寒霜伤害。",
+    "status": "TranslationComplete",
+    "form_id": "073B4571|PoE-Triumvirate-Patch.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "TVR_Shaman_Totem_Effect_FylgjaWind_Ab_CloakProc"
+  },
+  {
+    "original": "Flames",
+    "string": "火舌术",
+    "status": "TranslationComplete",
+    "form_id": "073BE7A3|PoE-Triumvirate-Patch.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "TVR_Shaman_Totem_Effect_FylgjaSun_Ab_CloakProc"
+  },
+  {
+    "original": "The Sun Fylgja deals <mag> fire damage. Targets on fire take extra damage.",
+    "string": "日之守护灵造成<mag>点火焰伤害。着火目标会受到额外伤害。",
+    "status": "TranslationComplete",
+    "form_id": "073BE7A3|PoE-Triumvirate-Patch.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "TVR_Shaman_Totem_Effect_FylgjaSun_Ab_CloakProc"
+  },
+  {
+    "original": "Fire Damage",
+    "string": "火焰伤害",
+    "status": "TranslationComplete",
+    "form_id": "073C38B2|PoE-Triumvirate-Patch.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "TVR_Shaman_Totem_Effect_FylgjaSun_Subspell_SunFlare"
+  },
+  {
+    "original": "A <mag> point fiery explosion centered on the caster.",
+    "string": "以施法者为中心引发火焰爆炸，造成<mag>点伤害。",
+    "status": "TranslationComplete",
+    "form_id": "073C38B2|PoE-Triumvirate-Patch.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "TVR_Shaman_Totem_Effect_FylgjaSun_Subspell_SunFlare"
+  },
+  {
+    "original": "Poison Damage",
+    "string": "毒素伤害",
+    "status": "TranslationComplete",
+    "form_id": "073C89C9|PoE-Triumvirate-Patch.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "TVR_Shaman_Totem_Effect_CreateTreeTotem_CloakProc_PoisonDamage"
+  },
+  {
+    "original": "The spirits inflict <mag> poison damage for <dur> seconds.",
+    "string": "灵体造成<mag>点毒素伤害，持续<dur>秒。",
+    "status": "TranslationComplete",
+    "form_id": "073C89C9|PoE-Triumvirate-Patch.esp",
+    "type": "MGEF DNAM",
+    "index": null,
+    "editor_id": "TVR_Shaman_Totem_Effect_CreateTreeTotem_CloakProc_PoisonDamage"
+  },
+  {
+    "original": "Sun Damage",
+    "string": "太阳伤害",
+    "status": "TranslationComplete",
+    "form_id": "08000818|PoE-Triumvirate-Patch.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "TVR_Cleric_Auras_Effect_Aura_1_CloakProc_VsUndead_monster"
+  },
+  {
+    "original": "Sun Damage",
+    "string": "太阳伤害",
+    "status": "TranslationComplete",
+    "form_id": "08000819|PoE-Triumvirate-Patch.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "TVR_Cleric_Auras_Effect_Aura_3_Damage_VsUndead_monster"
+  },
+  {
+    "original": "Sun Damage 2H",
+    "string": "太阳伤害（双手）",
+    "status": "TranslationComplete",
+    "form_id": "0800081A|PoE-Triumvirate-Patch.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "TVR_Cleric_Auras_Effect_Aura_3_Damage_VsUndead_2H_monster"
+  },
+  {
+    "original": "Poison Damage",
+    "string": "毒素伤害",
+    "status": "TranslationComplete",
+    "form_id": "0800081B|PoE-Triumvirate-Patch.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "TVR_Druid_Toxic_Effect_ParasiticGrowth_Poison_rite"
+  },
+  {
+    "original": "Poison Damage",
+    "string": "毒素伤害",
+    "status": "TranslationComplete",
+    "form_id": "0800081C|PoE-Triumvirate-Patch.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "TVR_Shaman_Totem_Effect_CreateTreeTotem_CloakProc_PoisonDamage_rite"
+  },
+  {
+    "original": "Poison Damage",
+    "string": "毒素伤害",
+    "status": "TranslationComplete",
+    "form_id": "0800081D|PoE-Triumvirate-Patch.esp",
+    "type": "MGEF FULL",
+    "index": null,
+    "editor_id": "TVR_Warlock_Hellfire_Effect_Balefire_Poison_rite"
+  },
+  {
+    "original": "Balefire",
+    "string": "邪火",
+    "status": "TranslationComplete",
+    "form_id": "07419B34|PoE-Triumvirate-Patch.esp",
+    "type": "ENCH FULL",
+    "index": null,
+    "editor_id": "TVR_Warlock_D025_StaffEnchantment_Balefire"
+  },
+  {
+    "original": "Parasitic Growth",
+    "string": "寄生生长",
+    "status": "TranslationComplete",
+    "form_id": "0741EC8A|PoE-Triumvirate-Patch.esp",
+    "type": "ENCH FULL",
+    "index": null,
+    "editor_id": "TVR_Druid_R025_StaffEnchantment_ParasiticGrowth"
+  },
+  {
+    "original": "Balefire",
+    "string": "邪火",
+    "status": "TranslationComplete",
+    "form_id": "071A0577|PoE-Triumvirate-Patch.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "TVR_Warlock_D025_Spell_Balefire"
+  },
+  {
+    "original": "Thorns",
+    "string": "荆棘",
+    "status": "TranslationComplete",
+    "form_id": "071F6766|PoE-Triumvirate-Patch.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "TVR_Cleric_Spell_Thorns_Damage"
+  },
+  {
+    "original": "Holy Burst",
+    "string": "神圣爆裂",
+    "status": "TranslationComplete",
+    "form_id": "07200977|PoE-Triumvirate-Patch.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "TVR_Cleric_Spell_Aura_1_CloakProc"
+  },
+  {
+    "original": "Parasitic Growth",
+    "string": "寄生生长",
+    "status": "TranslationComplete",
+    "form_id": "0727F3B2|PoE-Triumvirate-Patch.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "TVR_Druid_R025_Spell_ParasiticGrowth"
+  },
+  {
+    "original": "Tree Toxins",
+    "string": "树木毒素",
+    "status": "TranslationComplete",
+    "form_id": "073C89CA|PoE-Triumvirate-Patch.esp",
+    "type": "SPEL FULL",
+    "index": null,
+    "editor_id": "TVR_Shaman_Spell_CreateTreeTotem_Totem_Ab_CloakProc"
+  },
+  {
+    "original": "Nightingale Longbow",
+    "string": "夜莺长弓",
+    "status": "TranslationComplete",
+    "form_id": "0656C13F|PoE-ZimsImmersiveArtifacts-Patch.esp",
+    "type": "WEAP FULL",
+    "index": null,
+    "editor_id": "NightingaleBow01_L"
+  },
+  {
+    "original": "Nightingale Longbow",
+    "string": "夜莺长弓",
+    "status": "TranslationComplete",
+    "form_id": "0656C141|PoE-ZimsImmersiveArtifacts-Patch.esp",
+    "type": "WEAP FULL",
+    "index": null,
+    "editor_id": "NightingaleBow02_L"
+  },
+  {
+    "original": "Nightingale Longbow",
+    "string": "夜莺长弓",
+    "status": "TranslationComplete",
+    "form_id": "0656C143|PoE-ZimsImmersiveArtifacts-Patch.esp",
+    "type": "WEAP FULL",
+    "index": null,
+    "editor_id": "NightingaleBow03_L"
+  },
+  {
+    "original": "Nightingale Longbow",
+    "string": "夜莺长弓",
+    "status": "TranslationComplete",
+    "form_id": "0656C145|PoE-ZimsImmersiveArtifacts-Patch.esp",
+    "type": "WEAP FULL",
+    "index": null,
+    "editor_id": "NightingaleBow04_L"
+  },
+  {
+    "original": "Nightingale Longbow",
+    "string": "夜莺长弓",
+    "status": "TranslationComplete",
+    "form_id": "0656C147|PoE-ZimsImmersiveArtifacts-Patch.esp",
+    "type": "WEAP FULL",
+    "index": null,
+    "editor_id": "NightingaleBow05_L"
+  },
+  {
+    "original": "Auriel's Longbow",
+    "string": "奥瑞艾尔之长弓",
+    "status": "TranslationComplete",
+    "form_id": "0656C149|PoE-ZimsImmersiveArtifacts-Patch.esp",
+    "type": "WEAP FULL",
+    "index": null,
+    "editor_id": "DLC1AurielsBow_L"
   }
 ]
